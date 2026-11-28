@@ -315,30 +315,67 @@
  ],
  "STORIES": [
   {
-   "id": "hackers-breach-air-force-flagship-cloud-computing",
-   "topic": "world",
-   "source": "The Express Tribune",
-   "time": "27 Nov",
-   "url": "https://tribune.com.pk/story/2642653/hackers-breach-us-air-force-flagship-cloud-one-computing-platform",
-   "headline": "Hackers breach US Air Force's flagship Cloud One cloud computing platform",
-   "summary": "The breach in Cloud One was discovered recently during system upgrades, with two sources saying it has caused widespread disruption across the platform.",
+   "id": "dwp-confirms-cyber-attack-caused-benefits-system",
+   "topic": "uk",
+   "source": "i News",
+   "time": "28 Nov",
+   "url": "https://inews.co.uk/news/dwp-cyber-incident-benefit-payments-4938854",
+   "headline": "DWP confirms cyber attack caused benefits system shutdown",
+   "summary": "The Department for Work and Pensions confirmed its benefits and pensions services were shut down due to a cyber attack.",
    "points": [],
-   "publishedLabel": "27 Nov 2026",
+   "publishedLabel": "28 Nov 2026",
    "article": [
-    "The breach in Cloud One was discovered recently during system upgrades, with two sources saying it has caused widespread disruption across the platform. Reuters could not confirm the hackers' identity, the full extent of the intrusion, or whether any data was compromised.",
-    "A reported breach of the US Air Force’s Cloud One platform could compromise sensitive tactical, personnel, and logistics data, following days of reports about a CIA database access. Reuters reported on Friday that a breach of the USAF’s Cloud One platform poses risks to the security of sensitive data including tactical, personnel, and logistics information."
+    "The Department for Work and Pensions confirmed its benefits and pensions services were shut down due to a cyber attack. The DWP stated on Friday that services were suspended as a precaution after detecting a cyber incident, without confirming it was a hack.",
+    "Nearly all UK pensions and benefits systems are offline; have you been impacted and, if so, how? Almost all benefits and pensions services across the UK are inaccessible following a reported cyber incident, with the cause still unconfirmed. People attempting to check their state pension, apply for disability benefits, or claim universal credit were unable to do so on Friday morning. DWP officials confirmed that benefit payments will continue to be processed normally despite the system outage."
    ],
    "articleStatus": "ready",
    "articleOrigin": "generated",
-   "articleUpdatedAt": "2026-11-28T07:53:25+00:00",
+   "articleUpdatedAt": "2026-11-28T20:08:18+00:00",
    "articleSources": [
     {
-     "name": "The Express Tribune",
-     "url": "https://tribune.com.pk/story/2642653/hackers-breach-us-air-force-flagship-cloud-one-computing-platform"
+     "name": "i News",
+     "url": "https://inews.co.uk/news/dwp-cyber-incident-benefit-payments-4938854"
     },
     {
      "name": "The Guardian",
-     "url": "https://www.theguardian.com/technology/2026/nov/27/hackers-breach-us-air-force-cloud-computing"
+     "url": "https://www.theguardian.com/society/2026/nov/27/callout-dwp-cyber-incident-benefits-pensions-offline-uk"
+    }
+   ],
+   "location": {
+    "label": "London, UK",
+    "shortLabel": "London",
+    "lat": 51.5072,
+    "lng": -0.1276
+   },
+   "image": "https://ichef.bbci.co.uk/images/ic/1024x576/p0l7jnbt.jpg",
+   "imageAlt": "DWP confirms cyber attack caused benefits system shutdown",
+   "imageCredit": "BBC News"
+  },
+  {
+   "id": "hackers-breach-air-force-flagship-cloud-computing",
+   "topic": "world",
+   "source": "Rappler",
+   "time": "28 Nov",
+   "url": "https://www.rappler.com/philippines/hackers-breach-us-air-force-flagship-cloud-one-computing-platform/",
+   "headline": "Hackers breach U.S. Air Force’s Cloud One computing platform",
+   "summary": "Hackers have breached the U.S. Air Force’s flagship cloud computing platform, according to three people familiar with the matter.",
+   "points": [],
+   "publishedLabel": "28 Nov 2026",
+   "article": [
+    "Hackers have breached the U.S. Air Force’s flagship cloud computing platform, according to three people familiar with the matter. A security breach at Cloud One was discovered during recent system upgrades, with two sources indicating it occurred within the past month. The identity of the hackers, the extent of the intrusion, and whether data was stolen remain unknown. The Air Force declined to comment on the security status of the affected network in a statement to Reuters.",
+    "The Air Force’s cloud computing program was reportedly hacked earlier this year, potentially exposing sensitive tactical and personnel data."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-11-28T20:11:13+00:00",
+   "articleSources": [
+    {
+     "name": "Rappler",
+     "url": "https://www.rappler.com/philippines/hackers-breach-us-air-force-flagship-cloud-one-computing-platform/"
+    },
+    {
+     "name": "Political Wire",
+     "url": "https://politicalwire.com/2026/11/27/hackers-breach-the-air-forces-cloud-computing-program/"
     }
    ],
    "location": {
@@ -352,363 +389,141 @@
    "imageCredit": "The Guardian"
   },
   {
-   "id": "military-disables-tanker-ship-attempting-slip-through",
-   "topic": "world",
-   "source": "Fox News",
-   "time": "27 Nov",
-   "url": "https://www.foxnews.com/world/us-military-disables-tanker-ship-attempting-slip-through-iran-blockade-thanksgiving-day",
-   "headline": "US military disables tanker ship attempting to slip through Iran blockade on Thanksgiving Day",
-   "summary": "The Palau-flagged M/V Pacific Archer attempted to leave Bandar Abbas, Iran, and was intercepted by U.S. forces on Thanksgiving Day.",
-   "points": [],
-   "publishedLabel": "27 Nov 2026",
-   "article": [
-    "The Palau-flagged M/V Pacific Archer attempted to leave Bandar Abbas, Iran, and was intercepted by U.S. forces on Thanksgiving Day. A video released by CENTCOM shows a projectile striking the ship's rear, causing an explosion that destroyed its engine. The civilian crew survived unharmed, and U.S. forces have previously redirected 158 vessels and disabled six that defied the blockade.",
-    "The U.S. military struck a commercial vessel attempting to exit Iranian ports in the Gulf of Oman, escalating tensions amid Iran's threats to maintain the Strait of Hormuz closed. The crew remained unharmed, and tracking data indicates the vessel was headed for Singapore. Iranian officials reiterated warnings against the U.S. naval blockade, which has been in place since April and resumed in July."
-   ],
-   "articleStatus": "ready",
-   "articleOrigin": "generated",
-   "articleUpdatedAt": "2026-11-28T07:58:38+00:00",
-   "articleSources": [
-    {
-     "name": "Fox News",
-     "url": "https://www.foxnews.com/world/us-military-disables-tanker-ship-attempting-slip-through-iran-blockade-thanksgiving-day"
-    },
-    {
-     "name": "The Express Tribune",
-     "url": "https://tribune.com.pk/story/2642725/us-iran-tensions-flare-over-maritime-blockade"
-    }
-   ],
-   "location": {
-    "label": "Tehran, Iran",
-    "shortLabel": "Iran",
-    "lat": 35.6892,
-    "lng": 51.389
-   },
-   "image": "https://static.foxnews.com/foxnews.com/content/uploads/2026/08/hormuz_ship.jpg",
-   "imageAlt": "US military disables commercial vessel in Gulf of Oman over blockade",
-   "imageCredit": "Fox News"
-  },
-  {
-   "id": "canadas-supreme-court-upholds-quebecs-ban-religious",
-   "topic": "world",
-   "source": "Washington Examiner",
-   "time": "27 Nov",
-   "url": "https://www.washingtonexaminer.com/news/world/4816704/canada-supreme-court-upholds-quebec-ban-religious-symbols-public-workers/",
-   "headline": "Canada’s Supreme Court upholds Quebec’s ban on religious symbols for public sector workers",
-   "summary": "Bill 21, passed in 2019, prohibits public school teachers, police officers, judges, and other officials from wearing visible religious symbols like headscarves, turbans, kippahs, or crosses during work.",
-   "points": [],
-   "publishedLabel": "27 Nov 2026",
-   "article": [
-    "Bill 21, passed in 2019, prohibits public school teachers, police officers, judges, and other officials from wearing visible religious symbols like headscarves, turbans, kippahs, or crosses during work. The decision was not unanimous; the court ruled that a requirement for National Assembly members to cover their faces violates Section 3 of the Charter, infringing on democratic rights.",
-    "The Supreme Court’s closely watched ruling supports Quebec’s secular law banning religious symbols in public sector jobs, highlighting ongoing tensions between minority rights and government authority to override them. In a 6-1 decision released Friday, the court allowed Quebec to shield Bill 21 from Charter challenges, affirming the province’s right to enforce the law despite potential rights violations."
-   ],
-   "articleStatus": "ready",
-   "articleOrigin": "generated",
-   "articleUpdatedAt": "2026-11-28T08:06:58+00:00",
-   "articleSources": [
-    {
-     "name": "Washington Examiner",
-     "url": "https://www.washingtonexaminer.com/news/world/4816704/canada-supreme-court-upholds-quebec-ban-religious-symbols-public-workers/"
-    },
-    {
-     "name": "The Guardian",
-     "url": "https://www.theguardian.com/world/2026/nov/27/canadas-top-court-upholds-quebec-law-barring-public-sector-workers-from-wearing-religious-symbols"
-    }
-   ],
-   "location": {
-    "label": "Ottawa, Canada",
-    "shortLabel": "Canada",
-    "lat": 45.4215,
-    "lng": -75.6972
-   },
-   "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/b5e9/live/7ddd01c0-ea82-11f1-a739-457c2295eaba.jpg",
-   "imageAlt": "The Supreme Court of Canada building in Ottawa",
-   "imageCredit": "BBC News"
-  },
-  {
-   "id": "york-mayor-zohran-mamdani-undergoes-successful-surgery",
-   "topic": "world",
-   "source": "MyNorthwest",
-   "time": "27 Nov",
-   "url": "https://mynorthwest.com/national/new-york-mayor-zohran-mamdani-has-surgery-for-torn-achilles-tendon-from-soccer-match-injury/4305268",
-   "headline": "New York Mayor Zohran Mamdani undergoes successful surgery for torn Achilles tendon from soccer match",
-   "summary": "The 70-minute surgery went smoothly, and the 35-year-old mayor was resting at Gracie Mansion Friday evening, according to press secretary Joe Calvello.",
-   "points": [],
-   "publishedLabel": "27 Nov 2026",
-   "article": [
-    "The 70-minute surgery went smoothly, and the 35-year-old mayor was resting at Gracie Mansion Friday evening, according to press secretary Joe Calvello. City Hall confirmed the mayor will make a full recovery, thanking healthcare workers, though no details were given about the surgery location. Mamdani, a Democrat and soccer enthusiast, participated in a friendly match with the press corps in November, resulting in the injury.",
-    "The 70-minute procedure, completed Friday, was reported by spokesman Joe Calvello, who confirmed the mayor was discharged and resting at Gracie Mansion."
-   ],
-   "articleStatus": "ready",
-   "articleOrigin": "generated",
-   "articleUpdatedAt": "2026-11-28T08:09:07+00:00",
-   "articleSources": [
-    {
-     "name": "MyNorthwest",
-     "url": "https://mynorthwest.com/national/new-york-mayor-zohran-mamdani-has-surgery-for-torn-achilles-tendon-from-soccer-match-injury/4305268"
-    },
-    {
-     "name": "Washington Examiner",
-     "url": "https://www.washingtonexaminer.com/news/4816785/mamdani-successful-surgery-skip-macys-thanksgiving-day-parade/"
-    }
-   ],
-   "location": {
-    "label": "San Francisco Bay Area, USA",
-    "shortLabel": "California",
-    "lat": 37.4419,
-    "lng": -122.143
-   },
-   "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630,f_auto,q_auto:best/rockcms/2026-11/261127-zohran-achilles-surgery-jg-a0b96a.jpg",
-   "imageAlt": "New York Mayor Zohran Mamdani undergoes successful surgery for torn Achilles tendon from soccer match",
-   "imageCredit": "NBC News"
-  },
-  {
-   "id": "airline-norse-atlantic-files-bankruptcy-succumbing-aviation",
-   "topic": "business",
-   "source": "DW News",
-   "time": "27 Nov",
-   "url": "https://www.dw.com/en/airline-norse-atlantic-files-for-bankruptcy-succumbing-to-aviation-fuel-costs/a-80076728?maca=en-rss-en-world-4025-xml-mrss",
-   "headline": "Airline Norse Atlantic files for bankruptcy, succumbing to aviation fuel costs",
-   "summary": "The war in Iran has caused a surge in aviation fuel prices, pushing Norway's Norse Atlantic into bankruptcy.",
-   "points": [],
-   "publishedLabel": "27 Nov 2026",
-   "article": [
-    "The war in Iran has caused a surge in aviation fuel prices, pushing Norway's Norse Atlantic into bankruptcy.",
-    "Norse Atlantic suspended all its flights Thursday, with the board warning it may file for bankruptcy without urgent short-term financing. The company stated it plans to file for bankruptcy if a short-term financing solution isn't secured quickly. Norse Atlantic, which operates long-haul U.S.-Europe routes, is exploring a potential investor-led takeover to secure financing. To offset losses, Norse Atlantic began leasing its Boeing 787 jets to other airlines amid rising fuel costs from the Iran conflict."
-   ],
-   "articleStatus": "ready",
-   "articleOrigin": "generated",
-   "articleUpdatedAt": "2026-11-28T07:55:32+00:00",
-   "articleSources": [
-    {
-     "name": "DW News",
-     "url": "https://www.dw.com/en/airline-norse-atlantic-files-for-bankruptcy-succumbing-to-aviation-fuel-costs/a-80076728?maca=en-rss-en-world-4025-xml-mrss"
-    },
-    {
-     "name": "Fox News",
-     "url": "https://www.foxnews.com/world/norse-atlantic-airlines-suspends-all-flights-brink-bankruptcy-amid-rising-fuel-costs"
-    }
-   ],
-   "location": {
-    "label": "Tehran, Iran",
-    "shortLabel": "Iran",
-    "lat": 35.6892,
-    "lng": 51.389
-   },
-   "image": "https://static.dw.com/image/80077540_6.jpg",
-   "imageAlt": "A Norse Atlantic Airways Boeing 787-9 Dreamliner pictured at London's Gatwick Airport. July 17, 2025.",
-   "imageCredit": "DW News"
-  },
-  {
-   "id": "mexico-files-formal-complaint-dea-tip-line",
-   "topic": "world",
-   "source": "MyNorthwest",
-   "time": "27 Nov",
-   "url": "https://mynorthwest.com/world/mexico-files-formal-complaint-to-us-over-dea-tip-line/4305181",
-   "headline": "Mexico files formal complaint to US over DEA tip line",
-   "summary": "Mexico has filed a formal complaint with the U.S. government, accusing the DEA of foreign interference through its anonymous tip line for criminal and corruption reports.",
-   "points": [],
-   "publishedLabel": "27 Nov 2026",
-   "article": [
-    "Mexico has filed a formal complaint with the U.S. government, accusing the DEA of foreign interference through its anonymous tip line for criminal and corruption reports. The complaint comes amid U.S. pressure on Mexico to strengthen its anti-cartel efforts under President Donald Trump’s administration.",
-    "Mexico’s government is criticizing the DEA’s anonymous reporting line, calling it an act of foreign interference in domestic affairs. In Sinaloa, journalist Juan Manuel Partida Valdez reported to a WhatsApp tip line just one day after DEA chief Terry Cole promoted anonymous reporting on social media. The DEA’s tip line has intensified tensions between U.S. and Mexican governments over jurisdiction in combating cartels. Partida Valdez, head of the Sinaloa Journalists Association, shared allegations of political ties with criminal groups due to persistent violence and corruption in the region."
-   ],
-   "articleStatus": "ready",
-   "articleOrigin": "generated",
-   "articleUpdatedAt": "2026-11-28T08:12:24+00:00",
-   "articleSources": [
-    {
-     "name": "MyNorthwest",
-     "url": "https://mynorthwest.com/world/mexico-files-formal-complaint-to-us-over-dea-tip-line/4305181"
-    },
-    {
-     "name": "CityNews Kitchener",
-     "url": "https://kitchener.citynews.ca/2026/11/27/mexico-files-formal-complaint-to-us-over-dea-tip-line/"
-    }
-   ],
-   "location": {
-    "label": "Guasave, Sinaloa, Mexico",
-    "shortLabel": "Sinaloa",
-    "lat": 25.5747,
-    "lng": -108.4718
-   },
-   "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/reuters_6b09bc8a-1795800202.jpg?resize=1920%2C1440",
-   "imageAlt": "Mexico files complaint with US over DEA tip line on alleged drug dealers",
-   "imageCredit": "Al Jazeera English"
-  },
-  {
-   "id": "u-encouraged-iraq-venezuela-leave-opec-sources",
-   "topic": "world",
-   "source": "Times of India",
-   "time": "27 Nov",
-   "url": "https://timesofindia.indiatimes.com/world/us/us-pushed-venezuela-iraq-to-quit-opec-to-boost-oil-output-report/articleshow/136235653.cms",
-   "headline": "U.S. reportedly encouraged Iraq and Venezuela to leave OPEC to increase oil production",
-   "summary": "The United States reportedly influenced Venezuela and Iraq to consider exiting OPEC earlier this year to boost oil output.",
-   "points": [],
-   "publishedLabel": "27 Nov 2026",
-   "article": [
-    "The United States reportedly influenced Venezuela and Iraq to consider exiting OPEC earlier this year to boost oil output. Iraq's Prime Minister Ali Faleh al-Zaidi considered leaving OPEC amid U.S. investment discussions, but the oil ministry persuaded him to remain and instead seek higher production limits.",
-    "U.S. officials early this year urged Iraq and Venezuela, two of OPEC’s founding members, to exit the cartel, according to Reuters citing multiple sources. Iraq and Venezuela have so far dismissed the U.S. push from the Trump administration, with no confirmed exits. The U.S. administration sought to increase oil output in both countries, fearing that OPEC and OPEC+ production quotas would restrict growth."
-   ],
-   "articleStatus": "ready",
-   "articleOrigin": "generated",
-   "articleUpdatedAt": "2026-11-28T08:12:58+00:00",
-   "articleSources": [
-    {
-     "name": "Times of India",
-     "url": "https://timesofindia.indiatimes.com/world/us/us-pushed-venezuela-iraq-to-quit-opec-to-boost-oil-output-report/articleshow/136235653.cms"
-    },
-    {
-     "name": "Oilprice.com",
-     "url": "https://oilprice.com/Latest-Energy-News/World-News/US-Pushed-Iraq-and-Venezuela-to-Consider-Quitting-OPEC-Sources-Say.html"
-    }
-   ],
-   "location": {
-    "label": "Caracas, Venezuela",
-    "shortLabel": "Caracas",
-    "lat": 10.4806,
-    "lng": -66.9036
-   },
-   "image": "https://img.etimg.com/thumb/msid-136222262,width-1200,height-900,imgsize-57438,overlay-etmarkets/articleshow.jpg",
-   "imageAlt": "U.S. Encouraged Iraq and Venezuela to Leave OPEC, Sources Say",
-   "imageCredit": "Economic Times"
-  },
-  {
-   "id": "iran-accuses-ukraine-false-flag-drone-attack",
-   "topic": "world",
-   "source": "American Wire News",
-   "time": "27 Nov",
-   "url": "https://americanwirenews.com/iran-blames-zelenskyy-for-kuwait-drone-attack-says-it-was-a-false-flag-op-aimed-at-trump/",
-   "headline": "Iran accuses Ukraine of false flag drone attack in Kuwait, claiming it was a move to draw Trump's attention",
-   "summary": "Iran's former nuclear negotiator Mohammad Marandi stated that Ukrainian forces are active in northern Iraq and Syria, supporting claims that the Kuwait attack was a false flag operation.",
-   "points": [],
-   "publishedLabel": "27 Nov 2026",
-   "article": [
-    "Iran's former nuclear negotiator Mohammad Marandi stated that Ukrainian forces are active in northern Iraq and Syria, supporting claims that the Kuwait attack was a false flag operation.",
-    "A former Iran nuclear adviser accused Ukraine of staging a drone attack in Kuwait to impress President Trump, asserting it was a false flag operation. Iran denied responsibility for the Kuwait drone strike that killed two Italians and wounded others, accusing Ukraine of conducting a false flag operation to provoke U.S. intervention."
-   ],
-   "articleStatus": "ready",
-   "articleOrigin": "generated",
-   "articleUpdatedAt": "2026-11-28T08:15:08+00:00",
-   "articleSources": [
-    {
-     "name": "American Wire News",
-     "url": "https://americanwirenews.com/iran-blames-zelenskyy-for-kuwait-drone-attack-says-it-was-a-false-flag-op-aimed-at-trump/"
-    },
-    {
-     "name": "Fox News",
-     "url": "https://www.foxnews.com/world/iran-accuses-zelenskyy-false-flag-kuwait-drone-strike-op-get-trumps-attention"
-    }
-   ],
-   "location": {
-    "label": "Brussels, Belgium",
-    "shortLabel": "Brussels",
-    "lat": 50.8503,
-    "lng": 4.3517
-   },
-   "image": "https://images.euronews.com/articles/stories/10/00/96/94/1200x675_cmsv2_fa3c62fc-42f2-57a0-9dbc-8a89c9865556-10009694.jpg",
-   "imageAlt": "Passenger flights diverted as Kuwait army intercepts Iranian drone attack",
-   "imageCredit": "Euronews"
-  },
-  {
    "id": "army-calls-detonation-bomb-chemicals-iowa-success",
    "topic": "world",
-   "source": "PBS NewsHour",
-   "time": "27 Nov",
-   "url": "https://www.pbs.org/newshour/nation/army-deems-lead-azide-detonation-a-success-but-criticism-lingers-over-notification",
-   "headline": "Army declares lead azide detonation successful, but criticism persists over lack of prior notification",
-   "summary": "The EPA confirmed no airborne lead has been detected in the area since the Wednesday controlled explosion.",
+   "source": "Washington's Top News (WTOP)",
+   "time": "28 Nov",
+   "url": "https://wtop.com/national/2026/11/epa-says-no-rise-in-contamination-after-army-detonates-lead-azide-stockpile-in-iowa/",
+   "headline": "EPA says no rise in contamination after Army detonates lead azide stockpile in Iowa",
+   "summary": "Initial lab tests show the controlled explosion of five tons of lead azide in southeastern Iowa did not increase lead levels in local water supplies.",
    "points": [],
-   "publishedLabel": "27 Nov 2026",
+   "publishedLabel": "28 Nov 2026",
    "article": [
-    "The EPA confirmed no airborne lead has been detected in the area since the Wednesday controlled explosion. Residents and officials criticized the Army for insufficient transparency and delayed public notification about the unstable stockpile.",
-    "The U.S. Army has declared the controlled detonation of the nation’s aging lead azide stockpile a success. Concerns remain over the timing and clarity of official communication about the operation. The EPA reported that around 300 people conducted field sampling of schools, parks, churches, and homes after the detonation. Sample results are expected soon, with over 1,500 air, water, soil, and dust samples collected prior to the explosion."
+    "Initial lab tests show the controlled explosion of five tons of lead azide in southeastern Iowa did not increase lead levels in local water supplies. The EPA released test results showing no rise in lead after the U.S. Army detonated an old stockpile of lead azide in Iowa. The EPA reported that around 300 residents participated in field sampling of schools, parks, and homes following the detonation. Over 1,500 samples of air, water, soil, and dust were collected before and after the detonation to assess environmental impact.",
+    "EPA officials stated early Saturday that initial lab results showed no lead in 38 post-detonation water samples from public supplies, including treated and untreated sources, with no detected plume in Iowa or nearby states."
    ],
    "articleStatus": "ready",
    "articleOrigin": "generated",
-   "articleUpdatedAt": "2026-11-28T08:15:40+00:00",
+   "articleUpdatedAt": "2026-11-28T20:19:52+00:00",
    "articleSources": [
     {
-     "name": "PBS NewsHour",
-     "url": "https://www.pbs.org/newshour/nation/army-deems-lead-azide-detonation-a-success-but-criticism-lingers-over-notification"
+     "name": "Washington's Top News (WTOP)",
+     "url": "https://wtop.com/national/2026/11/epa-says-no-rise-in-contamination-after-army-detonates-lead-azide-stockpile-in-iowa/"
     },
     {
-     "name": "MyNorthwest",
-     "url": "https://mynorthwest.com/national/army-deems-lead-azide-detonation-a-success-but-criticism-lingers-over-notification/4305205"
+     "name": "Washington Examiner",
+     "url": "https://www.washingtonexaminer.com/policy/energy-and-environment/4816843/no-elevation-lead-drinking-water-iowa-epa/"
     }
    ],
    "location": {
-    "label": "Chicago, Illinois, USA",
-    "shortLabel": "Chicago",
-    "lat": 41.8781,
-    "lng": -87.6298
+    "label": "St. Louis, Missouri, USA",
+    "shortLabel": "St. Louis",
+    "lat": 38.627,
+    "lng": -90.1994
    },
    "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/9049/live/be474ac0-e8f9-11f1-b8b0-a95064d74c5f.jpg",
    "imageAlt": "Debris is seen overtop trees",
    "imageCredit": "BBC News"
   },
   {
-   "id": "taiwan-holds-local-elections-choose-mayors-other",
-   "topic": "world",
-   "source": "Washington's Top News (WTOP)",
+   "id": "military-repelled-drones-airbase-month-ft",
+   "topic": "uk",
+   "source": "Al-Monitor",
    "time": "28 Nov",
-   "url": "https://wtop.com/world/2026/11/polls-open-across-taiwan-in-closely-watched-local-elections/",
-   "headline": "Taiwan holds local elections to choose mayors and other leaders amid concerns over Chinese interference",
-   "summary": "Taiwan holds local elections on Saturday to select mayors, council members, and other leaders across 22 cities and counties.",
+   "url": "https://www.al-monitor.com/originals/2026/11/us-military-repelled-drones-uk-airbase-month-ft-reports",
+   "headline": "US military repelled drones at UK airbase this month, FT reports",
+   "summary": "The US military defended RAF Lakenheath against a swarm of six drones earlier this month, with Iran suspected of involvement, according to the Financial Times.",
    "points": [],
    "publishedLabel": "28 Nov 2026",
    "article": [
-    "Taiwan holds local elections on Saturday to select mayors, council members, and other leaders across 22 cities and counties. Polls open at 8 a.m. and close at 4 p.m., with results typically announced the same day. Winners will serve four-year terms, with the vote focusing on local issues like social welfare and daily living concerns. China has been accused by Taiwanese authorities of interfering in the electoral process, though Beijing denies these claims.",
-    "Taiwanese officials warn of Chinese interference in local elections that could impact the ruling DPP’s political standing. The vote on Saturday will determine mayors and council members across 22 districts, with local issues like housing and wealth distribution taking center stage."
+    "The US military defended RAF Lakenheath against a swarm of six drones earlier this month, with Iran suspected of involvement, according to the Financial Times. US counter-drone technology was used to fend off the drones, which were not recovered by either British or American forces, as reported by the Financial Times.",
+    "Counter-drone systems were activated on November 13 after an emergency alert, prompting a shelter-in-place order for US personnel at the base. RAF Lakenheath hosts the US 48th Fighter Wing, the largest American air presence in Europe, with nearly 7,000 personnel stationed there."
    ],
    "articleStatus": "ready",
    "articleOrigin": "generated",
-   "articleUpdatedAt": "2026-11-28T08:16:57+00:00",
+   "articleUpdatedAt": "2026-11-28T20:13:41+00:00",
    "articleSources": [
     {
-     "name": "Washington's Top News (WTOP)",
-     "url": "https://wtop.com/world/2026/11/polls-open-across-taiwan-in-closely-watched-local-elections/"
+     "name": "Al-Monitor",
+     "url": "https://www.al-monitor.com/originals/2026/11/us-military-repelled-drones-uk-airbase-month-ft-reports"
     },
     {
-     "name": "The Guardian",
-     "url": "https://www.theguardian.com/world/2026/nov/27/threat-from-china-looms-large-over-taiwan-local-elections"
+     "name": "GB News",
+     "url": "https://www.gbnews.com/news/raf-lakenheath-drones-half-a-dozen"
     }
    ],
    "location": {
-    "label": "Beijing, China",
-    "shortLabel": "Beijing",
-    "lat": 39.9042,
-    "lng": 116.4074
+    "label": "London, UK",
+    "shortLabel": "London",
+    "lat": 51.5072,
+    "lng": -0.1276
    },
-   "image": "https://i.guim.co.uk/img/media/46917c80b05c42e1fe661080ca09495a31ff79a7/387_0_3750_3000/master/3750.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=bce92a74b66945e8a72f37b467612310",
-   "imageAlt": "Taiwan holds local elections to choose mayors and other leaders amid concerns over Chinese interference",
-   "imageCredit": "The Guardian"
+   "image": "https://static.standard.co.uk/2026/11/28/15/31e41f1d97c602c1380ba0aaef6aab44Y29udGVudHNlYXJjaGFwaSwxNzk1OTY0NDgz-2.86633875.jpg?crop=5:3,smart&auto=webp&quality=75&width=1200",
+   "imageAlt": "US military repelled drones at UK airbase this month, FT reports",
+   "imageCredit": "Evening Standard"
+  },
+  {
+   "id": "american-airlines-planes-clip-wings-while-taxiing",
+   "topic": "world",
+   "source": "WTTG - Fox 5 - DC",
+   "time": "28 Nov",
+   "url": "https://www.fox5dc.com/news/american-airlines-planes-clip-wings-reagan-national-airport",
+   "headline": "Two American Airlines planes clip wings while taxiing at Reagan National Airport",
+   "summary": "American Airlines Flight 638 and Flight 2152 made wingtip contact at DCA around 5:10 p.m., prompting a federal investigation and delaying passengers to Texas and Illinois.",
+   "points": [],
+   "publishedLabel": "28 Nov 2026",
+   "article": [
+    "American Airlines Flight 638 and Flight 2152 made wingtip contact at DCA around 5:10 p.m., prompting a federal investigation and delaying passengers to Texas and Illinois. Both Boeing 737-800s involved were operated by American Airlines, with Flight 638 heading to Dallas and Flight 2152 to Chicago O'Hare. After contact, both aircraft returned to their gates and were inspected by Metropolitan Washington Airports Authority Fire and Rescue.",
+    "Two American Airlines flights taxiing for departure at Reagan National Airport clipped wings on Friday, according to a company spokesperson. Flight 638 to Dallas and Flight 2152 to Chicago experienced wingtip contact and returned to their gates. The wingtips of both 737-800 aircraft made contact, with no injuries reported, as confirmed by an American Airlines spokesperson."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-11-28T20:24:09+00:00",
+   "articleSources": [
+    {
+     "name": "WTTG - Fox 5 - DC",
+     "url": "https://www.fox5dc.com/news/american-airlines-planes-clip-wings-reagan-national-airport"
+    },
+    {
+     "name": "KDFW - Fox 4 - Dallas-Fort Worth",
+     "url": "https://www.fox4news.com/news/dallas-bound-american-airlines-flight-clips-wings-another-plane-reagan-national"
+    }
+   ],
+   "location": {
+    "label": "Austin, Texas, USA",
+    "shortLabel": "Texas",
+    "lat": 30.2672,
+    "lng": -97.7431
+   },
+   "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/386f/live/5a2762a0-eaca-11f1-b4f7-a59fcb94e161.png",
+   "imageAlt": "Seen through a plane window, a loose piece of metal wing lies on the runway ground next to an American Airlines plane.",
+   "imageCredit": "BBC News"
   },
   {
    "id": "huw-edwards-appear-channel-4-documentary-addressing",
    "topic": "uk",
-   "source": "HuffPost UK",
-   "time": "27 Nov",
-   "url": "https://www.huffingtonpost.co.uk/entry/channel-4-huw-edwards-controversy-documentary_uk_6b093d4ee4b01f494a037bbe",
-   "headline": "Huw Edwards to appear in Channel 4 documentary addressing his conviction and fall from grace",
-   "summary": "Channel 4’s documentary on Huw Edwards, titled Huw Edwards – Guilty, has sparked controversy ahead of its release.",
+   "source": "Metro",
+   "time": "28 Nov",
+   "url": "https://metro.co.uk/2026/11/28/channel-4-issues-statement-huw-edwards-documentary-backlash-29826139/",
+   "headline": "Channel 4 issues statement on Huw Edwards documentary after backlash",
+   "summary": "Channel 4 has defended airing its documentary on Huw Edwards, stating public interest lies in confronting the former BBC journalist's downfall.",
    "points": [],
-   "publishedLabel": "27 Nov 2026",
+   "publishedLabel": "28 Nov 2026",
    "article": [
-    "Channel 4’s documentary on Huw Edwards, titled Huw Edwards – Guilty, has sparked controversy ahead of its release. A trailer for the documentary shows Edwards in a confrontational interview about the events leading to his public downfall. Huw Edwards exited court in September 2024, and three former BBC News sources have expressed discomfort with the documentary’s platforming of him.",
-    "Huw Edwards, convicted in 2024 of making indecent images of children, will speak publicly for the first time in a Channel 4 documentary exploring his fall from grace. The documentary, Huw Edwards – Guilty, describes a 'stark exploration' of Edwards’s life following grooming allegations and a 2024 conviction with a six-month prison sentence suspended for two years."
+    "Channel 4 has defended airing its documentary on Huw Edwards, stating public interest lies in confronting the former BBC journalist's downfall. Huw Edwards, 65, has spoken out after being dismissed for making indecent images of children, with the documentary following his account for nearly a year. The Government has criticized the documentary, asserting it has no interest in Edwards' story and urging broadcasters to act responsibly. Channel 4 insists the documentary does not pay Edwards to speak, nor allows him to tell his story without challenge or on his own terms.",
+    "A documentary on the disgraced former BBC presenter, following him for nearly a year, faces strong criticism ahead of its 1 December broadcast on Channel 4."
    ],
    "articleStatus": "ready",
    "articleOrigin": "generated",
-   "articleUpdatedAt": "2026-11-28T08:02:42+00:00",
+   "articleUpdatedAt": "2026-11-28T20:20:32+00:00",
    "articleSources": [
     {
-     "name": "HuffPost UK",
-     "url": "https://www.huffingtonpost.co.uk/entry/channel-4-huw-edwards-controversy-documentary_uk_6b093d4ee4b01f494a037bbe"
+     "name": "Metro",
+     "url": "https://metro.co.uk/2026/11/28/channel-4-issues-statement-huw-edwards-documentary-backlash-29826139/"
     },
     {
      "name": "The Guardian",
-     "url": "https://www.theguardian.com/media/2026/nov/26/huw-edwards-documentary-channel-4-crimes-conviction"
+     "url": "https://www.theguardian.com/media/2026/nov/28/channel-4-defends-controversial-huw-edwards-documentary"
     }
    ],
    "location": {
@@ -722,41 +537,226 @@
    "imageCredit": "BBC News"
   },
   {
-   "id": "nbc-pulls-controversial-ad-aired-during-snl",
+   "id": "mexico-files-formal-complaint-dea-tip-line",
    "topic": "world",
-   "source": "Washington Examiner",
+   "source": "American Wire News",
    "time": "28 Nov",
-   "url": "https://www.washingtonexaminer.com/news/entertainment/4816770/nbc-pulls-controversial-ad-backlash-jewish-groups/",
-   "headline": "NBC pulls controversial ad aired during SNL following backlash from Jewish groups",
-   "summary": "NBC has pulled a controversial ad that aired during its Thanksgiving-themed Saturday Night Live special, following criticism from Jewish advocacy groups calling it antisemitic.",
+   "url": "https://americanwirenews.com/clash-over-cartel-tips-mexican-president-slams-dea-reporting-line/",
+   "headline": "Mexico files complaint over DEA tip lines for reporting cartel members and corrupt officials",
+   "summary": "During a Friday briefing, President Sheinbaum emphasized that Mexico and the U.S. maintain a relationship based on mutual coordination, not subordination.",
    "points": [],
    "publishedLabel": "28 Nov 2026",
    "article": [
-    "NBC has pulled a controversial ad that aired during its Thanksgiving-themed Saturday Night Live special, following criticism from Jewish advocacy groups calling it antisemitic. The ad aired during NBC’s SNL Thanksgiving special on Wednesday and showed a U.S. girl saving $400 for a bicycle, followed by fake footage of a Palestinian girl in Gaza with a missing leg.",
-    "Deutch accused NBC of using advertising funds to mislead the public by linking Israeli support to the injury of a Palestinian child."
+    "During a Friday briefing, President Sheinbaum emphasized that Mexico and the U.S. maintain a relationship based on mutual coordination, not subordination.",
+    "Mexico filed a formal complaint with the U.S. over the DEA’s new tip lines targeting cartel members and corrupt government officials. The complaint was announced by President Sheinbaum during her Friday morning briefing, highlighting concerns about U.S. interference in Mexican internal affairs. Shein’tbaum reiterated that Mexico-U.S. relations are built on coordination, not subordination, in response to the DEA’s reporting initiative. The DEA launched tip lines on Wednesday to report foreign terrorist organizations, corrupt officials, and money laundering linked to narcoterrorism, prompting Mexico’s formal objection."
    ],
    "articleStatus": "ready",
    "articleOrigin": "generated",
-   "articleUpdatedAt": "2026-11-28T08:21:33+00:00",
+   "articleUpdatedAt": "2026-11-28T20:26:36+00:00",
    "articleSources": [
     {
-     "name": "Washington Examiner",
-     "url": "https://www.washingtonexaminer.com/news/entertainment/4816770/nbc-pulls-controversial-ad-backlash-jewish-groups/"
+     "name": "American Wire News",
+     "url": "https://americanwirenews.com/clash-over-cartel-tips-mexican-president-slams-dea-reporting-line/"
     },
     {
-     "name": "Jewish News Syndicate",
-     "url": "https://www.jns.org/news/u-s-news/ajc-ceo-slams-nbc-for-allowing-anti-israel-ad-to-run-during-snl"
+     "name": "Washington Examiner",
+     "url": "https://www.washingtonexaminer.com/news/world/4816886/mexico-complain-dea-tip-line-cartel-corrupt-official/"
     }
    ],
    "location": {
-    "label": "Jerusalem, Israel",
-    "shortLabel": "Israel",
-    "lat": 31.7683,
-    "lng": 35.2137
+    "label": "Guasave, Sinaloa, Mexico",
+    "shortLabel": "Sinaloa",
+    "lat": 25.5747,
+    "lng": -108.4718
    },
-   "image": "https://i.dailymail.com/1s/2026/11/28/00/112774655-0-image-m-26_1795824361015.jpg",
-   "imageAlt": "NBC pulls controversial ad aired during SNL following backlash from Jewish groups",
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/reuters_6b09bc8a-1795800202.jpg?resize=1920%2C1440",
+   "imageAlt": "Mexico files complaint with US over DEA tip line on alleged drug dealers",
+   "imageCredit": "Al Jazeera English"
+  },
+  {
+   "id": "wwe-star-bronson-reed-dead-38",
+   "topic": "world",
+   "source": "CityNews Toronto",
+   "time": "28 Nov",
+   "url": "https://toronto.citynews.ca/2026/11/27/wwe-star-bronson-reed-dead-at-38/",
+   "headline": "WWE star Bronson Reed dead at 38",
+   "summary": "Professional wrestler Jermaine Haley, known as Bronson Reed in WWE, died from medical complications as announced by the organization on Friday.",
+   "points": [],
+   "publishedLabel": "28 Nov 2026",
+   "article": [
+    "Professional wrestler Jermaine Haley, known as Bronson Reed in WWE, died from medical complications as announced by the organization on Friday. WWE described Bronson Reed as a larger-than-life figure and a devoted family man, mourning the loss of his pregnant wife Paige and daughter.",
+    "Australian wrestler Bronson Reed, whose real name is Jermaine Haley, has died at 38, confirmed by WWE, sparking tributes from fans and peers. WWE confirmed on November 27 that Jermaine Haley died from medical complications, without specifying the exact cause or circumstances. The company hailed Bronson Reed as a charismatic performer and praised his dedication to family and colleagues. WWE expressed condolences to his wife Paige, who is pregnant, and their daughter."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-11-28T20:27:09+00:00",
+   "articleSources": [
+    {
+     "name": "CityNews Toronto",
+     "url": "https://toronto.citynews.ca/2026/11/27/wwe-star-bronson-reed-dead-at-38/"
+    },
+    {
+     "name": "The Express Tribune",
+     "url": "https://tribune.com.pk/story/2642812/what-happened-to-bronson-reed-as-wwe-confirms-wrestlers-death-at-38"
+    }
+   ],
+   "location": {
+    "label": "Sydney, Australia",
+    "shortLabel": "Australia",
+    "lat": -33.8688,
+    "lng": 151.2093
+   },
+   "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/297c/live/0c5c0a20-eafd-11f1-83de-2b6b9d423090.jpg",
+   "imageAlt": "Bronson Reed dressed in a black unitard with a skull and cross bones on it and a black leather jacket walks on stage under lights.",
+   "imageCredit": "BBC News"
+  },
+  {
+   "id": "president-trump-attributes-damage-east-potomac-golf",
+   "topic": "world",
+   "source": "American Wire News",
+   "time": "28 Nov",
+   "url": "https://americanwirenews.com/act-of-god-trump-announces-dc-golf-links-tied-up-in-court-destroyed-by-storm/",
+   "headline": "President Trump attributes damage to East Potomac Golf Links to an 'Act of God' to justify renovations",
+   "summary": "Trump announced in a Truth Social post that a storm has 'destroyed' the golf course, citing it as an 'act of God' to support his renovation plans.",
+   "points": [],
+   "publishedLabel": "28 Nov 2026",
+   "article": [
+    "Trump announced in a Truth Social post that a storm has 'destroyed' the golf course, citing it as an 'act of God' to support his renovation plans.",
+    "Trump attributes the recent storm damaging the D.C. golf course to divine intervention, using it to argue for course renovation. In a Truth Social post, Trump detailed how the storm submerged the course, collapsed seawalls, and destroyed roads, attributing the damage to divine intervention. Trump said God must have watched over him as a judge blocked his golf course plans, framing the storm as divine approval for renovation."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-11-28T20:27:59+00:00",
+   "articleSources": [
+    {
+     "name": "American Wire News",
+     "url": "https://americanwirenews.com/act-of-god-trump-announces-dc-golf-links-tied-up-in-court-destroyed-by-storm/"
+    },
+    {
+     "name": "Washington Examiner",
+     "url": "https://www.washingtonexaminer.com/news/white-house/4816901/trump-act-of-god-flood-dc-golf-course/"
+    }
+   ],
+   "location": {
+    "label": "Edinburgh, Scotland, UK",
+    "shortLabel": "Edinburgh",
+    "lat": 55.9533,
+    "lng": -3.1883
+   },
+   "image": "https://i.dailymail.com/1s/2026/11/28/17/112781185-0-image-a-7_1795885636085.jpg",
+   "imageAlt": "President Trump attributes damage to East Potomac Golf Links to an 'Act of God' to justify renovations",
    "imageCredit": "Daily Mail"
+  },
+  {
+   "id": "trump-backed-world-liberty-crypto-token-falls",
+   "topic": "finance",
+   "source": "KFGO - 790 AM - Fargo",
+   "time": "28 Nov",
+   "url": "https://kfgo.com/2026/11/28/trump-backed-world-liberty-crypto-token-falls-around-50-overnight/",
+   "headline": "Trump-backed World Liberty crypto token falls around 50% overnight",
+   "summary": "A Trump family-backed crypto token lost about 50% of its value overnight, reflecting volatility in politically tied digital assets.",
+   "points": [],
+   "publishedLabel": "28 Nov 2026",
+   "article": [
+    "A Trump family-backed crypto token lost about 50% of its value overnight, reflecting volatility in politically tied digital assets. Since September 2025, the token has dropped over 90% in value, reaching $0.018 on Saturday from $0.039 the previous day. The sharp selloff late Friday to early Saturday represents one of the most dramatic single-day declines for a Trump-linked crypto asset, amid growing regulatory scrutiny. Market fluctuations in the token are driven by exchange activity, token unlocks, and shifts in liquidity.",
+    "A cryptocurrency token linked to Donald Trump’s family dropped around 50% in value overnight, highlighting volatility in politically connected crypto assets. The steep drop from Friday to Saturday marks one of the sharpest single-day declines for a Trump-connected crypto asset, occurring amid increased scrutiny of the family’s digital asset involvement. World Liberty, a decentralized finance project backed by Trump and his family, stated on social media that Binance automatically settled and closed all open perpetual futures contracts related to the token."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-11-28T20:10:44+00:00",
+   "articleSources": [
+    {
+     "name": "KFGO - 790 AM - Fargo",
+     "url": "https://kfgo.com/2026/11/28/trump-backed-world-liberty-crypto-token-falls-around-50-overnight/"
+    },
+    {
+     "name": "The Express Tribune",
+     "url": "https://tribune.com.pk/story/2642841/trump-backed-world-liberty-crypto-token-falls-around-50-overnight"
+    }
+   ],
+   "location": {
+    "label": "Washington, D.C., USA",
+    "shortLabel": "Washington, D.C.",
+    "lat": 38.9072,
+    "lng": -77.0369
+   },
+   "image": "https://i.dawn.com/large/2026/11/28214845ec05a65.webp",
+   "imageAlt": "Trump-backed World Liberty crypto token falls around 50% overnight",
+   "imageCredit": "Dawn"
+  },
+  {
+   "id": "small-business-saturday-puts-local-american-businesses",
+   "topic": "world",
+   "source": "Fox Business",
+   "time": "28 Nov",
+   "url": "https://www.foxbusiness.com/retail/small-business-saturday-puts-local-american-businesses-front-center",
+   "headline": "Small Business Saturday puts local American businesses front and center",
+   "summary": "The SBA reports that 88% of U.S. consumers are likely to spend at small businesses this holiday season, the highest level since 2012.",
+   "points": [],
+   "publishedLabel": "28 Nov 2026",
+   "article": [
+    "The SBA reports that 88% of U.S. consumers are likely to spend at small businesses this holiday season, the highest level since 2012. About 70% of small business owners surveyed say this year’s holiday spending will directly affect their ability to grow in the coming year. SBA Administrator Kelly Loeffler emphasized that supporting local businesses helps create jobs, anchor Main Streets, and strengthen communities during the holiday season.",
+    "Shoppers in Dallas are encouraged to buy from neighborhood stores, order from local restaurants, or support local artisans during Small Business Saturday. The U.S. Small Business Administration is urging DFW-area shoppers to spend on local businesses on November 28 as part of Small Business Saturday. A 2026 American Express survey found that 70% of small-business owners believe holiday spending will influence their growth in 2027."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-11-28T20:31:24+00:00",
+   "articleSources": [
+    {
+     "name": "Fox Business",
+     "url": "https://www.foxbusiness.com/retail/small-business-saturday-puts-local-american-businesses-front-center"
+    },
+    {
+     "name": "Dallas Express",
+     "url": "https://dallasexpress.com/business-markets/dallas-shoppers-urged-to-buy-local-on-small-business-saturday/"
+    }
+   ],
+   "location": {
+    "label": "Chicago, Illinois, USA",
+    "shortLabel": "Chicago",
+    "lat": 41.8781,
+    "lng": -87.6298
+   },
+   "image": "https://a57.foxnews.com/static.foxbusiness.com/foxbusiness.com/content/uploads/2026/11/0/0/14e3d4fd-small-business-shoppers-1.jpg?ve=1&tl=1",
+   "imageAlt": "Small Business Saturday puts local American businesses front and center",
+   "imageCredit": "Fox Business"
+  },
+  {
+   "id": "airline-norse-atlantic-files-bankruptcy-succumbing-aviation",
+   "topic": "business",
+   "source": "DW News",
+   "time": "27 Nov",
+   "url": "https://www.dw.com/en/airline-norse-atlantic-files-for-bankruptcy-succumbing-to-aviation-fuel-costs/a-80076728?maca=en-rss-en-world-4025-xml-mrss",
+   "headline": "Airline Norse Atlantic files for bankruptcy, succumbing to aviation fuel costs",
+   "summary": "Norse Atlantic, a newly founded low-cost airline, has struggled to profit amid rising fuel costs.",
+   "points": [],
+   "publishedLabel": "27 Nov 2026",
+   "article": [
+    "Norse Atlantic, a newly founded low-cost airline, has struggled to profit amid rising fuel costs. A surge in aviation fuel prices, driven by the war in Iran, has led Norway's Norse Atlantic to file for bankruptcy.",
+    "Norse Atlantic Airways filed for bankruptcy and halted all flights after fuel costs spiked due to the Iran war, severely damaging its finances. The Norwegian airline announced insolvency and warned customers not to visit airports, including those stranded abroad. The airline's collapse followed a day of flight suspensions, as it warned its financial situation had become critical."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-11-28T20:09:51+00:00",
+   "articleSources": [
+    {
+     "name": "DW News",
+     "url": "https://www.dw.com/en/airline-norse-atlantic-files-for-bankruptcy-succumbing-to-aviation-fuel-costs/a-80076728?maca=en-rss-en-world-4025-xml-mrss"
+    },
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/business/2026/nov/27/norse-atlantic-airways-files-for-bankruptcy-cancels-all-future-flights"
+    }
+   ],
+   "location": {
+    "label": "Tehran, Iran",
+    "shortLabel": "Iran",
+    "lat": 35.6892,
+    "lng": 51.389
+   },
+   "image": "https://static.dw.com/image/80077540_6.jpg",
+   "imageAlt": "A Norse Atlantic Airways Boeing 787-9 Dreamliner pictured at London's Gatwick Airport. July 17, 2025.",
+   "imageCredit": "DW News"
   }
  ],
  "OUTLETS": {
@@ -1079,7 +1079,10 @@
   "KDFW - Fox 4 - Dallas-Fort Worth": "C",
   "Williamsport Sun-Gazette": "LR",
   "Jewish News Syndicate": "LR",
-  "Independent Online": "C"
+  "Independent Online": "C",
+  "GOV.UK": "P",
+  "Bangkok Post": "LR",
+  "WAGA - Fox 5 - Atlanta": "C"
  },
  "QUESTIONABLE": [
   "Breitbart",
@@ -1091,540 +1094,620 @@
   "The Federalist"
  ],
  "COVERAGE": {
-  "airline-norse-atlantic-files-bankruptcy-succumbing-aviation": [
+  "dwp-confirms-cyber-attack-caused-benefits-system": [
    [
-    "Euronews",
-    "26 Nov",
-    "https://www.euronews.com/2026/11/26/norwegian-low-cost-carrier-norse-atlantic-suspends-flights-as-bankruptcy-looms",
-    "Norwegian low-cost carrier Norse Atlantic suspends flights as bankruptcy looms"
-   ],
-   [
-    "The Wall Street Journal",
-    "26 Nov",
-    "https://www.wsj.com/business/airlines/the-five-year-old-budget-airliner-that-halted-operations-on-thanksgiving-adca4a2f?mod=pls_whats_news_us_business_f",
-    "The Five-Year-Old Budget Airline That Halted Operations on Thanksgiving"
-   ],
-   [
-    "Fox News",
-    "26 Nov",
-    "https://www.foxnews.com/world/norse-atlantic-airlines-suspends-all-flights-brink-bankruptcy-amid-rising-fuel-costs",
-    "Norse Atlantic airline suspends all flights, on brink of bankruptcy amid rising fuel costs"
-   ],
-   [
-    "BBC News",
-    "26 Nov",
-    "https://www.bbc.co.uk/news/articles/c9kgmd0ldy0lo?at_medium=RSS&at_campaign=rss",
-    "Norse Atlantic suspends all flights as it faces potential collapse"
-   ],
-   [
-    "Sky News",
-    "26 Nov",
-    "https://news.sky.com/story/norse-atlantic-airways-suspends-all-flights-as-carrier-faces-bankruptcy-13616901",
-    "Airline suspends all flights - as carrier faces bankruptcy"
-   ],
-   [
-    "Bloomberg",
+    "The Record",
     "27 Nov",
-    "https://www.bloomberg.com/news/articles/2026-11-27/budget-airline-norse-atlantic-s-local-unit-files-for-bankruptcy",
-    "Budget Carrier Norse Atlantic Airways Files for Bankruptcy"
+    "https://therecord.media/uk-department-work-pensions-cyber-incident",
+    "British government takes services offline following ‘cyber incident’"
    ],
    [
-    "Dawn",
+    "The Herald",
     "27 Nov",
-    "https://www.dawn.com/news/2047462/airline-norse-atlantics-norwegian-operating-unit-declares-bankruptcy",
-    "Airline Norse Atlantic's Norwegian operating unit declares bankruptcy"
+    "https://www.heraldscotland.com/news/26767941.department-work-pensions-offline-cyber-incident/?ref=rss",
+    "Department for Work and Pensions systems offline after 'cyber incident'"
    ],
    [
-    "Business Insider",
+    "Computer Weekly",
     "27 Nov",
-    "https://www.businessinsider.com/norse-atlantic-grounds-all-flights-in-its-fight-to-avoid-bankruptcy-2026-11",
-    "Norse Atlantic once offered $99 flights to Europe. Now it's fighting to avoid being the 2nd big airline casualty of 2026."
+    "https://www.computerweekly.com/news/366655538/Investigation-underway-into-DWP-cyber-security-incident-as-services-taken-offline",
+    "Investigation underway into DWP cyber incident as services taken offline"
    ],
    [
-    "DW News",
+    "The Register",
     "27 Nov",
-    "https://www.dw.com/en/airline-norse-atlantic-files-for-bankruptcy-succumbing-to-aviation-fuel-costs/a-80076728?maca=en-rss-en-world-4025-xml-mrss",
-    "Airline Norse Atlantic files for bankruptcy, succumbing to aviation fuel costs"
+    "https://www.theregister.com/security/2026/11/27/british-social-security-system-techies-yank-services-offline-following-cyber-incident/5312522",
+    "British social security system techies yank services offline following 'cyber incident'"
+   ],
+   [
+    "City AM",
+    "27 Nov",
+    "https://www.cityam.com/dwp-takes-services-offline-after-cyber-incident/",
+    "DWP takes services offline after cyber incident"
    ],
    [
     "The Guardian",
     "27 Nov",
-    "https://www.theguardian.com/business/2026/nov/27/norse-atlantic-airways-files-for-bankruptcy-cancels-all-future-flights",
-    "Norse Atlantic Airways files for bankruptcy and cancels all future flights"
+    "https://www.theguardian.com/society/2026/nov/27/callout-dwp-cyber-incident-benefits-pensions-offline-uk",
+    "Tell us: have you been affected by the DWP ‘cyber incident’"
    ],
    [
-    "CNBC",
+    "Guido Fawkes",
     "27 Nov",
-    "https://www.cnbc.com/2026/11/27/norse-atlantic-bankruptcy-fuel-costs.html",
-    "Budget airline Norse Atlantic files for bankruptcy in Europe after failing to secure funding"
-   ],
-   [
-    "Independent Online",
-    "28 Nov",
-    "https://iol.co.za/travel/world/2026-11-28-norse-atlantic-airline-files-for-bankruptcy/",
-    "Norse Atlantic airline files for bankruptcy"
-   ]
-  ],
-  "military-disables-tanker-ship-attempting-slip-through": [
-   [
-    "Hindustan Times",
-    "27 Nov",
-    "https://www.hindustantimes.com/world-news/us-military-says-it-disabled-another-ship-that-tried-to-breach-naval-blockade-on-iranian-ports-101795800931721.html",
-    "US military says it disabled another ship that tried to breach naval blockade on Iranian ports"
-   ],
-   [
-    "The Hill",
-    "27 Nov",
-    "https://thehill.com/policy/defense/6245428-us-naval-blockade-iran-ship-disabled/",
-    "Military says it disabled vessel that ‘attempted to run the U.S. naval blockade’ against Iran"
-   ],
-   [
-    "The Straits Times",
-    "27 Nov",
-    "https://www.straitstimes.com/world/middle-east/us-disables-ship-trying-to-leave-iran-as-tehran-vows-to-confront-blockade",
-    "US disables ship trying to leave Iran, as Tehran vows to confront blockade"
-   ],
-   [
-    "Military.com",
-    "27 Nov",
-    "https://www.military.com/us-military-says-it-disabled-another-ship-that-tried-to-breach-naval-blockade-on-iranian-ports",
-    "US Military Says It Disabled Another Ship that Tried to Breach Naval Blockade on Iranian Ports"
-   ],
-   [
-    "Al-Monitor",
-    "27 Nov",
-    "https://www.al-monitor.com/originals/2026/11/us-disables-ship-trying-leave-iran-tehran-vows-confront-blockade",
-    "US disables ship trying to leave Iran, as Tehran vows to confront blockade"
-   ],
-   [
-    "Fox News",
-    "27 Nov",
-    "https://www.foxnews.com/world/us-military-disables-tanker-ship-attempting-slip-through-iran-blockade-thanksgiving-day",
-    "US military disables tanker ship attempting to slip through Iran blockade on Thanksgiving Day"
-   ],
-   [
-    "The Hindu",
-    "27 Nov",
-    "https://www.thehindu.com/news/international/us-military-says-it-disabled-commercial-ship-trying-to-run-iran-blockade/article71752214.ece",
-    "U.S. disables ship trying to leave Iran, as Tehran vows to confront blockade"
-   ],
-   [
-    "PBS NewsHour",
-    "27 Nov",
-    "https://www.pbs.org/newshour/world/u-s-military-says-it-disabled-another-ship-that-tried-to-breach-naval-blockade-on-iranian-ports",
-    "U.S. military says it disabled another ship that tried to breach naval blockade on Iranian ports"
-   ],
-   [
-    "The Express Tribune",
-    "27 Nov",
-    "https://tribune.com.pk/story/2642725/us-iran-tensions-flare-over-maritime-blockade",
-    "US-Iran tensions flare over maritime blockade"
-   ],
-   [
-    "Iran International",
-    "27 Nov",
-    "https://www.iranintl.com/en/202611274132",
-    "US disables first ship since Iran vowed to break blockade"
-   ],
-   [
-    "End Time Headlines",
-    "27 Nov",
-    "https://endtimeheadlines.org/2026/11/u-s-strikes-vessel-attempting-blockade-run-near-iran/",
-    "U.S. Strikes Vessel Attempting Blockade Run Near Iran"
-   ],
-   [
-    "Legal Insurrection",
-    "27 Nov",
-    "https://legalinsurrection.com/2026/11/u-s-military-disables-iranian-ship-trying-to-breach-blockade/?utm_source=rss&utm_medium=rss&utm_campaign=u-s-military-disables-iranian-ship-trying-to-breach-blockade",
-    "U.S. Military Disables Iranian Ship Trying to Breach Blockade"
-   ],
-   [
-    "NDTV",
-    "27 Nov",
-    "https://www.ndtv.com/world-news/us-disables-ship-attempting-to-breach-naval-blockade-on-iranian-ports-12386970#publisher=newsstand",
-    "US Disables Ship Attempting To Breach Naval Blockade On Iranian Ports"
-   ],
-   [
-    "Breitbart",
-    "27 Nov",
-    "https://www.breitbart.com/middle-east/2026/11/27/watch-u-s-military-strikes-commercial-ship-that-refused-to-comply-with-naval-blockade-near-strait-of-hormuz/",
-    "WATCH: U.S. Military Strikes Commercial Ship that 'Refused to Comply' with Naval Blockade Near Strait of Hormuz"
-   ],
-   [
-    "The West Australian",
-    "27 Nov",
-    "https://thewest.com.au/news/conflict/us-disables-ship-trying-breach-naval-blockade-in-iran-c-23224523",
-    "US disables ship trying to breach blockade in Iran"
-   ],
-   [
-    "Al Jazeera English",
-    "27 Nov",
-    "https://www.aljazeera.com/news/2026/11/27/us-military-says-it-disabled-merchant-ship-trying-to-breach-iran-blockade?traffic_source=rss",
-    "US military says it disabled merchant ship trying to breach Iran blockade"
-   ],
-   [
-    "RTÉ News",
-    "28 Nov",
-    "https://www.rte.ie/news/middle-east/2026/1128/1600973-us-military-iran/",
-    "US military says it fired on ship violating Iran blockade"
-   ],
-   [
-    "Japan Times",
-    "28 Nov",
-    "https://www.japantimes.co.jp/news/2026/11/28/world/us-military-fires-ship-iran-blockade/",
-    "U.S. military fires on ship violating Iran blockade"
-   ],
-   [
-    "CBS News",
-    "28 Nov",
-    "https://www.cbsnews.com/live-updates/iran-war-trump-us-threats-diplomacy-strait-of-hormuz/",
-    "U.S. forces disable commercial ship that allegedly tried to breach Iran blockade"
-   ],
-   [
-    "WFLA - Tampa Bay",
-    "28 Nov",
-    "https://www.wfla.com/news/international/ap-international/us-military-says-it-disabled-another-ship-that-tried-to-breach-naval-blockade-on-iranian-ports/",
-    "US military says it disabled another ship that tried to breach naval blockade on Iranian ports"
-   ],
-   [
-    "New York Post",
-    "28 Nov",
-    "https://nypost.com/2026/11/27/us-news/us-military-disables-tanker-ship-attempting-to-slip-through-iran-blockade-on-thanksgiving-day/",
-    "US military disables tanker ship attempting to slip through Iran blockade on Thanksgiving Day"
-   ],
-   [
-    "Euronews",
-    "28 Nov",
-    "https://www.euronews.com/2026/11/28/us-military-fires-at-a-ship-that-violated-blockade-of-iranian-ports",
-    "US military fires at a ship that violated blockade of Iranian ports"
-   ]
-  ],
-  "canadas-supreme-court-upholds-quebecs-ban-religious": [
-   [
-    "The Hindu",
-    "27 Nov",
-    "https://www.thehindu.com/news/international/canadas-top-court-rules-on-quebec-secularism-law-in-landmark-case/article71749545.ece",
-    "Canada’s top court rules on Quebec secularism law in landmark case"
-   ],
-   [
-    "The Straits Times",
-    "27 Nov",
-    "https://www.straitstimes.com/world/canadas-supreme-court-to-rule-on-quebecs-law-on-religious-symbols-in-test-of-canadian-unity",
-    "Canada's top court upholds Quebec law banning religious symbols in test of unity"
-   ],
-   [
-    "CityNews - Winnipeg",
-    "27 Nov",
-    "https://winnipeg.citynews.ca/2026/11/27/supreme-court-ruling-quebec-secularism-bill-21/",
-    "Supreme Court of Canada upholds most of Quebec’s secularism law in landmark ruling"
-   ],
-   [
-    "The Guardian",
-    "27 Nov",
-    "https://www.theguardian.com/world/2026/nov/27/canadas-top-court-upholds-quebec-law-barring-public-sector-workers-from-wearing-religious-symbols",
-    "Canada’s top court upholds Quebec law barring public sector workers from wearing religious symbols"
-   ],
-   [
-    "BBC News",
-    "27 Nov",
-    "https://www.bbc.co.uk/news/articles/cq3dgpy9lem3o?at_medium=RSS&at_campaign=rss",
-    "Canada's top court largely upholds Quebec ban on religious symbols for public servants"
-   ],
-   [
-    "The West Australian",
-    "27 Nov",
-    "https://thewest.com.au/news/crime/canadas-top-court-upholds-quebec-religious-symbols-ban-c-23224204",
-    "Canada's top court upholds Quebec religious symbols ban"
-   ],
-   [
-    "Financial Times",
-    "27 Nov",
-    "https://www.ft.com/content/240e1fe6-6c82-4d18-b73d-b0b52e7edae4?syn-25a6b1a6=1",
-    "Canada upholds law barring public sector workers from wearing religious symbols"
-   ],
-   [
-    "DW News",
-    "27 Nov",
-    "https://www.dw.com/en/canada-supreme-court-largely-upholds-quebec-secularism-bill/a-80082571?maca=en-rss-en-world-4025-xml-mrss",
-    "Canada: Supreme Court largely upholds Quebec secularism bill"
-   ],
-   [
-    "PBS NewsHour",
-    "27 Nov",
-    "https://www.pbs.org/newshour/world/canadas-supreme-court-largely-upholds-a-quebec-ban-on-religious-symbols-for-public-servants",
-    "Canada's Supreme Court largely upholds a Quebec ban on religious symbols for public servants"
-   ],
-   [
-    "CityNews Montreal",
-    "27 Nov",
-    "https://montreal.citynews.ca/2026/11/27/quebec-bill-21-lawyer-supreme-court/",
-    "Quebec’s Bill 21: ‘Bottom line nothing changes,’ says lawyer after Supreme Court decision"
-   ],
-   [
-    "The New York Times",
-    "27 Nov",
-    "https://www.nytimes.com/2026/11/27/world/canada/canada-supreme-court-quebec-religion-bill-21.html",
-    "Quebec Can Keep Its Ban on Religious Symbols, Canada’s Top Court Rules"
-   ],
-   [
-    "The Globe and Mail",
-    "27 Nov",
-    "https://www.theglobeandmail.com/canada/article-supreme-court-upholds-quebec-bill-21-charter-of-rights/",
-    "Supreme Court upholds Quebec’s Bill 21 in landmark ruling on Charter of Rights"
-   ],
-   [
-    "CityNews Halifax",
-    "27 Nov",
-    "https://halifax.citynews.ca/2026/11/27/newfoundlands-wakeham-only-atlantic-premier-to-react-to-supreme-court-ruling/",
-    "Newfoundland’s Wakeham only Atlantic premier to react to Supreme Court ruling"
-   ],
-   [
-    "Washington Examiner",
-    "27 Nov",
-    "https://www.washingtonexaminer.com/news/world/4816704/canada-supreme-court-upholds-quebec-ban-religious-symbols-public-workers/",
-    "Canadian Supreme Court largely upholds Quebec’s ban on religious symbols for public sector workers"
-   ],
-   [
-    "Off The Press",
-    "27 Nov",
-    "https://offthepress.com/r/185412?c=rss",
-    "Canadian Supreme Court largely upholds Quebec's ban on religious symbols for public sector workers"
-   ],
-   [
-    "Hindustan Times",
-    "28 Nov",
-    "https://www.hindustantimes.com/world-news/canadas-supreme-court-upholds-quebec-s-religious-symbols-ban-101795809886152.html",
-    "Canada’s Supreme Court upholds Quebec’s religious-symbols ban"
-   ],
-   [
-    "End Time Headlines",
-    "28 Nov",
-    "https://endtimeheadlines.org/2026/11/canada-supreme-court-upholds-ban-on-religious-symbols-for-public-servants/",
-    "Canada Supreme Court upholds ban on religious symbols for public servants"
-   ]
-  ],
-  "york-mayor-zohran-mamdani-undergoes-successful-surgery": [
-   [
-    "The Wall Street Journal",
-    "26 Nov",
-    "https://www.wsj.com/opinion/zohran-mamdani-has-a-nvidia-revelation-1e048235?mod=rss_markets_main",
-    "Opinion | Zohran Mamdani Has a Nvidia Revelation"
-   ],
-   [
-    "The Post Millennial",
-    "26 Nov",
-    "https://thepostmillennial.com/news/mamdani-to-skip-postponed-macy-s-thanksgiving-day-on-doctor-s-orders-after-torn-achilles",
-    "Mamdani to skip postponed Macy's Thanksgiving Day on 'doctor's orders' after torn Achilles"
-   ],
-   [
-    "Citizen Free Press",
-    "26 Nov",
-    "https://citizenfreepress.com/breaking/mamdani-is-getting-surgery-on-torn-achilles/",
-    "Mamdani is getting surgery on torn Achilles."
-   ],
-   [
-    "ABC7 New York",
-    "27 Nov",
-    "https://abc7ny.com/post/mayor-zohran-mamdani-have-surgery-friday-torn-achilles-tendon/20087691/",
-    "Mayor Zohran Mamdani to have surgery for torn Achilles tendon"
-   ],
-   [
-    "The New American",
-    "27 Nov",
-    "https://thenewamerican.com/us/immigration/nyc-mayor-mamdani-vows-to-protect-illegals-from-ice/",
-    "NYC Mayor Mamdani Vows to Protect Illegals From ICE"
-   ],
-   [
-    "MyNorthwest",
-    "27 Nov",
-    "https://mynorthwest.com/national/new-york-mayor-zohran-mamdani-has-surgery-for-torn-achilles-tendon-from-soccer-match-injury/4305268",
-    "New York Mayor Zohran Mamdani has surgery for torn Achilles tendon from soccer match injury"
-   ],
-   [
-    "NBC News",
-    "27 Nov",
-    "https://www.nbcnews.com/news/us-news/zohran-mamdani-surgery-torn-achilles-successful-ll-make-full-recovery-rcna611501",
-    "Zohran Mamdani has successful surgery for torn Achilles and will make full recovery, staff says"
-   ],
-   [
-    "ABC7chicago.com",
-    "27 Nov",
-    "https://abc7chicago.com/post/new-york-city-mayor-zohran-mamdani-has-surgery-torn-achilles-tendon-soccer-match-injury-returns-gracie-mansion/20091983/",
-    "New York Mayor Zohran Mamdani has surgery for torn Achilles tendon from soccer match injury"
-   ],
-   [
-    "ABC News (US)",
-    "27 Nov",
-    "https://abcnews.com/US/nyc-mayor-mamdani-successful-surgery-torn-achilles-tendon/story?id=138488280",
-    "NYC Mayor Mamdani has 'successful' surgery on torn Achilles tendon"
-   ],
-   [
-    "The Hill",
-    "28 Nov",
-    "https://thehill.com/homenews/state-watch/6245795-nyc-mayor-achilles-surgery-success/",
-    "Mamdani recovering after ‘successful’ Achilles surgery"
-   ],
-   [
-    "Off The Press",
-    "28 Nov",
-    "https://offthepress.com/r/185443?c=rss",
-    "NYC Mayor Mamdani recovering after ‘successful’ Achilles surgery"
-   ],
-   [
-    "Hindustan Times",
-    "28 Nov",
-    "https://www.hindustantimes.com/world-news/us-news/why-new-york-mayor-zohran-mamdani-got-surgery-torn-achilles-tendon-explained-soccer-football-match-injury-101795831903774.html",
-    "New York Mayor Zohran Mamdani has successful surgery after tearing Achilles tendon from football match injury"
-   ],
-   [
-    "Washington Examiner",
-    "28 Nov",
-    "https://www.washingtonexaminer.com/news/4816785/mamdani-successful-surgery-skip-macys-thanksgiving-day-parade/",
-    "Mamdani has successful surgery on torn Achilles but will miss rescheduled Macy’s Thanksgiving Day Parade"
-   ],
-   [
-    "New York Post",
-    "28 Nov",
-    "https://nypost.com/2026/11/28/us-news/nyc-mayor-mamdani-has-surgery-after-tearing-achilles-tendon-playing-soccer/",
-    "Mamdani has surgery for torn Achilles tendon from soccer match injury"
-   ]
-  ],
-  "taiwan-holds-local-elections-choose-mayors-other": [
-   [
-    "Washington Post",
-    "26 Nov",
-    "https://www.washingtonpost.com/world/2026/11/26/taiwan-loves-threads-china-is-targeting-platform-researchers-say/",
-    "Taiwan loves Threads. China is targeting the platform, researchers say."
-   ],
-   [
-    "The Guardian",
-    "27 Nov",
-    "https://www.theguardian.com/world/2026/nov/27/threat-from-china-looms-large-over-taiwan-local-elections",
-    "Threat from China looms large over Taiwan’s local elections"
-   ],
-   [
-    "Daily Maverick",
-    "27 Nov",
-    "https://www.dailymaverick.co.za/article/2026-11-27-taiwan-candidates-campaign-for-key-local-elections-on-final-day/",
-    "Taiwan candidates campaign for key local elections on final day"
-   ],
-   [
-    "Bloomberg",
-    "28 Nov",
-    "https://www.bloomberg.com/news/articles/2026-11-28/taiwan-goes-to-polls-in-tight-local-elections-as-china-watches",
-    "Taiwan Votes in Close Local Elections With China Watching"
-   ],
-   [
-    "Hindustan Times",
-    "28 Nov",
-    "https://www.hindustantimes.com/world-news/taiwan-heads-for-local-elections-ahead-of-2028-presidential-race-china-keeps-a-close-eye-101795827184750.html",
-    "Taiwan heads for local elections ahead of 2028 presidential race, China keeps a close eye"
-   ],
-   [
-    "Japan Times",
-    "28 Nov",
-    "https://www.japantimes.co.jp/news/2026/11/28/asia-pacific/politics/taiwan-local-elections-china/",
-    "Taiwan goes to polls in tight local elections as China watches"
-   ],
-   [
-    "Al Jazeera English",
-    "28 Nov",
-    "https://www.aljazeera.com/news/2026/11/28/taiwan-votes-in-local-elections-to-choose-mayors-other-leaders?traffic_source=rss",
-    "Taiwan votes in local elections to choose mayors, other leaders"
-   ],
-   [
-    "France 24",
-    "28 Nov",
-    "https://www.france24.com/en/asia-pacific/20261128-taiwan-holds-local-elections-under-beijing-s-watchful-gaze",
-    "Taiwan holds local elections under Beijing's watchful gaze"
-   ],
-   [
-    "Washington's Top News (WTOP)",
-    "28 Nov",
-    "https://wtop.com/world/2026/11/polls-open-across-taiwan-in-closely-watched-local-elections/",
-    "Taiwan holds elections to choose mayors and other local leaders as China looks on"
-   ]
-  ],
-  "nbc-pulls-controversial-ad-aired-during-snl": [
-   [
-    "Jewish News Syndicate",
-    "26 Nov",
-    "https://www.jns.org/news/u-s-news/ajc-ceo-slams-nbc-for-allowing-anti-israel-ad-to-run-during-snl",
-    "AJC CEO slams NBC for allowing anti-Israel ad to run during 'SNL'"
-   ],
-   [
-    "Twitchy",
-    "27 Nov",
-    "https://twitchy.com/samj/2026/11/27/nbc-ad-girl-with-bike-gaza-n2434802",
-    "NBC Cashes Check to Air Anti-Israel BLOOD LIBEL During SNL Thanksgiving Special (WATCH); UPDATED"
-   ],
-   [
-    "RedState",
-    "28 Nov",
-    "https://redstate.com/beccalower/2026/11/27/nbc-reportedly-gets-shamed-into-pulling-anti-israel-ad-aired-during-thanksgiving-programming-n2209867",
-    "NBC Reportedly Gets Shamed Into Pulling Anti-Israel Ad Aired During Thanksgiving TV Show"
-   ],
-   [
-    "The New York Times",
-    "28 Nov",
-    "https://www.nytimes.com/2026/11/27/business/media/nbc-ad-snl.html",
-    "NBC Pulls an Ad That Some Described as Antisemitic"
-   ],
-   [
-    "Washington Examiner",
-    "28 Nov",
-    "https://www.washingtonexaminer.com/news/entertainment/4816770/nbc-pulls-controversial-ad-backlash-jewish-groups/",
-    "NBC pulls controversial ad aired during SNL following backlash from Jewish groups"
+    "https://order-order.com/2026/11/27/mcfadden-no-evidence-personal-details-compromised-by-serious-dwp-cyber-incident/",
+    "McFadden: ‘No Evidence’ Personal Details Compromised by ‘Serious’ DWP Cyber Incident"
    ],
    [
     "Daily Mail",
     "28 Nov",
-    "https://www.dailymail.com/news/article-16327993/nbc-anti-Israel-ad-pulled-snl-saturday-night-live-thanksgiving-palestine.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-    "Controversial anti-Israel ad showing little girl on bicycle that aired during Saturday Night Live Thanksgiving special is pulled off air by NBC"
+    "https://www.dailymail.com/news/article-16327765/Department-Work-Pensions-cyber-meltdown-locked-accounts.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+    "Department for Work and Pensions cyber meltdown that left users locked out of their accounts was 'likely the work of hostile state'"
+   ],
+   [
+    "Nottinghamshire Post",
+    "28 Nov",
+    "https://www.nottinghampost.com/news/uk-world-news/dwp-confirms-new-pension-credit-11255316",
+    "DWP confirms new Pension Credit rates for couples from April 2027"
+   ],
+   [
+    "Wales Online",
+    "28 Nov",
+    "https://www.walesonline.co.uk/news/cost-of-living/dwp-confirms-exact-dates-qualifying-34963917",
+    "DWP confirms exact dates of 'qualifying week' for extra December cash"
+   ],
+   [
+    "North Wales Live",
+    "28 Nov",
+    "https://www.dailypost.co.uk/news/north-wales-news/dwp-cyber-incident-pensions-benefits-34980345",
+    "DWP cyber incident - pensions and benefits services remain down"
+   ],
+   [
+    "Evening Standard",
+    "28 Nov",
+    "https://www.standard.co.uk/news/politics/government-universal-credit-b1306806.html",
+    "Pensions and benefits services remain down after ‘cyber incident’"
+   ],
+   [
+    "i News",
+    "28 Nov",
+    "https://inews.co.uk/news/dwp-cyber-incident-benefit-payments-4938854",
+    "DWP confirms cyber attack caused benefits system shutdown"
+   ],
+   [
+    "BBC News",
+    "28 Nov",
+    "https://www.bbc.co.uk/sounds/play/p0ppgzkm?at_medium=RSS&at_campaign=rss",
+    "Newscast"
+   ],
+   [
+    "The Sun",
+    "28 Nov",
+    "https://www.thesun.co.uk/news/41178834/dwp-outage-cyber-attack/",
+    "DWP confirms major cyber attack after outage leaves millions locked out of Universal Credit & pensions accounts"
+   ],
+   [
+    "RTÉ News",
+    "28 Nov",
+    "https://www.rte.ie/news/uk/2026/1128/1601012-uk-cyber-incident/",
+    "UK pensions confirms it was targeted in cyber-attack"
+   ],
+   [
+    "Belfast Telegraph",
+    "28 Nov",
+    "https://www.belfasttelegraph.co.uk/news/uk/dwp-confirms-it-was-targeted-by-cyber-attack/a/165254234.html",
+    "DWP confirms it was targeted by cyber attack"
+   ],
+   [
+    "CNA",
+    "28 Nov",
+    "https://www.channelnewsasia.com/business/uk-pensions-department-says-cyberattack-hit-services-payments-unaffected-6589671",
+    "UK pensions department says cyberattack hit services, payments unaffected"
+   ],
+   [
+    "The West Australian",
+    "28 Nov",
+    "https://thewest.com.au/news/crime/uk-pensions-department-says-it-was-hit-by-cyberattack-c-23226420",
+    "UK pensions department says it was hit by cyberattack"
+   ],
+   [
+    "The Straits Times",
+    "28 Nov",
+    "https://www.straitstimes.com/world/europe/uk-pensions-department-hit-by-cyber-incident",
+    "UK pensions department confirms it was hit by cyber attack"
+   ],
+   [
+    "Manchester Evening News",
+    "28 Nov",
+    "https://www.manchestereveningnews.co.uk/news/uk-news/government-confirms-dwp-cyber-attack-34981041",
+    "Government confirms DWP cyber attack after 'unauthorised access' forces pensions and benefits systems offline"
+   ],
+   [
+    "Daily Mirror",
+    "28 Nov",
+    "https://www.mirror.co.uk/news/uk-news/dwp-attack-hack-universal-credit-37925565",
+    "DWP confirms it was targeted by cyber attack as benefit services taken offline"
+   ],
+   [
+    "Liverpool Echo",
+    "28 Nov",
+    "https://www.liverpoolecho.co.uk/news/uk-world-news/dwp-confirm-services-taken-down-34981058",
+    "DWP confirm services taken down after cyber attack"
+   ],
+   [
+    "Birmingham Mail",
+    "28 Nov",
+    "https://www.birminghammail.co.uk/news/uk-news/dwp-confirms-cyber-attack-says-34981089",
+    "DWP confirms cyber attack but says 'no evidence' of personal details being compromised"
+   ],
+   [
+    "Financial Times",
+    "28 Nov",
+    "https://www.ft.com/content/59a87442-51ad-47b7-ba11-e36876456fd4?syn-25a6b1a6=1",
+    "UK Department for Work and Pensions hit by cyber attack"
+   ],
+   [
+    "CityNews Toronto",
+    "28 Nov",
+    "https://toronto.citynews.ca/2026/11/28/uks-biggest-spending-government-department-confirms-it-was-hit-by-a-cyberattack/",
+    "UK’s biggest-spending government department confirms it was hit by a cyberattack"
+   ],
+   [
+    "India Today",
+    "28 Nov",
+    "https://www.indiatoday.in/world/story/cyberattack-hits-uks-biggest-spending-govt-department-handling-pensions-benefits-forcing-key-public-services-offline-3049393-2026-11-28?utm_source=rss",
+    "Cyberattack hits UK's biggest-spending govt department handling pensions, benefits"
+   ],
+   [
+    "GOV.UK",
+    "28 Nov",
+    "https://www.gov.uk/government/news/temporary-disruption-to-some-dwp-online-services",
+    "Temporary disruption to some DWP online services"
+   ],
+   [
+    "CBS News",
+    "28 Nov",
+    "https://www.cbsnews.com/news/cyberattack-hits-uk-work-and-pensions-department/",
+    "Cyberattack hits U.K. work and pensions department, officials say"
+   ],
+   [
+    "Off The Press",
+    "28 Nov",
+    "https://offthepress.com/r/185578?c=rss",
+    "Cyberattack hits U.K. work and pensions department"
+   ],
+   [
+    "Washington's Top News (WTOP)",
+    "28 Nov",
+    "https://wtop.com/world/2026/11/uks-biggest-spending-government-department-confirms-it-was-hit-by-a-cyberattack/",
+    "UK’s biggest-spending government department confirms it was hit by a cyberattack"
+   ],
+   [
+    "The Jerusalem Post",
+    "28 Nov",
+    "https://www.jpost.com/international/article-916390",
+    "UK gov't pensions department was targeted in cyberattack which took services offline"
+   ],
+   [
+    "The Globe and Mail",
+    "28 Nov",
+    "https://www.theglobeandmail.com/world/article-uk-department-for-work-and-pensions-cyberattack/",
+    "U.K. government department hit by cyberattack in latest series of incidents"
+   ]
+  ],
+  "trump-backed-world-liberty-crypto-token-falls": [
+   [
+    "CoinDesk",
+    "28 Nov",
+    "https://www.coindesk.com/markets/2026/11/28/trump-linked-crypto-token-wlfi-plunges-over-50",
+    "Trump-linked crypto token WLFI plunges 50% to record lows"
+   ],
+   [
+    "The Express Tribune",
+    "28 Nov",
+    "https://tribune.com.pk/story/2642841/trump-backed-world-liberty-crypto-token-falls-around-50-overnight",
+    "Trump-backed World Liberty crypto token falls around 50% overnight"
+   ],
+   [
+    "KFGO - 790 AM - Fargo",
+    "28 Nov",
+    "https://kfgo.com/2026/11/28/trump-backed-world-liberty-crypto-token-falls-around-50-overnight/",
+    "Trump-backed World Liberty crypto token falls around 50% overnight"
+   ],
+   [
+    "The Straits Times",
+    "28 Nov",
+    "https://www.straitstimes.com/world/united-states/trump-backed-world-liberty-crypto-token-falls-around-50-overnight",
+    "Trump-backed World Liberty crypto token falls around 50% overnight"
+   ],
+   [
+    "Investing.com",
+    "28 Nov",
+    "https://www.investing.com/news/economy-news/trumpbacked-world-liberty-crypto-token-falls-around-50-overnight-5054356",
+    "Trump-backed World Liberty crypto token falls around 50% overnight"
+   ],
+   [
+    "Dawn",
+    "28 Nov",
+    "https://www.dawn.com/news/2047697/trump-backed-world-liberty-crypto-token-falls-around-50pc-overnight",
+    "Trump-backed World Liberty crypto token falls around 50pc overnight"
+   ],
+   [
+    "Techmeme",
+    "28 Nov",
+    "https://www.techmeme.com/261128/p8#a261128p8",
+    "Trump-backed World Liberty's WLFI token falls ~50% overnight; the company says Binance automatically closed perpetual futures positions tied to it (Robin Respaut/Reuters)"
+   ]
+  ],
+  "military-repelled-drones-airbase-month-ft": [
+   [
+    "Financial Times",
+    "28 Nov",
+    "https://www.ft.com/content/57795d58-2b9e-45cb-81e3-6c63aee434a4?syn-25a6b1a6=1",
+    "US military repelled drones at RAF base"
+   ],
+   [
+    "The Straits Times",
+    "28 Nov",
+    "https://www.straitstimes.com/world/europe/us-military-repelled-drones-at-uk-airbase-this-month-ft-reports",
+    "US military repelled drones at UK airbase this month, FT reports"
+   ],
+   [
+    "Al-Monitor",
+    "28 Nov",
+    "https://www.al-monitor.com/originals/2026/11/us-military-repelled-drones-uk-airbase-month-ft-reports",
+    "US military repelled drones at UK airbase this month, FT reports"
+   ],
+   [
+    "The West Australian",
+    "28 Nov",
+    "https://thewest.com.au/news/conflict/us-military-reportedly-repelled-drones-at-uk-air-base-c-23225653",
+    "US military reportedly repelled drones at UK air base"
+   ],
+   [
+    "Haaretz",
+    "28 Nov",
+    "https://www.haaretz.com/world-news/europe/2026-11-28/ty-article/.premium/report-about-half-a-dozen-drones-repelled-near-u-k-base-earlier-this-month/000001a2-20d3-d62f-a5ff-efdb169f0000",
+    "Report: U.S. forces repelled drones nearing British airbase earlier this month"
    ],
    [
     "Hindustan Times",
     "28 Nov",
-    "https://www.hindustantimes.com/world-news/us-news/nbc-pulls-advertisement-criticising-us-israel-policy-amid-growing-backlash-101795841747263.html",
-    "NBC pulls advertisement criticising US' Israel policy amid growing backlash"
+    "https://www.hindustantimes.com/world-news/us-news/us-army-repelled-drones-at-uk-airbase-in-november-iran-links-suspected-report-101795850228188.html",
+    "US army repelled drones at UK airbase in November; Iran links suspected: Report"
+   ],
+   [
+    "GB News",
+    "28 Nov",
+    "https://www.gbnews.com/news/raf-lakenheath-drones-half-a-dozen",
+    "US forces at RAF Lakenheath intercepted about half a dozen drones after emergency alert"
+   ],
+   [
+    "Investing.com",
+    "28 Nov",
+    "https://www.investing.com/news/economy-news/us-military-repelled-drones-at-uk-airbase-iran-suspected-of-involvement--ft-5054231",
+    "U.S. military repelled drones at UK airbase, Iran suspected of involvement - FT"
+   ],
+   [
+    "Iran International",
+    "28 Nov",
+    "https://www.iranintl.com/en/202611281061",
+    "US repels drones suspected of Iran links at UK air base – FT"
+   ],
+   [
+    "The Herald",
+    "28 Nov",
+    "https://www.heraldscotland.com/news/26771324.us-repels-suspected-iran-linked-drones-uk-raf-base/?ref=rss",
+    "US forces repel drones with suspected links to Iran at British air base"
+   ],
+   [
+    "NewsNation",
+    "28 Nov",
+    "https://www.newsnationnow.com/world/drones-iran-swarm-us-base/",
+    "Drones attempted to swarm US base earlier this month: Report"
+   ],
+   [
+    "Washington Post",
+    "28 Nov",
+    "https://www.washingtonpost.com/world/2026/11/28/us-military-repelled-drone-incursion-british-air-base/",
+    "U.S. repelled drone incursion at British air base"
+   ],
+   [
+    "Evening Standard",
+    "28 Nov",
+    "https://www.standard.co.uk/news/politics/raf-lakenheath-us-air-force-financial-times-raf-iranian-b1306822.html",
+    "US forces repelled suspected ‘Iranian drone attack’ at RAF base"
+   ],
+   [
+    "Belfast Telegraph",
+    "28 Nov",
+    "https://www.belfasttelegraph.co.uk/news/uk/us-forces-repelled-suspected-iranian-drone-attack-at-raf-base/a/165251937.html",
+    "US forces repelled suspected ‘Iranian drone attack’ at RAF base"
+   ],
+   [
+    "Daily Mail",
+    "28 Nov",
+    "https://www.dailymail.com/news/article-16328589/US-military-repelled-swarm-six-suspected-Iranian-drones-British-RAF-base-carrying-weapons.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+    "US military repelled swarm of six suspected Iranian drones at British RAF base that may have been carrying weapons"
+   ],
+   [
+    "Legal Insurrection",
+    "28 Nov",
+    "https://legalinsurrection.com/2026/11/u-s-military-defended-uk-airbase-from-suspected-iranian-drone-swarm/?utm_source=rss&utm_medium=rss&utm_campaign=u-s-military-defended-uk-airbase-from-suspected-iranian-drone-swarm",
+    "U.S. Military Defended UK Airbase from Suspected Iranian Drone Swarm"
+   ]
+  ],
+  "american-airlines-planes-clip-wings-while-taxiing": [
+   [
+    "GB News",
+    "27 Nov",
+    "https://www.gbnews.com/news/us/american-airlines-jet-contact-washington-dc-airport",
+    "Two American Airlines jets make contact at Washington DC airport sparking investigation"
+   ],
+   [
+    "KDFW - Fox 4 - Dallas-Fort Worth",
+    "28 Nov",
+    "https://www.fox4news.com/news/dallas-bound-american-airlines-flight-clips-wings-another-plane-reagan-national",
+    "Dallas-bound American Airlines flight clips wings with another plane at Reagan National"
+   ],
+   [
+    "Hindustan Times",
+    "28 Nov",
+    "https://www.hindustantimes.com/world-news/us-news/two-american-airlines-planes-clip-wings-while-taxiing-at-washingtons-reagan-national-airport-101795824951441.html",
+    "Two American Airlines planes clip wings while taxiing at Washington's Reagan National Airport"
+   ],
+   [
+    "Bloomberg",
+    "28 Nov",
+    "https://www.bloomberg.com/news/articles/2026-11-28/american-airlines-jets-clip-wings-at-reagan-national-airport",
+    "American Airlines Jets Clip Wings at Reagan National Airport"
+   ],
+   [
+    "BBC News",
+    "28 Nov",
+    "https://www.bbc.co.uk/news/articles/cqkgr4g5nrnlo?at_medium=RSS&at_campaign=rss",
+    "Two American Airlines planes clip wings before takeoff at Reagan airport"
+   ],
+   [
+    "WTTG - Fox 5 - DC",
+    "28 Nov",
+    "https://www.fox5dc.com/news/american-airlines-planes-clip-wings-reagan-national-airport",
+    "2 American Airlines planes clip wings while taxiing at Reagan National Airport"
+   ],
+   [
+    "Breitbart",
+    "28 Nov",
+    "https://www.breitbart.com/economy/2026/11/27/two-american-airlines-planes-clip-wings-reagan-national-airport/",
+    "Two American Airlines Planes Clip Wings on Tarmac at Reagan National Airport"
+   ],
+   [
+    "Daily Mail",
+    "28 Nov",
+    "https://www.dailymail.com/news/article-16328077/american-airlines-planes-clip-wings-washington-dc-airport-ronald-reagan.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+    "Two American Airlines planes clip wings at Washington DC airport as air traffic control audio reveals moment pilots realized jets had hit"
+   ],
+   [
+    "NDTV",
+    "28 Nov",
+    "https://www.ndtv.com/world-news/american-airlines-jets-clip-wings-at-reagan-national-airport-12387822#publisher=newsstand",
+    "American Airlines Jets Clip Wings At Reagan National Airport"
+   ],
+   [
+    "The Straits Times",
+    "28 Nov",
+    "https://www.straitstimes.com/world/united-states/2-american-airlines-jets-clip-wings-at-washingtons-reagan-airport",
+    "2 American Airlines jets clip wings at Washington’s Reagan airport"
+   ],
+   [
+    "WGN News",
+    "28 Nov",
+    "https://wgntv.com/news/nexstar-media-wire/two-american-airlines-jets-clip-wings-while-taxiing-at-reagan-national-airport/",
+    "Two American Airlines jets clip wings while taxiing at Reagan National Airport"
+   ],
+   [
+    "WJW - Cleveland News",
+    "28 Nov",
+    "https://fox8.com/news/two-american-airlines-jets-clip-wings-while-taxiing-at-reagan-national-airport/",
+    "Two American Airlines jets clip wings while taxiing at Reagan National Airport"
+   ],
+   [
+    "WFLA - Tampa Bay",
+    "28 Nov",
+    "https://www.wfla.com/news/national/two-american-airlines-jets-clip-wings-while-taxiing-at-reagan-national-airport/",
+    "Two American Airlines jets clip wings while taxiing at Reagan National Airport"
+   ],
+   [
+    "Seeking Alpha",
+    "28 Nov",
+    "https://seekingalpha.com/news/4677123-american-airlines-planes-collide-reagan-airport?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+    "American Airlines planes clip wings at Reagan Airport before takeoff"
+   ]
+  ],
+  "wwe-star-bronson-reed-dead-38": [
+   [
+    "Forbes",
+    "28 Nov",
+    "https://www.forbes.com/sites/alfredkonuwa/2026/11/27/bronson-reed-jermaine-haley-shockingly-dies-at-38/",
+    "Bronson Reed (Jermaine Haley) Shockingly Dies At 38"
+   ],
+   [
+    "WJW - Cleveland News",
+    "28 Nov",
+    "https://fox8.com/news/wwe-wrestling-star-bronson-reed-dies-at-38/",
+    "WWE wrestling star Bronson Reed dies at 38"
+   ],
+   [
+    "WGN News",
+    "28 Nov",
+    "https://wgntv.com/news/wwe-star-known-as-bronson-reed-dies-at-38-company-announces/",
+    "WWE star known as Bronson Reed dies at 38, company announces"
+   ],
+   [
+    "E! News",
+    "28 Nov",
+    "https://www.eonline.com/news/1438455/wwe-star-bronson-reed-dead-at-38-from-medical-complications?cmpid=rss-syndicate-genericrss-us-top_stories",
+    "WWE Star Bronson Reed Dead at 38"
+   ],
+   [
+    "7NEWS",
+    "28 Nov",
+    "https://7news.com.au/sport/much-loved-aussie-wwe-star-jermaine-haley-dies-from-medical-complication-aged-38-c-23225123",
+    "Much-loved Aussie WWE star Jermaine Haley dies from ‘medical complication’ aged 38"
+   ],
+   [
+    "CityNews Toronto",
+    "28 Nov",
+    "https://toronto.citynews.ca/2026/11/27/wwe-star-bronson-reed-dead-at-38/",
+    "WWE star Bronson Reed dead at 38"
+   ],
+   [
+    "ABC7chicago.com",
+    "28 Nov",
+    "https://abc7.com/post/bronson-reed-wwe-wrestling-star-dies-38-due-medical-complications/20092653/",
+    "WWE star Bronson Reed dies at 38 due to 'medical complications'"
+   ],
+   [
+    "The Express Tribune",
+    "28 Nov",
+    "https://tribune.com.pk/story/2642812/what-happened-to-bronson-reed-as-wwe-confirms-wrestlers-death-at-38",
+    "What happened to Bronson Reed as WWE confirms wrestler's death at 38?"
+   ],
+   [
+    "Japan Times",
+    "28 Nov",
+    "https://www.japantimes.co.jp/sports/2026/11/28/more-sports/bronson-reed-wwe-wrestling/",
+    "WWE star Bronson Reed dies at 38"
+   ],
+   [
+    "BBC News",
+    "28 Nov",
+    "https://www.bbc.co.uk/news/articles/cvwy08g70ldko?at_medium=RSS&at_campaign=rss",
+    "Australian wrestler Bronson Reed dies aged 38, WWE says"
+   ],
+   [
+    "The West Australian",
+    "28 Nov",
+    "https://thewest.com.au/entertainment/phenomenal-australian-wwe-star-reed-dies-aged-38-c-23226232",
+    "'Phenomenal' Australian WWE star Reed dies aged 38"
+   ]
+  ],
+  "president-trump-attributes-damage-east-potomac-golf": [
+   [
+    "The Herald",
+    "27 Nov",
+    "https://www.heraldscotland.com/news/26763251.nexgen-golf-opens-24-hour-indoor-centre-maxim-park/?ref=rss",
+    "Inside the Scottish golf business where you can play around the clock"
+   ],
+   [
+    "American Wire News",
+    "28 Nov",
+    "https://americanwirenews.com/act-of-god-trump-announces-dc-golf-links-tied-up-in-court-destroyed-by-storm/",
+    "‘Act of God’: Trump announces DC golf links tied up in court ‘DESTROYED’ by storm"
+   ],
+   [
+    "BizPac Review",
+    "28 Nov",
+    "https://www.bizpacreview.com/2026/11/28/act-of-god-trump-announces-dc-golf-links-tied-up-in-court-destroyed-by-storm-1669164/",
+    "‘Act of God’: Trump announces DC golf links tied up in court ‘DESTROYED’ by storm"
+   ],
+   [
+    "Newsweek",
+    "28 Nov",
+    "https://www.newsweek.com/donald-trump-golf-course-legal-battle-12775758",
+    "Trump Says 'Act of God' Destroyed Golf Course at Center of Legal Battle"
+   ],
+   [
+    "Daily Mail",
+    "28 Nov",
+    "https://www.dailymail.com/news/article-16328881/donald-trump-golf-course-god-lawsuit.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+    "Trump declares storm an 'Act of God' as he claims it has 'obliterated' golf course site and demands judge back down"
+   ],
+   [
+    "Washington Examiner",
+    "28 Nov",
+    "https://www.washingtonexaminer.com/news/white-house/4816901/trump-act-of-god-flood-dc-golf-course/",
+    "Trump credits ‘Act of God’ for flooding DC golf course he’s been trying to renovate"
+   ],
+   [
+    "Off The Press",
+    "28 Nov",
+    "https://offthepress.com/r/185568?c=rss",
+    "Trump credits ‘act of God’ for flooding DC golf course he’s been trying to renovate"
+   ],
+   [
+    "Mother Jones",
+    "28 Nov",
+    "https://www.motherjones.com/politics/2026/11/trump-potomac-golf-course-storm-noreaster-blackouts-trash-island/",
+    "Trump Celebrates Devastating Holiday Storm As a Chance to Build His New Golf Course"
+   ],
+   [
+    "Political Wire",
+    "28 Nov",
+    "https://politicalwire.com/2026/11/28/trump-seizes-on-storm-to-revive-golf-plans/",
+    "Trump Seizes On Storm to Revive Golf Plans"
+   ]
+  ],
+  "small-business-saturday-puts-local-american-businesses": [
+   [
+    "WAGA - Fox 5 - Atlanta",
+    "27 Nov",
+    "https://www.fox5atlanta.com/news/small-business-saturday-decatur-shop-features-local-makers",
+    "Small Business Saturday: Decatur shop features local makers"
+   ],
+   [
+    "WGN News",
+    "28 Nov",
+    "https://wgntv.com/news/chicago-news/small-business-saturday-momentum/",
+    "Independent stores across Chicago gear up for Small Business Saturday rush"
+   ],
+   [
+    "WANE - Fort Wayne News",
+    "28 Nov",
+    "https://www.wane.com/top-stories/holly-shopping-returns-on-small-business-saturday/",
+    "Holly Shopping returns on Small Business Saturday"
+   ],
+   [
+    "Fox Business",
+    "28 Nov",
+    "https://www.foxbusiness.com/retail/small-business-saturday-puts-local-american-businesses-front-center",
+    "Small Business Saturday puts local American businesses front and center"
+   ],
+   [
+    "Dallas Express",
+    "28 Nov",
+    "https://dallasexpress.com/business-markets/dallas-shoppers-urged-to-buy-local-on-small-business-saturday/",
+    "Dallas Shoppers Urged To Buy Local On Small Business Saturday"
+   ],
+   [
+    "KABC - Los Angeles News",
+    "28 Nov",
+    "https://abc7.com/post/socal-shoppers-encouraged-shop-local-small-business-saturday/20095537/",
+    "SoCal shoppers encouraged to shop local on Small Business Saturday"
+   ],
+   [
+    "ABC7chicago.com",
+    "28 Nov",
+    "https://abc7chicago.com/post/small-business-saturday-encouraging-holiday-shoppers-support-local-retailers-chicago-day-black-friday/20094679/",
+    "Small Business Saturday encouraging holiday shoppers to support local retailers in Chicago"
+   ],
+   [
+    "CBS News",
+    "28 Nov",
+    "https://www.cbsnews.com/video/how-to-save-money-and-shop-local-on-small-business-saturday/",
+    "How to save money and shop local on Small Business Saturday"
    ]
   ],
   "hackers-breach-air-force-flagship-cloud-computing": [
    [
-    "The Express Tribune",
+    "Indian Express",
     "27 Nov",
-    "https://tribune.com.pk/story/2642653/hackers-breach-us-air-force-flagship-cloud-one-computing-platform",
-    "Hackers breach US Air Force flagship Cloud One computing platform"
-   ],
-   [
-    "Citizen Free Press",
-    "27 Nov",
-    "https://citizenfreepress.com/breaking/hackers-breach-u-s-air-force/",
-    "Hackers breach U.S. Air Force."
-   ],
-   [
-    "Bloomberg",
-    "27 Nov",
-    "https://www.bloomberg.com/news/articles/2026-11-27/hackers-breached-us-air-force-s-cloud-platform",
-    "Hackers Breached US Air Force’s Cloud Platform, Reuters Says"
+    "https://indianexpress.com/article/world/us-news/hackers-breach-us-air-force-cloud-one-platform-cyber-command-10981280/",
+    "Hackers breach US Air Force’s Cloud One platform; Cyber Command called in: Report"
    ],
    [
     "End Time Headlines",
     "27 Nov",
     "https://endtimeheadlines.org/2026/11/us-air-force-hacked-in-major-security-breach-exposing-one-of-militarys-biggest-data-platforms/",
     "US Air Force hacked in major security breach exposing one of military’s biggest data platforms"
-   ],
-   [
-    "The Straits Times",
-    "27 Nov",
-    "https://www.straitstimes.com/world/united-states/hackers-breach-us-air-force-flagship-cloud-one-computing-platform1",
-    "Hackers breach US Air Force flagship Cloud One computing platform"
-   ],
-   [
-    "Hindustan Times",
-    "27 Nov",
-    "https://www.hindustantimes.com/world-news/us-news/us-air-force-flagship-cloud-one-computing-platform-hacked-says-report-101795779139897.html",
-    "US Air Force flagship Cloud One computing platform hacked, says report"
    ],
    [
     "Haaretz",
@@ -1639,12 +1722,6 @@
     "BREAKING: Hackers break into US Air Force cloud platform: report"
    ],
    [
-    "Breitbart",
-    "27 Nov",
-    "https://www.breitbart.com/tech/2026/11/27/report-hackers-breach-air-forces-cloud-one-computing-platform/",
-    "Report: Hackers Breach Air Force's 'Cloud One' Computing Platform"
-   ],
-   [
     "Digital Trends",
     "27 Nov",
     "https://www.digitaltrends.com/computing/hackers-reportedly-cracked-a-major-us-military-cloud-putting-sensitive-systems-at-risk/",
@@ -1657,16 +1734,10 @@
     "Hackers break into US Air Force cloud computing platform: Report"
    ],
    [
-    "The Guardian",
+    "Gizmodo",
     "27 Nov",
-    "https://www.theguardian.com/technology/2026/nov/27/hackers-breach-us-air-force-cloud-computing",
-    "Hackers reportedly breach US air force’s flagship cloud computing platform"
-   ],
-   [
-    "Forbes",
-    "27 Nov",
-    "https://www.forbes.com/sites/saradorn/2026/11/27/air-forces-cloud-one-platform-hacked-report-says/",
-    "Air Force’s Cloud One Platform Hacked, Report Says"
+    "https://gizmodo.com/hackers-broke-into-the-u-s-air-forces-cloud-systems-2000846174",
+    "Hackers Broke Into the U.S. Air Force’s Cloud Systems"
    ],
    [
     "BleepingComputer",
@@ -1687,16 +1758,16 @@
     "Hackers breach U.S. Air Force flagship Cloud One computing platform"
    ],
    [
+    "Daily Caller",
+    "27 Nov",
+    "https://dailycaller.com/2026/11/27/us-air-force-cloud-one-system-report-reuters-hack-sensitive-intel-exposed-munitions-aircraft",
+    "One Of The US Military’s Largest Cloud Computing Systems Was Hacked, Potentially Exposing Sensitive Intel"
+   ],
+   [
     "The Decoder",
     "27 Nov",
     "https://the-decoder.com/hackers-breached-the-us-air-forces-flagship-cloud-one-platform-report-says/",
     "Hackers breached the US Air Force's flagship Cloud One platform, report says"
-   ],
-   [
-    "Engadget",
-    "27 Nov",
-    "https://www.engadget.com/2329586/hackers-reportedly-infiltrated-the-air-force-cloud-systems/",
-    "Hackers reportedly infiltrated the Air Force's cloud systems"
    ],
    [
     "Legal Insurrection",
@@ -1735,12 +1806,6 @@
     "Hackers Hit US Air Force Cloud System Running Air-Defense and Munitions Data"
    ],
    [
-    "MyNorthwest",
-    "27 Nov",
-    "https://mynorthwest.com/local/hackers-air-force-military/4305174",
-    "Hackers breach Air Force computing platform used for sensitive military information"
-   ],
-   [
     "The Information",
     "27 Nov",
     "https://www.theinformation.com/briefings/hackers-breach-u-s-air-force-cloud-latest-high-profile-cyberattack",
@@ -1759,34 +1824,16 @@
     "Air Force Cloud Platform Breached by Hackers, Putting Sensitive Data at Risk: Report"
    ],
    [
-    "KTLA",
-    "27 Nov",
-    "https://ktla.com/news/hackers-break-into-us-air-force-cloud-computing-platform-report/",
-    "Hackers break into US Air Force cloud computing platform: Report"
-   ],
-   [
     "WANE - Fort Wayne News",
     "27 Nov",
     "https://www.wane.com/hill-politics/hackers-break-into-us-air-force-cloud-computing-platform-report/",
     "Hackers break into US Air Force cloud computing platform: Report"
    ],
    [
-    "Interesting Engineering",
-    "27 Nov",
-    "https://interestingengineering.com/military/us-air-force-cloud-one-cyberattack",
-    "Hackers target US Air Force’s Cloud One platform in major cybersecurity breach"
-   ],
-   [
     "CNBC",
     "27 Nov",
     "https://www.cnbc.com/2026/11/27/hackers-breach-us-air-force-flagship-cloud-one-computing-platform.html",
     "Hackers breach U.S. Air Force flagship Cloud One computing platform"
-   ],
-   [
-    "WJW - Cleveland News",
-    "27 Nov",
-    "https://fox8.com/news/hackers-break-into-us-air-force-cloud-computing-platform-report/",
-    "Hackers break into US Air Force cloud computing platform: Report"
    ],
    [
     "SiliconANGLE",
@@ -1801,12 +1848,6 @@
     "Hackers break into US Air Force cloud computing platform: Report"
    ],
    [
-    "NDTV",
-    "27 Nov",
-    "https://www.ndtv.com/world-news/hackers-reportedly-breach-us-air-forces-cloud-computing-platform-report-12387118#publisher=newsstand",
-    "Hackers Reportedly Breach US Air Force's Cloud Computing Platform: Report"
-   ],
-   [
     "Japan Times",
     "28 Nov",
     "https://www.japantimes.co.jp/news/2026/11/28/world/hackers-us-air-force-computing-platform/",
@@ -1817,261 +1858,33 @@
     "28 Nov",
     "https://7news.com.au/news/conflict/us-air-forces-flagship-cloud-platform-breached-by-hackers-in-major-security-incident-c-23225191",
     "US Air Force’s flagship cloud platform breached by hackers in major security incident"
-   ]
-  ],
-  "mexico-files-formal-complaint-dea-tip-line": [
-   [
-    "The Hill",
-    "26 Nov",
-    "https://thehill.com/policy/international/6244966-sheinbaum-rebukes-dea-tip-line/",
-    "Mexican leader rebukes US over DEA tip line, claims ‘interference’"
    ],
    [
-    "The Straits Times",
-    "27 Nov",
-    "https://www.straitstimes.com/world/mexico-files-complaint-with-us-over-dea-tip-line-on-alleged-drug-traffickers-corrupt-officials",
-    "Mexico files complaint with US over DEA tip line on alleged drug traffickers, corrupt officials"
+    "Rappler",
+    "28 Nov",
+    "https://www.rappler.com/philippines/hackers-breach-us-air-force-flagship-cloud-one-computing-platform/",
+    "Hackers breach US Air Force flagship Cloud One computing platform"
    ],
    [
-    "Mexico News Daily",
-    "27 Nov",
-    "https://mexiconewsdaily.com/politics/mexico-files-formal-complaint-over-deas-sinaloa-tip-lines-fridays-mananera-recapped/",
-    "Mexico files formal complaint over DEA’s Sinaloa tip lines: Friday’s mañanera recapped"
+    "CBS News",
+    "28 Nov",
+    "https://www.cbsnews.com/video/hackers-breach-key-air-force-computing-platform/",
+    "Hackers breach key Air Force cloud computing platform"
    ],
    [
     "MyNorthwest",
-    "27 Nov",
-    "https://mynorthwest.com/world/mexico-files-formal-complaint-to-us-over-dea-tip-line/4305181",
-    "Mexico files formal complaint to US over DEA tip line"
-   ],
-   [
-    "CityNews Kitchener",
-    "27 Nov",
-    "https://kitchener.citynews.ca/2026/11/27/mexico-files-formal-complaint-to-us-over-dea-tip-line/",
-    "Mexico’s government is slamming a DEA crime tip line as foreign interference. Others are thrilled."
-   ],
-   [
-    "ABC7chicago.com",
-    "27 Nov",
-    "https://abc7.com/post/mexico-files-formal-complaint-us-dea-tip-line/20091323/",
-    "Mexico files formal complaint to US over DEA tip line for anonymous reports"
-   ],
-   [
-    "Hindustan Times",
-    "27 Nov",
-    "https://www.hindustantimes.com/world-news/us-news/mexico-files-formal-complaint-with-us-over-dea-tip-line-targeting-cartel-members-and-corrupt-officials-101795805544103.html",
-    "Mexico files formal complaint with US over DEA tip line targeting cartel members and corrupt officials"
-   ],
-   [
-    "CBS News",
-    "27 Nov",
-    "https://www.cbsnews.com/news/us-opens-hotline-tips-cartels-angering-mexico/",
-    "U.S. opens hotline for tips about cartels, angering Mexico"
-   ],
-   [
-    "Breitbart",
-    "27 Nov",
-    "https://www.breitbart.com/border/2026/11/27/mexican-president-tells-dea-to-butt-out-after-opening-secure-tip-line-in-mexico/",
-    "Mexican President Tells DEA to Butt Out After It Opened Secure Tip Line in Mexico"
-   ],
-   [
-    "Washington Post",
-    "27 Nov",
-    "https://www.washingtonpost.com/world/2026/11/27/mexico-condemns-dea-tip-line-asking-people-report-corrupt-officials-sinaloa/",
-    "Mexico condemns DEA tip line asking people to report corrupt officials in Sinaloa"
-   ],
-   [
-    "PBS NewsHour",
-    "27 Nov",
-    "https://www.pbs.org/newshour/world/mexicos-government-is-slamming-a-dea-crime-tip-line-as-foreign-interference-others-are-thrilled",
-    "Mexico's government is slamming a DEA crime tip line as foreign interference. Others are thrilled."
-   ],
-   [
-    "Citizen Free Press",
     "28 Nov",
-    "https://citizenfreepress.com/breaking/mexico-files-formal-complaint-with-u-s-over-dea-tip-line/",
-    "Mexico files formal complaint with U.S. over DEA tip line."
-   ]
-  ],
-  "u-encouraged-iraq-venezuela-leave-opec-sources": [
-   [
-    "The Wall Street Journal",
-    "26 Nov",
-    "https://www.wsj.com/business/energy-oil/oil-prices-mixed-as-traders-weigh-middle-east-supply-risks-opec-meeting-c234598a?mod=pls_whats_news_us_business_f",
-    "Oil Prices Rise as Traders Weigh Middle East Supply Risks, OPEC+ Meeting"
+    "https://mynorthwest.com/national/hackers-got-into-the-air-force-cloud-computing-system-but-critical-parts-not-impacted/4305528",
+    "Hackers got into the Air Force cloud computing system but critical parts not impacted"
    ],
    [
-    "Daily Maverick",
-    "27 Nov",
-    "https://www.dailymaverick.co.za/article/2026-11-27-us-pushed-venezuela-iraq-to-consider-leaving-opec-sources-say/",
-    "US pushed Venezuela, Iraq to consider leaving OPEC, sources say"
-   ],
-   [
-    "Bloomberg",
-    "27 Nov",
-    "https://www.bloomberg.com/news/articles/2026-11-27/iraq-talking-to-opec-about-its-production-ceiling-minister-says",
-    "Iraq Pushes OPEC for More Leeway as Group Heads Into Meeting"
-   ],
-   [
-    "Benzinga",
-    "27 Nov",
-    "https://www.benzinga.com/trading-ideas/movers/26/11/63669011/whats-going-on-with-chevron-stock-on-friday",
-    "What's Going On With Chevron Stock On Friday?"
-   ],
-   [
-    "Oilprice.com",
-    "27 Nov",
-    "https://oilprice.com/Latest-Energy-News/World-News/US-Pushed-Iraq-and-Venezuela-to-Consider-Quitting-OPEC-Sources-Say.html",
-    "U.S. Encouraged Iraq and Venezuela to Leave OPEC, Sources Say"
-   ],
-   [
-    "Al-Monitor",
-    "27 Nov",
-    "https://www.al-monitor.com/originals/2026/11/opec-expected-hold-q1-2027-output-steady-amid-disputes",
-    "OPEC+ expected to hold Q1 2027 output steady amid disputes"
-   ],
-   [
-    "Hindustan Times",
-    "27 Nov",
-    "https://www.hindustantimes.com/world-news/iraq-seeks-higher-oil-production-limit-from-opec-ahead-of-sunday-meeting-101795811868796.html",
-    "Iraq seeks higher oil production limit from OPEC ahead of Sunday meeting"
-   ],
-   [
-    "Times of India",
-    "27 Nov",
-    "https://timesofindia.indiatimes.com/world/us/us-pushed-venezuela-iraq-to-quit-opec-to-boost-oil-output-report/articleshow/136235653.cms",
-    "US pushed Venezuela, Iraq to quit OPEC to boost oil output: Report"
-   ],
-   [
-    "Iran International",
+    "CityNews Toronto",
     "28 Nov",
-    "https://www.iranintl.com/en/202611280097",
-    "OPEC+ set to keep oil output targets steady amid Iran war uncertainty"
-   ],
-   [
-    "Investing.com",
-    "28 Nov",
-    "https://www.investing.com/news/economy-news/iran-war-intensifies-maritime-risks-as-opec-prepares-for-oil-supply-talks-5054196",
-    "Iran war intensifies maritime risks as OPEC+ prepares for oil supply talks"
-   ]
-  ],
-  "iran-accuses-ukraine-false-flag-drone-attack": [
-   [
-    "Haaretz",
-    "26 Nov",
-    "https://www.haaretz.com/middle-east-news/2026-11-26/ty-article/.premium/kuwait-army-says-four-hurt-in-iranian-attack-on-vital-site/000001a2-17f8-dfd9-a5b7-1ffc56950000",
-    "Two Italians killed in Iranian drone attack on Kuwait's 'vital site'"
-   ],
-   [
-    "Euronews",
-    "26 Nov",
-    "https://www.euronews.com/2026/11/26/civilian-flights-diverted-as-kuwait-army-intercepts-iranian-drone-attack",
-    "Passenger flights diverted as Kuwait army intercepts Iranian drone attack"
-   ],
-   [
-    "Washington Post",
-    "26 Nov",
-    "https://www.washingtonpost.com/world/2026/11/26/two-italians-killed-kuwait-strained-iran-ramps-up-attacks/",
-    "Two Italians killed in Kuwait as a strained Iran ramps up attacks"
-   ],
-   [
-    "Jewish News Syndicate",
-    "26 Nov",
-    "https://www.jns.org/news/world/israeli-fm-expresses-deep-sorrow-over-italians-killed-in-kuwait-drone-attack",
-    "Israeli FM expresses 'deep sorrow' over Italians killed in Kuwait drone attack"
-   ],
-   [
-    "The New York Times",
-    "26 Nov",
-    "https://www.nytimes.com/2026/11/26/world/middleeast/italians-killed-iran-drone-attack-kuwait.html",
-    "Two Italians Killed in Iranian Drone Attack on Kuwait, Officials Say"
-   ],
-   [
-    "Iran International",
-    "26 Nov",
-    "https://www.iranintl.com/en/202611267797",
-    "Iran faces global condemnation over Kuwait attack that killed two Italians"
-   ],
-   [
-    "Fox News",
-    "26 Nov",
-    "https://www.foxnews.com/world/iran-accuses-zelenskyy-false-flag-kuwait-drone-strike-op-get-trumps-attention",
-    "Iran accuses Zelenskyy of 'false flag' Kuwait drone strike op to get Trump's attention"
-   ],
-   [
-    "The Hindu",
-    "26 Nov",
-    "https://www.thehindu.com/news/international/drone-attack-kuwait-us-iran-war-death-november-27-2026/article71748337.ece",
-    "Two Italians killed in drone attack in Kuwait"
-   ],
-   [
-    "CNBC",
-    "27 Nov",
-    "https://www.cnbc.com/2026/11/27/us-iran-war-trump-hormuz-italian-killed-trump.html",
-    "Two Italians killed in Kuwait drone attack; Trump says Iran war ends ‘whenever I want it’"
-   ],
-   [
-    "CBS News",
-    "27 Nov",
-    "https://www.cbsnews.com/live-updates/iran-war-us-military-ai-weapons-oil/",
-    "Iran accused of carrying out drone attack killing 2 Italians in Kuwait"
-   ],
-   [
-    "American Wire News",
-    "27 Nov",
-    "https://americanwirenews.com/iran-blames-zelenskyy-for-kuwait-drone-attack-says-it-was-a-false-flag-op-aimed-at-trump/",
-    "Iran blames Zelenskyy for Kuwait drone attack, says it was a ‘false flag’ op aimed at Trump"
-   ],
-   [
-    "BizPac Review",
-    "27 Nov",
-    "https://www.bizpacreview.com/2026/11/27/iran-blames-zelenskyy-for-kuwait-drone-attack-says-it-was-a-false-flag-op-aimed-at-trump-1669030/",
-    "Iran blames Zelenskyy for Kuwait drone attack, says it was a ‘false flag’ op aimed at Trump"
-   ],
-   [
-    "Al Jazeera English",
-    "28 Nov",
-    "https://www.aljazeera.com/news/liveblog/2026/11/28/iran-war-live-italy-says-drone-in-deadly-kuwait-attack-was-made-in-iran?traffic_source=rss",
-    "Iran war live: Italy says drone in deadly Kuwait attack was made in Iran"
+    "https://toronto.citynews.ca/2026/11/28/hackers-got-into-the-air-force-cloud-computing-system-but-critical-parts-not-impacted/",
+    "Hackers got into the Air Force cloud computing system but critical parts not impacted"
    ]
   ],
   "army-calls-detonation-bomb-chemicals-iowa-success": [
-   [
-    "The Hindu",
-    "26 Nov",
-    "https://www.thehindu.com/news/international/us-army-declares-success-in-detonation-of-lead-based-explosives-stockpile-in-iowa/article71745045.ece",
-    "U.S. Army declares success in detonation of lead-based explosives stockpile in Iowa"
-   ],
-   [
-    "NPR",
-    "26 Nov",
-    "https://www.npr.org/2026/11/26/nx-s1-6053950/public-health-specialist-discusses-the-aftermath-of-the-munitions-detonation-in-iowa",
-    "Public health specialist discusses the aftermath of the munitions detonation in Iowa"
-   ],
-   [
-    "Legal Insurrection",
-    "26 Nov",
-    "https://legalinsurrection.com/2026/11/armys-iowa-detonation-of-lead-azide-explosives-caved-inward-perfectly/?utm_source=rss&utm_medium=rss&utm_campaign=armys-iowa-detonation-of-lead-azide-explosives-caved-inward-perfectly",
-    "Army’s Iowa Detonation of Lead Azide Explosives ‘Caved Inward Perfectly’"
-   ],
-   [
-    "The Hill",
-    "26 Nov",
-    "https://thehill.com/homenews/administration/6244532-trump-obama-cnn-army-iowa-lead-azide-detonation/",
-    "Trump rips Obama, CNN as he touts ‘perfect’ Iowa detonation"
-   ],
-   [
-    "SOFREP",
-    "26 Nov",
-    "https://sofrep.com/news/why-the-army-had-no-choice-but-to-blow-up-9700-pounds-of-lead-azide-in-iowa/",
-    "Why the Army Had No Choice but to Blow Up 9,700 Pounds of Lead Azide in Iowa"
-   ],
-   [
-    "Political Wire",
-    "26 Nov",
-    "https://politicalwire.com/2026/11/26/trump-blames-obama-for-iowa-lead-azide-buildup/",
-    "Trump Blames Obama for Iowa Lead Azide Buildup"
-   ],
    [
     "Military.com",
     "27 Nov",
@@ -2079,10 +1892,10 @@
     "Residents Return Home as Environmental Crews Assess Impact of Dangerous Chemical Detonation in Iowa"
    ],
    [
-    "MyNorthwest",
+    "The Guardian US",
     "27 Nov",
-    "https://mynorthwest.com/national/army-deems-lead-azide-detonation-a-success-but-criticism-lingers-over-notification/4305205",
-    "Army deems lead azide detonation a success but criticism lingers over notification"
+    "https://www.theguardian.com/commentisfree/2026/nov/27/army-lead-poison-bomb-iowa",
+    "The US army just detonated a poison bomb over Iowa | Steven Donziger"
    ],
    [
     "PBS NewsHour",
@@ -2101,27 +1914,93 @@
     "27 Nov",
     "https://endtimeheadlines.org/2026/11/doctors-warn-of-lead-exposure-health-risks-after-army-detonation-in-iowa/",
     "Doctors warn of lead exposure health risks after Army detonation in Iowa"
+   ],
+   [
+    "Hindustan Times",
+    "28 Nov",
+    "https://www.hindustantimes.com/world-news/us-news/iowa-lead-azide-explosion-epa-finds-no-lead-in-drinking-water-as-first-lab-results-ease-contamination-fears-101795848566215.html",
+    "Iowa lead azide explosion: EPA finds no lead in drinking water as first lab results ease contamination fears"
+   ],
+   [
+    "The Straits Times",
+    "28 Nov",
+    "https://www.straitstimes.com/world/first-soil-water-tests-after-iowa-lead-azide-blast-show-negligible-contamination-epa-says",
+    "EPA water tests after Iowa blast show no lead contamination of drinking supplies"
+   ],
+   [
+    "NewsNation",
+    "28 Nov",
+    "https://www.newsnationnow.com/us-news/midwest/no-lead-detected-water-bodies/",
+    "EPA finds no lead from detonation in drinking water sources"
+   ],
+   [
+    "WJW - Cleveland News",
+    "28 Nov",
+    "https://fox8.com/news/epa-says-no-rise-in-contamination-after-army-detonates-lead-azide-stockpile-in-iowa/",
+    "EPA says no rise in contamination after Army detonates lead azide stockpile in Iowa"
+   ],
+   [
+    "Washington Examiner",
+    "28 Nov",
+    "https://www.washingtonexaminer.com/policy/energy-and-environment/4816843/no-elevation-lead-drinking-water-iowa-epa/",
+    "No elevation of lead detected in drinking water after detonations in Iowa, EPA says"
+   ],
+   [
+    "The Hill",
+    "28 Nov",
+    "https://thehill.com/policy/energy-environment/6245987-epa-finds-no-water-lead/",
+    "No drinking water contamination detected after Iowa lead detonation: EPA"
+   ],
+   [
+    "WFLA - Tampa Bay",
+    "28 Nov",
+    "https://www.wfla.com/news/national/epa-finds-no-lead-from-detonation-in-drinking-water-sources/",
+    "EPA finds no lead from detonation in drinking water sources"
+   ],
+   [
+    "Off The Press",
+    "28 Nov",
+    "https://offthepress.com/r/185527?c=rss",
+    "EPA finds no drinking water contamination after Iowa munitions detonation"
+   ],
+   [
+    "Al Jazeera English",
+    "28 Nov",
+    "https://www.aljazeera.com/news/2026/11/28/us-environmental-agency-says-no-rise-in-contamination-after-iowa-detonation?traffic_source=rss",
+    "US environmental agency says no rise in contamination after Iowa detonation"
+   ],
+   [
+    "WANE - Fort Wayne News",
+    "28 Nov",
+    "https://www.wane.com/top-stories/no-drinking-water-contamination-detected-after-iowa-lead-detonation-epa/",
+    "No drinking water contamination detected after Iowa lead detonation: EPA"
+   ],
+   [
+    "The Guardian",
+    "28 Nov",
+    "https://www.theguardian.com/us-news/2026/nov/28/iowa-explosion-lead-levels-water-epa",
+    "EPA finds no elevated lead levels in drinking water following Iowa explosion"
+   ],
+   [
+    "Washington's Top News (WTOP)",
+    "28 Nov",
+    "https://wtop.com/national/2026/11/epa-says-no-rise-in-contamination-after-army-detonates-lead-azide-stockpile-in-iowa/",
+    "EPA says no rise in contamination after Army detonates lead azide stockpile in Iowa"
+   ],
+   [
+    "ABC News (US)",
+    "28 Nov",
+    "https://abcnews.com/US/feds-find-levels-lead-drinking-water-after-iowa/story?id=138500795",
+    "Feds say lead levels in drinking water have not increased after Army detonation"
+   ],
+   [
+    "Colorado Springs Gazette",
+    "28 Nov",
+    "https://gazette.com/2026/11/28/epa-water-tests-after-iowa-blast-show-no-lead-contamination/",
+    "EPA water tests after Iowa blast show no lead contamination"
    ]
   ],
   "huw-edwards-appear-channel-4-documentary-addressing": [
-   [
-    "The Guardian",
-    "26 Nov",
-    "https://www.theguardian.com/media/2026/nov/26/huw-edwards-documentary-channel-4-crimes-conviction",
-    "Huw Edwards discusses his fall from grace for Channel 4 documentary"
-   ],
-   [
-    "Daily Mail",
-    "27 Nov",
-    "https://www.dailymail.com/news/article-16325051/The-Morning-Poll-appropriate-Channel-4-Huw-Edwards-documentary.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-    "The Morning Poll: Is it appropriate for Channel 4 to give Huw Edwards a documentary?"
-   ],
-   [
-    "HuffPost UK",
-    "27 Nov",
-    "https://www.huffingtonpost.co.uk/entry/channel-4-huw-edwards-controversy-documentary_uk_6b093d4ee4b01f494a037bbe",
-    "Channel 4's New Huw Edwards Documentary Is Already Sparking Controversy"
-   ],
    [
     "Daily Mirror",
     "27 Nov",
@@ -2129,28 +2008,10 @@
     "Huw Edwards documentary row grows as PM has 'no interest' in hearing from disgraced newsreader"
    ],
    [
-    "The Journal",
+    "HuffPost UK",
     "27 Nov",
-    "https://www.thejournal.ie/huw-edwards-channel-4-documentary-7239831-Nov2026/",
-    "Channel 4 defends Huw Edwards doc amid criticism it could be 'incredibly traumatic' for victims"
-   ],
-   [
-    "BBC News",
-    "27 Nov",
-    "https://www.bbc.co.uk/news/articles/c60mdl2y2w3do?at_medium=RSS&at_campaign=rss",
-    "'We have no interest in hearing from Huw Edwards', Downing Street says"
-   ],
-   [
-    "Evening Standard",
-    "27 Nov",
-    "https://www.standard.co.uk/news/uk/huw-edwards-rosie-duffield-anna-turley-emma-hardy-the-observer-b1306663.html",
-    "Huw Edwards documentary ‘holds him to account’, says Channel 4"
-   ],
-   [
-    "The Sun",
-    "27 Nov",
-    "https://www.thesun.co.uk/news/41176124/huw-edwards-acting-victim-blasts-furious-mum/",
-    "Huw Edwards is abusing us all over again & ‘acting like the victim’, blasts furious mum of teen he shamelessly groomed"
+    "https://www.huffingtonpost.co.uk/entry/channel-4-huw-edwards-no10_uk_6b096ca0e4b01f494a038c06",
+    "No.10 Slaps Down Channel 4 Documentary On Huw Edwards' Fall From Grace"
    ],
    [
     "Channel 4 News",
@@ -2159,24 +2020,172 @@
     "Huw Edwards: Campaigners hit out at planned documentary following disgraced sex offender"
    ],
    [
+    "Daily Mail",
+    "28 Nov",
+    "https://www.dailymail.com/news/article-16327647/Huw-Edwards-teenage-boy-pictures-paedophile-playing-victim-returns-screens.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+    "'We have no interest in hearing from Huw Edwards', says No10 after backlash over documentary about disgraced BBC newsreader"
+   ],
+   [
+    "North Wales Live",
+    "28 Nov",
+    "https://www.dailypost.co.uk/news/north-wales-news/channel-4-defends-huw-edwards-34979744",
+    "Channel 4 defends Huw Edwards documentary amid backlash"
+   ],
+   [
+    "Evening Standard",
+    "28 Nov",
+    "https://www.standard.co.uk/news/uk/huw-edwards-bbc-british-the-sun-b1306799.html",
+    "Huw Edwards documentary does not entitle him to redemption, Channel 4 says"
+   ],
+   [
+    "Metro",
+    "28 Nov",
+    "https://metro.co.uk/2026/11/28/channel-4-issues-statement-huw-edwards-documentary-backlash-29826139/",
+    "Channel 4 issues statement on Huw Edwards documentary after backlash"
+   ],
+   [
+    "The Guardian",
+    "28 Nov",
+    "https://www.theguardian.com/media/2026/nov/28/channel-4-defends-controversial-huw-edwards-documentary",
+    "Channel 4 defends controversial Huw Edwards documentary"
+   ],
+   [
     "Wales Online",
+    "28 Nov",
+    "https://www.walesonline.co.uk/lifestyle/tv/huw-edwards-documentary-channel-four-34980495",
+    "Channel 4 issues new statement amid growing backlash to Huw Edwards documentary"
+   ],
+   [
+    "The Sun",
+    "28 Nov",
+    "https://www.thesun.co.uk/news/41181648/jess-phillips-blasts-channel-four-huw-edwards-doc/",
+    "Jess Phillips blasts Channel 4 for giving paedo Huw Edwards a ‘platform’ while ignoring victims in ‘irresponsible’ doc"
+   ],
+   [
+    "BBC News",
+    "28 Nov",
+    "https://www.bbc.co.uk/news/articles/c5gm3z8y0nxdo?at_medium=RSS&at_campaign=rss",
+    "Channel 4 executive defends Huw Edwards documentary"
+   ]
+  ],
+  "mexico-files-formal-complaint-dea-tip-line": [
+   [
+    "The Hill",
+    "26 Nov",
+    "https://thehill.com/policy/international/6244966-sheinbaum-rebukes-dea-tip-line/",
+    "Mexican leader rebukes US over DEA tip line, claims ‘interference’"
+   ],
+   [
+    "CityNews Kitchener",
     "27 Nov",
-    "https://www.walesonline.co.uk/news/wales-news/channel-4-hits-back-after-34979361",
-    "Channel 4 hits back after criticism over Huw Edwards documentary"
+    "https://kitchener.citynews.ca/2026/11/27/mexico-files-formal-complaint-to-us-over-dea-tip-line/",
+    "Mexico’s government is slamming a DEA crime tip line as foreign interference. Others are thrilled."
+   ],
+   [
+    "Hindustan Times",
+    "27 Nov",
+    "https://www.hindustantimes.com/world-news/us-news/mexico-files-formal-complaint-with-us-over-dea-tip-line-targeting-cartel-members-and-corrupt-officials-101795805544103.html",
+    "Mexico files formal complaint with US over DEA tip line targeting cartel members and corrupt officials"
+   ],
+   [
+    "CBS News",
+    "27 Nov",
+    "https://www.cbsnews.com/news/us-opens-hotline-tips-cartels-angering-mexico/",
+    "U.S. opens hotline for tips about cartels, angering Mexico"
+   ],
+   [
+    "Washington Post",
+    "27 Nov",
+    "https://www.washingtonpost.com/world/2026/11/27/mexico-condemns-dea-tip-line-asking-people-report-corrupt-officials-sinaloa/",
+    "Mexico condemns DEA tip line asking people to report corrupt officials in Sinaloa"
+   ],
+   [
+    "PBS NewsHour",
+    "27 Nov",
+    "https://www.pbs.org/newshour/world/mexicos-government-is-slamming-a-dea-crime-tip-line-as-foreign-interference-others-are-thrilled",
+    "Mexico's government is slamming a DEA crime tip line as foreign interference. Others are thrilled."
+   ],
+   [
+    "Euronews",
+    "28 Nov",
+    "https://www.euronews.com/2026/11/28/us-hotline-to-report-cartel-activities-slammed-as-foreign-interference-by-mexico",
+    "US hotline to report cartel activities slammed as foreign interference by Mexico"
+   ],
+   [
+    "Washington Examiner",
+    "28 Nov",
+    "https://www.washingtonexaminer.com/news/world/4816886/mexico-complain-dea-tip-line-cartel-corrupt-official/",
+    "Mexico files complaint over DEA tip lines for reporting cartel members and corrupt officials"
+   ],
+   [
+    "American Wire News",
+    "28 Nov",
+    "https://americanwirenews.com/clash-over-cartel-tips-mexican-president-slams-dea-reporting-line/",
+    "Clash over cartel tips: Mexican president slams DEA reporting line"
+   ],
+   [
+    "BizPac Review",
+    "28 Nov",
+    "https://www.bizpacreview.com/2026/11/28/clash-over-cartel-tips-mexican-president-slams-dea-reporting-line-1669143/",
+    "Clash over cartel tips: Mexican president slams DEA reporting line"
+   ],
+   [
+    "Daily Caller",
+    "28 Nov",
+    "https://dailycaller.com/2026/11/28/new-united-states-drug-enforcement-agency-tip-line-mexico-prompts-diplomatic-rebuke-claudia-sheinbaum",
+    "Mexican President Blasts DEA, Says New Narcoterrorism Hotline Is ‘Interference’ In Her Country’s Affairs"
+   ]
+  ],
+  "airline-norse-atlantic-files-bankruptcy-succumbing-aviation": [
+   [
+    "DW News",
+    "27 Nov",
+    "https://www.dw.com/en/airline-norse-atlantic-files-for-bankruptcy-succumbing-to-aviation-fuel-costs/a-80076728?maca=en-rss-en-world-4025-xml-mrss",
+    "Airline Norse Atlantic files for bankruptcy, succumbing to aviation fuel costs"
+   ],
+   [
+    "The Guardian",
+    "27 Nov",
+    "https://www.theguardian.com/business/2026/nov/27/norse-atlantic-airways-files-for-bankruptcy-cancels-all-future-flights",
+    "Norse Atlantic Airways files for bankruptcy and cancels all future flights"
+   ],
+   [
+    "CNBC",
+    "27 Nov",
+    "https://www.cnbc.com/2026/11/27/norse-atlantic-bankruptcy-fuel-costs.html",
+    "Budget airline Norse Atlantic files for bankruptcy in Europe after failing to secure funding"
+   ],
+   [
+    "Bangkok Post",
+    "27 Nov",
+    "https://www.bangkokpost.com/business/general/3362644/norse-suspension-raises-broader-airline-concerns",
+    "Norse suspension raises broader airline concerns"
+   ],
+   [
+    "Al Jazeera English",
+    "28 Nov",
+    "https://www.aljazeera.com/news/2026/11/28/norse-atlantic-ends-flights-how-iran-war-continues-to-batter-aviation?traffic_source=rss",
+    "Norse Atlantic ends flights: How Iran war continues to batter aviation"
+   ],
+   [
+    "Bloomberg",
+    "28 Nov",
+    "https://www.bloomberg.com/news/newsletters/2026-11-28/norse-atlantic-is-the-latest-airline-victim-of-surging-jet-fuel-prices",
+    "Norse Atlantic Is the Latest Airline Victim of Surging Jet Fuel Prices"
    ]
   ]
  },
  "META": {
   "editionId": "2026-11-28",
   "dateLabel": "Saturday 28 November 2026",
-  "range": "26–28 Nov",
-  "rangeLong": "26–28 November 2026",
-  "lastRun": "28 Nov 2026, 08:21",
+  "range": "26–29 Nov",
+  "rangeLong": "26–29 November 2026",
+  "lastRun": "28 Nov 2026, 20:31",
   "digest": [
-   "Hackers breach US Air Force's flagship Cloud One cloud computing platform (The Express Tribune)",
-   "US military disables tanker ship attempting to slip through Iran blockade on Thanksgiving Day (Fox News)",
-   "Canada’s Supreme Court upholds Quebec’s ban on religious symbols for public sector workers (Washington Examiner)",
-   "New York Mayor Zohran Mamdani undergoes successful surgery for torn Achilles tendon from soccer match (MyNorthwest)"
+   "DWP confirms cyber attack caused benefits system shutdown (i News)",
+   "Hackers breach U.S. Air Force’s Cloud One computing platform (Rappler)",
+   "EPA says no rise in contamination after Army detonates lead azide stockpile in Iowa (Washington's Top News (WTOP))",
+   "US military repelled drones at UK airbase this month, FT reports (Al-Monitor)"
   ],
   "generated": "automatic",
   "articlePolicy": "source-based-v1",
