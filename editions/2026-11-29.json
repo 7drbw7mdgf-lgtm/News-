@@ -1,0 +1,2105 @@
+{
+ "TOPICS": [
+  {
+   "id": "uk",
+   "label": "UK"
+  },
+  {
+   "id": "world",
+   "label": "World"
+  },
+  {
+   "id": "science",
+   "label": "Science"
+  },
+  {
+   "id": "tech",
+   "label": "Tech"
+  },
+  {
+   "id": "business",
+   "label": "Business"
+  },
+  {
+   "id": "finance",
+   "label": "Finance"
+  }
+ ],
+ "CATS": {
+  "uk": {
+   "label": "UK news",
+   "topic": "uk"
+  },
+  "world": {
+   "label": "World news",
+   "topic": "world"
+  },
+  "science": {
+   "label": "Science",
+   "topic": "science"
+  },
+  "tech": {
+   "label": "Tech",
+   "topic": "tech"
+  },
+  "business": {
+   "label": "Business",
+   "topic": "business"
+  }
+ },
+ "CATALOG": [
+  [
+   "telegraph",
+   "The Telegraph",
+   "uk",
+   true
+  ],
+  [
+   "bbc",
+   "BBC News",
+   "uk",
+   false
+  ],
+  [
+   "guardian",
+   "The Guardian",
+   "uk",
+   false
+  ],
+  [
+   "times",
+   "The Times",
+   "uk",
+   true
+  ],
+  [
+   "independent",
+   "The Independent",
+   "uk",
+   false
+  ],
+  [
+   "sky",
+   "Sky News",
+   "uk",
+   false
+  ],
+  [
+   "reuters",
+   "Reuters",
+   "world",
+   false
+  ],
+  [
+   "ap",
+   "Associated Press",
+   "world",
+   false
+  ],
+  [
+   "nyt",
+   "The New York Times",
+   "world",
+   true
+  ],
+  [
+   "politico",
+   "Politico Europe",
+   "world",
+   false
+  ],
+  [
+   "economist",
+   "The Economist",
+   "business",
+   true
+  ],
+  [
+   "ft",
+   "Financial Times",
+   "business",
+   true
+  ],
+  [
+   "bloomberg",
+   "Bloomberg",
+   "business",
+   true
+  ],
+  [
+   "wsj",
+   "The Wall Street Journal",
+   "business",
+   true
+  ],
+  [
+   "newscientist",
+   "New Scientist",
+   "science",
+   true
+  ],
+  [
+   "naturenews",
+   "Nature News",
+   "science",
+   false
+  ],
+  [
+   "stat",
+   "STAT",
+   "science",
+   false
+  ],
+  [
+   "ars",
+   "Ars Technica",
+   "tech",
+   false
+  ],
+  [
+   "verge",
+   "The Verge",
+   "tech",
+   false
+  ],
+  [
+   "wired",
+   "Wired",
+   "tech",
+   true
+  ]
+ ],
+ "LEAN": {
+  "L": [
+   "Left",
+   "Left"
+  ],
+  "LL": [
+   "Lean left",
+   "Left-Center"
+  ],
+  "C": [
+   "Centre",
+   "Least Biased"
+  ],
+  "LR": [
+   "Lean right",
+   "Right-Center"
+  ],
+  "R": [
+   "Right",
+   "Right"
+  ],
+  "S": [
+   "Science",
+   "Pro-Science (not rated left–right)"
+  ],
+  "P": [
+   "Primary",
+   "Primary source, not a news outlet"
+  ],
+  "NR": [
+   "Unrated",
+   "No Media Bias/Fact Check rating found"
+  ],
+  "NC": [
+   "Unchecked",
+   "Rating not looked up yet"
+  ]
+ },
+ "FOLLOWED": [
+  {
+   "name": "BBC News",
+   "topic": "uk"
+  },
+  {
+   "name": "The Guardian",
+   "topic": "uk"
+  },
+  {
+   "name": "Sky News",
+   "topic": "uk"
+  },
+  {
+   "name": "The Telegraph",
+   "topic": "uk"
+  },
+  {
+   "name": "Daily Mail",
+   "topic": "uk"
+  },
+  {
+   "name": "ITV News",
+   "topic": "uk"
+  },
+  {
+   "name": "RTÉ News",
+   "topic": "uk"
+  },
+  {
+   "name": "Financial Times",
+   "topic": "finance"
+  },
+  {
+   "name": "The Economist",
+   "topic": "finance"
+  },
+  {
+   "name": "CNBC",
+   "topic": "finance"
+  },
+  {
+   "name": "City AM",
+   "topic": "finance"
+  },
+  {
+   "name": "The New York Times",
+   "topic": "world"
+  },
+  {
+   "name": "NPR",
+   "topic": "world"
+  },
+  {
+   "name": "Fox News",
+   "topic": "world"
+  },
+  {
+   "name": "Al Jazeera English",
+   "topic": "world"
+  },
+  {
+   "name": "France 24",
+   "topic": "world"
+  },
+  {
+   "name": "DW News",
+   "topic": "world"
+  },
+  {
+   "name": "Politico Europe",
+   "topic": "world"
+  },
+  {
+   "name": "Euronews",
+   "topic": "world"
+  },
+  {
+   "name": "South China Morning Post",
+   "topic": "world"
+  },
+  {
+   "name": "Nature News",
+   "topic": "science"
+  },
+  {
+   "name": "New Scientist",
+   "topic": "science"
+  },
+  {
+   "name": "ScienceDaily",
+   "topic": "science"
+  },
+  {
+   "name": "TechCrunch",
+   "topic": "tech"
+  },
+  {
+   "name": "The Verge",
+   "topic": "tech"
+  },
+  {
+   "name": "Ars Technica",
+   "topic": "tech"
+  }
+ ],
+ "STORIES": [
+  {
+   "id": "netanyahu-offers-eisenkot-turn-prime-minister-unity",
+   "topic": "world",
+   "source": "Jewish News Syndicate",
+   "time": "28 Nov",
+   "url": "https://www.jns.org/news/israel-news/netanyahu-offers-eisenkot-first-turn-as-prime-minister-in-unity-government",
+   "headline": "Netanyahu offers Eisenkot first turn as prime minister in unity government",
+   "summary": "Prime Minister Benjamin Netanyahu said he will allow Gadi Eisenkot to serve as prime minister first in a unity government, with Netanyahu as alternate under a rotation agreement.",
+   "points": [],
+   "publishedLabel": "28 Nov 2026",
+   "article": [
+    "Prime Minister Benjamin Netanyahu said he will allow Gadi Eisenkot to serve as prime minister first in a unity government, with Netanyahu as alternate under a rotation agreement. Netanyahu said his willingness to compromise will prompt accelerated, sincere negotiations with the opposition, including potential concessions from them.",
+    "Netanyahu said on November 28 that he would temporarily step down to allow Gadi Eisenkot to lead a unity government, signaling growing support for Eisenkot’s coalition bid. Netanyahu’s offer to serve second highlights mounting pressure as Eisenkot gains backing from parties that could form a coalition against him. In a proposed unity government, Netanyahu agreed to serve as second-in-command to Eisenkot, indicating a shift in leadership dynamics. Following the inconclusive October 27 election, Israel’s president selected Eisenkot to attempt forming a new government."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-11-29T07:33:16+00:00",
+   "articleSources": [
+    {
+     "name": "Jewish News Syndicate",
+     "url": "https://www.jns.org/news/israel-news/netanyahu-offers-eisenkot-first-turn-as-prime-minister-in-unity-government"
+    },
+    {
+     "name": "Rappler",
+     "url": "https://www.rappler.com/world/middle-east/israel-netanyahu-unity-appeal-eisenkot/"
+    }
+   ],
+   "location": {
+    "label": "Jerusalem, Israel",
+    "shortLabel": "Israel",
+    "lat": 31.7683,
+    "lng": 35.2137
+   },
+   "image": "https://i.guim.co.uk/img/media/0758487f125f891f78ade1d9041547c8d515d47f/316_0_3750_3000/master/3750.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=28ecf233c528c926874bf4763071d21e",
+   "imageAlt": "Netanyahu offers Eisenkot first turn as prime minister in unity government",
+   "imageCredit": "The Guardian"
+  },
+  {
+   "id": "iran-used-musks-starlink-system-attacks-forces",
+   "topic": "world",
+   "source": "Middle East Eye",
+   "time": "29 Nov",
+   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/iran-used-musks-starlink-system-attacks-us-forces-report-says",
+   "headline": "Iran used Musk's Starlink system in attacks on US forces, report says",
+   "summary": "A report by the Washington Post claims Iran used SpaceX's Starlink internet service to target US forces after US and Israeli strikes on Iran.",
+   "points": [],
+   "publishedLabel": "29 Nov 2026",
+   "article": [
+    "A report by the Washington Post claims Iran used SpaceX's Starlink internet service to target US forces after US and Israeli strikes on Iran. Elon Musk reportedly became furious after learning Starlink was used by Iran in attacks on US forces, according to internal company sources. Musk was also told the US military used a low-cost Starshield drone on a ground-based plan, despite it being a militarized version of Starlink. Starlink is not licensed for operation in Iran, though Musk has previously stated the service is active there.",
+    "Internal sources say Musk was angered by two unauthorized uses of Starlink linked to Iran’s attacks on US forces. One source told the Post that the US military operated one-way drones on a budget Starshield plan intended for ground troops. SpaceX and Iran’s foreign ministry have not responded to Reuters’ requests for comment."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-11-29T07:40:13+00:00",
+   "articleSources": [
+    {
+     "name": "Middle East Eye",
+     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/iran-used-musks-starlink-system-attacks-us-forces-report-says"
+    },
+    {
+     "name": "Rappler",
+     "url": "https://www.rappler.com/world/middle-east/iran-used-starlink-attacks-usa-forces/"
+    }
+   ],
+   "location": {
+    "label": "Kyiv, Ukraine",
+    "shortLabel": "Ukraine",
+    "lat": 50.4501,
+    "lng": 30.5234
+   },
+   "image": "https://www.rte.ie/images/00256b6d-1600.jpg",
+   "imageAlt": "Iran used Musk's Starlink system in attacks on US forces, report says",
+   "imageCredit": "RTÉ News"
+  },
+  {
+   "id": "dwp-confirms-cyber-attack-caused-benefits-system",
+   "topic": "uk",
+   "source": "Metro",
+   "time": "29 Nov",
+   "url": "https://metro.co.uk/2026/11/29/dwp-services-still-offline-48-hours-cyber-attack-29826605/",
+   "headline": "DWP services remain offline days after cyber attack",
+   "summary": "DWP services remain down more than two days after a cyber incident that forced them offline as a precaution.",
+   "points": [],
+   "publishedLabel": "29 Nov 2026",
+   "article": [
+    "DWP services remain down more than two days after a cyber incident that forced them offline as a precaution. State pension, Personal Independence Payment, and Universal Credit services were shut down on Thursday night as a precautionary measure. The Department of Work and Pensions confirmed it was targeted by cyber criminals attempting unauthorized access to its systems. Pension and benefits payments continue normally, and no personal data has been compromised in the attack.",
+    "Almost all benefits and pension systems across the UK are inaccessible due to a reported cyber incident, with the cause still unconfirmed. On Friday morning, individuals could not check their state pension or apply for disability benefits or universal credit. DWP officials confirm that benefit payments are continuing without interruption."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-11-29T07:31:50+00:00",
+   "articleSources": [
+    {
+     "name": "Metro",
+     "url": "https://metro.co.uk/2026/11/29/dwp-services-still-offline-48-hours-cyber-attack-29826605/"
+    },
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/society/2026/nov/27/callout-dwp-cyber-incident-benefits-pensions-offline-uk"
+    }
+   ],
+   "location": {
+    "label": "London, UK",
+    "shortLabel": "London",
+    "lat": 51.5072,
+    "lng": -0.1276
+   },
+   "image": "https://ichef.bbci.co.uk/images/ic/1024x576/p0l7jnbt.jpg",
+   "imageAlt": "DWP confirms cyber attack caused benefits system shutdown",
+   "imageCredit": "BBC News"
+  },
+  {
+   "id": "military-repelled-drones-airbase-month-ft",
+   "topic": "world",
+   "source": "Al-Monitor",
+   "time": "28 Nov",
+   "url": "https://www.al-monitor.com/originals/2026/11/us-military-repelled-drones-uk-airbase-month-ft-reports",
+   "headline": "US military repelled drones at UK airbase this month, FT reports",
+   "summary": "The US military repelled six drones swarming RAF Lakenheath earlier this month, with Iran suspected of involvement, according to the Financial Times.",
+   "points": [],
+   "publishedLabel": "28 Nov 2026",
+   "article": [
+    "The US military repelled six drones swarming RAF Lakenheath earlier this month, with Iran suspected of involvement, according to the Financial Times. Counter-drone technology was used to repel the drones, which were not retrieved by either British or American forces, as reported by the Financial Times.",
+    "US forces responded to suspected unauthorized drone activity over RAF Lakenheath, with Iran possibly behind the incursion, confirmed by the US Air Force to Fox News. A USAF spokesperson confirmed that security forces acted on the incident, with no personnel, aircraft, or infrastructure harmed."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-11-29T07:43:10+00:00",
+   "articleSources": [
+    {
+     "name": "Al-Monitor",
+     "url": "https://www.al-monitor.com/originals/2026/11/us-military-repelled-drones-uk-airbase-month-ft-reports"
+    },
+    {
+     "name": "Fox News",
+     "url": "https://www.foxnews.com/world/us-forces-repel-suspected-iranian-drone-incursion-british-air-base"
+    }
+   ],
+   "location": {
+    "label": "London, UK",
+    "shortLabel": "London",
+    "lat": 51.5072,
+    "lng": -0.1276
+   },
+   "image": "https://static.standard.co.uk/2026/11/28/15/31e41f1d97c602c1380ba0aaef6aab44Y29udGVudHNlYXJjaGFwaSwxNzk1OTY0NDgz-2.86633875.jpg?crop=5:3,smart&auto=webp&quality=75&width=1200",
+   "imageAlt": "US military repelled drones at UK airbase this month, FT reports",
+   "imageCredit": "Evening Standard"
+  },
+  {
+   "id": "spain-heads-polls-election-bring-far-right",
+   "topic": "world",
+   "source": "Rappler",
+   "time": "29 Nov",
+   "url": "https://www.rappler.com/world/europe/spain-elections-updates-november-29-2026/",
+   "headline": "Spain heads to polls in election that could bring far right into power for first time since Franco",
+   "summary": "Spaniards voted on November 29 to decide whether Socialist Prime Minister Pedro Sánchez would win another term or allow conservative and far-right parties to form a coalition.",
+   "points": [],
+   "publishedLabel": "29 Nov 2026",
+   "article": [
+    "Spaniards voted on November 29 to decide whether Socialist Prime Minister Pedro Sánchez would win another term or allow conservative and far-right parties to form a coalition. A loss for Sánchez might see the far-right Vox enter national government for the first time since democracy was restored after Franco’s death in 1975. Vox supports stricter immigration rules, greater state centralization, lower taxes, and the reversal of progressive social policies.",
+    "Sánchez called the early election in October after three right-wing and far-right parties rejected emergency housing legislation proposed by his government."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-11-29T07:43:47+00:00",
+   "articleSources": [
+    {
+     "name": "Rappler",
+     "url": "https://www.rappler.com/world/europe/spain-elections-updates-november-29-2026/"
+    },
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/world/2026/nov/28/spain-vote-election-could-far-right-power-first-time-franco"
+    }
+   ],
+   "location": {
+    "label": "Madrid, Spain",
+    "shortLabel": "Spain",
+    "lat": 40.4168,
+    "lng": -3.7038
+   },
+   "image": "https://i.guim.co.uk/img/media/b9a77ff0acafa5113462214754989b05ee5eaa94/654_0_4700_3760/master/4700.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=6c54d0a307b30bdabaeec4ae94ee3292",
+   "imageAlt": "Spain heads to polls in election that could bring far right into power for first time since Franco",
+   "imageCredit": "The Guardian"
+  },
+  {
+   "id": "costa-rica-bars-un-rapporteur-palestinian-territories",
+   "topic": "world",
+   "source": "The Guardian",
+   "time": "28 Nov",
+   "url": "https://www.theguardian.com/world/2026/nov/28/costa-rica-bars-un-rapporteur-francesca-albanese-palestinian-territories",
+   "headline": "Costa Rica bars UN rapporteur on Palestinian territories from entering the country",
+   "summary": "Costa Rica blocked UN special rapporteur Francesca Albanese from entering the country on national security grounds, prompting criticism from the UN human rights chief.",
+   "points": [],
+   "publishedLabel": "28 Nov 2026",
+   "article": [
+    "Costa Rica blocked UN special rapporteur Francesca Albanese from entering the country on national security grounds, prompting criticism from the UN human rights chief. Albanese was stopped at San José airport on Thursday and held until Saturday, when she was transferred to a hotel just before departing for Mexico.",
+    "The UN special rapporteur on Palestinian territories was denied entry to Costa Rica and stranded at the airport for nearly two days before arriving in Mexico to a hero’s welcome. Upon arrival in Mexico City, Albanese was greeted by a group of activists who chanted pro-Palestinian slogans and celebrated her arrival with music and flowers."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-11-29T07:45:09+00:00",
+   "articleSources": [
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/world/2026/nov/28/costa-rica-bars-un-rapporteur-francesca-albanese-palestinian-territories"
+    },
+    {
+     "name": "MyNorthwest",
+     "url": "https://mynorthwest.com/world/un-expert-albanese-leaves-costa-rica-after-being-denied-entry-stuck-at-airport/4305563"
+    }
+   ],
+   "location": {
+    "label": "Mexico City, Mexico",
+    "shortLabel": "Mexico",
+    "lat": 19.4326,
+    "lng": -99.1332
+   },
+   "image": "https://i.guim.co.uk/img/media/5693a644ba2b520ca5cc7047ae682c4f6b0cb6b8/738_893_4235_3388/master/4235.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=9178d41bd6c362b5b0b4f3568f6028d9",
+   "imageAlt": "Costa Rica bars UN rapporteur on Palestinian territories from entering the country",
+   "imageCredit": "The Guardian"
+  },
+  {
+   "id": "huw-edwards-appear-channel-4-documentary-addressing",
+   "topic": "uk",
+   "source": "HuffPost UK",
+   "time": "27 Nov",
+   "url": "https://www.huffingtonpost.co.uk/entry/channel-4-huw-edwards-no10_uk_6b096ca0e4b01f494a038c06",
+   "headline": "Channel 4 documentary on Huw Edwards faces backlash as No.10 dismisses its content",
+   "summary": "Channel 4 released a trailer for its documentary Huw Edwards – Guilty, featuring the presenter's first interviews after being convicted of creating child indecent images.",
+   "points": [],
+   "publishedLabel": "27 Nov 2026",
+   "article": [
+    "Channel 4 released a trailer for its documentary Huw Edwards – Guilty, featuring the presenter's first interviews after being convicted of creating child indecent images. The documentary is framed as a critical examination of a trusted public figure who betrayed public trust through serious misconduct. The film has sparked significant controversy, including from No.10, which emphasized the gravity of Edwards' criminal conviction.",
+    "Channel 4 has defended its documentary, asserting it does not downplay the seriousness of Edwards' crimes or grant him sympathy or rehabilitation. The film, which has tracked Edwards for nearly a year, is set to air on 1 December and has drawn strong criticism ahead of its broadcast."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-11-29T07:36:06+00:00",
+   "articleSources": [
+    {
+     "name": "HuffPost UK",
+     "url": "https://www.huffingtonpost.co.uk/entry/channel-4-huw-edwards-no10_uk_6b096ca0e4b01f494a038c06"
+    },
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/media/2026/nov/28/channel-4-defends-controversial-huw-edwards-documentary"
+    }
+   ],
+   "location": {
+    "label": "London, UK",
+    "shortLabel": "London",
+    "lat": 51.5072,
+    "lng": -0.1276
+   },
+   "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/d51b/live/6e67b490-ea66-11f1-a828-d384c0290f6b.jpg",
+   "imageAlt": "Huw Edwards in a suit and dark glasses flanked by a police officer and protesters outside a court hearing in 2024",
+   "imageCredit": "BBC News"
+  },
+  {
+   "id": "myanmar-military-airstrike-kills-least-20-wedding",
+   "topic": "world",
+   "source": "The Guardian",
+   "time": "28 Nov",
+   "url": "https://www.theguardian.com/world/2026/nov/28/myanmar-military-airstrikes-on-wedding-and-market-kill-dozens",
+   "headline": "Myanmar military airstrike kills at least 20 at wedding venue in Moe Bye",
+   "summary": "A witness video, unverified by AFP, showed bloodied victims being transported for medical treatment after the airstrike.",
+   "points": [],
+   "publishedLabel": "28 Nov 2026",
+   "article": [
+    "A witness video, unverified by AFP, showed bloodied victims being transported for medical treatment after the airstrike.",
+    "Around 20 people were killed in a Myanmar military airstrike on a wedding venue in a conflict zone on Saturday, witnesses said, marking the second major casualty incident in three days. Videos from a witness, unverified by AFP, showed bloodied victims being taken to treatment after the strike in Moe Bye, near the border of Shan and Karenni states, an area with many internally displaced people."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-11-29T07:47:21+00:00",
+   "articleSources": [
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/world/2026/nov/28/myanmar-military-airstrikes-on-wedding-and-market-kill-dozens"
+    },
+    {
+     "name": "South China Morning Post",
+     "url": "https://www.scmp.com/news/asia/southeast-asia/article/3376152/myanmar-air-strike-wedding-venue-kills-20-including-children-witnesses"
+    }
+   ],
+   "location": {
+    "label": "Rakhine State, Myanmar",
+    "shortLabel": "Myanmar",
+    "lat": 20.1462,
+    "lng": 92.8984
+   },
+   "image": "https://i.guim.co.uk/img/media/09efe8473a005868f646b3880c6d76b3420342c7/370_0_3280_2624/master/3280.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=7822e8130ada667f7a104e8550045a3f",
+   "imageAlt": "Myanmar military airstrike kills at least 20 at wedding venue in Moe Bye",
+   "imageCredit": "The Guardian"
+  },
+  {
+   "id": "president-trump-attributes-damage-east-potomac-golf",
+   "topic": "world",
+   "source": "American Wire News",
+   "time": "28 Nov",
+   "url": "https://americanwirenews.com/act-of-god-trump-announces-dc-golf-links-tied-up-in-court-destroyed-by-storm/",
+   "headline": "‘Act of God’: Trump announces DC golf links tied up in court ‘DESTROYED’ by storm",
+   "summary": "Judge Ana Reyes previously blocked Trump’s effort to close and redevelop the historic golf course into a world-class championship facility.",
+   "points": [],
+   "publishedLabel": "28 Nov 2026",
+   "article": [
+    "Judge Ana Reyes previously blocked Trump’s effort to close and redevelop the historic golf course into a world-class championship facility. Trump claimed that the storm had wiped out 'Trash Island' and eroded seawalls and roads, with nearly everything submerged and obliterated by the tides.",
+    "Trump described the Thanksgiving Day nor’easter that flooded East Potomac Park as an 'act of God,' arguing it clears the way for his golf course development at the site. He claimed God was watching over him as a judge blocked his efforts to convert the public golf course into a championship facility."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-11-29T07:52:12+00:00",
+   "articleSources": [
+    {
+     "name": "American Wire News",
+     "url": "https://americanwirenews.com/act-of-god-trump-announces-dc-golf-links-tied-up-in-court-destroyed-by-storm/"
+    },
+    {
+     "name": "Mother Jones",
+     "url": "https://www.motherjones.com/politics/2026/11/trump-potomac-golf-course-storm-noreaster-blackouts-trash-island/"
+    }
+   ],
+   "location": {
+    "label": "Washington, D.C., USA",
+    "shortLabel": "Washington, D.C.",
+    "lat": 38.9072,
+    "lng": -77.0369
+   },
+   "image": "https://i.dailymail.com/1s/2026/11/28/17/112781185-0-image-a-7_1795885636085.jpg",
+   "imageAlt": "President Trump attributes damage to East Potomac Golf Links to an 'Act of God' to justify renovations",
+   "imageCredit": "Daily Mail"
+  },
+  {
+   "id": "american-airlines-planes-clip-wings-while-taxiing",
+   "topic": "world",
+   "source": "WTTG - Fox 5 - DC",
+   "time": "28 Nov",
+   "url": "https://www.fox5dc.com/news/american-airlines-planes-clip-wings-reagan-national-airport",
+   "headline": "Two American Airlines planes clip wings while taxiing at Reagan National Airport",
+   "summary": "American Airlines Flight 638 and Flight 2152 made wingtip contact at DCA around 5:10 p.m., prompting a federal investigation and delaying passengers to Texas and Illinois.",
+   "points": [],
+   "publishedLabel": "28 Nov 2026",
+   "article": [
+    "American Airlines Flight 638 and Flight 2152 made wingtip contact at DCA around 5:10 p.m., prompting a federal investigation and delaying passengers to Texas and Illinois. Both Boeing 737-800s involved were operated by American Airlines, with Flight 638 heading to Dallas and Flight 2152 to Chicago O'Hare. After contact, both aircraft returned to their gates and were inspected by Metropolitan Washington Airports Authority Fire and Rescue.",
+    "Two American Airlines flights taxiing for departure at Reagan National Airport clipped wings on Friday, according to a company spokesperson. Flight 638 to Dallas and Flight 2152 to Chicago experienced wingtip contact and returned to their gates. The wingtips of both 737-800 aircraft made contact, with no injuries reported, as confirmed by an American Airlines spokesperson."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-11-29T07:54:53+00:00",
+   "articleSources": [
+    {
+     "name": "WTTG - Fox 5 - DC",
+     "url": "https://www.fox5dc.com/news/american-airlines-planes-clip-wings-reagan-national-airport"
+    },
+    {
+     "name": "KDFW - Fox 4 - Dallas-Fort Worth",
+     "url": "https://www.fox4news.com/news/dallas-bound-american-airlines-flight-clips-wings-another-plane-reagan-national"
+    }
+   ],
+   "location": {
+    "label": "Austin, Texas, USA",
+    "shortLabel": "Texas",
+    "lat": 30.2672,
+    "lng": -97.7431
+   },
+   "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/386f/live/5a2762a0-eaca-11f1-b4f7-a59fcb94e161.png",
+   "imageAlt": "Seen through a plane window, a loose piece of metal wing lies on the runway ground next to an American Airlines plane.",
+   "imageCredit": "BBC News"
+  },
+  {
+   "id": "mexico-files-formal-complaint-dea-tip-line",
+   "topic": "world",
+   "source": "American Wire News",
+   "time": "28 Nov",
+   "url": "https://americanwirenews.com/clash-over-cartel-tips-mexican-president-slams-dea-reporting-line/",
+   "headline": "Clash over cartel tips: Mexican president slams DEA reporting line",
+   "summary": "Sheinbaum formally complained to the U.S. government, accusing the DEA of undermining Mexico’s sovereignty and suggesting drug issues are not Mexico’s responsibility.",
+   "points": [],
+   "publishedLabel": "28 Nov 2026",
+   "article": [
+    "Sheinbaum formally complained to the U.S. government, accusing the DEA of undermining Mexico’s sovereignty and suggesting drug issues are not Mexico’s responsibility. During a Friday briefing, Sheinbaum emphasized that Mexico’s relationship with the U.S. is one of coordination, not subordination, in response to the DEA reporting line. Sheinbaum has drawn criticism for strongly opposing the DEA’s anonymous reporting system, which aims to expose cartel ties and political corruption in Mexico.",
+    "Mexico’s government is criticizing the DEA’s anonymous crime tip line, labeling it as foreign interference in domestic law enforcement matters. The DEA’s announcement marks a new phase in the long-standing tension between U.S. and Mexican authorities over jurisdiction in cartel-related investigations. Partida Valdez, head of the Sinaloa Journalists Association, said he reported alleged political-criminal ties after years of unchecked violence and corruption in the region."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-11-29T07:55:45+00:00",
+   "articleSources": [
+    {
+     "name": "American Wire News",
+     "url": "https://americanwirenews.com/clash-over-cartel-tips-mexican-president-slams-dea-reporting-line/"
+    },
+    {
+     "name": "CityNews Kitchener",
+     "url": "https://kitchener.citynews.ca/2026/11/27/mexico-files-formal-complaint-to-us-over-dea-tip-line/"
+    }
+   ],
+   "location": {
+    "label": "Guasave, Sinaloa, Mexico",
+    "shortLabel": "Sinaloa",
+    "lat": 25.5747,
+    "lng": -108.4718
+   },
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/reuters_6b09bc8a-1795800202.jpg?resize=1920%2C1440",
+   "imageAlt": "Mexico files complaint with US over DEA tip line on alleged drug dealers",
+   "imageCredit": "Al Jazeera English"
+  },
+  {
+   "id": "u-encouraged-iraq-venezuela-leave-opec-sources",
+   "topic": "world",
+   "source": "Oilprice.com",
+   "time": "27 Nov",
+   "url": "https://oilprice.com/Latest-Energy-News/World-News/US-Pushed-Iraq-and-Venezuela-to-Consider-Quitting-OPEC-Sources-Say.html",
+   "headline": "U.S. Encouraged Iraq and Venezuela to Leave OPEC, Sources Say",
+   "summary": "The Trump administration sought to boost oil output in Iraq and Venezuela, fearing OPEC quotas would restrict production growth.",
+   "points": [],
+   "publishedLabel": "27 Nov 2026",
+   "article": [
+    "The Trump administration sought to boost oil output in Iraq and Venezuela, fearing OPEC quotas would restrict production growth.",
+    "Chevron’s stock performance reflects investor concerns over potential OPEC membership changes and the company’s global exploration expansion. A Reuters report states the Trump administration blocked Venezuela from paying its annual OPEC dues and urged both nations to consider leaving the cartel. Saudi Crown Prince Mohammed bin Salman advised Washington against pressuring Venezuela further, while Iraq’s oil ministry persuaded Prime Minister Ali Faleh al-Zaidi to stay in OPEC."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-11-29T07:57:43+00:00",
+   "articleSources": [
+    {
+     "name": "Oilprice.com",
+     "url": "https://oilprice.com/Latest-Energy-News/World-News/US-Pushed-Iraq-and-Venezuela-to-Consider-Quitting-OPEC-Sources-Say.html"
+    },
+    {
+     "name": "Benzinga",
+     "url": "https://www.benzinga.com/trading-ideas/movers/26/11/63669011/whats-going-on-with-chevron-stock-on-friday"
+    }
+   ],
+   "location": {
+    "label": "Caracas, Venezuela",
+    "shortLabel": "Caracas",
+    "lat": 10.4806,
+    "lng": -66.9036
+   },
+   "image": "https://cdn.dailymaverick.co.za/i/qL34wS5ZP2y-fcZpD5a3gjN9g-Q=/800x0/smart/filters:strip_exif()/file/dailymaverick/wp-content/uploads/2022/12/394019153.jpg",
+   "imageAlt": "US pushed Venezuela, Iraq to consider leaving OPEC, sources say",
+   "imageCredit": "Daily Maverick"
+  }
+ ],
+ "OUTLETS": {
+  "ITV News": "LR",
+  "RTÉ News": "C",
+  "Euronews": "LL",
+  "Times Higher Education": "NR",
+  "ScienceDaily": "S",
+  "EconoTimes": "NC",
+  "LHCb paper (arXiv)": "P",
+  "Bloomberg": "LL",
+  "TechCrunch": "LL",
+  "Latin Times": "LL",
+  "The Tech Portal": "NC",
+  "IBTimes UK": "LL",
+  "ONS (official statistics)": "P",
+  "Al Jazeera English": "LL",
+  "CNN": "LL",
+  "CBC News": "LL",
+  "PBS NewsHour": "LL",
+  "Truthout": "L",
+  "Gizmodo": "L",
+  "Archaeology Magazine": "NC",
+  "Sci.News": "NC",
+  "Axios": "LL",
+  "Reuters": "C",
+  "CBS News": "LR",
+  "CNBC": "LL",
+  "The Daily Beast": "L",
+  "Townhall": "R",
+  "City AM": "NR",
+  "Central Banking": "NC",
+  "Bank of England (speech)": "P",
+  "Ukrainska Pravda": "LL",
+  "TVP World": "NR",
+  "Euromaidan Press": "NC",
+  "Popular Science": "S",
+  "New Atlas": "S",
+  "SciTechDaily": "S",
+  "Quartz": "LL",
+  "Daily Voice": "NC",
+  "Portsmouth News": "NC",
+  "BusinessCloud": "NC",
+  "The Irish News": "LL",
+  "BMA (union statement)": "P",
+  "Phys.org": "S",
+  "Sky & Telescope": "S",
+  "IntoMobile": "NC",
+  "Tesla North": "NC",
+  "NewsBytes": "NC",
+  "Express & Star": "NR",
+  "BBC News": "LL",
+  "The Guardian": "LL",
+  "Sky News": "C",
+  "The Telegraph": "LR",
+  "Daily Mail": "R",
+  "Financial Times": "C",
+  "The Economist": "C",
+  "France 24": "C",
+  "DW News": "LL",
+  "Politico Europe": "LL",
+  "NPR": "LL",
+  "The New York Times": "LL",
+  "Fox News": "R",
+  "South China Morning Post": "LL",
+  "Times of India": "LR",
+  "MercoPress": "LL",
+  "Nature News": "S",
+  "New Scientist": "S",
+  "The Verge": "LL",
+  "Ars Technica": "C",
+  "Wired": "LL",
+  "MarketWatch": "LR",
+  "ABC News Australia": "LL",
+  "Techmeme": "NR",
+  "End Time Headlines": "LR",
+  "Political Wire": "C",
+  "Hindustan Times": "LL",
+  "Investing.com": "C",
+  "7NEWS": "C",
+  "The Hill": "C",
+  "BleepingComputer": "C",
+  "WGN News": "C",
+  "WANE - Fort Wayne News": "C",
+  "WFLA - Tampa Bay": "C",
+  "NewsNation": "LR",
+  "Greek Reporter": "R",
+  "Breitbart": "R",
+  "Middle East Eye": "LL",
+  "KSTP-TV": "C",
+  "MyNorthwest": "LR",
+  "CityNews Toronto": "C",
+  "CityNews Edmonton": "C",
+  "CityNews Halifax": "C",
+  "CityNews Vancouver": "C",
+  "CityNews - Winnipeg": "C",
+  "CityNews Montreal": "C",
+  "CityNews Kitchener": "C",
+  "CityNews Ottawa": "C",
+  "CityNews Calgary": "C",
+  "Dallas Express": "R",
+  "Daily Caller": "R",
+  "WJW - Cleveland News": "C",
+  "Global News": "LL",
+  "KTLA": "C",
+  "Legal Insurrection": "R",
+  "The West Australian": "LR",
+  "NBC News": "LL",
+  "Citizen Free Press": "R",
+  "The Journal": "LL",
+  "Washington Post": "LL",
+  "RedState": "R",
+  "Washington Examiner": "LR",
+  "The Hindu": "LL",
+  "Hot Air": "R",
+  "ABC News (US)": "LL",
+  "Washington's Top News (WTOP)": "C",
+  "Scientific American": "S",
+  "Tom's Hardware": "NR",
+  "Simon Willison": "NR",
+  "Live Science": "S",
+  "The Wall Street Journal": "LR",
+  "SiliconANGLE": "NR",
+  "Decrypt": "NR",
+  "The Information": "C",
+  "Slashdot": "NR",
+  "Japan Times": "C",
+  "GB News": "R",
+  "The Decoder": "NR",
+  "The Globe and Mail": "LR",
+  "Engadget": "LL",
+  "Nottinghamshire Post": "C",
+  "Wales Online": "LL",
+  "Evening Standard": "LR",
+  "The Straits Times": "LR",
+  "Irish Mirror": "LL",
+  "E! News": "C",
+  "India Today": "LR",
+  "Sydney Morning Herald": "LL",
+  "The Age": "LL",
+  "KTTV - Fox 11 - Los Angeles": "C",
+  "KTVU Fox 2": "C",
+  "The Post Millennial": "R",
+  "KABC - Los Angeles News": "C",
+  "American Wire News": "R",
+  "BizPac Review": "R",
+  "Taipei Times": "LL",
+  "Fast Company": "LL",
+  "The Conversation UK": "C",
+  "HuffPost UK": "NR",
+  "Investors Business Daily": "R",
+  "Inc.com": "C",
+  "Slate": "L",
+  "Digital Trends": "C",
+  "Fox Business": "LR",
+  "The Citizen": "LR",
+  "Armstrong Economics": "R",
+  "Yorkshire Post": "C",
+  "Conservative Review": "R",
+  "WFLD - Fox 32 - Chicago": "C",
+  "Channel 4 News": "NR",
+  "Al-Monitor": "LL",
+  "NDTV": "LR",
+  "Military.com": "C",
+  "Euractiv": "LL",
+  "i News": "LL",
+  "CNA": "C",
+  "SOFREP": "LR",
+  "Defense One": "C",
+  "The Sun": "R",
+  "The US Sun": "R",
+  "The Express Tribune": "C",
+  "Irish Independent": "LR",
+  "Rappler": "LL",
+  "KFGO - 790 AM - Fargo": "LR",
+  "Daily Mirror": "LL",
+  "Off The Press": "R",
+  "Livemint": "C",
+  "MoneyWeek": "NR",
+  "Naked Capitalism": "LL",
+  "Jacobin": "L",
+  "Times of Malta": "C",
+  "The Local France": "LL",
+  "Dawn": "LL",
+  "Android Authority": "NR",
+  "9to5Mac": "NR",
+  "ZDNET": "C",
+  "CNET": "C",
+  "The Hacker News": "NR",
+  "Daily Express": "R",
+  "Belfast Live": "C",
+  "Metro": "LL",
+  "Belfast Telegraph": "NR",
+  "The Sun - Nigeria": "LR",
+  "Guido Fawkes": "R",
+  "The Herald": "LL",
+  "Manchester Evening News": "LL",
+  "Hello Magazine": "C",
+  "Birmingham Mail": "LL",
+  "The Week UK": "L",
+  "9to5Google": "NR",
+  "Mother Jones": "LL",
+  "MacRumors": "NR",
+  "The New American": "R",
+  "Inside Climate News": "LL",
+  "New York Observer": "LR",
+  "Space.com": "S",
+  "Eos": "NR",
+  "How-To Geek": "C",
+  "Oilprice.com": "C",
+  "Medical Xpress": "S",
+  "MarketBeat": "C",
+  "The Next Web": "LL",
+  "The Rio Times": "LR",
+  "CoinDesk": "NR",
+  "The Block": "NR",
+  "Nautilus": "S",
+  "Big Think": "C",
+  "Toledo Blade": "LR",
+  "Mexico News Daily": "LL",
+  "New York Post": "LR",
+  "The Jerusalem Post": "LR",
+  "Mongabay": "LL",
+  "RNZ": "C",
+  "US Top News and Analysis": "LL",
+  "Institute for Government": "P",
+  "Toronto Sun": "R",
+  "This is Money": "LR",
+  "Benzinga": "C",
+  "Kiplinger": "C",
+  "Haaretz": "L",
+  "Derbyshire Live": "C",
+  "DublinLive": "C",
+  "WITI - FOX 6 - Milwaukee": "C",
+  "Bristol Post": "C",
+  "WOFL Fox 35 Orlando": "C",
+  "PlymouthLive": "C",
+  "Latest Science News -- ScienceDaily": "S",
+  "ABC7 New York": "C",
+  "Cointelegraph": "NR",
+  "Forbes": "C",
+  "Freightwaves": "NR",
+  "ONS": "P",
+  "Retail Gazette": "NR",
+  "SecurityWeek": "NR",
+  "ABC7chicago.com": "C",
+  "Indian Express": "LL",
+  "Premium Times": "LL",
+  "UnHerd": "LR",
+  "Powerline": "R",
+  "Mashable": "L",
+  "PCWorld": "NR",
+  "Irish Sun": "R",
+  "Seeking Alpha": "LR",
+  "Money Crashers": "C",
+  "SomersetLive": "C",
+  "Liverpool Echo": "C",
+  "Hull Daily Mail": "C",
+  "North Wales Live": "C",
+  "Gloucestershire Live": "C",
+  "Leicester Mercury": "LR",
+  "Spiked Magazine": "R",
+  "Electrek": "LL",
+  "InsideEVs": "LL",
+  "Motley Fool UK": "NR",
+  "Economic Times": "LR",
+  "Business Insider": "LL",
+  "Resolution Foundation": "NR",
+  "VnExpress International": "NR",
+  "Scroll.in": "LL",
+  "Time": "LL",
+  "Grist": "LL",
+  "Daily Maverick": "C",
+  "Environment + Energy – The Conversation": "C",
+  "The Scotsman": "C",
+  "The Register": "C",
+  "Finextra": "C",
+  "Smithsonian Magazine": "S",
+  "Computer Weekly": "NR",
+  "Tech.eu": "NR",
+  "Page Six": "LR",
+  "WTVT - Fox 13 - Tampa Bay": "C",
+  "Interesting Engineering": "S",
+  "Newstalk ZB": "LR",
+  "Iran International": "NR",
+  "LeedsLive": "C",
+  "Pulse": "NR",
+  "Retail Dive": "C",
+  "WNYW - Fox 5 -New York": "C",
+  "Mental Floss": "C",
+  "WPIX 11": "C",
+  "Winnipeg Free Press": "C",
+  "Las Vegas Review Journal": "LR",
+  "Colorado Springs Gazette": "LR",
+  "Manchester Union leader": "LR",
+  "KUSI-TV": "C",
+  "TechRadar": "NR",
+  "WTTG - Fox 5 - DC": "C",
+  "The Federalist": "R",
+  "Twitchy": "R",
+  "Bearing Arms": "R",
+  "Fortune": "LR",
+  "Newsweek": "LR",
+  "GeekWire": "C",
+  "The Guardian US": "LL",
+  "American Council on Science and Health (ACSH)": "LR",
+  "KSAZ - Fox 10 Phoenix": "C",
+  "Stoke-On-Trent Live": "C",
+  "Universe Today": "S",
+  "Irish Examiner": "LL",
+  "The Bulwark": "LR",
+  "The Conversation": "C",
+  "Hacker News": "C",
+  "MakeUseOf": "C",
+  "Newsbusters": "R",
+  "Organiser": "R",
+  "The Record": "NR",
+  "Glasgow Live": "C",
+  "Villages-News": "LR",
+  "KDFW - Fox 4 - Dallas-Fort Worth": "C",
+  "Williamsport Sun-Gazette": "LR",
+  "Jewish News Syndicate": "LR",
+  "Independent Online": "C",
+  "GOV.UK": "P",
+  "Bangkok Post": "LR",
+  "WAGA - Fox 5 - Atlanta": "C"
+ },
+ "QUESTIONABLE": [
+  "Breitbart",
+  "Economic Times",
+  "Fox News",
+  "GB News",
+  "Hindustan Times",
+  "NDTV",
+  "The Federalist"
+ ],
+ "COVERAGE": {
+  "netanyahu-offers-eisenkot-turn-prime-minister-unity": [
+   [
+    "Haaretz",
+    "27 Nov",
+    "https://www.haaretz.com/israel-news/israel-politics/2026-11-27/ty-article/.premium/eisenkot-says-likud-dragged-out-unity-talks-vows-to-form-government-in-8-days/000001a2-1d6d-d0a2-afb7-5f7f5caf0000",
+    "Eisenkot says Netanyahu's Likud dragged out unity talks, vows to form government in 8 days"
+   ],
+   [
+    "Hindustan Times",
+    "28 Nov",
+    "https://www.hindustantimes.com/world-news/netanyahu-weighs-rotating-premiership-with-eisenkot-to-break-israel-s-political-deadlock-report-101795823657826.html",
+    "Netanyahu weighs rotating premiership with Eisenkot to break Israel’s political deadlock: Report"
+   ],
+   [
+    "Indian Express",
+    "28 Nov",
+    "https://indianexpress.com/article/world/iran-us-saudi-war-live-updates-indigo-resumes-jeddah-madinah-flights-riyadh-dammam-hormuz-bangladesh-violence-10981886/",
+    "Israel Live Updates: Netanyahu willing to let Eisenkot serve first as PM in proposed unity government"
+   ],
+   [
+    "The Express Tribune",
+    "28 Nov",
+    "https://tribune.com.pk/story/2642845/netanyahu-agrees-to-let-eisenkot-serve-first-as-israeli-premier-in-proposed-unity-government",
+    "Netanyahu agrees to let Eisenkot serve first as Israeli premier in proposed unity government"
+   ],
+   [
+    "Bloomberg",
+    "28 Nov",
+    "https://www.bloomberg.com/news/articles/2026-11-28/netanyahu-willing-to-let-eisenkot-serve-as-pm-first-in-rotation",
+    "Netanyahu Offers to Step Aside in Unity Deal with Eisenkot"
+   ],
+   [
+    "France 24",
+    "28 Nov",
+    "https://www.france24.com/en/middle-east/20261128-netanyahu-says-he-is-willing-to-let-eisenkot-be-israel-s-first-pm-under-rotation-proposal",
+    "Israel's Netanyahu proposes rival Eisenkot serve as first PM in rotating premiership"
+   ],
+   [
+    "RTÉ News",
+    "28 Nov",
+    "https://www.rte.ie/news/2026/1128/1601014-israeli-election/",
+    "Eisenkot invites Netanyahu to immediate coalition talks"
+   ],
+   [
+    "The Straits Times",
+    "28 Nov",
+    "https://www.straitstimes.com/world/middle-east/at-risk-of-losing-power-netanyahu-makes-long-shot-unity-appeal-to-rival-eisenkot",
+    "Eisenkot and Netanyahu to hold coalition talks on Nov 29 after rotating premiership offer"
+   ],
+   [
+    "Al-Monitor",
+    "28 Nov",
+    "https://www.al-monitor.com/originals/2026/11/risk-losing-power-netanyahu-makes-unity-appeal-rival-eisenkot",
+    "At risk of losing power, Netanyahu makes unity appeal to rival Eisenkot"
+   ],
+   [
+    "The Hindu",
+    "28 Nov",
+    "https://www.thehindu.com/news/international/at-risk-of-losing-power-netanyahu-makes-long-shot-unity-appeal-to-rival-eisenkot/article71755606.ece",
+    "At risk of losing power, Netanyahu makes long-shot unity appeal to rival Eisenkot"
+   ],
+   [
+    "Euronews",
+    "28 Nov",
+    "https://www.euronews.com/2026/11/28/netanyahu-willing-to-let-eisenkot-serve-first-as-pm-in-unity-government",
+    "Netanyahu and Eisenkot agree to meet for coalition talks on Sunday"
+   ],
+   [
+    "Sky News",
+    "28 Nov",
+    "https://news.sky.com/story/netanyahu-offers-to-step-down-and-let-eisenkot-rule-first-13617758",
+    "Benjamin Netanyahu offers to step down"
+   ],
+   [
+    "The Jerusalem Post",
+    "28 Nov",
+    "https://www.jpost.com/israel-news/politics-and-diplomacy/article-916389",
+    "Netanyahu agrees to serve under Eisenkot as alternate prime minister in proposed unity deal"
+   ],
+   [
+    "The West Australian",
+    "28 Nov",
+    "https://thewest.com.au/politics/netanyahu-appeals-to-rival-for-israeli-unity-government-c-23226444",
+    "Netanyahu appeals to rival for Israel unity government"
+   ],
+   [
+    "Daily Mail",
+    "28 Nov",
+    "https://www.dailymail.com/news/article-16329243/Netanyahu-offers-step-Israels-prime-minister.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+    "Netanyahu offers to step down as Israel's prime minister in a bid for a power sharing deal"
+   ],
+   [
+    "NDTV",
+    "28 Nov",
+    "https://www.ndtv.com/world-news/to-see-how-serious-it-is-after-netanyahus-coalition-offer-eisenkot-ready-for-talks-12390490#publisher=newsstand",
+    "\"To See How Serious It Is\": After Netanyahu's Coalition Offer, Eisenkot Ready For Talks"
+   ],
+   [
+    "Jewish News Syndicate",
+    "28 Nov",
+    "https://www.jns.org/news/israel-news/netanyahu-offers-eisenkot-first-turn-as-prime-minister-in-unity-government",
+    "Netanyahu offers Eisenkot first turn as prime minister in unity government"
+   ],
+   [
+    "The Guardian",
+    "28 Nov",
+    "https://www.theguardian.com/world/2026/nov/28/benjamin-netanyahu-offers-rotate-israeli-premiership-with-main-rival-gadi-eisenkot",
+    "Eisenkot invites Netanyahu to talks after caretaker PM proposes unity government"
+   ],
+   [
+    "Financial Times",
+    "28 Nov",
+    "https://www.ft.com/content/26da81df-9d4c-48d4-b72b-081090948649?syn-25a6b1a6=1",
+    "Netanyahu offers Eisenkot first turn as prime minister in grand coalition bid"
+   ],
+   [
+    "Global News",
+    "28 Nov",
+    "https://globalnews.ca/news/12170291/netanyahu-stepping-down/",
+    "Netanyahu offers to step down, letting Eisenkot lead Israel first"
+   ],
+   [
+    "Political Wire",
+    "28 Nov",
+    "https://politicalwire.com/2026/11/28/netanyahu-offers-rival-lead-in-unity-government/",
+    "Netanyahu Offers Rival Lead in Unity Government"
+   ],
+   [
+    "Off The Press",
+    "28 Nov",
+    "https://offthepress.com/r/185624?c=rss",
+    "Netanyahu offers to temporarily step aside in power-sharing deal with rival Eisenkot"
+   ],
+   [
+    "Japan Times",
+    "28 Nov",
+    "https://www.japantimes.co.jp/news/2026/11/29/world/politics/israel-eisenkot-netanyahu-talks/",
+    "Eisenkot and Netanyahu to hold coalition talks Sunday after rotating PM offer"
+   ],
+   [
+    "Washington Post",
+    "28 Nov",
+    "https://www.washingtonpost.com/world/2026/11/28/benjamin-netanyahu-offers-let-gadi-eisenkot-lead-first-unity-government/",
+    "Israel’s Netanyahu offers to let Eisenkot lead first in power-sharing government"
+   ],
+   [
+    "GB News",
+    "28 Nov",
+    "https://www.gbnews.com/news/world/benjamin-netanyahu-stand-down-israeli-prime-minister-election-defeat-gadi-eisenkot",
+    "Benjamin Netanyahu to stand down as Israeli prime minister after suffering election defeat"
+   ],
+   [
+    "The New York Times",
+    "28 Nov",
+    "https://www.nytimes.com/2026/11/28/world/middleeast/israel-netanyahu-eisenkot-unity-government.html",
+    "Netanyahu, Under Pressure, Offers Rival Lead in Unity Government"
+   ],
+   [
+    "Economic Times",
+    "29 Nov",
+    "https://economictimes.indiatimes.com/news/international/world-news/netanyahu-says-he-is-willing-to-step-aside-as-israeli-pm-and-let-gadi-eisenkot-lead-unity-government-first/articleshow/136257880.cms",
+    "Netanyahu offers to step aside in Israel power deal"
+   ],
+   [
+    "Breitbart",
+    "29 Nov",
+    "https://www.breitbart.com/politics/2026/11/28/netanyahu-offers-rival-first-turn-as-pm-to-avert-existential-danger/",
+    "Netanyahu Offers Rival First Turn as PM to Avert ‘Existential Danger'"
+   ],
+   [
+    "Rappler",
+    "29 Nov",
+    "https://www.rappler.com/world/middle-east/israel-netanyahu-unity-appeal-eisenkot/",
+    "At risk of losing power, Netanyahu makes unity appeal to rival Eisenkot"
+   ]
+  ],
+  "iran-used-musks-starlink-system-attacks-forces": [
+   [
+    "The Jerusalem Post",
+    "28 Nov",
+    "https://www.jpost.com/international/internationalrussia-ukraine-war/article-916388",
+    "Ukraine used Israeli technology for major attack on Russia amid Starlink speed limit - report"
+   ],
+   [
+    "Techmeme",
+    "28 Nov",
+    "https://www.techmeme.com/261128/p10#a261128p10",
+    "Sources: Iran used Starlink to help wage attacks on US forces early in the war; SpaceX later imposed new restrictions and paused its Indirect Reselling Program (Washington Post)"
+   ],
+   [
+    "Hindustan Times",
+    "28 Nov",
+    "https://www.hindustantimes.com/world-news/us-news/iran-using-starlink-internet-to-launch-attacks-on-us-left-elon-musk-fuming-report-101795900446034.html",
+    "Iran used Starlink internet to attack the US, report claims; it left Elon Musk 'fuming'"
+   ],
+   [
+    "Political Wire",
+    "28 Nov",
+    "https://politicalwire.com/2026/11/28/iran-used-elon-musks-starlink-to-attack-u-s/",
+    "Iran Used Elon Musk’s Starlink to Attack U.S."
+   ],
+   [
+    "Bloomberg",
+    "28 Nov",
+    "https://www.bloomberg.com/news/audio/2026-11-28/netanyahu-s-offer-wpt-iran-used-starlink-in-attacks-against-us",
+    "Netanyahu's Offer, WPT: Iran Used Starlink in Attacks Against US"
+   ],
+   [
+    "End Time Headlines",
+    "28 Nov",
+    "https://endtimeheadlines.org/2026/11/iran-used-elon-musks-starlink-to-help-wage-attacks-against-us/",
+    "Iran used Elon Musk’s Starlink to help wage attacks against US"
+   ],
+   [
+    "TechCrunch",
+    "28 Nov",
+    "https://techcrunch.com/2026/11/28/iran-reportedly-used-starlink-in-military-operations-against-u-s/",
+    "Iran reportedly used Starlink in military operations against U.S."
+   ],
+   [
+    "Japan Times",
+    "28 Nov",
+    "https://www.japantimes.co.jp/news/2026/11/29/world/iran-starlink-us-attacks/",
+    "Iran used Starlink in attacks on U.S. forces, report says"
+   ],
+   [
+    "CNBC",
+    "28 Nov",
+    "https://www.cnbc.com/2026/11/28/elon-musk-starlink-us-iran-war.html",
+    "Iran used Elon Musk's Starlink in attacks on U.S. forces, Washington Post reports"
+   ],
+   [
+    "The Straits Times",
+    "28 Nov",
+    "https://www.straitstimes.com/world/iran-used-starlink-in-attacks-on-us-forces-washington-post-reports",
+    "Iran used Musk’s Starlink in attacks on US forces: Washington Post"
+   ],
+   [
+    "The West Australian",
+    "29 Nov",
+    "https://thewest.com.au/news/conflict/iran-used-starlink-in-attacks-on-us-washington-post-c-23226998",
+    "Iran used Starlink in attacks on US, Washington Post"
+   ],
+   [
+    "Fortune",
+    "29 Nov",
+    "https://fortune.com/2026/11/28/iran-spacex-starlink-drone-attacks-elon-musk-pentagon-lucas/",
+    "Iran used SpaceX’s Starlink to command its forces and oversee drone attacks, while Musk fumed about Pentagon’s use of a cheaper service, report says"
+   ],
+   [
+    "The Hindu",
+    "29 Nov",
+    "https://www.thehindu.com/news/international/iran-used-starlink-in-attacks-on-us-forces-report/article71756732.ece",
+    "Iran used Starlink in attacks on U.S. forces: report"
+   ],
+   [
+    "Investing.com",
+    "29 Nov",
+    "https://www.investing.com/news/stock-market-news/iran-used-starlink-in-attacks-on-us-forces-washington-post-reports-5054432",
+    "Iran used Starlink in attacks on US forces, Washington Post reports"
+   ],
+   [
+    "Economic Times",
+    "29 Nov",
+    "https://economictimes.indiatimes.com/news/defence/iran-used-elon-musks-starlink-in-attacks-on-us-forces-washington-post-reports/articleshow/136257930.cms",
+    "Iran used Musk's Starlink to attack US, report claims"
+   ],
+   [
+    "Al-Monitor",
+    "29 Nov",
+    "https://www.al-monitor.com/originals/2026/11/iran-used-starlink-attacks-us-forces-washington-post-reports",
+    "Iran used Starlink in attacks on US forces, Washington Post reports"
+   ],
+   [
+    "Middle East Eye",
+    "29 Nov",
+    "https://www.middleeasteye.net/live-blog/live-blog-update/iran-used-musks-starlink-system-attacks-us-forces-report-says",
+    "Iran used Musk's Starlink system in attacks on US forces, report says"
+   ],
+   [
+    "RTÉ News",
+    "29 Nov",
+    "https://www.rte.ie/news/2026/1129/1601026-iran-starlink-musk/",
+    "Iran used Elon Musk's Starlink in attacks on US - reports"
+   ],
+   [
+    "NDTV",
+    "29 Nov",
+    "https://www.ndtv.com/world-news/us-iran-war-tehran-used-starlink-starshield-in-attacks-on-us-forces-elon-musk-was-enraged-report-12391013#publisher=newsstand",
+    "Musk Was 'Enraged' After Iran Used Starlink To Attack US Forces: Report"
+   ],
+   [
+    "Off The Press",
+    "29 Nov",
+    "https://offthepress.com/r/185667?c=rss",
+    "Elon Musk furious to learn Iran used Starlink to attack US troops"
+   ],
+   [
+    "India Today",
+    "29 Nov",
+    "https://www.indiatoday.in/world/story/iran-starlink-use-military-operations-us-forces-drone-report-3049442-2026-11-29?utm_source=rss",
+    "Iran used Starlink for military ops against US forces, left Elon Musk livid: Report"
+   ],
+   [
+    "7NEWS",
+    "29 Nov",
+    "https://7news.com.au/news/conflict/elon-musks-starlink-service-used-by-iran-to-attack-us-forces-during-war-report-claims--c-23227209",
+    "Elon Musk’s Starlink service used by Iran to attack US forces during war, report claims"
+   ],
+   [
+    "Livemint",
+    "29 Nov",
+    "https://www.livemint.com/companies/news/usiran-war-tehran-reportedly-used-starlink-internet-service-to-attack-us-forces-musk-fumed-over-unauthorised-use-11795927102744.html",
+    "US-Iran war: Tehran reportedly used Starlink internet service to attack US forces; Musk fumed over unauthorised use"
+   ],
+   [
+    "Rappler",
+    "29 Nov",
+    "https://www.rappler.com/world/middle-east/iran-used-starlink-attacks-usa-forces/",
+    "Iran used Starlink in attacks on US forces, Washington Post reports"
+   ],
+   [
+    "Daily Mail",
+    "29 Nov",
+    "https://www.dailymail.com/news/article-16329753/Musk-furious-Iran-Russia-exploit-Starlink.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+    "Musk furious as Iran and Russia exploit Starlink to attack US and Ukrainian forces, fires at least two executives"
+   ]
+  ],
+  "spain-heads-polls-election-bring-far-right": [
+   [
+    "RTÉ News",
+    "27 Nov",
+    "https://www.rte.ie/news/2026/1127/1600889-sanchez-spain-elections/",
+    "Spanish PM in bid to beat the right ahead of key poll"
+   ],
+   [
+    "Politico Europe",
+    "28 Nov",
+    "https://www.politico.eu/article/nine-things-you-need-to-read-spanish-election/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+    "9 things you need to read ahead of the Spanish election"
+   ],
+   [
+    "The Straits Times",
+    "28 Nov",
+    "https://www.straitstimes.com/world/europe/vote-in-spain-may-oust-a-hero-of-the-global-left",
+    "Vote in Spain may oust a hero of the global left"
+   ],
+   [
+    "The Guardian",
+    "28 Nov",
+    "https://www.theguardian.com/world/2026/nov/28/spain-vote-election-could-far-right-power-first-time-franco",
+    "Spain to vote in election that could put far right in power for first time since Franco"
+   ],
+   [
+    "DW News",
+    "28 Nov",
+    "https://www.dw.com/en/as-spain-votes-what-could-change-for-europe/a-80035381?maca=en-rss-en-world-4025-xml-mrss",
+    "As Spain votes, what could change for Europe?"
+   ],
+   [
+    "Al Jazeera English",
+    "28 Nov",
+    "https://www.aljazeera.com/video/inside-story/2026/11/28/will-spain-vote-in-the-right-wing-for-the-first-time-in-50-years?traffic_source=rss",
+    "Will Spain vote in the right wing for the first time in 50 years?"
+   ],
+   [
+    "CNA",
+    "29 Nov",
+    "https://www.channelnewsasia.com/world/spain-election-far-right-pedro-sanchez-6590151",
+    "Spain heads to polls with far right in sight of power"
+   ],
+   [
+    "The West Australian",
+    "29 Nov",
+    "https://thewest.com.au/politics/spain-heads-to-polls-with-far-right-in-sight-of-power-c-23227134",
+    "Spain heads to polls with far right in sight of power"
+   ],
+   [
+    "The Hindu",
+    "29 Nov",
+    "https://www.thehindu.com/news/international/spain-heads-to-polls-with-far-right-in-sight-of-power/article71756792.ece",
+    "Spain heads to polls with far right in sight of power"
+   ],
+   [
+    "Rappler",
+    "29 Nov",
+    "https://www.rappler.com/world/europe/spain-elections-updates-november-29-2026/",
+    "Spain heads to polls with far right in sight of power"
+   ],
+   [
+    "The New York Times",
+    "29 Nov",
+    "https://www.nytimes.com/2026/11/29/world/europe/spain-election-what-to-know.html",
+    "Spain’s Far Right Could Break Through in Elections on Sunday: What to Know"
+   ],
+   [
+    "France 24",
+    "29 Nov",
+    "https://www.france24.com/en/europe/20261129-spain-votes-in-election-that-could-see-far-right-vox-act-as-kingmakers",
+    "Spain votes in election that could see far-right Vox enter government"
+   ],
+   [
+    "Washington's Top News (WTOP)",
+    "29 Nov",
+    "https://wtop.com/world/2026/11/spaniards-vote-in-an-election-dominated-by-housing-issues-and-potential-far-right-gains/",
+    "Spaniards vote in an election dominated by housing issues and potential far-right gains"
+   ]
+  ],
+  "costa-rica-bars-un-rapporteur-palestinian-territories": [
+   [
+    "The Hindu",
+    "27 Nov",
+    "https://www.thehindu.com/news/international/costa-rica-bars-entry-to-un-rapporteur-over-links-to-terrorist-acts/article71749582.ece",
+    "Costa Rica bars entry to UN rapporteur over ‘links to terrorist acts’"
+   ],
+   [
+    "Al-Monitor",
+    "27 Nov",
+    "https://www.al-monitor.com/originals/2026/11/costa-rica-bars-un-rapporteur-palestinian-territories-drawing-concern-rights",
+    "Costa Rica bars UN rapporteur on Palestinian territories, drawing concern from rights chief"
+   ],
+   [
+    "Jewish News Syndicate",
+    "27 Nov",
+    "https://www.jns.org/news/world/costa-rica-denies-francesa-albanese-entry-due-to-terror-link-alert",
+    "Costa Rica denies Francesa Albanese entry due to terror link alert"
+   ],
+   [
+    "KABC - Los Angeles News",
+    "27 Nov",
+    "https://abc7chicago.com/post/francesca-albanese-costa-rica-news-special-rapporteur-human-rights-occupied-palestinian-territories-denied-entry/20091846/",
+    "UN rapporteur Albanese in limbo at airport after being denied entry to Costa Rica"
+   ],
+   [
+    "Hindustan Times",
+    "28 Nov",
+    "https://www.hindustantimes.com/world-news/us-news/un-rapporteur-halted-at-costa-rica-airport-to-leave-saturday-101795829938501.html",
+    "UN rapporteur halted at Costa Rica airport to leave Saturday"
+   ],
+   [
+    "MyNorthwest",
+    "28 Nov",
+    "https://mynorthwest.com/world/un-expert-albanese-leaves-costa-rica-after-being-denied-entry-stuck-at-airport/4305563",
+    "UN expert Albanese leaves Costa Rica after being denied entry, stuck at airport"
+   ],
+   [
+    "The Straits Times",
+    "28 Nov",
+    "https://www.straitstimes.com/world/middle-east/un-rapporteur-albanese-arrives-in-mexico-after-costa-rica-barred-her-entry",
+    "UN rapporteur Albanese arrives in Mexico after Costa Rica barred her entry"
+   ],
+   [
+    "The Guardian",
+    "28 Nov",
+    "https://www.theguardian.com/world/2026/nov/28/costa-rica-bars-un-rapporteur-francesca-albanese-palestinian-territories",
+    "Costa Rica bars UN rapporteur on Palestinian territories from entering the country"
+   ],
+   [
+    "The West Australian",
+    "28 Nov",
+    "https://thewest.com.au/news/conflict/un-rapporteur-leaves-costa-rica-after-entry-denied-c-23226482",
+    "UN rapporteur leaves Costa Rica after entry denied"
+   ],
+   [
+    "BBC News",
+    "28 Nov",
+    "https://www.bbc.co.uk/news/articles/c6wy4wkkd97no?at_medium=RSS&at_campaign=rss",
+    "Costa Rica bars UN Special Rapporteur from entering country for award"
+   ],
+   [
+    "Al Jazeera English",
+    "28 Nov",
+    "https://www.aljazeera.com/video/newsfeed/2026/11/28/un-rapporteur-albanese-arrives-in-mexico-after-costa-rica-saga?traffic_source=rss",
+    "UN rapporteur Albanese arrives in Mexico after Costa Rica saga"
+   ],
+   [
+    "RTÉ News",
+    "29 Nov",
+    "https://www.rte.ie/news/world/2026/1129/1601025-un-rapporteur-costa-rica/",
+    "UN rapporteur arrives in Mexico as Costa Rica bars entry"
+   ],
+   [
+    "ABC7chicago.com",
+    "29 Nov",
+    "https://abc7chicago.com/post/francesca-albanese-special-rapporteur-west-bank-gaza-leaves-costa-rica-being-denied-entry-arrives-mexico/20097565/",
+    "UN expert Albanese leaves Costa Rica after being denied entry, stuck at airport"
+   ]
+  ],
+  "myanmar-military-airstrike-kills-least-20-wedding": [
+   [
+    "The Express Tribune",
+    "28 Nov",
+    "https://tribune.com.pk/story/2642832/myanmar-military-airstrike-on-village-school-kills-at-least-30-people-opposition-says",
+    "Myanmar military airstrike on village school kills at least 30 people, opposition says"
+   ],
+   [
+    "Hindustan Times",
+    "28 Nov",
+    "https://www.hindustantimes.com/world-news/airstrike-on-myanmar-wedding-venue-kills-around-20-witnesses-101795874962098.html",
+    "Four Myanmar airstrikes in 3 days leave more than 60 dead"
+   ],
+   [
+    "South China Morning Post",
+    "28 Nov",
+    "https://www.scmp.com/news/asia/southeast-asia/article/3376152/myanmar-air-strike-wedding-venue-kills-20-including-children-witnesses",
+    "Myanmar air strike on wedding venue kills 20, including children: witnesses"
+   ],
+   [
+    "NDTV",
+    "28 Nov",
+    "https://www.ndtv.com/world-news/many-killed-after-airstrike-hits-myanmar-wedding-venue-news-agency-afp-12389021#publisher=newsstand",
+    "At Least 30 Killed In Three Separate Military Airstrikes In Myanmar"
+   ],
+   [
+    "BBC News",
+    "28 Nov",
+    "https://www.bbc.co.uk/news/articles/cm752q30q5leo?at_medium=RSS&at_campaign=rss",
+    "Dozens killed in Myanmar military strikes on wedding venue and school"
+   ],
+   [
+    "The Hindu",
+    "28 Nov",
+    "https://www.thehindu.com/news/international/airstrike-on-myanmar-wedding-venue-kills-around-20-say-witnesses/article71755393.ece",
+    "Airstrike on Myanmar wedding venue kills around 20, say witnesses"
+   ],
+   [
+    "The Guardian",
+    "28 Nov",
+    "https://www.theguardian.com/world/2026/nov/28/myanmar-military-airstrikes-on-wedding-and-market-kill-dozens",
+    "Myanmar military airstrikes on wedding and market kill at least 30"
+   ],
+   [
+    "Daily Mail",
+    "28 Nov",
+    "https://www.dailymail.com/news/article-16329541/At-30-dead-Myanmar-military-strikes-school-wedding-venue.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+    "At least 30 dead in Myanmar military strikes on school and wedding venue"
+   ],
+   [
+    "Winnipeg Free Press",
+    "29 Nov",
+    "https://www.winnipegfreepress.com/world/2026/11/29/myanmar-opposition-groups-report-more-than-70-killed-in-military-airstrikes",
+    "Myanmar opposition groups report more than 70 killed in military airstrikes"
+   ]
+  ],
+  "u-encouraged-iraq-venezuela-leave-opec-sources": [
+   [
+    "Daily Maverick",
+    "27 Nov",
+    "https://www.dailymaverick.co.za/article/2026-11-27-us-pushed-venezuela-iraq-to-consider-leaving-opec-sources-say/",
+    "US pushed Venezuela, Iraq to consider leaving OPEC, sources say"
+   ],
+   [
+    "Benzinga",
+    "27 Nov",
+    "https://www.benzinga.com/trading-ideas/movers/26/11/63669011/whats-going-on-with-chevron-stock-on-friday",
+    "What's Going On With Chevron Stock On Friday?"
+   ],
+   [
+    "Oilprice.com",
+    "27 Nov",
+    "https://oilprice.com/Latest-Energy-News/World-News/US-Pushed-Iraq-and-Venezuela-to-Consider-Quitting-OPEC-Sources-Say.html",
+    "U.S. Encouraged Iraq and Venezuela to Leave OPEC, Sources Say"
+   ],
+   [
+    "The Wall Street Journal",
+    "27 Nov",
+    "https://www.wsj.com/business/energy-oil/oil-prices-rise-ahead-of-opec-meeting-as-middle-east-supply-risks-persist-63fbb550?mod=pls_whats_news_us_business_f",
+    "Oil Futures Settle Lower Ahead of OPEC+ Policy Meeting"
+   ],
+   [
+    "Iran International",
+    "28 Nov",
+    "https://www.iranintl.com/en/202611280097",
+    "OPEC+ set to keep oil output targets steady amid Iran war uncertainty"
+   ],
+   [
+    "The Straits Times",
+    "29 Nov",
+    "https://www.straitstimes.com/world/opec-braces-itself-for-difficult-2027-oil-output-talks",
+    "OPEC+ braces itself for difficult 2027 oil output talks"
+   ]
+  ],
+  "dwp-confirms-cyber-attack-caused-benefits-system": [
+   [
+    "Computer Weekly",
+    "27 Nov",
+    "https://www.computerweekly.com/news/366655538/Investigation-underway-into-DWP-cyber-security-incident-as-services-taken-offline",
+    "Investigation underway into DWP cyber incident as services taken offline"
+   ],
+   [
+    "The Register",
+    "27 Nov",
+    "https://www.theregister.com/security/2026/11/27/british-social-security-system-techies-yank-services-offline-following-cyber-incident/5312522",
+    "British social security system techies yank services offline following 'cyber incident'"
+   ],
+   [
+    "City AM",
+    "27 Nov",
+    "https://www.cityam.com/dwp-takes-services-offline-after-cyber-incident/",
+    "DWP takes services offline after cyber incident"
+   ],
+   [
+    "The Guardian",
+    "27 Nov",
+    "https://www.theguardian.com/society/2026/nov/27/callout-dwp-cyber-incident-benefits-pensions-offline-uk",
+    "Tell us: have you been affected by the DWP ‘cyber incident’"
+   ],
+   [
+    "Guido Fawkes",
+    "27 Nov",
+    "https://order-order.com/2026/11/27/mcfadden-no-evidence-personal-details-compromised-by-serious-dwp-cyber-incident/",
+    "McFadden: ‘No Evidence’ Personal Details Compromised by ‘Serious’ DWP Cyber Incident"
+   ],
+   [
+    "North Wales Live",
+    "28 Nov",
+    "https://www.dailypost.co.uk/news/north-wales-news/dwp-cyber-incident-pensions-benefits-34980345",
+    "DWP cyber incident - pensions and benefits services remain down"
+   ],
+   [
+    "Daily Mail",
+    "28 Nov",
+    "https://www.dailymail.com/news/article-16328537/DWP-cyber-incident-probably-attack-former-UK-tech-chief.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+    "DWP cyber incident 'is probably an attack' says former UK tech chief as millions lose access to online benefits and pensions services"
+   ],
+   [
+    "Evening Standard",
+    "28 Nov",
+    "https://www.standard.co.uk/news/politics/government-universal-credit-b1306806.html",
+    "Pensions and benefits services remain down after ‘cyber incident’"
+   ],
+   [
+    "BBC News",
+    "28 Nov",
+    "https://www.bbc.co.uk/sounds/play/p0ppgzkm?at_medium=RSS&at_campaign=rss",
+    "Newscast"
+   ],
+   [
+    "RTÉ News",
+    "28 Nov",
+    "https://www.rte.ie/news/uk/2026/1128/1601012-uk-cyber-incident/",
+    "UK pensions confirms it was targeted in cyber-attack"
+   ],
+   [
+    "The Straits Times",
+    "28 Nov",
+    "https://www.straitstimes.com/world/europe/uk-pensions-department-hit-by-cyber-incident",
+    "UK pensions department confirms it was hit by cyber attack"
+   ],
+   [
+    "Daily Mirror",
+    "28 Nov",
+    "https://www.mirror.co.uk/news/uk-news/dwp-attack-hack-universal-credit-37925565",
+    "DWP confirms it was targeted by cyber attack as benefit services taken offline"
+   ],
+   [
+    "Financial Times",
+    "28 Nov",
+    "https://www.ft.com/content/59a87442-51ad-47b7-ba11-e36876456fd4?syn-25a6b1a6=1",
+    "UK Department for Work and Pensions hit by cyber attack"
+   ],
+   [
+    "GOV.UK",
+    "28 Nov",
+    "https://www.gov.uk/government/news/temporary-disruption-to-some-dwp-online-services",
+    "Temporary disruption to some DWP online services"
+   ],
+   [
+    "Liverpool Echo",
+    "28 Nov",
+    "https://www.liverpoolecho.co.uk/news/uk-world-news/dwp-makes-major-announcement-after-34981738",
+    "DWP makes major announcement after cyber attack"
+   ],
+   [
+    "Metro",
+    "29 Nov",
+    "https://metro.co.uk/2026/11/29/dwp-services-still-offline-48-hours-cyber-attack-29826605/",
+    "DWP services are still offline more than 48 hours after cyber attack"
+   ]
+  ],
+  "military-repelled-drones-airbase-month-ft": [
+   [
+    "Financial Times",
+    "28 Nov",
+    "https://www.ft.com/content/57795d58-2b9e-45cb-81e3-6c63aee434a4?syn-25a6b1a6=1",
+    "US military repelled drones at RAF base"
+   ],
+   [
+    "The Straits Times",
+    "28 Nov",
+    "https://www.straitstimes.com/world/europe/us-military-repelled-drones-at-uk-airbase-this-month-ft-reports",
+    "US military repelled drones at UK airbase this month, FT reports"
+   ],
+   [
+    "Al-Monitor",
+    "28 Nov",
+    "https://www.al-monitor.com/originals/2026/11/us-military-repelled-drones-uk-airbase-month-ft-reports",
+    "US military repelled drones at UK airbase this month, FT reports"
+   ],
+   [
+    "Haaretz",
+    "28 Nov",
+    "https://www.haaretz.com/world-news/europe/2026-11-28/ty-article/.premium/report-about-half-a-dozen-drones-repelled-near-u-k-base-earlier-this-month/000001a2-20d3-d62f-a5ff-efdb169f0000",
+    "Report: U.S. forces repelled drones nearing British airbase earlier this month"
+   ],
+   [
+    "Hindustan Times",
+    "28 Nov",
+    "https://www.hindustantimes.com/world-news/us-news/us-army-repelled-drones-at-uk-airbase-in-november-iran-links-suspected-report-101795850228188.html",
+    "US army repelled drones at UK airbase in November; Iran links suspected: Report"
+   ],
+   [
+    "GB News",
+    "28 Nov",
+    "https://www.gbnews.com/news/raf-lakenheath-drones-half-a-dozen",
+    "US forces at RAF Lakenheath intercepted about half a dozen drones after emergency alert"
+   ],
+   [
+    "Investing.com",
+    "28 Nov",
+    "https://www.investing.com/news/economy-news/us-military-repelled-drones-at-uk-airbase-iran-suspected-of-involvement--ft-5054231",
+    "U.S. military repelled drones at UK airbase, Iran suspected of involvement - FT"
+   ],
+   [
+    "Iran International",
+    "28 Nov",
+    "https://www.iranintl.com/en/202611281061",
+    "US repels drones suspected of Iran links at UK air base – FT"
+   ],
+   [
+    "The Herald",
+    "28 Nov",
+    "https://www.heraldscotland.com/news/26771324.us-repels-suspected-iran-linked-drones-uk-raf-base/?ref=rss",
+    "US forces repel drones with suspected links to Iran at British air base"
+   ],
+   [
+    "NewsNation",
+    "28 Nov",
+    "https://www.newsnationnow.com/world/drones-iran-swarm-us-base/",
+    "Drones attempted to swarm US base earlier this month: Report"
+   ],
+   [
+    "Washington Post",
+    "28 Nov",
+    "https://www.washingtonpost.com/world/2026/11/28/us-military-repelled-drone-incursion-british-air-base/",
+    "U.S. repelled drone incursion at British air base"
+   ],
+   [
+    "Evening Standard",
+    "28 Nov",
+    "https://www.standard.co.uk/news/politics/raf-lakenheath-us-air-force-financial-times-raf-iranian-b1306822.html",
+    "US forces repelled suspected ‘Iranian drone attack’ at RAF base"
+   ],
+   [
+    "Daily Mail",
+    "28 Nov",
+    "https://www.dailymail.com/news/article-16328589/US-military-repelled-swarm-six-suspected-Iranian-drones-British-RAF-base-carrying-weapons.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+    "US military repelled swarm of six suspected Iranian drones at British RAF base that may have been carrying weapons"
+   ],
+   [
+    "Legal Insurrection",
+    "28 Nov",
+    "https://legalinsurrection.com/2026/11/u-s-military-defended-uk-airbase-from-suspected-iranian-drone-swarm/?utm_source=rss&utm_medium=rss&utm_campaign=u-s-military-defended-uk-airbase-from-suspected-iranian-drone-swarm",
+    "U.S. Military Defended UK Airbase from Suspected Iranian Drone Swarm"
+   ],
+   [
+    "Fox News",
+    "29 Nov",
+    "https://www.foxnews.com/world/us-forces-repel-suspected-iranian-drone-incursion-british-air-base",
+    "US forces reportedly repel suspected Iranian drone incursion at British air base"
+   ],
+   [
+    "New York Post",
+    "29 Nov",
+    "https://nypost.com/2026/11/28/us-news/us-forces-respond-to-suspected-iranian-drone-activity-at-uk-air-base/",
+    "US forces respond to suspected Iranian drone activity at UK air base"
+   ]
+  ],
+  "huw-edwards-appear-channel-4-documentary-addressing": [
+   [
+    "Daily Mirror",
+    "27 Nov",
+    "https://www.mirror.co.uk/news/politics/huw-edwards-documentary-channel4-tv-37921041",
+    "Huw Edwards documentary row grows as PM has 'no interest' in hearing from disgraced newsreader"
+   ],
+   [
+    "HuffPost UK",
+    "27 Nov",
+    "https://www.huffingtonpost.co.uk/entry/channel-4-huw-edwards-no10_uk_6b096ca0e4b01f494a038c06",
+    "No.10 Slaps Down Channel 4 Documentary On Huw Edwards' Fall From Grace"
+   ],
+   [
+    "Channel 4 News",
+    "27 Nov",
+    "https://www.channel4.com/news/huw-edwards-campaigners-hit-out-at-planned-documentary-following-disgraced-sex-offender",
+    "Huw Edwards: Campaigners hit out at planned documentary following disgraced sex offender"
+   ],
+   [
+    "North Wales Live",
+    "28 Nov",
+    "https://www.dailypost.co.uk/news/north-wales-news/channel-4-defends-huw-edwards-34979744",
+    "Channel 4 defends Huw Edwards documentary amid backlash"
+   ],
+   [
+    "Evening Standard",
+    "28 Nov",
+    "https://www.standard.co.uk/news/uk/huw-edwards-bbc-british-the-sun-b1306799.html",
+    "Huw Edwards documentary does not entitle him to redemption, Channel 4 says"
+   ],
+   [
+    "The Guardian",
+    "28 Nov",
+    "https://www.theguardian.com/media/2026/nov/28/channel-4-defends-controversial-huw-edwards-documentary",
+    "Channel 4 defends controversial Huw Edwards documentary"
+   ],
+   [
+    "BBC News",
+    "28 Nov",
+    "https://www.bbc.co.uk/news/articles/c5gm3z8y0nxdo?at_medium=RSS&at_campaign=rss",
+    "Channel 4 executive defends Huw Edwards documentary"
+   ],
+   [
+    "Daily Mail",
+    "28 Nov",
+    "https://www.dailymail.com/news/article-16328599/Channel-4-Huw-Edwards-film-Broadcaster-documentary-public-interest.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+    "Channel 4 refuses to back down on Huw Edwards film: Broadcaster says documentary is in public interest as it compares shamed presenter to 'murderers, terrorists and dictators'"
+   ],
+   [
+    "The Sun",
+    "28 Nov",
+    "https://www.thesun.co.uk/news/41193141/tesco-boots-boycott-huw-edwards-doc/",
+    "Firms including Tesco and Boots WON’T advertise during Huw Edwards’ C4 doc despite running ads in same slot last week"
+   ],
+   [
+    "Sky News",
+    "29 Nov",
+    "https://news.sky.com/story/sexual-abuse-survivors-call-for-channel-4-to-cancel-huw-edwards-documentary-13617861",
+    "Sexual abuse survivors call for Channel 4 to cancel Huw Edwards documentary"
+   ]
+  ],
+  "president-trump-attributes-damage-east-potomac-golf": [
+   [
+    "American Wire News",
+    "28 Nov",
+    "https://americanwirenews.com/act-of-god-trump-announces-dc-golf-links-tied-up-in-court-destroyed-by-storm/",
+    "‘Act of God’: Trump announces DC golf links tied up in court ‘DESTROYED’ by storm"
+   ],
+   [
+    "BizPac Review",
+    "28 Nov",
+    "https://www.bizpacreview.com/2026/11/28/act-of-god-trump-announces-dc-golf-links-tied-up-in-court-destroyed-by-storm-1669164/",
+    "‘Act of God’: Trump announces DC golf links tied up in court ‘DESTROYED’ by storm"
+   ],
+   [
+    "Daily Mail",
+    "28 Nov",
+    "https://www.dailymail.com/news/article-16328881/donald-trump-golf-course-god-lawsuit.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+    "Trump declares storm an 'Act of God' as he claims it has 'obliterated' golf course site and demands judge back down"
+   ],
+   [
+    "Mother Jones",
+    "28 Nov",
+    "https://www.motherjones.com/politics/2026/11/trump-potomac-golf-course-storm-noreaster-blackouts-trash-island/",
+    "Trump Celebrates Devastating Holiday Storm As a Chance to Build His New Golf Course"
+   ],
+   [
+    "Political Wire",
+    "28 Nov",
+    "https://politicalwire.com/2026/11/28/trump-seizes-on-storm-to-revive-golf-plans/",
+    "Trump Seizes On Storm to Revive Golf Plans"
+   ],
+   [
+    "The Hill",
+    "29 Nov",
+    "https://thehill.com/homenews/administration/6246374-trump-pressures-judge-dc-golf/",
+    "Trump says ‘act of God’ flooded DC golf course, continues to pressure federal judge to authorize his renovation"
+   ],
+   [
+    "NBC News",
+    "29 Nov",
+    "https://www.nbcnews.com/politics/donald-trump/trump-says-flooding-east-potomac-golf-course-push-courts-allow-renovat-rcna611736",
+    "Trump says flooding at East Potomac golf course should push courts to allow renovations"
+   ]
+  ],
+  "american-airlines-planes-clip-wings-while-taxiing": [
+   [
+    "GB News",
+    "27 Nov",
+    "https://www.gbnews.com/news/us/american-airlines-jet-contact-washington-dc-airport",
+    "Two American Airlines jets make contact at Washington DC airport sparking investigation"
+   ],
+   [
+    "KDFW - Fox 4 - Dallas-Fort Worth",
+    "28 Nov",
+    "https://www.fox4news.com/news/dallas-bound-american-airlines-flight-clips-wings-another-plane-reagan-national",
+    "Dallas-bound American Airlines flight clips wings with another plane at Reagan National"
+   ],
+   [
+    "WTTG - Fox 5 - DC",
+    "28 Nov",
+    "https://www.fox5dc.com/news/american-airlines-planes-clip-wings-reagan-national-airport",
+    "2 American Airlines planes clip wings while taxiing at Reagan National Airport"
+   ],
+   [
+    "Breitbart",
+    "28 Nov",
+    "https://www.breitbart.com/economy/2026/11/27/two-american-airlines-planes-clip-wings-reagan-national-airport/",
+    "Two American Airlines Planes Clip Wings on Tarmac at Reagan National Airport"
+   ],
+   [
+    "The Straits Times",
+    "28 Nov",
+    "https://www.straitstimes.com/world/united-states/2-american-airlines-jets-clip-wings-at-washingtons-reagan-airport",
+    "2 American Airlines jets clip wings at Washington’s Reagan airport"
+   ],
+   [
+    "WGN News",
+    "28 Nov",
+    "https://wgntv.com/news/two-american-airlines-jets-clip-wings-while-taxiing-at-reagan-national-airport/",
+    "Two American Airlines jets clip wings while taxiing at Reagan National Airport"
+   ],
+   [
+    "WJW - Cleveland News",
+    "28 Nov",
+    "https://fox8.com/news/two-american-airlines-jets-clip-wings-while-taxiing-at-reagan-national-airport/",
+    "Two American Airlines jets clip wings while taxiing at Reagan National Airport"
+   ],
+   [
+    "WFLA - Tampa Bay",
+    "28 Nov",
+    "https://www.wfla.com/news/national/two-american-airlines-jets-clip-wings-while-taxiing-at-reagan-national-airport/",
+    "Two American Airlines jets clip wings while taxiing at Reagan National Airport"
+   ],
+   [
+    "Seeking Alpha",
+    "28 Nov",
+    "https://seekingalpha.com/news/4677123-american-airlines-planes-collide-reagan-airport?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+    "American Airlines planes clip wings at Reagan Airport before takeoff"
+   ]
+  ],
+  "mexico-files-formal-complaint-dea-tip-line": [
+   [
+    "CityNews Kitchener",
+    "27 Nov",
+    "https://kitchener.citynews.ca/2026/11/27/mexico-files-formal-complaint-to-us-over-dea-tip-line/",
+    "Mexico’s government is slamming a DEA crime tip line as foreign interference. Others are thrilled."
+   ],
+   [
+    "CBS News",
+    "27 Nov",
+    "https://www.cbsnews.com/news/us-opens-hotline-tips-cartels-angering-mexico/",
+    "U.S. opens hotline for tips about cartels, angering Mexico"
+   ],
+   [
+    "Washington Post",
+    "27 Nov",
+    "https://www.washingtonpost.com/world/2026/11/27/mexico-condemns-dea-tip-line-asking-people-report-corrupt-officials-sinaloa/",
+    "Mexico condemns DEA tip line asking people to report corrupt officials in Sinaloa"
+   ],
+   [
+    "PBS NewsHour",
+    "27 Nov",
+    "https://www.pbs.org/newshour/world/mexicos-government-is-slamming-a-dea-crime-tip-line-as-foreign-interference-others-are-thrilled",
+    "Mexico's government is slamming a DEA crime tip line as foreign interference. Others are thrilled."
+   ],
+   [
+    "Euronews",
+    "28 Nov",
+    "https://www.euronews.com/2026/11/28/us-hotline-to-report-cartel-activities-slammed-as-foreign-interference-by-mexico",
+    "US hotline to report cartel activities slammed as foreign interference by Mexico"
+   ],
+   [
+    "American Wire News",
+    "28 Nov",
+    "https://americanwirenews.com/clash-over-cartel-tips-mexican-president-slams-dea-reporting-line/",
+    "Clash over cartel tips: Mexican president slams DEA reporting line"
+   ],
+   [
+    "BizPac Review",
+    "28 Nov",
+    "https://www.bizpacreview.com/2026/11/28/clash-over-cartel-tips-mexican-president-slams-dea-reporting-line-1669143/",
+    "Clash over cartel tips: Mexican president slams DEA reporting line"
+   ],
+   [
+    "Daily Caller",
+    "28 Nov",
+    "https://dailycaller.com/2026/11/28/new-united-states-drug-enforcement-agency-tip-line-mexico-prompts-diplomatic-rebuke-claudia-sheinbaum",
+    "Mexican President Blasts DEA, Says New Narcoterrorism Hotline Is ‘Interference’ In Her Country’s Affairs"
+   ]
+  ]
+ },
+ "META": {
+  "editionId": "2026-11-29",
+  "dateLabel": "Sunday 29 November 2026",
+  "range": "27–29 Nov",
+  "rangeLong": "27–29 November 2026",
+  "lastRun": "29 Nov 2026, 07:57",
+  "digest": [
+   "Netanyahu offers Eisenkot first turn as prime minister in unity government (Jewish News Syndicate)",
+   "Iran used Musk's Starlink system in attacks on US forces, report says (Middle East Eye)",
+   "DWP services remain offline days after cyber attack (Metro)",
+   "US military repelled drones at UK airbase this month, FT reports (Al-Monitor)"
+  ],
+  "generated": "automatic",
+  "articlePolicy": "source-based-v1",
+  "writer": "local-qwen"
+ },
+ "LEGACY_IDS": {}
+}
