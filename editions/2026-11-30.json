@@ -1,0 +1,2393 @@
+{
+ "TOPICS": [
+  {
+   "id": "uk",
+   "label": "UK"
+  },
+  {
+   "id": "world",
+   "label": "World"
+  },
+  {
+   "id": "science",
+   "label": "Science"
+  },
+  {
+   "id": "tech",
+   "label": "Tech"
+  },
+  {
+   "id": "business",
+   "label": "Business"
+  },
+  {
+   "id": "finance",
+   "label": "Finance"
+  }
+ ],
+ "CATS": {
+  "uk": {
+   "label": "UK news",
+   "topic": "uk"
+  },
+  "world": {
+   "label": "World news",
+   "topic": "world"
+  },
+  "science": {
+   "label": "Science",
+   "topic": "science"
+  },
+  "tech": {
+   "label": "Tech",
+   "topic": "tech"
+  },
+  "business": {
+   "label": "Business",
+   "topic": "business"
+  }
+ },
+ "CATALOG": [
+  [
+   "telegraph",
+   "The Telegraph",
+   "uk",
+   true
+  ],
+  [
+   "bbc",
+   "BBC News",
+   "uk",
+   false
+  ],
+  [
+   "guardian",
+   "The Guardian",
+   "uk",
+   false
+  ],
+  [
+   "times",
+   "The Times",
+   "uk",
+   true
+  ],
+  [
+   "independent",
+   "The Independent",
+   "uk",
+   false
+  ],
+  [
+   "sky",
+   "Sky News",
+   "uk",
+   false
+  ],
+  [
+   "reuters",
+   "Reuters",
+   "world",
+   false
+  ],
+  [
+   "ap",
+   "Associated Press",
+   "world",
+   false
+  ],
+  [
+   "nyt",
+   "The New York Times",
+   "world",
+   true
+  ],
+  [
+   "politico",
+   "Politico Europe",
+   "world",
+   false
+  ],
+  [
+   "economist",
+   "The Economist",
+   "business",
+   true
+  ],
+  [
+   "ft",
+   "Financial Times",
+   "business",
+   true
+  ],
+  [
+   "bloomberg",
+   "Bloomberg",
+   "business",
+   true
+  ],
+  [
+   "wsj",
+   "The Wall Street Journal",
+   "business",
+   true
+  ],
+  [
+   "newscientist",
+   "New Scientist",
+   "science",
+   true
+  ],
+  [
+   "naturenews",
+   "Nature News",
+   "science",
+   false
+  ],
+  [
+   "stat",
+   "STAT",
+   "science",
+   false
+  ],
+  [
+   "ars",
+   "Ars Technica",
+   "tech",
+   false
+  ],
+  [
+   "verge",
+   "The Verge",
+   "tech",
+   false
+  ],
+  [
+   "wired",
+   "Wired",
+   "tech",
+   true
+  ]
+ ],
+ "LEAN": {
+  "L": [
+   "Left",
+   "Left"
+  ],
+  "LL": [
+   "Lean left",
+   "Left-Center"
+  ],
+  "C": [
+   "Centre",
+   "Least Biased"
+  ],
+  "LR": [
+   "Lean right",
+   "Right-Center"
+  ],
+  "R": [
+   "Right",
+   "Right"
+  ],
+  "S": [
+   "Science",
+   "Pro-Science (not rated left–right)"
+  ],
+  "P": [
+   "Primary",
+   "Primary source, not a news outlet"
+  ],
+  "NR": [
+   "Unrated",
+   "No Media Bias/Fact Check rating found"
+  ],
+  "NC": [
+   "Unchecked",
+   "Rating not looked up yet"
+  ]
+ },
+ "FOLLOWED": [
+  {
+   "name": "BBC News",
+   "topic": "uk"
+  },
+  {
+   "name": "The Guardian",
+   "topic": "uk"
+  },
+  {
+   "name": "Sky News",
+   "topic": "uk"
+  },
+  {
+   "name": "The Telegraph",
+   "topic": "uk"
+  },
+  {
+   "name": "Daily Mail",
+   "topic": "uk"
+  },
+  {
+   "name": "ITV News",
+   "topic": "uk"
+  },
+  {
+   "name": "RTÉ News",
+   "topic": "uk"
+  },
+  {
+   "name": "Financial Times",
+   "topic": "finance"
+  },
+  {
+   "name": "The Economist",
+   "topic": "finance"
+  },
+  {
+   "name": "CNBC",
+   "topic": "finance"
+  },
+  {
+   "name": "City AM",
+   "topic": "finance"
+  },
+  {
+   "name": "The New York Times",
+   "topic": "world"
+  },
+  {
+   "name": "NPR",
+   "topic": "world"
+  },
+  {
+   "name": "Fox News",
+   "topic": "world"
+  },
+  {
+   "name": "Al Jazeera English",
+   "topic": "world"
+  },
+  {
+   "name": "France 24",
+   "topic": "world"
+  },
+  {
+   "name": "DW News",
+   "topic": "world"
+  },
+  {
+   "name": "Politico Europe",
+   "topic": "world"
+  },
+  {
+   "name": "Euronews",
+   "topic": "world"
+  },
+  {
+   "name": "South China Morning Post",
+   "topic": "world"
+  },
+  {
+   "name": "Nature News",
+   "topic": "science"
+  },
+  {
+   "name": "New Scientist",
+   "topic": "science"
+  },
+  {
+   "name": "ScienceDaily",
+   "topic": "science"
+  },
+  {
+   "name": "TechCrunch",
+   "topic": "tech"
+  },
+  {
+   "name": "The Verge",
+   "topic": "tech"
+  },
+  {
+   "name": "Ars Technica",
+   "topic": "tech"
+  }
+ ],
+ "STORIES": [
+  {
+   "id": "spain-heads-polls-election-bring-far-right",
+   "topic": "world",
+   "source": "Washington's Top News (WTOP)",
+   "time": "30 Nov",
+   "url": "https://wtop.com/world/2026/11/spaniards-vote-in-an-election-dominated-by-housing-issues-and-potential-far-right-gains/",
+   "headline": "Conservative and far-right parties win Spain’s national election, defeating Sánchez",
+   "summary": "Conservative and far-right parties defeated Prime Minister Pedro Sánchez in Spain’s national election, reflecting a broader European push for stricter immigration controls.",
+   "points": [],
+   "publishedLabel": "30 Nov 2026",
+   "article": [
+    "Conservative and far-right parties defeated Prime Minister Pedro Sánchez in Spain’s national election, reflecting a broader European push for stricter immigration controls. After a near-record turnout, the Popular Party and Vox together surpassed the 176-seat threshold needed to form a government. PP leader Alberto Núñez Feijoó will become prime minister, pending a coalition agreement with Vox as expected in the upcoming parliamentary session.",
+    "Spain’s conservative People’s Party leader Alberto Núñez Feijóo declared victory in Sunday’s election but did not confirm coalition talks with far-right Vox. The Socialist Party, led by Prime Minister Pedro Sánchez, finished second, and Sánchez has conceded defeat. The PP won 134 seats in the 350-seat parliament, with the Socialists securing 116, and approximately 99% of votes have been counted."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-11-30T08:28:48+00:00",
+   "articleSources": [
+    {
+     "name": "Washington's Top News (WTOP)",
+     "url": "https://wtop.com/world/2026/11/spaniards-vote-in-an-election-dominated-by-housing-issues-and-potential-far-right-gains/"
+    },
+    {
+     "name": "Manchester Union leader",
+     "url": "https://www.unionleader.com/news/nation-world/spains-conservative-leader-feijoo-mum-on-coalition-plans-after-election-win-267e4ed7"
+    }
+   ],
+   "location": {
+    "label": "Madrid, Spain",
+    "shortLabel": "Spain",
+    "lat": 40.4168,
+    "lng": -3.7038
+   },
+   "image": "https://i.guim.co.uk/img/media/b9a77ff0acafa5113462214754989b05ee5eaa94/654_0_4700_3760/master/4700.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=6c54d0a307b30bdabaeec4ae94ee3292",
+   "imageAlt": "Spain heads to polls in election that could bring far right into power for first time since Franco",
+   "imageCredit": "The Guardian"
+  },
+  {
+   "id": "spacex-denies-iran-used-starlink-attacks-u",
+   "topic": "world",
+   "source": "Jewish News Syndicate",
+   "time": "29 Nov",
+   "url": "https://www.jns.org/news/u-s-news/spacex-denies-iran-used-starlink-in-attacks-on-us-forces",
+   "headline": "SpaceX denies report that Iran used Starlink in attacks on U.S. forces",
+   "summary": "SpaceX on Sunday denied a Washington Post report claiming Iran used its Starlink service to support attacks on U.S. forces after U.S. and Israeli strikes.",
+   "points": [],
+   "publishedLabel": "29 Nov 2026",
+   "article": [
+    "SpaceX on Sunday denied a Washington Post report claiming Iran used its Starlink service to support attacks on U.S. forces after U.S. and Israeli strikes. SpaceX stated on X that the report alleging Iran used Starlink in attacks on U.S. forces is false, citing no internal or Pentagon evidence of such use. The company emphasized that the claim of Iranian military use of Starlink has no basis, asserting it never occurred.",
+    "SpaceX dismissed the Washington Post’s claim that Iran used Starlink to attack U.S. forces after U.S.-Israeli strikes as entirely false. The report emerged the same week Iran declared SpaceX and Starlink military targets, raising questions about its accuracy."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-11-30T08:35:14+00:00",
+   "articleSources": [
+    {
+     "name": "Jewish News Syndicate",
+     "url": "https://www.jns.org/news/u-s-news/spacex-denies-iran-used-starlink-in-attacks-on-us-forces"
+    },
+    {
+     "name": "Middle East Eye",
+     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/spacex-says-wapo-report-iran-using-starlink-attack-us-false"
+    }
+   ],
+   "location": {
+    "label": "Jerusalem, Israel",
+    "shortLabel": "Israel",
+    "lat": 31.7683,
+    "lng": 35.2137
+   },
+   "image": "https://www.rte.ie/images/00256b79-1600.jpg",
+   "imageAlt": "SpaceX denies report that Iran used Starlink in attacks on U.S. forces",
+   "imageCredit": "RTÉ News"
+  },
+  {
+   "id": "israel-approves-pilot-deployment-international-force-disarm",
+   "topic": "world",
+   "source": "Jewish News Syndicate",
+   "time": "30 Nov",
+   "url": "https://www.jns.org/news/israel-news/israel-approves-initial-international-force-deployment-to-disarm-hamas-in-gaza",
+   "headline": "Israel approves pilot deployment of international force to disarm Hamas in Gaza",
+   "summary": "Israel’s Cabinet approved the entry of an initial ISF contingent into Gaza with the sole mission of disarming Hamas.",
+   "points": [],
+   "publishedLabel": "30 Nov 2026",
+   "article": [
+    "Israel’s Cabinet approved the entry of an initial ISF contingent into Gaza with the sole mission of disarming Hamas. Israel stated no reconstruction will begin until Hamas is disarmed and Gaza is fully demilitarized, citing violations of agreements. Israel will continue collaborating with the U.S. and the Board of Peace while addressing civilian needs like sanitation and winter supplies. The cabinet authorized a pilot phase of the International Stabilization Force to enter Gaza with the mission of disarming Hamas.",
+    "Israel has authorized a multinational peacekeeping force's initial pilot deployment in Gaza, aimed at disarming Hamas. The ISF, part of a U.S.-brokered ceasefire, aims to deliver aid, train police, and demilitarize Gaza."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-11-30T08:39:00+00:00",
+   "articleSources": [
+    {
+     "name": "Jewish News Syndicate",
+     "url": "https://www.jns.org/news/israel-news/israel-approves-initial-international-force-deployment-to-disarm-hamas-in-gaza"
+    },
+    {
+     "name": "Al-Monitor",
+     "url": "https://www.al-monitor.com/originals/2026/11/israel-approves-pilot-deployment-gaza-stabilisation-force"
+    }
+   ],
+   "location": {
+    "label": "Jerusalem, Israel",
+    "shortLabel": "Israel",
+    "lat": 31.7683,
+    "lng": 35.2137
+   },
+   "image": "https://www.aljazeera.com/wp-content/uploads/2025/05/AFP__20250520__47DP4T3__v1__HighRes__IsraelPalestinianConflict-1747733659.jpg?resize=1920%2C1440",
+   "imageAlt": "Israel approves pilot entry of foreign forces into Gaza to disarm Hamas",
+   "imageCredit": "Al Jazeera English"
+  },
+  {
+   "id": "democrats-question-jensen-huang-information-gave-alice",
+   "topic": "tech",
+   "source": "The Guardian",
+   "time": "29 Nov",
+   "url": "https://www.theguardian.com/us-news/2026/nov/29/democrats-jensen-huang-alice-huang",
+   "headline": "Democrats to question Jensen Huang on what information he gave Alice Huang",
+   "summary": "Nvidia CEO Jensen Huang is set to appear before the House intelligence committee to explain what information he shared with Alice Huang amid concerns China gained access to the most advanced U.S. chips.",
+   "points": [],
+   "publishedLabel": "29 Nov 2026",
+   "article": [
+    "Nvidia CEO Jensen Huang is set to appear before the House intelligence committee to explain what information he shared with Alice Huang amid concerns China gained access to the most advanced U.S. chips.",
+    "Nvidia CEO Jensen Huang is scheduled to participate in closed-door interviews with three House committees on Tuesday, followed by a public Senate Banking Committee hearing on Thursday. Jim Himes, the incoming chair of the House Intelligence Committee, stated he wants to know what information Jensen Huang shared with Alice Huang to determine how much risk was involved and whether external pressures influenced his decisions. Pete Ricketts of Nebraska, a Senate Banking Committee member, accused Jensen Huang of lacking credibility and called for his permanent removal from leadership."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-11-30T08:30:16+00:00",
+   "articleSources": [
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/us-news/2026/nov/29/democrats-jensen-huang-alice-huang"
+    },
+    {
+     "name": "Slashdot",
+     "url": "https://news.slashdot.org/story/26/11/30/022228/nvidia-ceo-jensen-huang-faces-new-criticism-from-us-congressmen?utm_source=rss1.0mainlinkanon&utm_medium=feed"
+    }
+   ],
+   "location": {
+    "label": "Beijing, China",
+    "shortLabel": "Beijing",
+    "lat": 39.9042,
+    "lng": 116.4074
+   },
+   "image": "https://i.guim.co.uk/img/media/4b07115cf38d4d9f8abda8d52c00247747f5cd97/391_0_2975_2380/master/2975.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=0682e3849a4dafbdd47592ac1df64b26",
+   "imageAlt": "Democrats to question Jensen Huang on what information he gave Alice Huang",
+   "imageCredit": "The Guardian"
+  },
+  {
+   "id": "magnitude-7-4-earthquake-alaska-triggers-tsunami",
+   "topic": "world",
+   "source": "KTTV - Fox 11 - Los Angeles",
+   "time": "30 Nov",
+   "url": "https://www.foxla.com/news/magnitude-7-4-alaska-earthquake-prompts-tsunami-warning-aleutian-pribilof-islands",
+   "headline": "Magnitude 7.4 earthquake in Alaska triggers tsunami warning for Aleutian and Pribilof Islands",
+   "summary": "The National Weather Service warned that areas under alert could face an incoming or expected tsunami and powerful coastal surges.",
+   "points": [],
+   "publishedLabel": "30 Nov 2026",
+   "article": [
+    "The National Weather Service warned that areas under alert could face an incoming or expected tsunami and powerful coastal surges.",
+    "A magnitude 7.4 earthquake hit off Alaska’s Aleutian Islands on Sunday, prompting a tsunami warning for parts of the state, as reported by the US Geological Survey. Tsunami waves may affect coastlines within 300 kilometers of the epicenter, according to the US Tsunami Warning Center. The National Tsunami Warning Center updated that a tsunami advisory is in effect west of Nikolski, Alaska, with no other coastlines under alert. The quake occurred at 0308 GMT near the Rat Islands, with a preliminary depth of 31 kilometers."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-11-30T08:40:11+00:00",
+   "articleSources": [
+    {
+     "name": "KTTV - Fox 11 - Los Angeles",
+     "url": "https://www.foxla.com/news/magnitude-7-4-alaska-earthquake-prompts-tsunami-warning-aleutian-pribilof-islands"
+    },
+    {
+     "name": "The Express Tribune",
+     "url": "https://tribune.com.pk/story/2643114/74-magnitude-earthquake-off-alaskas-aleutian-islands-triggers-tsunami-warning"
+    }
+   ],
+   "image": "https://i.dailymail.com/1s/2026/11/30/03/112802077-0-image-a-5_1796009484986.jpg",
+   "imageAlt": "Magnitude 7.4 earthquake in Alaska triggers tsunami warning for Aleutian and Pribilof Islands",
+   "imageCredit": "Daily Mail"
+  },
+  {
+   "id": "chancellor-advise-households-fix-energy-bills-ahead",
+   "topic": "uk",
+   "source": "The Guardian",
+   "time": "30 Nov",
+   "url": "https://www.theguardian.com/money/2026/nov/30/chancellor-fix-energy-bills-price-cap-great-britain",
+   "headline": "Chancellor to advise UK households to fix energy bills ahead of January price cap rise",
+   "summary": "Millions of UK households face a 26% jump in energy costs when the price cap rises in January.",
+   "points": [],
+   "publishedLabel": "30 Nov 2026",
+   "article": [
+    "Millions of UK households face a 26% jump in energy costs when the price cap rises in January. The Chancellor will write to millions of UK households advising them to consider fixing energy bills before a 26% price cap increase in January.",
+    "The Chancellor will recommend a fixed-rate tariff in a letter to millions of families to help manage rising energy costs. Ofgem has reported a 26% rise in energy bills in January due to increased gas prices linked to the Iran war."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-11-30T08:31:55+00:00",
+   "articleSources": [
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/money/2026/nov/30/chancellor-fix-energy-bills-price-cap-great-britain"
+    },
+    {
+     "name": "City AM",
+     "url": "https://www.cityam.com/healey-to-tell-millions-of-brits-to-lock-in-energy-bills-ahead-of-january-spike/"
+    }
+   ],
+   "location": {
+    "label": "London, UK",
+    "shortLabel": "London",
+    "lat": 51.5072,
+    "lng": -0.1276
+   },
+   "image": "https://i.guim.co.uk/img/media/dfcddaef1fd008f51fcf6bb82943f25fbdd90140/278_0_2444_1957/master/2444.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=2baa7c57728dc21aebc6de5cb23e6aa2",
+   "imageAlt": "Chancellor to advise UK households to fix energy bills ahead of January price cap rise",
+   "imageCredit": "The Guardian"
+  },
+  {
+   "id": "pakistan-deploys-troops-saudi-arabia-support-defense",
+   "topic": "world",
+   "source": "Middle East Eye",
+   "time": "29 Nov",
+   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/pakistan-sends-troops-saudi-arabia-houthi-attacks-test-new-defence-pact",
+   "headline": "Pakistan sends troops to Saudi Arabia to bolster defences amid Houthi attacks",
+   "summary": "Pakistan has deployed troops to Saudi Arabia to enhance defences against Houthi attacks, following a reaffirmation of the Makkah Joint Defence Agreement.",
+   "points": [],
+   "publishedLabel": "29 Nov 2026",
+   "article": [
+    "Pakistan has deployed troops to Saudi Arabia to enhance defences against Houthi attacks, following a reaffirmation of the Makkah Joint Defence Agreement. Pakistan’s military confirmed on Sunday that troops will operate within Saudi territory under existing defence arrangements amid rising security threats.",
+    "Pakistan announced it will send troops to support Saudi Arabia after Houthi attacks, citing the need to strengthen regional defences against Iran-backed rebels. The military stated the troops will serve within Saudi territory under pre-existing defence cooperation frameworks. The number of soldiers, their roles, deployment duration, and landing date remain undisclosed, though Saudi Arabia remains a key US ally."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-11-30T08:43:02+00:00",
+   "articleSources": [
+    {
+     "name": "Middle East Eye",
+     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/pakistan-sends-troops-saudi-arabia-houthi-attacks-test-new-defence-pact"
+    },
+    {
+     "name": "South China Morning Post",
+     "url": "https://www.scmp.com/news/asia/south-asia/article/3376179/pakistan-will-send-troops-support-saudi-arabia-after-houthi-attacks"
+    }
+   ],
+   "location": {
+    "label": "Antalya, Turkey",
+    "shortLabel": "Turkey",
+    "lat": 36.8969,
+    "lng": 30.7133
+   },
+   "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4804x2702+0+0/resize/1400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F92%2F1e%2F3ed507534e918ea18e22aa3b2233%2Fap26333289990434.jpg",
+   "imageAlt": "Pakistan deploys troops to Saudi Arabia to support defense amid Houthi attacks",
+   "imageCredit": "NPR"
+  },
+  {
+   "id": "world-aquatics-pulls-events-canada-russia-belarus",
+   "topic": "world",
+   "source": "CityNews Toronto",
+   "time": "29 Nov",
+   "url": "https://toronto.citynews.ca/2026/11/29/world-aquatics-pulls-two-events-from-canada-over-russia-belarus-restrictions/",
+   "headline": "World Aquatics pulls two events from Canada over Russia, Belarus restrictions",
+   "summary": "World Aquatics has canceled two 2027 World Cup events in Canada over the government's ban on Russian and Belarusian athletes competing under national flags.",
+   "points": [],
+   "publishedLabel": "29 Nov 2026",
+   "article": [
+    "World Aquatics has canceled two 2027 World Cup events in Canada over the government's ban on Russian and Belarusian athletes competing under national flags. The diving World Cup originally scheduled for February 25–28 in Montreal is being moved to Mexico, while the artistic swimming event in Markham, Ont., has been removed pending a new host. Canada’s sport secretary Adam van Koeverden expressed strong disappointment over World Aquatics’ decision to remove the events.",
+    "World Aquatics reaffirmed its commitment to inclusive, politically neutral international competition, noting it previously lifted such restrictions in April 2026."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-11-30T08:44:24+00:00",
+   "articleSources": [
+    {
+     "name": "CityNews Toronto",
+     "url": "https://toronto.citynews.ca/2026/11/29/world-aquatics-pulls-two-events-from-canada-over-russia-belarus-restrictions/"
+    },
+    {
+     "name": "Ukrainska Pravda",
+     "url": "https://www.pravda.com.ua/eng/news/2026/11/29/8065209/"
+    }
+   ],
+   "location": {
+    "label": "Mexico City, Mexico",
+    "shortLabel": "Mexico",
+    "lat": 19.4326,
+    "lng": -99.1332
+   },
+   "image": "https://winnipeg.citynews.ca/wp-content/blogs.dir/sites/13/2026/11/62e40e97322e4b320911153894e90979eb5621f034f861790e21bd339f42591c.jpg",
+   "imageAlt": "World Aquatics pulls two events from Canada over Russia, Belarus restrictions",
+   "imageCredit": "CityNews - Winnipeg"
+  },
+  {
+   "id": "elevated-lead-levels-drinking-water-near-iowa",
+   "topic": "world",
+   "source": "WFLD - Fox 32 - Chicago",
+   "time": "28 Nov",
+   "url": "https://www.fox32chicago.com/news/iowa-azide-detonation-no-lead-in-water-epa-says",
+   "headline": "No elevated lead levels in drinking water near Iowa detonation, EPA says",
+   "summary": "The EPA confirmed no elevated lead levels in drinking water near the Iowa Army Ammunition Plant detonation last Wednesday.",
+   "points": [],
+   "publishedLabel": "28 Nov 2026",
+   "article": [
+    "The EPA confirmed no elevated lead levels in drinking water near the Iowa Army Ammunition Plant detonation last Wednesday. Initial lab results from water samples collected after the blast show no detectable lead in bodies of water used for drinking water. The EPA reported that 38 water samples taken post-detonation contained no lead, indicating no contamination in the water supply.",
+    "EPA personnel conducted field sampling on Thursday at schools, playgrounds, churches, and homes to assess potential contamination. Over 1,500 samples of air, water, soil, and dust were collected before and after the detonation, with no evidence of lead contamination found."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-11-30T08:45:57+00:00",
+   "articleSources": [
+    {
+     "name": "WFLD - Fox 32 - Chicago",
+     "url": "https://www.fox32chicago.com/news/iowa-azide-detonation-no-lead-in-water-epa-says"
+    },
+    {
+     "name": "PBS NewsHour",
+     "url": "https://www.pbs.org/newshour/nation/epa-says-no-rise-in-contamination-after-army-detonates-lead-azide-stockpile-in-iowa"
+    }
+   ],
+   "location": {
+    "label": "St. Louis, Missouri, USA",
+    "shortLabel": "St. Louis",
+    "lat": 38.627,
+    "lng": -90.1994
+   },
+   "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/c9e0/live/63520890-eb69-11f1-b72d-1b436cf7f1f0.jpg",
+   "imageAlt": "Smoke clouds seen in the sky over green and red forest-like trees",
+   "imageCredit": "BBC News"
+  },
+  {
+   "id": "deaths-congos-ebola-outbreak-reach-6-000",
+   "topic": "world",
+   "source": "Washington's Top News (WTOP)",
+   "time": "30 Nov",
+   "url": "https://wtop.com/world/2026/11/deaths-in-congos-ebola-outbreak-reach-6000-as-health-workers-endure-attacks/",
+   "headline": "Deaths in Congo’s Ebola outbreak reach 6,000 as health workers endure attacks",
+   "summary": "At least 6,000 people have died in Congo’s Ebola outbreak, with health workers facing attacks and misinformation as the situation worsens.",
+   "points": [],
+   "publishedLabel": "30 Nov 2026",
+   "article": [
+    "At least 6,000 people have died in Congo’s Ebola outbreak, with health workers facing attacks and misinformation as the situation worsens. The death toll has reached at least 6,025, with rebel violence and attacks on health teams severely hindering outbreak containment. A health center in Beni, North Kivu, was attacked by an unidentified group shortly after staff visited, highlighting ongoing threats to frontline workers.",
+    "A total of 12,254 cases have been recorded, with health officials warning the true toll may be higher due to conflict disrupting patient tracking."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-11-30T08:47:16+00:00",
+   "articleSources": [
+    {
+     "name": "Washington's Top News (WTOP)",
+     "url": "https://wtop.com/world/2026/11/deaths-in-congos-ebola-outbreak-reach-6000-as-health-workers-endure-attacks/"
+    },
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/en/africa/20261130-ebola-death-toll-tops-6-000-dr-congo-worst-outbreak"
+    }
+   ],
+   "image": "https://www.rte.ie/images/00246f40-1600.jpg",
+   "imageAlt": "Deaths in Congo’s Ebola outbreak reach 6,000 as health workers endure attacks",
+   "imageCredit": "RTÉ News"
+  },
+  {
+   "id": "robot-teasers-samsung-showcase-humanoid-ces-2027",
+   "topic": "tech",
+   "source": "Digital Trends",
+   "time": "30 Nov",
+   "url": "https://www.digitaltrends.com/computing/after-years-of-robot-teasers-samsung-may-showcase-a-humanoid-at-ces-2027/",
+   "headline": "After years of robot teasers, Samsung may showcase a humanoid at CES 2027",
+   "summary": "With just weeks left before CES 2027, Samsung is expected to finally reveal its long-teased humanoid robot in Las Vegas.",
+   "points": [],
+   "publishedLabel": "30 Nov 2026",
+   "article": [
+    "With just weeks left before CES 2027, Samsung is expected to finally reveal its long-teased humanoid robot in Las Vegas.",
+    "Samsung showed its humanoid robot prototype to the board last week, planning a public debut in January, according to a source. Samsung intends to debut its humanoid robot at CES in Las Vegas, joining a competitive field that includes Unitree, Tesla, and Hyundai’s Boston Dynamics. Samsung established its Robotics eXperience (RX) unit in July, reporting to co-CEO TM Roh, to lead robotics R&D and commercialization."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-11-30T08:32:53+00:00",
+   "articleSources": [
+    {
+     "name": "Digital Trends",
+     "url": "https://www.digitaltrends.com/computing/after-years-of-robot-teasers-samsung-may-showcase-a-humanoid-at-ces-2027/"
+    },
+    {
+     "name": "The Express Tribune",
+     "url": "https://tribune.com.pk/story/2642962/samsung-electronics-gears-up-for-debut-of-its-first-humanoid-robot"
+    }
+   ],
+   "location": {
+    "label": "Seoul, South Korea",
+    "shortLabel": "Seoul",
+    "lat": 37.5665,
+    "lng": 126.978
+   },
+   "image": "https://i.tribune.com.pk/media/images/et-shayan-81785305355-0/et-shayan-81785305355-0-640x480.webp",
+   "imageAlt": "After years of robot teasers, Samsung may showcase a humanoid at CES 2027",
+   "imageCredit": "The Express Tribune"
+  },
+  {
+   "id": "google-halts-belgian-data-center-construction-permit",
+   "topic": "tech",
+   "source": "The Guardian",
+   "time": "28 Nov",
+   "url": "https://www.theguardian.com/world/2026/nov/27/belgian-authorities-order-google-to-halt-datacentre-construction-over-lack-of-permits",
+   "headline": "Google told to cease building Belgian datacentre over lack of planning permit",
+   "summary": "Belgian authorities have ordered Google to stop building a datacenter in the south of the country after its revised planning permit requests were denied.",
+   "points": [],
+   "publishedLabel": "28 Nov 2026",
+   "article": [
+    "Belgian authorities have ordered Google to stop building a datacenter in the south of the country after its revised planning permit requests were denied. Wallonia officials reported inspectors found the structure nearly complete despite the permit being refused, calling the continued construction a violation.",
+    "Google continued construction after its amended permit was revoked in August, a regional official called a 'major offence' according to the BBC. Two consecutive stop orders—one in Belgium, one in Virginia—highlight a transatlantic conflict between AI expansion and local regulatory resistance."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-11-30T08:34:29+00:00",
+   "articleSources": [
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/world/2026/nov/27/belgian-authorities-order-google-to-halt-datacentre-construction-over-lack-of-permits"
+    },
+    {
+     "name": "Fortune",
+     "url": "https://fortune.com/2026/11/29/google-belgium-data-center-halt-us-europe-ai-policy/"
+    }
+   ],
+   "location": {
+    "label": "San Francisco Bay Area, USA",
+    "shortLabel": "California",
+    "lat": 37.4419,
+    "lng": -122.143
+   },
+   "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/9724/live/16d95450-eb87-11f1-931d-d5519b9b6f5c.jpg",
+   "imageAlt": "The sun sets in an aerial photograph showing the construction site of a Google data centre in Farciennes, Belgium.",
+   "imageCredit": "BBC News"
+  }
+ ],
+ "OUTLETS": {
+  "ITV News": "LR",
+  "RTÉ News": "C",
+  "Euronews": "LL",
+  "Times Higher Education": "NR",
+  "ScienceDaily": "S",
+  "EconoTimes": "NC",
+  "LHCb paper (arXiv)": "P",
+  "Bloomberg": "LL",
+  "TechCrunch": "LL",
+  "Latin Times": "LL",
+  "The Tech Portal": "NC",
+  "IBTimes UK": "LL",
+  "ONS (official statistics)": "P",
+  "Al Jazeera English": "LL",
+  "CNN": "LL",
+  "CBC News": "LL",
+  "PBS NewsHour": "LL",
+  "Truthout": "L",
+  "Gizmodo": "L",
+  "Archaeology Magazine": "NC",
+  "Sci.News": "NC",
+  "Axios": "LL",
+  "Reuters": "C",
+  "CBS News": "LR",
+  "CNBC": "LL",
+  "The Daily Beast": "L",
+  "Townhall": "R",
+  "City AM": "NR",
+  "Central Banking": "NC",
+  "Bank of England (speech)": "P",
+  "Ukrainska Pravda": "LL",
+  "TVP World": "NR",
+  "Euromaidan Press": "NC",
+  "Popular Science": "S",
+  "New Atlas": "S",
+  "SciTechDaily": "S",
+  "Quartz": "LL",
+  "Daily Voice": "NC",
+  "Portsmouth News": "NC",
+  "BusinessCloud": "NC",
+  "The Irish News": "LL",
+  "BMA (union statement)": "P",
+  "Phys.org": "S",
+  "Sky & Telescope": "S",
+  "IntoMobile": "NC",
+  "Tesla North": "NC",
+  "NewsBytes": "NC",
+  "Express & Star": "NR",
+  "BBC News": "LL",
+  "The Guardian": "LL",
+  "Sky News": "C",
+  "The Telegraph": "LR",
+  "Daily Mail": "R",
+  "Financial Times": "C",
+  "The Economist": "C",
+  "France 24": "C",
+  "DW News": "LL",
+  "Politico Europe": "LL",
+  "NPR": "LL",
+  "The New York Times": "LL",
+  "Fox News": "R",
+  "South China Morning Post": "LL",
+  "Times of India": "LR",
+  "MercoPress": "LL",
+  "Nature News": "S",
+  "New Scientist": "S",
+  "The Verge": "LL",
+  "Ars Technica": "C",
+  "Wired": "LL",
+  "MarketWatch": "LR",
+  "ABC News Australia": "LL",
+  "Techmeme": "NR",
+  "End Time Headlines": "LR",
+  "Political Wire": "C",
+  "Hindustan Times": "LL",
+  "Investing.com": "C",
+  "7NEWS": "C",
+  "The Hill": "C",
+  "BleepingComputer": "C",
+  "WGN News": "C",
+  "WANE - Fort Wayne News": "C",
+  "WFLA - Tampa Bay": "C",
+  "NewsNation": "LR",
+  "Greek Reporter": "R",
+  "Breitbart": "R",
+  "Middle East Eye": "LL",
+  "KSTP-TV": "C",
+  "MyNorthwest": "LR",
+  "CityNews Toronto": "C",
+  "CityNews Edmonton": "C",
+  "CityNews Halifax": "C",
+  "CityNews Vancouver": "C",
+  "CityNews - Winnipeg": "C",
+  "CityNews Montreal": "C",
+  "CityNews Kitchener": "C",
+  "CityNews Ottawa": "C",
+  "CityNews Calgary": "C",
+  "Dallas Express": "R",
+  "Daily Caller": "R",
+  "WJW - Cleveland News": "C",
+  "Global News": "LL",
+  "KTLA": "C",
+  "Legal Insurrection": "R",
+  "The West Australian": "LR",
+  "NBC News": "LL",
+  "Citizen Free Press": "R",
+  "The Journal": "LL",
+  "Washington Post": "LL",
+  "RedState": "R",
+  "Washington Examiner": "LR",
+  "The Hindu": "LL",
+  "Hot Air": "R",
+  "ABC News (US)": "LL",
+  "Washington's Top News (WTOP)": "C",
+  "Scientific American": "S",
+  "Tom's Hardware": "NR",
+  "Simon Willison": "NR",
+  "Live Science": "S",
+  "The Wall Street Journal": "LR",
+  "SiliconANGLE": "NR",
+  "Decrypt": "NR",
+  "The Information": "C",
+  "Slashdot": "NR",
+  "Japan Times": "C",
+  "GB News": "R",
+  "The Decoder": "NR",
+  "The Globe and Mail": "LR",
+  "Engadget": "LL",
+  "Nottinghamshire Post": "C",
+  "Wales Online": "LL",
+  "Evening Standard": "LR",
+  "The Straits Times": "LR",
+  "Irish Mirror": "LL",
+  "E! News": "C",
+  "India Today": "LR",
+  "Sydney Morning Herald": "LL",
+  "The Age": "LL",
+  "KTTV - Fox 11 - Los Angeles": "C",
+  "KTVU Fox 2": "C",
+  "The Post Millennial": "R",
+  "KABC - Los Angeles News": "C",
+  "American Wire News": "R",
+  "BizPac Review": "R",
+  "Taipei Times": "LL",
+  "Fast Company": "LL",
+  "The Conversation UK": "C",
+  "HuffPost UK": "NR",
+  "Investors Business Daily": "R",
+  "Inc.com": "C",
+  "Slate": "L",
+  "Digital Trends": "C",
+  "Fox Business": "LR",
+  "The Citizen": "LR",
+  "Armstrong Economics": "R",
+  "Yorkshire Post": "C",
+  "Conservative Review": "R",
+  "WFLD - Fox 32 - Chicago": "C",
+  "Channel 4 News": "NR",
+  "Al-Monitor": "LL",
+  "NDTV": "LR",
+  "Military.com": "C",
+  "Euractiv": "LL",
+  "i News": "LL",
+  "CNA": "C",
+  "SOFREP": "LR",
+  "Defense One": "C",
+  "The Sun": "R",
+  "The US Sun": "R",
+  "The Express Tribune": "C",
+  "Irish Independent": "LR",
+  "Rappler": "LL",
+  "KFGO - 790 AM - Fargo": "LR",
+  "Daily Mirror": "LL",
+  "Off The Press": "R",
+  "Livemint": "C",
+  "MoneyWeek": "NR",
+  "Naked Capitalism": "LL",
+  "Jacobin": "L",
+  "Times of Malta": "C",
+  "The Local France": "LL",
+  "Dawn": "LL",
+  "Android Authority": "NR",
+  "9to5Mac": "NR",
+  "ZDNET": "C",
+  "CNET": "C",
+  "The Hacker News": "NR",
+  "Daily Express": "R",
+  "Belfast Live": "C",
+  "Metro": "LL",
+  "Belfast Telegraph": "NR",
+  "The Sun - Nigeria": "LR",
+  "Guido Fawkes": "R",
+  "The Herald": "LL",
+  "Manchester Evening News": "LL",
+  "Hello Magazine": "C",
+  "Birmingham Mail": "LL",
+  "The Week UK": "L",
+  "9to5Google": "NR",
+  "Mother Jones": "LL",
+  "MacRumors": "NR",
+  "The New American": "R",
+  "Inside Climate News": "LL",
+  "New York Observer": "LR",
+  "Space.com": "S",
+  "Eos": "NR",
+  "How-To Geek": "C",
+  "Oilprice.com": "C",
+  "Medical Xpress": "S",
+  "MarketBeat": "C",
+  "The Next Web": "LL",
+  "The Rio Times": "LR",
+  "CoinDesk": "NR",
+  "The Block": "NR",
+  "Nautilus": "S",
+  "Big Think": "C",
+  "Toledo Blade": "LR",
+  "Mexico News Daily": "LL",
+  "New York Post": "LR",
+  "The Jerusalem Post": "LR",
+  "Mongabay": "LL",
+  "RNZ": "C",
+  "US Top News and Analysis": "LL",
+  "Institute for Government": "P",
+  "Toronto Sun": "R",
+  "This is Money": "LR",
+  "Benzinga": "C",
+  "Kiplinger": "C",
+  "Haaretz": "L",
+  "Derbyshire Live": "C",
+  "DublinLive": "C",
+  "WITI - FOX 6 - Milwaukee": "C",
+  "Bristol Post": "C",
+  "WOFL Fox 35 Orlando": "C",
+  "PlymouthLive": "C",
+  "Latest Science News -- ScienceDaily": "S",
+  "ABC7 New York": "C",
+  "Cointelegraph": "NR",
+  "Forbes": "C",
+  "Freightwaves": "NR",
+  "ONS": "P",
+  "Retail Gazette": "NR",
+  "SecurityWeek": "NR",
+  "ABC7chicago.com": "C",
+  "Indian Express": "LL",
+  "Premium Times": "LL",
+  "UnHerd": "LR",
+  "Powerline": "R",
+  "Mashable": "L",
+  "PCWorld": "NR",
+  "Irish Sun": "R",
+  "Seeking Alpha": "LR",
+  "Money Crashers": "C",
+  "SomersetLive": "C",
+  "Liverpool Echo": "C",
+  "Hull Daily Mail": "C",
+  "North Wales Live": "C",
+  "Gloucestershire Live": "C",
+  "Leicester Mercury": "LR",
+  "Spiked Magazine": "R",
+  "Electrek": "LL",
+  "InsideEVs": "LL",
+  "Motley Fool UK": "NR",
+  "Economic Times": "LR",
+  "Business Insider": "LL",
+  "Resolution Foundation": "NR",
+  "VnExpress International": "NR",
+  "Scroll.in": "LL",
+  "Time": "LL",
+  "Grist": "LL",
+  "Daily Maverick": "C",
+  "Environment + Energy – The Conversation": "C",
+  "The Scotsman": "C",
+  "The Register": "C",
+  "Finextra": "C",
+  "Smithsonian Magazine": "S",
+  "Computer Weekly": "NR",
+  "Tech.eu": "NR",
+  "Page Six": "LR",
+  "WTVT - Fox 13 - Tampa Bay": "C",
+  "Interesting Engineering": "S",
+  "Newstalk ZB": "LR",
+  "Iran International": "NR",
+  "LeedsLive": "C",
+  "Pulse": "NR",
+  "Retail Dive": "C",
+  "WNYW - Fox 5 -New York": "C",
+  "Mental Floss": "C",
+  "WPIX 11": "C",
+  "Winnipeg Free Press": "C",
+  "Las Vegas Review Journal": "LR",
+  "Colorado Springs Gazette": "LR",
+  "Manchester Union leader": "LR",
+  "KUSI-TV": "C",
+  "TechRadar": "NR",
+  "WTTG - Fox 5 - DC": "C",
+  "The Federalist": "R",
+  "Twitchy": "R",
+  "Bearing Arms": "R",
+  "Fortune": "LR",
+  "Newsweek": "LR",
+  "GeekWire": "C",
+  "The Guardian US": "LL",
+  "American Council on Science and Health (ACSH)": "LR",
+  "KSAZ - Fox 10 Phoenix": "C",
+  "Stoke-On-Trent Live": "C",
+  "Universe Today": "S",
+  "Irish Examiner": "LL",
+  "The Bulwark": "LR",
+  "The Conversation": "C",
+  "Hacker News": "C",
+  "MakeUseOf": "C",
+  "Newsbusters": "R",
+  "Organiser": "R",
+  "The Record": "NR",
+  "Glasgow Live": "C",
+  "Villages-News": "LR",
+  "KDFW - Fox 4 - Dallas-Fort Worth": "C",
+  "Williamsport Sun-Gazette": "LR",
+  "Jewish News Syndicate": "LR",
+  "Independent Online": "C",
+  "GOV.UK": "P",
+  "Bangkok Post": "LR",
+  "WAGA - Fox 5 - Atlanta": "C",
+  "We Got This Covered": "C",
+  "Yonhap": "NR",
+  "B92": "R",
+  "Philippine Daily Inquirer": "LL",
+  "Denver Gazette": "LR",
+  "Nation (Kenya)": "LL"
+ },
+ "QUESTIONABLE": [
+  "Breitbart",
+  "Economic Times",
+  "Fox News",
+  "GB News",
+  "Hindustan Times",
+  "NDTV",
+  "The Federalist"
+ ],
+ "COVERAGE": {
+  "democrats-question-jensen-huang-information-gave-alice": [
+   [
+    "Washington Post",
+    "28 Nov",
+    "https://www.washingtonpost.com/technology/2026/11/28/how-silicon-valley-got-triggered-saved-jensen-huang/",
+    "‘Triggered’ tech leaders wanted Jensen Huang back. They called JD Vance."
+   ],
+   [
+    "NPR",
+    "28 Nov",
+    "https://www.npr.org/2026/11/28/nx-s1-6055695/back-as-nvidia-ceo-jensen-huang-heads-to-washington-for-tough-questions",
+    "Back as Nvidia CEO, Jensen Huang heads to Washington for tough questions"
+   ],
+   [
+    "The Hill",
+    "28 Nov",
+    "https://thehill.com/homenews/sunday-talk-shows/6246287-nvidia-ceo-jensen-huang-reinstated/",
+    "Sunday Shows preview: Huang’s return rocks Capitol Hill; Congress has unfinished business before gaveling out"
+   ],
+   [
+    "RTÉ News",
+    "29 Nov",
+    "https://www.rte.ie/news/business/2026/1129/1600949-boomerang-ceos/",
+    "Bouncing Back: Huang becomes the latest boomerang CEO"
+   ],
+   [
+    "Hindustan Times",
+    "29 Nov",
+    "https://www.hindustantimes.com/world-news/jensen-huang-in-hot-seat-as-us-congress-prepares-to-probe-nvidia-s-china-links-ai-chip-smuggling-allegations-101795942990097.html",
+    "Jensen Huang in hot seat as US Congress prepares to probe Nvidia’s China links, AI chip smuggling allegations"
+   ],
+   [
+    "Phys.org",
+    "29 Nov",
+    "https://techxplore.com/news/2026-11-chips-china-espionage-nvidia-boss.html",
+    "Chips, China, espionage: Nvidia boss to face scrutiny from US Congress"
+   ],
+   [
+    "NBC News",
+    "29 Nov",
+    "https://www.nbcnews.com/politics/congress/ro-khanna-nvidia-ceo-china-acquired-ai-chips-hearings-jensen-huang-rcna611759",
+    "Rep. Ro Khanna says he’ll press Nvidia CEO on how China acquired AI chips during hearings"
+   ],
+   [
+    "We Got This Covered",
+    "29 Nov",
+    "https://wegotthiscovered.com/news/trump-pushed-to-reinstate-nvidias-jensen-huang-it-has-set-up-a-lame-duck-clash-with-gop-hawks-over-chip-export-limits-in-the-pentagon-funding-bill/",
+    "Trump pushed to reinstate Nvidia’s Jensen Huang. It has set up a lame-duck clash with GOP hawks over chip export limits in the Pentagon funding bill"
+   ],
+   [
+    "The Guardian",
+    "29 Nov",
+    "https://www.theguardian.com/us-news/2026/nov/29/democrats-jensen-huang-alice-huang",
+    "Democrats to question Jensen Huang on what information he gave Alice Huang"
+   ],
+   [
+    "Bloomberg",
+    "29 Nov",
+    "https://www.bloomberg.com/news/articles/2026-11-29/huang-s-nvidia-comeback-tour-takes-him-to-a-hostile-congress",
+    "Huang’s Nvidia Comeback Tour Takes Him to a Hostile Congress"
+   ],
+   [
+    "MarketWatch",
+    "29 Nov",
+    "https://www.marketwatch.com/story/i-hate-that-jensen-huang-is-back-at-nvidia-but-i-love-what-its-done-for-my-401-k-am-i-a-hypocrite-f63c0303?mod=mw_rss_topstories",
+    "I hate that Jensen Huang is back at Nvidia, but I love what it’s done for my 401(k). Am I a hypocrite?"
+   ],
+   [
+    "CNBC",
+    "29 Nov",
+    "https://www.cnbc.com/2026/11/29/stock-market-next-week-outlook-for-nov-30-dec-4-2026.html",
+    "What Jensen Huang says next week is pivotal for the AI trade. Here's what's ahead"
+   ],
+   [
+    "Daily Mail",
+    "29 Nov",
+    "https://www.dailymail.com/news/article-16330897/Republican-bipartisan-Jensen-Huang-Nvidia-scandal-Trump.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+    "Republican breaks with Trump and vows bipartisan revenge after Jensen Huang was reinstated amid Nvidia scandal"
+   ],
+   [
+    "The Verge",
+    "29 Nov",
+    "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week",
+    "Jensen Huang scheduled to testify before Congress this week"
+   ],
+   [
+    "Washington Examiner",
+    "29 Nov",
+    "https://www.washingtonexaminer.com/policy/finance-and-economy/4817196/himes-hints-priorities-huang-hearings/",
+    "Himes hints at priorities for Huang hearings"
+   ],
+   [
+    "The Straits Times",
+    "29 Nov",
+    "https://www.straitstimes.com/world/united-states/jensen-huangs-nvidia-comeback-tour-takes-him-to-a-hostile-congress",
+    "Jensen Huang’s Nvidia comeback tour takes him to a hostile US Congress"
+   ],
+   [
+    "RedState",
+    "29 Nov",
+    "https://redstate.com/jenvanlaar/2026/11/29/himes-jensen-huang-n2209929",
+    "What Was Nvidia's Board Told About Alice Huang That Congress Hasn't Been Told?"
+   ],
+   [
+    "Taipei Times",
+    "30 Nov",
+    "https://www.taipeitimes.com/News/biz/archives/2026/11/30/2003868598",
+    "US Senate to question Jensen Huang"
+   ],
+   [
+    "Political Wire",
+    "30 Nov",
+    "https://politicalwire.com/2026/11/29/jensen-huang-has-hired-many-lobbyists-to-help-prep/",
+    "Jensen Huang Has Hired Many Lobbyists to Help Prep"
+   ],
+   [
+    "Slashdot",
+    "30 Nov",
+    "https://news.slashdot.org/story/26/11/30/022228/nvidia-ceo-jensen-huang-faces-new-criticism-from-us-congressmen?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+    "Nvidia CEO Jensen Huang Faces New Criticism from US Congressmen"
+   ],
+   [
+    "Manchester Union leader",
+    "30 Nov",
+    "https://www.unionleader.com/opinion/opinion-columnists/jonah-goldberg-the-many-many-problems-with-jensen-huangs-return-to-nvidia-8d4ffe30",
+    "Jonah Goldberg: The many, many problems with Jensen Huang's return to Nvidia"
+   ],
+   [
+    "NDTV",
+    "30 Nov",
+    "https://www.ndtv.com/world-news/nvidia-boss-jensen-huang-to-face-scrutiny-from-us-lawmakers-12394912#publisher=newsstand",
+    "Nvidia Boss Jensen Huang To Face Scrutiny From US Lawmakers"
+   ],
+   [
+    "BBC News",
+    "30 Nov",
+    "https://www.bbc.co.uk/news/articles/c6174w90yr4eo?at_medium=RSS&at_campaign=rss",
+    "Three questions facing Nvidia's Jensen Huang as he appears before Congress"
+   ],
+   [
+    "GB News",
+    "30 Nov",
+    "https://www.gbnews.com/politics/us/nvidia-boss-jensen-huang-grilled-us-congress-stock-market",
+    "Nvidia boss Jensen Huang to be grilled by Congress with massive stock market implications"
+   ]
+  ],
+  "chancellor-advise-households-fix-energy-bills-ahead": [
+   [
+    "Daily Mirror",
+    "28 Nov",
+    "https://www.mirror.co.uk/news/politics/andy-burnham-paul-nowak-energy-37922437",
+    "Andy Burnham must be more ambitious with energy bill support, top union chief warns"
+   ],
+   [
+    "Daily Mail",
+    "29 Nov",
+    "https://www.dailymail.com/money/markets/article-16328843/Firms-beg-Labour-ministers-help-energy-bills-soar-fears-mount-gas-prices-rise-further.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+    "Firms beg Labour ministers for help as energy bills soar and fears mount gas prices will rise further"
+   ],
+   [
+    "This is Money",
+    "29 Nov",
+    "https://www.thisismoney.co.uk/money/markets/article-16328843/Firms-beg-Labour-ministers-help-energy-bills-soar-fears-mount-gas-prices-rise-further.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+    "Firms beg Labour ministers for help as energy bills soar and fears mount gas prices will rise further"
+   ],
+   [
+    "Evening Standard",
+    "29 Nov",
+    "https://www.standard.co.uk/news/politics/john-healey-iran-the-times-simon-francis-ofgem-b1306929.html",
+    "Chancellor to write to households suggesting they consider fixing energy bills"
+   ],
+   [
+    "Liverpool Echo",
+    "30 Nov",
+    "https://www.liverpoolecho.co.uk/news/property/reduce-energy-bills-appliances-standby-34966721",
+    "Energy bills will be lower if you stop leaving 4 common home appliances on standby"
+   ],
+   [
+    "BBC News",
+    "30 Nov",
+    "https://www.bbc.co.uk/news/articles/cqp86z46l0gro?at_medium=RSS&at_campaign=rss",
+    "Warm hub expecting more users after energy bill rise"
+   ],
+   [
+    "Wales Online",
+    "30 Nov",
+    "https://www.walesonline.co.uk/news/uk-news/letters-sent-millions-homes-explaining-34984063",
+    "Letters to be sent to millions of homes explaining how to keep energy bills down"
+   ],
+   [
+    "Birmingham Mail",
+    "30 Nov",
+    "https://www.birminghammail.co.uk/news/cost-of-living/john-healey-writing-20-million-34984023",
+    "John Healey writing to 20 million households with new formal energy bill advice"
+   ],
+   [
+    "HuffPost UK",
+    "30 Nov",
+    "https://www.huffingtonpost.co.uk/entry/chancellor-urges-brits-to-fix-their-energy-bills-as-charges-set-to-soar_uk_6b0d17cae4b084fa2e18bb6b",
+    "'An Insult To Households': Chancellor Slammed As he Urges Brits To Fix Their Energy Bills"
+   ],
+   [
+    "Nottinghamshire Post",
+    "30 Nov",
+    "https://www.nottinghampost.com/news/uk-world-news/energy-bills-soar-price-cap-11255839",
+    "Energy bills to soar as price cap set to rise in January - see how much yours will increase by"
+   ],
+   [
+    "City AM",
+    "30 Nov",
+    "https://www.cityam.com/healey-to-tell-millions-of-brits-to-lock-in-energy-bills-ahead-of-january-spike/",
+    "Healey to tell millions of Brits to lock in energy bills ahead of January spike"
+   ],
+   [
+    "The Guardian",
+    "30 Nov",
+    "https://www.theguardian.com/money/2026/nov/30/chancellor-fix-energy-bills-price-cap-great-britain",
+    "Chancellor to write to households advising them to fix energy bills"
+   ]
+  ],
+  "robot-teasers-samsung-showcase-humanoid-ces-2027": [
+   [
+    "The Express Tribune",
+    "29 Nov",
+    "https://tribune.com.pk/story/2642962/samsung-electronics-gears-up-for-debut-of-its-first-humanoid-robot",
+    "Samsung Electronics gears up for debut of its first humanoid robot"
+   ],
+   [
+    "Yonhap",
+    "29 Nov",
+    "https://en.yna.co.kr/view/AEN20261129001300320",
+    "Samsung to debut its 1st humanoid robot at CES 2027"
+   ],
+   [
+    "Hindustan Times",
+    "29 Nov",
+    "https://www.hindustantimes.com/world-news/samsung-shows-humanoid-robot-to-board-plans-public-debut-in-january-101795943989003.html",
+    "Samsung shows humanoid robot to board, plans public debut in January"
+   ],
+   [
+    "Bangkok Post",
+    "30 Nov",
+    "https://www.bangkokpost.com/business/general/3363534/regulator-tightens-controls-for-drones-humanoid-robots",
+    "Regulator tightens controls for drones, humanoid robots"
+   ],
+   [
+    "Digital Trends",
+    "30 Nov",
+    "https://www.digitaltrends.com/computing/after-years-of-robot-teasers-samsung-may-showcase-a-humanoid-at-ces-2027/",
+    "After years of robot teasers, Samsung may showcase a humanoid at CES 2027"
+   ],
+   [
+    "Bloomberg",
+    "30 Nov",
+    "https://www.bloomberg.com/news/articles/2026-11-30/samsung-prepares-first-humanoid-robot-reveal-for-ces-in-january",
+    "Samsung Prepares First Humanoid Robot Reveal for CES in January"
+   ],
+   [
+    "Android Authority",
+    "30 Nov",
+    "https://www.androidauthority.com/samsung-humanoid-robot-ces-2027-3736373/",
+    "Samsung’s first humanoid robot could get a (literal) hand from its Galaxy foldable engineering"
+   ]
+  ],
+  "spacex-denies-iran-used-starlink-attacks-u": [
+   [
+    "Political Wire",
+    "28 Nov",
+    "https://politicalwire.com/2026/11/28/iran-used-elon-musks-starlink-to-attack-u-s/",
+    "Iran Used Elon Musk’s Starlink to Attack U.S."
+   ],
+   [
+    "End Time Headlines",
+    "28 Nov",
+    "https://endtimeheadlines.org/2026/11/iran-used-elon-musks-starlink-to-help-wage-attacks-against-us/",
+    "Iran used Elon Musk’s Starlink to help wage attacks against US"
+   ],
+   [
+    "Fortune",
+    "29 Nov",
+    "https://fortune.com/2026/11/28/iran-spacex-starlink-drone-attacks-elon-musk-pentagon-lucas/",
+    "Iran used SpaceX’s Starlink to command its forces and oversee drone attacks, while Musk fumed about Pentagon’s use of a cheaper service, report says"
+   ],
+   [
+    "The Hindu",
+    "29 Nov",
+    "https://www.thehindu.com/news/international/iran-used-starlink-in-attacks-on-us-forces-report/article71756732.ece",
+    "Iran used Starlink in attacks on U.S. forces: report"
+   ],
+   [
+    "Al-Monitor",
+    "29 Nov",
+    "https://www.al-monitor.com/originals/2026/11/spacex-says-report-iran-used-starlink-attack-us-forces-patently-false",
+    "SpaceX says report Iran used Starlink to attack US forces is 'patently false'"
+   ],
+   [
+    "RTÉ News",
+    "29 Nov",
+    "https://www.rte.ie/news/2026/1129/1601026-iran-starlink-musk/",
+    "Iran used Starlink in attacks on US forces - reports"
+   ],
+   [
+    "7NEWS",
+    "29 Nov",
+    "https://7news.com.au/news/conflict/elon-musks-starlink-service-used-by-iran-to-attack-us-forces-during-war-report-claims--c-23227209",
+    "Elon Musk’s Starlink service used by Iran to attack US forces during war, report claims"
+   ],
+   [
+    "Livemint",
+    "29 Nov",
+    "https://www.livemint.com/companies/news/usiran-war-tehran-reportedly-used-starlink-internet-service-to-attack-us-forces-musk-fumed-over-unauthorised-use-11795927102744.html",
+    "US-Iran war: Tehran reportedly used Starlink internet service to attack US forces; Musk fumed over unauthorised use"
+   ],
+   [
+    "GB News",
+    "29 Nov",
+    "https://www.gbnews.com/news/us/elon-musk-starlink-iran-us-military",
+    "Elon Musk's Starlink furiously hits out at reports Iran 'used its satellites' to attack US troops"
+   ],
+   [
+    "Tom's Hardware",
+    "29 Nov",
+    "https://www.tomshardware.com/service-providers/network-providers/iran-reportedly-used-starlink-to-attack-u-s-forces-with-drones-in-the-middle-east-analysts-say-washington-hesitant-on-geo-blocking-country-due-to-dissident-use",
+    "Iran reportedly used Starlink to attack U.S. forces with drones in the Middle East"
+   ],
+   [
+    "The Verge",
+    "29 Nov",
+    "https://www.theverge.com/science/1045688/iran-starlink-war",
+    "Iran reportedly used Starlink in war with US"
+   ],
+   [
+    "Daily Mail",
+    "29 Nov",
+    "https://www.dailymail.com/news/article-16329753/Musk-furious-Iran-Russia-exploit-Starlink.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+    "Musk furious as Iran and Russia exploit Starlink to attack US and Ukrainian forces, fires at least two executives"
+   ],
+   [
+    "Middle East Eye",
+    "29 Nov",
+    "https://www.middleeasteye.net/live-blog/live-blog-update/spacex-says-wapo-report-iran-using-starlink-attack-us-false",
+    "SpaceX says WaPo report on Iran using Starlink to attack US is false"
+   ],
+   [
+    "Breitbart",
+    "29 Nov",
+    "https://www.breitbart.com/tech/2026/11/29/it-never-happened-elon-musks-spacex-and-pentagon-deny-wapo-report-that-iran-used-starlink-to-target-americans/",
+    "'It Never Happened:' Elon Musk's SpaceX and Pentagon Deny WaPo Report that Iran Used Starlink to Target Americans"
+   ],
+   [
+    "Sky News",
+    "29 Nov",
+    "https://news.sky.com/story/spacex-rejects-report-starlink-was-used-by-iran-against-us-forces-13618113",
+    "SpaceX rejects report Starlink was used by Iran against US forces"
+   ],
+   [
+    "NewsNation",
+    "29 Nov",
+    "https://www.newsnationnow.com/world/spacex-starlink-iran-elon-musk-united-states-troops-war/",
+    "SpaceX pushes back on reports that Iran used Starlink to attack US"
+   ],
+   [
+    "Jewish News Syndicate",
+    "29 Nov",
+    "https://www.jns.org/news/u-s-news/spacex-denies-iran-used-starlink-in-attacks-on-us-forces",
+    "SpaceX denies Iran used Starlink in attacks on US forces"
+   ],
+   [
+    "NDTV",
+    "29 Nov",
+    "https://www.ndtv.com/world-news/patently-false-spacex-denies-report-of-iran-using-starlink-against-us-12393810#publisher=newsstand",
+    "\"Patently False\": SpaceX Denies Report Of Iran Using Starlink Against US"
+   ],
+   [
+    "The Straits Times",
+    "29 Nov",
+    "https://www.straitstimes.com/world/united-states/spacex-says-report-that-iran-used-starlink-to-attacks-us-forces-is-patently-false",
+    "SpaceX says report that Iran used Starlink to attacks US forces is ‘patently false’"
+   ],
+   [
+    "TechCrunch",
+    "29 Nov",
+    "https://techcrunch.com/2026/11/29/iran-reportedly-used-starlink-in-military-operations-against-u-s/",
+    "SpaceX denies that Starlink was used by Iranian military against U.S."
+   ],
+   [
+    "Techmeme",
+    "29 Nov",
+    "https://www.techmeme.com/261129/p14#a261129p14",
+    "SpaceX denies a WaPo report that Iran used Starlink against US forces; the Pentagon disputes one element but does not address whether Iran used the service (Luke Fountain/CNBC)"
+   ],
+   [
+    "The Hill",
+    "29 Nov",
+    "https://thehill.com/policy/technology/6247269-spacex-labels-report-of-iran-using-starlink-to-attack-us-patently-false/",
+    "SpaceX labels report of Iran using Starlink to attack US ‘patently false’"
+   ],
+   [
+    "RedState",
+    "29 Nov",
+    "https://redstate.com/nick-arama/2026/11/29/musk-and-space-x-decimate-wapo-story-about-iran-using-starlink-n2209926",
+    "Hoo Boy: Musk and SpaceX Decimate the WaPo Over Story About Iran Allegedly Using Starlink"
+   ],
+   [
+    "Citizen Free Press",
+    "29 Nov",
+    "https://citizenfreepress.com/breaking/spacex-denies-report-of-iran-using-starlink-to-attack-u-s-forces-musk-demands-retraction-of-false-story/",
+    "SpaceX denies report of Iran using Starlink to attack U.S. forces — Musk demands retraction of ‘false story.’"
+   ],
+   [
+    "CNBC",
+    "29 Nov",
+    "https://www.cnbc.com/2026/11/29/elon-musk-spacex-starlink-iran-us-military.html",
+    "Musk's SpaceX denies Post report Iran used Starlink against U.S. forces, demands retraction"
+   ],
+   [
+    "Iran International",
+    "30 Nov",
+    "https://www.iranintl.com/en/202611303129",
+    "US lawmaker presses SpaceX over reports Iran used Starlink during war"
+   ],
+   [
+    "Hindustan Times",
+    "30 Nov",
+    "https://www.hindustantimes.com/world-news/us-news/spacex-dismisses-report-iran-used-starlink-to-attack-us-forces-claims-story-is-patently-false-101796004577902.html",
+    "SpaceX dismisses report Iran used Starlink to attack US forces, claims story is ‘patently false’"
+   ],
+   [
+    "CBS News",
+    "30 Nov",
+    "https://www.cbsnews.com/live-updates/iran-war-trump-us-threats-diplomacy-strait-of-hormuz/",
+    "SpaceX denies report that Iran used Starlink in attacks against U.S."
+   ],
+   [
+    "Irish Independent",
+    "30 Nov",
+    "https://www.independent.ie/world-news/elon-musk-denies-starlink-was-used-by-iran-in-deadly-attack-on-us-soldiers/a/165286689.html",
+    "Elon Musk denies Starlink was used by Iran in deadly attack on US soldiers"
+   ],
+   [
+    "Business Insider",
+    "30 Nov",
+    "https://www.businessinsider.com/spacex-denies-report-starlink-helped-iran-attack-us-troops-2026-11",
+    "SpaceX denies report that its Starlink services helped Iran attack US troops"
+   ],
+   [
+    "Forbes",
+    "30 Nov",
+    "https://www.forbes.com/sites/siladityaray/2026/11/30/trump-says-its-possible-iran-used-musks-starlink-during-war-after-spacexs-denial/",
+    "Trump Says ‘It’s Possible’ Iran Used Musk’s Starlink During War—After SpaceX’s Denial"
+   ]
+  ],
+  "israel-approves-pilot-deployment-international-force-disarm": [
+   [
+    "Bloomberg",
+    "29 Nov",
+    "https://www.bloomberg.com/news/articles/2026-11-29/israel-to-allow-first-foreign-peacekeepers-to-operate-in-gaza",
+    "Israel to Allow First Foreign Peacekeepers to Deploy in Gaza"
+   ],
+   [
+    "The Straits Times",
+    "29 Nov",
+    "https://www.straitstimes.com/world/middle-east/israel-says-it-will-allow-an-initial-pilot-of-international-stabilization-force-into-gaza",
+    "Israel approves limited International Stabilization Force mission to enter Gaza"
+   ],
+   [
+    "RTÉ News",
+    "29 Nov",
+    "https://www.rte.ie/news/middle-east/2026/1129/1601077-israel-gaza-force/",
+    "Israel approves deployment of stabilisation force in Gaza"
+   ],
+   [
+    "The Hindu",
+    "29 Nov",
+    "https://www.thehindu.com/news/international/israel-approves-pilot-deployment-of-international-stabilisation-force-in-gaza/article71758721.ece",
+    "Israel approves ‘pilot’ deployment of international stabilisation force in Gaza"
+   ],
+   [
+    "France 24",
+    "29 Nov",
+    "https://www.france24.com/en/middle-east/20261129-israel-pilot-deployment-gaza-stabilisation-force-disarming-hamas-ceasefire-civilians",
+    "Israel authorises pilot deployment of Gaza stabilisation force to ‘disarm Hamas’"
+   ],
+   [
+    "The Jerusalem Post",
+    "29 Nov",
+    "https://www.jpost.com/israel-news/article-916523",
+    "Israel's Security Cabinet approves International Stabilization Force to enter Gaza, disarm Hamas"
+   ],
+   [
+    "Axios",
+    "29 Nov",
+    "https://www.axios.com/2026/11/29/israel-approves-deployment-gaza-international-force",
+    "Under pressure from U.S., Israel approves Gaza peace force deployment"
+   ],
+   [
+    "CNBC",
+    "29 Nov",
+    "https://www.cnbc.com/2026/11/29/israel-international-stabilization-force-gaza.html",
+    "Israel says it will allow an initial pilot of International Stabilization Force into Gaza"
+   ],
+   [
+    "Middle East Eye",
+    "29 Nov",
+    "https://www.middleeasteye.net/live-blog/live-blog-update/israel-approves-deployment-experimental-force-disarm-hamas-gaza",
+    "Israel says it will allow an initial pilot of International Stabilization Force into Gaza"
+   ],
+   [
+    "Al Jazeera English",
+    "30 Nov",
+    "https://www.aljazeera.com/news/2026/11/30/israel-approves-pilot-entry-of-foreign-force-in-gaza-for-disarming-hamas?traffic_source=rss",
+    "Israel approves pilot entry of foreign forces into Gaza to disarm Hamas"
+   ],
+   [
+    "The Hill",
+    "30 Nov",
+    "https://thehill.com/homenews/6247491-israeli-cabinet-backs-international-forces-initial-gaza-deployment/",
+    "Israeli cabinet backs international force’s initial Gaza deployment"
+   ],
+   [
+    "Off The Press",
+    "30 Nov",
+    "https://offthepress.com/r/185886?c=rss",
+    "Israeli cabinet backs international force’s initial Gaza deployment"
+   ],
+   [
+    "Breitbart",
+    "30 Nov",
+    "https://www.breitbart.com/politics/2026/11/29/israel-approves-international-force-disarm-hamas-gaza-trump-peace-plan/",
+    "Israel Approves International Force to Disarm Hamas in Gaza — ‘Turning Point’ for Trump’s Peace Plan"
+   ],
+   [
+    "Fox News",
+    "30 Nov",
+    "https://www.foxnews.com/world/israel-greenlights-troop-deployment-disarm-hamas-major-step-trump-gaza-plan",
+    "Israel greenlights troop deployment to disarm Hamas in major step for Trump Gaza plan"
+   ],
+   [
+    "Al-Monitor",
+    "30 Nov",
+    "https://www.al-monitor.com/originals/2026/11/israel-approves-pilot-deployment-gaza-stabilisation-force",
+    "Israel approves 'pilot' deployment of Gaza stabilisation force"
+   ],
+   [
+    "NDTV",
+    "30 Nov",
+    "https://www.ndtv.com/world-news/israel-gaza-war-israel-approves-initial-deployment-of-international-stabilization-force-in-gaza-12394485#publisher=newsstand",
+    "Israel Approves Initial Deployment Of International Stabilization Force In Gaza"
+   ],
+   [
+    "End Time Headlines",
+    "30 Nov",
+    "https://endtimeheadlines.org/2026/11/netanyahu-caves-to-trump-pressure-as-international-force-gets-green-light/",
+    "Netanyahu caves to Trump pressure as international force gets green light"
+   ],
+   [
+    "Hindustan Times",
+    "30 Nov",
+    "https://www.hindustantimes.com/world-news/israel-clears-pilot-deployment-of-multinational-force-in-gaza-aimed-at-disarming-hamas-101796008602918.html",
+    "Israel clears pilot deployment of multinational force in Gaza; aimed at disarming Hamas"
+   ],
+   [
+    "Times of India",
+    "30 Nov",
+    "https://timesofindia.indiatimes.com/world/middle-east/israel-approves-first-deployment-of-international-peacekeeping-force-in-gaza-report/articleshow/136282821.cms",
+    "Israel approves first deployment of international peacekeeping force in Gaza: Report"
+   ],
+   [
+    "Irish Independent",
+    "30 Nov",
+    "https://www.independent.ie/world-news/israel-approves-limited-international-stabilisation-force-to-enter-gaza/a/165292129.html",
+    "Israel approves limited international stabilisation force to enter Gaza"
+   ],
+   [
+    "Jewish News Syndicate",
+    "30 Nov",
+    "https://www.jns.org/news/israel-news/israel-approves-initial-international-force-deployment-to-disarm-hamas-in-gaza",
+    "Israel approves initial international force deployment to disarm Hamas in Gaza"
+   ],
+   [
+    "New York Post",
+    "30 Nov",
+    "https://nypost.com/2026/11/30/world-news/israel-greenlights-troop-deployment-to-disarm-hamas-in-major-step-for-trump-gaza-plan/",
+    "Israel greenlights troop deployment to disarm Hamas in major step for Trump Gaza plan"
+   ],
+   [
+    "Dawn",
+    "30 Nov",
+    "https://www.dawn.com/news/2048092/israel-approves-pilot-deployment-of-gaza-force-part-of-us-backed-ceasefire",
+    "Israel approves 'pilot' deployment of Gaza force part of US-backed ceasefire"
+   ]
+  ],
+  "magnitude-7-4-earthquake-alaska-triggers-tsunami": [
+   [
+    "The Express Tribune",
+    "30 Nov",
+    "https://tribune.com.pk/story/2643114/74-magnitude-earthquake-off-alaskas-aleutian-islands-triggers-tsunami-warning",
+    "7.4-magnitude earthquake off Alaska’s Aleutian Islands triggers tsunami warning"
+   ],
+   [
+    "Indian Express",
+    "30 Nov",
+    "https://indianexpress.com/article/world/alaska-tsunami-warning-issued-after-magnitude-7-5-earthquake-latest-10984196/",
+    "Magnitude 7.5 quake near Alaska’s Aleutian Islands triggers tsunami warning"
+   ],
+   [
+    "Hindustan Times",
+    "30 Nov",
+    "https://www.hindustantimes.com/world-news/us-news/us-issues-tsunami-warning-after-powerful-7-5-magnitude-earthquake-near-alaska-101796009558271.html",
+    "Tsunami warning issued by US after 7.5-magnitude earthquake near Alaska"
+   ],
+   [
+    "Newsweek",
+    "30 Nov",
+    "https://www.newsweek.com/tsunami-warning-issued-after-7-5-magnitude-earthquake-strikes-alaska-12777581",
+    "Tsunami Warning Downgraded to Advisory After 7.4-Magnitude Quake in Alaska"
+   ],
+   [
+    "End Time Headlines",
+    "30 Nov",
+    "https://endtimeheadlines.org/2026/11/powerful-7-4-earthquake-strikes-near-alaskas-attu-station-prompting-tsunami-warning-for-aleutian-islands/",
+    "Powerful 7.4 Earthquake Strikes Near Alaska’s Attu Station, Prompting Tsunami Warning for Aleutian Islands"
+   ],
+   [
+    "The Straits Times",
+    "30 Nov",
+    "https://www.straitstimes.com/world/united-states/7-5-magnitude-earthquake-strikes-near-alaska-tsunami-warning-issued",
+    "Tsunami advisory lifted after powerful 7.5-magnitude quake near Alaska’s Aleutian Islands"
+   ],
+   [
+    "MyNorthwest",
+    "30 Nov",
+    "https://mynorthwest.com/national/a-preliminary-magnitude-7-4-earthquake-shakes-western-alaska-prompting-a-tsunami-warning/4306064",
+    "A preliminary magnitude 7.4 earthquake shakes western Alaska, prompting a tsunami warning"
+   ],
+   [
+    "CityNews Vancouver",
+    "30 Nov",
+    "https://vancouver.citynews.ca/2026/11/29/no-tsunami-risk-to-b-c-after-magnitude-7-4-earthquake-strikes-alaskas-rat-islands/",
+    "A magnitude 7.4 earthquake shakes southwestern Alaskan islands but doesn’t cause a tsunami"
+   ],
+   [
+    "Daily Mirror",
+    "30 Nov",
+    "https://www.mirror.co.uk/news/world-news/earthquake-united-states-alaska-tsunami-37927622",
+    "Tsunami warning issued after huge 7.5 magnitude earthquake strikes in Alaska"
+   ],
+   [
+    "NDTV",
+    "30 Nov",
+    "https://www.ndtv.com/world-news/alaska-earthquake-tsunami-warning-7-5-magnitude-earthquake-strikes-near-alaska-tsunami-warning-issued-12394661#publisher=newsstand",
+    "7.5 Magnitude Earthquake Strikes Near Alaska, Tsunami Warning Issued"
+   ],
+   [
+    "Off The Press",
+    "30 Nov",
+    "https://offthepress.com/r/185913?c=rss",
+    "Magnitude 7.5 earthquake near Alaska's Aleutian Islands triggers tsunami warning"
+   ],
+   [
+    "ABC7chicago.com",
+    "30 Nov",
+    "https://abc7chicago.com/post/preliminary-magnitude-74-alaska-earthquake-today-prompts-tsunami-warning-nws-seattle-says-no-risk-washington-state-coast/20101547/",
+    "Preliminary magnitude 7.4 earthquake shakes southwestern Alaska, prompting tsunami warning"
+   ],
+   [
+    "KTTV - Fox 11 - Los Angeles",
+    "30 Nov",
+    "https://www.foxla.com/news/magnitude-7-4-alaska-earthquake-prompts-tsunami-warning-aleutian-pribilof-islands",
+    "Magnitude 7.4 Alaska earthquake prompts tsunami warning for Aleutian and Pribilof islands"
+   ],
+   [
+    "7NEWS",
+    "30 Nov",
+    "https://7news.com.au/news/world/magnitude-74-quake-near-alaskas-aleutian-islands-triggers-tsunami-warning-c-23231446",
+    "Magnitude 7.4 quake near Alaska’s Aleutian Islands triggers tsunami warning"
+   ],
+   [
+    "Washington's Top News (WTOP)",
+    "30 Nov",
+    "https://wtop.com/national/2026/11/a-preliminary-magnitude-7-4-earthquake-shakes-western-alaska-prompting-a-tsunami-warning/",
+    "A magnitude 7.4 earthquake shakes southwestern Alaskan islands but doesn’t cause a tsunami"
+   ],
+   [
+    "NewsNation",
+    "30 Nov",
+    "https://www.newsnationnow.com/us-news/west/ap-a-preliminary-magnitude-7-4-earthquake-shakes-southwestern-alaska-prompting-a-tsunami-warning/",
+    "A magnitude 7.4 earthquake shakes southwestern Alaskan islands but doesn't cause a tsunami"
+   ],
+   [
+    "ABC News (US)",
+    "30 Nov",
+    "https://abcnews.com/US/magnitude-75-earthquake-alaskas-aleutian-islands-prompts-tsunami/story?id=138523925",
+    "Magnitude 7.4 earthquake near Alaska's Aleutian Islands prompts tsunami warning"
+   ],
+   [
+    "Daily Mail",
+    "30 Nov",
+    "https://www.dailymail.com/news/article-16331975/Earthquake-tsunami-warning-alaska.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+    "Massive 7.4-magnitude earthquake strikes off coast of Alaska sparking tsunami threat"
+   ],
+   [
+    "B92",
+    "30 Nov",
+    "https://www.b92.net/english/world/289246/earthquake-strikes-alaska/vest",
+    "Powerful earthquake: 7.4 magnitude recorded, tsunami warning issued; Emergency sirens sounded PHOTO/VIDEO"
+   ],
+   [
+    "The Journal",
+    "30 Nov",
+    "https://www.thejournal.ie/tsunami-warning-lifted-after-7-4-magnitude-earthquake-off-alaska-7242764-Nov2026/",
+    "Tsunami warning lifted after 7.4-magnitude earthquake off Alaska"
+   ],
+   [
+    "Philippine Daily Inquirer",
+    "30 Nov",
+    "https://newsinfo.inquirer.net/2349339/no-tsunami-threat-to-ph-from-magnitude-7-5-quake-in-alaska",
+    "No tsunami threat to PH from magnitude 7.5 quake in Alaska"
+   ]
+  ],
+  "elevated-lead-levels-drinking-water-near-iowa": [
+   [
+    "Military.com",
+    "28 Nov",
+    "https://www.military.com/epa-says-no-rise-in-contamination-after-army-detonates-lead-azide-stockpile-in-iowa",
+    "EPA Says No Rise In Contamination After Army Detonates Lead Azide Stockpile In Iowa"
+   ],
+   [
+    "The Hill",
+    "28 Nov",
+    "https://thehill.com/policy/energy-environment/6245987-epa-finds-no-water-lead/",
+    "No drinking water contamination detected after Iowa lead detonation: EPA"
+   ],
+   [
+    "WFLA - Tampa Bay",
+    "28 Nov",
+    "https://www.wfla.com/news/national/epa-finds-no-lead-from-detonation-in-drinking-water-sources/",
+    "EPA finds no lead from detonation in drinking water sources"
+   ],
+   [
+    "WGN News",
+    "28 Nov",
+    "https://wgntv.com/news/no-drinking-water-contamination-detected-after-iowa-lead-detonation-epa/",
+    "No drinking water contamination detected after Iowa lead detonation: EPA"
+   ],
+   [
+    "WANE - Fort Wayne News",
+    "28 Nov",
+    "https://www.wane.com/top-stories/no-drinking-water-contamination-detected-after-iowa-lead-detonation-epa/",
+    "No drinking water contamination detected after Iowa lead detonation: EPA"
+   ],
+   [
+    "PBS NewsHour",
+    "28 Nov",
+    "https://www.pbs.org/newshour/nation/epa-says-no-rise-in-contamination-after-army-detonates-lead-azide-stockpile-in-iowa",
+    "EPA says no rise in contamination after Army detonates lead azide stockpile in Iowa"
+   ],
+   [
+    "WFLD - Fox 32 - Chicago",
+    "28 Nov",
+    "https://www.fox32chicago.com/news/iowa-azide-detonation-no-lead-in-water-epa-says",
+    "No elevated lead levels in drinking water near Iowa detonation, EPA says"
+   ],
+   [
+    "BBC News",
+    "28 Nov",
+    "https://www.bbc.co.uk/news/articles/cm5y1kk1zgk2o?at_medium=RSS&at_campaign=rss",
+    "No elevated lead levels in drinking water following Iowa explosion, EPA finds"
+   ],
+   [
+    "Citizen Free Press",
+    "29 Nov",
+    "https://citizenfreepress.com/breaking/report-tests-show-no-lead-in-water-bodies-near-iowa-detonation/",
+    "REPORT | Tests show no lead in water bodies near Iowa detonation."
+   ],
+   [
+    "KABC - Los Angeles News",
+    "29 Nov",
+    "https://abc7.com/story/feds-find-no-increase-lead-levels-drinking-water-iowa-munitions-explosion/20099733/",
+    "Feds find no increase in lead levels in drinking water after Iowa munitions explosion"
+   ],
+   [
+    "Denver Gazette",
+    "29 Nov",
+    "https://www.denvergazette.com/2026/11/29/after-iowa-lead-azide-blast-nervous-residents-still-want-answers/",
+    "After Iowa lead azide blast, nervous residents still want answers"
+   ]
+  ],
+  "deaths-congos-ebola-outbreak-reach-6-000": [
+   [
+    "RTÉ News",
+    "29 Nov",
+    "https://www.rte.ie/news/world/2026/1129/1601054-dr-congo-ebola/",
+    "Ebola deaths in DR Congo exceed 6,000, govt data shows"
+   ],
+   [
+    "The Straits Times",
+    "29 Nov",
+    "https://www.straitstimes.com/world/ebola-deaths-in-congo-exceed-6000-government-data-show",
+    "Ebola deaths in Congo exceed 6,000, government data shows"
+   ],
+   [
+    "Daily Maverick",
+    "29 Nov",
+    "https://www.dailymaverick.co.za/article/2026-11-29-ebola-deaths-in-congo-exceed-6000-government-data-show/",
+    "Ebola deaths in Congo exceed 6,000, government data show"
+   ],
+   [
+    "France 24",
+    "30 Nov",
+    "https://www.france24.com/en/africa/20261130-ebola-death-toll-tops-6-000-dr-congo-worst-outbreak",
+    "Ebola death toll tops 6,000 in DR Congo’s worst outbreak on record"
+   ],
+   [
+    "Nation (Kenya)",
+    "30 Nov",
+    "https://nation.africa/kenya/news/africa/ebola-deaths-in-congo-exceed-6-000-government-data-show-5688998",
+    "Ebola deaths in Congo exceed 6,000, government data show"
+   ],
+   [
+    "The Journal",
+    "30 Nov",
+    "https://www.thejournal.ie/ebola-deaths-in-dr-congo-top-6000-since-worst-outbreak-declared-6-months-ago-7242716-Nov2026/",
+    "Ebola deaths in DR Congo surpass 6,000 since country's worst outbreak declared six months ago"
+   ],
+   [
+    "Washington's Top News (WTOP)",
+    "30 Nov",
+    "https://wtop.com/world/2026/11/deaths-in-congos-ebola-outbreak-reach-6000-as-health-workers-endure-attacks/",
+    "Deaths in Congo’s Ebola outbreak reach 6,000 as health workers endure attacks"
+   ],
+   [
+    "Winnipeg Free Press",
+    "30 Nov",
+    "https://www.winnipegfreepress.com/arts-and-life/life/health/2026/11/30/deaths-in-congos-ebola-outbreak-reach-6000-as-health-workers-endure-attacks",
+    "Deaths in Congo’s Ebola outbreak reach 6,000 as health workers endure attacks"
+   ]
+  ],
+  "spain-heads-polls-election-bring-far-right": [
+   [
+    "RTÉ News",
+    "28 Nov",
+    "https://www.rte.ie/news/world/2026/1128/1601003-spain-election/",
+    "Spain awaits key vote on Sanchez as right eyes power"
+   ],
+   [
+    "BBC News",
+    "29 Nov",
+    "https://www.bbc.co.uk/news/videos/cke8905v712no?at_medium=RSS&at_campaign=rss",
+    "Why Spain's election is so important"
+   ],
+   [
+    "Greek Reporter",
+    "29 Nov",
+    "https://greekreporter.com/2026/11/29/spain-snap-election/",
+    "Spain Votes in Snap Election as Sanchez Faces Conservative Challenge"
+   ],
+   [
+    "Fox News",
+    "29 Nov",
+    "https://www.foxnews.com/world/spains-right-eyes-election-victory-end-socialist-pm-sanchezs-eight-year-rule",
+    "Spain's right eyes election victory to end Socialist PM Sánchez's eight-year rule"
+   ],
+   [
+    "Political Wire",
+    "29 Nov",
+    "https://politicalwire.com/2026/11/29/spain-votes-in-snap-election/",
+    "Spain Votes in Snap Election"
+   ],
+   [
+    "PBS NewsHour",
+    "29 Nov",
+    "https://www.pbs.org/newshour/world/spain-votes-in-an-election-dominated-by-housing-issues-and-potential-far-right-gains",
+    "Conservative and far-right parties win Spain's national election, defeating Pedro Sánchez"
+   ],
+   [
+    "The New York Times",
+    "29 Nov",
+    "https://www.nytimes.com/2026/11/29/world/europe/spain-election-what-to-know.html",
+    "Spain’s Far Right Could Break Through in Elections on Sunday: What to Know"
+   ],
+   [
+    "Channel 4 News",
+    "29 Nov",
+    "https://www.channel4.com/news/spain-heads-to-the-polls-as-sanchez-faces-fight-to-stay-in-power",
+    "Spain heads to the polls as Sanchez faces fight to stay in power"
+   ],
+   [
+    "Times of Malta",
+    "29 Nov",
+    "https://timesofmalta.com/article/spain-holds-breath-polls-close-vote-sanchez-era.1137883",
+    "Right, far right on cusp of majority in Spain vote: partial results"
+   ],
+   [
+    "France 24",
+    "29 Nov",
+    "https://www.france24.com/en/spain-holds-breath-as-polls-close-in-vote-on-sanchez-era",
+    "Spain holds breath as polls close in vote on Sanchez era"
+   ],
+   [
+    "Euractiv",
+    "29 Nov",
+    "https://www.rapporteur.com/news/conservatives-lead-in-spanish-elections-early-results-show/",
+    "Spain elections: Conservatives and far-right Vox win parliamentary majority"
+   ],
+   [
+    "Breitbart",
+    "29 Nov",
+    "https://www.breitbart.com/europe/2026/11/29/socialist-sanchez-falls-as-right-wing-bloc-soars-to-victory-in-spanish-election/",
+    "Socialist Prime Minsiter Sanchez Falls as Right-Wing Bloc Soars to Victory in Spanish Election"
+   ],
+   [
+    "GB News",
+    "29 Nov",
+    "https://www.gbnews.com/news/world/spain-election-socialist-pedro-sanchez-concedes-defeat-spanish-ceuta-migrant-invasion",
+    "Socialist 'traitor' Pedro Sanchez concedes defeat in Spanish election after Ceuta migrant invasion"
+   ],
+   [
+    "NPR",
+    "29 Nov",
+    "https://www.npr.org/2026/11/29/nx-s1-6054932/spains-far-right-to-form-a-coalition-with-conservatives",
+    "Spain's conservative party wins, but will need far-right to govern"
+   ],
+   [
+    "CNBC",
+    "29 Nov",
+    "https://www.cnbc.com/2026/11/27/spain-election-trump-sanchez.html",
+    "Spain's Sanchez concedes defeat in election that could pull Madrid closer to Trump’s Washington"
+   ],
+   [
+    "The Straits Times",
+    "29 Nov",
+    "https://www.straitstimes.com/world/europe/reaction-to-spains-peoples-party-winning-the-election",
+    "Reaction to Spain's People's Party winning the election"
+   ],
+   [
+    "Belfast Telegraph",
+    "29 Nov",
+    "https://www.belfasttelegraph.co.uk/news/world-news/conservative-and-far-right-parties-secure-victory-in-spains-national-election/a/165291101.html",
+    "Conservative and far-right parties secure victory in Spain’s national election"
+   ],
+   [
+    "Washington Post",
+    "29 Nov",
+    "https://www.washingtonpost.com/world/2026/11/29/pedro-snchez-spains-left-wing-anti-trump-faces-test-national-election/",
+    "Pedro Sánchez, Spain’s left-wing anti-Trump, is ousted in national election"
+   ],
+   [
+    "Manchester Union leader",
+    "29 Nov",
+    "https://www.unionleader.com/news/nation-world/spains-conservative-leader-feijoo-mum-on-coalition-plans-after-election-win-267e4ed7",
+    "Spain's conservative leader Feijoo mum on coalition plans after election win"
+   ],
+   [
+    "Bloomberg",
+    "29 Nov",
+    "https://www.bloomberg.com/news/articles/2026-11-29/spanish-conservatives-win-and-look-to-govern-with-far-right-vox",
+    "Spanish Conservatives Win, Look to Govern With Far-Right Vox"
+   ],
+   [
+    "Al Jazeera English",
+    "29 Nov",
+    "https://www.aljazeera.com/video/newsfeed/2026/11/29/spains-conservative-peoples-party-celebrates-election-victory?traffic_source=rss",
+    "Spain’s conservative People’s Party celebrates election victory"
+   ],
+   [
+    "Legal Insurrection",
+    "30 Nov",
+    "https://legalinsurrection.com/2026/11/trump-celebrates-as-spains-socialists-lose-election/?utm_source=rss&utm_medium=rss&utm_campaign=trump-celebrates-as-spains-socialists-lose-election",
+    "Trump Celebrates as Spain’s Socialists Lose Election"
+   ],
+   [
+    "Global News",
+    "30 Nov",
+    "https://globalnews.ca/news/12170899/spain-election-results/",
+    "Spain’s Sanchez defeated by conservative, far-right parties in election"
+   ],
+   [
+    "Washington Examiner",
+    "30 Nov",
+    "https://www.washingtonexaminer.com/news/world/4817238/trump-sanchez-election-loss-great-news/",
+    "Trump calls Sanchez’s election loss ‘great news’ as conservative bloc looks to take power"
+   ],
+   [
+    "Middle East Eye",
+    "30 Nov",
+    "https://www.middleeasteye.net/live-blog/live-blog-update/us-israel-celebrate-spains-right-wing-conservative-win-general-elections",
+    "US, Israel celebrate Spain’s right-wing, conservative win in general elections"
+   ],
+   [
+    "The Express Tribune",
+    "30 Nov",
+    "https://tribune.com.pk/story/2643116/spains-conservatives-win-election-expected-to-rule-with-far-right",
+    "Spain's conservatives win election, expected to rule with far right"
+   ],
+   [
+    "MercoPress",
+    "30 Nov",
+    "https://en.mercopress.com/2026/11/30/spain-swings-right-pp-wins-the-election-and-can-govern-with-vox-which-rises-to-52-seats?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+    "Spain swings right: PP wins the election and can govern with Vox, which rises to 52 seats"
+   ],
+   [
+    "CBS News",
+    "30 Nov",
+    "https://www.cbsnews.com/news/spain-elections-pedro-sanchez-peoples-party-vox/",
+    "Conservatives, far-right victorious in Spain's election"
+   ],
+   [
+    "Daily Maverick",
+    "30 Nov",
+    "https://www.dailymaverick.co.za/article/2026-11-30-spains-conservatives-win-election-expected-to-rule-with-far-right/",
+    "Spain’s conservatives win election, expected to rule with far right"
+   ],
+   [
+    "Irish Independent",
+    "30 Nov",
+    "https://www.independent.ie/world-news/sanchez-concedes-defeat-as-conservative-and-far-right-parties-win-spains-election/a/165289651.html",
+    "Sanchez concedes defeat as conservative and far-right parties win Spain’s election"
+   ],
+   [
+    "The Hindu",
+    "30 Nov",
+    "https://www.thehindu.com/news/international/spains-conservative-leader-feijoo-mum-on-coalition-plans-after-election-win/article71759638.ece",
+    "Spain's conservative leader Feijoo mum on coalition plans after election win"
+   ],
+   [
+    "Washington's Top News (WTOP)",
+    "30 Nov",
+    "https://wtop.com/world/2026/11/spaniards-vote-in-an-election-dominated-by-housing-issues-and-potential-far-right-gains/",
+    "Conservative and far-right parties win Spain’s national election, defeating Sánchez"
+   ],
+   [
+    "The Journal",
+    "30 Nov",
+    "https://www.thejournal.ie/spanish-right-eyes-end-of-pedro-sanchez-era-in-key-vote-7241984-Nov2026/",
+    "Conservative and far-right parties secure victory in Spain’s national election"
+   ],
+   [
+    "Jewish News Syndicate",
+    "30 Nov",
+    "https://www.jns.org/news/world/spanish-conservative-popular-party-declares-victory",
+    "Spanish conservative Popular Party declares victory"
+   ],
+   [
+    "The Rio Times",
+    "30 Nov",
+    "https://www.riotimesonline.com/spain-election-markets-banks-vox-arithmetic-analysis/",
+    "Spain’s Right Needs the Vox Party for Power"
+   ],
+   [
+    "Euronews",
+    "30 Nov",
+    "https://www.euronews.com/video/2026/11/30/spains-conservatives-celebrate-election-gains-in-madrid",
+    "Spain's conservatives celebrate election gains in Madrid"
+   ],
+   [
+    "Irish Examiner",
+    "30 Nov",
+    "https://www.irishexaminer.com/world/arid-41944188.html",
+    "Spain’s Socialist prime minister toppled by conservative and far-right parties"
+   ],
+   [
+    "Al-Monitor",
+    "30 Nov",
+    "https://www.al-monitor.com/originals/2026/11/spains-swing-right-puts-vox-centre-stage-policy",
+    "Spain's swing to the right puts Vox centre stage on policy"
+   ],
+   [
+    "KFGO - 790 AM - Fargo",
+    "30 Nov",
+    "https://kfgo.com/2026/11/30/spains-swing-to-the-right-puts-vox-centre-stage-on-policy/",
+    "Spain’s swing to the right puts Vox centre stage on policy"
+   ],
+   [
+    "Daily Mail",
+    "30 Nov",
+    "https://www.dailymail.com/news/article-16331151/polls-close-Spain-general-election-biggest-turnout-decades-far-Right-Franco.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+    "People's Party win Spanish election with Right-wing coalition set to seize power from Socialists"
+   ]
+  ],
+  "pakistan-deploys-troops-saudi-arabia-support-defense": [
+   [
+    "South China Morning Post",
+    "29 Nov",
+    "https://www.scmp.com/news/asia/south-asia/article/3376179/pakistan-will-send-troops-support-saudi-arabia-after-houthi-attacks",
+    "Pakistan will send troops, support Saudi Arabia after Houthi attacks"
+   ],
+   [
+    "The Hindu",
+    "29 Nov",
+    "https://www.thehindu.com/news/international/pakistan-troops-sent-to-saudi-arabia-to-bolster-defence-ties/article71757182.ece",
+    "Pakistan troops sent to Saudi Arabia to bolster defence ties"
+   ],
+   [
+    "Haaretz",
+    "29 Nov",
+    "https://www.haaretz.com/middle-east-news/2026-11-29/ty-article/.premium/pakistan-will-send-troops-to-saudi-arabia-amid-rising-houthi-threats/000001a2-2659-df92-a1ff-77ff01e60000",
+    "Pakistan will send troops to Saudi Arabia amid rising Houthi threats"
+   ],
+   [
+    "Hindustan Times",
+    "29 Nov",
+    "https://www.hindustantimes.com/world-news/pakistan-sends-troops-to-saudi-arabia-to-boost-defence-against-houthi-attacks-under-mecca-pact-101795937798431.html",
+    "Pakistan sends troops to Saudi to boost defence against Houthi attacks under Mecca pact"
+   ],
+   [
+    "Al-Monitor",
+    "29 Nov",
+    "https://www.al-monitor.com/originals/2026/11/pakistan-deploys-troops-saudi-arabia-army-says",
+    "Pakistan deploys troops in Saudi Arabia, army says"
+   ],
+   [
+    "NPR",
+    "29 Nov",
+    "https://www.npr.org/2026/11/29/nx-s1-6057111/pakistan-to-send-troops-to-saudi-arabia-to-bolster-defenses-following-houthi-attacks",
+    "Pakistan to send troops to Saudi Arabia to bolster defenses following Houthi attacks"
+   ],
+   [
+    "Euronews",
+    "29 Nov",
+    "https://www.euronews.com/2026/11/29/pakistan-sends-its-troops-to-help-defend-saudi-arabia-as-houthis-ramp-up-attacks",
+    "Pakistan sends its troops to help defend Saudi Arabia as Houthis ramp up attacks"
+   ],
+   [
+    "The New York Times",
+    "29 Nov",
+    "https://www.nytimes.com/2026/11/29/world/middleeast/pakistan-defending-saudi-arabia-houthis.html",
+    "Pakistan Sends Troops to Saudi Arabia for Defense Amid War With Houthis"
+   ],
+   [
+    "Middle East Eye",
+    "29 Nov",
+    "https://www.middleeasteye.net/live-blog/live-blog-update/pakistan-sends-troops-saudi-arabia-houthi-attacks-test-new-defence-pact",
+    "Pakistan sends troops to Saudi Arabia as Houthi attacks test new defence pact"
+   ],
+   [
+    "PBS NewsHour",
+    "29 Nov",
+    "https://www.pbs.org/newshour/world/pakistan-will-send-troops-to-saudi-arabia-to-strengthen-defenses-after-houthi-attacks",
+    "Pakistan will send troops to Saudi Arabia to strengthen defenses after Houthi attacks"
+   ],
+   [
+    "Dawn",
+    "29 Nov",
+    "https://www.dawn.com/news/2047878/pakistani-troops-given-send-off-as-they-head-to-saudi-arabia-to-bolster-its-defence-ispr",
+    "Pakistani troops given send-off as they head to Saudi Arabia to bolster its defence: ISPR"
+   ],
+   [
+    "Military.com",
+    "29 Nov",
+    "https://www.military.com/pakistan-will-send-troops-to-saudi-arabia-to-strengthen-defenses-after-houthi-attacks",
+    "Pakistan Will Send Troops to Saudi Arabia to Strengthen Defenses After Houthi Attacks"
+   ],
+   [
+    "Bloomberg",
+    "30 Nov",
+    "https://www.bloomberg.com/news/videos/2026-11-30/horizons-middle-east-africa-11-30-2026-video",
+    "Pakistan Sends Troops to Saudi Arabia as Houthi Attacks Intensify"
+   ]
+  ],
+  "world-aquatics-pulls-events-canada-russia-belarus": [
+   [
+    "Ukrainska Pravda",
+    "29 Nov",
+    "https://www.pravda.com.ua/eng/news/2026/11/29/8065209/",
+    "Canada stripped of two World Cup events over entry restrictions on Russian and Belarusian athletes"
+   ],
+   [
+    "CityNews Toronto",
+    "29 Nov",
+    "https://toronto.citynews.ca/2026/11/29/world-aquatics-pulls-two-events-from-canada-over-russia-belarus-restrictions/",
+    "World Aquatics pulls two events from Canada over Russia, Belarus restrictions"
+   ],
+   [
+    "CityNews Edmonton",
+    "29 Nov",
+    "https://edmonton.citynews.ca/2026/11/29/world-aquatics-pulls-two-events-from-canada-over-russia-belarus-restrictions/",
+    "World Aquatics pulls two events from Canada over Russia, Belarus restrictions"
+   ],
+   [
+    "CityNews Halifax",
+    "29 Nov",
+    "https://halifax.citynews.ca/2026/11/29/world-aquatics-pulls-two-events-from-canada-over-russia-belarus-restrictions/",
+    "World Aquatics pulls two events from Canada over Russia, Belarus restrictions"
+   ],
+   [
+    "CityNews Vancouver",
+    "29 Nov",
+    "https://vancouver.citynews.ca/2026/11/29/world-aquatics-pulls-two-events-from-canada-over-russia-belarus-restrictions/",
+    "World Aquatics pulls two events from Canada over Russia, Belarus restrictions"
+   ],
+   [
+    "CityNews - Winnipeg",
+    "29 Nov",
+    "https://winnipeg.citynews.ca/2026/11/29/world-aquatics-pulls-two-events-from-canada-over-russia-belarus-restrictions/",
+    "World Aquatics pulls two events from Canada over Russia, Belarus restrictions"
+   ],
+   [
+    "CityNews Montreal",
+    "29 Nov",
+    "https://montreal.citynews.ca/2026/11/29/world-aquatics-pulls-two-events-from-canada-over-russia-belarus-restrictions/",
+    "World Aquatics pulls two events from Canada over Russia, Belarus restrictions"
+   ],
+   [
+    "CityNews Kitchener",
+    "29 Nov",
+    "https://kitchener.citynews.ca/2026/11/29/world-aquatics-pulls-two-events-from-canada-over-russia-belarus-restrictions/",
+    "World Aquatics pulls two events from Canada over Russia, Belarus restrictions"
+   ],
+   [
+    "CityNews Ottawa",
+    "29 Nov",
+    "https://ottawa.citynews.ca/2026/11/29/world-aquatics-pulls-two-events-from-canada-over-russia-belarus-restrictions/",
+    "World Aquatics pulls two events from Canada over Russia, Belarus restrictions"
+   ],
+   [
+    "CityNews Calgary",
+    "29 Nov",
+    "https://calgary.citynews.ca/2026/11/29/world-aquatics-pulls-two-events-from-canada-over-russia-belarus-restrictions/",
+    "World Aquatics pulls two events from Canada over Russia, Belarus restrictions"
+   ],
+   [
+    "Global News",
+    "29 Nov",
+    "https://globalnews.ca/news/12170867/world-aquatics-says-canada-cant-host-2-events-due-to-russia-restrictions/",
+    "World Aquatics says Canada can’t host 2 events due to Russia restrictions"
+   ],
+   [
+    "The Globe and Mail",
+    "30 Nov",
+    "https://www.theglobeandmail.com/canada/article-canada-stripped-of-two-world-cup-aquatic-events-over-russia-position/",
+    "Ottawa ‘disappointed’ after Canada stripped of two World Cup aquatic events over Russia position"
+   ]
+  ],
+  "google-halts-belgian-data-center-construction-permit": [
+   [
+    "CNBC",
+    "28 Nov",
+    "https://www.cnbc.com/2026/11/28/ai-data-center-construction-worker-shortage-texas.html",
+    "AI data center boom strains construction labor across the U.S."
+   ],
+   [
+    "Euractiv",
+    "28 Nov",
+    "https://www.rapporteur.com/news/google-halts-construction-of-belgian-data-centre-on-authorities-order/",
+    "Google halts construction of Belgian data centre on authorities’ order"
+   ],
+   [
+    "The Guardian",
+    "28 Nov",
+    "https://www.theguardian.com/world/2026/nov/27/belgian-authorities-order-google-to-halt-datacentre-construction-over-lack-of-permits",
+    "Google told to cease building Belgian datacentre over lack of planning permit"
+   ],
+   [
+    "Phys.org",
+    "29 Nov",
+    "https://techxplore.com/news/2026-11-google-halts-belgian-center-authorities.html",
+    "Google halts construction of Belgian data center on authorities' order"
+   ],
+   [
+    "The Next Web",
+    "29 Nov",
+    "https://thenextweb.com/news/google-reportedly-halts-its-belgian-data-centre-in-a-wallonia-permit-row",
+    "Google reportedly halts its Belgian data centre in a Wallonia permit row"
+   ],
+   [
+    "Fortune",
+    "29 Nov",
+    "https://fortune.com/2026/11/29/google-belgium-data-center-halt-us-europe-ai-policy/",
+    "Google paused data centers in Belgium and Virginia in the same week, exposing a transatlantic AI policy split"
+   ],
+   [
+    "The Hill",
+    "29 Nov",
+    "https://thehill.com/policy/technology/6247546-google-stops-construction-on-belgium-data-center-over-permit-dispute/",
+    "Google stops construction on Belgian data center over permit dispute"
+   ],
+   [
+    "Off The Press",
+    "30 Nov",
+    "https://offthepress.com/r/185878?c=rss",
+    "Google stops construction on Belgian data center over permit dispute"
+   ]
+  ]
+ },
+ "META": {
+  "editionId": "2026-11-30",
+  "dateLabel": "Monday 30 November 2026",
+  "range": "28–30 Nov",
+  "rangeLong": "28–30 November 2026",
+  "lastRun": "30 Nov 2026, 08:47",
+  "digest": [
+   "Conservative and far-right parties win Spain’s national election, defeating Sánchez (Washington's Top News (WTOP))",
+   "SpaceX denies report that Iran used Starlink in attacks on U.S. forces (Jewish News Syndicate)",
+   "Israel approves pilot deployment of international force to disarm Hamas in Gaza (Jewish News Syndicate)",
+   "Democrats to question Jensen Huang on what information he gave Alice Huang (The Guardian)"
+  ],
+  "generated": "automatic",
+  "articlePolicy": "source-based-v1",
+  "writer": "local-qwen"
+ },
+ "LEGACY_IDS": {}
+}
