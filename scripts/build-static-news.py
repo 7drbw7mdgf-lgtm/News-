@@ -16,6 +16,7 @@ from urllib.parse import quote
 ROOT = Path(__file__).resolve().parents[1]
 EDITION_DIR = ROOT / "editions"
 SITE_URL = "https://pheme24.online"
+ARCHIVE_EDITIONS = 30
 
 
 def esc(value):
@@ -63,6 +64,7 @@ STYLE = """
 .static-news .static-article h2{font:700 22px/1.3 Georgia,serif;margin:6px 0}
 .static-news a{color:#245c4b;text-decoration:none}.static-news a:hover{text-decoration:underline}
 .static-news small{color:#756b5a}.static-news .static-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 25px}
+.static-news audio{width:100%;max-width:420px}
 @media(max-width:600px){.static-news .static-grid{grid-template-columns:1fr}}
 </style>
 """
@@ -89,6 +91,8 @@ def landing(story):
     body = "\n".join("<p>" + esc(p) + "</p>" for p in paragraphs)
     origin = story.get("url", "")
     source = story.get("source", "")
+    slug = public_slug(story)
+    audio = '<audio controls preload="none" hidden data-shared-story="' + esc(slug) + '" aria-label="Read aloud"></audio>'
     source_link = ""
     if origin.startswith("https://"):
         source_link = '<p><a href="' + esc(origin) + '" rel="noopener noreferrer">Lead publisher article: ' + esc(source) + '</a></p>'
@@ -100,9 +104,10 @@ def landing(story):
 </head><body style="background:#fff">
 <main class="static-news"><header><a class="static-brand" href="/">Pheme</a><p>Independent cross-source news briefing</p></header>
 <article><small>""" + esc(story.get("topic", "").upper()) + " · " + esc(story.get("publishedLabel") or story.get("time", "")) + """</small>
-<h1>""" + esc(story["headline"]) + "</h1><p><strong>" + esc(desc) + "</strong></p>" + body + source_link + """
-<p><a href="/?story=""" + quote(public_slug(story)) + """">Read this story with source comparisons on Pheme</a></p>
-<p><a href="/">Browse the latest Pheme edition</a></p></article></main></body></html>"""
+<h1>""" + esc(story["headline"]) + "</h1><p><strong>" + esc(desc) + "</strong></p>" + audio + body + source_link + """
+<p><a href="/?story=""" + quote(slug) + """">Read aloud and compare coverage in PHEME</a></p>
+<p><a href="/">Browse the latest Pheme edition</a></p></article></main>
+<script defer src="/assets/shared-story-audio.js"></script></body></html>"""
 
 
 def main():
@@ -133,8 +138,13 @@ def main():
     base = re.sub(r'<meta name="description" content="[^"]*">', '', base, count=1)
     index.write_text(base, encoding="utf-8")
 
-    # Give each story a unique URL for WhatsApp, Slack, iMessage and search engines.
-    for story in stories:
+    # Keep shared links for recent archived editions readable as well.
+    permalinks = {}
+    for file in editions[-ARCHIVE_EDITIONS:]:
+        day = json.loads(file.read_text(encoding="utf-8"))
+        for story in day["STORIES"]:
+            permalinks[public_slug(story)] = story
+    for story in permalinks.values():
         target = out / "stories" / public_slug(story) / "index.html"
         target.parent.mkdir(parents=True, exist_ok=True)
         target.write_text(landing(story), encoding="utf-8")
@@ -143,7 +153,7 @@ def main():
         '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">' +
         "".join("<url><loc>" + esc(url) + "</loc></url>" for url in urls) +
         "</urlset>\n", encoding="utf-8")
-    print("Rendered " + str(len(stories)) + " crawlable story pages and a static homepage")
+    print("Rendered " + str(len(permalinks)) + " crawlable story pages and a static homepage")
 
 
 if __name__ == "__main__":
