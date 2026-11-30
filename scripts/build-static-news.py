@@ -115,16 +115,17 @@ def main():
         raise ValueError("No editions available")
     edition = json.loads(editions[-1].read_text(encoding="utf-8"))
     stories = edition["STORIES"]
+    featured = [story for story in stories if story.get("featured") is not False]
     meta = edition.get("META", {})
     dated = esc(meta.get("rangeLong") or meta.get("dateLabel") or "Latest edition")
-    summary = shorten("; ".join(s["headline"] for s in stories[:4]), 245)
+    summary = shorten("; ".join(s["headline"] for s in featured[:4]), 245)
     home_title = "Pheme — latest headlines and independent news coverage"
     base = index.read_text(encoding="utf-8")
     # Client-side script replaces the generated fallback instantly on JS-capable browsers.
     fallback = '<div class="static-news"><header><a class="static-brand" href="/">Pheme</a>' + \
-        '<h1>Latest edition headlines</h1><p>' + dated + ' · ' + str(len(stories)) + \
+        '<h1>Latest edition headlines</h1><p>' + dated + ' · ' + str(len(featured)) + \
         ' stories. Read source-based summaries and compare original coverage.</p></header>' + \
-        '<section class="static-grid" aria-label="Latest headlines">' + cards(stories) + '</section></div>'
+        '<section class="static-grid" aria-label="Latest headlines">' + cards(featured) + '</section></div>'
     if '<div id="app"></div>' not in base:
         raise ValueError("Cannot find application root for progressive HTML")
     base = base.replace('<div id="app"></div>', '<div id="app">' + fallback + '</div>')

@@ -3,7 +3,7 @@ const fs = require('node:fs');
 const test = require('node:test');
 const vm = require('node:vm');
 
-function boot(width, search = '', files = {}) {
+function boot(width, search = '', files = {}, editEdition) {
   const events = {};
   const embeds = {};
   const updates = {};
@@ -63,9 +63,9 @@ function boot(width, search = '', files = {}) {
       return Promise.resolve({ ok: true, json: () => Promise.resolve(files[path]) });
     }
   });
-  for (const file of ['assets/data.js', 'assets/app.js']) {
-    vm.runInContext(fs.readFileSync(file, 'utf8'), context, {filename: file});
-  }
+  vm.runInContext(fs.readFileSync('assets/data.js', 'utf8'), context, {filename: 'assets/data.js'});
+  if (editEdition) editEdition(window.DAYBREAK);
+  vm.runInContext(fs.readFileSync('assets/app.js', 'utf8'), context, {filename: 'assets/app.js'});
   return {
     location, entries, document, updates, requests,
     back(url) { go(url); events.popstate(); },
@@ -120,6 +120,40 @@ const DATA = {
 };
 const tick = () => new Promise(resolve => setImmediate(resolve));
 async function settle() { for (let i = 0; i < 6; i++) await tick(); }
+
+test('matched publisher articles get a source-linked PHEME briefing across mobile and desktop', () => {
+  const url = 'https://metro.co.uk/news/sample';
+  const secondUrl = 'https://example.com/article';
+  const headline = 'An additional World briefing';
+  const storyId = 'additional-world-briefing';
+  const paragraph = 'The report included an outline of the proposals and a timetable for public consultation. The timetable gave local residents several weeks to submit their views. Officials said they would publish a response once the consultation period had ended. The council invited written comments.';
+  const editEdition = edition => {
+    edition.STORIES.push({
+      id: storyId, topic: 'world', featured: false, headline, summary: 'A public consultation.',
+      source: 'Metro', time: 'Today', url, points: [], articleStatus: 'ready',
+      article: [paragraph, paragraph],
+      articleSources: [{name: 'Metro', url}, {name: 'Example', url: secondUrl}]
+    });
+    edition.COVERAGE[storyId] = [['Metro', 'Today', url], ['Example', 'Today', secondUrl]];
+  };
+  for (const width of [360, 1440]) {
+    const ui = boot(width, '', {}, editEdition);
+    assert.doesNotMatch(ui.html(), /An additional World briefing/);
+    ui.back('?topic=world');
+    assert.match(ui.html(), /An additional World briefing/);
+    ui.back('?publisher=Metro&article=' + encodeURIComponent(url + '?ref=feed'));
+    assert.match(ui.html(), /PHEME briefing/);
+    assert.match(ui.html(), /An additional World briefing/);
+    assert.match(ui.html(), /timetable for public consultation/);
+    assert.match(ui.html(), /href="https:\/\/example\.com\/article"/);
+    assert.match(ui.html(), /href="\?story=additional-world-briefing"/);
+    assert.match(ui.html(), /Read full article on Metro/);
+    ui.back('?publisher=Example&article=' + encodeURIComponent(url));
+    assert.doesNotMatch(ui.html(), /An additional World briefing/);
+    ui.back('?story=' + storyId);
+    assert.match(ui.html(), /timetable for public consultation/);
+  }
+});
 
 test('the Newspapers directory finds an unmapped publisher and loads its RSS on selection', async () => {
   const article = {

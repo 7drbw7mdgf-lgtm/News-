@@ -177,6 +177,7 @@
     o.cov = buildCoverage(s.id);
     return o;
   });
+  var FEATURED_STORIES = CURRENT.filter(function (story) { return story.featured !== false; });
   var STORIES = CURRENT.concat((window.DAYBREAK_ARCHIVE || []).map(function (s) {
     return Object.assign({}, s, { cov: buildCoverage(s.id, s.coverage) });
   })).filter(function (s, i, all) {
@@ -825,7 +826,7 @@
 
   function renderTopicNavigation(className) {
     var topicFilters = [{ id: 'all', label: 'All' }].concat(D.TOPICS).map(function (topic) {
-      var count = topic.id === 'all' ? CURRENT.length : CURRENT.filter(function (story) { return story.topic === topic.id; }).length;
+      var count = topic.id === 'all' ? FEATURED_STORIES.length : CURRENT.filter(function (story) { return story.topic === topic.id; }).length;
       var on = state.view === 'briefing' && state.topic === topic.id;
       return '<a class="sidebar-topic' + (on ? ' active' : '') + '" href="' + esc(viewHref('briefing', { topic: topic.id })) + '" data-act="topic" data-id="' + esc(topic.id) + '"' + (on ? ' aria-current="page"' : '') + '><span>' + esc(topic.label) + '</span><span class="sidebar-topic-count">' + count + '</span></a>';
     }).join('');
@@ -1246,7 +1247,9 @@
 
   function renderBriefing() {
     var isSaved = state.view === 'saved';
-    var list = (isSaved ? STORIES : CURRENT).filter(function (s) {
+    var overview = !isSaved && state.topic === 'all' && !state.query.trim();
+    var source = isSaved ? STORIES : overview ? FEATURED_STORIES : CURRENT;
+    var list = source.filter(function (s) {
       if (isSaved) return state.saved[s.id];
       return state.topic === 'all' || s.topic === state.topic;
     }).filter(matchesQuery);
@@ -1265,7 +1268,6 @@
     }
 
     var mapHtml = !isSaved && state.topic === 'world' ? renderWorldMap() : '';
-    var overview = !isSaved && state.topic === 'all' && !state.query.trim();
     if (!overview) {
       if (!headerHtml) headerHtml = '<div class="page-head"><h1>' + esc(labelOf[state.topic] || 'Your briefing') + '</h1><p>' + esc(plural(list.length, 'story', 'stories')) + ' in this edition</p></div>';
       return headerHtml + mapHtml + '<section class="news-card-grid" aria-label="Stories">' + list.map(renderDashboardCard).join('') + '</section>';
@@ -2844,6 +2846,7 @@
 
   function renderPaperArticle(a, publisher) {
     var image = safeAsset(a.image);
+    var briefing = briefingForPublisherArticle(publisher, a.url);
     return '<article class="paper-source-article' + (image ? ' has-image' : '') + '">' +
       (image ? nativePublisherImageLink(a, publisher, image) : '') +
       '<div class="paper-source-copy">' +
@@ -2852,6 +2855,7 @@
       (a.summary ? '<p class="paper-source-summary">' + esc(a.summary) + '</p>' : '') +
       '<div class="paper-source-actions">' +
       nativePublisherArticleLink(a, publisher, 'Read in Pheme →', 'paper-source-primary') +
+      (briefing ? compareLink(briefing, 'paper-source-secondary', 'PHEME briefing') : '') +
       (a.topic ? '<span class="paper-source-topic">' + esc(labelOf[a.topic] || a.topic) + '</span>' : '') +
       '</div></div></article>';
   }
@@ -2860,6 +2864,7 @@
     var candidate = serverArticleFor(entry.url);
     var serverItem = candidate && candidate.publisher === entry.name ? candidate : null;
     var local = publisherArticleFor(entry.name, entry.url);
+    var briefing = briefingForPublisherArticle(entry.name, entry.url);
     var extraction = publisherReaderCache[safeExternalUrl(entry.url)];
     var serverFullText = serverItem && serverItem.status === 'licensed-full-text' &&
       Array.isArray(serverItem.paragraphs) && serverItem.paragraphs.length > 0;
@@ -2883,7 +2888,7 @@
     else if (preview) paragraphs = preview.trim().split(/\n\s*\n/);
     var body = paragraphs.map(function (paragraph) { return '<p>' + esc(paragraph) + '</p>'; }).join('');
     if (extracted && !serverFullText) body = extraction.content;
-    if (!body && context) body = '<div class="source-reader-context"><strong>Pheme editorial context</strong><p>' + esc(context) + '</p></div>';
+    if (!body && context && !briefing) body = '<div class="source-reader-context"><strong>Pheme editorial context</strong><p>' + esc(context) + '</p></div>';
     if (!body) body = '<p class="notice" role="status">' + (waiting
       ? 'Loading publisher preview…' : 'A publisher preview is unavailable for this article.') + '</p>';
     return '<article class="source-reader" style="' + publisherAccentStyle(entry.name) + '" aria-labelledby="source-reader-title">' +
@@ -2899,7 +2904,7 @@
       (!fullText && publisherRequiresSubscription(entry.name) ? '<p class="source-reader-access">The publisher may require a subscription for the full article.</p>' : '') +
       '</div>' +
       '<div class="source-reader-actions">' + (safe ? originalArticleLink(safe, entry.name, fullText ? 'View original on ' + entry.name : 'Read full article on ' + entry.name, 'darkbtn') : '') +
-      '</div></article>';
+      '</div>' + renderLinkedBriefing(briefing) + '</article>';
   }
 
   function paperArticleBody(name, stories) {
@@ -3261,6 +3266,44 @@
     if (paragraphs.length < 2 || !paragraphs.every(function (p) { return typeof p === 'string' && p.trim() && !ARTICLE_BOILERPLATE.test(p); })) return [];
     if (paragraphs.join(' ').trim().split(/\s+/).length < 80) return [];
     return paragraphs;
+  }
+
+  var publisherBriefings;
+  function briefingForPublisherArticle(name, url) {
+    var canonical = normalizedPublisherArticleUrl(url);
+    if (!canonical) return null;
+    if (!publisherBriefings) {
+      publisherBriefings = new Map();
+      // Prefer the current edition and then the most recent archived matches.
+      var newestFirst = CURRENT.concat(STORIES.slice(CURRENT.length).reverse());
+      newestFirst.forEach(function (story) {
+        if (story.articleStatus !== 'ready' || !getArticleParagraphs(story).length) return;
+        var authors = new Set((story.articleSources || []).filter(function (source) {
+          return source.name && safeExternalUrl(source.url);
+        }).map(function (source) { return source.name; }));
+        if (authors.size < 2) return;
+        story.cov.rows.forEach(function (row) {
+          var link = normalizedPublisherArticleUrl(row.url);
+          if (!link) return;
+          var key = JSON.stringify([row.name, link]);
+          if (!publisherBriefings.has(key)) publisherBriefings.set(key, story);
+        });
+      });
+    }
+    return publisherBriefings.get(JSON.stringify([name, canonical])) || null;
+  }
+
+  function renderLinkedBriefing(story) {
+    if (!story) return '';
+    var paragraphs = getArticleParagraphs(story);
+    var sources = story.articleSources.map(function (source) {
+      return originalArticleLink(source.url, source.name, source.name);
+    }).filter(Boolean).join(' · ');
+    return '<section class="source-reader-briefing" aria-labelledby="linked-briefing-title">' +
+      '<p class="kicker">PHEME briefing</p><h2 id="linked-briefing-title">' + esc(story.headline) + '</h2>' +
+      '<div class="source-reader-content">' + paragraphs.map(function (paragraph) { return '<p>' + esc(paragraph) + '</p>'; }).join('') + '</div>' +
+      '<p class="source-reader-briefing-sources">Sources ' + sources + '</p>' +
+      compareLink(story, 'outline-sm', 'Compare coverage') + '</section>';
   }
 
   function estimateReadTime(s) {

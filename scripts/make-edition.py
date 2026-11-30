@@ -36,6 +36,8 @@ from story_images import enrich_stories  # noqa: E402
 ROOT = Path(__file__).resolve().parent.parent
 LONDON = ZoneInfo('Europe/London')
 MIN_OUTLETS = 3
+HOME_BRIEFINGS = 12
+LOCAL_BRIEFINGS = 18
 SIMILARITY = 0.30
 MERGE = 0.50
 QUOTA = {'world': 12, 'uk': 8, 'science': 6, 'tech': 6, 'business': 5, 'finance': 5}
@@ -555,7 +557,7 @@ def main():
         selected.extend(event for event in events if id(event) not in ranked_ids)
     deadline = time.monotonic() + 38 * 60
     for e in selected:
-        if local and (len(stories) >= 12 or time.monotonic() >= deadline):
+        if local and (len(stories) >= LOCAL_BRIEFINGS or time.monotonic() >= deadline):
             break
         written = write_story(e, taken)
         if not written:
@@ -565,7 +567,7 @@ def main():
             continue
         stories.append(story)
         if local:
-            print(f'Accepted story {len(stories)}/12: {story["headline"]}', file=sys.stderr, flush=True)
+            print(f'Accepted story {len(stories)}/{LOCAL_BRIEFINGS}: {story["headline"]}', file=sys.stderr, flush=True)
         coverage[story['id']] = cov
         digests.append(digest)
         for o, r in e['ratings'].items():
@@ -573,6 +575,8 @@ def main():
             if r['questionable']:
                 questionable.add(o)
     if local:
+        for story in stories[HOME_BRIEFINGS:]:
+            story['featured'] = False
         ranks = {row['url']: e['score'] for e in selected for row in e['outlets'].values()}
         stories.sort(key=lambda story: ranks[story['url']], reverse=True)
         print(f'{len(stories)} validated local stories available.', file=sys.stderr)
