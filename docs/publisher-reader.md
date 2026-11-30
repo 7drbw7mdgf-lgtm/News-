@@ -6,7 +6,7 @@ The reader is generated during Fasthosts deployment by `scripts/build-publisher-
 
 Newspapers lists every publisher in both candidate files and the active feed list. Feeds with usable RSS provide headlines and previews. The directory also retains publishers and links when RSS is unavailable. Undated RSS items can appear on publisher pages. PHEME's editorial collector requires publication dates.
 
-Kathmandu Post's verified RSS snapshot supplies previews when a refresh fails, with its original collection date displayed. Its city marker uses [Kathmandu's coordinates from the UNGEGN dashboard](https://ungegn.un.org/dashboard/cities/details?crM49=524&id=101).
+Kathmandu Post's verified RSS snapshot supplies previews when a refresh fails, and retains the time the feed was collected. Its city marker uses [Kathmandu's coordinates from the UNGEGN dashboard](https://ungegn.un.org/dashboard/cities/details?crM49=524&id=101).
 
 Country labels use verified publisher locations, country domains, and the [Available World Outlets dataset](https://huggingface.co/datasets/ahmdjlt/available_world_outlets) by ahmdjlt (CC BY 4.0, filtered by domain with standardised country names). Country collections and [GDELT source-country data](https://blog.gdeltproject.org/mapping-the-media-a-geographic-lookup-of-gdelts-sources-2015-2021/) supply estimates. The directory marks those estimates and lists unresolved publishers under Country unverified.
 
