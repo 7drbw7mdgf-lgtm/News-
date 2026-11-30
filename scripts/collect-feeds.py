@@ -197,7 +197,7 @@ def article_byline(entry):
     return ""
 
 
-def collect(feed, cutoff):
+def collect(feed, cutoff, *, include_undated=False):
     outlet, topic, url = feed
     request = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (compatible; PhemeRSS/1.0)"})
     with urllib.request.urlopen(request, timeout=15) as response:
@@ -219,9 +219,9 @@ def collect(feed, cutoff):
             ("pubDate", "published", "updated", f"{ATOM_NS}published", f"{ATOM_NS}updated", f"{DC_NS}date"),
         )
         published = parse_timestamp(raw_date)
-        if not published:
+        if not published and not include_undated:
             continue
-        if title and urllib.parse.urlsplit(link).scheme == "https" and published >= cutoff:
+        if title and urllib.parse.urlsplit(link).scheme == "https" and (not published or published >= cutoff):
             # Keep a compact summary for editorial grouping and retain the full RSS
             # excerpt separately for the publisher feed.
             raw_excerpt = first_markup(entry, (
@@ -237,7 +237,7 @@ def collect(feed, cutoff):
                 summary=summary,
                 excerpt=excerpt,
                 url=link,
-                published=published.isoformat(),
+                published=published.isoformat() if published else "",
                 readerPreview=reader_preview(entry),
                 byline=article_byline(entry),
             )

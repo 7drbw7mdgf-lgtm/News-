@@ -75,8 +75,8 @@ function boot(width, search = '', files = {}, editEdition, browserApis = {}) {
       const target = {closest: () => ({getAttribute: key => attributes[key] || null})};
       for (const listener of events.click) listener({target});
     },
-    select(value) {
-      const target = {id: 'ws-mobile-section', value, getAttribute() { return null; }};
+    select(value, id = 'ws-mobile-section') {
+      const target = {id, value, getAttribute() { return null; }};
       for (const listener of events.change) listener({target});
     },
     input(id, value) {
@@ -234,6 +234,36 @@ test('the Newspapers directory finds an unmapped publisher and loads its RSS on 
     assert.match(ui.html(), /href="https:\/\/metro\.co\.uk\/news\/sample" rel="noreferrer">Read on Metro<\/a>/);
     ui.back('?publisher=ITV+News');
     assert.match(ui.html(), /Read ITV News directly/);
+  }
+});
+
+test('the publisher country directory filters, shares a country URL and keeps website links for unavailable feeds', async () => {
+  const files = {
+    'assets/publisher-feeds.json': {publishers: {}},
+    'assets/publisher-directory/index.json': {
+      generatedAt: '2026-11-30T09:00:00Z',
+      publishers: {
+        'Kathmandu Post': {country: 'Nepal', status: 'unavailable', website: 'https://kathmandupost.com/', articleCount: 0, topics: ['world']},
+        'Sixth Tone': {country: 'China', status: 'unavailable', articleCount: 0, topics: ['world']},
+        'Example outlet': {status: 'unavailable', articleCount: 0, topics: ['world']}
+      }
+    }
+  };
+  for (const width of [360, 1440]) {
+    const ui = boot(width, '?view=newspapers&country=Nepal', files);
+    await settle();
+    assert.match(ui.updates['#paper-directory-country'], /<option value="Nepal" selected>Nepal \(1\)/);
+    assert.match(ui.updates['#paper-directory-results'], /<h3>Nepal<\/h3>.*Kathmandu Post/s);
+    assert.doesNotMatch(ui.updates['#paper-directory-results'], /Sixth Tone|Example outlet/);
+    ui.select('China', 'paper-directory-country');
+    assert.equal(ui.location.search, '?view=newspapers&country=China');
+    assert.match(ui.updates['#paper-directory-results'], /<h3>China<\/h3>.*Sixth Tone/s);
+    ui.select('', 'paper-directory-country');
+    ui.input('paper-directory-q', 'Nepal');
+    assert.match(ui.updates['#paper-directory-results'], /Kathmandu Post/);
+    assert.doesNotMatch(ui.updates['#paper-directory-results'], /Sixth Tone|Example outlet/);
+    ui.back('?publisher=Kathmandu+Post&country=Nepal');
+    assert.match(ui.html(), /href="https:\/\/kathmandupost\.com\/" rel="noreferrer">Visit publisher website/);
   }
 });
 

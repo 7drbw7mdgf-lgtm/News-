@@ -2,6 +2,12 @@
 
 The reader is generated during Fasthosts deployment by `scripts/build-publisher-reader.py`. It consumes the publisher's collected RSS feed, writes `build/site/assets/reader-cache/index.json`, and lets the Pheme reader display the latest available headline, attribution, publication time, image and RSS excerpt from a first-party cache. User browsers no longer need to fetch publisher HTML for this preview.
 
+## Publishers by country
+
+Newspapers lists every publisher in both candidate files and the active feed list. Feeds with usable RSS provide headlines and previews. The directory also retains publishers and links when RSS is unavailable. Undated RSS items can appear on publisher pages. PHEME's editorial collector requires publication dates.
+
+Country labels use verified publisher locations, country domains, and the [Available World Outlets dataset](https://huggingface.co/datasets/ahmdjlt/available_world_outlets) by ahmdjlt (CC BY 4.0, filtered by domain with standardised country names). Country collections and [GDELT source-country data](https://blog.gdeltproject.org/mapping-the-media-a-geographic-lookup-of-gdelts-sources-2015-2021/) supply estimates. The directory marks those estimates and lists unresolved publishers under Country unverified.
+
 ## Recovering inaccessible articles
 
 The build now combines the current publisher RSS feed with source links retained in the current **and archived** Pheme editorial editions. An article that has disappeared from RSS still gets a source-reference card, showing the publisher-specific title when known and preserving its original URL.

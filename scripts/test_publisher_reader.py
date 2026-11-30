@@ -1,10 +1,15 @@
 """Regression checks for the server-side publisher reader policy and parsing."""
+import datetime
 import importlib.util
+import io
 import tempfile
 import unittest
 import xml.etree.ElementTree as ET
 from pathlib import Path
 from runpy import run_path
+from unittest.mock import patch
+
+from publisher_catalog import load_catalog, read_json
 
 MODULE = Path(__file__).resolve().parent / "build-publisher-reader.py"
 spec = importlib.util.spec_from_file_location("pheme_publisher_reader", MODULE)
@@ -76,6 +81,45 @@ class PublisherReaderTests(unittest.TestCase):
         )
         self.assertEqual(collector["reader_preview"](rss), "First paragraph.\n\nSecond paragraph.")
         self.assertEqual(collector["article_byline"](rss), "Example Writer")
+
+
+FEEDS = MODULE.parents[1] / "feeds"
+
+
+class PublisherCatalogTest(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        cls.catalog, _ = load_catalog(
+            FEEDS, collector["FEEDS"], read_json(FEEDS / "publisher-locations.json"),
+        )
+
+    def test_every_candidate_has_a_public_listing(self):
+        for file in ("candidates.json", "candidates-mbfc.json"):
+            for row in read_json(FEEDS / file):
+                with self.subTest(feed=row["url"]):
+                    listing = self.catalog[row["name"]]
+                    self.assertIn(row["topic"], listing["topics"])
+                    self.assertIn(row["url"], listing["feedUrls"])
+
+    def test_nepal_and_china_publishers_are_listed_with_feed_links(self):
+        self.assertEqual(self.catalog["Kathmandu Post"]["country"], "Nepal")
+        self.assertIn("https://kathmandupost.com/rss", self.catalog["Kathmandu Post"]["feedUrls"])
+        self.assertIn("https://www.scmp.com/rss/4/feed", self.catalog["South China Morning Post"]["feedUrls"])
+        self.assertEqual(self.catalog["South China Morning Post"]["country"], "Hong Kong")
+        self.assertEqual(self.catalog["Caixin Global"]["country"], "China")
+        self.assertEqual(self.catalog["Caixin Global"]["website"], "https://www.caixinglobal.com/")
+
+    def test_undated_items_are_for_the_publisher_directory(self):
+        feed = ("Example", "world", "https://example.com/rss")
+        cutoff = datetime.datetime(2026, 11, 30, tzinfo=datetime.timezone.utc)
+        rss = b"""<rss><channel><item><title>No timestamp</title>
+            <link>https://example.com/story</link></item></channel></rss>"""
+        with patch("urllib.request.urlopen", side_effect=lambda *args, **kwargs: io.BytesIO(rss)):
+            self.assertEqual(collector["collect"](feed, cutoff), [])
+            articles = collector["collect"](feed, cutoff, include_undated=True)
+        self.assertEqual(len(articles), 1)
+        self.assertEqual(articles[0]["published"], "")
+
 
 
 if __name__ == "__main__":
