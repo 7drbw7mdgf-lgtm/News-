@@ -207,3 +207,17 @@ test('navigation items are links to their views', () => {
   assert.match(nav, /href="\?view=trading"/);
   assert.match(html, /<a class="sidebar-topic[^"]*" href="\?topic=world"/);
 });
+
+test('publisher article return link restores the matching feed and browser history', () => {
+  const name = 'The Guardian';
+  const article = '?publisher=The+Guardian&article=https%3A%2F%2Fwww.theguardian.com%2Fworld%2Fexample';
+  for (const width of [320, 1440]) {
+    const ui = boot(width, article);
+    assert.match(ui.html(), /<a class="source-reader-back" href="\?publisher=The\+Guardian"/);
+    ui.click({'data-act': 'closesourcearticle', 'data-name': name});
+    assert.equal(ui.location.search, '?publisher=The+Guardian');
+    assert.match(ui.html(), /id="paper-name" tabindex="-1">The Guardian<\/h2>/);
+    ui.back(article);
+    assert.match(ui.html(), /<span>Back to The Guardian<\/span>/);
+  }
+});

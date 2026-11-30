@@ -2782,8 +2782,8 @@
     var isReference = serverItem && serverItem.status === 'edition-reference' && !publisherArticleFor(entry.name, entry.url);
     var isMetadata = serverItem && serverItem.status === 'publisher-metadata' && !publisherArticleFor(entry.name, entry.url);
     var hasContext = isReference && serverItem.context;
-    return '<article class="source-reader" aria-labelledby="source-reader-title">' +
-      '<div class="source-reader-top"><button type="button" class="textlink" data-act="closesourcearticle" data-name="' + esc(entry.name) + '">← Back to ' + esc(entry.name) + '</button><span class="source-reader-label">' + (extracted ? 'Article in Pheme' : isReference ? 'Source reference' : isMetadata ? 'Publisher metadata preview' : 'Publisher RSS preview') + '</span></div>' +
+    return '<article class="source-reader" style="' + publisherAccentStyle(entry.name) + '" aria-labelledby="source-reader-title">' +
+      '<div class="source-reader-top"><a class="source-reader-back" href="' + esc(viewHref('papers', { paper: entry.name })) + '" data-act="closesourcearticle" data-name="' + esc(entry.name) + '"><span aria-hidden="true">←</span><span>Back to ' + esc(entry.name) + '</span></a><span class="source-reader-label">' + (extracted ? 'Article in Pheme' : isReference ? 'Source reference' : isMetadata ? 'Publisher metadata preview' : 'Publisher RSS preview') + '</span></div>' +
       '<header class="source-reader-head"><p class="kicker">' + esc(entry.name) + ' · ' + (extracted ? 'Publisher article' : isReference ? 'Source referenced in Pheme edition' : isMetadata ? 'Publisher page metadata' : 'Publisher RSS') + '</p>' +
       (published ? '<time>' + esc(articlePublishedLabel(published)) + '</time>' : '') +
       (extraction && extraction.byline ? '<p class="source-reader-byline">' + esc(extraction.byline) + '</p>' : '') +
@@ -2860,32 +2860,8 @@
       tab.tabIndex = selected ? 0 : -1;
     });
     section.setAttribute('aria-label', 'Articles from ' + name);
-    updateSiteScrollTone();
+    section.setAttribute('style', publisherAccentStyle(name));
   }
-
-  var paperScrollQueued = false;
-  function updateSiteScrollTone() {
-    // Reach the deepest stone shade at 60% of the available vertical scroll.
-    // This applies to briefing, newspapers and article-reader views alike.
-    var root = document.documentElement;
-    var maxScroll = Math.max(0, root.scrollHeight - window.innerHeight);
-    var scrolled = Math.max(0, window.scrollY || root.scrollTop || 0);
-    var progress = maxScroll > 0 ? Math.min(1, scrolled / (maxScroll * 0.6)) : 0;
-    function channel(start, finish) { return Math.round(start + (finish - start) * progress); }
-    var paperColor = 'rgb(' + channel(233, 145) + ', ' + channel(226, 128) + ', ' + channel(211, 109) + ')';
-    var outerColor = 'rgb(' + channel(227, 125) + ', ' + channel(216, 109) + ', ' + channel(198, 92) + ')';
-    root.style.setProperty('--paper-scroll-background', paperColor);
-    root.style.setProperty('--paper-scroll-outer', outerColor);
-  }
-  window.addEventListener('scroll', function () {
-    if (paperScrollQueued) return;
-    paperScrollQueued = true;
-    requestAnimationFrame(function () {
-      paperScrollQueued = false;
-      updateSiteScrollTone();
-    });
-  }, { passive: true });
-  window.addEventListener('resize', updateSiteScrollTone, { passive: true });
 
   // Render newspaper marks locally so they remain visible when publisher icon services are blocked.
   var PUBLISHER_WORDMARKS = {
@@ -2896,77 +2872,78 @@
     'Financial Times': { type: 'ft', html: 'FT' },
     'The Economist': { type: 'economist', html: '<span>The</span><span>Economist</span>' }
   };
-  var PUBLISHER_DOMAINS = {
-    'ABC News Australia': 'abc.net.au',
-    'Al Jazeera English': 'aljazeera.com',
-    'Al-Monitor': 'al-monitor.com',
-    'Ars Technica': 'arstechnica.com',
-    'Associated Press': 'apnews.com',
-    'BBC News': 'bbc.co.uk',
-    'Bangkok Post': 'bangkokpost.com',
-    'Bloomberg': 'bloomberg.com',
-    'CNA': 'channelnewsasia.com',
-    'CNBC': 'cnbc.com',
-    'City AM': 'cityam.com',
-    'DW News': 'dw.com',
-    'Daily Mail': 'dailymail.com',
-    'Daily Maverick': 'dailymaverick.co.za',
-    'Dawn': 'dawn.com',
-    'Euronews': 'euronews.com',
-    'Financial Times': 'ft.com',
-    'Fox News': 'foxnews.com',
-    'France 24': 'france24.com',
-    'Global News': 'globalnews.ca',
-    'Haaretz': 'haaretz.com',
-    'ITV News': 'itv.com',
-    'Independent Online': 'iol.co.za',
-    'Indian Express': 'indianexpress.com',
-    'Japan Times': 'japantimes.co.jp',
-    'MercoPress': 'mercopress.com',
-    'Mexico News Daily': 'mexiconewsdaily.com',
-    'Middle East Eye': 'middleeasteye.net',
-    'NDTV': 'ndtv.com',
-    'NPR': 'npr.org',
-    'NZ Herald': 'nzherald.co.nz',
-    'Nation (Kenya)': 'nation.africa',
-    'Nature News': 'nature.com',
-    'New Scientist': 'newscientist.com',
-    'Philippine Daily Inquirer': 'inquirer.net',
-    'Politico Europe': 'politico.eu',
-    'Premium Times': 'premiumtimesng.com',
-    'RNZ': 'rnz.co.nz',
-    'RTÉ News': 'rte.ie',
-    'Rappler': 'rappler.com',
-    'Reuters': 'reuters.com',
-    'ScienceDaily': 'sciencedaily.com',
-    'Sky News': 'news.sky.com',
-    'South China Morning Post': 'scmp.com',
-    'Sydney Morning Herald': 'smh.com.au',
-    'Taipei Times': 'taipeitimes.com',
-    'TechCrunch': 'techcrunch.com',
-    'The Age': 'theage.com.au',
-    'The Conversation': 'theconversation.com',
-    'The Conversation UK': 'theconversation.com',
-    'The Economist': 'economist.com',
-    'The Globe and Mail': 'theglobeandmail.com',
-    'The Guardian': 'theguardian.com',
-    'The Hindu': 'thehindu.com',
-    'The Independent': 'independent.co.uk',
-    'The Jerusalem Post': 'jpost.com',
-    'The Korea Times': 'koreatimes.co.kr',
-    'The New York Times': 'nytimes.com',
-    'The Rio Times': 'riotimesonline.com',
-    'The Straits Times': 'straitstimes.com',
-    'The Sun - Nigeria': 'thesun.ng',
-    'The Telegraph': 'telegraph.co.uk',
-    'The Times': 'thetimes.com',
-    'The Verge': 'theverge.com',
-    'The Wall Street Journal': 'wsj.com',
-    'VnExpress International': 'vnexpress.net',
-    'Wired': 'wired.com',
-    'Ukrainska Pravda': 'pravda.com.ua',
-    'Yonhap': 'yna.co.kr',
-    'STAT': 'statnews.com'
+  // Accent colours follow the displayed publisher marks. Lighter marks use a darker ink on white.
+  var PUBLISHER_BRANDS = {
+    'ABC News Australia': { domain: 'abc.net.au', accent: '#000000' },
+    'Al Jazeera English': { domain: 'aljazeera.com', accent: '#a77b18', ink: '#8f6915' },
+    'Al-Monitor': { domain: 'al-monitor.com', accent: '#00299d' },
+    'Ars Technica': { domain: 'arstechnica.com', accent: '#f05123', ink: '#ce451d' },
+    'Associated Press': { domain: 'apnews.com', accent: '#030303' },
+    'BBC News': { domain: 'bbc.co.uk', accent: '#b80000' },
+    'Bangkok Post': { domain: 'bangkokpost.com', accent: '#060d81' },
+    'Bloomberg': { domain: 'bloomberg.com', accent: '#000000' },
+    'CNA': { domain: 'channelnewsasia.com', accent: '#de191f' },
+    'CNBC': { domain: 'cnbc.com', accent: '#001e5a' },
+    'City AM': { domain: 'cityam.com', accent: '#00529d' },
+    'DW News': { domain: 'dw.com', accent: '#05b2fc', ink: '#057cb0' },
+    'Daily Mail': { domain: 'dailymail.com', accent: '#004db3' },
+    'Daily Maverick': { domain: 'dailymaverick.co.za', accent: '#000000' },
+    'Dawn': { domain: 'dawn.com', accent: '#231f20' },
+    'Euronews': { domain: 'euronews.com', accent: '#0172f0', ink: '#016ce4' },
+    'Financial Times': { domain: 'ft.com', accent: '#f0d8cb', ink: '#7c6f68' },
+    'Fox News': { domain: 'foxnews.com', accent: '#003366' },
+    'France 24': { domain: 'france24.com', accent: '#00a8e4', ink: '#007ca8' },
+    'Global News': { domain: 'globalnews.ca', accent: '#231f20' },
+    'Haaretz': { domain: 'haaretz.com', accent: '#4b4ef1' },
+    'ITV News': { domain: 'itv.com', accent: '#102c3d' },
+    'Independent Online': { domain: 'iol.co.za', accent: '#000000' },
+    'Indian Express': { domain: 'indianexpress.com', accent: '#ff0000', ink: '#e60000' },
+    'Japan Times': { domain: 'japantimes.co.jp', accent: '#211614' },
+    'MercoPress': { domain: 'mercopress.com', accent: '#3a567b' },
+    'Mexico News Daily': { domain: 'mexiconewsdaily.com', accent: '#000000' },
+    'Middle East Eye': { domain: 'middleeasteye.net', accent: '#512f70' },
+    'NDTV': { domain: 'ndtv.com', accent: '#cd0101' },
+    'NPR': { domain: 'npr.org', accent: '#237bbd', ink: '#2175b4' },
+    'NZ Herald': { domain: 'nzherald.co.nz', accent: '#1a1a1a' },
+    'Nation (Kenya)': { domain: 'nation.africa', accent: '#0482ca', ink: '#0476b6' },
+    'Nature News': { domain: 'nature.com', accent: '#000000' },
+    'New Scientist': { domain: 'newscientist.com', accent: '#842af2' },
+    'Philippine Daily Inquirer': { domain: 'inquirer.net', accent: '#0f75bc' },
+    'Politico Europe': { domain: 'politico.eu', accent: '#d71920' },
+    'Premium Times': { domain: 'premiumtimesng.com', accent: '#000000' },
+    'RNZ': { domain: 'rnz.co.nz', accent: '#da2128' },
+    'RTÉ News': { domain: 'rte.ie', accent: '#00a7b3', ink: '#00818b' },
+    'Rappler': { domain: 'rappler.com', accent: '#ff6f31', ink: '#bb5225' },
+    'Reuters': { domain: 'reuters.com', accent: '#d64000', ink: '#cb3d00' },
+    'ScienceDaily': { domain: 'sciencedaily.com', accent: '#612513' },
+    'Sky News': { domain: 'news.sky.com', accent: '#ad283d' },
+    'South China Morning Post': { domain: 'scmp.com', accent: '#ffca04', ink: '#8a6d04' },
+    'Sydney Morning Herald': { domain: 'smh.com.au', accent: '#0a1633' },
+    'Taipei Times': { domain: 'taipeitimes.com', accent: '#b5b3b4', ink: '#727171' },
+    'TechCrunch': { domain: 'techcrunch.com', accent: '#1ab071', ink: '#148153' },
+    'The Age': { domain: 'theage.com.au', accent: '#0a1633' },
+    'The Conversation': { domain: 'theconversation.com', accent: '#d8342b' },
+    'The Conversation UK': { domain: 'theconversation.com', accent: '#d8342b' },
+    'The Economist': { domain: 'economist.com', accent: '#d9252e' },
+    'The Globe and Mail': { domain: 'theglobeandmail.com', accent: '#db161f' },
+    'The Guardian': { domain: 'theguardian.com', accent: '#052962' },
+    'The Hindu': { domain: 'thehindu.com', accent: '#231f20' },
+    'The Independent': { domain: 'independent.co.uk', accent: '#ec1f31', ink: '#e01d2f' },
+    'The Jerusalem Post': { domain: 'jpost.com', accent: '#e0102d' },
+    'The Korea Times': { domain: 'koreatimes.co.kr', accent: '#00943a', ink: '#008634' },
+    'The New York Times': { domain: 'nytimes.com', accent: '#111111' },
+    'The Rio Times': { domain: 'riotimesonline.com', accent: '#7c2d3e' },
+    'The Straits Times': { domain: 'straitstimes.com', accent: '#0b2a57' },
+    'The Sun - Nigeria': { domain: 'thesun.ng', accent: '#ea1e20', ink: '#de1c1e' },
+    'The Telegraph': { domain: 'telegraph.co.uk', accent: '#222222' },
+    'The Times': { domain: 'thetimes.com', accent: '#1d1d1b' },
+    'The Verge': { domain: 'theverge.com', accent: '#5200ff' },
+    'The Wall Street Journal': { domain: 'wsj.com', accent: '#000000' },
+    'VnExpress International': { domain: 'vnexpress.net', accent: '#9f234f' },
+    'Wired': { domain: 'wired.com', accent: '#000000' },
+    'Ukrainska Pravda': { domain: 'pravda.com.ua', accent: '#8e0021' },
+    'Yonhap': { domain: 'yna.co.kr', accent: '#0068d1' },
+    'STAT': { domain: 'statnews.com', accent: '#008299', ink: '#007c91' }
   };
   var PUBLISHER_MARK_PALETTE = [
     ['#17395F', '#E8EFF7'], ['#8E2A34', '#F8E8E2'], ['#24584B', '#E5EEE7'],
@@ -2974,15 +2951,25 @@
     ['#A33A23', '#FAE9E3'], ['#3F536F', '#E8EDF4']
   ];
 
+  function publisherMarkColors(name) {
+    var hash = name.split('').reduce(function (value, character) { return (value * 31 + character.charCodeAt(0)) >>> 0; }, 7);
+    return PUBLISHER_MARK_PALETTE[hash % PUBLISHER_MARK_PALETTE.length];
+  }
+
+  function publisherAccentStyle(name) {
+    var brand = Object.hasOwn(PUBLISHER_BRANDS, name) ? PUBLISHER_BRANDS[name] : null;
+    var accent = brand ? brand.accent : publisherMarkColors(name)[0];
+    return '--publisher-accent:' + accent + ';--publisher-ink:' + (brand?.ink || accent);
+  }
+
   function newspaperWordmark(name) {
-    var wordmark = PUBLISHER_WORDMARKS[name];
+    var wordmark = Object.hasOwn(PUBLISHER_WORDMARKS, name) && PUBLISHER_WORDMARKS[name];
     if (wordmark) return '<span class="paper-logo paper-logo-' + wordmark.type + '" aria-hidden="true">' + wordmark.html + '</span>';
     var words = name.replace(/^The\s+/i, '').split(/\s+/).filter(function (part) { return !/^(of|and|news|english)$/i.test(part); });
     var initials = words.slice(0, 3).map(function (part) { return part.charAt(0).toUpperCase(); }).join('') || name.slice(0, 2).toUpperCase();
-    var hash = name.split('').reduce(function (value, character) { return (value * 31 + character.charCodeAt(0)) >>> 0; }, 7);
-    var colors = PUBLISHER_MARK_PALETTE[hash % PUBLISHER_MARK_PALETTE.length];
+    var colors = publisherMarkColors(name);
     var fallback = '<span class="paper-logo paper-logo-generic" aria-hidden="true" style="--publisher-mark-ink:' + colors[0] + ';--publisher-mark-bg:' + colors[1] + '"><span class="paper-logo-initials">' + esc(initials) + '</span><span class="paper-logo-name">' + esc(name) + '</span></span>';
-    var domain = PUBLISHER_DOMAINS[name];
+    var domain = Object.hasOwn(PUBLISHER_BRANDS, name) && PUBLISHER_BRANDS[name].domain;
     if (!domain) return fallback;
     var icon = 'https://www.google.com/s2/favicons?domain=' + encodeURIComponent(domain) + '&sz=128';
     return '<span class="paper-logo-asset"><img class="paper-logo-image" src="' + esc(icon) + '" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer">' + fallback + '</span>';
@@ -3027,10 +3014,10 @@
       '<button class="map-region-btn" type="button" data-act="publishermapreset">Global view</button></div>' +
       '<div id="publisher-world-map" class="publisher-world-map" role="region" aria-label="Interactive map of global news publisher editorial bases"></div>' +
       '<p id="publisher-map-status" class="publisher-map-status" role="status">Loading publisher locations…</p></section>' +
-      '<section class="paper-sheet" aria-labelledby="paper-name">' +
-      '<header class="paper-masthead"><div class="paper-masthead-text"><h2 id="paper-name">' + esc(name) + '</h2>' +
+      '<section class="paper-sheet" style="' + publisherAccentStyle(name) + '" aria-labelledby="paper-name">' +
+      '<header class="paper-masthead"><div class="paper-masthead-text"><h2 id="paper-name" tabindex="-1">' + esc(name) + '</h2>' +
       '<span class="paper-dateline">Edition coverage · ' + esc(D.META.rangeLong) + '</span></div>' +
-      '<span class="paper-article-total">' + esc(plural(stories.length, 'article', 'articles')) + '</span></header>' +
+      '<span class="paper-article-total" id="paper-article-total">' + esc(plural(stories.length, 'article', 'articles')) + '</span></header>' +
       '<div id="paper-article-content" role="tabpanel" aria-labelledby="paper-name" aria-live="polite" aria-atomic="false">' + body + '</div></section>';
   }
 
@@ -3427,7 +3414,6 @@
     if (exchangeMap) { exchangeMap.remove(); exchangeMap = null; exchangeMapLayer = null; }
     var reading = state.reading ? byId[state.reading] : null;
     syncBodyReaderClasses();
-    document.body.classList.toggle('bbc-news-reader', state.publisherArticle?.name === 'BBC News');
     var main;
     if (state.publisherArticle) main = renderPublisherArticle(state.publisherArticle);
     else if (reading) main = renderReader(reading);
@@ -3471,7 +3457,6 @@
     mountExchangeMap();
     enhanceMarketWidgets();
     updateReadProgress();
-    updateSiteScrollTone();
     if (opts && opts.focus) {
       var el = document.getElementById(opts.focus);
       if (el) { el.focus(); if (el.setSelectionRange && el.value) el.setSelectionRange(el.value.length, el.value.length); }
@@ -3808,8 +3793,9 @@
         state.reading = null; state.readingSource = null; state.settingsOpen = false;
         render({ scrollReader: true }); break;
       case 'closesourcearticle':
+        if (t.tagName === 'A' && !followInApp(e)) return;
         state.publisherArticle = null; state.view = 'papers'; state.paper = t.getAttribute('data-name') || state.paper;
-        render({ scrollReader: true }); break;
+        render({ focus: 'paper-name' }); break;
       case 'back':
         changeStory(state.readingSource ? state.reading : null); render({ scrollReader: true }); break;
       case 'save':

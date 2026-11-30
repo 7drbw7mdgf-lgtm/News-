@@ -13,7 +13,7 @@
   --display: 'Inter', system-ui, sans-serif;
   --page-gutter: clamp(18px, 2vw, 32px);
 }
-body { background: #E3D8C6; font-family: var(--sans); font-size: 16px; }
+body { font-family: var(--sans); font-size: 16px; }
 .dashboard-shell { display: grid; grid-template-columns: 196px minmax(0, 1fr); min-height: calc(100vh - 20px); margin: 10px; border-radius: 20px; background: var(--paper); box-shadow: 0 8px 40px #2E2A2412; }
 .dashboard-body { min-width: 0; border-radius: 0 20px 20px 0; background: var(--paper); }
 .dashboard-sidebar { position: sticky; top: 10px; height: calc(100vh - 20px); padding: 26px 14px 18px; display: flex; flex-direction: column; gap: 26px; border-radius: 20px 0 0 20px; background: var(--surface); border-right: 1px solid var(--rule-soft); overflow-y: auto; }
@@ -290,20 +290,19 @@ body.reader-focus .reader { border: 0; }
 }
 
 
-/* Site-wide stone reading depth: maximum shade at 60% page scroll.
-   Leave article cards, sidebars and dialogs light to preserve text contrast. */
-body {
-  background: var(--paper-scroll-outer, #E3D8C6);
+/* Pheme's blue masthead and clear reading surfaces. Reader preferences take precedence. */
+:root {
+  --page-canvas: #fff;
+  --pheme-accent: #1e6fda;
 }
-.dashboard-shell,
-.dashboard-body,
-.masthead-wrap {
-  background-color: var(--paper-scroll-background, var(--paper));
+body.reader-theme-sepia, body.reader-theme-night { --page-canvas: var(--paper); }
+body, .dashboard-shell, .dashboard-body, .dashboard-sidebar, .masthead-wrap,
+.news-card, .reader, .reader-bar, .paper-sheet, .ws-shell .ws-widget {
+  background-color: var(--page-canvas);
 }
-body.reader-focus .dashboard-shell,
-body.reader-focus .dashboard-body {
-  background-color: var(--paper-scroll-background, var(--paper));
-}
+.masthead-wrap { border-top: 5px solid var(--pheme-accent); }
+.paper-sheet { border-top: 6px solid var(--publisher-accent); }
+.paper-masthead h2 { color: var(--publisher-ink); }
 .paper-story-feed .news-card { content-visibility: auto; contain-intrinsic-size: auto 260px; }
 .paper-providers .paper-provider.on { border-color: var(--blue); }
 @media (prefers-reduced-motion: reduce) {
@@ -518,23 +517,31 @@ body.reader-focus .dashboard-body {
 
 .source-context-summary { margin: 0; max-width: 72ch; color: var(--ink-body); font: 400 16px/1.7 var(--serif); }
 .source-context-note { margin: 0; color: var(--ink-muted); font: 500 11px/1.5 var(--sans); }
-.source-reader { max-width: 860px; margin: 0 auto; padding: clamp(18px, 4vw, 42px); border: 1px solid var(--rule-soft); border-radius: 15px; background: var(--surface); }
-body.bbc-news-reader {
-  --paper-scroll-outer: #fff;
-  --paper-scroll-background: #fff;
-  --bbc-news-red: #b80000;
+.source-reader {
+  max-width: 860px;
+  margin: 0 auto;
+  padding: clamp(18px, 4vw, 42px);
+  border-top: 6px solid var(--publisher-accent);
 }
-.bbc-news-reader .source-reader {
-  background: transparent;
-  border: 0;
-  border-top: 6px solid var(--bbc-news-red);
-  border-radius: 0;
-}
-.bbc-news-reader .source-reader-head .kicker {
-  color: var(--bbc-news-red);
-  font-weight: 700;
-}
+.source-reader-head .kicker { color: var(--publisher-ink); font-weight: 700; }
 .source-reader-top { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 12px; margin-bottom: 30px; }
+.source-reader-back {
+  display: inline-flex;
+  align-items: center;
+  gap: .5rem;
+  min-height: 44px;
+  max-width: 100%;
+  padding: .55rem .9rem;
+  border: 1px solid currentColor;
+  border-radius: 6px;
+  color: var(--publisher-ink);
+  background: transparent;
+  font: 600 .9375rem/1.4 var(--sans);
+  text-decoration: none;
+  overflow-wrap: anywhere;
+}
+.source-reader-back:hover { color: var(--publisher-ink); text-decoration: underline; }
+.source-reader-back:focus-visible { outline-color: var(--publisher-ink); }
 .source-reader-label { color: var(--ink-muted); font: 600 11px/1.4 var(--sans); letter-spacing: .06em; text-transform: uppercase; }
 .source-reader-head { max-width: 72ch; }
 .source-reader-head .kicker { margin-bottom: 12px; }

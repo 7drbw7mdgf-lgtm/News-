@@ -55,8 +55,8 @@ def top_meta(title, description, url, image=None):
 STYLE = """
 <style>
 .static-news {max-width:1000px;margin:auto;padding:32px 20px 56px;font-family:system-ui,-apple-system,Arial,sans-serif;color:#302b24}
-.static-news header{border-bottom:2px solid #35594b;margin-bottom:22px;padding-bottom:16px}
-.static-news .static-brand{font-family:Georgia,serif;font-size:33px;color:#2f5d50;text-decoration:none;font-weight:bold}
+.static-news header{border-bottom:5px solid #1e6fda;margin-bottom:22px;padding-bottom:16px}
+.static-news .static-brand{font-family:Georgia,serif;font-size:33px;color:#0b295b;text-decoration:none;font-weight:bold}
 .static-news h1{font:700 clamp(24px,4vw,36px)/1.2 Georgia,serif;margin:12px 0}
 .static-news p{line-height:1.6;color:#594e40}
 .static-news .static-article{padding:17px 0;border-bottom:1px solid #cbbfaa}
@@ -97,7 +97,7 @@ def landing(story):
 <html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>""" + esc(title) + """</title>
 """ + top_meta(title, desc, url) + STYLE + """
-</head><body style="background:#eee6d8">
+</head><body style="background:#fff">
 <main class="static-news"><header><a class="static-brand" href="/">Pheme</a><p>Independent cross-source news briefing</p></header>
 <article><small>""" + esc(story.get("topic", "").upper()) + " · " + esc(story.get("publishedLabel") or story.get("time", "")) + """</small>
 <h1>""" + esc(story["headline"]) + "</h1><p><strong>" + esc(desc) + "</strong></p>" + body + source_link + """
