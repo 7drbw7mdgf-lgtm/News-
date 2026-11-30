@@ -76,14 +76,19 @@ def main():
                 summary = record.get("summary", "")
                 if name in LOCATIONS:
                     summary = record.get("excerpt") or summary
-                entries[name].append({
+                article = {
                     "title": title[:320],
                     "summary": summary,
                     "url": link,
                     "published": record.get("published", ""),
                     "topic": record.get("topic", ""),
                     "image": record.get("image", ""),
-                })
+                }
+                for field in ("readerPreview", "byline"):
+                    value = record.get(field)
+                    if value and value != summary:
+                        article[field] = value
+                entries[name].append(article)
 
     publishers = {}
     generated_at = now.isoformat()

@@ -2,12 +2,15 @@
 import importlib.util
 import tempfile
 import unittest
+import xml.etree.ElementTree as ET
 from pathlib import Path
+from runpy import run_path
 
 MODULE = Path(__file__).resolve().parent / "build-publisher-reader.py"
 spec = importlib.util.spec_from_file_location("pheme_publisher_reader", MODULE)
 reader = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(reader)
+collector = run_path(str(MODULE.with_name("collect-feeds.py")))
 
 
 class PublisherReaderTests(unittest.TestCase):
@@ -62,6 +65,17 @@ class PublisherReaderTests(unittest.TestCase):
         self.assertEqual(parser.fields["og:title"], "Publisher headline")
         self.assertEqual(parser.fields["description"], "Publisher description")
         self.assertNotIn("full article", str(parser.fields))
+
+    def test_feed_preview_keeps_description_paragraphs_and_author(self):
+        rss = ET.fromstring(
+            '<item xmlns:content="http://purl.org/rss/1.0/modules/content/">'
+            '<author>editor@example.org (Example Writer)</author>'
+            '<description><![CDATA[<p>First paragraph.</p><script>Ignored</script>'
+            '<p>Second paragraph.</p>]]></description>'
+            '<content:encoded>Article body outside the description.</content:encoded></item>'
+        )
+        self.assertEqual(collector["reader_preview"](rss), "First paragraph.\n\nSecond paragraph.")
+        self.assertEqual(collector["article_byline"](rss), "Example Writer")
 
 
 if __name__ == "__main__":

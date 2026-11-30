@@ -515,7 +515,7 @@
     var workspace = params.get('workspace');
     state.publisherArticle = publisher && articleUrl ? {
       name: publisher, url: articleUrl, title: params.get('title') || '',
-      summary: params.get('excerpt') || '', published: params.get('published') || ''
+      published: params.get('published') || ''
     } : null;
     state.reading = !state.publisherArticle && byId[id] ? id : null;
     state.readingSource = sourceForStory(state.reading, params.get('source'));
@@ -2585,8 +2585,11 @@
         publisherDirectoryLoading = false;
         if (state.view !== 'papers') return;
         if (changed) {
-          refreshPaperDirectory();
-          refreshSelectedPaper();
+          if (state.publisherArticle) render();
+          else {
+            refreshPaperDirectory();
+            refreshSelectedPaper();
+          }
         }
         loadPublisherShard(state.paper);
       });
@@ -2642,8 +2645,9 @@
 
   var serverReaderCache = null;
   var serverReaderLoading = false;
+  var serverReaderLoaded = false;
   function loadServerReaderCache() {
-    if (serverReaderCache || serverReaderLoading) return;
+    if (serverReaderLoaded || serverReaderLoading) return;
     serverReaderLoading = true;
     fetch('assets/reader-cache/index.json' + buildCacheSuffix(), { cache: 'no-cache' })
       .then(function (response) {
@@ -2654,10 +2658,13 @@
         if (!data || !data.items || typeof data.items !== 'object') throw new Error('Invalid reader cache');
         // A Railway result may already have arrived for this article.
         serverReaderCache = Object.assign(Object.create(null), data.items, serverReaderCache || {});
-        if (state.publisherArticle && !state.reading) render();
       })
-      .catch(function () { serverReaderCache = Object.create(null); })
-      .finally(function () { serverReaderLoading = false; });
+      .catch(function () { /* Keep any articles already loaded from Railway. */ })
+      .finally(function () {
+        serverReaderLoading = false;
+        serverReaderLoaded = true;
+        if (state.publisherArticle && !state.reading) render();
+      });
   }
   // Prefer the independent Railway API for deep links and articles that
   // have rolled out of the static deployment snapshot. A failed request
@@ -2852,52 +2859,47 @@
   function renderPublisherArticle(entry) {
     var candidate = serverArticleFor(entry.url);
     var serverItem = candidate && candidate.publisher === entry.name ? candidate : null;
-    var item = publisherArticleFor(entry.name, entry.url) || serverItem || entry;
+    var local = publisherArticleFor(entry.name, entry.url);
     var extraction = publisherReaderCache[safeExternalUrl(entry.url)];
     var serverFullText = serverItem && serverItem.status === 'licensed-full-text' &&
       Array.isArray(serverItem.paragraphs) && serverItem.paragraphs.length > 0;
-    var extracted = (extraction && extraction.status === 'ready') || serverFullText;
-    var title = (extraction && extraction.status === 'ready' && extraction.title) || item.title || entry.title || ('Latest reporting from ' + entry.name);
-    var summary = item.summary || entry.summary || '';
-    var published = (extraction && extraction.status === 'ready' && extraction.published) || item.published || entry.published;
-    var image = safeAsset(item.image || entry.image);
+    var extracted = extraction?.status === 'ready';
+    var fullText = serverFullText || extracted;
+    var title = (extracted && extraction.title) || local?.title || serverItem?.title || entry.title || ('Article from ' + entry.name);
+    var preview = local?.readerPreview || serverItem?.readerPreview || local?.summary || serverItem?.summary || '';
+    var published = (extracted && extraction.published) || local?.published || serverItem?.published || entry.published;
+    var byline = (extracted && extraction.byline) || local?.byline || serverItem?.byline;
+    var image = safeAsset(local?.image || serverItem?.image);
     var safe = safeExternalUrl(entry.url);
-    var isReference = serverItem && serverItem.status === 'edition-reference' && !publisherArticleFor(entry.name, entry.url);
-    var isMetadata = serverItem && serverItem.status === 'publisher-metadata' && !publisherArticleFor(entry.name, entry.url);
-    var hasContext = isReference && serverItem.context;
+    var context = !local && serverItem?.status === 'edition-reference' && serverItem.context;
+    var label = serverFullText ? 'Full article' : extracted ? 'Publisher article' : preview ? 'Publisher preview' : 'Publisher link';
+    var shard = directoryEntry(entry.name)?.shard;
+    var waiting = !serverReaderLoaded ||
+      (!publisherFeed && !publisherFeedError) || (!publisherDirectory && !publisherDirectoryError) ||
+      (Number.isInteger(shard) && (!publisherShards[shard] || publisherShards[shard].status === 'loading')) ||
+      extraction?.status === 'loading';
+    var paragraphs = [];
+    if (serverFullText) paragraphs = serverItem.paragraphs;
+    else if (preview) paragraphs = preview.trim().split(/\n\s*\n/);
+    var body = paragraphs.map(function (paragraph) { return '<p>' + esc(paragraph) + '</p>'; }).join('');
+    if (extracted && !serverFullText) body = extraction.content;
+    if (!body && context) body = '<div class="source-reader-context"><strong>Pheme editorial context</strong><p>' + esc(context) + '</p></div>';
+    if (!body) body = '<p class="notice" role="status">' + (waiting
+      ? 'Loading publisher preview…' : 'A publisher preview is unavailable for this article.') + '</p>';
     return '<article class="source-reader" style="' + publisherAccentStyle(entry.name) + '" aria-labelledby="source-reader-title">' +
-      '<div class="source-reader-top"><a class="source-reader-back" href="' + esc(viewHref('papers', { paper: entry.name })) + '" data-act="closesourcearticle" data-name="' + esc(entry.name) + '"><span aria-hidden="true">←</span><span>Back to ' + esc(entry.name) + '</span></a><span class="source-reader-label">' + (extracted ? 'Article in Pheme' : isReference ? 'Source reference' : isMetadata ? 'Publisher metadata preview' : 'Publisher RSS preview') + '</span></div>' +
-      '<header class="source-reader-head"><p class="kicker">' + esc(entry.name) + ' · ' + (extracted ? 'Publisher article' : isReference ? 'Source referenced in Pheme edition' : isMetadata ? 'Publisher page metadata' : 'Publisher RSS') + '</p>' +
-      (published ? '<time>' + esc(articlePublishedLabel(published)) + '</time>' : '') +
-      (extraction && extraction.byline ? '<p class="source-reader-byline">' + esc(extraction.byline) + '</p>' : '') +
-      '<h1 id="source-reader-title">' + esc(title) + '</h1></header>' +
+      '<div class="source-reader-top"><a class="source-reader-back" href="' + esc(viewHref('papers', { paper: entry.name })) + '" data-act="closesourcearticle" data-name="' + esc(entry.name) + '"><span aria-hidden="true">←</span><span>Back to ' + esc(entry.name) + '</span></a><span class="source-reader-label">' + label + '</span></div>' +
+      '<header class="source-reader-head"><div class="source-reader-publisher">' + newspaperWordmark(entry.name) +
+      '<p class="kicker">' + esc(entry.name) + '</p></div>' +
+      '<h1 id="source-reader-title" tabindex="-1">' + esc(title) + '</h1>' +
+      (byline || published ? '<div class="source-reader-meta">' +
+        (byline ? '<span class="source-reader-byline">' + esc(byline) + '</span>' : '') +
+        (published ? '<time>' + esc(articlePublishedLabel(published)) + '</time>' : '') + '</div>' : '') + '</header>' +
       (image ? '<figure class="source-reader-photo"><img src="' + esc(image) + '" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer"></figure>' : '') +
-      '<div class="source-reader-body">' +
-      (serverFullText ? '<div class="source-reader-content">' +
-        serverItem.paragraphs.map(function (paragraph) { return '<p>' + esc(paragraph) + '</p>'; }).join('') +
-        '</div>' : extraction && extraction.status === 'ready'
-        ? '<div class="source-reader-content">' + extraction.content + '</div>'
-        : (summary ? '<p class="source-reader-summary">' + esc(summary) + '</p>'
-        : hasContext
-        ? '<div class="source-reader-context"><strong>Pheme editorial context — not publisher text</strong><p>' + esc(serverItem.context) + '</p></div>'
-        : '<p class="notice">No publisher RSS excerpt was supplied. Continue to the original article for full reporting.</p>')) +
-      (serverFullText ? '<p class="source-reader-note">Article text supplied through an approved publisher integration, cached on Pheme’s server. Attribution and original link retained.</p>' :
-        extracted ? '<p class="source-reader-note">Readability cleaned the publicly available article page. Restricted or paywalled text is not retrieved.</p>' :
-        '<p class="source-reader-note">' +
-        (extraction && extraction.status === 'external'
-          ? (isReference
-              ? 'The publisher article is no longer in the available RSS feed. Pheme retained its source link and any original headline from the editorial edition; the full publisher text has not been retrieved.'
-              : isMetadata
-              ? 'Pheme recovered limited public title/description metadata from the publisher page, where permitted. This is not the full article; use the original publisher link.'
-              : 'Publisher-hosted article text is not available for authorised in-site reading. The latest available RSS preview appears above; open the original link for the full story.')
-          : extraction && extraction.status === 'unavailable'
-          ? 'Pheme could not retrieve this publisher’s full article. The publisher may restrict automated access. ' + (summary ? 'The available RSS excerpt is shown above.' : 'No RSS excerpt is available.')
-          : 'Pheme is checking whether the publisher allows a readable version.' + (summary ? ' The RSS excerpt is shown while it loads.' : '')) +
-        '</p>') +
-      (publisherRequiresSubscription(entry.name) ? '<p class="source-reader-access">The publisher may require a subscription for the full article.</p>' : '') +
+      '<div class="source-reader-body"><div class="source-reader-content' + (fullText ? '' : ' source-reader-summary') + '">' + body + '</div>' +
+      (!fullText && publisherRequiresSubscription(entry.name) ? '<p class="source-reader-access">The publisher may require a subscription for the full article.</p>' : '') +
       '</div>' +
-      '<div class="source-reader-actions">' + (safe ? originalArticleLink(safe, entry.name, 'Continue to ' + entry.name + ' ↗', 'darkbtn') : '') +
-      '<button type="button" class="outline-sm" data-act="closesourcearticle" data-name="' + esc(entry.name) + '">Back to publisher feed</button></div></article>';
+      '<div class="source-reader-actions">' + (safe ? originalArticleLink(safe, entry.name, fullText ? 'View original on ' + entry.name : 'Read full article on ' + entry.name, 'darkbtn') : '') +
+      '</div></article>';
   }
 
   function paperArticleBody(name, stories) {
@@ -4040,12 +4042,12 @@
         if (!publisherArticleUrl) break;
         state.publisherArticle = {
           name: t.getAttribute('data-name') || '', url: publisherArticleUrl,
-          title: t.getAttribute('data-title') || '', summary: (publisherArticleFor(t.getAttribute('data-name') || '', publisherArticleUrl) || {}).summary || '',
+          title: t.getAttribute('data-title') || '',
           published: t.getAttribute('data-published') || ''
         };
         state.view = 'papers'; state.paper = state.publisherArticle.name;
         state.reading = null; state.readingSource = null; state.settingsOpen = false;
-        render({ scrollReader: true }); break;
+        render({ focus: 'source-reader-title', scrollReader: true }); break;
       case 'closesourcearticle':
         if (t.tagName === 'A' && !followInApp(e)) return;
         state.publisherArticle = null; state.view = 'papers'; state.paper = t.getAttribute('data-name') || state.paper;
@@ -4254,6 +4256,11 @@
     if (target && target.tagName === 'IMG') {
       if (target.classList.contains('paper-logo-image')) {
         target.hidden = true;
+        return;
+      }
+      var sourcePhoto = target.closest('.source-reader-photo');
+      if (sourcePhoto) {
+        sourcePhoto.hidden = true;
         return;
       }
       var box = target.closest('.dashboard-image, .hero-figure, .reader-photo, .market-news-image, .paper-source-image');

@@ -24,6 +24,7 @@ RSS1_NS = "{http://purl.org/rss/1.0/}"
 DC_NS = "{http://purl.org/dc/elements/1.1/}"
 CONTENT_NS = "{http://purl.org/rss/1.0/modules/content/}"
 MEDIA_NS = "{http://search.yahoo.com/mrss/}"
+MAX_READER_PREVIEW = 1000
 IMG_EXT_RE = re.compile(r"\.(?:jpe?g|png|webp|avif)(?:\?|$)", re.I)
 BAD_FEED_IMG_RE = re.compile(r"(?:logo|favicon|icon|avatar|placeholder|0_brand\.|/ALTERNATES/s(?:98|120)/|\.svg(?:\?|$)|\.ico(?:\?|$))", re.I)
 
@@ -171,6 +172,31 @@ def full_excerpt(raw):
     return text.strip()
 
 
+def reader_preview(entry):
+    description = first_markup(entry, ("description", f"{RSS1_NS}description", f"{ATOM_NS}summary"))
+    text = full_excerpt(description)
+    if len(text) > MAX_READER_PREVIEW:
+        return text[:MAX_READER_PREVIEW - 1].rsplit(maxsplit=1)[0].rstrip() + "…"
+    return text
+
+
+def article_byline(entry):
+    for tag in (
+        f"{DC_NS}creator", f"{ATOM_NS}author/{ATOM_NS}name", "author/name", "author",
+    ):
+        authors = []
+        for node in entry.findall(tag):
+            author = (node.text or "").strip()
+            if "@" in author:
+                author = email.utils.parseaddr(author)[0]
+            author = re.sub(r"\s+", " ", full_excerpt(author)).strip()
+            if author:
+                authors.append(author)
+        if authors:
+            return ", ".join(dict.fromkeys(authors))[:160]
+    return ""
+
+
 def collect(feed, cutoff):
     outlet, topic, url = feed
     request = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (compatible; PhemeRSS/1.0)"})
@@ -212,6 +238,8 @@ def collect(feed, cutoff):
                 excerpt=excerpt,
                 url=link,
                 published=published.isoformat(),
+                readerPreview=reader_preview(entry),
+                byline=article_byline(entry),
             )
             image = first_image(entry)
             if image:

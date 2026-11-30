@@ -248,6 +248,10 @@ def build(feed_path, out_dir, limit=MAX_ARTICLES):
                 "image": article.get("image", ""),
                 "status": "rss",
             }
+            for field, size in (("readerPreview", 1000), ("byline", 160)):
+                value = article.get(field)
+                if isinstance(value, str) and value:
+                    preview[key][field] = value[:size]
             host = rules.get(publisher)
             if host and urllib.parse.urlsplit(url).hostname == host and len(to_fetch) < limit:
                 to_fetch.append((key, article, host))
