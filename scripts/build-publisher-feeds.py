@@ -20,6 +20,7 @@ FEEDS, collect = _feed_module['FEEDS'], _feed_module['collect']
 OUTPUT = ROOT / "assets" / "publisher-feeds.json"
 DIRECTORY = ROOT / "assets" / "publisher-directory"
 LOCATIONS = json.loads((ROOT / "feeds" / "publisher-locations.json").read_text(encoding="utf-8"))
+RSS_BACKUP = ROOT / "feeds" / "publisher-rss-backup.json"
 
 MAX_ITEMS = 35
 SHARD_COUNT = 32
@@ -61,10 +62,11 @@ def fetch_publisher_feed(feed, cutoff):
 def main():
     now = datetime.datetime.now(datetime.timezone.utc)
     cutoff = now - datetime.timedelta(days=7)
-    previous = {}
+    previous = json.loads(RSS_BACKUP.read_text(encoding="utf-8"))
     if OUTPUT.exists():
         try:
-            previous = json.loads(OUTPUT.read_text(encoding="utf-8")).get("publishers", {})
+            cached = json.loads(OUTPUT.read_text(encoding="utf-8")).get("publishers", {})
+            previous.update({name: feed for name, feed in cached.items() if feed.get("articles")})
         except (ValueError, OSError):
             pass
     catalog, feed_requests = load_catalog(ROOT / "feeds", FEEDS, LOCATIONS)
