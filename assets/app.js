@@ -551,7 +551,7 @@
     stopSpeech();
     applyRoute(new URLSearchParams(location.search));
     urlMode = 'replace';
-    render();
+    render({ closeMobileMenu: true });
   });
 
   function covBar(cov, full) {
@@ -823,15 +823,25 @@
     }).join('') + '</nav>';
   }
 
-  function renderSidebar() {
+  function renderTopicNavigation(className) {
     var topicFilters = [{ id: 'all', label: 'All' }].concat(D.TOPICS).map(function (topic) {
       var count = topic.id === 'all' ? CURRENT.length : CURRENT.filter(function (story) { return story.topic === topic.id; }).length;
       var on = state.view === 'briefing' && state.topic === topic.id;
       return '<a class="sidebar-topic' + (on ? ' active' : '') + '" href="' + esc(viewHref('briefing', { topic: topic.id })) + '" data-act="topic" data-id="' + esc(topic.id) + '"' + (on ? ' aria-current="page"' : '') + '><span>' + esc(topic.label) + '</span><span class="sidebar-topic-count">' + count + '</span></a>';
     }).join('');
+    return '<nav class="' + className + '" aria-label="Filter stories by topic"><span class="sidebar-topic-heading">Topics</span>' + topicFilters + '</nav>';
+  }
+
+  function renderSidebar() {
     return '<aside class="dashboard-sidebar" aria-label="Main navigation"><a class="sidebar-brand" href="' + esc(location.pathname) + '" data-act="home" aria-label="Pheme home"><img src="assets/images/pheme-logo.png" width="56" height="56" alt=""></a>' +
-      renderMainNavigation('sidebar-nav') +
-      '<nav class="sidebar-topic-nav" aria-label="Filter stories by topic"><span class="sidebar-topic-heading">Topics</span>' + topicFilters + '</nav></aside>';
+      renderMainNavigation('sidebar-nav') + renderTopicNavigation('sidebar-topic-nav') + '</aside>';
+  }
+
+  function renderMobileNavigation(open) {
+    return '<details id="mobile-menu" class="mobile-menu"' + (open ? ' open' : '') + '><summary id="mobile-menu-toggle" aria-label="Menu">' +
+      navIcon('M4 6h16M4 12h16M4 18h16') + '</summary><div class="mobile-menu-panel">' +
+      renderMainNavigation('mobile-menu-nav') + renderTopicNavigation('mobile-menu-topics') +
+      renderWorldClocks() + '</div></details>';
   }
 
   function dashboardImage(s, cls) {
@@ -858,7 +868,7 @@
   }
 
   /* ---------- Masthead & Topic Nav ---------- */
-  function renderHeader() {
+  function renderHeader(mobileMenuOpen) {
     var savedCount = STORIES.filter(function (s) { return state.saved[s.id]; }).length;
     var isBriefing = !state.reading && state.view === 'briefing';
     var isSaved = !state.reading && state.view === 'saved';
@@ -890,7 +900,7 @@
       '<button class="nav-link masthead-saved' + (isSaved ? ' on' : '') + '" data-act="view" data-view="saved" aria-pressed="' + isSaved + '">Saved' +
       (savedCount ? '<span class="badge-count">' + savedCount + '</span>' : '') + '</button>' +
       '<button id="settings-toggle" class="nav-link settings-toggle" data-act="settings" aria-expanded="' + state.settingsOpen + '">Settings</button>' +
-      '</div></header></div>' + renderMainNavigation('phone-nav wrap') +
+      renderMobileNavigation(mobileMenuOpen) + '</div></header></div>' +
       '<nav class="topicbar" aria-label="Pheme navigation"><div class="wrap topicbar-inner">' +
       '<div class="topic-tabs">' + topicTabs + '</div>' +
       '<div class="topic-utility">' +
@@ -3557,7 +3567,8 @@
     else if (state.view === 'trading') main = renderTrading();
     else main = renderBriefing();
 
-    app.innerHTML = '<div class="dashboard-shell">' + renderSidebar() + '<div class="dashboard-body">' + renderHeader() +
+    var mobileMenuOpen = !opts?.closeMobileMenu && app.querySelector('#mobile-menu')?.open;
+    app.innerHTML = '<div class="dashboard-shell">' + renderSidebar() + '<div class="dashboard-body">' + renderHeader(mobileMenuOpen) +
       '<main class="wrap page-main" id="main">' + main + '</main></div></div>' +
       renderSettings() + renderMarketDialog();
 
@@ -3629,6 +3640,8 @@
   });
 
   app.addEventListener('click', function (e) {
+    var mobileMenu = app.querySelector('#mobile-menu');
+    if (mobileMenu?.open && !e.target.closest('#mobile-menu')) mobileMenu.open = false;
     if (state.aaOpen && !e.target.closest('.aa-popover') && !e.target.closest('[data-act="toggleaa"]')) {
       state.aaOpen = false;
       render();
@@ -3642,6 +3655,8 @@
     if (!t) return;
     var act = t.getAttribute('data-act');
     var id = t.getAttribute('data-id');
+    var mobileNavigation = mobileMenu?.open && e.target.closest('.mobile-menu-panel');
+    var navigationOptions = mobileNavigation ? { closeMobileMenu: true, focus: 'mobile-menu-toggle' } : undefined;
     if (act !== 'headermenu') state.utilityOpen = null;
     switch (act) {
       case 'wsexpand':
@@ -3823,13 +3838,13 @@
         leavePublisherArticle();
         state.view = 'briefing'; state.topic = 'all'; state.query = ''; state.searchOpen = false;
         if (state.reading) changeStory(null);
-        render(); break;
+        render(navigationOptions); break;
       case 'topic':
         if (t.tagName === 'A' && !followInApp(e)) return;
         leavePublisherArticle();
         state.view = 'briefing'; state.topic = id;
         if (state.reading) changeStory(null);
-        render(); break;
+        render(navigationOptions); break;
       case 'maptopic':
         state.mapTopic = id;
         if (worldMap) {
@@ -3891,7 +3906,7 @@
         state.view = t.getAttribute('data-view');
         if (state.reading) changeStory(null);
         if (state.view === 'briefing') state.topic = state.topic || 'all';
-        render(); break;
+        render(navigationOptions); break;
       case 'publishermapreset':
         if (publisherMap) publisherMap.fitBounds(MAP_REGIONS.global.bounds, { padding: [20, 20], maxZoom: 2, animate: true });
         break;
@@ -4186,6 +4201,12 @@
       return;
     }
     if (e.key === 'Escape') {
+      var mobileMenu = app.querySelector('#mobile-menu');
+      if (mobileMenu?.open) {
+        mobileMenu.open = false;
+        app.querySelector('#mobile-menu-toggle')?.focus();
+        return;
+      }
       if (closeExpandedMarketWidget()) return;
       if (state.marketOpen) { var marketId = state.marketOpen; state.marketOpen = null; render({ focus: 'market-card-' + marketId }); }
       else if (state.settingsOpen) { state.settingsOpen = false; render({ focus: 'settings-toggle' }); }

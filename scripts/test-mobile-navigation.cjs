@@ -88,12 +88,17 @@ function boot(width, search = '', files = {}) {
   };
 }
 
-test('phone navigation exposes the same destinations as the desktop sidebar', () => {
+test('the phone menu contains main navigation, topics and world clocks', () => {
   const ui = boot(360);
   const main = ui.html().match(/<nav class="sidebar-nav"[^>]*>(.*?)<\/nav>/s)[1];
-  const phone = ui.html().match(/<nav class="phone-nav wrap"[^>]*>(.*?)<\/nav>/s)[1];
+  const menu = ui.html().match(/<details id="mobile-menu" class="mobile-menu">([\s\S]*?)<\/details>/)[1];
+  const phone = menu.match(/<nav class="mobile-menu-nav"[^>]*>(.*?)<\/nav>/s)[1];
   assert.equal(phone, main);
   assert.match(phone, /Home.*Newspapers.*Saved stories.*Trading/s);
+  const desktopTopics = ui.html().match(/<nav class="sidebar-topic-nav"[^>]*>(.*?)<\/nav>/s)[1];
+  assert.equal(menu.match(/<nav class="mobile-menu-topics"[^>]*>(.*?)<\/nav>/s)[1], desktopTopics);
+  assert.match(menu, /London.*New York.*Shanghai/s);
+  assert.doesNotMatch(ui.html(), /class="phone-nav/);
   ui.click({'data-act': 'view', 'data-view': 'trading'});
   assert.match(ui.html(), /<h1>Markets<\/h1>/);
   const picker = ui.html().match(/<select id="ws-mobile-section"[^>]*>(.*?)<\/select>/s)[1];
