@@ -3,7 +3,7 @@ const fs = require('node:fs');
 const test = require('node:test');
 const vm = require('node:vm');
 
-function boot(width, search = '', files = {}, editEdition) {
+function boot(width, search = '', files = {}, editEdition, browserApis = {}) {
   const events = {};
   const embeds = {};
   const updates = {};
@@ -31,7 +31,8 @@ function boot(width, search = '', files = {}, editEdition) {
   const window = {
     innerWidth: width, innerHeight: 800,
     matchMedia: () => ({matches: width < 681}),
-    addEventListener(name, listener) { if (name === 'popstate') events.popstate = listener; }
+    addEventListener(name, listener) { if (name === 'popstate') events.popstate = listener; },
+    ...browserApis
   };
   const document = {
     title: '',
@@ -120,6 +121,41 @@ const DATA = {
 };
 const tick = () => new Promise(resolve => setImmediate(resolve));
 async function settle() { for (let i = 0; i < 6; i++) await tick(); }
+
+test('browser narration reads publisher previews, pauses and stops when another article starts', async () => {
+  const spoken = [];
+  const engineEvents = [];
+  const browser = {
+    SpeechSynthesisUtterance: class { constructor(text) { this.text = text; } },
+    speechSynthesis: {
+      speak(utterance) { spoken.push(utterance); },
+      pause() { engineEvents.push('pause'); },
+      resume() { engineEvents.push('resume'); },
+      cancel() { engineEvents.push('cancel'); }
+    }
+  };
+  const url = 'https://metro.co.uk/news/sample';
+  const article = {title: 'Local test headline', url, summary: 'Short excerpt for the feed.', readerPreview: 'Longer excerpt supplied by the publisher.'};
+  const files = {'assets/publisher-feeds.json': {publishers: {Metro: {articles: [article]}}}};
+  const ui = boot(360, '?publisher=Metro&article=' + encodeURIComponent(url), files, null, browser);
+  await settle();
+  assert.match(ui.html(), /data-act="readpublisher"/);
+  ui.click({'data-act': 'readpublisher', 'data-name': 'Metro', 'data-url': url, 'data-title': article.title});
+  assert.equal(spoken[0].text, article.title);
+  spoken[0].onend();
+  assert.equal(spoken[1].text, article.readerPreview);
+  ui.click({'data-act': 'browservoice-toggle'});
+  assert.match(ui.updates['#site-narration-root'], /Browser voice · Paused/);
+  ui.click({'data-act': 'browservoice-toggle'});
+  assert.deepEqual(engineEvents, ['pause', 'resume']);
+  ui.click({'data-act': 'readdigest'});
+  assert.deepEqual(engineEvents, ['pause', 'resume', 'cancel']);
+  assert.match(ui.updates['#site-narration-root'], /60-second digest/);
+  spoken[1].onend();
+  assert.equal(spoken.length, 3);
+  ui.click({'data-act': 'closeaudio'});
+  assert.doesNotMatch(ui.html(), /class="site-narration-dock/);
+});
 
 test('matched publisher articles get a source-linked PHEME briefing across mobile and desktop', () => {
   const url = 'https://metro.co.uk/news/sample';

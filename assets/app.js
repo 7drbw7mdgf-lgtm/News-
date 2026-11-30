@@ -234,9 +234,9 @@
       '" data-act="open" data-id="' + esc(s.id) + '">' + esc(label) + '</a>';
   }
   var audioManifest = null;
-  var audioManifestLoaded = false;
   var voiceAudio = typeof Audio !== 'undefined' ? new Audio() : null;
   var pendingSeek = null;
+  var deviceNarration = null;
 
   function buildCacheSuffix() {
     var buildMeta = document.querySelector('meta[name="daybreak-build"]');
@@ -252,11 +252,8 @@
       if (data && data.stories && Array.isArray(data.voices)) {
         audioManifest = data;
       }
-      audioManifestLoaded = true;
       if (state.reading) render();
-    }).catch(function () {
-      audioManifestLoaded = true;
-    });
+    }).catch(function () { /* Browser narration remains available. */ });
   }
 
   function audioVoices() {
@@ -311,13 +308,20 @@
   }
 
   function stopSpeech() {
+    var previousDevice = deviceNarration;
+    deviceNarration = null;
+    if (previousDevice && window.speechSynthesis) window.speechSynthesis.cancel();
     pendingSeek = null;
     if (voiceAudio) {
       try { voiceAudio.pause(); } catch (e) { /* ignore */ }
+      if (state.audioStoryId) {
+        try { voiceAudio.currentTime = 0; } catch (e) { /* ignore */ }
+      }
     }
     state.speaking = false;
     state.audioLoading = false;
     state.audioOpen = false;
+    state.audioStoryId = null;
     state.audioError = null;
     state.speakingIndex = -1;
     state.audioTime = 0;
@@ -337,17 +341,13 @@
     opts = opts || {};
     var desiredVoice = opts.voice || state.readerPrefs.voice || 'ava';
     var track = audioTrackFor(s.id, desiredVoice);
-    state.audioOpen = true;
-    state.audioError = null;
     if (!voiceAudio || !track) {
-      state.speaking = false;
-      state.audioLoading = false;
-      state.audioError = audioManifestLoaded
-        ? 'Natural voice narration isn’t available for this archived story yet.'
-        : 'Loading natural voice narration…';
-      render();
+      startBrowserNarration(storyNarration(s));
       return;
     }
+    if (deviceNarration || (state.audioStoryId && state.audioStoryId !== s.id)) stopSpeech();
+    state.audioOpen = true;
+    state.audioError = null;
     var url = 'assets/audio/' + track.file + (track.hash ? '?v=' + encodeURIComponent(track.hash) : '');
     var sameTrack = state.audioStoryId === s.id && state.audioVoice === track.voiceId && voiceAudio.src && voiceAudio.src.indexOf(track.file) !== -1;
     state.audioStoryId = s.id;
@@ -367,15 +367,22 @@
     if (opts.autoplay !== false) {
       var p = voiceAudio.play();
       if (p && typeof p.catch === 'function') {
-        p.catch(function () {
-          state.speaking = false;
-          state.audioLoading = false;
-          syncSpeakingDom();
+        p.catch(function (error) {
+          if (!state.audioOpen || state.audioStoryId !== s.id || state.audioVoice !== track.voiceId || error?.name === 'AbortError') return;
+          showAudioError();
         });
       }
     }
     render();
     syncSpeakingDom();
+  }
+
+  function showAudioError() {
+    if (!state.audioOpen || !state.audioStoryId) return;
+    state.speaking = false;
+    state.audioLoading = false;
+    state.audioError = 'The recorded narration couldn’t play.';
+    render();
   }
 
   if (voiceAudio) {
@@ -402,6 +409,10 @@
       syncSpeakingDom();
     });
     voiceAudio.addEventListener('play', function () {
+      if (!state.audioOpen) {
+        voiceAudio.pause();
+        return;
+      }
       state.speaking = true;
       state.audioLoading = false;
       state.audioError = null;
@@ -427,11 +438,144 @@
       try { voiceAudio.currentTime = 0; } catch (e) { /* ignore */ }
       syncSpeakingDom();
     });
-    voiceAudio.addEventListener('error', function () {
-      state.speaking = false;
-      state.audioLoading = false;
-      state.audioError = 'Could not load audio right now. Try again in a moment.';
-      if (state.reading && state.audioOpen) render();
+    voiceAudio.addEventListener('error', showAudioError);
+  }
+
+  function storyNarration(story) {
+    var paragraphs = getArticleParagraphs(story);
+    return {
+      key: 'story:' + story.id,
+      title: story.headline,
+      parts: [story.headline].concat(paragraphs.length ? paragraphs : [story.summary])
+    };
+  }
+
+  function narrationChunks(parts) {
+    var chunks = [];
+    parts.filter(Boolean).forEach(function (part) {
+      var chunk = '';
+      part.trim().split(/\s+/).forEach(function (word) {
+        var next = chunk ? chunk + ' ' + word : word;
+        if (chunk && next.length > 220) {
+          chunks.push(chunk);
+          next = word;
+        }
+        chunk = next;
+      });
+      if (chunk) chunks.push(chunk);
+    });
+    return chunks;
+  }
+
+  function queueBrowserNarration(playback) {
+    if (deviceNarration !== playback) return;
+    if (playback.index === playback.chunks.length) {
+      playback.status = 'finished';
+      refreshNarrationDock();
+      return;
+    }
+    try {
+      var utterance = new window.SpeechSynthesisUtterance(playback.chunks[playback.index]);
+      utterance.lang = 'en-GB';
+      utterance.rate = state.speechRate;
+      playback.utterance = utterance;
+      utterance.onend = function () {
+        if (deviceNarration !== playback || playback.utterance !== utterance) return;
+        playback.index++;
+        queueBrowserNarration(playback);
+      };
+      utterance.onerror = function () {
+        if (deviceNarration !== playback || playback.utterance !== utterance) return;
+        playback.status = 'error';
+        refreshNarrationDock();
+      };
+      window.speechSynthesis.speak(utterance);
+    } catch (error) {
+      playback.status = 'error';
+      refreshNarrationDock();
+    }
+  }
+
+  function toggleBrowserNarration() {
+    var playback = deviceNarration;
+    if (!playback) return;
+    var engine = window.speechSynthesis;
+    if (playback.status === 'playing') {
+      playback.status = 'paused';
+      engine.pause();
+    } else if (playback.status === 'paused') {
+      playback.status = 'playing';
+      engine.resume();
+    } else if (playback.status === 'finished') {
+      playback.status = 'playing';
+      playback.index = 0;
+      queueBrowserNarration(playback);
+    }
+    refreshNarrationDock();
+  }
+
+  function startBrowserNarration(target) {
+    if (deviceNarration?.key === target.key && deviceNarration.status !== 'error') {
+      toggleBrowserNarration();
+      return;
+    }
+    var updateReader = state.audioOpen && state.audioStoryId === state.reading;
+    stopSpeech();
+    var chunks = narrationChunks(target.parts);
+    var supported = window.speechSynthesis && window.SpeechSynthesisUtterance && chunks.length;
+    deviceNarration = { key: target.key, title: target.title, chunks: chunks, index: 0, status: supported ? 'playing' : 'error' };
+    if (supported) {
+      if (window.speechSynthesis.paused) window.speechSynthesis.resume();
+      queueBrowserNarration(deviceNarration);
+    }
+    if (updateReader) render();
+    else refreshNarrationDock();
+  }
+
+  function playStoryNarration(story) {
+    if (!story) return;
+    if (deviceNarration?.key === 'story:' + story.id && deviceNarration.status !== 'error') toggleBrowserNarration();
+    else if (state.speaking && state.audioStoryId === story.id) pauseStoryAudio();
+    else startSpeech(story);
+  }
+
+  function readAloudButton(action, attrs, title, className, iconOnly) {
+    return '<button type="button" class="narrate-action ' + className + '" data-act="' + action + '"' +
+      attrs + ' aria-label="' + esc('Read aloud ' + title) + '" title="Read aloud">' +
+      ICON.listen + (iconOnly ? '' : '<span>Read aloud</span>') + '</button>';
+  }
+
+  function storyListenButton(story, iconOnly) {
+    return readAloudButton('readstory', ' data-id="' + esc(story.id) + '"', story.headline, iconOnly ? 'tool-btn' : 'outline-sm', iconOnly);
+  }
+
+  function publisherListenButton(article, publisher, className, iconOnly) {
+    var url = safeExternalUrl(article?.url);
+    if (!url) return '';
+    var title = article.title || publisher;
+    var attrs = ' data-name="' + esc(publisher) + '" data-url="' + esc(url) + '" data-title="' + esc(title) + '"';
+    return readAloudButton('readpublisher', attrs, title, className || 'outline-sm', iconOnly);
+  }
+
+  function playPublisherNarration(button) {
+    var name = button.getAttribute('data-name');
+    var url = safeExternalUrl(button.getAttribute('data-url'));
+    if (!url) return;
+    var article = publisherArticleFor(name, url);
+    var title = article?.title || button.getAttribute('data-title') || name;
+    var text = article?.readerPreview || article?.summary || '';
+    var entry = state.publisherArticle;
+    var exactReader = entry?.name === name && normalizedPublisherArticleUrl(entry.url) === normalizedPublisherArticleUrl(url);
+    if (exactReader) {
+      var heading = app.querySelector('#source-reader-title');
+      var content = app.querySelector('.source-reader-body > .source-reader-content');
+      if (heading) title = heading.textContent || title;
+      if (content && !content.querySelector('.notice')) text = content.innerText || content.textContent || '';
+    }
+    startBrowserNarration({
+      key: JSON.stringify([name, normalizedPublisherArticleUrl(url), exactReader]),
+      title: title,
+      parts: [title].concat(text.split(/\n\s*\n/))
     });
   }
 
@@ -582,6 +726,7 @@
     return '<div class="story-tools" role="toolbar" aria-label="Story actions">' +
       (saveOnly ? '' : '<a class="tool-btn" href="' + storyHref(s.id) + '" data-act="open" data-id="' + esc(s.id) + '" aria-label="' + esc(compareLabel) + '" title="' + esc(compareLabel) + '">' +
         ICON.compare + '<span class="tool-count" aria-hidden="true">' + n + '</span></a>') +
+      storyListenButton(s, true) +
       '<button class="tool-btn' + (on ? ' on' : '') + '" data-act="save" data-id="' + esc(s.id) + '" aria-pressed="' + on + '" aria-label="' + saveLabel + '" title="' + saveLabel + '">' +
         (on ? ICON.bookmarkLgFilled : ICON.bookmarkLg) + '</button>' +
       '</div>';
@@ -964,8 +1109,8 @@
         '<span class="world-loc-meta"><span class="tdot tdot-' + esc(story.topic) + '"></span>' +
         esc(labelOf[story.topic]) + ' · ' + esc(story.location.label) + '</span>' +
         compareLink(story, 'world-loc-link', story.headline) +
-        '</div>' +
-        '<button type="button" class="world-loc-pinbtn" data-act="focuspin" data-id="' + esc(story.id) + '">Locate</button>' +
+        '</div><div class="world-loc-actions">' + storyListenButton(story, true) +
+        '<button type="button" class="world-loc-pinbtn" data-act="focuspin" data-id="' + esc(story.id) + '">Locate</button></div>' +
         '</li>';
     }).join('');
   }
@@ -1192,7 +1337,8 @@
 
   function renderHeaderMenuContent(id) {
     if (id === 'digest') return '<h2 id="menu-title-digest">60-second digest</h2><ul class="digest-list">' +
-      D.META.digest.map(function (d) { return '<li>' + esc(d) + '</li>'; }).join('') + '</ul>';
+      D.META.digest.map(function (d) { return '<li>' + esc(d) + '</li>'; }).join('') + '</ul>' +
+      readAloudButton('readdigest', '', 'the digest', 'outline-sm', false);
     var papers = followed().map(function (p) {
       return '<button class="paper-row" data-act="paper" data-name="' + esc(p.name) + '"><span>' + esc(p.name) + '</span>' + leanBadge(p.name) + '</button>';
     }).join('');
@@ -1238,7 +1384,8 @@
       return '<article class="quick-story"><div class="quick-story-copy"><h3>' +
         nativePublisherArticleLink(row.article, row.name, row.article.title, 'storybtn') +
         '</h3><div class="quick-meta"><span class="publisher-tag">' + esc(row.name) +
-        '</span><time datetime="' + esc(row.article.published) + '">' + esc(published) + '</time></div></div></article>';
+        '</span><time datetime="' + esc(row.article.published) + '">' + esc(published) + '</time></div>' +
+        publisherListenButton(row.article, row.name, 'tool-btn', true) + '</div></article>';
     });
     return cards.length ? '<section class="headline-section" aria-labelledby="publisher-latest-title">' +
       '<div class="dashboard-section-head"><h2 id="publisher-latest-title">Latest from publishers</h2></div>' +
@@ -1378,7 +1525,8 @@
         (img ? '<a href="' + esc(url) + '" target="_blank" rel="noopener noreferrer" class="market-news-image"><img src="' + esc(img) + '" loading="lazy" decoding="async" alt=""></a>' : '') +
         '<div class="market-news-copy"><span>' + esc(item.publisher) + ' · ' + esc(articlePublishedLabel(a.published)) + '</span>' +
         '<h3><a href="' + esc(url) + '" target="_blank" rel="noopener noreferrer">' + esc(a.title) + '</a></h3>' +
-        (a.summary ? '<p>' + esc(a.summary) + '</p>' : '') + '</div></article>';
+        (a.summary ? '<p>' + esc(a.summary) + '</p>' : '') +
+        publisherListenButton(a, item.publisher) + '</div></article>';
     }).join('') + '</div>';
   }
 
@@ -1657,6 +1805,7 @@
       return '<article class="ws-news-row">' +
         '<div class="ws-news-byline">' + esc(item.publisher) + ' · ' + esc(articlePublishedLabel(a.published)) + '</div>' +
         nativePublisherArticleLink(a, item.publisher, a.title, 'ws-news-link') +
+        publisherListenButton(a, item.publisher, 'tool-btn', true) +
         '</article>';
     }).join('');
   }
@@ -2855,6 +3004,7 @@
       (a.summary ? '<p class="paper-source-summary">' + esc(a.summary) + '</p>' : '') +
       '<div class="paper-source-actions">' +
       nativePublisherArticleLink(a, publisher, 'Read in Pheme →', 'paper-source-primary') +
+      publisherListenButton(a, publisher) +
       (briefing ? compareLink(briefing, 'paper-source-secondary', 'PHEME briefing') : '') +
       (a.topic ? '<span class="paper-source-topic">' + esc(labelOf[a.topic] || a.topic) + '</span>' : '') +
       '</div></div></article>';
@@ -2898,7 +3048,8 @@
       '<h1 id="source-reader-title" tabindex="-1">' + esc(title) + '</h1>' +
       (byline || published ? '<div class="source-reader-meta">' +
         (byline ? '<span class="source-reader-byline">' + esc(byline) + '</span>' : '') +
-        (published ? '<time>' + esc(articlePublishedLabel(published)) + '</time>' : '') + '</div>' : '') + '</header>' +
+        (published ? '<time>' + esc(articlePublishedLabel(published)) + '</time>' : '') + '</div>' : '') +
+      publisherListenButton({url: safe, title: title}, entry.name, 'outline-sm source-reader-listen') + '</header>' +
       (image ? '<figure class="source-reader-photo"><img src="' + esc(image) + '" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer"></figure>' : '') +
       '<div class="source-reader-body"><div class="source-reader-content' + (fullText ? '' : ' source-reader-summary') + '">' + body + '</div>' +
       (!fullText && publisherRequiresSubscription(entry.name) ? '<p class="source-reader-access">The publisher may require a subscription for the full article.</p>' : '') +
@@ -3303,7 +3454,8 @@
       '<p class="kicker">PHEME briefing</p><h2 id="linked-briefing-title">' + esc(story.headline) + '</h2>' +
       '<div class="source-reader-content">' + paragraphs.map(function (paragraph) { return '<p>' + esc(paragraph) + '</p>'; }).join('') + '</div>' +
       '<p class="source-reader-briefing-sources">Sources ' + sources + '</p>' +
-      compareLink(story, 'outline-sm', 'Compare coverage') + '</section>';
+      '<div class="source-reader-briefing-actions">' + storyListenButton(story) +
+      compareLink(story, 'outline-sm', 'Compare coverage') + '</div></section>';
   }
 
   function estimateReadTime(s) {
@@ -3314,9 +3466,11 @@
 
   function syncSpeakingDom() {
     var btn = app.querySelector('[data-act="togglelisten"]');
+    var readingPlaying = (state.speaking && state.audioStoryId === state.reading) ||
+      (deviceNarration?.key === 'story:' + state.reading && deviceNarration.status === 'playing');
     if (btn) {
-      btn.classList.toggle('on', state.audioOpen || state.speaking);
-      btn.innerHTML = (state.speaking ? ICON.pause + 'Pause' : ICON.listen + 'Listen');
+      btn.classList.toggle('on', readingPlaying);
+      btn.innerHTML = readingPlaying ? ICON.pause + 'Pause' : ICON.listen + 'Read aloud';
     }
     var player = app.querySelector('.voice-player');
     if (player) {
@@ -3343,17 +3497,46 @@
     }
     app.querySelectorAll('.reader-para').forEach(function (el) {
       var idx = Number(el.getAttribute('data-pidx'));
-      el.classList.toggle('speaking', (state.speaking || state.audioOpen) && idx === state.speakingIndex && state.speakingIndex >= 0);
+      el.classList.toggle('speaking', state.audioOpen && state.audioStoryId === state.reading && idx === state.speakingIndex && state.speakingIndex >= 0);
     });
   }
 
-  function renderVoicePlayer(s) {
-    if (!state.audioOpen) return '';
+  function renderNarrationDock() {
+    if (deviceNarration) {
+      var status = deviceNarration.status;
+      var label = {playing: 'Browser voice · Playing', paused: 'Browser voice · Paused', finished: 'Browser voice · Finished',
+        error: 'This browser couldn’t start read-aloud.'}[status];
+      var action = status === 'playing' ? 'Pause' : status === 'paused' ? 'Resume' : 'Replay';
+      return '<aside class="site-narration-dock" aria-label="Read aloud"><div class="site-narration-heading">' +
+        '<strong>' + esc(deviceNarration.title) + '</strong><span role="status">' + label + '</span></div>' +
+        '<div class="site-narration-controls">' +
+        (status === 'error' ? '' : '<button type="button" class="outline-sm" data-act="browservoice-toggle">' + action + '</button>') +
+        '<button type="button" class="outline-sm" data-act="closeaudio">' + (status === 'error' || status === 'finished' ? 'Close' : 'Stop') + '</button></div></aside>';
+    }
+    var playingStory = state.audioOpen && byId[state.audioStoryId];
+    if (!playingStory || playingStory.id === state.reading) return '';
+    return '<aside class="site-narration-dock site-narration-recorded" aria-label="Read aloud">' +
+      '<div class="site-narration-heading"><strong>' + esc(playingStory.headline) + '</strong></div>' +
+      renderVoicePlayer(playingStory, true) + '</aside>';
+  }
+
+  function refreshNarrationDock() {
+    var root = app.querySelector('#site-narration-root');
+    if (!root) return;
+    var keepFocus = document.activeElement?.getAttribute('data-act') === 'browservoice-toggle';
+    root.innerHTML = renderNarrationDock();
+    if (keepFocus) root.querySelector('[data-act="browservoice-toggle"]')?.focus();
+    syncSpeakingDom();
+  }
+
+  function renderVoicePlayer(s, compact) {
+    if (!state.audioOpen || state.audioStoryId !== s.id) return '';
     var track = audioTrackFor(s.id, state.readerPrefs.voice || 'ava');
     if (!track || state.audioError) {
       return '<section class="voice-player voice-player-note" aria-label="Article narration">' +
         '<span class="voice-orb" aria-hidden="true"></span>' +
-        '<p class="voice-status">' + esc(state.audioError || 'Natural voice narration isn’t available for this archived story yet.') + '</p>' +
+        '<p class="voice-status">' + esc(state.audioError || 'Recorded narration is unavailable.') + '</p>' +
+        '<button type="button" class="outline-sm" data-act="readbrowserstory" data-id="' + esc(s.id) + '">Use browser voice</button>' +
         '<button type="button" class="voice-close" data-act="closeaudio" aria-label="Close audio player">' + ICON.close + '</button>' +
         '</section>';
     }
@@ -3366,7 +3549,7 @@
     var dur = state.audioStoryId === s.id && state.audioDuration ? state.audioDuration : (track.duration || 0);
     var cur = state.audioStoryId === s.id ? state.audioTime : 0;
     var pct = dur > 0 ? Math.min(100, (cur / dur) * 100).toFixed(2) : '0';
-    var voicePills = voices.length > 1
+    var voicePills = !compact && voices.length > 1
       ? '<div class="voice-row" role="group" aria-label="Choose narrator"><span class="voice-row-label">Voice</span><div class="voice-switcher">' + voices.map(function (v) {
           var on = v.id === activeVoiceId;
           return '<button type="button" class="voice-pill' + (on ? ' on' : '') + '" data-act="voicepick" data-id="' + esc(v.id) + '" aria-pressed="' + on + '" title="' + esc(v.label + ' — ' + (v.tagline || 'Natural voice')) + '">' +
@@ -3481,6 +3664,7 @@
       (selectedSourceArticle && selectedSourceArticle.summary ? '<p class="source-context-summary">' + esc(selectedSourceArticle.summary) + '</p><p class="source-context-note">Publisher-provided RSS excerpt</p>' : '<p class="source-context-note">' + (publisherFeed ? 'The available publisher feed has no excerpt for this article.' : (publisherFeedError ? 'Publisher excerpts are temporarily unavailable.' : 'Checking the publisher feed for an excerpt.')) + '</p>') +
       '<div class="source-context-foot"><p class="small">Pheme’s multi-source briefing continues below.</p>' +
       nativePublisherArticleLink(selectedSourcePreview, selectedSource.name, 'Read source in Pheme →', 'outline-sm') +
+      publisherListenButton(selectedSourcePreview, selectedSource.name) +
       '</div></aside>' : '';
     var img = safeAsset(s.image);
     var paras = getArticleParagraphs(s);
@@ -3489,7 +3673,8 @@
     var storyHighlights = state.highlights[s.id] || {};
     var hlCount = Object.keys(storyHighlights).filter(function (k) { return storyHighlights[k]; }).length;
     var p = state.readerPrefs;
-    var canSpeak = paras.length && !!audioTrackFor(s.id, p.voice || 'ava');
+    var narrating = (state.speaking && state.audioStoryId === s.id) ||
+      (deviceNarration?.key === 'story:' + s.id && deviceNarration.status === 'playing');
 
     var curIdx = CURRENT.findIndex(function (item) { return item.id === s.id; });
     var prevStory = curIdx > 0 ? CURRENT[curIdx - 1] : null;
@@ -3518,10 +3703,8 @@
       '<button class="backbtn" data-act="back">← ' + esc(back) + '</button>' +
       '<div class="reader-tools">' +
       '<span class="read-time">' + esc(estimateReadTime(s)) + '</span>' +
-      (canSpeak
-        ? '<button type="button" class="rtool' + (state.audioOpen || state.speaking ? ' on' : '') + '" data-act="togglelisten">' +
-          (state.speaking ? ICON.pause + 'Pause' : ICON.listen + 'Listen') + '</button>'
-        : '') +
+      '<button type="button" class="rtool' + (narrating ? ' on' : '') + '" data-act="togglelisten">' +
+      (narrating ? ICON.pause + 'Pause' : ICON.listen + 'Read aloud') + '</button>' +
       '<button type="button" class="rtool' + (state.aaOpen ? ' on' : '') + '" data-act="toggleaa" aria-expanded="' + state.aaOpen + '">Aa</button>' +
       '<button type="button" class="rtool' + (state.readerFocus ? ' on' : '') + '" data-act="togglefocus" title="Distraction-free Focus mode (F)">' + ICON.focus + (state.readerFocus ? 'Exit focus' : 'Focus') + '</button>' +
       '<button type="button" class="rtool" data-act="copylink" data-id="' + esc(s.id) + '">' + ICON.link + (state.copiedId === s.id ? 'Copied' : 'Share') + '</button>' +
@@ -3568,12 +3751,14 @@
       '<div class="cov-tabs" role="group" aria-label="Filter outlets by leaning">' + covTabsHtml + '</div>' +
       '<ul class="covlist">' + visibleCovRows.map(function (r) {
         var safeUrl = safeExternalUrl(r.url);
+        var preview = publisherPreview(r.name, r.url, r.title || r.name, r.date);
         return '<li>' + leanBadge(r.name) +
           '<div class="cov-outlet-col"><span class="name">' + esc(r.name) + '</span>' +
           (r.title ? (safeUrl ? nativePublisherArticleLink(publisherPreview(r.name, r.url, r.title, r.date), r.name, r.title, 'cov-outlet-hl cov-outlet-hl-link') : '<span class="cov-outlet-hl">' + esc(r.title) + '</span>') : '') +
           '</div>' +
           '<span class="small">' + esc(r.date) + '</span>' +
-          nativePublisherArticleLink(publisherPreview(r.name, r.url, r.title || s.headline, r.date), r.name, 'Read in Pheme →') + '</li>';
+          '<div class="coverage-source-actions">' + nativePublisherArticleLink(preview, r.name, 'Read in Pheme →') +
+          publisherListenButton(preview, r.name, 'tool-btn', true) + '</div></li>';
       }).join('') + '</ul></section>' +
       '<div class="rfoot"><p class="small" style="max-width:60ch">' + (paras.length ? 'Written for Pheme from published reporting' + (s.articleSources && s.articleSources.length ? ' by ' + s.articleSources.map(function (source) { return nativePublisherArticleLink(publisherPreview(source.name, source.url, s.headline, s.publishedLabel || s.time), source.name, source.name, 'source-inline-link') || esc(source.name); }).join(', ') : '') + '.' : 'Source coverage for this archived story.') + '</p>' +
       '<div style="display:flex;align-items:center;gap:12px;flex-wrap:wrap">' + saveBtn(s) +
@@ -3700,7 +3885,7 @@
     var mobileMenuOpen = !opts?.closeMobileMenu && app.querySelector('#mobile-menu')?.open;
     app.innerHTML = '<div class="dashboard-shell">' + renderSidebar() + '<div class="dashboard-body">' + renderHeader(mobileMenuOpen) +
       '<main class="wrap page-main" id="main">' + main + '</main></div></div>' +
-      renderSettings() + renderMarketDialog();
+      '<div id="site-narration-root">' + renderNarrationDock() + '</div>' + renderSettings() + renderMarketDialog();
 
     if (state.view === 'papers') {
       if (!publisherDirectory && !publisherDirectoryError) loadPublisherDirectory();
@@ -4115,19 +4300,32 @@
         state.aaOpen = false;
         render(); break;
       case 'togglelisten':
+        playStoryNarration(byId[state.reading]);
+        break;
       case 'voiceplay':
-        if (state.speaking) {
-          pauseStoryAudio();
-        } else if (state.reading && byId[state.reading]) {
-          startSpeech(byId[state.reading]);
-        }
+        playStoryNarration(byId[state.audioStoryId]);
+        break;
+      case 'readstory':
+        playStoryNarration(byId[id]);
+        break;
+      case 'readpublisher':
+        playPublisherNarration(t);
+        break;
+      case 'readdigest':
+        startBrowserNarration({ key: 'digest', title: '60-second digest', parts: D.META.digest });
+        break;
+      case 'readbrowserstory':
+        if (byId[id]) startBrowserNarration(storyNarration(byId[id]));
+        break;
+      case 'browservoice-toggle':
+        toggleBrowserNarration();
         break;
       case 'closeaudio':
         stopSpeech();
         render();
         break;
       case 'voiceseek':
-        if (voiceAudio && state.audioStoryId === state.reading) {
+        if (voiceAudio && state.audioStoryId) {
           var delta = Number(id) || 0;
           var durLimit = state.audioDuration || voiceAudio.duration || 0;
           var nextPos = Math.max(0, Math.min(durLimit, (voiceAudio.currentTime || 0) + delta));
@@ -4137,12 +4335,12 @@
         }
         break;
       case 'voicepick':
-        if (id && state.reading && byId[state.reading]) {
+        if (id && state.audioStoryId && byId[state.audioStoryId]) {
           state.readerPrefs.voice = id;
           persist();
-          var resumeAt = state.audioStoryId === state.reading ? state.audioTime : 0;
+          var resumeAt = state.audioTime;
           var keepPlaying = state.speaking;
-          startSpeech(byId[state.reading], { voice: id, seekTo: resumeAt, autoplay: keepPlaying });
+          startSpeech(byId[state.audioStoryId], { voice: id, seekTo: resumeAt, autoplay: keepPlaying });
         }
         break;
       case 'speechrate':
@@ -4352,10 +4550,10 @@
       else if (state.publisherArticle) { leavePublisherArticle(); state.view = 'papers'; render(); }
       else if (state.reading) { changeStory(null); render(); }
     } else if (!typing && state.reading && !state.settingsOpen && !state.marketOpen) {
-      if (e.key === ' ' && state.audioOpen && tag !== 'BUTTON' && tag !== 'A') {
+      if (e.key === ' ' && (state.audioOpen || deviceNarration) && tag !== 'BUTTON' && tag !== 'A') {
         e.preventDefault();
-        if (state.speaking) pauseStoryAudio();
-        else if (byId[state.reading]) startSpeech(byId[state.reading]);
+        if (deviceNarration) toggleBrowserNarration();
+        else playStoryNarration(byId[state.audioStoryId]);
       } else if (e.key === 'f' || e.key === 'F') {
         state.readerFocus = !state.readerFocus;
         state.aaOpen = false;
