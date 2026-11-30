@@ -221,10 +221,12 @@
     if (!safe) return '';
     return '<a class="paper-source-image" href="' + esc(publisherArticleHref(article, name)) + '" data-act="publisherarticle" data-name="' + esc(name) + '" data-url="' + esc(safe) + '" data-title="' + esc(article.title || '') + '" data-published="' + esc(article.published || '') + '" aria-label="Read ' + esc(article.title || 'publisher article') + ' in Pheme"><img src="' + esc(image) + '" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer"></a>';
   }
-  function originalArticleLink(url, name, label, cls) {
+  function originalArticleLink(url, name, label, cls, sameTab) {
     var safe = safeExternalUrl(url);
     if (!safe) return '';
-    return '<a class="' + (cls || '') + '" href="' + esc(safe) + '" target="_blank" rel="noopener noreferrer" aria-label="Read original article on ' + esc(name) + ' (opens in new tab)">' + esc(label || 'Read original ↗') + '</a>';
+    var navigation = sameTab ? ' rel="noreferrer"' :
+      ' target="_blank" rel="noopener noreferrer" aria-label="Read original article on ' + esc(name) + ' (opens in new tab)"';
+    return '<a class="' + (cls || '') + '" href="' + esc(safe) + '"' + navigation + '>' + esc(label || 'Read original ↗') + '</a>';
   }
   function nativeSourceLink(s, name, label, cls) {
     return '<a class="' + (cls || '') + '" href="' + esc(sourceHref(s.id, name)) + '" data-act="opensource" data-id="' + esc(s.id) + '" data-source="' + esc(name) + '" aria-label="Read ' + esc(name) + ' coverage in Pheme">' + esc(label || name) + '</a>';
@@ -539,22 +541,23 @@
     else startSpeech(story);
   }
 
-  function readAloudButton(action, attrs, title, className, iconOnly) {
+  function readAloudButton(action, attrs, title, className, iconOnly, label) {
+    label = label || 'Read aloud';
     return '<button type="button" class="narrate-action ' + className + '" data-act="' + action + '"' +
-      attrs + ' aria-label="' + esc('Read aloud ' + title) + '" title="Read aloud">' +
-      ICON.listen + (iconOnly ? '' : '<span>Read aloud</span>') + '</button>';
+      attrs + ' aria-label="' + esc(label + ' — ' + title) + '" title="' + esc(label) + '">' +
+      ICON.listen + (iconOnly ? '' : '<span>' + esc(label) + '</span>') + '</button>';
   }
 
   function storyListenButton(story, iconOnly) {
     return readAloudButton('readstory', ' data-id="' + esc(story.id) + '"', story.headline, iconOnly ? 'tool-btn' : 'outline-sm', iconOnly);
   }
 
-  function publisherListenButton(article, publisher, className, iconOnly) {
+  function publisherListenButton(article, publisher, className, iconOnly, label) {
     var url = safeExternalUrl(article?.url);
     if (!url) return '';
     var title = article.title || publisher;
     var attrs = ' data-name="' + esc(publisher) + '" data-url="' + esc(url) + '" data-title="' + esc(title) + '"';
-    return readAloudButton('readpublisher', attrs, title, className || 'outline-sm', iconOnly);
+    return readAloudButton('readpublisher', attrs, title, className || 'outline-sm', iconOnly, label);
   }
 
   function playPublisherNarration(button) {
@@ -3003,8 +3006,9 @@
       '<h3>' + nativePublisherArticleLink(a, publisher, a.title) + '</h3>' +
       (a.summary ? '<p class="paper-source-summary">' + esc(a.summary) + '</p>' : '') +
       '<div class="paper-source-actions">' +
-      nativePublisherArticleLink(a, publisher, 'Read in Pheme →', 'paper-source-primary') +
+      nativePublisherArticleLink(a, publisher, 'Open in PHEME', 'paper-source-primary') +
       publisherListenButton(a, publisher) +
+      originalArticleLink(a.url, publisher, 'Read on ' + publisher, 'paper-source-secondary paper-source-original', true) +
       (briefing ? compareLink(briefing, 'paper-source-secondary', 'PHEME briefing') : '') +
       (a.topic ? '<span class="paper-source-topic">' + esc(labelOf[a.topic] || a.topic) + '</span>' : '') +
       '</div></div></article>';
@@ -3041,6 +3045,14 @@
     if (!body && context && !briefing) body = '<div class="source-reader-context"><strong>Pheme editorial context</strong><p>' + esc(context) + '</p></div>';
     if (!body) body = '<p class="notice" role="status">' + (waiting
       ? 'Loading publisher preview…' : 'A publisher preview is unavailable for this article.') + '</p>';
+    var photo = image ? '<figure class="source-reader-photo"><img src="' + esc(image) + '" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer"></figure>' : '';
+    var content = '<div class="source-reader-body"><div class="source-reader-content' + (fullText ? '' : ' source-reader-summary') + '">' + body + '</div></div>';
+    var listen = publisherListenButton({url: safe, title: title}, entry.name,
+      'outline-sm source-reader-listen', false, !fullText && preview ? 'Read preview aloud' : '');
+    var original = originalArticleLink(safe, entry.name,
+      (fullText ? 'View original on ' : 'Read full article on ') + entry.name, 'darkbtn', !fullText);
+    var previewActions = '<div class="source-reader-preview-actions">' + original + listen + '</div>' +
+      (publisherRequiresSubscription(entry.name) ? '<p class="source-reader-access">The publisher may require a subscription for the full article.</p>' : '');
     return '<article class="source-reader" style="' + publisherAccentStyle(entry.name) + '" aria-labelledby="source-reader-title">' +
       '<div class="source-reader-top"><a class="source-reader-back" href="' + esc(viewHref('papers', { paper: entry.name })) + '" data-act="closesourcearticle" data-name="' + esc(entry.name) + '"><span aria-hidden="true">←</span><span>Back to ' + esc(entry.name) + '</span></a><span class="source-reader-label">' + label + '</span></div>' +
       '<header class="source-reader-head"><div class="source-reader-publisher">' + newspaperWordmark(entry.name) +
@@ -3049,13 +3061,9 @@
       (byline || published ? '<div class="source-reader-meta">' +
         (byline ? '<span class="source-reader-byline">' + esc(byline) + '</span>' : '') +
         (published ? '<time>' + esc(articlePublishedLabel(published)) + '</time>' : '') + '</div>' : '') +
-      publisherListenButton({url: safe, title: title}, entry.name, 'outline-sm source-reader-listen') + '</header>' +
-      (image ? '<figure class="source-reader-photo"><img src="' + esc(image) + '" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer"></figure>' : '') +
-      '<div class="source-reader-body"><div class="source-reader-content' + (fullText ? '' : ' source-reader-summary') + '">' + body + '</div>' +
-      (!fullText && publisherRequiresSubscription(entry.name) ? '<p class="source-reader-access">The publisher may require a subscription for the full article.</p>' : '') +
-      '</div>' +
-      '<div class="source-reader-actions">' + (safe ? originalArticleLink(safe, entry.name, fullText ? 'View original on ' + entry.name : 'Read full article on ' + entry.name, 'darkbtn') : '') +
-      '</div>' + renderLinkedBriefing(briefing) + '</article>';
+      (fullText ? listen : '') + '</header>' +
+      (fullText ? photo + content + '<div class="source-reader-actions">' + original + '</div>' :
+        content + previewActions + photo) + renderLinkedBriefing(briefing) + '</article>';
   }
 
   function paperArticleBody(name, stories) {

@@ -196,7 +196,7 @@ test('the Newspapers directory finds an unmapped publisher and loads its RSS on 
     url: 'https://metro.co.uk/news/sample', title: 'Sample Metro headline',
     published: '2026-11-30T08:00:00Z', summary: 'Short list summary.',
     readerPreview: 'Publisher RSS excerpt from Metro.\n\nThe second paragraph is shown separately.',
-    byline: 'Example writer'
+    byline: 'Example writer', image: 'assets/images/pheme-logo.png'
   };
   const files = {
     'assets/publisher-feeds.json': {publishers: {}},
@@ -227,10 +227,11 @@ test('the Newspapers directory finds an unmapped publisher and loads its RSS on 
     assert.match(ui.html(), /<p>Publisher RSS excerpt from Metro\.<\/p><p>The second paragraph is shown separately\.<\/p>/);
     assert.match(ui.html(), /Example writer/);
     assert.match(ui.html(), /Publisher preview/);
-    assert.match(ui.html(), /Read full article on Metro/);
+    assert.match(ui.html(), /href="https:\/\/metro\.co\.uk\/news\/sample" rel="noreferrer">Read full article on Metro<\/a>.*Read preview aloud.*class="source-reader-photo"/s);
     assert.doesNotMatch(ui.html(), /Not publisher text/);
     ui.back('?publisher=Metro');
     assert.match(ui.html(), /Sample Metro headline/);
+    assert.match(ui.html(), /href="https:\/\/metro\.co\.uk\/news\/sample" rel="noreferrer">Read on Metro<\/a>/);
     ui.back('?publisher=ITV+News');
     assert.match(ui.html(), /Read ITV News directly/);
   }

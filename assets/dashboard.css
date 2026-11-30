@@ -456,6 +456,7 @@ body, .dashboard-shell, .dashboard-body, .dashboard-sidebar, .masthead-wrap,
 .paper-source-primary:hover { background: var(--blue-hover); color: #fff; }
 .paper-source-secondary { color: var(--blue); font: 600 12px/1.4 var(--sans); text-decoration: none; }
 .paper-source-secondary:hover { text-decoration: underline; }
+.paper-source-original { display: inline-flex; align-items: center; min-height: 44px; font-size: .875rem; }
 @media (max-width: 640px) {
   .paper-story-feed .paper-source-article { grid-template-columns: minmax(0, 1fr); gap: 12px; }
 }
@@ -580,8 +581,18 @@ body, .dashboard-shell, .dashboard-body, .dashboard-sidebar, .masthead-wrap,
 .source-reader-content ul, .source-reader-content ol { padding-left: 1.5em; }
 .source-reader-content a { color: var(--accent); text-decoration: underline; text-underline-offset: .15em; }
 .source-reader-content img { display: block; max-width: 100%; height: auto; margin: 1.5em auto; border-radius: 8px; }
-.source-reader-access { margin: 18px 0 0; color: var(--ink-muted); font: 500 .875rem/1.6 var(--sans); }
-.source-reader-actions { display: flex; align-items: center; flex-wrap: wrap; gap: 12px; margin-top: 28px; padding-top: 18px; border-top: 1px solid var(--rule-soft); }
+.source-reader-access { margin: 10px 0 0; color: var(--ink-muted); font: 500 .875rem/1.6 var(--sans); }
+.source-reader-actions, .source-reader-preview-actions { display: flex; align-items: center; flex-wrap: wrap; gap: 10px; }
+.source-reader-actions { margin-top: 28px; padding-top: 18px; border-top: 1px solid var(--rule-soft); }
+.source-reader-preview-actions { margin-top: 18px; }
+.source-reader-preview-actions .darkbtn, .source-reader-preview-actions .source-reader-listen {
+  min-height: 44px;
+  max-width: 100%;
+  font-size: .875rem;
+  line-height: 1.4;
+  overflow-wrap: anywhere;
+}
+.source-reader-preview-actions .source-reader-listen { margin-top: 0; }
 .source-reader-briefing { max-width: 72ch; margin-top: 36px; padding-top: 22px; border-top: 3px solid var(--blue); color: var(--ink-body); font: 400 1.0625rem/1.7 var(--serif); }
 .source-reader-briefing .kicker { margin-bottom: 8px; color: var(--blue); }
 .source-reader-briefing h2 { margin: 0 0 14px; color: var(--ink); font: 700 clamp(1.4rem, 3vw, 2rem)/1.25 var(--display); }
