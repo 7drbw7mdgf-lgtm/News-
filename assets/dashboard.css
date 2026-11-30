@@ -73,13 +73,7 @@ tv-mini-chart { height: 112px; }
 .channel-tile { display: flex; flex-direction: column; align-items: center; justify-content: space-between; gap: 14px; min-height: 112px; padding: 18px 8px 13px; border: 1px solid #D5CAB7; border-radius: 10px; background: var(--surface); color: var(--ink); box-shadow: 0 5px 15px #2E2A240A; transition: transform .15s, border-color .15s; }
 .channel-tile:hover { transform: translateY(-3px); border-color: #6B9682; }
 .channel-tile > span:last-child { font: 600 11px/1.3 var(--sans); }
-.channel-mark { display: flex; align-items: center; justify-content: center; min-height: 35px; font-size: 25px; font-weight: 800; letter-spacing: -.05em; }
-.channel-0 .channel-mark { padding: 2px 4px; background: #202127; color: white; font-size: 22px; letter-spacing: .1em; }
-.channel-1 .channel-mark { max-width: 82px; color: #123766; font: 700 23px/.9 Georgia, serif; text-align: left; }
-.channel-2 .channel-mark { color: #AC283A; font-size: 24px; }
-.channel-3 .channel-mark { color: #C39525; font-family: Georgia, serif; font-size: 30px; }
-.channel-4 .channel-mark { min-width: 44px; background: #F2D8CB; color: #27252A; font: 700 30px/1 Georgia, serif; }
-.channel-5 .channel-mark { max-width: 90px; padding: 5px 6px; background: #D72E30; color: white; font: 500 16px/.95 Georgia, serif; }
+.channel-logo { --publisher-logo-size: 46px; }
 .quick-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px 24px; }
 .quick-story { display: flex; gap: 12px; min-width: 0; }
 .dashboard-image { position: relative; display: block; width: 100%; padding: 0; border: 0; border-radius: 12px 12px 0 0; background: var(--paper-alt); overflow: hidden; }
@@ -330,50 +324,41 @@ body, .dashboard-shell, .dashboard-body, .dashboard-sidebar, .masthead-wrap,
   padding: 26px 18px 24px;
   box-shadow: 0 0 0 2px #2F5D5020, 0 11px 24px #40352512;
 }
-.paper-provider-logo-wrap { display: flex; flex: 1; width: 100%; align-items: flex-start; justify-content: center; padding-top: 10px; }
+.paper-provider-logo-wrap { display: flex; flex: 1; width: 100%; align-items: center; justify-content: center; }
 .paper-provider-name { display: block; width: 100%; font: 650 clamp(15px, 1.25vw, 22px)/1.3 var(--sans); letter-spacing: -.02em; }
-.paper-logo { display: inline-flex; align-items: center; justify-content: center; flex-shrink: 0; white-space: nowrap; }
-.paper-logo-bbc { padding: 9px 7px 5px; background: #202127; color: #fff; font: 800 42px/1 var(--sans); letter-spacing: .075em; }
-.paper-logo-guardian { flex-direction: column; align-items: flex-start; color: #123766; font: 800 39px/.82 Georgia, serif; letter-spacing: -.075em; text-align: left; }
-.paper-logo-guardian span:first-child { margin-bottom: 5px; }
-.paper-logo-sky { color: #AD283D; font: 750 clamp(28px, 2.7vw, 45px)/1 var(--sans); letter-spacing: -.055em; }
-.paper-logo-aj { color: #BF941E; font: 800 60px/1 Georgia, serif; letter-spacing: -.11em; }
-.paper-logo-ft { background: #F0D8CB; color: #262327; padding: 3px 9px; font: 700 60px/1 Georgia, serif; letter-spacing: -.08em; }
-.paper-logo-economist { flex-direction: column; min-width: 165px; padding: 9px 16px; background: #D9252E; color: #fff; font: 400 25px/.98 Georgia, serif; letter-spacing: -.045em; }
-.paper-logo-generic { min-width: 88px; min-height: 62px; padding: 10px; background: #E4E0D5; color: #31483E; font: 700 28px/1 var(--sans); letter-spacing: -.04em; }
 .paper-provider-add { justify-content: center; border-style: dashed; }
 @media (max-width: 640px) {
   .paper-provider-track { gap: 12px; }
   .paper-provider, .paper-provider.on { flex-basis: 204px; min-height: 178px; padding: 18px 12px; }
-  .paper-provider-logo-wrap { padding-top: 8px; }
+  .paper-provider-logo-wrap { --publisher-logo-size: 64px; }
   .paper-provider-name { font-size: 16px; }
-  .paper-logo-bbc { font-size: 34px; }
-  .paper-logo-guardian { font-size: 31px; }
-  .paper-logo-sky { font-size: 32px; }
-  .paper-logo-aj, .paper-logo-ft { font-size: 49px; }
-  .paper-logo-economist { min-width: 135px; font-size: 21px; }
 }
 
 
-/* Publisher logos load from each outlet's domain, with a full local wordmark behind them. */
-.paper-logo-asset { position: relative; display: flex; align-items: center; justify-content: center; width: 100%; height: 90px; }
-.paper-logo-image { position: relative; z-index: 1; width: 78px; height: 78px; object-fit: contain; background: #F5F0E7; }
-.paper-logo-image[hidden] { display: none !important; }
-.paper-logo-asset .paper-logo-generic { position: absolute; inset: 50% auto auto 50%; transform: translate(-50%, -50%); }
-.paper-logo-generic { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px; min-width: 112px; min-height: 70px; padding: 8px 10px; border-radius: 3px; background: var(--publisher-mark-bg, #E8EDF0); color: var(--publisher-mark-ink, #263746); text-align: center; white-space: normal; }
-.paper-logo-initials { font: 750 23px/1 var(--sans); letter-spacing: -.035em; }
-.paper-logo-name { max-width: 150px; font: 650 10px/1.15 var(--sans); letter-spacing: -.01em; }
-.paper-logo-bbc { display: inline-flex; gap: 3px; padding: 0; background: transparent; color: #fff; font: 800 31px/1 var(--sans); letter-spacing: 0; }
-.paper-logo-bbc span { display: inline-flex; align-items: center; justify-content: center; width: 37px; height: 37px; background: #202127; }
-.paper-logo-guardian { display: flex; flex-direction: column; align-items: flex-start; color: #123766; font: 800 28px/.88 Georgia, serif; letter-spacing: -.055em; text-align: left; }
-.paper-logo-guardian span:first-child { margin-bottom: 4px; font-size: 18px; }
-.paper-logo-guardian span:last-child { font-size: 31px; }
-.paper-logo-sky { display: flex; align-items: center; gap: 5px; color: #AD283D; font: 750 34px/1 var(--sans); letter-spacing: -.065em; }
-.paper-logo-sky span:last-child { padding: 4px 6px; background: #AD283D; color: #fff; font-size: 19px; letter-spacing: -.02em; }
-.paper-logo-aj { color: #A77B18; font: 800 54px/1 var(--sans); letter-spacing: -.08em; }
-.paper-logo-ft { padding: 3px 10px; background: #F0D8CB; color: #262327; font: 700 58px/1 Georgia, serif; letter-spacing: -.08em; }
-.paper-logo-economist { display: flex; flex-direction: column; align-items: flex-start; gap: 2px; min-width: 145px; padding: 9px 13px; background: #D9252E; color: #fff; font: 400 19px/.98 Georgia, serif; letter-spacing: -.04em; }
-.paper-logo-economist span:last-child { font-size: 25px; }
+/* Consistent logo frames for publisher cards and magazine links. */
+.paper-logo-asset { --logo-size: var(--publisher-logo-size, 78px); display: grid; place-items: center; flex: none; min-height: var(--logo-size); max-width: 100%; }
+.paper-logo-image { width: var(--logo-size); height: var(--logo-size); object-fit: contain; border-radius: 5px; }
+.paper-logo-image[hidden], .paper-logo-image:not([hidden]) + .paper-logo { display: none; }
+.paper-logo { display: inline-flex; justify-content: center; align-items: center; color: var(--ink); font: 700 calc(var(--logo-size) * .27)/1 var(--sans); }
+.paper-logo-generic { width: var(--logo-size); height: var(--logo-size); border-radius: 5px; background: var(--publisher-mark-bg); color: var(--publisher-mark-ink); }
+.paper-logo-bbc { gap: 2px; color: white; }
+.paper-logo-bbc span { padding: 2px; background: #202127; }
+.paper-logo-guardian { flex-direction: column; align-items: flex-start; color: #123766; font-family: Georgia, serif; }
+.paper-logo-sky { gap: 2px; color: #AD283D; }
+.paper-logo-sky span:last-child { padding: 2px; background: #AD283D; color: white; font-size: .65em; }
+.paper-logo-aj { color: #8f6915; font-family: Georgia, serif; }
+.paper-logo-ft { padding: 3px; background: #F0D8CB; color: #262327; font-family: Georgia, serif; }
+.paper-logo-economist { flex-direction: column; align-items: flex-start; padding: 4px; background: #D9252E; color: white; font: 500 calc(var(--logo-size) * .19)/1 Georgia, serif; }
+
+.magazines { margin: 0 0 24px; }
+.magazines h2 { margin: 0 0 12px; font: 650 1.125rem/1.4 var(--sans); }
+.magazines ul { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 8px; padding: 0; margin: 0; list-style: none; }
+.magazine-link { --publisher-logo-size: 34px; display: flex; align-items: center; gap: 8px; height: 100%; min-height: 52px; padding: 8px; border: 1px solid var(--rule-soft); border-radius: 8px; background: var(--surface); color: var(--ink); font: 600 .875rem/1.3 var(--sans); text-decoration: none; }
+.magazine-link:hover { border-color: var(--blue); color: var(--blue); }
+.magazine-link > span:last-child { min-width: 0; overflow-wrap: anywhere; }
+@media (max-width: 760px) {
+  .magazines ul { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
 
 /* The sidebar now owns article topic filters; compact screens keep them in the toolbar. */
 .dashboard-sidebar { gap: 20px; }
@@ -532,6 +517,8 @@ body, .dashboard-shell, .dashboard-body, .dashboard-sidebar, .masthead-wrap,
 .paper-directory-list { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 20px; margin: 0; padding: 0; list-style: none; }
 .paper-directory-link { display: flex; min-height: 44px; align-items: center; justify-content: space-between; gap: 10px; padding: 8px 2px; border-bottom: 1px solid var(--rule-soft); color: var(--ink); font-size: .9375rem; text-decoration: none; }
 .paper-directory-link:hover { color: var(--blue); text-decoration: underline; }
+.paper-directory-name { --publisher-logo-size: 26px; display: flex; align-items: center; gap: 8px; min-width: 0; }
+.paper-directory-name > span:last-child { overflow-wrap: anywhere; }
 .paper-directory-link small { flex: none; color: var(--ink-muted); font-size: .8125rem; }
 .paper-directory-pages { display: flex; gap: 8px; margin-top: 12px; }
 .paper-directory-pages button { min-height: 44px; }
@@ -607,10 +594,6 @@ body, .dashboard-shell, .dashboard-body, .dashboard-sidebar, .masthead-wrap,
     overflow-wrap: anywhere;
   }
   .source-reader-body { font-size: 1rem; }
-}
-@media(max-width:640px) {
-  .paper-logo-asset { height:68px; }
-  .paper-logo-image { width:60px; height:60px; }
 }
 
 

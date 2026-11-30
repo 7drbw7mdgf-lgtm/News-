@@ -1,4 +1,4 @@
-"""Collect RSS/Atom candidates for an editor from the 500 feeds in feeds/feeds.json, across UK, World, Science, Tech, Business and Finance.
+"""Collect RSS/Atom candidates for an editor from feeds/feeds.json, across UK, World, Science, Tech, Business and Finance.
 Output never replaces the public edition automatically.
 """
 
@@ -16,7 +16,7 @@ import xml.etree.ElementTree as ET
 from pathlib import Path
 
 FEEDS_FILE = Path(__file__).resolve().parent.parent / "feeds" / "feeds.json"
-# 500 tested feeds; see feeds/candidates.json and the "Check candidate feeds" workflow.
+# See feeds/candidates.json and the "Check candidate feeds" workflow.
 FEEDS = [(f["outlet"], f["topic"], f["url"]) for f in json.loads(FEEDS_FILE.read_text())]
 
 ATOM_NS = "{http://www.w3.org/2005/Atom}"
