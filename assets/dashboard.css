@@ -519,6 +519,21 @@ body.reader-focus .dashboard-body {
 .source-context-summary { margin: 0; max-width: 72ch; color: var(--ink-body); font: 400 16px/1.7 var(--serif); }
 .source-context-note { margin: 0; color: var(--ink-muted); font: 500 11px/1.5 var(--sans); }
 .source-reader { max-width: 860px; margin: 0 auto; padding: clamp(18px, 4vw, 42px); border: 1px solid var(--rule-soft); border-radius: 15px; background: var(--surface); }
+body.bbc-news-reader {
+  --paper-scroll-outer: #fff;
+  --paper-scroll-background: #fff;
+  --bbc-news-red: #b80000;
+}
+.bbc-news-reader .source-reader {
+  background: transparent;
+  border: 0;
+  border-top: 6px solid var(--bbc-news-red);
+  border-radius: 0;
+}
+.bbc-news-reader .source-reader-head .kicker {
+  color: var(--bbc-news-red);
+  font-weight: 700;
+}
 .source-reader-top { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 12px; margin-bottom: 30px; }
 .source-reader-label { color: var(--ink-muted); font: 600 11px/1.4 var(--sans); letter-spacing: .06em; text-transform: uppercase; }
 .source-reader-head { max-width: 72ch; }

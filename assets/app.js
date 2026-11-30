@@ -3427,6 +3427,7 @@
     if (exchangeMap) { exchangeMap.remove(); exchangeMap = null; exchangeMapLayer = null; }
     var reading = state.reading ? byId[state.reading] : null;
     syncBodyReaderClasses();
+    document.body.classList.toggle('bbc-news-reader', state.publisherArticle?.name === 'BBC News');
     var main;
     if (state.publisherArticle) main = renderPublisherArticle(state.publisherArticle);
     else if (reading) main = renderReader(reading);
