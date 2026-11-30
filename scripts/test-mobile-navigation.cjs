@@ -6,6 +6,8 @@ const vm = require('node:vm');
 function boot(width, search = '', files = {}) {
   const events = {};
   const embeds = {};
+  const updates = {};
+  const requests = [];
   const classList = { add() {}, remove() {}, toggle() {} };
   const app = {
     innerHTML: '',
@@ -14,8 +16,11 @@ function boot(width, search = '', files = {}) {
       if (!/^#[a-z][a-z0-9-]+$/.test(selector) || !this.innerHTML.includes('id="' + selector.slice(1) + '"')) return null;
       return {
         style: {}, dataset: {},
+        set innerHTML(html) { updates[selector] = html; },
         getAttribute() { return null; },
         setAttribute() {},
+        focus() {},
+        querySelectorAll() { return []; },
         replaceChildren(widget) {
           embeds[selector] = widget;
         }
@@ -53,6 +58,7 @@ function boot(width, search = '', files = {}) {
     window, document, location, history, URL, URLSearchParams,
     setInterval() {}, setTimeout, fetch: url => {
       const path = String(url).split('?')[0];
+      requests.push(path);
       if (!(path in files)) return new Promise(() => {});
       return Promise.resolve({ ok: true, json: () => Promise.resolve(files[path]) });
     }
@@ -61,7 +67,7 @@ function boot(width, search = '', files = {}) {
     vm.runInContext(fs.readFileSync(file, 'utf8'), context, {filename: file});
   }
   return {
-    location, entries, document,
+    location, entries, document, updates, requests,
     back(url) { go(url); events.popstate(); },
     html: () => app.innerHTML,
     click(attributes) {
@@ -71,6 +77,9 @@ function boot(width, search = '', files = {}) {
     select(value) {
       const target = {id: 'ws-mobile-section', value, getAttribute() { return null; }};
       for (const listener of events.change) listener({target});
+    },
+    input(id, value) {
+      for (const listener of events.input) listener({target: {id, value}});
     },
     config(id) {
       const embed = embeds[id];
@@ -106,6 +115,45 @@ const DATA = {
 };
 const tick = () => new Promise(resolve => setImmediate(resolve));
 async function settle() { for (let i = 0; i < 6; i++) await tick(); }
+
+test('the Newspapers directory finds an unmapped publisher and loads its RSS on selection', async () => {
+  const article = {
+    url: 'https://metro.co.uk/news/sample', title: 'Sample Metro headline',
+    published: '2026-11-30T08:00:00Z', summary: 'Publisher RSS excerpt from Metro.'
+  };
+  const files = {
+    'assets/publisher-feeds.json': {publishers: {}},
+    'assets/publisher-directory/index.json': {
+      generatedAt: '2026-11-30T09:00:00Z',
+      publishers: {
+        Metro: {shard: 5, status: 'ok', articleCount: 1, topics: ['uk']},
+        'ITV News': {status: 'unavailable', articleCount: 0, topics: []}
+      }
+    },
+    'assets/publisher-directory/5.json': {Metro: [article]}
+  };
+  for (const width of [360, 1440]) {
+    const ui = boot(width, '?view=newspapers', files);
+    await settle();
+    assert.match(ui.updates['#paper-directory-results'], /Metro/);
+    assert.match(ui.updates['#paper-directory-results'], /Feed unavailable/);
+    assert.ok(!ui.requests.includes('assets/publisher-directory/5.json'));
+
+    ui.input('paper-directory-q', 'metro');
+    assert.match(ui.updates['#paper-directory-results'], /1–1 of 1 publisher/);
+    assert.doesNotMatch(ui.updates['#paper-directory-results'], /ITV News/);
+    ui.click({'data-act': 'paperdirectoryselect', 'data-name': 'Metro'});
+    assert.equal(ui.location.search, '?publisher=Metro');
+    await settle();
+    assert.ok(ui.requests.includes('assets/publisher-directory/5.json'));
+    ui.back('?publisher=Metro&article=' + encodeURIComponent(article.url));
+    assert.match(ui.html(), /Publisher RSS excerpt from Metro/);
+    ui.back('?publisher=Metro');
+    assert.match(ui.html(), /Sample Metro headline/);
+    ui.back('?publisher=ITV+News');
+    assert.match(ui.html(), /Read ITV News directly/);
+  }
+});
 
 test('every Trading section renders natively with no third-party embeds', async () => {
   const ui = boot(1440, '?view=trading', DATA);

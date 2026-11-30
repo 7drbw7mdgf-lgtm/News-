@@ -23,6 +23,7 @@ HOST = 'ftp.fasthosts.co.uk'
 PORT = 21
 USERNAME = 'pheme24.online'
 BACKUP_DIR = '_daybreak'
+PUBLISHER_DIRECTORY_INDEX = 'assets/publisher-directory/index.json'
 
 
 def digest(data):
@@ -207,6 +208,7 @@ def deploy(ftp, build, tag, server_dir='', password=''):
     remote_manifest = read_manifest(ftp)
     next_manifest = dict(remote_manifest)
     index = None
+    directory_index = None
     pending = []
     for name, data in files:
         if name == 'index.html':
@@ -221,6 +223,9 @@ def deploy(ftp, build, tag, server_dir='', password=''):
         local_hash = digest(data)
         if remote_manifest.get(name) == local_hash and remote_size(ftp, name) == len(data):
             skipped += 1
+            continue
+        if name == PUBLISHER_DIRECTORY_INDEX:
+            directory_index = (name, data, local_hash)
             continue
         pending.append((name, data, local_hash))
 
@@ -244,6 +249,8 @@ def deploy(ftp, build, tag, server_dir='', password=''):
             if server_dir:
                 ftp.cwd(server_dir)
 
+    if directory_index:
+        pending.append(directory_index)  # The directory references publisher bundles uploaded above.
     for name, data, local_hash in pending:
         if digest(read_remote(ftp, name) or b'') == local_hash:
             next_manifest[name] = local_hash

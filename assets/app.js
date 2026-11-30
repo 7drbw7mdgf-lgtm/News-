@@ -2395,6 +2395,14 @@
   var publisherFeed = null;
   var publisherFeedLoading = false;
   var publisherFeedError = false;
+  var publisherDirectory = null;
+  var publisherDirectoryLoading = false;
+  var publisherDirectoryError = false;
+  var publisherShards = Object.create(null);
+  var paperDirectoryQuery = '';
+  var paperDirectoryPage = 0;
+  var paperDirectoryOpen = false;
+  var PAPER_DIRECTORY_PAGE_SIZE = 12;
   var publisherReaderCache = Object.create(null);
 
   function allPublisherChoices() {
@@ -2430,7 +2438,7 @@
     }
     var groups = publisherLocationGroups();
     var counts = Object.keys(publisherFeed.publishers).length;
-    label.textContent = counts + ' publishers · ' + groups.length + ' editorial cities · locations show publisher bases, not story locations';
+    label.textContent = counts + ' mapped publishers · ' + groups.length + ' editorial cities';
   }
 
   function mountPublisherMap() {
@@ -2495,6 +2503,7 @@
       .catch(function () { publisherFeedError = true; })
       .finally(function () {
         publisherFeedLoading = false;
+        if (state.view === 'papers') loadPublisherDirectory();
         var updates = app.querySelector('#publisher-headline-updates');
         if (updates) updates.innerHTML = newerPublisherHeadlines();
         if (state.view === 'papers' && !state.reading) {
@@ -2519,7 +2528,7 @@
               var indicator = tab.querySelector('.paper-provider-count');
               if (indicator) indicator.textContent = count + ' ' + (count === 1 ? 'article' : 'articles');
             });
-            selectPaperInPlace(state.paper || followed()[0].name);
+            refreshSelectedPaper();
           } else render();
         }
         if (state.publisherArticle && !state.reading) {
@@ -2534,8 +2543,72 @@
       });
   }
 
+  function directoryEntry(name) {
+    var entries = publisherDirectory && publisherDirectory.publishers;
+    return entries && Object.hasOwn(entries, name) ? entries[name] : null;
+  }
+
+  function loadPublisherDirectory() {
+    if (publisherDirectoryLoading) return;
+    publisherDirectoryLoading = true;
+    var changed = false;
+    fetch('assets/publisher-directory/index.json', { cache: 'no-cache' })
+      .then(function (response) {
+        if (!response.ok) throw new Error('Publisher directory unavailable');
+        return response.json();
+      })
+      .then(function (data) {
+        if (typeof data?.generatedAt !== 'string' || !data.publishers || typeof data.publishers !== 'object') {
+          throw new Error('Invalid publisher directory');
+        }
+        var newSnapshot = data.generatedAt !== publisherDirectory?.generatedAt;
+        if (newSnapshot) publisherShards = Object.create(null);
+        changed = newSnapshot || publisherDirectoryError;
+        publisherDirectory = data;
+        publisherDirectoryError = false;
+      })
+      .catch(function () {
+        changed = !publisherDirectoryError;
+        publisherDirectoryError = true;
+      })
+      .finally(function () {
+        publisherDirectoryLoading = false;
+        if (state.view !== 'papers') return;
+        if (changed) {
+          refreshPaperDirectory();
+          refreshSelectedPaper();
+        }
+        loadPublisherShard(state.paper);
+      });
+  }
+
+  function loadPublisherShard(name) {
+    var shard = directoryEntry(name)?.shard;
+    if (!Number.isInteger(shard) || shard < 0 || publisherShards[shard]) return;
+    var cache = publisherShards;
+    cache[shard] = { status: 'loading' };
+    fetch('assets/publisher-directory/' + shard + '.json?v=' + encodeURIComponent(publisherDirectory.generatedAt),
+      { cache: 'no-cache' })
+      .then(function (response) {
+        if (!response.ok) throw new Error('Publisher articles unavailable');
+        return response.json();
+      })
+      .then(function (data) { cache[shard] = { status: 'ready', publishers: data }; })
+      .catch(function () { cache[shard] = { status: 'unavailable' }; })
+      .finally(function () {
+        if (cache !== publisherShards || state.view !== 'papers' || directoryEntry(state.paper)?.shard !== shard) return;
+        if (state.publisherArticle) render();
+        else refreshSelectedPaper();
+      });
+  }
+
   function publisherDetails(name) {
-    return publisherFeed && publisherFeed.publishers && publisherFeed.publishers[name] || null;
+    var shared = publisherFeed?.publishers;
+    if (shared && Object.hasOwn(shared, name)) return shared[name];
+    var entry = directoryEntry(name);
+    if (!entry) return null;
+    var articles = publisherShards[entry.shard]?.publishers;
+    return Object.assign({}, entry, { articles: articles && Object.hasOwn(articles, name) ? articles[name] : [] });
   }
 
   function storiesForPaper(name) {
@@ -2817,12 +2890,24 @@
       '<button type="button" class="outline-sm" data-act="closesourcearticle" data-name="' + esc(entry.name) + '">Back to publisher feed</button></div></article>';
   }
 
-  function paperArticleBody(name, meta, stories) {
+  function paperArticleBody(name, stories) {
     var details = publisherDetails(name);
-    if (!publisherFeed) return '<div class="notice" role="status">' +
-      (publisherFeedError ? 'Publisher feeds are temporarily unavailable. Try again later.' : 'Loading recent articles from publisher feeds…') + '</div>';
-    if (!details || details.status === 'unavailable') return '<div class="notice">No verified, working RSS feed is currently available for ' + esc(name) + '. We will not attribute unrelated articles to this publisher.' +
-      (name === 'ITV News' ? ' <a href="https://www.itv.com/news" target="_blank" rel="noopener noreferrer">Read ITV News directly</a> while a reliable syndication source is verified.' : '') + '</div>';
+    var entry = directoryEntry(name);
+    var hasBundle = Number.isInteger(entry?.shard);
+    var bundle = hasBundle ? publisherShards[entry.shard] : null;
+    var waitingForCatalog = !details && ((!publisherFeed && !publisherFeedError) || (!publisherDirectory && !publisherDirectoryError));
+    var waitingForArticles = entry?.articleCount > 0 && (hasBundle
+      ? !bundle || bundle.status === 'loading'
+      : !publisherFeed && !publisherFeedError);
+    if (waitingForCatalog || waitingForArticles) {
+      return '<div class="notice" role="status">Loading recent articles from publisher feeds…</div>';
+    }
+    if ((hasBundle && !stories.length) || (!publisherFeed && publisherFeedError && entry?.articleCount > 0) ||
+        (!details && (publisherFeedError || publisherDirectoryError))) {
+      return '<div class="notice" role="status">Publisher articles are temporarily unavailable. Try again later.</div>';
+    }
+    if (!details || details.status === 'unavailable') return '<div class="notice">No working RSS feed is currently available for ' + esc(name) + '.' +
+      (name === 'ITV News' ? ' <a href="https://www.itv.com/news" target="_blank" rel="noopener noreferrer">Read ITV News directly</a>.' : '') + '</div>';
     var stamp = details.updatedAt ? articlePublishedLabel(details.updatedAt) : 'Unavailable';
     var status = '<p class="paper-feed-updated">' +
       (details.status === 'stale' ? 'Cached articles · live refresh unavailable' : 'Publisher RSS · last collected ' + esc(stamp)) + '</p>';
@@ -2832,9 +2917,18 @@
       : '<div class="notice">No recent published articles were returned by the available feeds for ' + esc(name) + '.</div>');
   }
 
+  function refreshSelectedPaper() {
+    var name = app.querySelector('#paper-name')?.textContent;
+    var feed = app.querySelector('#paper-article-content');
+    var total = app.querySelector('#paper-article-total');
+    if (!name || !feed || !total) return;
+    var stories = storiesForPaper(name);
+    total.textContent = plural(stories.length, 'article', 'articles');
+    feed.innerHTML = paperArticleBody(name, stories);
+  }
+
   function selectPaperInPlace(name) {
-    var papers = allPublisherChoices();
-    if (!papers.some(function (p) { return p.name === name; })) return;
+    if (!directoryEntry(name) && !allPublisherChoices().some(function (p) { return p.name === name; })) return;
     var section = app.querySelector('.paper-sheet');
     var feed = app.querySelector('#paper-article-content');
     var title = app.querySelector('#paper-name');
@@ -2848,18 +2942,15 @@
     state.paper = name;
     syncUrl();
     syncTitle();
-    var meta = papers.find(function (p) { return p.name === name; }) || {};
-    var stories = storiesForPaper(name);
     title.textContent = name;
-    dateline.textContent = plural(stories.length, 'article', 'articles');
-    feed.innerHTML = paperArticleBody(name, meta, stories);
+    refreshSelectedPaper();
+    loadPublisherShard(name);
     rail.querySelectorAll('[data-act="paper"]').forEach(function (tab) {
       var selected = tab.getAttribute('data-name') === name;
       tab.classList.toggle('on', selected);
       tab.setAttribute('aria-selected', String(selected));
       tab.tabIndex = selected ? 0 : -1;
     });
-    section.setAttribute('aria-label', 'Articles from ' + name);
     section.setAttribute('style', publisherAccentStyle(name));
   }
 
@@ -2975,6 +3066,47 @@
     return '<span class="paper-logo-asset"><img class="paper-logo-image" src="' + esc(icon) + '" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer">' + fallback + '</span>';
   }
 
+  function paperDirectoryResults() {
+    if (!publisherDirectory) return '<p class="notice" role="status">' +
+      (publisherDirectoryError ? 'The full publisher directory is temporarily unavailable.' : 'Loading publisher directory…') + '</p>';
+    var publishers = publisherDirectory.publishers;
+    var query = paperDirectoryQuery.trim().toLowerCase();
+    var names = Object.keys(publishers).filter(function (name) {
+      var topics = (publishers[name].topics || []).map(function (topic) { return labelOf[topic] || topic; });
+      return [name].concat(topics).some(function (value) { return value.toLowerCase().includes(query); });
+    });
+    var count = names.length;
+    paperDirectoryPage = Math.max(0, Math.min(paperDirectoryPage, Math.ceil(count / PAPER_DIRECTORY_PAGE_SIZE) - 1));
+    var start = paperDirectoryPage * PAPER_DIRECTORY_PAGE_SIZE;
+    var results = names.slice(start, start + PAPER_DIRECTORY_PAGE_SIZE).map(function (name) {
+      var item = publishers[name];
+      var status = item.status === 'unavailable' ? 'Feed unavailable' : item.status === 'stale' ? 'Cached' :
+        item.articleCount ? plural(item.articleCount, 'article', 'articles') : 'No recent articles';
+      return '<li><a class="paper-directory-link" href="' + esc(viewHref('papers', { paper: name })) +
+        '" data-act="paperdirectoryselect" data-name="' + esc(name) + '"><span>' + esc(name) +
+        '</span><small>' + esc(status) + '</small></a></li>';
+    }).join('');
+    return '<p class="paper-directory-meta small" role="status" tabindex="-1">' + (count
+      ? (start + 1) + '–' + Math.min(start + PAPER_DIRECTORY_PAGE_SIZE, count) + ' of ' + plural(count, 'publisher', 'publishers')
+      : 'No publishers match that search.') + '</p>' +
+      (results ? '<ul class="paper-directory-list">' + results + '</ul>' : '') +
+      (count > PAPER_DIRECTORY_PAGE_SIZE ? '<div class="paper-directory-pages">' +
+        '<button type="button" class="outline-sm" data-act="paperdirectorypage" data-dir="-1"' + (start ? '' : ' disabled') + '>Previous</button>' +
+        '<button type="button" class="outline-sm" data-act="paperdirectorypage" data-dir="1"' +
+        (start + PAPER_DIRECTORY_PAGE_SIZE < count ? '' : ' disabled') + '>Next</button></div>' : '');
+  }
+
+  function paperDirectoryCount() {
+    return publisherDirectory ? String(Object.keys(publisherDirectory.publishers).length) : '';
+  }
+
+  function refreshPaperDirectory() {
+    var count = app.querySelector('#paper-directory-count');
+    var results = app.querySelector('#paper-directory-results');
+    if (count) count.textContent = paperDirectoryCount();
+    if (results) results.innerHTML = paperDirectoryResults();
+  }
+
   function renderPapers() {
     var featuredOrder = ['BBC News', 'The Guardian', 'Sky News', 'Al Jazeera English', 'Financial Times', 'The Economist'];
     var papers = allPublisherChoices().sort(function (a, b) {
@@ -2985,8 +3117,7 @@
       return '<div class="page-head"><h1>Newspapers</h1><p>Follow publishers to build your newspaper feed.</p></div>' +
         '<button class="chip" data-act="settings">+ Add newspaper</button>';
     }
-    var name = state.paper && papers.some(function (p) { return p.name === state.paper; }) ? state.paper : papers[0].name;
-    var meta = papers.filter(function (p) { return p.name === name; })[0] || {};
+    var name = state.paper || papers[0].name;
     var stories = storiesForPaper(name);
     var tabs = papers.map(function (p) {
       var on = p.name === name;
@@ -2998,16 +3129,21 @@
         '<span class="paper-provider-count">' + count + ' ' + (count === 1 ? 'article' : 'articles') + '</span></button>';
     }).join('') + '<button class="paper-provider paper-provider-add" data-act="settings">+ Add newspaper</button>';
 
-    var body = paperArticleBody(name, meta, stories);
+    var body = paperArticleBody(name, stories);
 
     return '<div class="page-head"><h1>Newspapers</h1><p>Browse publishers sideways. Scroll down for their latest coverage.</p></div>' +
       '<section class="paper-providers" aria-label="Newspaper providers">' +
-      '<div class="paper-providers-head"><h2>Publishers <span>' + papers.length + '</span></h2>' +
+      '<div class="paper-providers-head"><h2>Publisher shortcuts</h2>' +
       '<div class="paper-carousel-controls">' +
       '<button type="button" class="paper-carousel-arrow" data-act="paperscroll" data-dir="-1" aria-label="Scroll publishers left">‹</button>' +
       '<button type="button" class="paper-carousel-arrow" data-act="paperscroll" data-dir="1" aria-label="Scroll publishers right">›</button>' +
       '</div></div>' +
       '<div class="paper-provider-track" id="paper-provider-track" role="tablist" aria-label="Choose newspaper">' + tabs + '</div></section>' +
+      '<details class="paper-directory" id="paper-directory"' + (paperDirectoryOpen ? ' open' : '') + '>' +
+      '<summary>Browse all publishers <span id="paper-directory-count">' + paperDirectoryCount() + '</span></summary>' +
+      '<div class="settings-search">' + ICON.search + '<label class="sr-only" for="paper-directory-q">Search publishers</label>' +
+      '<input type="search" id="paper-directory-q" placeholder="Search by publisher or topic" value="' + esc(paperDirectoryQuery) + '" autocomplete="off"></div>' +
+      '<div id="paper-directory-results">' + paperDirectoryResults() + '</div></details>' +
       '<section class="publisher-map-section" aria-labelledby="publisher-map-heading">' +
       '<div class="publisher-map-heading"><div><h2 id="publisher-map-heading">Publishers around the world</h2>' +
       '<p>Markers show where news organisations are based. They do not geolocate article events.</p></div>' +
@@ -3425,6 +3561,10 @@
       '<main class="wrap page-main" id="main">' + main + '</main></div></div>' +
       renderSettings() + renderMarketDialog();
 
+    if (state.view === 'papers') {
+      if (!publisherDirectory && !publisherDirectoryError) loadPublisherDirectory();
+      loadPublisherShard(state.paper);
+    }
     if (state.publisherArticle) loadPublisherArticleContent(state.publisherArticle);
 
     var nextMarkets = document.getElementById('market-widgets');
@@ -3467,6 +3607,10 @@
   }
 
   /* ---------- events ---------- */
+  app.addEventListener('toggle', function (event) {
+    if (event.target.id === 'paper-directory') paperDirectoryOpen = event.target.open;
+  }, true);
+
   app.addEventListener('change', function (event) {
     if (event.target && (event.target.id === 'ws-discover-exchange' || event.target.id === 'ws-discover-sector')) {
       state.discover[event.target.id === 'ws-discover-exchange' ? 'exchange' : 'sector'] = event.target.value;
@@ -3760,6 +3904,16 @@
         var providerTrack = app.querySelector('#paper-provider-track');
         if (providerTrack) providerTrack.scrollBy({ left: (Number(t.getAttribute('data-dir')) || 1) * Math.max(240, providerTrack.clientWidth * 0.72), behavior: 'smooth' });
         break;
+      case 'paperdirectorypage':
+        paperDirectoryPage += Number(t.getAttribute('data-dir'));
+        refreshPaperDirectory();
+        app.querySelector('.paper-directory-meta')?.focus();
+        break;
+      case 'paperdirectoryselect':
+        if (!followInApp(e)) return;
+        selectPaperInPlace(t.getAttribute('data-name'));
+        app.querySelector('#paper-name')?.focus();
+        break;
       case 'paper':
         if (state.publisherArticle) leavePublisherArticle();
         if (state.view === 'papers' && !state.reading && !state.publisherArticle) {
@@ -3923,6 +4077,12 @@
   app.addEventListener('pointerdown', exploreMarketPointer);
 
   app.addEventListener('input', function (e) {
+    if (e.target.id === 'paper-directory-q') {
+      paperDirectoryQuery = e.target.value;
+      paperDirectoryPage = 0;
+      refreshPaperDirectory();
+      return;
+    }
     if (e.target.id === 'ws-discover-q') {
       state.discover.q = e.target.value.slice(0, 80); state.discover.page = 0;
       refreshDiscoverResults();

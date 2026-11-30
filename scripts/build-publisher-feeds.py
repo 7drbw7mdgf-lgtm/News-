@@ -1,10 +1,11 @@
-"""Publish a separate, regularly refreshed feed for each followed Pheme publisher.
+"""Publish recent headlines for all configured Pheme outlets.
 
-The publisher feed is independent of Pheme's curated editorial edition.
-Only published article metadata from the publisher's own RSS/Atom feeds appears here.
+Keep the shared feed for mapped publishers and publish a compact directory
+with separately loaded article bundles for the rest.
 """
 import concurrent.futures
 import datetime
+import hashlib
 import json
 import re
 from pathlib import Path
@@ -14,10 +15,33 @@ ROOT = Path(__file__).resolve().parent.parent
 _feed_module = run_path(str(ROOT / 'scripts' / 'collect-feeds.py'), run_name='pheme_feed_library')
 FEEDS, collect = _feed_module['FEEDS'], _feed_module['collect']
 OUTPUT = ROOT / "assets" / "publisher-feeds.json"
+DIRECTORY = ROOT / "assets" / "publisher-directory"
 LOCATIONS = json.loads((ROOT / "feeds" / "publisher-locations.json").read_text(encoding="utf-8"))
-PUBLISHERS = list(LOCATIONS)
 
 MAX_ITEMS = 35
+SHARD_COUNT = 32
+
+
+def write_json(path, payload):
+    path.write_text(json.dumps(payload, ensure_ascii=False, separators=(",", ":")) + "\n", encoding="utf-8")
+
+
+def write_directory(publishers, topics, generated_at):
+    DIRECTORY.mkdir(parents=True, exist_ok=True)
+    index = {}
+    shards = {}
+    for name, entry in sorted(publishers.items(), key=lambda item: item[0].casefold()):
+        articles = entry["articles"]
+        listing = {key: entry[key] for key in ("status", "updatedAt", "feedCount")}
+        listing.update({"topics": sorted(topics[name]), "articleCount": len(articles)})
+        if name not in LOCATIONS and articles:
+            shard = hashlib.sha256(name.encode("utf-8")).digest()[0] % SHARD_COUNT
+            shards.setdefault(shard, {})[name] = articles
+            listing["shard"] = shard
+        index[name] = listing
+    for shard, data in shards.items():
+        write_json(DIRECTORY / f"{shard}.json", data)
+    write_json(DIRECTORY / "index.json", {"generatedAt": generated_at, "publishers": index})
 
 
 def main():
@@ -29,36 +53,41 @@ def main():
             previous = json.loads(OUTPUT.read_text(encoding="utf-8")).get("publishers", {})
         except (ValueError, OSError):
             pass
-    entries = {name: [] for name in PUBLISHERS}
-    active = [f for f in FEEDS if f[0] in entries]
-    successes = {name: 0 for name in PUBLISHERS}
-    errors = {name: [] for name in PUBLISHERS}
+    topics = {name: set() for name in LOCATIONS}
+    for name, topic, _ in FEEDS:
+        topics.setdefault(name, set()).add(topic)
+    entries = {name: [] for name in topics}
+    successes = dict.fromkeys(topics, 0)
 
-    with concurrent.futures.ThreadPoolExecutor(max_workers=18) as pool:
-        futures = {pool.submit(collect, feed, cutoff): feed for feed in active}
+    with concurrent.futures.ThreadPoolExecutor(max_workers=32) as pool:
+        futures = {pool.submit(collect, feed, cutoff): feed for feed in FEEDS}
         for future in concurrent.futures.as_completed(futures):
-            name, _, url = futures[future]
+            name, _, _ = futures[future]
             try:
                 records = future.result()
-                successes[name] += 1
-                for record in records:
-                    title = re.sub(r"\s+", " ", record.get("title", "")).strip()
-                    link = record.get("url", "")
-                    if not title or not link.startswith("https://"):
-                        continue
-                    entries[name].append({
-                        "title": title[:320],
-                        "summary": record.get("excerpt") or record.get("summary", ""),
-                        "url": link,
-                        "published": record.get("published", ""),
-                        "topic": record.get("topic", ""),
-                        "image": record.get("image", ""),
-                    })
-            except Exception as exc:
-                errors[name].append(type(exc).__name__ + ": " + str(exc)[:100])
+            except Exception:
+                continue
+            successes[name] += 1
+            for record in records:
+                title = re.sub(r"\s+", " ", record.get("title", "")).strip()
+                link = record.get("url", "")
+                if not title or not link.startswith("https://"):
+                    continue
+                summary = record.get("summary", "")
+                if name in LOCATIONS:
+                    summary = record.get("excerpt") or summary
+                entries[name].append({
+                    "title": title[:320],
+                    "summary": summary,
+                    "url": link,
+                    "published": record.get("published", ""),
+                    "topic": record.get("topic", ""),
+                    "image": record.get("image", ""),
+                })
 
     publishers = {}
-    for name in PUBLISHERS:
+    generated_at = now.isoformat()
+    for name in topics:
         seen = set()
         unique = []
         for item in sorted(entries[name], key=lambda x: x["published"], reverse=True):
@@ -73,22 +102,23 @@ def main():
         if successes[name] == 0 and old.get("articles"):
             publishers[name] = {
                 "articles": old["articles"], "updatedAt": old.get("updatedAt"),
-                "status": "stale", "feedCount": 0, "location": LOCATIONS[name],
+                "status": "stale", "feedCount": 0,
             }
         else:
             publishers[name] = {
                 "articles": unique,
-                "updatedAt": now.isoformat() if successes[name] else None,
+                "updatedAt": generated_at if successes[name] else None,
                 "status": "ok" if successes[name] else "unavailable",
-                "feedCount": successes[name], "location": LOCATIONS[name],
+                "feedCount": successes[name],
             }
-    output = {"generatedAt": now.isoformat(), "cadenceMinutes": 60, "publishers": publishers}
-    OUTPUT.write_text(json.dumps(output, ensure_ascii=False, separators=(",", ":")) + "\n", encoding="utf-8")
+    shared = {name: dict(publishers[name], location=location) for name, location in LOCATIONS.items()}
+    write_json(OUTPUT, {"generatedAt": generated_at, "cadenceMinutes": 60, "publishers": shared})
+    write_directory(publishers, topics, generated_at)
     print("Publisher feed: {} sources, {} configured RSS feeds, {} responding, {} articles".format(
-        len(PUBLISHERS), len(active), sum(successes.values()),
+        len(publishers), len(FEEDS), sum(successes.values()),
         sum(len(p["articles"]) for p in publishers.values()),
     ))
-    for name in PUBLISHERS:
+    for name in publishers:
         print("{}: {} articles ({} feeds; {})".format(name, len(publishers[name]["articles"]), successes[name], publishers[name]["status"]))
 
 
