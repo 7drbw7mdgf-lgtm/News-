@@ -9,7 +9,8 @@ from pathlib import Path
 from runpy import run_path
 from unittest.mock import patch
 
-from publisher_catalog import load_catalog, read_json
+from publisher_catalog import load_catalog, public_feed_url, read_json, validate_point
+from publisher_links import apply_link_audit
 
 MODULE = Path(__file__).resolve().parent / "build-publisher-reader.py"
 spec = importlib.util.spec_from_file_location("pheme_publisher_reader", MODULE)
@@ -97,7 +98,10 @@ class PublisherCatalogTest(unittest.TestCase):
         for file in ("candidates.json", "candidates-mbfc.json"):
             for row in read_json(FEEDS / file):
                 with self.subTest(feed=row["url"]):
-                    listing = self.catalog[row["name"]]
+                    name = row["name"]
+                    if name in {"Android", "Nature"} and "reddit.com/r/" in row["url"]:
+                        name = "r/" + row["url"].split("/r/")[1].split("/")[0]
+                    listing = self.catalog[name]
                     self.assertIn(row["topic"], listing["topics"])
                     self.assertIn(row["url"], listing["feedUrls"])
 
@@ -108,6 +112,31 @@ class PublisherCatalogTest(unittest.TestCase):
         self.assertEqual(self.catalog["South China Morning Post"]["country"], "Hong Kong")
         self.assertEqual(self.catalog["Caixin Global"]["country"], "China")
         self.assertEqual(self.catalog["Caixin Global"]["website"], "https://www.caixinglobal.com/")
+
+    def test_every_listing_has_a_source_and_an_explicit_map_status(self):
+        points = read_json(FEEDS / "publisher-country-points.json")["points"]
+        audit = read_json(FEEDS / "publisher-links.json")
+        for name, listing in self.catalog.items():
+            with self.subTest(publisher=name):
+                self.assertTrue(public_feed_url(listing["catalogSource"]))
+                if listing["country"]:
+                    validate_point(name, points[listing["country"]])
+                else:
+                    self.assertIsNone(listing["place"])
+                    self.assertEqual(listing["locationBasis"], "Country unverified")
+                checked = apply_link_audit(name, listing, audit)
+                if checked["website"]:
+                    self.assertTrue(public_feed_url(checked["website"]))
+        self.assertEqual(self.catalog["Sixth Tone"]["place"]["city"], "Shanghai")
+        self.assertEqual(self.catalog["World News"]["community"], "https://www.reddit.com/r/worldnews/")
+        self.assertEqual(apply_link_audit("Apple Daily", self.catalog["Apple Daily"], audit)["website"], "")
+        self.assertEqual(apply_link_audit("Example", {"website": "https://example.com"}, audit)["website"], "")
+
+    def test_non_feed_xml_cannot_confirm_a_publisher_feed(self):
+        with patch("urllib.request.urlopen", return_value=io.BytesIO(b"<error>unknown feed</error>")):
+            with self.assertRaises(ValueError):
+                collector["collect"](("Example", "world", "https://example.com/rss"),
+                                     datetime.datetime.now(datetime.timezone.utc), include_undated=True)
 
     def test_undated_items_are_for_the_publisher_directory(self):
         feed = ("Example", "world", "https://example.com/rss")

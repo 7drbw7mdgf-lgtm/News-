@@ -1147,7 +1147,7 @@
       '<div class="world-panel-head"><div>' +
       '<h1 id="world-map-title">Global coverage map</h1>' +
       '<p class="world-sub">All topics geotagged across today’s edition. Zoom into any region or click a cluster to reveal individual tags.</p>' +
-      '<button class="map-region-btn" type="button" data-act="publishermapview">Explore publisher RSS map</button>' +
+      '<button class="map-region-btn" type="button" data-act="publishermapview">Explore publisher map</button>' +
       '</div></div>' +
       '<div class="map-toolbar">' +
       '<div class="map-row">' +
@@ -2586,75 +2586,92 @@
     return choices;
   }
 
-  function publisherLocationGroups() {
-    if (!publisherFeed || !publisherFeed.publishers) return [];
-    var groups = Object.create(null);
-    Object.keys(publisherFeed.publishers).forEach(function (name) {
-      var entry = publisherFeed.publishers[name];
-      var loc = entry && entry.location;
-      if (!loc || !Number.isFinite(loc.lat) || !Number.isFinite(loc.lng)) return;
-      var key = loc.city + '|' + loc.country;
-      if (!groups[key]) groups[key] = { location: loc, names: [] };
-      groups[key].names.push(name);
-    });
-    return Object.keys(groups).map(function (key) { return groups[key]; });
+  function mapFilterLink(country, label, city) {
+    return '<a data-act="publishermapcountry" data-country="' + esc(country) +
+      '" data-city="' + esc(city || '') + '" href="' + esc(viewHref('papers', { country: country })) + '">' + esc(label) + '</a>';
   }
 
-  function updatePublisherMapStatus() {
+  function publisherMapGroups() {
+    var groups = new Map();
+    var entries = publisherDirectory?.publishers || {};
+    var points = publisherDirectory?.countryPoints || {};
+    Object.entries(entries).forEach(function (pair) {
+      var name = pair[0], entry = pair[1], country = entry.country;
+      if (!country || !points[country] || (paperDirectoryCountry && country !== paperDirectoryCountry)) return;
+      var city = paperDirectoryCountry && entry.place ? entry.place.city : '';
+      var key = country + '|' + city;
+      if (!groups.has(key)) groups.set(key, {
+        city: city, country: country, names: [], estimates: 0,
+        coords: city ? [entry.place.lat, entry.place.lng] : points[country]
+      });
+      var group = groups.get(key);
+      group.names.push(name);
+      if (entry.countryEstimated) group.estimates++;
+    });
+    return Array.from(groups.values());
+  }
+
+  function updatePublisherMapStatus(groups) {
     var label = app.querySelector('#publisher-map-status');
     if (!label) return;
-    if (!publisherFeed) {
-      label.textContent = publisherFeedError ? 'Publisher map temporarily unavailable' : 'Loading publisher locations…';
+    if (!publisherDirectory) {
+      label.textContent = publisherDirectoryError ? 'Publisher map data is temporarily unavailable.' : 'Loading publisher locations…';
       return;
     }
-    var groups = publisherLocationGroups();
-    var counts = Object.keys(publisherFeed.publishers).length;
-    label.textContent = counts + ' mapped publishers · ' + groups.length + ' editorial cities';
+    var entries = Object.values(publisherDirectory.publishers);
+    var missing = entries.filter(function (entry) { return !entry.country; }).length;
+    var mapped = groups.reduce(function (sum, group) { return sum + group.names.length; }, 0);
+    var estimates = groups.reduce(function (sum, group) { return sum + group.estimates; }, 0);
+    var status = paperDirectoryCountry === COUNTRY_UNVERIFIED ? 'These listings are awaiting a country record.' :
+      plural(mapped, 'publisher', 'publishers') + (paperDirectoryCountry ? ' in ' + esc(paperDirectoryCountry) :
+      ' across ' + plural(groups.length, 'country or territory', 'countries and territories')) +
+      (estimates ? ' · ' + plural(estimates, 'country estimate', 'country estimates') : '');
+    label.innerHTML = status + (missing ? ' · ' + mapFilterLink(COUNTRY_UNVERIFIED, missing + ' without a confirmed location') : '');
   }
 
   function mountPublisherMap() {
     var canvas = app.querySelector('#publisher-world-map');
-    if (!canvas || !window.L) return;
-    if (publisherMap) return;
+    if (!canvas) return;
+    updatePublisherMapStatus(publisherMapGroups());
+    if (!window.L || publisherMap) return;
     var L = window.L;
     publisherMap = L.map(canvas, { scrollWheelZoom: false, minZoom: 2, maxZoom: 12, worldCopyJump: true });
     L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
-      attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>',
+      attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> · Country points: Natural Earth',
       maxZoom: 17
     }).addTo(publisherMap);
     publisherMapLayer = L.layerGroup().addTo(publisherMap);
-    publisherMap.fitBounds(MAP_REGIONS.global.bounds, { maxZoom: 2 });
     refreshPublisherMap();
   }
 
   function refreshPublisherMap() {
-    updatePublisherMapStatus();
-    if (!publisherMap || !publisherMapLayer || !window.L) return;
+    var groups = publisherMapGroups();
+    updatePublisherMapStatus(groups);
+    if (!publisherMap || !publisherMapLayer) return;
     var L = window.L;
     publisherMapLayer.clearLayers();
-    var groups = publisherLocationGroups();
     groups.forEach(function (group) {
-      var location = group.location;
-      var html = '<div class="publisher-map-popup">' +
-        '<strong>' + esc(location.city) + ', ' + esc(location.country) + '</strong>' +
-        '<p>Publisher editorial bases · ' + group.names.length + '</p>' +
-        '<div class="publisher-map-links">' +
-        group.names.map(function (name) {
-          var entry = publisherDetails(name);
-          var count = entry && Array.isArray(entry.articles) ? entry.articles.length : 0;
-          return '<button type="button" data-act="paper" data-name="' + esc(name) + '">' +
-            esc(name) + ' <span>' + count + ' articles</span></button>';
-        }).join('') + '</div></div>';
-      L.circleMarker([location.lat, location.lng], {
-        radius: Math.min(20, 6 + Math.sqrt(group.names.length) * 3),
-        color: '#234c40', weight: 2, fillColor: '#417b69', fillOpacity: 0.8
-      }).addTo(publisherMapLayer).bindPopup(html, { maxWidth: 310 });
+      var title = group.city ? group.city + ', ' + group.country : group.country;
+      var count = plural(group.names.length, 'publisher', 'publishers');
+      var links = group.names.slice(0, 10).map(function (name) {
+        var entry = directoryEntry(name);
+        var detail = entry.countryEstimated ? 'Country estimate' : (entry.place?.city || 'Country record');
+        return '<a href="' + esc(viewHref('papers', { paper: name, country: paperDirectoryCountry })) +
+          '" data-act="paperdirectoryselect" data-name="' + esc(name) + '">' + esc(name) + ' <span>' + esc(detail) + '</span></a>';
+      }).join('');
+      var html = '<div class="publisher-map-popup"><strong>' + esc(title) + '</strong><p>' + count +
+        (group.city ? ' · City location' : ' · Country marker') + '</p><div class="publisher-map-links">' + links +
+        '</div>' + mapFilterLink(group.country, 'Browse ' + (group.city || group.country), group.city) + '</div>';
+      L.circleMarker(group.coords, {
+        radius: Math.min(20, 6 + Math.log2(group.names.length + 1) * 2),
+        color: group.city ? '#234c40' : '#775426', weight: 2, fillColor: group.city ? '#417b69' : '#ad8146', fillOpacity: 0.85
+      }).addTo(publisherMapLayer).bindTooltip(esc(title) + ' · ' + count).bindPopup(html, { maxWidth: 310 });
     });
-    if (groups.length > 1) {
-      publisherMap.fitBounds(L.latLngBounds(groups.map(function (group) {
-        return [group.location.lat, group.location.lng];
-      })), { padding: [22, 22], maxZoom: 3 });
-    }
+    if (paperDirectoryCountry && groups.length) {
+      publisherMap.fitBounds(L.latLngBounds(groups.map(function (group) { return group.coords; })), {
+        padding: [28, 28], maxZoom: groups.some(function (group) { return group.city; }) ? 7 : 4
+      });
+    } else publisherMap.fitBounds(MAP_REGIONS.global.bounds, { maxZoom: 2 });
     setTimeout(function () { if (publisherMap) publisherMap.invalidateSize(); }, 0);
   }
 
@@ -2749,6 +2766,7 @@
           if (state.publisherArticle) render();
           else {
             refreshPaperDirectory(true);
+            refreshPublisherMap();
             refreshSelectedPaper();
           }
         }
@@ -3079,11 +3097,28 @@
   function paperArticleBody(name, stories) {
     var details = publisherDetails(name);
     var entry = directoryEntry(name);
-    var website = safeExternalUrl(entry?.website || (name === 'ITV News' ? 'https://www.itv.com/news' : ''));
+    var website = safeExternalUrl(entry?.website || (!entry?.websiteStatus && name === 'ITV News' ? 'https://www.itv.com/news' : ''));
     var publisherLink = website ? '<a class="paper-source-secondary paper-source-original" href="' + esc(website) +
-      '" rel="noreferrer">' + (name === 'ITV News' ? 'Read ITV News directly' : 'Visit publisher website') + '</a>' : '';
-    var feedLinks = (entry?.feedUrls || []).map(safeExternalUrl).filter(Boolean);
-    var links = publisherLink + (feedLinks.length ? '<details class="paper-feed-links"><summary>RSS feeds</summary><ul>' +
+      '" rel="noreferrer">' + (name === 'ITV News' ? 'Read ITV News directly' : entry?.community ? 'Visit community' : 'Visit publisher website') + '</a>' : '';
+    var feedLinks = (entry?.verifiedFeedUrls || []).map(safeExternalUrl).filter(Boolean);
+    if (entry?.closureSource) {
+      return '<p class="notice">This publication has closed.</p><p>' +
+        esc(entry.country || COUNTRY_UNVERIFIED) + ' · <a href="' + esc(safeExternalUrl(entry.closureSource)) +
+        '" rel="noreferrer">Closure record</a></p>';
+    }
+    var where = entry?.country ? [entry.place?.city, entry.country].filter(Boolean).join(', ') : entry?.community ? 'Online community · Country unverified' : COUNTRY_UNVERIFIED;
+    var source = safeExternalUrl(entry?.locationSource);
+    var locationNote = entry ? '<p class="paper-location">' + esc(where) +
+      (entry.country ? ' · ' + (entry.countryEstimated ? 'Country estimate · ' + esc(entry.locationBasis || 'Source domain') : esc(entry.locationBasis || 'Country record')) : '') +
+      (source ? ' · <a href="' + esc(source) + '" rel="noreferrer">Location source</a>' : '') + '</p>' : '';
+    if (entry?.websiteStatus === 'unconfirmed' || entry?.websiteStatus === 'unreachable') {
+      publisherLink += '<p class="small">Publisher website ' + (entry.websiteStatus === 'unreachable' ? 'unavailable at last check' : 'unconfirmed') + '.</p>';
+    }
+    if (website && entry?.websiteStatus === 'listed') publisherLink += '<p class="small">Listed publisher address · website reachability unconfirmed.</p>';
+    if (website && entry?.websiteStatus === 'matched' && entry.websiteCheckedAt) publisherLink += '<p class="small">Website checked ' + esc(entry.websiteCheckedAt) + '.</p>';
+    var record = safeExternalUrl(entry?.catalogSource);
+    var recordLink = record ? '<p class="small"><a href="' + esc(record) + '" rel="noreferrer">Directory source record</a></p>' : '';
+    var links = locationNote + publisherLink + recordLink + (feedLinks.length ? '<details class="paper-feed-links"><summary>RSS feeds</summary><ul>' +
       feedLinks.map(function (url) { return '<li><a href="' + esc(url) + '" rel="noreferrer">' + esc(url) + '</a></li>'; }).join('') +
       '</ul></details>' : '');
     var hasBundle = Number.isInteger(entry?.shard);
@@ -3353,7 +3388,7 @@
       if (paperDirectoryCountry && country !== paperDirectoryCountry) return false;
       var topics = (entry.topics || []).map(function (topic) { return labelOf[topic] || topic; });
       if (MAGAZINES.includes(name)) topics.push('Magazines');
-      return [name, country, entry.website || ''].concat(topics).some(function (value) { return value.toLowerCase().includes(query); });
+      return [name, country, entry.place?.city || '', entry.website || ''].concat(topics).some(function (value) { return value.toLowerCase().includes(query); });
     }).sort(function (a, b) {
       var ac = publishers[a].country, bc = publishers[b].country;
       return Number(!ac) - Number(!bc) || (ac || '').localeCompare(bc || '') || a.localeCompare(b);
@@ -3365,7 +3400,7 @@
     names.slice(start, start + PAPER_DIRECTORY_PAGE_SIZE).forEach(function (name) {
       var item = publishers[name];
       var country = item.country || COUNTRY_UNVERIFIED;
-      var status = item.status === 'unavailable' ? 'Feed unavailable' : item.status === 'stale' ? 'Cached' :
+      var status = item.closureSource ? 'Publication closed' : item.status === 'unavailable' ? 'Feed unavailable' : item.status === 'stale' ? 'Cached' :
         item.articleCount ? plural(item.articleCount, 'article', 'articles') : 'No recent articles';
       var card = '<li><a class="paper-directory-link" href="' + esc(viewHref('papers', { paper: name, country: paperDirectoryCountry })) +
         '" data-act="paperdirectoryselect" data-name="' + esc(name) + '"><span class="paper-directory-name">' +
@@ -3459,9 +3494,9 @@
       '<div id="paper-directory-results">' + paperDirectoryResults() + '</div></details>' +
       '<section class="publisher-map-section" aria-labelledby="publisher-map-heading">' +
       '<div class="publisher-map-heading"><div><h2 id="publisher-map-heading">Publishers around the world</h2>' +
-      '<p>Markers show where news organisations are based. They do not geolocate article events.</p></div>' +
+      '<p>Choose a country to see publishers and available city locations. Gold markers group publishers by country. Green markers show cities.</p></div>' +
       '<button class="map-region-btn" type="button" data-act="publishermapreset">Global view</button></div>' +
-      '<div id="publisher-world-map" class="publisher-world-map" role="region" aria-label="Interactive map of global news publisher editorial bases"></div>' +
+      '<div id="publisher-world-map" class="publisher-world-map" role="region" aria-label="Interactive map of publisher countries and cities"></div>' +
       '<p id="publisher-map-status" class="publisher-map-status" role="status">Loading publisher locations…</p></section>' +
       '<section class="paper-sheet" style="' + publisherAccentStyle(name) + '" aria-labelledby="paper-name">' +
       '<header class="paper-masthead"><div class="paper-masthead-text"><h2 id="paper-name" tabindex="-1">' + esc(name) + '</h2>' +
@@ -4003,6 +4038,7 @@
       paperDirectoryPage = 0;
       syncUrl();
       refreshPaperDirectory();
+      refreshPublisherMap();
       return;
     }
     if (event.target && (event.target.id === 'ws-discover-exchange' || event.target.id === 'ws-discover-sector')) {
@@ -4289,8 +4325,21 @@
         if (state.reading) changeStory(null);
         if (state.view === 'briefing') state.topic = state.topic || 'all';
         render(navigationOptions); break;
+      case 'publishermapcountry':
       case 'publishermapreset':
-        if (publisherMap) publisherMap.fitBounds(MAP_REGIONS.global.bounds, { padding: [20, 20], maxZoom: 2, animate: true });
+        if (t.tagName === 'A' && !followInApp(e)) return;
+        paperDirectoryCountry = t.getAttribute('data-country') || '';
+        paperDirectoryQuery = t.getAttribute('data-city') || '';
+        paperDirectoryPage = 0;
+        paperDirectoryOpen = true;
+        var details = app.querySelector('#paper-directory');
+        if (details) details.open = true;
+        var search = app.querySelector('#paper-directory-q');
+        if (search) search.value = paperDirectoryQuery;
+        syncUrl();
+        refreshPaperDirectory(true);
+        refreshPublisherMap();
+        if (t.getAttribute('data-act') === 'publishermapcountry') app.querySelector('#paper-directory-country')?.focus();
         break;
       case 'publishermapview':
         state.view = 'papers'; state.paper = null; changeStory(null); render();

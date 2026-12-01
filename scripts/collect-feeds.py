@@ -205,6 +205,8 @@ def collect(feed, cutoff, *, include_undated=False):
     if len(body) > 2_000_000 or b"<!DOCTYPE" in body.upper():
         raise ValueError("Unexpected feed payload")
     root = ET.fromstring(body)
+    if root.tag not in {"rss", f"{ATOM_NS}feed", "{http://www.w3.org/1999/02/22-rdf-syntax-ns#}RDF"}:
+        raise ValueError("Expected RSS or Atom")
     entries = (
         root.findall(".//item")
         or root.findall(f".//{ATOM_NS}entry")

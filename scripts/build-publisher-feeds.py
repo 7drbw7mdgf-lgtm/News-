@@ -12,7 +12,8 @@ from pathlib import Path
 from runpy import run_path
 from urllib.error import HTTPError, URLError
 
-from publisher_catalog import load_catalog
+from publisher_catalog import load_catalog, read_json
+from publisher_links import apply_link_audit
 
 ROOT = Path(__file__).resolve().parent.parent
 _feed_module = run_path(str(ROOT / 'scripts' / 'collect-feeds.py'), run_name='pheme_feed_library')
@@ -32,12 +33,18 @@ def write_json(path, payload):
 
 def write_directory(publishers, catalog, generated_at):
     DIRECTORY.mkdir(parents=True, exist_ok=True)
+    link_audit = read_json(ROOT / "feeds" / "publisher-links.json")
+    map_points = read_json(ROOT / "feeds" / "publisher-country-points.json")
     index = {}
     shards = {}
     for name, entry in sorted(publishers.items(), key=lambda item: item[0].casefold()):
         articles = entry["articles"]
         listing = {key: entry[key] for key in ("status", "updatedAt", "feedCount")}
         listing.update(catalog[name], articleCount=len(articles))
+        listing.update(apply_link_audit(name, listing, link_audit))
+        listing["verifiedFeedUrls"] = sorted(entry.get("respondingUrls", []))
+        listing.pop("feedUrls", None)
+        listing.pop("listedDomain", None)
         if name not in LOCATIONS and articles:
             shard = hashlib.sha256(name.encode("utf-8")).digest()[0] % SHARD_COUNT
             shards.setdefault(shard, {})[name] = articles
@@ -45,7 +52,12 @@ def write_directory(publishers, catalog, generated_at):
         index[name] = listing
     for shard, data in shards.items():
         write_json(DIRECTORY / f"{shard}.json", data)
-    write_json(DIRECTORY / "index.json", {"generatedAt": generated_at, "publishers": index})
+    countries = {listing["country"] for listing in index.values() if listing["country"]}
+    write_json(DIRECTORY / "index.json", {
+        "generatedAt": generated_at, "publishers": index,
+        "countryPoints": {country: map_points["points"][country] for country in sorted(countries)},
+        "countryPointSource": map_points["source"],
+    })
 
 
 def fetch_publisher_feed(feed, cutoff):
@@ -71,17 +83,17 @@ def main():
             pass
     catalog, feed_requests = load_catalog(ROOT / "feeds", FEEDS, LOCATIONS)
     entries = {name: [] for name in catalog}
-    successes = dict.fromkeys(catalog, 0)
+    responding = {name: set() for name in catalog}
 
     with concurrent.futures.ThreadPoolExecutor(max_workers=48) as pool:
         futures = {pool.submit(fetch_publisher_feed, feed, cutoff): feed for feed in feed_requests}
         for future in concurrent.futures.as_completed(futures):
-            name, _, _ = futures[future]
+            name, _, url = futures[future]
             try:
                 records = future.result()
             except Exception:
                 continue
-            successes[name] += 1
+            responding[name].add(url)
             for record in records:
                 title = re.sub(r"\s+", " ", record.get("title", "")).strip()
                 link = record.get("url", "")
@@ -128,7 +140,7 @@ def main():
             if len(unique) >= MAX_ITEMS:
                 break
         old = previous.get(name, {})
-        if successes[name] == 0 and old.get("articles"):
+        if not responding[name] and old.get("articles"):
             publishers[name] = {
                 "articles": old["articles"], "updatedAt": old.get("updatedAt"),
                 "status": "stale", "feedCount": 0,
@@ -136,15 +148,16 @@ def main():
         else:
             publishers[name] = {
                 "articles": unique,
-                "updatedAt": generated_at if successes[name] else None,
-                "status": "ok" if successes[name] else "unavailable",
-                "feedCount": successes[name],
+                "updatedAt": generated_at if responding[name] else None,
+                "status": "ok" if responding[name] else "unavailable",
+                "feedCount": len(responding[name]),
             }
+        publishers[name]["respondingUrls"] = sorted(responding[name])
     shared = {name: dict(publishers[name], location=location) for name, location in LOCATIONS.items()}
     write_json(OUTPUT, {"generatedAt": generated_at, "cadenceMinutes": 60, "publishers": shared})
     write_directory(publishers, catalog, generated_at)
     print("Publisher feed: {} sources, {} configured RSS feeds, {} responding, {} articles".format(
-        len(publishers), len(feed_requests), sum(successes.values()),
+        len(publishers), len(feed_requests), sum(map(len, responding.values())),
         sum(len(p["articles"]) for p in publishers.values()),
     ))
 

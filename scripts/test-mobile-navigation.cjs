@@ -267,6 +267,46 @@ test('the publisher country directory filters, shares a country URL and keeps we
   }
 });
 
+test('the map counts the entire directory and switches between country and city markers', async () => {
+  for (const width of [360, 1440]) {
+    let markers = [];
+    const map = { fitBounds() {}, invalidateSize() {}, remove() {} };
+    const layer = {addTo() { return this; }, clearLayers() { markers = []; }};
+    const L = {
+      map: () => map, layerGroup: () => layer, tileLayer: () => ({ addTo() {} }), latLngBounds: p => p,
+      circleMarker(coords) {
+        const marker = { coords, addTo() { return this; }, bindTooltip() { return this; },
+          bindPopup(html) { this.html = html; return this; } };
+        markers.push(marker);
+        return marker;
+      }
+    };
+    const files = {
+      'assets/publisher-feeds.json': { publishers: {} },
+      'assets/publisher-directory/index.json': { generatedAt: 'snapshot', countryPoints: {China: [35, 103], Nepal: [28, 84]}, publishers: {
+        'Sixth Tone': { country: 'China', place: {city: 'Shanghai', lat: 31, lng: 121} },
+        'Country-only outlet': { country: 'China', countryEstimated: true },
+        'Kathmandu Post': { country: 'Nepal', place: {city: 'Kathmandu', lat: 27.7, lng: 85.3} },
+        'Unplaced outlet': { country: '' }
+      } }
+    };
+    const ui = boot(width, '?view=newspapers', files, undefined, {L});
+    await settle();
+    assert.equal(markers.length, 2);
+    assert.match(ui.updates['#publisher-map-status'], /3 publishers across 2 countries and territories/);
+    assert.match(ui.updates['#publisher-map-status'], /1 without a confirmed location/);
+    ui.select('China', 'paper-directory-country');
+    assert.equal(markers.length, 2);
+    assert.ok(markers.some(m => m.coords.join() === '31,121' && /Shanghai/.test(m.html)));
+    assert.ok(markers.some(m => m.coords.join() === '35,103' && /Country estimate/.test(m.html)));
+    ui.click({'data-act': 'publishermapcountry', 'data-country': 'Country unverified'});
+    assert.equal(markers.length, 0);
+    assert.match(ui.updates['#paper-directory-results'], /Unplaced outlet/);
+    ui.click({'data-act': 'publishermapreset'});
+    assert.equal(markers.length, 2);
+  }
+});
+
 test('every Trading section renders natively with no third-party embeds', async () => {
   const ui = boot(1440, '?view=trading', DATA);
   await settle();

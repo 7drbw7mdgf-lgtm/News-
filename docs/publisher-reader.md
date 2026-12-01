@@ -46,3 +46,11 @@ Run `python3 -m unittest discover -s scripts -p 'test_publisher_reader.py'` and 
 ## Operational notes
 
 This is a deployment-time snapshot, not a real-time scraper; the site regenerates it when the deployment workflow runs. Deep-linked stories not in the current feed use the URL-supplied title as a labelled preview and retain their original publisher link. Data from a publisher's RSS feed may omit the complete story, and direct publisher links remain the definitive source.
+
+## Publisher map and record checks
+
+The Newspapers map uses the full directory. The world view groups records by country or territory using Natural Earth map label points. Choosing a country shows known cities and groups records with country-only evidence at the country point. The directory keeps records with unresolved locations, including international online communities. Each publisher page links to its catalog record or closure evidence.
+
+Location evidence includes publisher contacts, publisher-specific profiles, public corporate records, and exact domain matches to the country data in the Idiap media research dataset. These records supplement the existing outlet directory. Country-domain, feed collection, GDELT and podcast-directory estimates are labelled. A country marker represents a group. City markers are approximate and can represent an editorial office or the publishing organisation.
+
+The website audit reads a limited HTML response and compares the publication name with page or Open Graph titles on the same domain. It records the date and distinguishes a name match, a sourced address whose availability is unconfirmed, and an unavailable or unidentified website. The feed refresh reruns this audit when the snapshot reaches 30 days. Each RSS refresh publishes links that returned RSS or Atom at that refresh. Confirmed closures retain their directory records and do not supply live links.

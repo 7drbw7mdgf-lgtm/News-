@@ -15,7 +15,8 @@
     "city": "London",
     "country": "United Kingdom",
     "lat": 51.534,
-    "lng": -0.122
+    "lng": -0.122,
+    "source": "https://www.theguardian.com/help/contact-us"
   },
   "Sky News": {
     "city": "London",
@@ -27,13 +28,15 @@
     "city": "London",
     "country": "United Kingdom",
     "lat": 51.507,
-    "lng": -0.128
+    "lng": -0.128,
+    "source": "https://telegraphmediagroup.com/contact-us/"
   },
   "Daily Mail": {
     "city": "London",
     "country": "United Kingdom",
     "lat": 51.507,
-    "lng": -0.128
+    "lng": -0.128,
+    "source": "https://find-and-update.company-information.service.gov.uk/company/01160542"
   },
   "ITV News": {
     "city": "London",
@@ -45,19 +48,22 @@
     "city": "Dublin",
     "country": "Ireland",
     "lat": 53.3498,
-    "lng": -6.2603
+    "lng": -6.2603,
+    "source": "https://about.rte.ie/contact/contact-details/"
   },
   "Financial Times": {
     "city": "London",
     "country": "United Kingdom",
     "lat": 51.507,
-    "lng": -0.128
+    "lng": -0.128,
+    "source": "https://company-information.service.gov.uk/company/00227590"
   },
   "The Economist": {
     "city": "London",
     "country": "United Kingdom",
     "lat": 51.507,
-    "lng": -0.128
+    "lng": -0.128,
+    "source": "https://www.economistgroup.com/esg/company-registration-details"
   },
   "CNBC": {
     "city": "Englewood Cliffs",
@@ -69,7 +75,8 @@
     "city": "London",
     "country": "United Kingdom",
     "lat": 51.507,
-    "lng": -0.128
+    "lng": -0.128,
+    "source": "https://www.cityam.com/tips/"
   },
   "The New York Times": {
     "city": "New York",
@@ -81,7 +88,8 @@
     "city": "Washington, DC",
     "country": "United States",
     "lat": 38.9072,
-    "lng": -77.0369
+    "lng": -77.0369,
+    "source": "https://www.nationalpublicmedia.com/about/"
   },
   "Fox News": {
     "city": "New York",
@@ -99,7 +107,8 @@
     "city": "Issy-les-Moulineaux",
     "country": "France",
     "lat": 48.822,
-    "lng": 2.27
+    "lng": 2.27,
+    "source": "https://www.culture.gouv.fr/content/download/269273/pdf_file/Guide%2520des%2520cha%25C3%25AEnes%25202020.pdf%3FinLanguage%3Dfre-FR%26version%3D1#page=146"
   },
   "DW News": {
     "city": "Bonn",
@@ -117,13 +126,15 @@
     "city": "Lyon",
     "country": "France",
     "lat": 45.764,
-    "lng": 4.8357
+    "lng": 4.8357,
+    "source": "https://www.euronews.com/contact"
   },
   "South China Morning Post": {
     "city": "Hong Kong",
-    "country": "China",
+    "country": "Hong Kong",
     "lat": 22.3193,
-    "lng": 114.1694
+    "lng": 114.1694,
+    "source": "https://www.scmp.com/contact-us"
   },
   "Nature News": {
     "city": "London",
@@ -135,7 +146,8 @@
     "city": "London",
     "country": "United Kingdom",
     "lat": 51.507,
-    "lng": -0.128
+    "lng": -0.128,
+    "source": "https://newscientist.yesdonations.com/terms/"
   },
   "ScienceDaily": {
     "city": "Rockville",
@@ -183,13 +195,15 @@
     "city": "Wellington",
     "country": "New Zealand",
     "lat": -41.2865,
-    "lng": 174.7767
+    "lng": 174.7767,
+    "source": "https://www.companyhub.nz/companyDetails.cfm?nzbn=9429039301239"
   },
   "NZ Herald": {
     "city": "Auckland",
     "country": "New Zealand",
     "lat": -36.8485,
-    "lng": 174.7633
+    "lng": 174.7633,
+    "source": "https://www.nzme.co.nz/contact-us?hsCtaAttrib=200694160771"
   },
   "CNA": {
     "city": "Singapore",
@@ -207,43 +221,50 @@
     "city": "Bangkok",
     "country": "Thailand",
     "lat": 13.7563,
-    "lng": 100.5018
+    "lng": 100.5018,
+    "source": "https://www.bangkokpost.co.th/post_contact"
   },
   "VnExpress International": {
     "city": "Hanoi",
     "country": "Vietnam",
     "lat": 21.0278,
-    "lng": 105.8342
+    "lng": 105.8342,
+    "source": "https://e.vnexpress.net/contactus"
   },
   "Philippine Daily Inquirer": {
-    "city": "Manila",
+    "city": "Makati",
     "country": "Philippines",
-    "lat": 14.5995,
-    "lng": 120.9842
+    "lat": 14.5547,
+    "lng": 121.0244,
+    "source": "https://inquirer.com.ph/contact-us/"
   },
   "Rappler": {
-    "city": "Manila",
+    "city": "Pasig",
     "country": "Philippines",
-    "lat": 14.5995,
-    "lng": 120.9842
+    "lat": 14.5764,
+    "lng": 121.0851,
+    "source": "https://uk.linkedin.com/company/rappler"
   },
   "Japan Times": {
     "city": "Tokyo",
     "country": "Japan",
     "lat": 35.6762,
-    "lng": 139.6503
+    "lng": 139.6503,
+    "source": "https://www.japantimes.co.jp/about-us/contact/"
   },
   "Yonhap": {
     "city": "Seoul",
     "country": "South Korea",
     "lat": 37.5665,
-    "lng": 126.978
+    "lng": 126.978,
+    "source": "https://en.yna.co.kr/aboutus/headquarters"
   },
   "The Korea Times": {
     "city": "Seoul",
     "country": "South Korea",
     "lat": 37.5665,
-    "lng": 126.978
+    "lng": 126.978,
+    "source": "https://www.koreatimes.co.kr/contactus"
   },
   "Taipei Times": {
     "city": "Taipei",
@@ -279,7 +300,8 @@
     "city": "Abuja",
     "country": "Nigeria",
     "lat": 9.0765,
-    "lng": 7.3986
+    "lng": 7.3986,
+    "source": "https://www.premiumtimesng.com/contact"
   },
   "The Sun - Nigeria": {
     "city": "Lagos",
@@ -309,7 +331,8 @@
     "city": "Tel Aviv",
     "country": "Israel",
     "lat": 32.0853,
-    "lng": 34.7818
+    "lng": 34.7818,
+    "source": "https://www.dbsuriname.com/wp-content/uploads/2024/10/HAARETZ-02-ottobre-2024.pdf#page=11"
   },
   "The Jerusalem Post": {
     "city": "Jerusalem",
@@ -321,7 +344,8 @@
     "city": "London",
     "country": "United Kingdom",
     "lat": 51.507,
-    "lng": -0.128
+    "lng": -0.128,
+    "source": "https://uk.linkedin.com/company/middle-east-eye"
   },
   "Al-Monitor": {
     "city": "Washington, DC",
@@ -339,7 +363,8 @@
     "city": "Montevideo",
     "country": "Uruguay",
     "lat": -34.9011,
-    "lng": -56.1645
+    "lng": -56.1645,
+    "source": "https://en.mercopress.com/about-mercopress"
   },
   "The Rio Times": {
     "city": "Rio de Janeiro",
@@ -375,6 +400,7 @@
     "city": "London",
     "country": "United Kingdom",
     "lat": 51.507,
-    "lng": -0.128
+    "lng": -0.128,
+    "source": "https://uk.linkedin.com/company/the-conversation-uk"
   }
 }
