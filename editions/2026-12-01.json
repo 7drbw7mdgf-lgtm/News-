@@ -1,0 +1,2801 @@
+{
+ "TOPICS": [
+  {
+   "id": "uk",
+   "label": "UK"
+  },
+  {
+   "id": "world",
+   "label": "World"
+  },
+  {
+   "id": "science",
+   "label": "Science"
+  },
+  {
+   "id": "tech",
+   "label": "Tech"
+  },
+  {
+   "id": "business",
+   "label": "Business"
+  },
+  {
+   "id": "finance",
+   "label": "Finance"
+  }
+ ],
+ "CATS": {
+  "uk": {
+   "label": "UK news",
+   "topic": "uk"
+  },
+  "world": {
+   "label": "World news",
+   "topic": "world"
+  },
+  "science": {
+   "label": "Science",
+   "topic": "science"
+  },
+  "tech": {
+   "label": "Tech",
+   "topic": "tech"
+  },
+  "business": {
+   "label": "Business",
+   "topic": "business"
+  }
+ },
+ "CATALOG": [
+  [
+   "telegraph",
+   "The Telegraph",
+   "uk",
+   true
+  ],
+  [
+   "bbc",
+   "BBC News",
+   "uk",
+   false
+  ],
+  [
+   "guardian",
+   "The Guardian",
+   "uk",
+   false
+  ],
+  [
+   "times",
+   "The Times",
+   "uk",
+   true
+  ],
+  [
+   "independent",
+   "The Independent",
+   "uk",
+   false
+  ],
+  [
+   "sky",
+   "Sky News",
+   "uk",
+   false
+  ],
+  [
+   "reuters",
+   "Reuters",
+   "world",
+   false
+  ],
+  [
+   "ap",
+   "Associated Press",
+   "world",
+   false
+  ],
+  [
+   "nyt",
+   "The New York Times",
+   "world",
+   true
+  ],
+  [
+   "politico",
+   "Politico Europe",
+   "world",
+   false
+  ],
+  [
+   "economist",
+   "The Economist",
+   "business",
+   true
+  ],
+  [
+   "ft",
+   "Financial Times",
+   "business",
+   true
+  ],
+  [
+   "bloomberg",
+   "Bloomberg",
+   "business",
+   true
+  ],
+  [
+   "wsj",
+   "The Wall Street Journal",
+   "business",
+   true
+  ],
+  [
+   "newscientist",
+   "New Scientist",
+   "science",
+   true
+  ],
+  [
+   "naturenews",
+   "Nature News",
+   "science",
+   false
+  ],
+  [
+   "stat",
+   "STAT",
+   "science",
+   false
+  ],
+  [
+   "ars",
+   "Ars Technica",
+   "tech",
+   false
+  ],
+  [
+   "verge",
+   "The Verge",
+   "tech",
+   false
+  ],
+  [
+   "wired",
+   "Wired",
+   "tech",
+   true
+  ]
+ ],
+ "LEAN": {
+  "L": [
+   "Left",
+   "Left"
+  ],
+  "LL": [
+   "Lean left",
+   "Left-Center"
+  ],
+  "C": [
+   "Centre",
+   "Least Biased"
+  ],
+  "LR": [
+   "Lean right",
+   "Right-Center"
+  ],
+  "R": [
+   "Right",
+   "Right"
+  ],
+  "S": [
+   "Science",
+   "Pro-Science (not rated left–right)"
+  ],
+  "P": [
+   "Primary",
+   "Primary source, not a news outlet"
+  ],
+  "NR": [
+   "Unrated",
+   "No Media Bias/Fact Check rating found"
+  ],
+  "NC": [
+   "Unchecked",
+   "Rating not looked up yet"
+  ]
+ },
+ "FOLLOWED": [
+  {
+   "name": "BBC News",
+   "topic": "uk"
+  },
+  {
+   "name": "The Guardian",
+   "topic": "uk"
+  },
+  {
+   "name": "Sky News",
+   "topic": "uk"
+  },
+  {
+   "name": "The Telegraph",
+   "topic": "uk"
+  },
+  {
+   "name": "Daily Mail",
+   "topic": "uk"
+  },
+  {
+   "name": "ITV News",
+   "topic": "uk"
+  },
+  {
+   "name": "RTÉ News",
+   "topic": "uk"
+  },
+  {
+   "name": "Financial Times",
+   "topic": "finance"
+  },
+  {
+   "name": "The Economist",
+   "topic": "finance"
+  },
+  {
+   "name": "CNBC",
+   "topic": "finance"
+  },
+  {
+   "name": "City AM",
+   "topic": "finance"
+  },
+  {
+   "name": "The New York Times",
+   "topic": "world"
+  },
+  {
+   "name": "NPR",
+   "topic": "world"
+  },
+  {
+   "name": "Fox News",
+   "topic": "world"
+  },
+  {
+   "name": "Al Jazeera English",
+   "topic": "world"
+  },
+  {
+   "name": "France 24",
+   "topic": "world"
+  },
+  {
+   "name": "DW News",
+   "topic": "world"
+  },
+  {
+   "name": "Politico Europe",
+   "topic": "world"
+  },
+  {
+   "name": "Euronews",
+   "topic": "world"
+  },
+  {
+   "name": "South China Morning Post",
+   "topic": "world"
+  },
+  {
+   "name": "Nature News",
+   "topic": "science"
+  },
+  {
+   "name": "New Scientist",
+   "topic": "science"
+  },
+  {
+   "name": "ScienceDaily",
+   "topic": "science"
+  },
+  {
+   "name": "TechCrunch",
+   "topic": "tech"
+  },
+  {
+   "name": "The Verge",
+   "topic": "tech"
+  },
+  {
+   "name": "Ars Technica",
+   "topic": "tech"
+  }
+ ],
+ "STORIES": [
+  {
+   "id": "anthropic-delays-training-ai-model-safety-concerns",
+   "topic": "tech",
+   "source": "KSTP-TV",
+   "time": "30 Nov",
+   "url": "https://kstp.com/kstp-news/science-technology/anthropic-delays-the-training-of-its-latest-ai-model-over-safety-concerns/",
+   "headline": "Anthropic delays the training of its latest AI model over safety concerns",
+   "summary": "Anthropic has delayed the training of its latest AI model by at least six weeks to ensure it meets safety standards, CEO Dario Amodei announced Monday.",
+   "points": [],
+   "publishedLabel": "30 Nov 2026",
+   "article": [
+    "Anthropic has delayed the training of its latest AI model by at least six weeks to ensure it meets safety standards, CEO Dario Amodei announced Monday. The delay allows Anthropic to strengthen security and improve model alignment, ensuring AI behavior aligns with human values and intent, according to Amodei. The decision stems from a commitment to higher safety standards, not a specific incident, as Amodei emphasized in a detailed essay advocating for industry-wide AI safety and regulation. Amodei argues that while pausing AI development is impractical, safety must be prioritized to prevent authoritarian states from gaining an early advantage in AI technology.",
+    "Anthropic has postponed pretraining of its next Claude model, with CEO Dario Amodei announcing the delay today. Training is being moved from November to January to enhance security and ensure the model behaves as intended. Amodei describes a six-week delay as significant amid intense AI competition, but stresses it is a proactive safety measure, not a reaction to an incident."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-01T02:14:15+00:00",
+   "articleSources": [
+    {
+     "name": "KSTP-TV",
+     "url": "https://kstp.com/kstp-news/science-technology/anthropic-delays-the-training-of-its-latest-ai-model-over-safety-concerns/"
+    },
+    {
+     "name": "MacRumors",
+     "url": "https://www.macrumors.com/2026/11/30/anthropic-ai-development-delay/"
+    }
+   ],
+   "location": {
+    "label": "San Francisco Bay Area, USA",
+    "shortLabel": "California",
+    "lat": 37.4419,
+    "lng": -122.143
+   },
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/ap_6b0da7698bde4-1796056937.jpg?resize=1920%2C1350",
+   "imageAlt": "Anthropic delays AI model release to focus on safer technology",
+   "imageCredit": "Al Jazeera English"
+  },
+  {
+   "id": "israel-approves-pilot-deployment-international-force-disarm",
+   "topic": "world",
+   "source": "Axios",
+   "time": "29 Nov",
+   "url": "https://www.axios.com/2026/11/29/israel-approves-deployment-gaza-international-force",
+   "headline": "Under pressure from U.S., Israel approves Gaza peace force deployment",
+   "summary": "Israel's security cabinet approved the initial deployment of an International Stabilization Force into Gaza on Sunday.",
+   "points": [],
+   "publishedLabel": "29 Nov 2026",
+   "article": [
+    "Israel's security cabinet approved the initial deployment of an International Stabilization Force into Gaza on Sunday. Board of Peace officials called it the most critical step, with President Trump set to meet Monday with Jared Kushner and Tony Blair for a briefing on the Gaza plan.",
+    "U.S. President Donald Trump was briefed Monday by senior Board of Peace officials on Israel's approval of the first international stabilisation force in Gaza. The deployment is a key development in the U.S.-backed ceasefire plan, which still faces obstacles over Hamas’s disarmament, a transitional administration, and Gaza’s reconstruction."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-01T02:13:26+00:00",
+   "articleSources": [
+    {
+     "name": "Axios",
+     "url": "https://www.axios.com/2026/11/29/israel-approves-deployment-gaza-international-force"
+    },
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/en/middle-east/20261130-board-of-peace-officials-brief-trump-as-israel-approves-international-stabilisation-force-in-gaza"
+    }
+   ],
+   "location": {
+    "label": "Jerusalem, Israel",
+    "shortLabel": "Israel",
+    "lat": 31.7683,
+    "lng": 35.2137
+   },
+   "image": "https://www.aljazeera.com/wp-content/uploads/2025/05/AFP__20250520__47DP4T3__v1__HighRes__IsraelPalestinianConflict-1747733659.jpg?resize=1920%2C1440",
+   "imageAlt": "Israel approves pilot entry of foreign forces into Gaza to disarm Hamas",
+   "imageCredit": "Al Jazeera English"
+  },
+  {
+   "id": "north-korean-leader-kim-jong-un-visit",
+   "topic": "world",
+   "source": "Manchester Union leader",
+   "time": "30 Nov",
+   "url": "https://www.unionleader.com/news/nation-world/update-1-north-koreas-kim-jong-un-leaves-for-china-visit-kcna-reports-79cb0734",
+   "headline": "North Korean leader Kim Jong Un travels to China for first state visit",
+   "summary": "Kim Jong Un is traveling to China with Foreign Minister Choe Son Hui and senior officials, according to KCNA reports.",
+   "points": [],
+   "publishedLabel": "30 Nov 2026",
+   "article": [
+    "Kim Jong Un is traveling to China with Foreign Minister Choe Son Hui and senior officials, according to KCNA reports. This marks Kim Jong Un’s first state visit to China since his grandfather Kim Il Sung’s visit in 1982, as noted by Chinese state media Xinhua. South Korean intelligence sources indicated Kim was expected to pass through Dandong, China, for two days of diplomatic talks early Tuesday.",
+    "Kim Jong Un is traveling to China on his special train, marking his first state visit, with North Korean state media reporting it will feature greater ceremony than past trips. Japanese and South Korean media reported that Kim’s train crossed into China, though confirmation of its identity was not certain."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-01T02:15:05+00:00",
+   "articleSources": [
+    {
+     "name": "Manchester Union leader",
+     "url": "https://www.unionleader.com/news/nation-world/update-1-north-koreas-kim-jong-un-leaves-for-china-visit-kcna-reports-79cb0734"
+    },
+    {
+     "name": "Washington's Top News (WTOP)",
+     "url": "https://wtop.com/world/2026/11/north-koreas-kim-heads-to-china-for-first-state-visit/"
+    }
+   ],
+   "location": {
+    "label": "Beijing, China",
+    "shortLabel": "Beijing",
+    "lat": 39.9042,
+    "lng": 116.4074
+   },
+   "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/3dd9/live/c0544430-ec9b-11f1-a094-5fdc692f3e33.jpg",
+   "imageAlt": "Left, Xi Jinping, Middle, Laura Bicker, Right, Kim Jong Un.",
+   "imageCredit": "BBC News"
+  },
+  {
+   "id": "anthropic-claims-theoretical-breakthrough-cracking-encryption-used",
+   "topic": "tech",
+   "source": "The Guardian",
+   "time": "30 Nov",
+   "url": "https://www.theguardian.com/technology/2026/nov/30/anthropic-encryption-algorithm-data-security-post-quantum-cryptography-claude-explainer",
+   "headline": "Anthropic claims theoretical breakthrough in cracking encryption used to secure the internet",
+   "summary": "Anthropic claims it has developed an algorithm capable of breaking a major post-quantum cryptography standard, sparking rumors of a significant cybersecurity revelation.",
+   "points": [],
+   "publishedLabel": "30 Nov 2026",
+   "article": [
+    "Anthropic claims it has developed an algorithm capable of breaking a major post-quantum cryptography standard, sparking rumors of a significant cybersecurity revelation.",
+    "Anthropic revealed on Monday that its AI models have uncovered a new theoretical method to solve complex math problems central to current encryption systems. While the method is not yet usable for real attacks, experts warn that advances in quantum computing could one day make current encryption obsolete. Anthropic emphasized in a post on X that the findings are purely theoretical and have no immediate practical impact on existing security systems."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-01T02:17:00+00:00",
+   "articleSources": [
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/technology/2026/nov/30/anthropic-encryption-algorithm-data-security-post-quantum-cryptography-claude-explainer"
+    },
+    {
+     "name": "MyNorthwest",
+     "url": "https://mynorthwest.com/national/anthropic-says-it-found-a-theoretical-way-to-crack-encryption-that-protects-the-internet/4306380"
+    }
+   ],
+   "location": {
+    "label": "Berlin, Germany",
+    "shortLabel": "Germany",
+    "lat": 52.52,
+    "lng": 13.405
+   },
+   "image": "https://i.guim.co.uk/img/media/c64c5cfa9580006a22de4e2a88917fcdc62633e7/780_0_5500_4400/master/5500.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=2e806f0244e724b4f83960638c1e9056",
+   "imageAlt": "Anthropic claims theoretical breakthrough in cracking encryption used to secure the internet",
+   "imageCredit": "The Guardian"
+  },
+  {
+   "id": "spacex-denies-claims-iran-used-starlink-attack",
+   "topic": "world",
+   "source": "Political Wire",
+   "time": "29 Nov",
+   "url": "https://politicalwire.com/2026/11/29/spacex-denies-iran-used-starlink-against-u-s-forces/",
+   "headline": "SpaceX denies claims that Iran used Starlink to attack U.S. military",
+   "summary": "SpaceX denied a Washington Post report alleging Iranian use of Starlink to attack U.S. military forces, demanding a retraction and apology from the paper.",
+   "points": [],
+   "publishedLabel": "29 Nov 2026",
+   "article": [
+    "SpaceX denied a Washington Post report alleging Iranian use of Starlink to attack U.S. military forces, demanding a retraction and apology from the paper. SpaceX stated it has no internal or Pentagon evidence that Iran used Starlink, asserting the claim never occurred.",
+    "A report claims Iran has used Starlink to support attacks on U.S. military bases, but SpaceX denies it. SpaceX has formally denied the report, insisting there is no evidence Iran used Starlink in any military attacks on U.S. forces."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-01T02:24:12+00:00",
+   "articleSources": [
+    {
+     "name": "Political Wire",
+     "url": "https://politicalwire.com/2026/11/29/spacex-denies-iran-used-starlink-against-u-s-forces/"
+    },
+    {
+     "name": "Space.com",
+     "url": "https://www.space.com/space-exploration/satellites/spacex-says-it-has-no-evidence-iran-used-starlink-to-attack-us-military-bases"
+    }
+   ],
+   "location": {
+    "label": "Jerusalem, Israel",
+    "shortLabel": "Israel",
+    "lat": 31.7683,
+    "lng": 35.2137
+   },
+   "image": "https://www.rte.ie/images/00256b79-1600.jpg",
+   "imageAlt": "SpaceX denies claims that Iran used Starlink to attack U.S. military",
+   "imageCredit": "RTÉ News"
+  },
+  {
+   "id": "andy-burnham-urges-channel-4-listen-victims",
+   "topic": "uk",
+   "source": "HuffPost UK",
+   "time": "30 Nov",
+   "url": "https://www.huffingtonpost.co.uk/entry/andy-burnham-channel-4-huw-edwards-documentary_uk_6b0d8491e4b01f494a04e216",
+   "headline": "Andy Burnham Piles Pressure On Channel 4 To Scrap Huw Edwards Documentary",
+   "summary": "The prime minister has urged the broadcaster to carefully consider abuse victims' claims before airing the documentary on Huw Edwards.",
+   "points": [],
+   "publishedLabel": "30 Nov 2026",
+   "article": [
+    "The prime minister has urged the broadcaster to carefully consider abuse victims' claims before airing the documentary on Huw Edwards. Channel 4 has sparked widespread criticism for allowing Huw Edwards, a convicted sex offender, to appear in a documentary about his downfall.",
+    "Sexual abuse survivors, charities, and BECTU have jointly urged Channel 4 to drop the documentary on Huw Edwards. Edwards admitted to possessing over 40 indecent images, including seven serious ones, one of which featured a child aged between seven and nine."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-01T02:11:12+00:00",
+   "articleSources": [
+    {
+     "name": "HuffPost UK",
+     "url": "https://www.huffingtonpost.co.uk/entry/andy-burnham-channel-4-huw-edwards-documentary_uk_6b0d8491e4b01f494a04e216"
+    },
+    {
+     "name": "Channel 4 News",
+     "url": "https://www.channel4.com/news/abuse-survivors-criticise-deeply-distressing-channel-4-huw-edwards-documentary"
+    }
+   ],
+   "location": {
+    "label": "Cardiff, Wales, UK",
+    "shortLabel": "Cardiff",
+    "lat": 51.4816,
+    "lng": -3.1791
+   },
+   "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/b4be/live/c34888b0-ecc1-11f1-b324-798a232d0975.jpg",
+   "imageAlt": "Huw Edwards outside court flanked by police with protesters behind him",
+   "imageCredit": "BBC News"
+  },
+  {
+   "id": "los-angeles-faces-life-threatening-flash-flooding",
+   "topic": "world",
+   "source": "KTLA",
+   "time": "30 Nov",
+   "url": "https://ktla.com/news/local-news/los-angeles-storm-flash-flooding-rain/",
+   "headline": "Los Angeles faces 'life-threatening' flash flooding as storm targets Southern California",
+   "summary": "The storm is expected to persist through Tuesday, possibly into early Wednesday, with the most dangerous period occurring around daybreak on Tuesday.",
+   "points": [],
+   "publishedLabel": "30 Nov 2026",
+   "article": [
+    "The storm is expected to persist through Tuesday, possibly into early Wednesday, with the most dangerous period occurring around daybreak on Tuesday.",
+    "A powerful storm targeting Los Angeles is expected to deliver heavy rain through Tuesday, with significant risks of life-threatening flooding and mudslides, especially in areas affected by recent wildfires. Los Angeles Mayor Karen Bass urged residents to take the storm seriously during an evening news briefing with city officials. The highest risk will occur Tuesday around daybreak and into the morning, with rainfall potentially reaching up to 2 inches per hour in some areas, according to the National Weather Service."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-01T02:25:17+00:00",
+   "articleSources": [
+    {
+     "name": "KTLA",
+     "url": "https://ktla.com/news/local-news/los-angeles-storm-flash-flooding-rain/"
+    },
+    {
+     "name": "Washington's Top News (WTOP)",
+     "url": "https://wtop.com/national/2026/11/la-residents-are-under-an-evacuation-warning-ahead-of-a-powerful-storm/"
+    }
+   ],
+   "location": {
+    "label": "San Francisco Bay Area, USA",
+    "shortLabel": "California",
+    "lat": 37.4419,
+    "lng": -122.143
+   },
+   "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/4493/live/d4b509d0-ed10-11f1-a32f-214c4e6a6a34.jpg",
+   "imageAlt": "Sandbags stacked on a beach with one person carrying a sandbag over his shoulder",
+   "imageCredit": "BBC News"
+  },
+  {
+   "id": "trump-administration-warns-u-companies-heightened-risks",
+   "topic": "world",
+   "source": "The Guardian",
+   "time": "30 Nov",
+   "url": "https://www.theguardian.com/us-news/2026/nov/30/trump-officials-china-risks",
+   "headline": "Trump administration warns U.S. companies of heightened risks in China",
+   "summary": "The U.S. government warned Monday that American firms operating in China face elevated risks due to Beijing's new regulations, threatening compliance with U.S. laws and business continuity.",
+   "points": [],
+   "publishedLabel": "30 Nov 2026",
+   "article": [
+    "The U.S. government warned Monday that American firms operating in China face elevated risks due to Beijing's new regulations, threatening compliance with U.S. laws and business continuity. The Trump administration warned that companies risk losing proprietary data, facing penalties for following U.S. export rules, and experiencing travel disruptions for executives in China.",
+    "The Trump administration warned Monday of a significant deterioration in the business environment in China, citing new regulations from the State Council. The State Department, Homeland Security, and the U.S. Trade Representative jointly issued an advisory highlighting serious risks for foreign firms doing business in China."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-01T02:26:53+00:00",
+   "articleSources": [
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/us-news/2026/nov/30/trump-officials-china-risks"
+    },
+    {
+     "name": "The Hill",
+     "url": "https://thehill.com/homenews/administration/6249989-us-warns-companies-china-risk/"
+    }
+   ],
+   "location": {
+    "label": "Beijing, China",
+    "shortLabel": "Beijing",
+    "lat": 39.9042,
+    "lng": 116.4074
+   },
+   "image": "https://i.guim.co.uk/img/media/6367da6972439aeaad5dd5f7242e4f26d44ce970/0_768_5504_4403/master/5504.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=8a52c1a7cab77375f8bad5e2f2fb3005",
+   "imageAlt": "Trump administration warns U.S. companies of heightened risks in China",
+   "imageCredit": "The Guardian"
+  },
+  {
+   "id": "nato-ally-shuts-border-russia-warns-other",
+   "topic": "world",
+   "source": "Fox News",
+   "time": "30 Nov",
+   "url": "https://www.foxnews.com/world/nato-ally-shuts-border-russia-warns-european-nations-follow-suit",
+   "headline": "NATO ally shuts border with Russia, warns other European nations could soon follow suit",
+   "summary": "Estonia shut its road and pedestrian crossings with Russia on Monday, warning other European nations might replicate the move if Moscow continues its alleged sabotage campaign.",
+   "points": [],
+   "publishedLabel": "30 Nov 2026",
+   "article": [
+    "Estonia shut its road and pedestrian crossings with Russia on Monday, warning other European nations might replicate the move if Moscow continues its alleged sabotage campaign. Border crossings, including those in Narva, were closed at 7 p.m. local time and will remain restricted for at least six months along the 210-mile shared border. The decision follows rising tensions between NATO and Russia as European leaders seek to respond to suspected sabotage operations amid ongoing diplomatic efforts over Ukraine.",
+    "Ukrainian Foreign Minister Andrii Sybiha welcomed Estonia's December 1 border closure with Russia and urged other European countries to emulate Tallinn's action. Sybiha, via X (Twitter), affirmed that Estonia's move is justified in response to Russian sabotage and intimidation on its soil, stating it reflects a necessary response. Such actions bolster both Estonian and European security, as Estonia takes proactive steps to counter Russia's expanding campaign of attacks across the continent."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-01T02:30:30+00:00",
+   "articleSources": [
+    {
+     "name": "Fox News",
+     "url": "https://www.foxnews.com/world/nato-ally-shuts-border-russia-warns-european-nations-follow-suit"
+    },
+    {
+     "name": "Ukrainska Pravda",
+     "url": "https://www.pravda.com.ua/eng/news/2026/11/30/8065405/"
+    }
+   ],
+   "location": {
+    "label": "Kyiv, Ukraine",
+    "shortLabel": "Ukraine",
+    "lat": 50.4501,
+    "lng": 30.5234
+   },
+   "image": "https://static.foxnews.com/foxnews.com/content/uploads/2026/11/estonia-border-crossing.jpg",
+   "imageAlt": "Estonia closes border crossings with Russia for at least six months",
+   "imageCredit": "Fox News"
+  },
+  {
+   "id": "college-board-sat-test-taker-data-breached",
+   "topic": "tech",
+   "source": "The Verge",
+   "time": "30 Nov",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1047164/sat-ai-data-breach",
+   "headline": "The College Board says SAT test taker data was breached with help from AI",
+   "summary": "The College Board says a data breach exposed names and email addresses of SAT and AP test takers, possibly aided by AI tools.",
+   "points": [],
+   "publishedLabel": "30 Nov 2026",
+   "article": [
+    "The College Board says a data breach exposed names and email addresses of SAT and AP test takers, possibly aided by AI tools. The College Board claims an attacker may have used advanced AI to access account creation and financial aid application systems. The College Board denies access to test scores or content, stating the breach may have involved password reset requests from compromised accounts.",
+    "The College Board reported a possible AI-powered cyberattack impacting users and has paused its financial aid portal. Growing cyber threats are exposing vulnerabilities in the college admissions system, which holds sensitive student data. Unauthorized activity targeted systems used by students to create accounts and apply for financial aid, according to the College Board."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-01T02:23:03+00:00",
+   "articleSources": [
+    {
+     "name": "The Verge",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1047164/sat-ai-data-breach"
+    },
+    {
+     "name": "Axios",
+     "url": "https://www.axios.com/2026/11/30/college-board-possible-cyberattack-ai"
+    }
+   ],
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/09/STK483_EDUCATION_D.jpg?quality=90&strip=all&crop=0%2C9.9676601489831%2C100%2C80.064679702034&w=1200",
+   "imageAlt": "laptop with an apple on a stack of books",
+   "imageCredit": "The Verge"
+  },
+  {
+   "id": "compulsory-gcse-subjects-scrapped-major-curriculum-overhaul",
+   "topic": "uk",
+   "source": "The Conversation UK",
+   "time": "30 Nov",
+   "url": "https://theconversation.com/new-national-curriculum-for-englands-schools-experts-on-the-changes-to-expect-297887",
+   "headline": "New national curriculum for England’s schools: experts on the changes to expect",
+   "summary": "Education secretary Lucy Powell has unveiled major curriculum proposals before parliament, aiming to reshape how students learn.",
+   "points": [],
+   "publishedLabel": "30 Nov 2026",
+   "article": [
+    "Education secretary Lucy Powell has unveiled major curriculum proposals before parliament, aiming to reshape how students learn. The goal is to equip students with hands-on skills while maintaining traditional academic knowledge. Following public consultation, the final curriculum is expected to be released in summer 2027.",
+    "Students will no longer be required to study core subjects like history or foreign languages at GCSE level under the new reforms. A new vocational track will allow pupils to choose subjects such as artificial intelligence, agriculture, and robotics, with a stronger emphasis on reading skills."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-01T02:24:41+00:00",
+   "articleSources": [
+    {
+     "name": "The Conversation UK",
+     "url": "https://theconversation.com/new-national-curriculum-for-englands-schools-experts-on-the-changes-to-expect-297887"
+    },
+    {
+     "name": "Channel 4 News",
+     "url": "https://www.channel4.com/news/once-in-a-generation-gcse-reforms-announced-by-government"
+    }
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/5b4e/live/76ec7f10-ec2d-11f1-a116-1d5ead48141a.jpg",
+   "imageAlt": "Several teenage boys wearing high-visibility vests work together around benches in a construction training workshop. In the foreground, two students measure and mark materials using hand tools, while others work in small",
+   "imageCredit": "BBC News"
+  },
+  {
+   "id": "vance-el-sayed-meet-months-campaign-tensions",
+   "topic": "world",
+   "source": "Politico",
+   "time": "30 Nov",
+   "url": "https://www.politico.com/live-updates/2026/11/30/congress/el-sayed-vance-summit-01185570",
+   "headline": "Vance and El-Sayed meet after months of campaign tensions",
+   "summary": "Vice President JD Vance met Democratic Sen.-elect Abdul El-Sayed of Michigan following months of hostile campaign exchanges.",
+   "points": [],
+   "publishedLabel": "30 Nov 2026",
+   "article": [
+    "Vice President JD Vance met Democratic Sen.-elect Abdul El-Sayed of Michigan following months of hostile campaign exchanges. El-Sayed confirmed to reporters after leaving the Capitol that he met Vance, who had previously been engaged in sharp political exchanges. El-Sayed’s spokesperson called the meeting a 'polite conversation' focused on parenting, working families, and healthcare improvements. Vance’s office described the meeting as a 'productive introductory conversation' about cooperation between the administration and the incoming Congress.",
+    "Vance and El-Sayed exited the Capitol shortly after meeting, with El-Sayed confirming the encounter to reporters on his way out."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-01T02:32:24+00:00",
+   "articleSources": [
+    {
+     "name": "Politico",
+     "url": "https://www.politico.com/live-updates/2026/11/30/congress/el-sayed-vance-summit-01185570"
+    },
+    {
+     "name": "Political Wire",
+     "url": "https://politicalwire.com/2026/11/30/vance-and-el-sayed-meet/"
+    }
+   ],
+   "location": {
+    "label": "Washington, D.C., USA",
+    "shortLabel": "Washington, D.C.",
+    "lat": 38.9072,
+    "lng": -77.0369
+   },
+   "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630,f_auto,q_auto:best/rockcms/2026-12/261130-vance-el-sayed-vsb-1922-copy-f1e5aa.jpg",
+   "imageAlt": "Vance and El-Sayed meet after months of campaign tensions",
+   "imageCredit": "NBC News"
+  },
+  {
+   "id": "burnham-ai-nearing-dangerous-tipping-point",
+   "topic": "uk",
+   "source": "Politics.co.uk",
+   "time": "30 Nov",
+   "url": "https://www.politics.co.uk/2026/11/burnham-ai-is-nearing-a-dangerous-tipping-point/",
+   "headline": "Burnham: AI is nearing a ‘dangerous tipping point’",
+   "summary": "Andy Burnham has warned that AI is approaching a 'dangerous tipping point' and urged global agreement that humans must always control AI systems.",
+   "points": [],
+   "publishedLabel": "30 Nov 2026",
+   "article": [
+    "Andy Burnham has warned that AI is approaching a 'dangerous tipping point' and urged global agreement that humans must always control AI systems. Burnham told a parliamentary committee that AI may soon evolve autonomously, improving itself without human oversight in ways that are unpredictable and uncontrollable. Burnham confirmed that a recent cyberattack on the DWP was facilitated by AI tools, highlighting growing risks in AI misuse. Burnham stated that as AI systems approach recursive self-improvement—building themselves without human input—the world is nearing a point of irreversible loss of control.",
+    "The Prime Minister cited a government letter from the AI Security Institute, stating that AI may be advancing faster than human oversight can keep up. Burnham cited evidence that AI companies are now using AI to develop new models, indicating an accelerating trend in autonomous innovation. Burnham emphasized that recursive self-improvement—where AI builds more capable AI without human input—remains highly uncertain, and current AI progress may outpace control mechanisms, posing serious risks."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-01T02:33:14+00:00",
+   "articleSources": [
+    {
+     "name": "Politics.co.uk",
+     "url": "https://www.politics.co.uk/2026/11/burnham-ai-is-nearing-a-dangerous-tipping-point/"
+    },
+    {
+     "name": "City AM",
+     "url": "https://www.cityam.com/burnham-ai-huge-risks-as-ai-advances-faster/"
+    }
+   ],
+   "location": {
+    "label": "London, UK",
+    "shortLabel": "London",
+    "lat": 51.5072,
+    "lng": -0.1276
+   },
+   "featured": false,
+   "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/984a/live/f3e1ecb0-eced-11f1-a094-5fdc692f3e33.jpg",
+   "imageAlt": "Andy Burnham is sat down in front of a group of people. He is wearing a dark-coloured suit, a light-coloured shirt, a red tie and glasses. His hands are clasped together. A bottle of water and a microphone are in front o",
+   "imageCredit": "BBC News"
+  },
+  {
+   "id": "google-introducing-opt-option-using-search-history",
+   "topic": "tech",
+   "source": "MacRumors",
+   "time": "1 Dec",
+   "url": "https://www.macrumors.com/2026/11/30/google-search-history-ai-opt-out/",
+   "headline": "Google is introducing an opt-out option for using search history in AI training",
+   "summary": "Google is gradually rolling out a global update to its Search Services History page, enabling users to exclude their search data from AI model training.",
+   "points": [],
+   "publishedLabel": "1 Dec 2026",
+   "article": [
+    "Google is gradually rolling out a global update to its Search Services History page, enabling users to exclude their search data from AI model training. Users will now see a clear opt-out option for AI training via pop-ups and email, following a previous notice that saved media from interactions was used to improve AI and services.",
+    "Google is giving users a new way to exit AI training using their search history through a new setting option. Previously, users had to disable their entire search history to prevent their activity from being used in AI training."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-01T02:40:28+00:00",
+   "articleSources": [
+    {
+     "name": "MacRumors",
+     "url": "https://www.macrumors.com/2026/11/30/google-search-history-ai-opt-out/"
+    },
+    {
+     "name": "Business Insider",
+     "url": "https://www.businessinsider.com/google-search-history-ai-training-2026-11"
+    }
+   ],
+   "location": {
+    "label": "San Francisco Bay Area, USA",
+    "shortLabel": "California",
+    "lat": 37.4419,
+    "lng": -122.143
+   },
+   "featured": false,
+   "image": "https://www.zdnet.com/wp-content/uploads/sites/3/GettyImages-2293904159.jpg",
+   "imageAlt": "Google Search may become the world’s first mainstream AI agent in 2027",
+   "imageCredit": "ZDNET"
+  },
+  {
+   "id": "john-wayne-airport-faces-vote-remove-actors",
+   "topic": "world",
+   "source": "KTLA",
+   "time": "30 Nov",
+   "url": "https://ktla.com/news/orange-county/orange-county-vote-john-wayne-airport-name-change/",
+   "headline": "John Wayne Airport faces vote to remove actor's name",
+   "summary": "Doug Chaffee is pushing to rename the airport, marking a second effort to strip the name from the Santa Ana facility, as reported by USA Today.",
+   "points": [],
+   "publishedLabel": "30 Nov 2026",
+   "article": [
+    "Doug Chaffee is pushing to rename the airport, marking a second effort to strip the name from the Santa Ana facility, as reported by USA Today.",
+    "Forty-seven years after John Wayne’s death, California officials may remove his name from the airport, which served 11.4 million passengers in 2025, without first assessing the cost. The board will consider reverting to 'Orange County Airport' on Tuesday, following their recent decision not to induct Wayne into the county’s Hall of Fame. Board Chair Doug Chaffee’s proposal would cancel the 1979 resolution honoring Wayne and direct officials to implement the change, including notifying federal authorities. The vote requires a three-vote majority, with Chaffee’s staff citing a geographic name as more beneficial for attracting businesses and tourists."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-01T02:44:43+00:00",
+   "articleSources": [
+    {
+     "name": "KTLA",
+     "url": "https://ktla.com/news/orange-county/orange-county-vote-john-wayne-airport-name-change/"
+    },
+    {
+     "name": "Dallas Express",
+     "url": "https://dallasexpress.com/national/california-could-give-john-wayne-the-boot-after-47-years/"
+    }
+   ],
+   "location": {
+    "label": "San Francisco Bay Area, USA",
+    "shortLabel": "California",
+    "lat": 37.4419,
+    "lng": -122.143
+   },
+   "featured": false,
+   "image": "https://images.dailycaller.com/image/width=1280,height=549,fit=cover,format=webp,f=auto/https://cdn01.dailycaller.com/wp-content/uploads/2026/11/GettyImages-3139095.jpg",
+   "imageAlt": "John Wayne Airport faces vote to remove actor's name",
+   "imageCredit": "Daily Caller"
+  },
+  {
+   "id": "president-trump-signs-law-clarify-social-security",
+   "topic": "world",
+   "source": "Time",
+   "time": "30 Nov",
+   "url": "https://time.com/article/2026/11/30/social-security-claiming-age-clarity-act-changes/",
+   "headline": "President Trump signs law to clarify Social Security benefit claiming language",
+   "summary": "The Claiming Age Clarity Act mandates the Social Security Administration to revise its language to show that delaying retirement benefits increases monthly payments.",
+   "points": [],
+   "publishedLabel": "30 Nov 2026",
+   "article": [
+    "The Claiming Age Clarity Act mandates the Social Security Administration to revise its language to show that delaying retirement benefits increases monthly payments. The law does not change eligibility rules or the actual amount of retirement benefits calculated. Retirees will better understand how their age affects benefit size under the new, simpler language.",
+    "The law aims to reveal the financial impact of claiming benefits early by eliminating bureaucratic terms that obscured the true cost. No changes are made to eligibility, retirement age, or the formulas determining monthly benefit amounts. The age of 62, currently called the early eligibility age, will now be referred to as the minimum monthly benefit age."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-01T02:45:27+00:00",
+   "articleSources": [
+    {
+     "name": "Time",
+     "url": "https://time.com/article/2026/11/30/social-security-claiming-age-clarity-act-changes/"
+    },
+    {
+     "name": "We Got This Covered",
+     "url": "https://wegotthiscovered.com/news/millions-of-seniors-are-allegedly-missing-out-on-thousands-in-monthly-social-security-payments-then-trump-signs-a-new-law-government-jargon/"
+    }
+   ],
+   "location": {
+    "label": "Washington, D.C., USA",
+    "shortLabel": "Washington, D.C.",
+    "lat": 38.9072,
+    "lng": -77.0369
+   },
+   "featured": false,
+   "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt90e020eca963810a/6b0dd3606465590b84997c2a/GettyImages-2206443388.jpg?branch=production&width=1024&quality=75&auto=webp&crop=16:9",
+   "imageAlt": "GettyImages-2206443388.jpg",
+   "imageCredit": "Time"
+  },
+  {
+   "id": "chancellor-advise-households-fix-energy-bills-ahead",
+   "topic": "uk",
+   "source": "The Guardian",
+   "time": "30 Nov",
+   "url": "https://www.theguardian.com/money/2026/nov/30/chancellor-fix-energy-bills-price-cap-great-britain",
+   "headline": "Chancellor to write to households advising them to fix energy bill tariffs",
+   "summary": "The chancellor will write to millions of households urging them to lock in energy tariffs before a 26% increase in the price cap takes effect in January.",
+   "points": [],
+   "publishedLabel": "30 Nov 2026",
+   "article": [
+    "The chancellor will write to millions of households urging them to lock in energy tariffs before a 26% increase in the price cap takes effect in January. A typical dual-fuel energy bill for 22 million households will rise to £2,166 annually in January under the Ofgem price cap.",
+    "The chancellor will recommend fixed-rate tariffs in a letter to families to help manage rising energy costs ahead of the January price cap increase. Ofgem has reported a 26% rise in energy bills in January, driven by increased gas prices linked to the Iran conflict."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-01T02:46:10+00:00",
+   "articleSources": [
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/money/2026/nov/30/chancellor-fix-energy-bills-price-cap-great-britain"
+    },
+    {
+     "name": "City AM",
+     "url": "https://www.cityam.com/healey-to-tell-millions-of-brits-to-lock-in-energy-bills-ahead-of-january-spike/"
+    }
+   ],
+   "location": {
+    "label": "London, UK",
+    "shortLabel": "London",
+    "lat": 51.5072,
+    "lng": -0.1276
+   },
+   "featured": false,
+   "image": "https://i.guim.co.uk/img/media/dfcddaef1fd008f51fcf6bb82943f25fbdd90140/278_0_2444_1957/master/2444.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=2baa7c57728dc21aebc6de5cb23e6aa2",
+   "imageAlt": "Chancellor to advise UK households to fix energy bills ahead of January price cap rise",
+   "imageCredit": "The Guardian"
+  }
+ ],
+ "OUTLETS": {
+  "ITV News": "LR",
+  "RTÉ News": "C",
+  "Euronews": "LL",
+  "Times Higher Education": "NR",
+  "ScienceDaily": "S",
+  "EconoTimes": "NC",
+  "LHCb paper (arXiv)": "P",
+  "Bloomberg": "LL",
+  "TechCrunch": "LL",
+  "Latin Times": "LL",
+  "The Tech Portal": "NC",
+  "IBTimes UK": "LL",
+  "ONS (official statistics)": "P",
+  "Al Jazeera English": "LL",
+  "CNN": "LL",
+  "CBC News": "LL",
+  "PBS NewsHour": "LL",
+  "Truthout": "L",
+  "Gizmodo": "L",
+  "Archaeology Magazine": "NC",
+  "Sci.News": "NC",
+  "Axios": "LL",
+  "Reuters": "C",
+  "CBS News": "LR",
+  "CNBC": "LL",
+  "The Daily Beast": "L",
+  "Townhall": "R",
+  "City AM": "NR",
+  "Central Banking": "NC",
+  "Bank of England (speech)": "P",
+  "Ukrainska Pravda": "LL",
+  "TVP World": "NR",
+  "Euromaidan Press": "NC",
+  "Popular Science": "S",
+  "New Atlas": "S",
+  "SciTechDaily": "S",
+  "Quartz": "LL",
+  "Daily Voice": "NC",
+  "Portsmouth News": "NC",
+  "BusinessCloud": "NC",
+  "The Irish News": "LL",
+  "BMA (union statement)": "P",
+  "Phys.org": "S",
+  "Sky & Telescope": "S",
+  "IntoMobile": "NC",
+  "Tesla North": "NC",
+  "NewsBytes": "NC",
+  "Express & Star": "NR",
+  "BBC News": "LL",
+  "The Guardian": "LL",
+  "Sky News": "C",
+  "The Telegraph": "LR",
+  "Daily Mail": "R",
+  "Financial Times": "C",
+  "The Economist": "C",
+  "France 24": "C",
+  "DW News": "LL",
+  "Politico Europe": "LL",
+  "NPR": "LL",
+  "The New York Times": "LL",
+  "Fox News": "R",
+  "South China Morning Post": "LL",
+  "Times of India": "LR",
+  "MercoPress": "LL",
+  "Nature News": "S",
+  "New Scientist": "S",
+  "The Verge": "LL",
+  "Ars Technica": "C",
+  "Wired": "LL",
+  "MarketWatch": "LR",
+  "ABC News Australia": "LL",
+  "Techmeme": "NR",
+  "End Time Headlines": "LR",
+  "Political Wire": "C",
+  "Hindustan Times": "LL",
+  "Investing.com": "C",
+  "7NEWS": "C",
+  "The Hill": "C",
+  "BleepingComputer": "C",
+  "WGN News": "C",
+  "WANE - Fort Wayne News": "C",
+  "WFLA - Tampa Bay": "C",
+  "NewsNation": "LR",
+  "Greek Reporter": "R",
+  "Breitbart": "R",
+  "Middle East Eye": "LL",
+  "KSTP-TV": "C",
+  "MyNorthwest": "LR",
+  "CityNews Toronto": "C",
+  "CityNews Edmonton": "C",
+  "CityNews Halifax": "C",
+  "CityNews Vancouver": "C",
+  "CityNews - Winnipeg": "C",
+  "CityNews Montreal": "C",
+  "CityNews Kitchener": "C",
+  "CityNews Ottawa": "C",
+  "CityNews Calgary": "C",
+  "Dallas Express": "R",
+  "Daily Caller": "R",
+  "WJW - Cleveland News": "C",
+  "Global News": "LL",
+  "KTLA": "C",
+  "Legal Insurrection": "R",
+  "The West Australian": "LR",
+  "NBC News": "LL",
+  "Citizen Free Press": "R",
+  "The Journal": "LL",
+  "Washington Post": "LL",
+  "RedState": "R",
+  "Washington Examiner": "LR",
+  "The Hindu": "LL",
+  "Hot Air": "R",
+  "ABC News (US)": "LL",
+  "Washington's Top News (WTOP)": "C",
+  "Scientific American": "S",
+  "Tom's Hardware": "NR",
+  "Simon Willison": "NR",
+  "Live Science": "S",
+  "The Wall Street Journal": "LR",
+  "SiliconANGLE": "NR",
+  "Decrypt": "NR",
+  "The Information": "C",
+  "Slashdot": "NR",
+  "Japan Times": "C",
+  "GB News": "R",
+  "The Decoder": "NR",
+  "The Globe and Mail": "LR",
+  "Engadget": "LL",
+  "Nottinghamshire Post": "C",
+  "Wales Online": "LL",
+  "Evening Standard": "LR",
+  "The Straits Times": "LR",
+  "Irish Mirror": "LL",
+  "E! News": "C",
+  "India Today": "LR",
+  "Sydney Morning Herald": "LL",
+  "The Age": "LL",
+  "KTTV - Fox 11 - Los Angeles": "C",
+  "KTVU Fox 2": "C",
+  "The Post Millennial": "R",
+  "KABC - Los Angeles News": "C",
+  "American Wire News": "R",
+  "BizPac Review": "R",
+  "Taipei Times": "LL",
+  "Fast Company": "LL",
+  "The Conversation UK": "C",
+  "HuffPost UK": "NR",
+  "Investors Business Daily": "R",
+  "Inc.com": "C",
+  "Slate": "L",
+  "Digital Trends": "C",
+  "Fox Business": "LR",
+  "The Citizen": "LR",
+  "Armstrong Economics": "R",
+  "Yorkshire Post": "C",
+  "Conservative Review": "R",
+  "WFLD - Fox 32 - Chicago": "C",
+  "Channel 4 News": "NR",
+  "Al-Monitor": "LL",
+  "NDTV": "LR",
+  "Military.com": "C",
+  "Euractiv": "LL",
+  "i News": "LL",
+  "CNA": "C",
+  "SOFREP": "LR",
+  "Defense One": "C",
+  "The Sun": "R",
+  "The US Sun": "R",
+  "The Express Tribune": "C",
+  "Irish Independent": "LR",
+  "Rappler": "LL",
+  "KFGO - 790 AM - Fargo": "LR",
+  "Daily Mirror": "LL",
+  "Off The Press": "R",
+  "Livemint": "C",
+  "MoneyWeek": "NR",
+  "Naked Capitalism": "LL",
+  "Jacobin": "L",
+  "Times of Malta": "C",
+  "The Local France": "LL",
+  "Dawn": "LL",
+  "Android Authority": "NR",
+  "9to5Mac": "NR",
+  "ZDNET": "C",
+  "CNET": "C",
+  "The Hacker News": "NR",
+  "Daily Express": "R",
+  "Belfast Live": "C",
+  "Metro": "LL",
+  "Belfast Telegraph": "NR",
+  "The Sun - Nigeria": "LR",
+  "Guido Fawkes": "R",
+  "The Herald": "LL",
+  "Manchester Evening News": "LL",
+  "Hello Magazine": "C",
+  "Birmingham Mail": "LL",
+  "The Week UK": "L",
+  "9to5Google": "NR",
+  "Mother Jones": "LL",
+  "MacRumors": "NR",
+  "The New American": "R",
+  "Inside Climate News": "LL",
+  "New York Observer": "LR",
+  "Space.com": "S",
+  "Eos": "NR",
+  "How-To Geek": "C",
+  "Oilprice.com": "C",
+  "Medical Xpress": "S",
+  "MarketBeat": "C",
+  "The Next Web": "LL",
+  "The Rio Times": "LR",
+  "CoinDesk": "NR",
+  "The Block": "NR",
+  "Nautilus": "S",
+  "Big Think": "C",
+  "Toledo Blade": "LR",
+  "Mexico News Daily": "LL",
+  "New York Post": "LR",
+  "The Jerusalem Post": "LR",
+  "Mongabay": "LL",
+  "RNZ": "C",
+  "US Top News and Analysis": "LL",
+  "Institute for Government": "P",
+  "Toronto Sun": "R",
+  "This is Money": "LR",
+  "Benzinga": "C",
+  "Kiplinger": "C",
+  "Haaretz": "L",
+  "Derbyshire Live": "C",
+  "DublinLive": "C",
+  "WITI - FOX 6 - Milwaukee": "C",
+  "Bristol Post": "C",
+  "WOFL Fox 35 Orlando": "C",
+  "PlymouthLive": "C",
+  "Latest Science News -- ScienceDaily": "S",
+  "ABC7 New York": "C",
+  "Cointelegraph": "NR",
+  "Forbes": "C",
+  "Freightwaves": "NR",
+  "ONS": "P",
+  "Retail Gazette": "NR",
+  "SecurityWeek": "NR",
+  "ABC7chicago.com": "C",
+  "Indian Express": "LL",
+  "Premium Times": "LL",
+  "UnHerd": "LR",
+  "Powerline": "R",
+  "Mashable": "L",
+  "PCWorld": "NR",
+  "Irish Sun": "R",
+  "Seeking Alpha": "LR",
+  "Money Crashers": "C",
+  "SomersetLive": "C",
+  "Liverpool Echo": "C",
+  "Hull Daily Mail": "C",
+  "North Wales Live": "C",
+  "Gloucestershire Live": "C",
+  "Leicester Mercury": "LR",
+  "Spiked Magazine": "R",
+  "Electrek": "LL",
+  "InsideEVs": "LL",
+  "Motley Fool UK": "NR",
+  "Economic Times": "LR",
+  "Business Insider": "LL",
+  "Resolution Foundation": "NR",
+  "VnExpress International": "NR",
+  "Scroll.in": "LL",
+  "Time": "LL",
+  "Grist": "LL",
+  "Daily Maverick": "C",
+  "Environment + Energy – The Conversation": "C",
+  "The Scotsman": "C",
+  "The Register": "C",
+  "Finextra": "C",
+  "Smithsonian Magazine": "S",
+  "Computer Weekly": "NR",
+  "Tech.eu": "NR",
+  "Page Six": "LR",
+  "WTVT - Fox 13 - Tampa Bay": "C",
+  "Interesting Engineering": "S",
+  "Newstalk ZB": "LR",
+  "Iran International": "NR",
+  "LeedsLive": "C",
+  "Pulse": "NR",
+  "Retail Dive": "C",
+  "WNYW - Fox 5 -New York": "C",
+  "Mental Floss": "C",
+  "WPIX 11": "C",
+  "Winnipeg Free Press": "C",
+  "Las Vegas Review Journal": "LR",
+  "Colorado Springs Gazette": "LR",
+  "Manchester Union leader": "LR",
+  "KUSI-TV": "C",
+  "TechRadar": "NR",
+  "WTTG - Fox 5 - DC": "C",
+  "The Federalist": "R",
+  "Twitchy": "R",
+  "Bearing Arms": "R",
+  "Fortune": "LR",
+  "Newsweek": "LR",
+  "GeekWire": "C",
+  "The Guardian US": "LL",
+  "American Council on Science and Health (ACSH)": "LR",
+  "KSAZ - Fox 10 Phoenix": "C",
+  "Stoke-On-Trent Live": "C",
+  "Universe Today": "S",
+  "Irish Examiner": "LL",
+  "The Bulwark": "LR",
+  "The Conversation": "C",
+  "Hacker News": "C",
+  "MakeUseOf": "C",
+  "Newsbusters": "R",
+  "Organiser": "R",
+  "The Record": "NR",
+  "Glasgow Live": "C",
+  "Villages-News": "LR",
+  "KDFW - Fox 4 - Dallas-Fort Worth": "C",
+  "Williamsport Sun-Gazette": "LR",
+  "Jewish News Syndicate": "LR",
+  "Independent Online": "C",
+  "GOV.UK": "P",
+  "Bangkok Post": "LR",
+  "WAGA - Fox 5 - Atlanta": "C",
+  "We Got This Covered": "C",
+  "Yonhap": "NR",
+  "B92": "R",
+  "Philippine Daily Inquirer": "LL",
+  "Denver Gazette": "LR",
+  "Nation (Kenya)": "LL",
+  "Press Gazette": "C",
+  "Christian Science Monitor": "C",
+  "Politico": "LL",
+  "Politics.co.uk": "LL"
+ },
+ "QUESTIONABLE": [
+  "Breitbart",
+  "Economic Times",
+  "Fox News",
+  "GB News",
+  "Hindustan Times",
+  "NDTV",
+  "The Federalist"
+ ],
+ "COVERAGE": {
+  "anthropic-delays-training-ai-model-safety-concerns": [
+   [
+    "The Information",
+    "30 Nov",
+    "https://www.theinformation.com/articles/anthropic-wants-drug-data-biotechs-want-give-them",
+    "Anthropic Wants Drug Data. Biotechs Don’t Want to Give It to Them."
+   ],
+   [
+    "Citizen Free Press",
+    "30 Nov",
+    "https://citizenfreepress.com/breaking/breaking-anthropic-just-announced-6-week-delay-in-testing-new-ai-model/",
+    "BREAKING | Anthropic just announced 6 week delay in testing new AI model."
+   ],
+   [
+    "The Decoder",
+    "30 Nov",
+    "https://the-decoder.com/anthropic-pauses-frontier-model-releases-and-shifts-over-100-staff-to-safety-as-amodei-pushes-for-ai-legislation/",
+    "Anthropic pauses frontier model releases and shifts over 100 staff to safety as Amodei pushes for AI legislation"
+   ],
+   [
+    "Financial Times",
+    "30 Nov",
+    "https://www.ft.com/content/834ac613-74c9-411c-b8a8-5c7ad8e27c73?syn-25a6b1a6=1",
+    "Anthropic delays next model to improve safety"
+   ],
+   [
+    "Investors Business Daily",
+    "30 Nov",
+    "https://www.investors.com/news/technology/anthropic-stock-dario-amodei-ai-delay/",
+    "Anthropic CEO Says AI Giant Delaying Next Model To Improve Safety"
+   ],
+   [
+    "TechCrunch",
+    "30 Nov",
+    "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/",
+    "Anthropic delays its next AI model as Amodei calls for laws to slow the frontier"
+   ],
+   [
+    "Slashdot",
+    "30 Nov",
+    "https://slashdot.org/story/26/11/30/1617220/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+    "Anthropic Delays Its Next AI Model As Amodei Calls For Laws To Slow the Frontier"
+   ],
+   [
+    "Ars Technica",
+    "30 Nov",
+    "https://arstechnica.com/ai/2026/11/anthropic-delays-ai-model-training-to-address-safety-self-improvement-concerns/",
+    "Anthropic delays AI model training to address safety, \"self improvement\" concerns"
+   ],
+   [
+    "NDTV",
+    "30 Nov",
+    "https://www.ndtv.com/world-news/anthropic-delays-release-of-next-ai-model-urges-rules-to-slow-development-12398626#publisher=newsstand",
+    "Anthropic Delays Release Of Next AI Model, Urges Rules To Slow Development"
+   ],
+   [
+    "Fox Business",
+    "30 Nov",
+    "https://www.foxbusiness.com/politics/anthropic-ceo-advocates-federal-regulations-industry",
+    "Anthropic stock soars Monday as CEO pushes for federal regulations on artificial intelligence industry"
+   ],
+   [
+    "Gizmodo",
+    "30 Nov",
+    "https://gizmodo.com/anthropic-delays-next-ai-model-training-as-sabotage-allegations-swirl-2000846921",
+    "Anthropic Delays Next AI Model Training as Sabotage Allegations Swirl"
+   ],
+   [
+    "Al Jazeera English",
+    "30 Nov",
+    "https://www.aljazeera.com/economy/2026/11/30/anthropic-delays-ai-model-release-to-focus-on-safer-technology?traffic_source=rss",
+    "Anthropic delays AI model release to focus on safer technology"
+   ],
+   [
+    "The Hill",
+    "30 Nov",
+    "https://thehill.com/policy/technology/6249353-anthropic-ceo-proposes-ai-rules/",
+    "Anthropic CEO outlines 5 principles for AI legislation"
+   ],
+   [
+    "Axios",
+    "30 Nov",
+    "https://www.axios.com/2026/11/30/new-essay-pacing-ai-delay",
+    "Anthropic CEO delays model training, urges AI guardrails"
+   ],
+   [
+    "Washington Post",
+    "30 Nov",
+    "https://www.washingtonpost.com/technology/2026/11/30/anthropic-ceo-says-congress-should-act-slow-down-self-improving-ai/",
+    "Anthropic CEO says Congress should act to slow down self-improving AI"
+   ],
+   [
+    "The West Australian",
+    "30 Nov",
+    "https://thewest.com.au/business/anthropic-delays-new-ai-model-by-at-least-six-weeks-c-23234163",
+    "Anthropic delays new AI model by 'at least six weeks'"
+   ],
+   [
+    "CNBC",
+    "30 Nov",
+    "https://www.cnbc.com/2026/11/30/anthropic-delays-ai-model-pretraining-january.html",
+    "Anthropic climbs above $100 for first time since debut as Amodei calls for AI curbs"
+   ],
+   [
+    "Decrypt",
+    "30 Nov",
+    "https://decrypt.co/384274/anthropic-delays-next-ai-models-training-puts-speed-limit-self-improving-ai",
+    "Anthropic Delays Its Next AI Model’s Training, Puts Speed Limit on Self-Improving AI"
+   ],
+   [
+    "Hindustan Times",
+    "30 Nov",
+    "https://www.hindustantimes.com/world-news/us-news/anthropic-ceo-calls-for-ai-speed-limits-delays-next-frontier-model-in-push-for-tougher-safety-rules-101796069827067.html",
+    "Anthropic CEO delays next frontier model in push for tougher safety rules; draws support from Open AI"
+   ],
+   [
+    "SiliconANGLE",
+    "30 Nov",
+    "https://siliconangle.com/2026/11/30/dario-amodei-outlines-ai-policy-suggestions-anthropics-internal-safety-efforts/",
+    "Dario Amodei outlines AI policy suggestions, Anthropic’s internal safety efforts"
+   ],
+   [
+    "The Next Web",
+    "30 Nov",
+    "https://thenextweb.com/news/anthropic-next-model-delay-amodei-speed-limit-congress",
+    "Anthropic delays its next model and asks Congress for an AI speed limit"
+   ],
+   [
+    "Bloomberg",
+    "30 Nov",
+    "https://www.bloomberg.com/news/videos/2026-11-30/anthropic-delays-new-model-calls-for-new-ai-guardrails-video",
+    "Anthropic Delays New Model, Urges Rules to Slow AI Development"
+   ],
+   [
+    "KSTP-TV",
+    "30 Nov",
+    "https://kstp.com/kstp-news/science-technology/anthropic-delays-the-training-of-its-latest-ai-model-over-safety-concerns/",
+    "Anthropic delays the training of its latest AI model over safety concerns"
+   ],
+   [
+    "MyNorthwest",
+    "30 Nov",
+    "https://mynorthwest.com/national/anthropic-delays-the-training-of-its-latest-ai-model-over-safety-concerns/4306333",
+    "Anthropic delays the training of its latest AI model over safety concerns"
+   ],
+   [
+    "Livemint",
+    "30 Nov",
+    "https://www.livemint.com/companies/anthropic-delays-the-training-of-its-latest-ai-model-over-safety-concerns-11796076283379.html",
+    "Anthropic delays the training of its latest AI model over safety concerns"
+   ],
+   [
+    "PBS NewsHour",
+    "30 Nov",
+    "https://www.pbs.org/newshour/nation/anthropic-delays-the-training-of-its-latest-ai-model-over-safety-concerns",
+    "Anthropic delays the training of its latest AI model over safety concerns"
+   ],
+   [
+    "MacRumors",
+    "30 Nov",
+    "https://www.macrumors.com/2026/11/30/anthropic-ai-development-delay/",
+    "Anthropic Delays Next Claude Model, Wants Rivals to Follow"
+   ],
+   [
+    "Cointelegraph",
+    "1 Dec",
+    "https://cointelegraph.com/news/anthropic-tests-14-day-speed-limit-on-ai-models-building-successors?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "Anthropic tests 14-day ‘speed limit’ on AI models building successors"
+   ],
+   [
+    "KTVU Fox 2",
+    "1 Dec",
+    "https://www.ktvu.com/news/anthropic-ceo-announces-delay-training-companys-latest-ai-model-over-concerns-safety",
+    "Anthropic CEO announces delay in training company's latest AI model over concerns for safety"
+   ]
+  ],
+  "anthropic-claims-theoretical-breakthrough-cracking-encryption-used": [
+   [
+    "The Straits Times",
+    "30 Nov",
+    "https://www.straitstimes.com/world/europe/german-cybersecurity-agency-examines-claim-rsa-2048-encryption-was-cracked",
+    "German cybersecurity agency examines claim RSA-2048 encryption was cracked"
+   ],
+   [
+    "Hindustan Times",
+    "30 Nov",
+    "https://www.hindustantimes.com/world-news/us-news/anthropic-prepares-post-quantum-encryption-announcement-amid-cybersecurity-concerns-sources-say-101796054442247.html",
+    "Anthropic prepares post-quantum encryption announcement amid cybersecurity concerns, sources say"
+   ],
+   [
+    "Investors Business Daily",
+    "30 Nov",
+    "https://www.investors.com/news/technology/cybersecurity-stocks-artificial-intelligence-internet-speculation-rsa-encryption/",
+    "Cybersecurity Stocks: Internet Rumors Swirl Over AI, RSA Encryption"
+   ],
+   [
+    "Wired",
+    "30 Nov",
+    "https://www.wired.com/story/anthropic-lattice-post-quantum-encryption-research/",
+    "Relax, Anthropic Probably Didn’t Break Encryption. But It Could Pose a Post-Quantum Threat"
+   ],
+   [
+    "NDTV",
+    "30 Nov",
+    "https://www.ndtv.com/world-news/anthropic-to-make-announcement-on-post-quantum-encryption-security-report-12398723#publisher=newsstand",
+    "Anthropic To Make Announcement On Post-Quantum Encryption Security: Report"
+   ],
+   [
+    "NPR",
+    "30 Nov",
+    "https://www.npr.org/2026/11/30/nx-s1-6058206/anthropic-ai-lattice-advanced-encryption",
+    "Anthropic has found a theoretical way to crack advanced encryption"
+   ],
+   [
+    "Cointelegraph",
+    "30 Nov",
+    "https://cointelegraph.com/news/anthropic-plans-announcement-post-quantum-encryption-security-reuters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "Anthropic plans announcement on post-quantum encryption security: Reuters"
+   ],
+   [
+    "Techmeme",
+    "30 Nov",
+    "https://www.techmeme.com/261130/p45#a261130p45",
+    "Source: Anthropic plans to announce a quantum algorithm that can break ML-KEM, or Kyber, a widely used NIST post-quantum encryption standard (The Guardian)"
+   ],
+   [
+    "MarketWatch",
+    "30 Nov",
+    "https://www.marketwatch.com/story/has-ai-cracked-digital-encryption-cybersecurity-stocks-are-soaring-but-the-situation-isnt-so-clear-c38c4743?mod=mw_rss_topstories",
+    "Has AI cracked digital encryption? Cybersecurity stocks are soaring, but the situation isn’t so clear."
+   ],
+   [
+    "Interesting Engineering",
+    "30 Nov",
+    "https://interestingengineering.com/ai-robotics/anthropic-quantum-encryption-discovery",
+    "Anthropic’s encryption reveal could put quantum-safe security to its toughest test"
+   ],
+   [
+    "Scientific American",
+    "30 Nov",
+    "https://www.scientificamerican.com/article/anthropic-ai-challenges-the-math-behind-quantum-safe-encryption/",
+    "Anthropic AI challenges the math behind quantum-safe encryption"
+   ],
+   [
+    "The Wall Street Journal",
+    "30 Nov",
+    "https://www.wsj.com/tech/ai/anthropic-research-suggests-quantum-proof-encryption-standards-are-less-robust-than-hoped-98dd3fd4?mod=rss_Technology",
+    "Anthropic Research Suggests Quantum-Proof Encryption Standards Are Less Robust Than Hoped"
+   ],
+   [
+    "The Verge",
+    "30 Nov",
+    "https://www.theverge.com/ai-artificial-intelligence/1047388/a-mystery-cybersecurity-paper-is-sowing-panic-in-the-ai-world",
+    "Anthropic says its AI hasn’t broken current encryption standards"
+   ],
+   [
+    "RNZ",
+    "30 Nov",
+    "https://www.rnz.co.nz/news/world/2926202/rumours-of-encryption-breakthrough-spark-alarm",
+    "Rumours of encryption breakthrough spark alarm"
+   ],
+   [
+    "CoinDesk",
+    "30 Nov",
+    "https://www.coindesk.com/tech/2026/11/30/anthropic-s-ai-finds-new-way-to-attack-encryption-but-poses-no-real-world-consequences",
+    "Anthropic's AI finds new way to attack encryption but poses no 'real-world' consequences"
+   ],
+   [
+    "The Guardian",
+    "30 Nov",
+    "https://www.theguardian.com/technology/2026/nov/30/anthropic-encryption-algorithm-data-security-post-quantum-cryptography-claude-explainer",
+    "What is Anthropic’s encryption breakthrough and how will it affect data security?"
+   ],
+   [
+    "Investing.com",
+    "1 Dec",
+    "https://www.investing.com/news/stock-market-news/openai-bars-researchers-from-using-ai-to-crack-encryption-the-information-93CH-5057147",
+    "OpenAI bars researchers from using AI to crack encryption- The Information"
+   ],
+   [
+    "MyNorthwest",
+    "1 Dec",
+    "https://mynorthwest.com/national/anthropic-says-it-found-a-theoretical-way-to-crack-encryption-that-protects-the-internet/4306380",
+    "Anthropic says it found a theoretical way to crack encryption that protects the internet"
+   ],
+   [
+    "Washington Post",
+    "1 Dec",
+    "https://www.washingtonpost.com/technology/2026/11/30/ai-finds-theoretical-weakness-us-government-recommended-encryption/",
+    "AI finds a theoretical weakness in U.S. government recommended encryption"
+   ],
+   [
+    "CBS News",
+    "1 Dec",
+    "https://www.cbsnews.com/news/anthropic-claude-theoretical-encryption-crack-internet-security/",
+    "Anthropic says it found theoretical way to crack internet encryption"
+   ]
+  ],
+  "college-board-sat-test-taker-data-breached": [
+   [
+    "WANE - Fort Wayne News",
+    "30 Nov",
+    "https://www.wane.com/news/national-world/college-board-hacked-disables-access-to-financial-aid-service/",
+    "College Board hacked, disables access to financial aid service"
+   ],
+   [
+    "Axios",
+    "30 Nov",
+    "https://www.axios.com/2026/11/30/college-board-possible-cyberattack-ai",
+    "SAT, college aid hub probes possible cyberattack"
+   ],
+   [
+    "The Record",
+    "30 Nov",
+    "https://therecord.media/cyberattack-college-board-ai",
+    "College Board says ‘sophisticated AI tools’ used to breach user accounts"
+   ],
+   [
+    "WFLA - Tampa Bay",
+    "30 Nov",
+    "https://www.wfla.com/news/national/college-board-hacked-disables-access-to-financial-aid-service/",
+    "College Board hacked, disables access to financial aid service"
+   ],
+   [
+    "SecurityWeek",
+    "30 Nov",
+    "https://www.securityweek.com/sat-administrator-college-board-breached-in-ai-assisted-attack/",
+    "SAT Administrator College Board Breached in AI-Assisted Attack"
+   ],
+   [
+    "Hindustan Times",
+    "30 Nov",
+    "https://www.hindustantimes.com/world-news/us-news/nonprofit-that-runs-the-sat-says-some-of-its-student-accounts-were-hacked-101796064215598.html",
+    "Nonprofit that runs the SAT says some of its student accounts were hacked"
+   ],
+   [
+    "PBS NewsHour",
+    "30 Nov",
+    "https://www.pbs.org/newshour/education/nonprofit-that-runs-sat-says-some-student-accounts-were-hacked",
+    "Nonprofit that runs SAT says some student accounts were hacked"
+   ],
+   [
+    "The Verge",
+    "30 Nov",
+    "https://www.theverge.com/ai-artificial-intelligence/1047164/sat-ai-data-breach",
+    "The College Board says SAT test taker data was breached with help from AI"
+   ],
+   [
+    "Inc.com",
+    "30 Nov",
+    "https://www.inc.com/chloe-aiello/the-college-board-says-hackers-used-ai-to-breach-user-accounts-test-scores-werent-the-target/91444132",
+    "The College Board Says Hackers Used AI to Breach User Accounts. Test Scores Weren’t the Target"
+   ],
+   [
+    "The New York Times",
+    "30 Nov",
+    "https://www.nytimes.com/2026/11/30/us/college-board-hacked-data-ai.html",
+    "College Board Says Hackers Used A.I. Tool to Access Student Accounts"
+   ]
+  ],
+  "spacex-denies-claims-iran-used-starlink-attack": [
+   [
+    "Washington Post",
+    "29 Nov",
+    "https://www.washingtonpost.com/politics/2026/11/29/elon-musk-must-answer-irans-starlink-use-key-house-democrat-says/",
+    "Elon Musk must answer for Iran’s Starlink use, key House Democrat says"
+   ],
+   [
+    "Sky News",
+    "29 Nov",
+    "https://news.sky.com/story/spacex-rejects-report-starlink-was-used-by-iran-against-us-forces-13618113",
+    "SpaceX rejects report Starlink was used by Iran against US forces"
+   ],
+   [
+    "The Hill",
+    "29 Nov",
+    "https://thehill.com/policy/technology/6247269-spacex-labels-report-of-iran-using-starlink-to-attack-us-patently-false/",
+    "SpaceX labels report of Iran using Starlink to attack US ‘patently false’"
+   ],
+   [
+    "Political Wire",
+    "29 Nov",
+    "https://politicalwire.com/2026/11/29/spacex-denies-iran-used-starlink-against-u-s-forces/",
+    "SpaceX Denies Iran Used Starlink Against U.S. Forces"
+   ],
+   [
+    "7NEWS",
+    "29 Nov",
+    "https://7news.com.au/technology/spacex-roasts-us-news-outlet-over-false-report-starlink-used-during-israeli-attacks-c-23229338",
+    "SpaceX roasts US news outlet over ‘false’ report Starlink used during Israeli attacks"
+   ],
+   [
+    "Citizen Free Press",
+    "29 Nov",
+    "https://citizenfreepress.com/breaking/spacex-denies-report-of-iran-using-starlink-to-attack-u-s-forces-musk-demands-retraction-of-false-story/",
+    "SpaceX denies report of Iran using Starlink to attack U.S. forces — Musk demands retraction of ‘false story.’"
+   ],
+   [
+    "Iran International",
+    "30 Nov",
+    "https://www.iranintl.com/en/202611303129",
+    "US lawmaker presses SpaceX over reports Iran used Starlink during war"
+   ],
+   [
+    "Hindustan Times",
+    "30 Nov",
+    "https://www.hindustantimes.com/world-news/us-news/spacex-dismisses-report-iran-used-starlink-to-attack-us-forces-claims-story-is-patently-false-101796004577902.html",
+    "SpaceX dismisses report Iran used Starlink to attack US forces, claims story is ‘patently false’"
+   ],
+   [
+    "CBS News",
+    "30 Nov",
+    "https://www.cbsnews.com/live-updates/iran-war-trump-us-threats-diplomacy-strait-of-hormuz/",
+    "SpaceX denies report that Iran used Starlink in attacks against U.S."
+   ],
+   [
+    "HuffPost UK",
+    "30 Nov",
+    "https://www.huffingtonpost.co.uk/entry/trump-iran-elon-musk-starlink_uk_6b0d35ace4b0944088254c93",
+    "Trump Is Alarmingly Relaxed At Claims Iran Used Elon Musk's Tech To Target US"
+   ],
+   [
+    "RTÉ News",
+    "30 Nov",
+    "https://www.rte.ie/news/world/2026/1130/1601129-spacex-deny-starlink-iran/",
+    "'Patently false' to say that Iran used Starlink - SpaceX"
+   ],
+   [
+    "Android Authority",
+    "30 Nov",
+    "https://www.androidauthority.com/starlink-mobile-explained-3736193/",
+    "What is Starlink Mobile and do you need a new phone to use it?"
+   ],
+   [
+    "WFLA - Tampa Bay",
+    "30 Nov",
+    "https://www.wfla.com/news/national/spacex-pushes-back-on-reports-that-iran-used-starlink-to-attack-us/",
+    "SpaceX pushes back on reports that Iran used Starlink to attack US"
+   ],
+   [
+    "CNBC",
+    "30 Nov",
+    "https://www.cnbc.com/2026/11/29/elon-musk-spacex-starlink-iran-us-military.html",
+    "Musk's SpaceX denies Post report Iran used Starlink against U.S. forces, demands retraction"
+   ],
+   [
+    "Daily Mail",
+    "30 Nov",
+    "https://www.dailymail.com/news/us-politics/article-16331357/elon-musk-donald-trump-mar-lago-party.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+    "Elon Musk beams next to Trump and his baby mama at Mar-a-Lago MAGA holiday party despite reports Iran exploited Starlink to attack Americans"
+   ],
+   [
+    "Military.com",
+    "30 Nov",
+    "https://www.military.com/spacex-denies-iran-used-starlink-against-us-troops-but-pentagon-has-denied-only-a-classified-report",
+    "SpaceX Denies Iran Used Starlink Against US Troops. Pentagon Has Only Denied a Classified Report"
+   ],
+   [
+    "The Hindu",
+    "30 Nov",
+    "https://www.thehindu.com/news/international/iran-calls-seized-starlink-gear-lawful-spoils-does-not-address-reported-military-use/article71762449.ece",
+    "Iran calls seized Starlink gear 'lawful spoils', does not address reported military use"
+   ],
+   [
+    "Investors Business Daily",
+    "30 Nov",
+    "https://www.investors.com/news/spacex-elon-musk-deny-reports-iran-starlink-starshield-russia-spcx-stock/",
+    "SpaceX, Pentagon Deny Iran Used Starlink To Strike U.S. Base"
+   ],
+   [
+    "Hot Air",
+    "30 Nov",
+    "https://hotair.com/john-s-2/2026/11/30/washington-post-iran-used-starlink-to-attack-americans-n3821463",
+    "Washington Post: Iran Used Starlink to Attack Americans (Update)"
+   ],
+   [
+    "Space.com",
+    "30 Nov",
+    "https://www.space.com/space-exploration/satellites/spacex-says-it-has-no-evidence-iran-used-starlink-to-attack-us-military-bases",
+    "SpaceX says it has 'no evidence' Iran used Starlink to attack US military bases"
+   ],
+   [
+    "Gizmodo",
+    "30 Nov",
+    "https://gizmodo.com/elon-musks-starlink-is-at-the-center-of-a-very-awkward-iran-war-controversy-2000846954",
+    "Elon Musk’s Starlink Is at the Center of a Very Awkward Iran War Controversy"
+   ],
+   [
+    "Techmeme",
+    "30 Nov",
+    "https://www.techmeme.com/261130/p46#a261130p46",
+    "Iran says Starlink devices that made their way into Iran were \"lawful spoils\" of war, without confirming or denying use of the devices to attack US bases (Washington Post)"
+   ]
+  ],
+  "los-angeles-faces-life-threatening-flash-flooding": [
+   [
+    "KTTV - Fox 11 - Los Angeles",
+    "30 Nov",
+    "https://www.foxla.com/news/heavy-rain-hit-los-angeles-monday-night-life-threatening-flooding-possible-tuesday",
+    "Heavy rain to hit Los Angeles Monday night, with life-threatening flooding possible Tuesday"
+   ],
+   [
+    "KUSI-TV",
+    "30 Nov",
+    "https://fox5sandiego.com/weather/southern-california-flood-watch-pacific-storm/",
+    "Powerful storm could bring a month's worth of rain to the San Diego area"
+   ],
+   [
+    "Sky News",
+    "30 Nov",
+    "https://news.sky.com/story/los-angeles-residents-braced-for-cyclone-that-could-bring-life-threatening-flooding-13618533",
+    "Los Angeles residents braced for cyclone that could bring 'life-threatening' flooding"
+   ],
+   [
+    "Hindustan Times",
+    "30 Nov",
+    "https://www.hindustantimes.com/world-news/us-news/la-residents-are-under-an-evacuation-warning-ahead-of-a-powerful-storm-101796064589144.html",
+    "LA residents are under an evacuation warning ahead of a powerful storm"
+   ],
+   [
+    "Al Jazeera English",
+    "30 Nov",
+    "https://www.aljazeera.com/news/2026/11/30/los-angeles-residents-receive-evacuation-warnings-ahead-of-us-winter-storm?traffic_source=rss",
+    "Los Angeles residents receive evacuation warnings ahead of US winter storm"
+   ],
+   [
+    "The Hill",
+    "30 Nov",
+    "https://thehill.com/homenews/state-watch/6249315-nws-warns-southern-california-flooding/",
+    "NWS warns of ‘life-threatening flash flooding’ in Southern California"
+   ],
+   [
+    "The Guardian",
+    "30 Nov",
+    "https://www.theguardian.com/us-news/2026/nov/30/los-angeles-california-storm-remote-work",
+    "Los Angeles residents urged to work from home amid ‘life-threatening’ storm"
+   ],
+   [
+    "ABC7chicago.com",
+    "30 Nov",
+    "https://abc7chicago.com/post/la-storm-watch-southern-california-flooding-mudslides-damaging-winds-possible-los-angeles-residents-evacuation-warning/20103826/",
+    "Los Angeles residents under evacuation warning ahead of powerful storm"
+   ],
+   [
+    "Gizmodo",
+    "30 Nov",
+    "https://gizmodo.com/southern-california-braces-for-super-el-ninos-most-dangerous-storm-yet-2000846949",
+    "Southern California Braces for Super El Niño’s Most Dangerous Storm Yet"
+   ],
+   [
+    "KTLA",
+    "30 Nov",
+    "https://ktla.com/news/local-news/los-angeles-storm-flash-flooding-rain/",
+    "Los Angeles faces 'life-threatening' flash flooding as storm targets Southern California"
+   ],
+   [
+    "Las Vegas Review Journal",
+    "30 Nov",
+    "https://www.reviewjournal.com/news/nation-and-world/la-residents-are-under-an-evacuation-warning-ahead-of-a-powerful-storm-3920886/",
+    "LA residents are under an evacuation warning ahead of a powerful storm"
+   ],
+   [
+    "Global News",
+    "30 Nov",
+    "https://globalnews.ca/news/12172210/los-angeles-evacuation-warning-storm/",
+    "Los Angeles under evacuation warning as powerful storm approaches"
+   ],
+   [
+    "Wired",
+    "1 Dec",
+    "https://www.wired.com/story/los-angeles-faces-flash-flooding-from-massive-storm/",
+    "Los Angeles Faces an ‘Extreme Amount of Water’ From a Massive Storm"
+   ],
+   [
+    "KFGO - 790 AM - Fargo",
+    "1 Dec",
+    "https://kfgo.com/2026/11/30/southern-california-braces-for-widespread-flooding-from-cyclonic-storm/",
+    "Southern California braces for widespread flooding from cyclonic storm"
+   ],
+   [
+    "The Hindu",
+    "1 Dec",
+    "https://www.thehindu.com/news/international/los-angeles-faces-life-threatening-flooding-as-potent-storm-brews/article71763583.ece",
+    "Los Angeles faces ‘life-threatening’ flooding as potent storm brews"
+   ],
+   [
+    "Washington's Top News (WTOP)",
+    "1 Dec",
+    "https://wtop.com/national/2026/11/la-residents-are-under-an-evacuation-warning-ahead-of-a-powerful-storm/",
+    "A powerful storm is likely to bring life-threatening flooding across Los Angeles"
+   ],
+   [
+    "BBC News",
+    "1 Dec",
+    "https://www.bbc.co.uk/news/articles/cvze760e47ddo?at_medium=RSS&at_campaign=rss",
+    "Los Angeles braces for 'life-threatening' storms and flash floods"
+   ]
+  ],
+  "trump-administration-warns-u-companies-heightened-risks": [
+   [
+    "Bloomberg",
+    "30 Nov",
+    "https://www.bloomberg.com/news/articles/2026-11-30/us-warns-on-rising-china-risks-as-new-rules-target-supply-chains",
+    "US Issues Business Advisory on China as New Rules Reshape Supply Chains"
+   ],
+   [
+    "CityNews Toronto",
+    "30 Nov",
+    "https://toronto.citynews.ca/2026/11/30/trump-administration-issues-new-warning-to-us-companies-about-risks-in-china/",
+    "Trump administration issues new warning to US companies about risks in China"
+   ],
+   [
+    "PBS NewsHour",
+    "30 Nov",
+    "https://www.pbs.org/newshour/politics/trump-administration-issues-new-warning-to-u-s-companies-about-risks-in-china",
+    "Trump administration issues new warning to U.S. companies about risks in China"
+   ],
+   [
+    "Hindustan Times",
+    "30 Nov",
+    "https://www.hindustantimes.com/world-news/us-news/us-issues-fresh-warning-to-american-companies-about-risks-in-china-amid-nvidia-concerns-101796071832177.html",
+    "US issues fresh warning to American companies about risks in China amid Nvidia concerns"
+   ],
+   [
+    "The Hindu",
+    "30 Nov",
+    "https://www.thehindu.com/news/international/trump-administration-issues-new-warning-to-us-companies-about-risks-in-china/article71762744.ece",
+    "Trump administration issues new warning to U.S. companies about risks in China"
+   ],
+   [
+    "The Guardian",
+    "30 Nov",
+    "https://www.theguardian.com/us-news/2026/nov/30/trump-officials-china-risks",
+    "Trump officials warn US companies of China risks amid Nvidia scandal"
+   ],
+   [
+    "CNBC",
+    "30 Nov",
+    "https://www.cnbc.com/2026/11/30/trump-china-business-risks-nvidia.html",
+    "U.S. warns new Chinese rules pose 'heightened risks' for businesses"
+   ],
+   [
+    "Al Jazeera English",
+    "30 Nov",
+    "https://www.aljazeera.com/economy/2026/11/30/us-warns-of-significant-deterioration-in-chinas-investment-climate?traffic_source=rss",
+    "US warns of ‘significant deterioration in China’s investment climate’"
+   ],
+   [
+    "Financial Times",
+    "30 Nov",
+    "https://www.ft.com/content/152cfafc-4f9e-4641-936b-a39d26db8a64?syn-25a6b1a6=1",
+    "US warns American companies of ‘heightened’ business risks in China"
+   ],
+   [
+    "The Straits Times",
+    "30 Nov",
+    "https://www.straitstimes.com/world/united-states/us-warns-on-rising-risks-as-china-rules-target-supply-chains",
+    "US warns on rising risks as China rules target supply chains"
+   ],
+   [
+    "Washington Post",
+    "30 Nov",
+    "https://www.washingtonpost.com/national-security/2026/11/30/trump-administration-issues-warning-about-dangers-doing-business-china/",
+    "Trump administration issues warning about dangers of doing business in China"
+   ],
+   [
+    "The Hill",
+    "30 Nov",
+    "https://thehill.com/homenews/administration/6249989-us-warns-companies-china-risk/",
+    "Trump administration warns of new ‘significant’ risks to US businesses in China"
+   ],
+   [
+    "Off The Press",
+    "1 Dec",
+    "https://offthepress.com/r/186358?c=rss",
+    "Trump administration warns of new 'significant' risks to US businesses in China"
+   ],
+   [
+    "Japan Times",
+    "1 Dec",
+    "https://www.japantimes.co.jp/business/2026/12/01/us-china-supply-chains/",
+    "U.S. warns on rising risks as China rules target supply chains"
+   ],
+   [
+    "BBC News",
+    "1 Dec",
+    "https://www.bbc.co.uk/news/articles/cm8x012rged9o?at_medium=RSS&at_campaign=rss",
+    "US issues rare warning over risks of doing business in China"
+   ]
+  ],
+  "nato-ally-shuts-border-russia-warns-other": [
+   [
+    "RTÉ News",
+    "30 Nov",
+    "https://www.rte.ie/news/world/2026/1130/1601108-estonia-closes-border-last-people-cross/",
+    "Estonia shuts border with Russia over national security"
+   ],
+   [
+    "Al Jazeera English",
+    "30 Nov",
+    "https://www.aljazeera.com/news/2026/11/30/estonia-prepares-to-close-russian-border-crossings-deepening-rift?traffic_source=rss",
+    "Estonia prepares to close Russian border crossings, deepening rift"
+   ],
+   [
+    "NBC News",
+    "30 Nov",
+    "https://www.nbcnews.com/world/europe/estonia-shuts-border-russia-europe-toughens-response-kremlin-aggressio-rcna611926",
+    "Estonia shuts border with Russia as Europe toughens response to Kremlin aggression"
+   ],
+   [
+    "Ukrainska Pravda",
+    "30 Nov",
+    "https://www.pravda.com.ua/eng/news/2026/11/30/8065405/",
+    "Ukrainian foreign minister urges European countries to follow Estonia's example and take decisive action against Russia"
+   ],
+   [
+    "The Hindu",
+    "30 Nov",
+    "https://www.thehindu.com/news/international/estonia-to-close-border-with-russia-amid-sabotage-claims/article71762504.ece",
+    "Estonia to close border with Russia amid sabotage claims"
+   ],
+   [
+    "NDTV",
+    "30 Nov",
+    "https://www.ndtv.com/world-news/estonia-closes-border-with-russia-over-ukraine-war-12398763#publisher=newsstand",
+    "Estonia Closes Border With Russia Over Ukraine War"
+   ],
+   [
+    "The Straits Times",
+    "30 Nov",
+    "https://www.straitstimes.com/world/europe/estonia-shuts-russia-border-over-ukraine-war-alleged-sabotage",
+    "Estonia shuts Russia border over Ukraine war, alleged sabotage"
+   ],
+   [
+    "Fox News",
+    "30 Nov",
+    "https://www.foxnews.com/world/nato-ally-shuts-border-russia-warns-european-nations-follow-suit",
+    "NATO ally shuts border with Russia, warns other European nations could soon follow suit"
+   ],
+   [
+    "BBC News",
+    "30 Nov",
+    "https://www.bbc.co.uk/news/articles/ck0531v1551yo?at_medium=RSS&at_campaign=rss",
+    "Estonia's border shutdown with Russia poses dilemma for families"
+   ],
+   [
+    "Daily Mail",
+    "1 Dec",
+    "https://www.dailymail.com/news/article-16333663/NATOs-Estonia-closes-border-Russia.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+    "NATO's Estonia closes border with Russia, sealing one of EU's few remaining land links to Moscow"
+   ]
+  ],
+  "vance-el-sayed-meet-months-campaign-tensions": [
+   [
+    "Politico",
+    "30 Nov",
+    "https://www.politico.com/live-updates/2026/11/30/congress/el-sayed-vance-summit-01185570",
+    "Vance and El-Sayed meet after months of campaign barbs"
+   ],
+   [
+    "Political Wire",
+    "30 Nov",
+    "https://politicalwire.com/2026/11/30/vance-and-el-sayed-meet/",
+    "Vance and El-Sayed Meet"
+   ],
+   [
+    "The Hill",
+    "1 Dec",
+    "https://thehill.com/the-120/6250021-vance-el-sayed-senate-meeting/",
+    "El-Sayed meets Vance in Senate for ‘lovely, polite conversation’ about kids, healthcare"
+   ],
+   [
+    "Off The Press",
+    "1 Dec",
+    "https://offthepress.com/r/186361?c=rss",
+    "El-Sayed meets Vance in Senate for ‘lovely, polite conversation’ about kids, healthcare"
+   ],
+   [
+    "MyNorthwest",
+    "1 Dec",
+    "https://mynorthwest.com/national/vance-el-sayed-had-a-polite-conversation-at-the-capitol-after-trading-attacks-in-the-midterms/4306398",
+    "Vance, El-Sayed had a ‘polite’ conversation at the Capitol after trading attacks in the midterms"
+   ],
+   [
+    "NBC News",
+    "1 Dec",
+    "https://www.nbcnews.com/politics/congress/jd-vance-abdul-el-sayed-meet-clashing-midterm-campaign-trail-rcna612101",
+    "Vance and El-Sayed meet after clashing on the midterm campaign trail"
+   ],
+   [
+    "New York Post",
+    "1 Dec",
+    "https://nypost.com/2026/11/30/us-news/vance-meets-with-incoming-sen-abdul-el-sayed-for-polite-conversation-following-nasty-campaign-season/",
+    "Vance meets with incoming Sen. Abdul El-Sayed for ‘polite conversation’ following nasty campaign season"
+   ]
+  ],
+  "burnham-ai-nearing-dangerous-tipping-point": [
+   [
+    "HuffPost UK",
+    "30 Nov",
+    "https://www.huffingtonpost.co.uk/entry/andy-burnham-artificial-intelligence-control_uk_6b0d8974e4b0944088259282",
+    "'At A Tipping Point': Burnham Warns AI Is Spiralling Out Of Humans' Control"
+   ],
+   [
+    "City AM",
+    "30 Nov",
+    "https://www.cityam.com/burnham-ai-huge-risks-as-ai-advances-faster/",
+    "‘Tipping point’: Burnham warns humans losing control of AI"
+   ],
+   [
+    "Politics.co.uk",
+    "30 Nov",
+    "https://www.politics.co.uk/2026/11/burnham-ai-is-nearing-a-dangerous-tipping-point/",
+    "Burnham: AI is nearing a ‘dangerous tipping point’"
+   ],
+   [
+    "Politico Europe",
+    "30 Nov",
+    "https://www.politico.eu/article/andy-burnham-says-ai-at-tipping-point-of-harm/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+    "Andy Burnham says AI at ‘tipping point’ of harm"
+   ],
+   [
+    "Financial Times",
+    "30 Nov",
+    "https://www.ft.com/content/0729dd21-af59-4f59-a1ad-aca66967012f?syn-25a6b1a6=1",
+    "Burnham warns of AI ‘tipping point’ after cyber attack on UK welfare system"
+   ],
+   [
+    "NDTV",
+    "30 Nov",
+    "https://www.ndtv.com/world-news/world-at-ai-tipping-point-warns-uk-pm-andy-burnham-12399115#publisher=newsstand",
+    "World At AI \"Tipping Point\", Warns UK PM"
+   ],
+   [
+    "BBC News",
+    "1 Dec",
+    "https://www.bbc.co.uk/news/articles/cmx28pdqp3r3o?at_medium=RSS&at_campaign=rss",
+    "Burnham warns AI reaching a 'tipping point' as he calls for new safeguards"
+   ]
+  ],
+  "google-introducing-opt-option-using-search-history": [
+   [
+    "ZDNET",
+    "30 Nov",
+    "https://www.zdnet.com/innovation/google-search-to-become-ai-agent/",
+    "Google Search may become the world’s first mainstream AI agent in 2027"
+   ],
+   [
+    "Android Authority",
+    "30 Nov",
+    "https://www.androidauthority.com/google-search-ai-training-opt-out-3741373/",
+    "Google Search will let you opt out of AI training while keeping your history"
+   ],
+   [
+    "Business Insider",
+    "30 Nov",
+    "https://www.businessinsider.com/google-search-history-ai-training-2026-11",
+    "Google is changing how it uses your search history for AI training"
+   ],
+   [
+    "Engadget",
+    "30 Nov",
+    "https://www.engadget.com/2331512/google-is-adding-a-new-way-to-opt-out-of-its-ai-training-programs/",
+    "Google is adding a new way to opt out of its AI training programs"
+   ],
+   [
+    "Gizmodo",
+    "30 Nov",
+    "https://gizmodo.com/google-will-stop-holding-your-search-history-hostage-to-ai-training-2000846953",
+    "Google Will Stop Holding Your Search History Hostage to AI Training"
+   ],
+   [
+    "The Record",
+    "30 Nov",
+    "https://therecord.media/google-allows-search-history-users-opt-out-ai-training",
+    "Google to stop blocking search history for users who opt not to share it for AI training"
+   ],
+   [
+    "MacRumors",
+    "1 Dec",
+    "https://www.macrumors.com/2026/11/30/google-search-history-ai-opt-out/",
+    "Google Adding AI Training Opt-Out for Search History"
+   ]
+  ],
+  "john-wayne-airport-faces-vote-remove-actors": [
+   [
+    "The Post Millennial",
+    "29 Nov",
+    "https://thepostmillennial.com/culture/orange-county-ca-moves-to-cancel-john-wayne-from-airport",
+    "Orange County, CA, moves to cancel John Wayne from airport name over past racial remarks"
+   ],
+   [
+    "Citizen Free Press",
+    "30 Nov",
+    "https://citizenfreepress.com/breaking/democrats-want-to-change-name-of-john-wayne-airport/",
+    "Democrats want to change name of John Wayne Airport."
+   ],
+   [
+    "Dallas Express",
+    "30 Nov",
+    "https://dallasexpress.com/national/california-could-give-john-wayne-the-boot-after-47-years/",
+    "California Could Give John Wayne The Boot After 47 Years"
+   ],
+   [
+    "KTLA",
+    "30 Nov",
+    "https://ktla.com/news/orange-county/orange-county-vote-john-wayne-airport-name-change/",
+    "John Wayne Airport faces vote to remove actor's name"
+   ],
+   [
+    "Daily Caller",
+    "30 Nov",
+    "https://dailycaller.com/2026/11/30/california-democrats-orange-county-john-wayne-airport-la",
+    "Democrats Seek To Remove The Legendary John Wayne’s Name From Airport Over Half-Century-Old Remarks"
+   ],
+   [
+    "WFLA - Tampa Bay",
+    "30 Nov",
+    "https://www.wfla.com/news/national/john-wayne-airport-faces-vote-to-remove-actors-name/",
+    "John Wayne Airport faces vote to remove actor's name"
+   ],
+   [
+    "The Hill",
+    "30 Nov",
+    "https://thehill.com/homenews/state-watch/6249667-john-wayne-airport-name-vote/",
+    "John Wayne Airport faces vote to remove actor’s name"
+   ]
+  ],
+  "president-trump-signs-law-clarify-social-security": [
+   [
+    "WFLA - Tampa Bay",
+    "29 Nov",
+    "https://www.wfla.com/news/national/ap-us-news/a-new-law-aims-to-help-retirees-decide-when-to-claim-social-security-benefits-heres-what-to-know/",
+    "A new law aims to help retirees decide when to claim Social Security benefits. Here's what to know"
+   ],
+   [
+    "Hindustan Times",
+    "30 Nov",
+    "https://www.hindustantimes.com/world-news/us-news/trump-signs-claiming-age-clarity-act-heres-what-changes-for-social-security-benefits-at-62-67-and-70-101796032072255.html",
+    "Trump signs Claiming Age Clarity Act: Here's what changes for Social Security benefits at 62, 67 and 70"
+   ],
+   [
+    "PBS NewsHour",
+    "30 Nov",
+    "https://www.pbs.org/newshour/politics/what-to-know-about-a-new-law-that-aims-to-help-you-decide-when-to-claim-social-security-benefits",
+    "What to know about a new law that aims to help you decide when to claim Social Security benefits"
+   ],
+   [
+    "WGN News",
+    "30 Nov",
+    "https://wgntv.com/news/new-law-aims-to-help-retirees-decide-when-to-claim-social-security-what-to-know/",
+    "New law aims to help retirees decide when to claim Social Security: What to know"
+   ],
+   [
+    "We Got This Covered",
+    "30 Nov",
+    "https://wegotthiscovered.com/news/millions-of-seniors-are-allegedly-missing-out-on-thousands-in-monthly-social-security-payments-then-trump-signs-a-new-law-government-jargon/",
+    "Millions of seniors are allegedly missing out on thousands in monthly Social Security payments. Then Trump signs a new law: ‘Government jargon’"
+   ],
+   [
+    "Time",
+    "30 Nov",
+    "https://time.com/article/2026/11/30/social-security-claiming-age-clarity-act-changes/",
+    "What Workers and Retirees Should Know About a New Law Seeking to Clarify Social Security Terms"
+   ],
+   [
+    "WJW - Cleveland News",
+    "30 Nov",
+    "https://fox8.com/news/social-security-and-ssi-payment-schedule-for-december-2026/",
+    "Social Security and SSI payment schedule for December 2026"
+   ]
+  ],
+  "israel-approves-pilot-deployment-international-force-disarm": [
+   [
+    "Political Wire",
+    "29 Nov",
+    "https://politicalwire.com/2026/11/29/fifa-may-scrap-the-peace-prize-it-gave-to-trump/",
+    "FIFA May Scrap the Peace Prize It Gave to Trump"
+   ],
+   [
+    "RTÉ News",
+    "29 Nov",
+    "https://www.rte.ie/news/middle-east/2026/1129/1601077-israel-gaza-force/",
+    "Israel approves deployment of stabilisation force in Gaza"
+   ],
+   [
+    "The Hindu",
+    "29 Nov",
+    "https://www.thehindu.com/news/international/israel-approves-pilot-deployment-of-international-stabilisation-force-in-gaza/article71758721.ece",
+    "Israel approves ‘pilot’ deployment of international stabilisation force in Gaza"
+   ],
+   [
+    "Axios",
+    "29 Nov",
+    "https://www.axios.com/2026/11/29/israel-approves-deployment-gaza-international-force",
+    "Under pressure from U.S., Israel approves Gaza peace force deployment"
+   ],
+   [
+    "The Hill",
+    "30 Nov",
+    "https://thehill.com/homenews/6247491-israeli-cabinet-backs-international-forces-initial-gaza-deployment/",
+    "Israeli cabinet backs international force’s initial Gaza deployment"
+   ],
+   [
+    "Fox News",
+    "30 Nov",
+    "https://www.foxnews.com/world/israel-greenlights-troop-deployment-disarm-hamas-major-step-trump-gaza-plan",
+    "Israel greenlights troop deployment to disarm Hamas in major step for Trump Gaza plan"
+   ],
+   [
+    "End Time Headlines",
+    "30 Nov",
+    "https://endtimeheadlines.org/2026/11/netanyahu-caves-to-trump-pressure-as-international-force-gets-green-light/",
+    "Netanyahu caves to Trump pressure as international force gets green light"
+   ],
+   [
+    "Hindustan Times",
+    "30 Nov",
+    "https://www.hindustantimes.com/world-news/israel-clears-pilot-deployment-of-multinational-force-in-gaza-aimed-at-disarming-hamas-101796008602918.html",
+    "Israel clears pilot deployment of multinational force in Gaza; aimed at disarming Hamas"
+   ],
+   [
+    "The Express Tribune",
+    "30 Nov",
+    "https://tribune.com.pk/story/2643175/foreign-peacekeepers-expected-to-enter-gaza-as-soon-as-january-sources-say",
+    "Foreign peacekeepers expected to enter Gaza as soon as January, sources say"
+   ],
+   [
+    "Jewish News Syndicate",
+    "30 Nov",
+    "https://www.jns.org/news/israel-news/kushner-hails-israels-signing-of-gaza-stabilization-force-agreement",
+    "Kushner hails Israel’s signing of Gaza stabilization force agreement"
+   ],
+   [
+    "American Wire News",
+    "30 Nov",
+    "https://americanwirenews.com/trump-could-be-the-first-and-last-recipient-of-fifas-controversial-peace-prize/",
+    "Trump could be the first and last recipient of FIFA’s controversial peace prize"
+   ],
+   [
+    "BizPac Review",
+    "30 Nov",
+    "https://www.bizpacreview.com/2026/11/30/trump-could-be-the-first-and-last-recipient-of-fifas-controversial-peace-prize-1669253/",
+    "Trump could be the first and last recipient of FIFA’s controversial peace prize"
+   ],
+   [
+    "CBS News",
+    "30 Nov",
+    "https://www.cbsnews.com/news/israel-gaza-trump-peace-deal-initial-pilot-international-peacekeeping-force/",
+    "Israel clears \"initial pilot\" peacekeeping force to enter Gaza"
+   ],
+   [
+    "Washington Post",
+    "30 Nov",
+    "https://www.washingtonpost.com/world/2026/11/30/israel-approves-limited-deployment-international-force-gaza/",
+    "Israel approves limited deployment of international force in Gaza"
+   ],
+   [
+    "The Straits Times",
+    "30 Nov",
+    "https://www.straitstimes.com/world/middle-east/trump-to-meet-board-of-peace-officials-on-gaza-plan-says-source",
+    "Trump, Board of Peace officials meet on Gaza plan, says source"
+   ],
+   [
+    "NBC News",
+    "30 Nov",
+    "https://www.nbcnews.com/world/gaza/israel-approves-pilot-peacekeepers-gaza-key-step-trump-plan-growing-us-rcna610378",
+    "Trump-backed Gaza peacekeepers get a green light from Israel after delays"
+   ],
+   [
+    "Al Jazeera English",
+    "30 Nov",
+    "https://www.aljazeera.com/news/2026/11/30/kosovo-albania-and-morocco-sign-onto-board-of-peace-gaza-force?traffic_source=rss",
+    "Board of Peace officials brief Trump on Gaza stabilization force"
+   ],
+   [
+    "The West Australian",
+    "30 Nov",
+    "https://thewest.com.au/news/conflict/moroccan-ugandan-troops-will-enter-gaza-strip-israel-c-23233844",
+    "Moroccan, Ugandan troops will enter Gaza Strip: Israel"
+   ],
+   [
+    "The Jerusalem Post",
+    "30 Nov",
+    "https://www.jpost.com/israel-news/article-916638",
+    "BoP's mission in Gaza seems destined to fail Israel approves ISF entry to Gaza - analysis"
+   ],
+   [
+    "Financial Times",
+    "30 Nov",
+    "https://www.ft.com/content/cc0be51d-2da6-45fd-9e6e-0d31ef72e677?syn-25a6b1a6=1",
+    "Board of Peace says ‘International Stabilisation Force’ to enter Gaza"
+   ],
+   [
+    "Al-Monitor",
+    "30 Nov",
+    "https://www.al-monitor.com/originals/2026/11/board-peace-briefs-trump-israel-yields-international-troops-gaza",
+    "Board of Peace briefs Trump as Israel yields on international troops in Gaza"
+   ],
+   [
+    "France 24",
+    "30 Nov",
+    "https://www.france24.com/en/middle-east/20261130-board-of-peace-officials-brief-trump-as-israel-approves-international-stabilisation-force-in-gaza",
+    "Board of Peace officials brief Trump as Israel approves deployment of foreign peacekeepers to Gaza"
+   ],
+   [
+    "Japan Times",
+    "30 Nov",
+    "https://www.japantimes.co.jp/news/2026/12/01/world/politics/foreign-peacekeepers-gaza-january/",
+    "Foreign peacekeepers expected to enter Gaza as soon as January, sources say"
+   ],
+   [
+    "Citizen Free Press",
+    "30 Nov",
+    "https://citizenfreepress.com/breaking/israel-agrees-to-allow-peacekeeping-force-to-enter-gaza/",
+    "Israel agrees to allow peacekeeping forces to enter Gaza."
+   ],
+   [
+    "Christian Science Monitor",
+    "30 Nov",
+    "https://www.csmonitor.com/World/Middle-East/2026/1130/gaza-isf-israel-peace-security-hamas?icid=rss",
+    "Under US pressure, Israel approves multinational forces for Gaza"
+   ],
+   [
+    "The New York Times",
+    "30 Nov",
+    "https://www.nytimes.com/2026/11/30/world/middleeast/gaza-board-of-peace-trump.html",
+    "Held Back on Gaza Deal, Trump Convenes Board of Peace"
+   ]
+  ],
+  "north-korean-leader-kim-jong-un-visit": [
+   [
+    "Yonhap",
+    "30 Nov",
+    "https://en.yna.co.kr/view/AEN20261130003753315",
+    "(2nd LD) N. Korea's Kim to visit China 'soon' at Xi's invitation"
+   ],
+   [
+    "Hindustan Times",
+    "30 Nov",
+    "https://www.hindustantimes.com/world-news/north-koreas-kim-jong-un-to-visit-china-for-possible-summit-with-xi-jinping-101796006004245.html",
+    "North Korea's Kim Jong Un to visit China for possible summit with Xi Jinping"
+   ],
+   [
+    "RTÉ News",
+    "30 Nov",
+    "https://www.rte.ie/news/world/2026/1130/1601090-north-korea-china-visit/",
+    "North Korea's Kim to visit China as ties deepen"
+   ],
+   [
+    "Euronews",
+    "30 Nov",
+    "https://www.euronews.com/2026/11/30/north-korean-leader-kim-jong-un-to-visit-china-on-state-visit",
+    "North Korean leader Kim Jong-un to head to China on state visit"
+   ],
+   [
+    "The Hindu",
+    "30 Nov",
+    "https://www.thehindu.com/news/international/north-koreas-kim-jong-un-to-visit-china-at-the-invitation-of-president-xi-jinping/article71759599.ece",
+    "China’s Xi Jinping to host North Korea’s Kim Jong Un on state visit"
+   ],
+   [
+    "The Journal",
+    "30 Nov",
+    "https://www.thejournal.ie/kim-jong-un-china-visit-7242758-Nov2026/",
+    "North Korea's Kim Jong Un to visit China for the second time in months after snubbing Trump"
+   ],
+   [
+    "NPR",
+    "30 Nov",
+    "https://www.npr.org/2026/11/30/g-s1-156162/china-north-korea-state-visit",
+    "China's Xi Jinping to host North Korea's Kim Jong Un in state visit"
+   ],
+   [
+    "BBC News",
+    "30 Nov",
+    "https://www.bbc.co.uk/news/videos/cqy0eywzln33o?at_medium=RSS&at_campaign=rss",
+    "Will Kim Jong Un's visit to China set up Trump meeting?"
+   ],
+   [
+    "DW News",
+    "30 Nov",
+    "https://www.dw.com/en/kim-jong-un-to-make-first-state-visit-to-china-s-xi-jinping-in-bid-to-strengthen-ties/a-80095243?maca=en-rss-en-world-4025-xml-mrss",
+    "Kim Jong Un to make first state visit to China's Xi Jinping in bid to strengthen ties"
+   ],
+   [
+    "Washington Post",
+    "30 Nov",
+    "https://www.washingtonpost.com/world/2026/11/30/kim-jong-un-make-first-state-visit-china/",
+    "Kim Jong Un to make first state visit to China"
+   ],
+   [
+    "The Guardian",
+    "30 Nov",
+    "https://www.theguardian.com/world/2026/nov/30/kim-jong-un-china-state-visit-hosted-by-xi-jinping",
+    "Xi Jinping invites Kim Jong-un to China for state visit"
+   ],
+   [
+    "American Wire News",
+    "30 Nov",
+    "https://americanwirenews.com/china-and-north-korea-put-their-relationship-in-the-spotlight-with-state-visit/",
+    "China and North Korea put their relationship in the spotlight with state visit"
+   ],
+   [
+    "BizPac Review",
+    "30 Nov",
+    "https://www.bizpacreview.com/2026/11/30/china-and-north-korea-put-their-relationship-in-the-spotlight-with-state-visit-1669289/",
+    "China and North Korea put their relationship in the spotlight with state visit"
+   ],
+   [
+    "Manchester Union leader",
+    "30 Nov",
+    "https://www.unionleader.com/news/nation-world/update-1-north-koreas-kim-jong-un-leaves-for-china-visit-kcna-reports-79cb0734",
+    "North Korea's Kim Jong Un leaves for China visit, KCNA reports"
+   ],
+   [
+    "NDTV",
+    "30 Nov",
+    "https://www.ndtv.com/world-news/north-korean-state-media-say-leader-kim-has-left-by-train-for-china-12398974#publisher=newsstand",
+    "North Korea's Kim Jong Un Leaves For China By Private Train To Meet Xi"
+   ],
+   [
+    "The New York Times",
+    "30 Nov",
+    "https://www.nytimes.com/2026/11/29/world/asia/kim-jong-un-north-korea-china-visit.html",
+    "North Korean Leader Kim Jong Un to Visit China"
+   ],
+   [
+    "Bloomberg",
+    "30 Nov",
+    "https://www.bloomberg.com/news/articles/2026-11-30/kim-jong-un-heads-to-china-for-state-visit-at-xi-s-invitation",
+    "Kim Jong Un Heads to China for State Visit at Xi’s Invite"
+   ],
+   [
+    "Taipei Times",
+    "1 Dec",
+    "https://www.taipeitimes.com/News/world/archives/2026/12/01/2003868690",
+    "Kim to meet Xi in first official state visit"
+   ],
+   [
+    "CNA",
+    "1 Dec",
+    "https://www.channelnewsasia.com/east-asia/kim-jong-un-north-korea-china-state-visit-6594361",
+    "North Korea's Kim Jong Un leaves for China state visit"
+   ],
+   [
+    "Financial Times",
+    "1 Dec",
+    "https://www.ft.com/content/f8c9d39f-16be-40b3-bcea-dacb1d17d706",
+    "North Korea’s Kim Jong Un in China for talks with Xi Jinping"
+   ],
+   [
+    "The West Australian",
+    "1 Dec",
+    "https://thewest.com.au/politics/diplomacy/north-koreas-kim-heads-to-china-for-first-state-visit-c-23234918",
+    "North Korea's Kim heads to China for first state visit"
+   ],
+   [
+    "Times of India",
+    "1 Dec",
+    "https://timesofindia.indiatimes.com/world/rest-of-world/kim-jong-un-leaves-for-china-on-private-train-set-for-talks-with-xi-jinping/articleshow/136310868.cms",
+    "Kim Jong-un leaves for China on private train, set for talks with Xi Jinping"
+   ],
+   [
+    "India Today",
+    "1 Dec",
+    "https://www.indiatoday.in/world/story/kim-jong-un-china-visit-xi-jinping-meeting-ahead-of-g20-summit-3050811-2026-12-01?utm_source=rss",
+    "Kim Jong Un heads to China by armoured train for state visit with Xi"
+   ],
+   [
+    "Washington's Top News (WTOP)",
+    "1 Dec",
+    "https://wtop.com/world/2026/11/north-koreas-kim-heads-to-china-for-first-state-visit/",
+    "North Korea’s Kim heads to China for first state visit"
+   ],
+   [
+    "South China Morning Post",
+    "1 Dec",
+    "https://www.scmp.com/week-asia/politics/article/3376337/south-koreas-dilemma-over-kims-china-trip-peace-hope-or-nuclear-threat",
+    "South Korea’s dilemma over Kim’s China trip: peace hope or nuclear threat?"
+   ]
+  ],
+  "andy-burnham-urges-channel-4-listen-victims": [
+   [
+    "North Wales Live",
+    "29 Nov",
+    "https://www.dailypost.co.uk/news/north-wales-news/huw-edwards-refuses-repay-200000-34981998",
+    "Huw Edwards refuses to repay £200,000 BBC salary until 'service' acknowledged"
+   ],
+   [
+    "Channel 4 News",
+    "29 Nov",
+    "https://www.channel4.com/news/abuse-survivors-criticise-deeply-distressing-channel-4-huw-edwards-documentary",
+    "Abuse survivors criticise ‘deeply distressing’ Channel 4 Huw Edwards documentary"
+   ],
+   [
+    "Press Gazette",
+    "30 Nov",
+    "https://pressgazette.co.uk/news/observer-and-channel-4-defend-decision-to-platform-huw-edwards/",
+    "Observer and Channel 4 defend decision to platform Huw Edwards"
+   ],
+   [
+    "RTÉ News",
+    "30 Nov",
+    "https://www.rte.ie/news/world/2026/1130/1601143-uk-mp-says-huw-edwards-doc-is-playing-with-fire/",
+    "Burnham says Channel 4 should 'reflect' on Edwards doc"
+   ],
+   [
+    "Daily Mail",
+    "30 Nov",
+    "https://www.dailymail.com/tvshowbiz/article-16331389/Huw-Edwards-Welsh-neighbours-reveal-shameless-behaviour.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+    "'He's a national embarrassment': Huw Edwards' Welsh neighbours reveal presenter's new life and shameless behaviour - and, as outrage grows, Mail is told exactly why he refuses to slink away"
+   ],
+   [
+    "Daily Express",
+    "30 Nov",
+    "https://www.express.co.uk/news/politics/2270488/burnham-huw-edwards-documentary-lee-anderson-pervert",
+    "Andy Burnham breaks silence as Lee Anderson calls Huw Edwards 'deranged pervert'"
+   ],
+   [
+    "Bristol Post",
+    "30 Nov",
+    "https://www.bristolpost.co.uk/news/bristol-news/bristol-activist-utterly-incensed-huw-11261217",
+    "Bristol activist 'utterly incensed' by Huw Edwards documentary and podcast"
+   ],
+   [
+    "Birmingham Mail",
+    "30 Nov",
+    "https://www.birminghammail.co.uk/news/midlands-news/jess-phillips-speaks-out-over-34986954",
+    "Jess Phillips speaks out over Channel 4 Huw Edwards documentary amid calls for it to be axed"
+   ],
+   [
+    "HuffPost UK",
+    "30 Nov",
+    "https://www.huffingtonpost.co.uk/entry/andy-burnham-channel-4-huw-edwards-documentary_uk_6b0d8491e4b01f494a04e216",
+    "Andy Burnham Piles Pressure On Channel 4 To Scrap Huw Edwards Documentary"
+   ],
+   [
+    "BBC News",
+    "30 Nov",
+    "https://www.bbc.co.uk/news/articles/c9ly4zz6vr22o?at_medium=RSS&at_campaign=rss",
+    "PM says Channel 4 must 'listen carefully' to abuse victims over Huw Edwards film"
+   ],
+   [
+    "Wales Online",
+    "30 Nov",
+    "https://www.walesonline.co.uk/news/uk-news/burnham-urges-channel-4-listen-34987082",
+    "Burnham urges Channel 4 to ‘listen carefully’ amid Huw Edwards documentary row"
+   ],
+   [
+    "Evening Standard",
+    "30 Nov",
+    "https://www.standard.co.uk/news/uk/huw-edwards-andy-burnham-change-org-the-observer-wales-b1307041.html",
+    "Burnham urges Channel 4 to ‘listen carefully’ amid Huw Edwards documentary row"
+   ],
+   [
+    "The Guardian",
+    "30 Nov",
+    "https://www.theguardian.com/media/2026/nov/30/sex-offenders-huw-edwards-interviews-jess-phillips-observer-channel-4",
+    "Victims’ commissioner joins calls for Channel 4 not to air Huw Edwards documentary"
+   ],
+   [
+    "The Journal",
+    "30 Nov",
+    "https://www.thejournal.ie/former-uk-labour-minister-says-channel-4-playing-with-fire-over-huw-edwards-documentary-7242896-Nov2026/",
+    "Burnham tells Channel 4 to ‘listen carefully’ to critics of Huw Edwards documentary"
+   ],
+   [
+    "i News",
+    "30 Nov",
+    "https://inews.co.uk/opinion/i-worked-with-huw-edwards-controlling-narcissistic-4941094",
+    "‘I worked with Huw Edwards at the BBC – he was controlling and narcissistic’"
+   ],
+   [
+    "Belfast Telegraph",
+    "30 Nov",
+    "https://www.belfasttelegraph.co.uk/entertainment/news/im-not-a-jimmy-savile-claims-huw-edwards-in-controversial-documentary/a/165343690.html",
+    "‘I’m not a Jimmy Savile’ claims Huw Edwards in controversial documentary"
+   ],
+   [
+    "Irish Mirror",
+    "30 Nov",
+    "https://www.irishmirror.ie/showbiz/celebrity-news/huw-edwards-says-people-never-37930681",
+    "Huw Edwards says people will 'never know' how 'disgusted' he is"
+   ],
+   [
+    "Manchester Evening News",
+    "30 Nov",
+    "https://www.manchestereveningnews.co.uk/news/uk-news/huw-edwards-says-hes-not-34988790",
+    "Huw Edwards says he's 'not a Jimmy Savile' as documentary explores conviction fall-out"
+   ],
+   [
+    "The Sun",
+    "30 Nov",
+    "https://www.thesun.co.uk/news/41213733/huw-edwards-victim-blasts-channel-four-documentary/",
+    "Victim of Huw Edwards’ abuse blasts ‘disgusting’ C4 for giving paedo a platform as calls grow for vile doc to be axed"
+   ]
+  ],
+  "compulsory-gcse-subjects-scrapped-major-curriculum-overhaul": [
+   [
+    "Daily Mail",
+    "30 Nov",
+    "https://www.dailymail.com/news/article-16331593/Powell-waters-core-GCSE-subjects.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+    "It's even dumber than we thought! Powell waters down core GCSE subjects"
+   ],
+   [
+    "Sky News",
+    "30 Nov",
+    "https://news.sky.com/story/government-will-make-school-unmissable-with-once-in-a-generation-reform-13618230",
+    "'Vocational' GCSEs to be confirmed as part of 'once-in-a-generation' reform"
+   ],
+   [
+    "i News",
+    "30 Nov",
+    "https://inews.co.uk/news/politics/new-gcse-subjects-tackle-youth-joblessness-4940181",
+    "The new GCSE subjects being rolled out to tackle youth joblessness"
+   ],
+   [
+    "The Week UK",
+    "30 Nov",
+    "https://theweek.com/education/is-labour-dumbing-down-the-national-curriculum",
+    "Is Labour ‘dumbing down’ the national curriculum?"
+   ],
+   [
+    "Evening Standard",
+    "30 Nov",
+    "https://www.standard.co.uk/news/politics/andy-burnham-lucy-powell-georgia-gould-schools-education-secretary-b1307046.html",
+    "Schools should set up pupils for life, Burnham says ahead of curriculum reforms"
+   ],
+   [
+    "GB News",
+    "30 Nov",
+    "https://www.gbnews.com/politics/labour-education-reform-two-tier-lucy-powell",
+    "Labour accused of creating ‘two-tier system’ with major schools overhaul as key subjects watered down"
+   ],
+   [
+    "Daily Mirror",
+    "30 Nov",
+    "https://www.mirror.co.uk/news/politics/school-curriculum-gcse-changes-powell-37929094",
+    "School curriculum faces biggest overhaul in years — see all the changes in full"
+   ],
+   [
+    "The Conversation UK",
+    "30 Nov",
+    "https://theconversation.com/new-national-curriculum-for-englands-schools-experts-on-the-changes-to-expect-297887",
+    "New national curriculum for England’s schools: experts on the changes to expect"
+   ],
+   [
+    "Channel 4 News",
+    "30 Nov",
+    "https://www.channel4.com/news/once-in-a-generation-gcse-reforms-announced-by-government",
+    "‘Once in a generation’ GCSE reforms announced by Government"
+   ]
+  ],
+  "chancellor-advise-households-fix-energy-bills-ahead": [
+   [
+    "Daily Mirror",
+    "29 Nov",
+    "https://www.mirror.co.uk/money/energy-bills-letter-fixed-tariff-37927454",
+    "John Healey to write to all UK homes with urgent advice as energy bills forecast to soar in just weeks"
+   ],
+   [
+    "HuffPost UK",
+    "30 Nov",
+    "https://www.huffingtonpost.co.uk/entry/chancellor-urges-brits-to-fix-their-energy-bills-as-charges-set-to-soar_uk_6b0d17cae4b084fa2e18bb6b",
+    "'An Insult To Households': Chancellor Slammed As he Urges Brits To Fix Their Energy Bills"
+   ],
+   [
+    "Nottinghamshire Post",
+    "30 Nov",
+    "https://www.nottinghampost.com/news/uk-world-news/energy-bills-soar-price-cap-11255839",
+    "Energy bills to soar as price cap set to rise in January - see how much yours will increase by"
+   ],
+   [
+    "City AM",
+    "30 Nov",
+    "https://www.cityam.com/healey-to-tell-millions-of-brits-to-lock-in-energy-bills-ahead-of-january-spike/",
+    "Healey to tell millions of Brits to lock in energy bills ahead of January spike"
+   ],
+   [
+    "BBC News",
+    "30 Nov",
+    "https://www.bbc.co.uk/news/articles/crm4rygl4m3o?at_medium=RSS&at_campaign=rss",
+    "Should I fix my energy bill? Four things to consider as prices soar"
+   ],
+   [
+    "The Guardian",
+    "30 Nov",
+    "https://www.theguardian.com/money/2026/nov/30/chancellor-fix-energy-bills-price-cap-great-britain",
+    "Chancellor to write to households advising them to fix energy bill tariffs"
+   ],
+   [
+    "Evening Standard",
+    "30 Nov",
+    "https://www.standard.co.uk/business/business-news/john-healey-ofgem-wales-scotland-england-b1307042.html",
+    "Fixing energy bills could help some households beat new price cap, experts say"
+   ]
+  ]
+ },
+ "META": {
+  "editionId": "2026-12-01",
+  "dateLabel": "Tuesday 1 December 2026",
+  "range": "29 Nov–1 Dec",
+  "rangeLong": "29 Nov–1 December 2026",
+  "lastRun": "1 Dec 2026, 02:48",
+  "digest": [
+   "Anthropic delays the training of its latest AI model over safety concerns (KSTP-TV)",
+   "Under pressure from U.S., Israel approves Gaza peace force deployment (Axios)",
+   "North Korean leader Kim Jong Un travels to China for first state visit (Manchester Union leader)",
+   "Anthropic claims theoretical breakthrough in cracking encryption used to secure the internet (The Guardian)"
+  ],
+  "generated": "automatic",
+  "articlePolicy": "source-based-v1",
+  "writer": "local-qwen"
+ },
+ "LEGACY_IDS": {}
+}
