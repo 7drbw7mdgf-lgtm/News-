@@ -1,0 +1,3746 @@
+{
+ "TOPICS": [
+  {
+   "id": "uk",
+   "label": "UK"
+  },
+  {
+   "id": "world",
+   "label": "World"
+  },
+  {
+   "id": "science",
+   "label": "Science"
+  },
+  {
+   "id": "tech",
+   "label": "Tech"
+  },
+  {
+   "id": "business",
+   "label": "Business"
+  },
+  {
+   "id": "finance",
+   "label": "Finance"
+  }
+ ],
+ "CATS": {
+  "uk": {
+   "label": "UK news",
+   "topic": "uk"
+  },
+  "world": {
+   "label": "World news",
+   "topic": "world"
+  },
+  "science": {
+   "label": "Science",
+   "topic": "science"
+  },
+  "tech": {
+   "label": "Tech",
+   "topic": "tech"
+  },
+  "business": {
+   "label": "Business",
+   "topic": "business"
+  }
+ },
+ "CATALOG": [
+  [
+   "telegraph",
+   "The Telegraph",
+   "uk",
+   true
+  ],
+  [
+   "bbc",
+   "BBC News",
+   "uk",
+   false
+  ],
+  [
+   "guardian",
+   "The Guardian",
+   "uk",
+   false
+  ],
+  [
+   "times",
+   "The Times",
+   "uk",
+   true
+  ],
+  [
+   "independent",
+   "The Independent",
+   "uk",
+   false
+  ],
+  [
+   "sky",
+   "Sky News",
+   "uk",
+   false
+  ],
+  [
+   "reuters",
+   "Reuters",
+   "world",
+   false
+  ],
+  [
+   "ap",
+   "Associated Press",
+   "world",
+   false
+  ],
+  [
+   "nyt",
+   "The New York Times",
+   "world",
+   true
+  ],
+  [
+   "politico",
+   "Politico Europe",
+   "world",
+   false
+  ],
+  [
+   "economist",
+   "The Economist",
+   "business",
+   true
+  ],
+  [
+   "ft",
+   "Financial Times",
+   "business",
+   true
+  ],
+  [
+   "bloomberg",
+   "Bloomberg",
+   "business",
+   true
+  ],
+  [
+   "wsj",
+   "The Wall Street Journal",
+   "business",
+   true
+  ],
+  [
+   "newscientist",
+   "New Scientist",
+   "science",
+   true
+  ],
+  [
+   "naturenews",
+   "Nature News",
+   "science",
+   false
+  ],
+  [
+   "stat",
+   "STAT",
+   "science",
+   false
+  ],
+  [
+   "ars",
+   "Ars Technica",
+   "tech",
+   false
+  ],
+  [
+   "verge",
+   "The Verge",
+   "tech",
+   false
+  ],
+  [
+   "wired",
+   "Wired",
+   "tech",
+   true
+  ]
+ ],
+ "LEAN": {
+  "L": [
+   "Left",
+   "Left"
+  ],
+  "LL": [
+   "Lean left",
+   "Left-Center"
+  ],
+  "C": [
+   "Centre",
+   "Least Biased"
+  ],
+  "LR": [
+   "Lean right",
+   "Right-Center"
+  ],
+  "R": [
+   "Right",
+   "Right"
+  ],
+  "S": [
+   "Science",
+   "Pro-Science (not rated left–right)"
+  ],
+  "P": [
+   "Primary",
+   "Primary source, not a news outlet"
+  ],
+  "NR": [
+   "Unrated",
+   "No Media Bias/Fact Check rating found"
+  ],
+  "NC": [
+   "Unchecked",
+   "Rating not looked up yet"
+  ]
+ },
+ "FOLLOWED": [
+  {
+   "name": "BBC News",
+   "topic": "uk"
+  },
+  {
+   "name": "The Guardian",
+   "topic": "uk"
+  },
+  {
+   "name": "Sky News",
+   "topic": "uk"
+  },
+  {
+   "name": "The Telegraph",
+   "topic": "uk"
+  },
+  {
+   "name": "Daily Mail",
+   "topic": "uk"
+  },
+  {
+   "name": "ITV News",
+   "topic": "uk"
+  },
+  {
+   "name": "RTÉ News",
+   "topic": "uk"
+  },
+  {
+   "name": "Financial Times",
+   "topic": "finance"
+  },
+  {
+   "name": "The Economist",
+   "topic": "finance"
+  },
+  {
+   "name": "CNBC",
+   "topic": "finance"
+  },
+  {
+   "name": "City AM",
+   "topic": "finance"
+  },
+  {
+   "name": "The New York Times",
+   "topic": "world"
+  },
+  {
+   "name": "NPR",
+   "topic": "world"
+  },
+  {
+   "name": "Fox News",
+   "topic": "world"
+  },
+  {
+   "name": "Al Jazeera English",
+   "topic": "world"
+  },
+  {
+   "name": "France 24",
+   "topic": "world"
+  },
+  {
+   "name": "DW News",
+   "topic": "world"
+  },
+  {
+   "name": "Politico Europe",
+   "topic": "world"
+  },
+  {
+   "name": "Euronews",
+   "topic": "world"
+  },
+  {
+   "name": "South China Morning Post",
+   "topic": "world"
+  },
+  {
+   "name": "Nature News",
+   "topic": "science"
+  },
+  {
+   "name": "New Scientist",
+   "topic": "science"
+  },
+  {
+   "name": "ScienceDaily",
+   "topic": "science"
+  },
+  {
+   "name": "TechCrunch",
+   "topic": "tech"
+  },
+  {
+   "name": "The Verge",
+   "topic": "tech"
+  },
+  {
+   "name": "Ars Technica",
+   "topic": "tech"
+  }
+ ],
+ "STORIES": [
+  {
+   "id": "oscar-winning-actor-michael-caine-dead-93",
+   "topic": "world",
+   "source": "Business Insider",
+   "time": "1 Dec",
+   "url": "https://www.businessinsider.com/michael-caine-dead-obituary",
+   "headline": "Oscar-winning actor Michael Caine dead at 93",
+   "summary": "Michael Caine, known for roles in 'Alfie,' 'Hannah and Her Sisters,' and the 'Batman' films, passed away at 93.",
+   "points": [],
+   "publishedLabel": "1 Dec 2026",
+   "article": [
+    "Michael Caine, known for roles in 'Alfie,' 'Hannah and Her Sisters,' and the 'Batman' films, passed away at 93. Sir Michael Caine, an Oscar winner, died at 93; the cause of death was not revealed. A family statement confirmed Sir Michael Caine died peacefully at home, surrounded by family, including his wife Shakira and children.",
+    "Sir Michael Caine, the iconic British actor, has passed away at the age of 93. Sir Michael Caine, famed for his Cockney charm, died at 93 with over 175 acting credits. Michael Caine won Academy Awards for 'Hannah and Her Sisters' and 'The Cider House Rules'."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-02T02:41:15+00:00",
+   "articleSources": [
+    {
+     "name": "Business Insider",
+     "url": "https://www.businessinsider.com/michael-caine-dead-obituary"
+    },
+    {
+     "name": "HuffPost UK",
+     "url": "https://www.huffingtonpost.co.uk/entry/sir-michael-caine-dead-93_uk_6b0efdb5e4b06187a545a69f"
+    }
+   ],
+   "location": {
+    "label": "London, UK",
+    "shortLabel": "London",
+    "lat": 51.5072,
+    "lng": -0.1276
+   },
+   "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/d650/live/129612b0-edb3-11f1-99a1-253766e7ad8b.jpg",
+   "imageAlt": "Michael Caine, throwing a punch, August 1965.",
+   "imageCredit": "BBC News"
+  },
+  {
+   "id": "jensen-huang-tells-congress-does-believe-gave",
+   "topic": "tech",
+   "source": "MercoPress",
+   "time": "1 Dec",
+   "url": "https://en.mercopress.com/2026/12/01/jensen-huang-tells-congress-he-does-not-believe-he-gave-sensitive-information-to-alleged-chinese-spy?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+   "headline": "Jensen Huang tells Congress he does not believe he gave sensitive information to alleged Chinese spy",
+   "summary": "Nvidia CEO Jensen Huang stated he does not believe he shared sensitive company information with Alice Huang, a former executive accused of working with Chinese intelligence.",
+   "points": [],
+   "publishedLabel": "1 Dec 2026",
+   "article": [
+    "Nvidia CEO Jensen Huang stated he does not believe he shared sensitive company information with Alice Huang, a former executive accused of working with Chinese intelligence.",
+    "Nvidia CEO Jensen Huang testified before Congress on Tuesday, addressing allegations of sharing confidential information with a suspected Chinese intelligence asset. Huang affirmed in his remarks that he did not believe he had disclosed any sensitive information to Alice Huang, a former Megaspeed executive. He stated he never received official intelligence warnings about Alice Huang from U.S. government sources and believes she is not a Chinese intelligence operative."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-02T02:39:41+00:00",
+   "articleSources": [
+    {
+     "name": "MercoPress",
+     "url": "https://en.mercopress.com/2026/12/01/jensen-huang-tells-congress-he-does-not-believe-he-gave-sensitive-information-to-alleged-chinese-spy?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss"
+    },
+    {
+     "name": "Benzinga",
+     "url": "https://www.benzinga.com/markets/prediction-markets/26/12/63759017/jensen-huang-congress-china-huawei"
+    }
+   ],
+   "location": {
+    "label": "Beijing, China",
+    "shortLabel": "Beijing",
+    "lat": 39.9042,
+    "lng": 116.4074
+   },
+   "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/faf2/live/3afcf8f0-ed2b-11f1-9d8e-95de2b0bfcb5.jpg",
+   "imageAlt": "Co-founder, President and CEO of US technology company Nvidia, Jensen Huang, looks on during a press briefing in Paris on 13 October, 2026.",
+   "imageCredit": "BBC News"
+  },
+  {
+   "id": "trump-claims-shared-views-eisenkot-iran-policy",
+   "topic": "world",
+   "source": "Middle East Eye",
+   "time": "1 Dec",
+   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/trump-says-he-and-eisenkot-have-same-views-iran",
+   "headline": "Trump claims shared views with Eisenkot on Iran policy",
+   "summary": "US President Donald Trump said he had a constructive conversation with Gadi Eisenkot, stating they share similar views on Iran.",
+   "points": [],
+   "publishedLabel": "1 Dec 2026",
+   "article": [
+    "US President Donald Trump said he had a constructive conversation with Gadi Eisenkot, stating they share similar views on Iran. Trump emphasized that the core view on Iran is clear: no nuclear weapons for Iran, a position he says he and Eisenkot agree on.",
+    "Trump said he is on the same wavelength as Gadi Eisenkot on Iran policy after speaking with the former military chief who plans to form a new government. Trump said he doesn’t know who will win the Israeli election but noted Eisenkot appears to have a slight lead in the race. Trump stated that Gadi Eisenkot shares a similar stance on Iran as Prime Minister Netanyahu does."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-02T02:47:14+00:00",
+   "articleSources": [
+    {
+     "name": "Middle East Eye",
+     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/trump-says-he-and-eisenkot-have-same-views-iran"
+    },
+    {
+     "name": "The Express Tribune",
+     "url": "https://tribune.com.pk/story/2643292/iran-condemns-bessents-remarks-accuses-us-of-economic-terrorism"
+    }
+   ],
+   "location": {
+    "label": "Jerusalem, Israel",
+    "shortLabel": "Israel",
+    "lat": 31.7683,
+    "lng": 35.2137
+   },
+   "image": "https://i.guim.co.uk/img/media/16425d7e89b2cbd90abf8c37e4e7f657e2469bb7/764_326_2914_2332/master/2914.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=10096bbf7640d8051a9d14032d125fde",
+   "imageAlt": "Trump claims shared views with Eisenkot on Iran policy",
+   "imageCredit": "The Guardian"
+  },
+  {
+   "id": "channel-4-board-member-resigns-backlash-huw",
+   "topic": "uk",
+   "source": "HuffPost UK",
+   "time": "1 Dec",
+   "url": "https://www.huffingtonpost.co.uk/entry/channel-4-board-member-resigns-huw-edwards_uk_6b0ed326e4b06187a5457ea1",
+   "headline": "Channel 4 Board Member Resigns Amid Backlash Over Huw Edwards Documentary",
+   "summary": "Channel 4 confirmed a board member has resigned over plans to air a documentary featuring Huw Edwards in September 2024.",
+   "points": [],
+   "publishedLabel": "1 Dec 2026",
+   "article": [
+    "Channel 4 confirmed a board member has resigned over plans to air a documentary featuring Huw Edwards in September 2024. Channel 4 scheduled a documentary titled Huw Edwards – Guilty, in which the former BBC News presenter spoke publicly for the first time after being convicted of indecent images of children. The documentary faced immediate criticism from charities and abuse survivors, who questioned its appropriateness in giving Edwards a platform. Hours before broadcast, board member Alex Burford resigned in protest over the documentary's planned airing.",
+    "Channel 4 has withdrawn its controversial documentary on Huw Edwards due to intense public backlash ahead of tonight's broadcast. The decision follows accusations that the documentary failed to adequately represent child abuse victims and lacked sufficient scrutiny of Edwards' actions."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-02T02:38:15+00:00",
+   "articleSources": [
+    {
+     "name": "HuffPost UK",
+     "url": "https://www.huffingtonpost.co.uk/entry/channel-4-board-member-resigns-huw-edwards_uk_6b0ed326e4b06187a5457ea1"
+    },
+    {
+     "name": "The Sun",
+     "url": "https://www.thesun.co.uk/news/41224473/channel-4-pulls-huw-edwards-documentary-backlash/"
+    }
+   ],
+   "image": "https://i.guim.co.uk/img/media/13e6fe13fb9bc649a1793965bb38d53d332a9d07/686_0_3970_3176/master/3970.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=c9f4c85daffa64f2a80552f19011ae6c",
+   "imageAlt": "Channel 4 Board Member Resigns Amid Backlash Over Huw Edwards Documentary",
+   "imageCredit": "The Guardian"
+  },
+  {
+   "id": "los-angeles-faces-life-threatening-flash-flooding",
+   "topic": "world",
+   "source": "NBC News",
+   "time": "1 Dec",
+   "url": "https://www.nbcnews.com/now/video/southern-california-hit-by-heavy-rains-and-flash-flooding-274447429675",
+   "headline": "Southern California hit by heavy rains and flash flooding",
+   "summary": "Heavy rains and flash flooding affected large parts of Southern California as a severe storm system moved across the region.",
+   "points": [],
+   "publishedLabel": "1 Dec 2026",
+   "article": [
+    "Heavy rains and flash flooding affected large parts of Southern California as a severe storm system moved across the region. The slow-moving storm could deliver five to ten inches of rain in some areas near Los Angeles.",
+    "A powerful storm overwhelmed Southern California with intense rains on Tuesday, leaving drivers stranded in flooded vehicles and sweeping one person missing and presumed dead from a home. Millions faced flood warnings as rockslides and fast-moving water blocked roads through the Santa Monica Mountains. The storm stalled, dumping extreme rainfall in Ventura County, northwest of Los Angeles, where some areas received over 9 inches in 24 hours. First responders used helicopters, boats, and ladders to rescue five people and a dog trapped on a hillside near the Santa Clara River, north of Los Angeles, according to a fire department spokesperson."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-02T02:50:02+00:00",
+   "articleSources": [
+    {
+     "name": "NBC News",
+     "url": "https://www.nbcnews.com/now/video/southern-california-hit-by-heavy-rains-and-flash-flooding-274447429675"
+    },
+    {
+     "name": "Washington's Top News (WTOP)",
+     "url": "https://wtop.com/national/2026/12/storm-starts-pounding-southern-california-with-potential-for-deadly-flash-flooding/"
+    }
+   ],
+   "location": {
+    "label": "San Francisco Bay Area, USA",
+    "shortLabel": "California",
+    "lat": 37.4419,
+    "lng": -122.143
+   },
+   "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/4493/live/d4b509d0-ed10-11f1-a32f-214c4e6a6a34.jpg",
+   "imageAlt": "Sandbags stacked on a beach with one person carrying a sandbag over his shoulder",
+   "imageCredit": "BBC News"
+  },
+  {
+   "id": "house-passes-bill-compel-release-jeffrey-epstein",
+   "topic": "world",
+   "source": "Axios",
+   "time": "1 Dec",
+   "url": "https://www.axios.com/2026/12/01/epstein-files-trump-massie-khanna-house-vote",
+   "headline": "House passes bill to compel release of Jeffrey Epstein records",
+   "summary": "The House passed a bill Tuesday that would allow state attorneys general and Epstein survivors to sue the Justice Department over its failure to release Epstein-related documents.",
+   "points": [],
+   "publishedLabel": "1 Dec 2026",
+   "article": [
+    "The House passed a bill Tuesday that would allow state attorneys general and Epstein survivors to sue the Justice Department over its failure to release Epstein-related documents. The 419-4 vote reflects continued pressure from Rep. Thomas Massie, who has twice bypassed House leadership to push for a vote on releasing Epstein records.",
+    "The bill passed 419-4 and marks a second attempt in over a year to circumvent House leadership and force a vote on Epstein file disclosure. Last year, Congress passed a law requiring the release of all Epstein-related files and communications, including those about his death in federal prison. Rep. Thomas Massie and others claim the Justice Department has not fully complied with the previous legislation requiring file disclosure."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-02T02:52:24+00:00",
+   "articleSources": [
+    {
+     "name": "Axios",
+     "url": "https://www.axios.com/2026/12/01/epstein-files-trump-massie-khanna-house-vote"
+    },
+    {
+     "name": "CityNews Toronto",
+     "url": "https://toronto.citynews.ca/2026/12/01/house-is-voting-on-a-bill-to-compel-the-release-of-more-epstein-records/"
+    }
+   ],
+   "location": {
+    "label": "Washington, D.C., USA",
+    "shortLabel": "Washington, D.C.",
+    "lat": 38.9072,
+    "lng": -77.0369
+   },
+   "image": "https://i.dailymail.com/1s/2026/12/01/23/112845169-0-image-a-7_1796168902481.jpg",
+   "imageAlt": "House passes bill to compel release of Jeffrey Epstein records",
+   "imageCredit": "Daily Mail"
+  },
+  {
+   "id": "house-sends-landmark-permitting-reform-bill-trumps",
+   "topic": "world",
+   "source": "Politico",
+   "time": "1 Dec",
+   "url": "https://www.politico.com/live-updates/2026/12/01/congress/house-sends-landmark-permitting-reform-bill-to-trumps-desk-01187466",
+   "headline": "House sends landmark permitting reform bill to Trump's desk",
+   "summary": "A landmark permitting reform bill has been passed by the House, advancing to President Trump's desk for potential signing.",
+   "points": [],
+   "publishedLabel": "1 Dec 2026",
+   "article": [
+    "A landmark permitting reform bill has been passed by the House, advancing to President Trump's desk for potential signing. The Bipartisan American Affordability and Jobs Act passed the House with 249 votes, including nearly all Republicans and 46 Democrats. The bill, designated as S. 5653 and H.R. 2347, has received strong support from President Trump, who has praised it and is expected to sign it.",
+    "The House has passed the Bipartisan American Affordability and Jobs Act, a major energy permitting overhaul, now heading to President Trump for potential approval. The bill previously cleared the Senate in November with a 62-33 vote and was recently approved by the House for final consideration. The controversial legislation, known as BAAJA, passed 249-176 and reflects a major win for clean energy, fossil fuel, and infrastructure stakeholders. All parties have long argued that current federal permitting rules are delaying critical energy and infrastructure projects."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-02T02:54:30+00:00",
+   "articleSources": [
+    {
+     "name": "Politico",
+     "url": "https://www.politico.com/live-updates/2026/12/01/congress/house-sends-landmark-permitting-reform-bill-to-trumps-desk-01187466"
+    },
+    {
+     "name": "Mother Jones",
+     "url": "https://www.motherjones.com/environment/2026/12/house-baaja-energy-clean-power-permit-reform-nepa-controversy/"
+    }
+   ],
+   "location": {
+    "label": "Washington, D.C., USA",
+    "shortLabel": "Washington, D.C.",
+    "lat": 38.9072,
+    "lng": -77.0369
+   },
+   "image": "https://i.guim.co.uk/img/media/4321696de6a9bf15cc0f98987f1c8ea36ca64c37/0_0_2805_2243/master/2805.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=a8e2b25886518d104d7c34a972bb52ee",
+   "imageAlt": "House sends landmark permitting reform bill to Trump's desk",
+   "imageCredit": "The Guardian"
+  },
+  {
+   "id": "west-bank-churches-attacked-surge-israeli-settler",
+   "topic": "world",
+   "source": "Channel 4 News",
+   "time": "1 Dec",
+   "url": "https://www.channel4.com/news/west-bank-churches-attacked-in-latest-surge-in-israeli-settler-violence",
+   "headline": "West Bank churches attacked in latest surge in Israeli settler violence",
+   "summary": "Settlers attacked three West Bank churches, prompting global outrage, with Israel's military repairing the damage and the foreign minister promising justice for the perpetrators.",
+   "points": [],
+   "publishedLabel": "1 Dec 2026",
+   "article": [
+    "Settlers attacked three West Bank churches, prompting global outrage, with Israel's military repairing the damage and the foreign minister promising justice for the perpetrators. The government's response contrasts sharply with its past handling of settler violence against Palestinian homes, amid growing political shifts. As former military chief Gadi Eisenkot nears a potential government formation, the settler attacks on religious sites gain renewed attention.",
+    "Church officials reported that small explosives or car tyres were used to ignite the fires. This incident marks another escalation in settler violence targeting Palestinian religious sites in the occupied territory."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-02T02:56:54+00:00",
+   "articleSources": [
+    {
+     "name": "Channel 4 News",
+     "url": "https://www.channel4.com/news/west-bank-churches-attacked-in-latest-surge-in-israeli-settler-violence"
+    },
+    {
+     "name": "GB News",
+     "url": "https://www.gbnews.com/news/world/israeli-settlers-set-fire-churches-palestinian-villages-act-terror"
+    }
+   ],
+   "location": {
+    "label": "London, UK",
+    "shortLabel": "London",
+    "lat": 51.5072,
+    "lng": -0.1276
+   },
+   "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/c5b9/live/7a1af270-ed7c-11f1-b51d-fbf7c298adc7.jpg",
+   "imageAlt": "An elderly man with white hair and beard stands outside among olive groves, with black aviators on his face",
+   "imageCredit": "BBC News"
+  },
+  {
+   "id": "faa-contractor-confirms-cause-nationwide-ground-stop",
+   "topic": "world",
+   "source": "Fox Business",
+   "time": "1 Dec",
+   "url": "https://www.foxbusiness.com/technology/faa-contractor-confirms-cause-nationwide-ground-stop",
+   "headline": "FAA contractor confirms cause of nationwide ground stop",
+   "summary": "An FAA contractor identified an incompatibility between two types of network routers as the cause of the November ground stop affecting over 15,000 flights.",
+   "points": [],
+   "publishedLabel": "1 Dec 2026",
+   "article": [
+    "An FAA contractor identified an incompatibility between two types of network routers as the cause of the November ground stop affecting over 15,000 flights. A network incompatibility between two router types, worsened by a copper-to-fiber upgrade, caused the Nov. 13 ground stop, according to a contractor statement.",
+    "FAA Administrator Bryan Bedford attributed the flight halt to a faulty fiber-optic cable and poor router installation in El Dorado, Arkansas. The router failed to properly configure due to a pre-existing fault in the fiber optic line, a flaw not initially recognized by the technician."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-02T03:01:10+00:00",
+   "articleSources": [
+    {
+     "name": "Fox Business",
+     "url": "https://www.foxbusiness.com/technology/faa-contractor-confirms-cause-nationwide-ground-stop"
+    },
+    {
+     "name": "Slashdot",
+     "url": "https://slashdot.org/story/26/12/01/2247234/faa-links-bad-router-installation-faulty-cable-to-nationwide-flight-halt-last-month?utm_source=rss1.0mainlinkanon&utm_medium=feed"
+    }
+   ],
+   "location": {
+    "label": "Washington, D.C., USA",
+    "shortLabel": "Washington, D.C.",
+    "lat": 38.9072,
+    "lng": -77.0369
+   },
+   "image": "https://a57.foxnews.com/static.foxbusiness.com/foxbusiness.com/content/uploads/2026/12/0/0/faa-ground-stop-2.jpg?ve=1&tl=1",
+   "imageAlt": "FAA contractor confirms cause of nationwide ground stop",
+   "imageCredit": "Fox Business"
+  },
+  {
+   "id": "judge-delays-execution-fort-hood-shooter-nidal",
+   "topic": "world",
+   "source": "Dawn",
+   "time": "1 Dec",
+   "url": "https://www.dawn.com/news/2048309/us-judge-delays-execution-of-fort-hood-shooter-nidal-hasan",
+   "headline": "US judge delays execution of Fort Hood shooter Nidal Hasan",
+   "summary": "A federal judge in Kansas temporarily halted the scheduled execution of Nidal Hasan, the former Army major convicted in 2009 of killing 13 people at Fort Hood.",
+   "points": [],
+   "publishedLabel": "1 Dec 2026",
+   "article": [
+    "A federal judge in Kansas temporarily halted the scheduled execution of Nidal Hasan, the former Army major convicted in 2009 of killing 13 people at Fort Hood. Judge Anthony Mattivi paused the execution after Hasan sought more time to challenge his sentence in court, citing legal review needs. The judge stated that without a stay, the Army would carry out the execution before any court could evaluate Hasan’s claims.",
+    "Nidal Hasan, a former military psychiatrist, carried out a 2009 shooting at Fort Hood that killed 13 people and wounded 30 others. He was set to be executed by firing squad on Thursday, marking the first military execution since 1961."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-02T03:01:49+00:00",
+   "articleSources": [
+    {
+     "name": "Dawn",
+     "url": "https://www.dawn.com/news/2048309/us-judge-delays-execution-of-fort-hood-shooter-nidal-hasan"
+    },
+    {
+     "name": "Euronews",
+     "url": "https://www.euronews.com/2026/12/01/us-judge-pauses-scheduled-firing-squad-execution-of-fort-hood-shooter"
+    }
+   ],
+   "location": {
+    "label": "Austin, Texas, USA",
+    "shortLabel": "Texas",
+    "lat": 30.2672,
+    "lng": -97.7431
+   },
+   "featured": false,
+   "image": "https://images.euronews.com/articles/stories/10/01/47/11/1200x675_cmsv2_d7527a95-64f3-5ed3-8645-49461ee8978e-10014711.jpg",
+   "imageAlt": "US judge pauses scheduled firing-squad execution of Fort Hood shooter",
+   "imageCredit": "Euronews"
+  },
+  {
+   "id": "drunk-passenger-squatted-exposed-herself-flight-jailed",
+   "topic": "uk",
+   "source": "Metro",
+   "time": "1 Dec",
+   "url": "https://metro.co.uk/2026/12/01/drunk-passenger-squatted-exposed-flight-jailed-10-months-29830850/",
+   "headline": "Drunk passenger who squatted and exposed herself on flight jailed for 10 months",
+   "summary": "A mother of two from West Yorkshire triggered a flight diversion during a summer holiday trip on July 24 last year after behaving obnoxiously on board.",
+   "points": [],
+   "publishedLabel": "1 Dec 2026",
+   "article": [
+    "A mother of two from West Yorkshire triggered a flight diversion during a summer holiday trip on July 24 last year after behaving obnoxiously on board.",
+    "A mum-of-two was jailed after exposing herself to fellow passengers on a packed flight to Disney World. Sarah Parker, 30, from Halifax, was sentenced to 10 months in prison at Manchester Crown Court. She pleaded guilty to being drunk on board, disobeying cabin crew, and offending public decency. The TUI flight, carrying over 250 passengers from Birmingham to Orlando, diverted to Manchester due to her actions."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-02T02:48:01+00:00",
+   "articleSources": [
+    {
+     "name": "Metro",
+     "url": "https://metro.co.uk/2026/12/01/drunk-passenger-squatted-exposed-flight-jailed-10-months-29830850/"
+    },
+    {
+     "name": "GB News",
+     "url": "https://www.gbnews.com/news/drunk-mum-jailed-flashing-horrified-families-packed-flight-disney-world"
+    }
+   ],
+   "location": {
+    "label": "Bradford, West Yorkshire, UK",
+    "shortLabel": "Bradford",
+    "lat": 53.796,
+    "lng": -1.7594
+   },
+   "image": "https://metro.co.uk/wp-content/uploads/2026/12/SEI_322665920-25a6_1796139174.jpg?quality=90&strip=all&w=1200&h=630&crop=1",
+   "imageAlt": "Drunk passenger who squatted and exposed herself on flight jailed for 10 months",
+   "imageCredit": "Metro"
+  },
+  {
+   "id": "nato-ally-shuts-border-russia-warns-other",
+   "topic": "world",
+   "source": "Fox News",
+   "time": "30 Nov",
+   "url": "https://www.foxnews.com/world/nato-ally-shuts-border-russia-warns-european-nations-follow-suit",
+   "headline": "NATO ally shuts border with Russia, warns other European nations could soon follow suit",
+   "summary": "Border crossings, including those in Narva, were closed at 7 p.m. local time and will remain restricted for at least six months along the 210-mile shared border.",
+   "points": [],
+   "publishedLabel": "30 Nov 2026",
+   "article": [
+    "Border crossings, including those in Narva, were closed at 7 p.m. local time and will remain restricted for at least six months along the 210-mile shared border. The decision follows rising tensions between NATO and Russia as European officials seek to counter suspected sabotage operations amid ongoing diplomatic efforts over Ukraine. NATO foreign ministers are scheduled to meet in Brussels on Wednesday, and Estonian Prime Minister Kristen Michal warned that nations keeping open borders with Russia may face increased security threats.",
+    "The six-month closure will halt all movement of people and vehicles between the countries, following a series of covert sabotage operations that Tallinn attributes to Moscow. Commercial rail freight remains operational, though customs checks have been intensified, and Estonia’s prime minister warned rail links could soon be suspended, urging neighbors to consider similar measures. Estonia, a NATO and EU ally of Ukraine, gained independence from the Soviet Union in 1991."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-02T03:04:54+00:00",
+   "articleSources": [
+    {
+     "name": "Fox News",
+     "url": "https://www.foxnews.com/world/nato-ally-shuts-border-russia-warns-european-nations-follow-suit"
+    },
+    {
+     "name": "HuffPost UK",
+     "url": "https://www.huffingtonpost.co.uk/entry/russia-estonia-putin-border-iron-curtain_uk_6b0eb1f7e4b075a289b557d3"
+    }
+   ],
+   "location": {
+    "label": "Brussels, Belgium",
+    "shortLabel": "Brussels",
+    "lat": 50.8503,
+    "lng": 4.3517
+   },
+   "featured": false,
+   "image": "https://static.foxnews.com/foxnews.com/content/uploads/2026/11/estonia-border-crossing.jpg",
+   "imageAlt": "Estonia closes border crossings with Russia for at least six months",
+   "imageCredit": "Fox News"
+  },
+  {
+   "id": "indias-lower-house-passes-bill-expand-parliament",
+   "topic": "world",
+   "source": "Washington's Top News (WTOP)",
+   "time": "2 Dec",
+   "url": "https://wtop.com/world/2026/12/indias-lower-house-passes-landmark-legislation-to-expand-parliament-in-a-major-electoral-reform/",
+   "headline": "India’s lower house passes bill to expand Parliament and reserve a third of seats for women",
+   "summary": "The bill proposes expanding the lower house from 543 to up to 850 seats through redrawing electoral boundaries.",
+   "points": [],
+   "publishedLabel": "2 Dec 2026",
+   "article": [
+    "The bill proposes expanding the lower house from 543 to up to 850 seats through redrawing electoral boundaries. It includes reserving 33% of seats for women, aiming to significantly increase female representation in Parliament. The bill passed with a two-thirds majority, 363 in favor and 166 opposed.",
+    "India’s lower house approved legislation to expand both Parliament and state legislatures to reflect population shifts, marking a key political win for Prime Minister Narendra Modi. The bill still requires upper house approval before expanding legislative strength by 50% and redrawing constituency boundaries."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-02T03:07:04+00:00",
+   "articleSources": [
+    {
+     "name": "Washington's Top News (WTOP)",
+     "url": "https://wtop.com/world/2026/12/indias-lower-house-passes-landmark-legislation-to-expand-parliament-in-a-major-electoral-reform/"
+    },
+    {
+     "name": "Dawn",
+     "url": "https://www.dawn.com/news/2048348/indian-parliaments-lower-house-approves-bill-to-expand-legislatures"
+    }
+   ],
+   "location": {
+    "label": "New Delhi, India",
+    "shortLabel": "India",
+    "lat": 28.6139,
+    "lng": 77.209
+   },
+   "featured": false,
+   "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/7083/live/abac0e30-edfb-11f1-b3d6-d50fde2e5559.jpg",
+   "imageAlt": "Members of the Marathi Abhyas Kendra detained by Mumbai Police after gathering at Shivaji Park to protest against the proposed Delimitation Bill, on November 29, 2026 in Mumbai, India.",
+   "imageCredit": "BBC News"
+  },
+  {
+   "id": "china-tightening-export-controls-advanced-robots",
+   "topic": "tech",
+   "source": "Fast Company",
+   "time": "1 Dec",
+   "url": "https://www.fastcompany.com/91650465/why-china-tightening-export-controls-advanced-robots?partner=rss&amp;utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=rss+fastcompany&amp;utm_content=rss",
+   "headline": "Why China is tightening export controls on advanced robots",
+   "summary": "China has introduced new export restrictions on advanced robots, including four-legged models, citing national security concerns over potential military applications.",
+   "points": [],
+   "publishedLabel": "1 Dec 2026",
+   "article": [
+    "China has introduced new export restrictions on advanced robots, including four-legged models, citing national security concerns over potential military applications. On Monday, Chinese exporters must obtain licenses to ship overseas high-performance legged or wheel-legged robots, under new export regulations. Finished two-legged humanoid robots are largely exempt from the new rules, as their military utility is considered limited. While the U.S. leads in AI and robot intelligence, China maintains a robust supply chain for manufacturing advanced robotic systems.",
+    "China’s Ministry of Commerce announced Monday that it will restrict exports of high-performance robots with military applications, citing national security."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-02T03:09:17+00:00",
+   "articleSources": [
+    {
+     "name": "Fast Company",
+     "url": "https://www.fastcompany.com/91650465/why-china-tightening-export-controls-advanced-robots?partner=rss&amp;utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=rss+fastcompany&amp;utm_content=rss"
+    },
+    {
+     "name": "The Information",
+     "url": "https://www.theinformation.com/briefings/china-imposes-export-controls-advanced-robots"
+    }
+   ],
+   "location": {
+    "label": "Beijing, China",
+    "shortLabel": "Beijing",
+    "lat": 39.9042,
+    "lng": 116.4074
+   },
+   "featured": false,
+   "image": "https://image.cnbcfm.com/api/v1/image/108561553-1796138691127-gettyimages-2277432792-cfoto-unitreer260515_npT67.jpeg?v=1796138710&w=1920&h=1080",
+   "imageAlt": "Why China is tightening export controls on advanced robots",
+   "imageCredit": "CNBC"
+  },
+  {
+   "id": "china-tests-space-weapon-capable-attacking-satellites",
+   "topic": "world",
+   "source": "NDTV",
+   "time": "1 Dec",
+   "url": "https://www.ndtv.com/world-news/china-tested-space-weapon-in-orbit-capable-of-attacking-satellites-report-12404097#publisher=newsstand",
+   "headline": "China tests space weapon capable of attacking satellites in orbit",
+   "summary": "A previously unreported test conducted in late October took place in low-Earth orbit, a few hundred kilometers above Earth.",
+   "points": [],
+   "publishedLabel": "1 Dec 2026",
+   "article": [
+    "A previously unreported test conducted in late October took place in low-Earth orbit, a few hundred kilometers above Earth. The test involved a kinetic weapon system designed to destroy another satellite using a missile or physical projectile.",
+    "China has tested a new space-based weapon capable of launching missiles and intercepting satellites in simulated orbital dogfights. U.S. officials expressed concern, warning that China is treating space as a combat zone and that the tests pose a threat to U.S. national security."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-02T03:09:40+00:00",
+   "articleSources": [
+    {
+     "name": "NDTV",
+     "url": "https://www.ndtv.com/world-news/china-tested-space-weapon-in-orbit-capable-of-attacking-satellites-report-12404097#publisher=newsstand"
+    },
+    {
+     "name": "The Sun",
+     "url": "https://www.thesun.co.uk/news/41224302/china-tests-satellite-killer-space-weapon/"
+    }
+   ],
+   "location": {
+    "label": "Beijing, China",
+    "shortLabel": "Beijing",
+    "lat": 39.9042,
+    "lng": 116.4074
+   },
+   "featured": false,
+   "image": "https://i.dailymail.com/1s/2026/12/01/19/112190051-0-image-m-38_1796152249703.jpg",
+   "imageAlt": "China tests space weapon capable of attacking satellites in orbit",
+   "imageCredit": "Daily Mail"
+  },
+  {
+   "id": "meta-working-irl-social-app",
+   "topic": "tech",
+   "source": "MacRumors",
+   "time": "1 Dec",
+   "url": "https://www.macrumors.com/2026/12/01/meta-working-on-new-irl-social-app/",
+   "headline": "Meta Working on New 'IRL' Social App",
+   "summary": "The IRL app is currently listed in the App Store with a launch date set for April 27, 2027, though it has not yet launched.",
+   "points": [],
+   "publishedLabel": "1 Dec 2026",
+   "article": [
+    "The IRL app is currently listed in the App Store with a launch date set for April 27, 2027, though it has not yet launched. App Store screenshots show users can select a day to view events, with recommendations tailored to personal interests and friend activity. The app integrates features from Facebook events, allowing users to express interest or attendance and share events with friends.",
+    "Screenshots from Meta’s App Store listing reveal the IRL app, which helps users discover local events aligned with their interests and friends’ favorite activities, as reported by Matt Navarra. The IRL app will be available on both iOS and Android, with an App Store listing indicating a launch date of April 27, 2027. Users can pick a date in the app to explore events and filter by categories or whether the event is free. Once an event is found, users can mark it as interesting, add it to their calendar, or share it with friends."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-02T03:11:59+00:00",
+   "articleSources": [
+    {
+     "name": "MacRumors",
+     "url": "https://www.macrumors.com/2026/12/01/meta-working-on-new-irl-social-app/"
+    },
+    {
+     "name": "The Verge",
+     "url": "https://www.theverge.com/tech/1048365/meta-irl-local-events-app"
+    }
+   ],
+   "location": {
+    "label": "Moscow, Russia",
+    "shortLabel": "Russia",
+    "lat": 55.7558,
+    "lng": 37.6173
+   },
+   "featured": false,
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Screenshot-2026-12-01-at-12.10.10-PM.png?quality=90&strip=all&crop=0%2C12.892192456147%2C100%2C74.215615087706&w=1200",
+   "imageAlt": "Screenshots of Meta’s IRL app.",
+   "imageCredit": "The Verge"
+  },
+  {
+   "id": "amber-weather-warning-rain-flood",
+   "topic": "uk",
+   "source": "HuffPost UK",
+   "time": "1 Dec",
+   "url": "https://www.huffingtonpost.co.uk/entry/amber-weather-warning-rain-flood_uk_6b0eb2afe4b06187a5456a97",
+   "headline": "Amber Weather Warning: Where It Will Rain And Flood In The UK This Week",
+   "summary": "Homes and businesses face potential flooding, with fast-flowing or deep floodwater posing a danger to life.",
+   "points": [],
+   "publishedLabel": "1 Dec 2026",
+   "article": [
+    "Homes and businesses face potential flooding, with fast-flowing or deep floodwater posing a danger to life.",
+    "UK residents are advised to prepare for heavy rain and potential flooding this week, as the Met Office issues weather warnings. An amber warning is in place for South Wales tonight, with homes and businesses at risk of flooding. Yellow rain warnings are in effect in Scotland and South West England, with fast-flowing or deep floodwater posing a danger to life. Approximately 6.9 million properties across the UK are estimated to be at risk of flooding."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-02T02:53:07+00:00",
+   "articleSources": [
+    {
+     "name": "HuffPost UK",
+     "url": "https://www.huffingtonpost.co.uk/entry/amber-weather-warning-rain-flood_uk_6b0eb2afe4b06187a5456a97"
+    },
+    {
+     "name": "Metro",
+     "url": "https://metro.co.uk/2026/12/01/one-four-homes-risk-flooding-2050-prepare-this-weeks-heavy-rain-29829946/"
+    }
+   ],
+   "location": {
+    "label": "Edinburgh, Scotland, UK",
+    "shortLabel": "Edinburgh",
+    "lat": 55.9533,
+    "lng": -3.1883
+   },
+   "image": "https://static.standard.co.uk/2026/12/01/17/01172747-73ad875b-53d6-46b4-9984-de08d8ab7558.jpeg?crop=5:3,smart&auto=webp&quality=75&width=1200",
+   "imageAlt": "Amber Weather Warning: Where It Will Rain And Flood In The UK This Week",
+   "imageCredit": "Evening Standard"
+  },
+  {
+   "id": "climate-change-increased-likelihood-intensity-current-el",
+   "topic": "science",
+   "source": "Carbon Brief",
+   "time": "1 Dec",
+   "url": "https://www.carbonbrief.org/climate-change-has-made-powerful-el-nino-6-5-times-more-likely",
+   "headline": "Climate change has increased the likelihood and intensity of the current El Niño event",
+   "summary": "A study in Environmental Research Letters uses extreme event attribution to show climate change has amplified the strength and probability of the ongoing El Niño.",
+   "points": [],
+   "publishedLabel": "1 Dec 2026",
+   "article": [
+    "A study in Environmental Research Letters uses extreme event attribution to show climate change has amplified the strength and probability of the ongoing El Niño. Models project the 2026-27 El Niño to peak at a record 3.23°C, with climate change enhancing its strength beyond natural levels. By removing ocean warming background effects, the study isolates climate change’s role in intensifying the current El Niño event.",
+    "This pioneering study attributes the increased strength of the current El Niño directly to greenhouse gas emissions and climate change."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-02T02:50:41+00:00",
+   "articleSources": [
+    {
+     "name": "Carbon Brief",
+     "url": "https://www.carbonbrief.org/climate-change-has-made-powerful-el-nino-6-5-times-more-likely"
+    },
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/environment/2026/dec/02/global-heating-makes-current-el-nino-six-times-more-likely-and-more-intense-study-finds"
+    }
+   ],
+   "image": "https://i.guim.co.uk/img/media/9b41601c6db99b5de8792f19c3705013686f78d4/966_0_5490_4392/master/5490.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=1263c45ce7866e48439dfa74008ab7b9",
+   "imageAlt": "Climate change has increased the likelihood and intensity of the current El Niño event",
+   "imageCredit": "The Guardian"
+  }
+ ],
+ "OUTLETS": {
+  "ITV News": "LR",
+  "RTÉ News": "C",
+  "Euronews": "LL",
+  "Times Higher Education": "NR",
+  "ScienceDaily": "S",
+  "EconoTimes": "NC",
+  "LHCb paper (arXiv)": "P",
+  "Bloomberg": "LL",
+  "TechCrunch": "LL",
+  "Latin Times": "LL",
+  "The Tech Portal": "NC",
+  "IBTimes UK": "LL",
+  "ONS (official statistics)": "P",
+  "Al Jazeera English": "LL",
+  "CNN": "LL",
+  "CBC News": "LL",
+  "PBS NewsHour": "LL",
+  "Truthout": "L",
+  "Gizmodo": "L",
+  "Archaeology Magazine": "NC",
+  "Sci.News": "NC",
+  "Axios": "LL",
+  "Reuters": "C",
+  "CBS News": "LR",
+  "CNBC": "LL",
+  "The Daily Beast": "L",
+  "Townhall": "R",
+  "City AM": "NR",
+  "Central Banking": "NC",
+  "Bank of England (speech)": "P",
+  "Ukrainska Pravda": "LL",
+  "TVP World": "NR",
+  "Euromaidan Press": "NC",
+  "Popular Science": "S",
+  "New Atlas": "S",
+  "SciTechDaily": "S",
+  "Quartz": "LL",
+  "Daily Voice": "NC",
+  "Portsmouth News": "NC",
+  "BusinessCloud": "NC",
+  "The Irish News": "LL",
+  "BMA (union statement)": "P",
+  "Phys.org": "S",
+  "Sky & Telescope": "S",
+  "IntoMobile": "NC",
+  "Tesla North": "NC",
+  "NewsBytes": "NC",
+  "Express & Star": "NR",
+  "BBC News": "LL",
+  "The Guardian": "LL",
+  "Sky News": "C",
+  "The Telegraph": "LR",
+  "Daily Mail": "R",
+  "Financial Times": "C",
+  "The Economist": "C",
+  "France 24": "C",
+  "DW News": "LL",
+  "Politico Europe": "LL",
+  "NPR": "LL",
+  "The New York Times": "LL",
+  "Fox News": "R",
+  "South China Morning Post": "LL",
+  "Times of India": "LR",
+  "MercoPress": "LL",
+  "Nature News": "S",
+  "New Scientist": "S",
+  "The Verge": "LL",
+  "Ars Technica": "C",
+  "Wired": "LL",
+  "MarketWatch": "LR",
+  "ABC News Australia": "LL",
+  "Techmeme": "NR",
+  "End Time Headlines": "LR",
+  "Political Wire": "C",
+  "Hindustan Times": "LL",
+  "Investing.com": "C",
+  "7NEWS": "C",
+  "The Hill": "C",
+  "BleepingComputer": "C",
+  "WGN News": "C",
+  "WANE - Fort Wayne News": "C",
+  "WFLA - Tampa Bay": "C",
+  "NewsNation": "LR",
+  "Greek Reporter": "R",
+  "Breitbart": "R",
+  "Middle East Eye": "LL",
+  "KSTP-TV": "C",
+  "MyNorthwest": "LR",
+  "CityNews Toronto": "C",
+  "CityNews Edmonton": "C",
+  "CityNews Halifax": "C",
+  "CityNews Vancouver": "C",
+  "CityNews - Winnipeg": "C",
+  "CityNews Montreal": "C",
+  "CityNews Kitchener": "C",
+  "CityNews Ottawa": "C",
+  "CityNews Calgary": "C",
+  "Dallas Express": "R",
+  "Daily Caller": "R",
+  "WJW - Cleveland News": "C",
+  "Global News": "LL",
+  "KTLA": "C",
+  "Legal Insurrection": "R",
+  "The West Australian": "LR",
+  "NBC News": "LL",
+  "Citizen Free Press": "R",
+  "The Journal": "LL",
+  "Washington Post": "LL",
+  "RedState": "R",
+  "Washington Examiner": "LR",
+  "The Hindu": "LL",
+  "Hot Air": "R",
+  "ABC News (US)": "LL",
+  "Washington's Top News (WTOP)": "C",
+  "Scientific American": "S",
+  "Tom's Hardware": "NR",
+  "Simon Willison": "NR",
+  "Live Science": "S",
+  "The Wall Street Journal": "LR",
+  "SiliconANGLE": "NR",
+  "Decrypt": "NR",
+  "The Information": "C",
+  "Slashdot": "NR",
+  "Japan Times": "C",
+  "GB News": "R",
+  "The Decoder": "NR",
+  "The Globe and Mail": "LR",
+  "Engadget": "LL",
+  "Nottinghamshire Post": "C",
+  "Wales Online": "LL",
+  "Evening Standard": "LR",
+  "The Straits Times": "LR",
+  "Irish Mirror": "LL",
+  "E! News": "C",
+  "India Today": "LR",
+  "Sydney Morning Herald": "LL",
+  "The Age": "LL",
+  "KTTV - Fox 11 - Los Angeles": "C",
+  "KTVU Fox 2": "C",
+  "The Post Millennial": "R",
+  "KABC - Los Angeles News": "C",
+  "American Wire News": "R",
+  "BizPac Review": "R",
+  "Taipei Times": "LL",
+  "Fast Company": "LL",
+  "The Conversation UK": "C",
+  "HuffPost UK": "NR",
+  "Investors Business Daily": "R",
+  "Inc.com": "C",
+  "Slate": "L",
+  "Digital Trends": "C",
+  "Fox Business": "LR",
+  "The Citizen": "LR",
+  "Armstrong Economics": "R",
+  "Yorkshire Post": "C",
+  "Conservative Review": "R",
+  "WFLD - Fox 32 - Chicago": "C",
+  "Channel 4 News": "NR",
+  "Al-Monitor": "LL",
+  "NDTV": "LR",
+  "Military.com": "C",
+  "Euractiv": "LL",
+  "i News": "LL",
+  "CNA": "C",
+  "SOFREP": "LR",
+  "Defense One": "C",
+  "The Sun": "R",
+  "The US Sun": "R",
+  "The Express Tribune": "C",
+  "Irish Independent": "LR",
+  "Rappler": "LL",
+  "KFGO - 790 AM - Fargo": "LR",
+  "Daily Mirror": "LL",
+  "Off The Press": "R",
+  "Livemint": "C",
+  "MoneyWeek": "NR",
+  "Naked Capitalism": "LL",
+  "Jacobin": "L",
+  "Times of Malta": "C",
+  "The Local France": "LL",
+  "Dawn": "LL",
+  "Android Authority": "NR",
+  "9to5Mac": "NR",
+  "ZDNET": "C",
+  "CNET": "C",
+  "The Hacker News": "NR",
+  "Daily Express": "R",
+  "Belfast Live": "C",
+  "Metro": "LL",
+  "Belfast Telegraph": "NR",
+  "The Sun - Nigeria": "LR",
+  "Guido Fawkes": "R",
+  "The Herald": "LL",
+  "Manchester Evening News": "LL",
+  "Hello Magazine": "C",
+  "Birmingham Mail": "LL",
+  "The Week UK": "L",
+  "9to5Google": "NR",
+  "Mother Jones": "LL",
+  "MacRumors": "NR",
+  "The New American": "R",
+  "Inside Climate News": "LL",
+  "New York Observer": "LR",
+  "Space.com": "S",
+  "Eos": "NR",
+  "How-To Geek": "C",
+  "Oilprice.com": "C",
+  "Medical Xpress": "S",
+  "MarketBeat": "C",
+  "The Next Web": "LL",
+  "The Rio Times": "LR",
+  "CoinDesk": "NR",
+  "The Block": "NR",
+  "Nautilus": "S",
+  "Big Think": "C",
+  "Toledo Blade": "LR",
+  "Mexico News Daily": "LL",
+  "New York Post": "LR",
+  "The Jerusalem Post": "LR",
+  "Mongabay": "LL",
+  "RNZ": "C",
+  "US Top News and Analysis": "LL",
+  "Institute for Government": "P",
+  "Toronto Sun": "R",
+  "This is Money": "LR",
+  "Benzinga": "C",
+  "Kiplinger": "C",
+  "Haaretz": "L",
+  "Derbyshire Live": "C",
+  "DublinLive": "C",
+  "WITI - FOX 6 - Milwaukee": "C",
+  "Bristol Post": "C",
+  "WOFL Fox 35 Orlando": "C",
+  "PlymouthLive": "C",
+  "Latest Science News -- ScienceDaily": "S",
+  "ABC7 New York": "C",
+  "Cointelegraph": "NR",
+  "Forbes": "C",
+  "Freightwaves": "NR",
+  "ONS": "P",
+  "Retail Gazette": "NR",
+  "SecurityWeek": "NR",
+  "ABC7chicago.com": "C",
+  "Indian Express": "LL",
+  "Premium Times": "LL",
+  "UnHerd": "LR",
+  "Powerline": "R",
+  "Mashable": "L",
+  "PCWorld": "NR",
+  "Irish Sun": "R",
+  "Seeking Alpha": "LR",
+  "Money Crashers": "C",
+  "SomersetLive": "C",
+  "Liverpool Echo": "C",
+  "Hull Daily Mail": "C",
+  "North Wales Live": "C",
+  "Gloucestershire Live": "C",
+  "Leicester Mercury": "LR",
+  "Spiked Magazine": "R",
+  "Electrek": "LL",
+  "InsideEVs": "LL",
+  "Motley Fool UK": "NR",
+  "Economic Times": "LR",
+  "Business Insider": "LL",
+  "Resolution Foundation": "NR",
+  "VnExpress International": "NR",
+  "Scroll.in": "LL",
+  "Time": "LL",
+  "Grist": "LL",
+  "Daily Maverick": "C",
+  "Environment + Energy – The Conversation": "C",
+  "The Scotsman": "C",
+  "The Register": "C",
+  "Finextra": "C",
+  "Smithsonian Magazine": "S",
+  "Computer Weekly": "NR",
+  "Tech.eu": "NR",
+  "Page Six": "LR",
+  "WTVT - Fox 13 - Tampa Bay": "C",
+  "Interesting Engineering": "S",
+  "Newstalk ZB": "LR",
+  "Iran International": "NR",
+  "LeedsLive": "C",
+  "Pulse": "NR",
+  "Retail Dive": "C",
+  "WNYW - Fox 5 -New York": "C",
+  "Mental Floss": "C",
+  "WPIX 11": "C",
+  "Winnipeg Free Press": "C",
+  "Las Vegas Review Journal": "LR",
+  "Colorado Springs Gazette": "LR",
+  "Manchester Union leader": "LR",
+  "KUSI-TV": "C",
+  "TechRadar": "NR",
+  "WTTG - Fox 5 - DC": "C",
+  "The Federalist": "R",
+  "Twitchy": "R",
+  "Bearing Arms": "R",
+  "Fortune": "LR",
+  "Newsweek": "LR",
+  "GeekWire": "C",
+  "The Guardian US": "LL",
+  "American Council on Science and Health (ACSH)": "LR",
+  "KSAZ - Fox 10 Phoenix": "C",
+  "Stoke-On-Trent Live": "C",
+  "Universe Today": "S",
+  "Irish Examiner": "LL",
+  "The Bulwark": "LR",
+  "The Conversation": "C",
+  "Hacker News": "C",
+  "MakeUseOf": "C",
+  "Newsbusters": "R",
+  "Organiser": "R",
+  "The Record": "NR",
+  "Glasgow Live": "C",
+  "Villages-News": "LR",
+  "KDFW - Fox 4 - Dallas-Fort Worth": "C",
+  "Williamsport Sun-Gazette": "LR",
+  "Jewish News Syndicate": "LR",
+  "Independent Online": "C",
+  "GOV.UK": "P",
+  "Bangkok Post": "LR",
+  "WAGA - Fox 5 - Atlanta": "C",
+  "We Got This Covered": "C",
+  "Yonhap": "NR",
+  "B92": "R",
+  "Philippine Daily Inquirer": "LL",
+  "Denver Gazette": "LR",
+  "Nation (Kenya)": "LL",
+  "Press Gazette": "C",
+  "Christian Science Monitor": "C",
+  "Politico": "LL",
+  "Politics.co.uk": "LL",
+  "Edinburgh Live": "C",
+  "Marginal Revolution": "LR",
+  "MyLondon": "C",
+  "Carbon Brief": "S",
+  "404 Media": "LL"
+ },
+ "QUESTIONABLE": [
+  "Breitbart",
+  "Economic Times",
+  "Fox News",
+  "GB News",
+  "Hindustan Times",
+  "NDTV",
+  "The Federalist"
+ ],
+ "COVERAGE": {
+  "channel-4-board-member-resigns-backlash-huw": [
+   [
+    "Press Gazette",
+    "30 Nov",
+    "https://pressgazette.co.uk/news/observer-and-channel-4-defend-decision-to-platform-huw-edwards/",
+    "Observer and Channel 4 defend decision to platform Huw Edwards"
+   ],
+   [
+    "The Guardian",
+    "30 Nov",
+    "https://www.theguardian.com/media/2026/nov/30/key-questions-channel-4-the-observer-huw-edwards",
+    "Five key questions for Channel 4, the Observer and Huw Edwards"
+   ],
+   [
+    "RTÉ News",
+    "1 Dec",
+    "https://www.rte.ie/entertainment/2026/1201/1601251-huw-edwards-documentary/",
+    "Channel 4 pulls broadcast of Huw Edwards documentary"
+   ],
+   [
+    "Daily Mirror",
+    "1 Dec",
+    "https://www.mirror.co.uk/news/politics/lisa-nandy-huw-edwards-documentary-37931411",
+    "Lisa Nandy hints Channel 4 could face action over Huw Edwards documentary"
+   ],
+   [
+    "North Wales Live",
+    "1 Dec",
+    "https://www.dailypost.co.uk/news/north-wales-news/huw-edwards-documentary-air-channel-34989623",
+    "Huw Edwards documentary to air on Channel 4 despite calls to pull it"
+   ],
+   [
+    "Guido Fawkes",
+    "1 Dec",
+    "https://order-order.com/2026/12/01/channel-4-boss-defends-observational-film-of-huw-edwards/",
+    "Channel 4 Boss Defends “Observational Film” of Huw Edwards"
+   ],
+   [
+    "Metro",
+    "1 Dec",
+    "https://metro.co.uk/2026/12/01/convicted-sex-offender-huw-edwards-monstrous-ill-judged-channel-4-documentary-29830338/",
+    "Convicted sex offender Huw Edwards is monstrous in ill-judged Channel 4 documentary"
+   ],
+   [
+    "Daily Mail",
+    "1 Dec",
+    "https://www.dailymail.com/news/article-16335755/Channel-4-board-member-QUITS-planned-broadcast-Huw-Edwards-documentary-refuses-scrap-shameful-self-serving-programme.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+    "Channel 4 board member QUITS over planned broadcast of Huw Edwards documentary as it refuses to scrap 'shameful and self serving' programme"
+   ],
+   [
+    "The Week UK",
+    "1 Dec",
+    "https://theweek.com/media/should-huw-edwards-be-given-a-platform",
+    "Should Huw Edwards be given a platform?"
+   ],
+   [
+    "HuffPost UK",
+    "1 Dec",
+    "https://www.huffingtonpost.co.uk/entry/channel-4-board-member-resigns-huw-edwards_uk_6b0ed326e4b06187a5457ea1",
+    "Channel 4 Board Member Resigns Amid Backlash Over Huw Edwards Documentary"
+   ],
+   [
+    "Evening Standard",
+    "1 Dec",
+    "https://www.standard.co.uk/news/politics/huw-edwards-lisa-nandy-andy-burnham-bbc-government-b1307210.html",
+    "Channel 4 board member resigns over Huw Edwards documentary"
+   ],
+   [
+    "Spiked Magazine",
+    "1 Dec",
+    "https://www.spiked-online.com/2026/12/01/why-the-huw-edwards-documentary-should-be-aired/",
+    "Why the Huw Edwards documentary should be aired"
+   ],
+   [
+    "The Conversation UK",
+    "1 Dec",
+    "https://theconversation.com/huw-edwards-interviews-media-justifications-missing-voices-for-the-victims-298025",
+    "Huw Edwards interviews: media justifications missing voices for the victims"
+   ],
+   [
+    "Wales Online",
+    "1 Dec",
+    "https://www.walesonline.co.uk/lifestyle/tv/who-huw-edwards-ex-wife-34984772",
+    "Who is Huw Edwards' ex-wife Vicky Flind and how many children do they have?"
+   ],
+   [
+    "i News",
+    "1 Dec",
+    "https://inews.co.uk/news/media/bosses-dont-have-a-grip-channel-4-staff-anger-huw-edwards-4943929",
+    "‘The bosses don’t have a grip’: Inside Channel 4 staff anger at Huw Edwards show"
+   ],
+   [
+    "Edinburgh Live",
+    "1 Dec",
+    "https://www.edinburghlive.co.uk/news/edinburgh-news/edinburgh-grooming-gang-survivor-speaks-34996105",
+    "Edinburgh grooming gang survivor speaks out against 'grandstanding' Huw Edwards documentary"
+   ],
+   [
+    "The Sun",
+    "1 Dec",
+    "https://www.thesun.co.uk/news/41224473/channel-4-pulls-huw-edwards-documentary-backlash/",
+    "Channel 4 pulls Huw Edwards documentary hours before broadcast after mountain of backlash"
+   ],
+   [
+    "Irish Independent",
+    "1 Dec",
+    "https://www.independent.ie/world-news/channel-4-pulls-controversial-huw-edwards-documentary-following-unprecedented-levels-of-concern-raised-by-victims-groups/a/165351370.html",
+    "Channel 4 pulls controversial Huw Edwards documentary following ‘unprecedented levels of concern raised by victims’ groups’"
+   ],
+   [
+    "GB News",
+    "1 Dec",
+    "https://www.gbnews.com/news/huw-edwards-documentary-pulled-channel-4",
+    "Huw Edwards blasts Channel 4 for 'caving to the mob' after controversial documentary pulled"
+   ],
+   [
+    "Belfast Telegraph",
+    "1 Dec",
+    "https://www.belfasttelegraph.co.uk/entertainment/news/channel-4-pulls-huw-edwards-documentary-two-hours-before-air-time/a/165404550.html",
+    "Channel 4 pulls Huw Edwards documentary two hours before air time"
+   ],
+   [
+    "Belfast Live",
+    "1 Dec",
+    "https://www.belfastlive.co.uk/news/uk-world-news/channel-4-scraps-huw-edwards-34996312",
+    "Channel 4 scraps Huw Edwards documentary just hours before it was due to air"
+   ],
+   [
+    "Bristol Post",
+    "1 Dec",
+    "https://www.bristolpost.co.uk/news/uk-world-news/channel-4-axes-huw-edwards-11263263",
+    "Channel 4 axes Huw Edwards documentary hours before broadcast over victims' concerns"
+   ],
+   [
+    "Irish Mirror",
+    "1 Dec",
+    "https://www.irishmirror.ie/news/world-news/channel-4-pulls-huw-edwards-37934873",
+    "Channel 4 pulls Huw Edwards documentary hours before scheduled broadcast"
+   ],
+   [
+    "Liverpool Echo",
+    "1 Dec",
+    "https://www.liverpoolecho.co.uk/news/tv/channel-4-axes-controversial-huw-34996292",
+    "Channel 4 axes controversial Huw Edwards documentary after backlash"
+   ],
+   [
+    "The Herald",
+    "1 Dec",
+    "https://www.heraldscotland.com/news/26780381.channel-4-drops-plans-show-huw-edwards-documentary/?ref=rss",
+    "Channel 4 drops plans to broadcast Huw Edwards documentary"
+   ],
+   [
+    "Birmingham Mail",
+    "1 Dec",
+    "https://www.birminghammail.co.uk/news/uk-news/channel-4-pulls-huw-edwards-34996342",
+    "Channel 4 pulls Huw Edwards documentary two hours before transmission"
+   ],
+   [
+    "Daily Express",
+    "1 Dec",
+    "https://www.express.co.uk/news/politics/2270902/huw-edwards-documentary-pulled-filthy-pervert-backlash",
+    "Huw Edwards documentary pulled after 'filthy pervert' row"
+   ],
+   [
+    "Manchester Evening News",
+    "1 Dec",
+    "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/i-started-huw-edwards-documentary-34996394",
+    "'I started the Huw Edwards documentary petition - Channel 4 should have listened sooner'"
+   ],
+   [
+    "Hello Magazine",
+    "1 Dec",
+    "https://www.hellomagazine.com/film/938436/channnel-4-drops-huw-edwards-documentary/",
+    "Channel 4 makes dramatic move on Huw Edwards documentary after backlash"
+   ],
+   [
+    "Channel 4 News",
+    "1 Dec",
+    "https://www.channel4.com/news/huw-edwards-documentary-paused-by-channel-4",
+    "Huw Edwards documentary ‘paused’ by Channel 4"
+   ],
+   [
+    "The Straits Times",
+    "1 Dec",
+    "https://www.straitstimes.com/world/europe/documentary-on-disgraced-bbc-ex-anchor-huw-edwards-pulled-amid-backlash",
+    "Documentary on disgraced BBC ex-anchor Huw Edwards pulled amid backlash"
+   ],
+   [
+    "The West Australian",
+    "1 Dec",
+    "https://thewest.com.au/news/crime/doco-on-disgraced-bbc-presenter-dropped-after-backlash-c-23240219",
+    "Doco on disgraced BBC presenter dropped after backlash"
+   ],
+   [
+    "The Journal",
+    "1 Dec",
+    "https://www.thejournal.ie/channel-4-huw-edwards-documentary-7244709-Dec2026/",
+    "Channel 4 pulls controversial Huw Edwards documentary two hours before air time"
+   ]
+  ],
+  "jensen-huang-tells-congress-does-believe-gave": [
+   [
+    "Axios",
+    "30 Nov",
+    "https://www.axios.com/2026/11/30/inside-this-weeks-jensen-palooza-on-the-hill",
+    "Jensen Huang got his CEO job back. Now he has to survive Capitol Hill."
+   ],
+   [
+    "BBC News",
+    "30 Nov",
+    "https://www.bbc.co.uk/news/articles/c6174w90yr4eo?at_medium=RSS&at_campaign=rss",
+    "Three questions facing Nvidia's Jensen Huang as he appears before Congress"
+   ],
+   [
+    "Fox Business",
+    "30 Nov",
+    "https://www.foxbusiness.com/fox-news-tech/nvidia-ceo-jensen-huang-heads-capitol-hill-chipmaker-faces-scrutiny-over-china",
+    "Nvidia CEO Jensen Huang heads to Capitol Hill as chipmaker faces scrutiny over China"
+   ],
+   [
+    "The New York Times",
+    "30 Nov",
+    "https://www.nytimes.com/2026/11/30/business/dealbook/jensen-huang-washington-hearings.html",
+    "Jensen Huang in the Hot Seat"
+   ],
+   [
+    "Ars Technica",
+    "30 Nov",
+    "https://arstechnica.com/tech-policy/2026/11/nvidia-ceo-faces-congressional-grilling-on-china-spying-megaspeed-trump-ties/",
+    "Nvidia pressured to release Trump transcript before Congress grills Jensen Huang"
+   ],
+   [
+    "CNBC",
+    "30 Nov",
+    "https://www.cnbc.com/2026/11/30/jensen-huang-congress-hearings-nvidia-china.html",
+    "Jensen Huang faces Congress this week. The embattled CEO is in for a rough ride"
+   ],
+   [
+    "Mother Jones",
+    "30 Nov",
+    "https://www.motherjones.com/politics/2026/11/nvidia-jensen-huang-todd-blanche-ag-chips-scandal-investigation/",
+    "Jensen Huang Isn’t the Only One Who Owes Congress Answers"
+   ],
+   [
+    "Citizen Free Press",
+    "30 Nov",
+    "https://citizenfreepress.com/breaking/house-intel-excluded-from-nvidia-testimony/",
+    "House Intel leaders excluded from Nvidia testimony tomorrow with Jensen Huang."
+   ],
+   [
+    "Decrypt",
+    "30 Nov",
+    "https://decrypt.co/384277/jensen-huang-affair-scandal-nvidia-board-could-lose-seats",
+    "Jensen Huang Survived His Affair Scandal. Nvidia’s Board May Not Be So Lucky"
+   ],
+   [
+    "The Hindu",
+    "1 Dec",
+    "https://www.thehindu.com/news/international/nvidias-huang-faces-us-congress-grilling-over-spy-scandal/article71763575.ece",
+    "Nvidia’s Huang faces U.S. Congress grilling over spy scandal"
+   ],
+   [
+    "The Guardian",
+    "1 Dec",
+    "https://www.theguardian.com/news/audio/2026/dec/01/will-big-ai-regret-its-big-maga-bet-podcast",
+    "Will big AI regret its big Maga bet? – podcast"
+   ],
+   [
+    "Euronews",
+    "1 Dec",
+    "https://www.euronews.com/2026/12/01/nvidias-jensen-huang-faces-us-congress-for-questioning-over-spy-scandal",
+    "Nvidia's Jensen Huang faces US Congress for questioning over spy scandal"
+   ],
+   [
+    "RTÉ News",
+    "1 Dec",
+    "https://www.rte.ie/news/2026/1201/1601237-nvidia-huang-congress/",
+    "Nvidia chief faces US Congress questions over spy claims"
+   ],
+   [
+    "The Express Tribune",
+    "1 Dec",
+    "https://tribune.com.pk/story/2643360/nvidias-huang-says-he-did-not-believe-alice-huang-was-a-chinese-intelligence-operative",
+    "Nvidia's Huang says he did not believe Alice Huang was a Chinese intelligence operative"
+   ],
+   [
+    "NPR",
+    "1 Dec",
+    "https://www.npr.org/2026/12/01/nx-s1-6059384/congress-nvidia-jensen-huang-hearings",
+    "Nvidia CEO Huang tells Congress he didn't compromise national security"
+   ],
+   [
+    "NBC News",
+    "1 Dec",
+    "https://www.nbcnews.com/business/corporations/nvidia-jensen-huang-congressional-testimony-rcna612061",
+    "Jensen Huang’s devices were ‘left alone’ with alleged Chinese asset, lawmakers say"
+   ],
+   [
+    "Wired",
+    "1 Dec",
+    "https://www.wired.com/story/congress-wants-to-know-what-jensen-huang-knew-and-when/",
+    "Congress Wants to Know What Jensen Huang Knew, and When"
+   ],
+   [
+    "Phys.org",
+    "1 Dec",
+    "https://techxplore.com/news/2026-12-nvidia-jensen-huang-congress-big.html",
+    "Nvidia's Jensen Huang faces Congress: 3 big questions"
+   ],
+   [
+    "The Globe and Mail",
+    "1 Dec",
+    "https://www.theglobeandmail.com/business/article-nvidia-jensen-huang-congress-probes-spy-scandal/",
+    "Nvidia’s Jensen Huang says he does not believe he shared ‘sensitive’ information with alleged spy"
+   ],
+   [
+    "Political Wire",
+    "1 Dec",
+    "https://politicalwire.com/2026/12/01/jensen-huang-faces-a-tightrope-walk-before-congress/",
+    "Jensen Huang Faces a Tightrope Walk Before Congress"
+   ],
+   [
+    "Times of Malta",
+    "1 Dec",
+    "https://timesofmalta.com/article/nvidia-jensen-huang-faces-us-congress-grilling-spy-scandal.1137950",
+    "Nvidia's Jensen Huang faces US Congress grilling over spy scandal"
+   ],
+   [
+    "Investors Business Daily",
+    "1 Dec",
+    "https://www.investors.com/news/jensen-huang-nvidia-house-senate-hearings-us-china-ai-safety/",
+    "Congress Grills Jensen Huang: What's At Stake For AI Safety Talks?"
+   ],
+   [
+    "Financial Times",
+    "1 Dec",
+    "https://www.ft.com/content/82162084-d04c-4b93-999f-0792362e9343?syn-25a6b1a6=1",
+    "Huang to be grilled by Congress over affair with suspected spy"
+   ],
+   [
+    "Hindustan Times",
+    "1 Dec",
+    "https://www.hindustantimes.com/world-news/did-not-provide-sensitive-info-to-alice-huang-jensen-huang-denies-nvidia-s-links-to-china-101796133250757.html",
+    "‘Did not provide sensitive info to Alice Huang’: Jensen Huang denies Nvidia’s links to China"
+   ],
+   [
+    "CBS News",
+    "1 Dec",
+    "https://www.cbsnews.com/video/jensen-huang-on-capitol-hill-for-closed-door-testimony/",
+    "Jensen Huang on Capitol Hill for closed-door testimony"
+   ],
+   [
+    "The Hill",
+    "1 Dec",
+    "https://thehill.com/homenews/house/6250549-jensen-huang-testimony-nvidia/",
+    "Nvidia CEO Jensen Huang tells lawmakers he didn’t believe Alice Huang was Chinese spy"
+   ],
+   [
+    "Time",
+    "1 Dec",
+    "https://time.com/article/2026/12/01/jensen-huang-spy-chinese-testimony-congress/",
+    "Jensen Huang Defends His Behavior in Hearing That Stretches Past 3 Hours"
+   ],
+   [
+    "Livemint",
+    "1 Dec",
+    "https://www.livemint.com/companies/people/nvidia-ceo-jensen-huang-denies-china-chip-sales-violations-says-us-never-warned-him-about-alice-huang-11796134865097.html",
+    "Nvidia CEO Jensen Huang denies China chip sales violations, says US never warned him about Alice Huang"
+   ],
+   [
+    "Fast Company",
+    "1 Dec",
+    "https://www.fastcompany.com/91650459/nvidia-ceo-jensen-huang-heads-questioning-capitol-hill-skeptical-lawmakers-begin-probe?partner=rss&amp;utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=rss+fastcompany&amp;utm_content=rss",
+    "Nvidia CEO Jensen Huang heads to questioning on Capitol Hill as skeptical lawmakers begin probe"
+   ],
+   [
+    "City AM",
+    "1 Dec",
+    "https://www.cityam.com/jensen-huang-admits-bringing-turmoil-to-nvidia-but-denies-leaking-secrets/",
+    "Jensen Huang admits bringing ‘turmoil’ to Nvidia – but denies leaking secrets"
+   ],
+   [
+    "Dawn",
+    "1 Dec",
+    "https://www.dawn.com/news/2048354/nvidias-huang-tells-congress-he-did-not-believe-alice-huang-was-a-chinese-intelligence-operative",
+    "Nvidia's Huang tells Congress he did not believe Alice Huang was a Chinese intelligence operative"
+   ],
+   [
+    "TechCrunch",
+    "1 Dec",
+    "https://techcrunch.com/2026/12/01/huang-defends-china-chip-strategy-denies-national-security-violations/",
+    "Huang defends China chip strategy, denies national security violations"
+   ],
+   [
+    "Breitbart",
+    "1 Dec",
+    "https://www.breitbart.com/tech/2026/12/01/nvidia-boss-jensen-huang-tells-congress-he-never-suspected-affair-partner-alice-huang-was-a-chinese-spy/",
+    "Nvidia Boss Jensen Huang Tells Congress He Never Suspected Affair Partner Alice Huang Was a Chinese Spy"
+   ],
+   [
+    "BizPac Review",
+    "1 Dec",
+    "https://www.bizpacreview.com/2026/12/01/nvidia-chief-says-chips-werent-smuggled-to-china-to-his-knowledge-1669393/",
+    "Nvidia chief says chips weren’t smuggled to China to his ‘knowledge’"
+   ],
+   [
+    "CoinDesk",
+    "1 Dec",
+    "https://www.coindesk.com/policy/2026/12/01/nvidia-s-huang-pushes-back-on-china-spy-concerns-ahead-of-closed-door-congress-meeting",
+    "Nvidia’s Huang pushes back on China spy concerns ahead of closed-door Congress meeting"
+   ],
+   [
+    "Slashdot",
+    "1 Dec",
+    "https://yro.slashdot.org/story/26/12/01/1559203/jensen-huang-tells-lawmakers-he-doesnt-believe-he-gave-sensitive-info-to-alleged-china-spy?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+    "Jensen Huang Tells Lawmakers He Doesn't Believe He Gave Sensitive Info To Alleged China Spy"
+   ],
+   [
+    "Cointelegraph",
+    "1 Dec",
+    "https://cointelegraph.com/news/nvidia-ceo-faces-closed-door-congressional-panel-china-security-concerns?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "Nvidia CEO faces closed-door congressional panel over China security concerns"
+   ],
+   [
+    "Benzinga",
+    "1 Dec",
+    "https://www.benzinga.com/markets/prediction-markets/26/12/63759017/jensen-huang-congress-china-huawei",
+    "Jensen Huang Denies Sharing Secrets With Suspected Spy, Warns Chip Curbs Could Help Huawei"
+   ],
+   [
+    "Daily Mail",
+    "1 Dec",
+    "https://www.dailymail.com/news/article-16335969/Jensen-Huang-grins-arrives-Capitol-Hill-intense-grilling-spy-fears-honeypot-scandal-Trump-keeps-close-eye.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+    "Jensen Huang denies spilling sensitive secrets to suspected Chinese spy lover and insists he had no idea she was an alleged agent as Nvidia boss faces Capitol Hill grilling"
+   ],
+   [
+    "Military.com",
+    "1 Dec",
+    "https://www.military.com/ndaa-focus-on-china-chip-exports-under-congressional-microscope-after-nvidia-huang-scandal",
+    "NDAA Focus on China Chip Exports Under Congressional Microscope After Nvidia, Huang Scandal"
+   ],
+   [
+    "Channel 4 News",
+    "1 Dec",
+    "https://www.channel4.com/news/inside-jensen-huangs-closed-door-grilling-by-congress",
+    "Inside Jensen Huang’s closed-door GRILLING by Congress"
+   ],
+   [
+    "WFLA - Tampa Bay",
+    "1 Dec",
+    "https://www.wfla.com/news/national/nvidias-jensen-huang-tells-house-panels-he-did-not-believe-woman-with-whom-he-had-affair-was-a-spy/",
+    "Nvidia's Jensen Huang tells House panels he did not believe woman with whom he had affair was a spy"
+   ],
+   [
+    "MercoPress",
+    "1 Dec",
+    "https://en.mercopress.com/2026/12/01/jensen-huang-tells-congress-he-does-not-believe-he-gave-sensitive-information-to-alleged-chinese-spy?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+    "Jensen Huang tells Congress he does not believe he gave sensitive information to alleged Chinese spy"
+   ],
+   [
+    "Washington Post",
+    "1 Dec",
+    "https://www.washingtonpost.com/technology/2026/12/01/nvidia-signals-new-stance-washington-ahead-huangs-testimony/",
+    "Nvidia CEO Jensen Huang tells lawmakers he did not believe Alice Huang was a Chinese spy"
+   ],
+   [
+    "Hot Air",
+    "1 Dec",
+    "https://hotair.com/ed-morrissey/2026/12/01/jensen-huang-to-congress-she-was-a-spy-n3821498",
+    "Jensen Huang to Congress: She Was a Spy?"
+   ],
+   [
+    "Irish Independent",
+    "1 Dec",
+    "https://www.independent.ie/business/world/nvidia-ceo-jensen-huang-tells-us-lawmakers-he-did-not-believe-alice-huang-was-a-chinese-spy/a/165403144.html",
+    "Nvidia CEO Jensen Huang tells US lawmakers he did not believe Alice Huang was a Chinese spy"
+   ],
+   [
+    "France 24",
+    "1 Dec",
+    "https://www.france24.com/en/tv-shows/the-debate/20261201-too-big-to-regulate-jensen-huang-nvidia-and-ai-oversight",
+    "Too big to regulate? Jensen Huang, Nvidia and AI oversight"
+   ],
+   [
+    "Bloomberg",
+    "1 Dec",
+    "https://www.bloomberg.com/news/videos/2026-12-01/huang-says-his-affair-didn-t-hurt-us-security-video-mx56am7f",
+    "Nvidia's Huang Says HIs Affair Didn't Hurt US Security"
+   ],
+   [
+    "Al Jazeera English",
+    "1 Dec",
+    "https://www.aljazeera.com/video/newsfeed/2026/12/1/nvidia-ceo-tells-congress-he-did-nothing-wrong?traffic_source=rss",
+    "Nvidia CEO tells Congress he did nothing wrong"
+   ],
+   [
+    "Forbes",
+    "1 Dec",
+    "https://www.forbes.com/sites/saradorn/2026/12/01/more-nvidia-chips-found-at-chinese-companies-tied-to-alice-huang-report-says/",
+    "More Nvidia Chips Found At Chinese Companies Tied To Alice Huang, Report Says"
+   ],
+   [
+    "MarketWatch",
+    "1 Dec",
+    "https://www.marketwatch.com/story/jensen-huang-tells-lawmakers-nvidia-didnt-believe-it-was-selling-chips-that-would-go-to-china-and-he-says-the-government-didnt-warn-him-about-potential-spy-04d7e375?mod=mw_rss_topstories",
+    "Jensen Huang tells lawmakers Nvidia didn’t believe its restricted chips would go to China"
+   ],
+   [
+    "Toledo Blade",
+    "1 Dec",
+    "https://www.toledoblade.com/news/nation/2026/12/01/nvidias-jensen-huang-house-panels-affair-spy/stories/20261201115",
+    "Nvidia CEO tells House panels he did not believe woman with whom he had affair was a spy"
+   ],
+   [
+    "Manchester Union leader",
+    "1 Dec",
+    "https://www.unionleader.com/news/nation-world/update-10-nvidias-huang-denies-sharing-secrets-with-suspected-china-spy-as-trump-comes-to-his-defense-6e6493e7",
+    "Nvidia's Huang denies sharing secrets with suspected China spy as Trump comes to his defense"
+   ],
+   [
+    "PBS NewsHour",
+    "1 Dec",
+    "https://www.pbs.org/newshour/show/huang-tells-congress-he-didnt-believe-affair-partner-was-chinese-spy",
+    "Huang tells Congress he didn't believe affair partner was Chinese spy"
+   ],
+   [
+    "Rappler",
+    "1 Dec",
+    "https://www.rappler.com/technology/nvidia-jensen-huang-denies-sharing-secrets-suspected-china-spy/",
+    "Nvidia’s Huang denies sharing secrets with suspected China spy as Trump comes to his defense"
+   ],
+   [
+    "Japan Times",
+    "2 Dec",
+    "https://www.japantimes.co.jp/business/2026/12/02/tech/nvidia-huang-affair-us-security/",
+    "Nvidia’s Huang says his affair didn’t compromise U.S. security"
+   ],
+   [
+    "SiliconANGLE",
+    "2 Dec",
+    "https://siliconangle.com/2026/12/01/nvidia-chief-jensen-huang-denies-giving-sensitive-information-to-an-alleged-chinese-spy/",
+    "Nvidia chief Jensen Huang denies giving sensitive information to an alleged Chinese spy"
+   ],
+   [
+    "The Wall Street Journal",
+    "2 Dec",
+    "https://www.wsj.com/politics/national-security/jensen-huang-says-he-didnt-give-sensitive-nvidia-information-to-alice-huang-5da20168?mod=rss_Technology",
+    "Nvidia CEO Says He Doesn’t Think He Gave Alice Huang Sensitive Information"
+   ]
+  ],
+  "oscar-winning-actor-michael-caine-dead-93": [
+   [
+    "The Express Tribune",
+    "1 Dec",
+    "https://tribune.com.pk/story/2643375/michael-caine-the-cockney-who-conquered-hollywood-dies-at-93",
+    "Michael Caine, the Cockney who conquered Hollywood, dies at 93"
+   ],
+   [
+    "Bloomberg",
+    "1 Dec",
+    "https://www.bloomberg.com/news/articles/2026-12-01/michael-caine-cockney-toned-star-of-100-plus-films-dies-at-93",
+    "Michael Caine, Cockney-Toned Star of 100-Plus Films, Dies at 93"
+   ],
+   [
+    "Citizen Free Press",
+    "1 Dec",
+    "https://citizenfreepress.com/breaking/michael-caine-recites-his-favorite-poem/",
+    "Michael Caine recites his favorite poem."
+   ],
+   [
+    "The Herald",
+    "1 Dec",
+    "https://www.heraldscotland.com/news/26779927.sir-michael-caine-dies-aged-93-acclaimed-film-career/?ref=rss",
+    "Sir Michael Caine dies aged 93 after decades of film classics"
+   ],
+   [
+    "E! News",
+    "1 Dec",
+    "https://www.eonline.com/news/1407555/michael-caine-the-dark-knight-actor-dead-at-93?cmpid=rss-syndicate-genericrss-us-top_stories",
+    "Michael Caine, The Dark Knight Actor, Dead at 93"
+   ],
+   [
+    "HuffPost UK",
+    "1 Dec",
+    "https://www.huffingtonpost.co.uk/entry/sir-michael-caine-dead-93_uk_6b0efdb5e4b06187a545a69f",
+    "British Actor Sir Michael Caine Dies At 93"
+   ],
+   [
+    "The Guardian",
+    "1 Dec",
+    "https://www.theguardian.com/film/2026/dec/01/michael-caine-alfie-get-carter-british-cinema-dies",
+    "Michael Caine, British icon of cinema, dies aged 93"
+   ],
+   [
+    "Metro",
+    "1 Dec",
+    "https://metro.co.uk/2026/12/01/oscar-winning-actor-sir-michael-caine-dead-93-29831290/",
+    "Sir Michael Caine dies aged 93 as tributes are paid to ‘true giant of the big screen’"
+   ],
+   [
+    "CityNews Halifax",
+    "1 Dec",
+    "https://halifax.citynews.ca/2026/12/01/michael-caine-obit/",
+    "Iconic actor Michael Caine dead at 93"
+   ],
+   [
+    "CityNews Vancouver",
+    "1 Dec",
+    "https://vancouver.citynews.ca/2026/12/01/michael-caine-obit/",
+    "Iconic actor Michael Caine dead at 93"
+   ],
+   [
+    "CityNews - Winnipeg",
+    "1 Dec",
+    "https://winnipeg.citynews.ca/2026/12/01/michael-caine-obit/",
+    "Iconic actor Michael Caine dead at 93"
+   ],
+   [
+    "CityNews Kitchener",
+    "1 Dec",
+    "https://kitchener.citynews.ca/2026/12/01/michael-caine-obit/",
+    "Iconic actor Michael Caine dead at 93"
+   ],
+   [
+    "CityNews Ottawa",
+    "1 Dec",
+    "https://ottawa.citynews.ca/2026/12/01/michael-caine-obit/",
+    "Iconic actor Michael Caine dead at 93"
+   ],
+   [
+    "i News",
+    "1 Dec",
+    "https://inews.co.uk/news/michael-caine-iconic-italian-job-and-dark-knight-actor-dies-aged-93-4945950",
+    "Michael Caine, iconic Italian Job and Dark Knight actor, dies aged 93"
+   ],
+   [
+    "RTÉ News",
+    "1 Dec",
+    "https://www.rte.ie/entertainment/2026/1201/1601352-michael-caine-double-oscar-winner-dies-aged-93/",
+    "Michael Caine, double Oscar winner, dies aged 93"
+   ],
+   [
+    "Daily Caller",
+    "1 Dec",
+    "https://dailycaller.com/2026/12/01/legendary-actor-michael-caine-dead-93-obituary-cause-of-death-undisclosed",
+    "Legendary Actor Michael Caine Dead At 93"
+   ],
+   [
+    "Wales Online",
+    "1 Dec",
+    "https://www.walesonline.co.uk/news/uk-news/sir-michael-caine-dies-aged-34995891",
+    "Sir Michael Caine dies aged 93 as family confirms death of legendary London-born actor"
+   ],
+   [
+    "Belfast Live",
+    "1 Dec",
+    "https://www.belfastlive.co.uk/news/uk-world-news/legendary-actor-michael-caine-dies-34995901",
+    "Legendary actor Michael Caine dies, aged 93"
+   ],
+   [
+    "The Post Millennial",
+    "1 Dec",
+    "https://thepostmillennial.com/culture/breaking-actor-michael-caine-dies-at-93",
+    "BREAKING: Actor Michael Caine dies at 93"
+   ],
+   [
+    "Times of Malta",
+    "1 Dec",
+    "https://timesofmalta.com/article/alfie-the-italian-job-star-michael-caine-dead-93.1137962",
+    "Screen legend Michael Caine dead at 93"
+   ],
+   [
+    "NewsNation",
+    "1 Dec",
+    "https://www.newsnationnow.com/entertainment-news/actor-michael-caine-dies/",
+    "Sir Michael Caine, star of ‘Hannah and Her Sisters,’ ‘Alfie,’ dies at 93"
+   ],
+   [
+    "RNZ",
+    "1 Dec",
+    "https://www.rnz.co.nz/life/people/celebrity/oscar-winner-michael-caine-dead-at-93",
+    "Legendary actor Sir Michael Caine has died at age 93"
+   ],
+   [
+    "Economic Times",
+    "1 Dec",
+    "https://economictimes.indiatimes.com/news/international/world-news/michael-caine-dies-at-93-oscar-winning-actor-who-played-alfred-in-batman-trilogy-appeared-in-around-160-films/articleshow/136342114.cms",
+    "Oscar-winning actor Michael Caine dies at 93"
+   ],
+   [
+    "KUSI-TV",
+    "1 Dec",
+    "https://fox5sandiego.com/news/sir-michael-caine-star-of-hannah-and-her-sisters-alfie-dies-at-93-report/",
+    "Sir Michael Caine, star of 'Hannah and Her Sisters,' 'Alfie,' dies at 93"
+   ],
+   [
+    "NBC News",
+    "1 Dec",
+    "https://www.nbcnews.com/pop-culture/pop-culture-news/michael-caine-oscar-winning-actor-alfie-batman-dies-rcna260657",
+    "Michael Caine, Oscar-winning film icon beloved for roguish charisma, dies at 93"
+   ],
+   [
+    "GB News",
+    "1 Dec",
+    "https://www.gbnews.com/celebrity/video-sir-michael-caine-tribute-gb-news",
+    "WATCH: GB News pays special tribute to British icon Sir Michael Caine's incredible Oscar-winning Hollywood career"
+   ],
+   [
+    "The Hill",
+    "1 Dec",
+    "https://thehill.com/blogs/in-the-know/6251523-sir-michael-caine-star-of-hannah-and-her-sisters-alfie-dies-at-93-report/",
+    "Sir Michael Caine, star of ‘Hannah and Her Sisters,’ ‘Alfie,’ dies at 93"
+   ],
+   [
+    "WFLA - Tampa Bay",
+    "1 Dec",
+    "https://www.wfla.com/entertainment-news/sir-michael-caine-star-of-hannah-and-her-sisters-alfie-dies-at-93-report/",
+    "Sir Michael Caine, star of 'Hannah and Her Sisters,' 'Alfie,' dies at 93"
+   ],
+   [
+    "WPIX 11",
+    "1 Dec",
+    "https://pix11.com/news/us-world-news/sir-michael-caine-star-of-hannah-and-her-sisters-alfie-dies-at-93-report/",
+    "Sir Michael Caine, star of 'Hannah and Her Sisters,' 'Alfie,' dies at 93"
+   ],
+   [
+    "India Today",
+    "1 Dec",
+    "https://www.indiatoday.in/movies/hollywood/story/oscar-winning-british-actor-michael-caine-dies-at-93-3051626-2026-12-01?utm_source=rss",
+    "Oscar-winning actor Sir Michael Caine dies at 93"
+   ],
+   [
+    "Liverpool Echo",
+    "1 Dec",
+    "https://www.liverpoolecho.co.uk/news/uk-world-news/michael-caine-dies-aged-93-34995923",
+    "Michael Caine dies aged 93 as tributes paid to legendary star"
+   ],
+   [
+    "Irish Mirror",
+    "1 Dec",
+    "https://www.irishmirror.ie/showbiz/irish-showbiz/sir-michael-caine-dead-updates-37934532",
+    "Michael Caine dies aged 93 as tributes flood in for Oscar winning legend"
+   ],
+   [
+    "WGN News",
+    "1 Dec",
+    "https://wgntv.com/news/the-weekender/sir-michael-caine-star-of-hannah-and-her-sisters-alfie-dies-at-93-report/",
+    "Sir Michael Caine, star of 'Hannah and Her Sisters,' 'Alfie,' dies at 93"
+   ],
+   [
+    "Breitbart",
+    "1 Dec",
+    "https://www.breitbart.com/entertainment/2026/12/01/michael-caine-oscar-winning-star-of-hannah-and-her-sisters-batman-alfie-dies-at-93/",
+    "Michael Caine, Oscar-Winning Star of ‘Hannah and Her Sisters’, 'Batman,' 'Alfie,’ Dies at 93"
+   ],
+   [
+    "WJW - Cleveland News",
+    "1 Dec",
+    "https://fox8.com/news/beloved-actor-michael-caine-known-for-dark-knight-trilogy-alfie-dies-at-93-report/",
+    "Beloved actor Michael Caine, known for 'Dark Knight' trilogy, 'Alfie', dies at 93: reports"
+   ],
+   [
+    "Dawn",
+    "1 Dec",
+    "https://www.dawn.com/news/2048360/michael-caine-the-cockney-who-conquered-hollywood-dies-at-93-independent-reports",
+    "Michael Caine, the Cockney who conquered Hollywood, dies at 93, Independent reports"
+   ],
+   [
+    "WANE - Fort Wayne News",
+    "1 Dec",
+    "https://www.wane.com/entertainment-news/sir-michael-caine-star-of-hannah-and-her-sisters-alfie-dies-at-93-report/",
+    "Sir Michael Caine, star of 'Hannah and Her Sisters,' 'Alfie,' dies at 93"
+   ],
+   [
+    "7NEWS",
+    "1 Dec",
+    "https://7news.com.au/entertainment/celebrity/sir-michael-caine-italian-job-and-batman-actor-dies-aged-93-c-23239832",
+    "Sir Michael Caine: Italian Job and Batman actor dies aged 93"
+   ],
+   [
+    "Hull Daily Mail",
+    "1 Dec",
+    "https://www.hulldailymail.co.uk/news/uk-world-news/acting-legend-sir-michael-caine-11263159",
+    "Acting legend Sir Michael Caine dies, aged 93"
+   ],
+   [
+    "Birmingham Mail",
+    "1 Dec",
+    "https://www.birminghammail.co.uk/whats-on/whats-on-news/sir-michael-caine-dead-93-34995930",
+    "Sir Michael Caine dead at 93 as Britain mourns cinema giant"
+   ],
+   [
+    "Marginal Revolution",
+    "1 Dec",
+    "https://marginalrevolution.com/marginalrevolution/2026/12/michael-caine-rip.html?utm_source=rss&utm_medium=rss&utm_campaign=michael-caine-rip",
+    "Michael Caine, RIP"
+   ],
+   [
+    "Las Vegas Review Journal",
+    "1 Dec",
+    "https://www.reviewjournal.com/news/nation-and-world/oscar-winning-actor-michael-caine-dies-at-93-3921192/",
+    "Oscar-winning actor Michael Caine dies at 93"
+   ],
+   [
+    "Williamsport Sun-Gazette",
+    "1 Dec",
+    "https://www.sungazette.com/uncategorized/2026/12/michael-caine-the-oscar-winning-actor-whose-career-spanned-nearly-8-decades-has-died-at-93/",
+    "Michael Caine, the Oscar-winning actor whose career spanned nearly 8 decades, has died at 93"
+   ],
+   [
+    "The Conversation",
+    "1 Dec",
+    "https://theconversation.com/michael-caine-blew-the-bloody-doors-off-charming-complex-and-very-colourful-237466",
+    "Michael Caine ‘blew the bloody doors off’: charming, complex and very colourful"
+   ],
+   [
+    "Independent Online",
+    "1 Dec",
+    "https://iol.co.za/news/world/2026-12-01-oscar-winner-michael-caine-dead-at-93-us-media/",
+    "Oscar-winner Michael Caine dead at 93"
+   ],
+   [
+    "The Scotsman",
+    "1 Dec",
+    "https://www.scotsman.com/news/sir-michael-caine-dies-aged-93-9386337",
+    "Michael Caine dead: Screen legend dies at age of 93"
+   ],
+   [
+    "MyLondon",
+    "1 Dec",
+    "https://www.mylondon.news/news/celebs/sir-michael-caine-dead-93-34996066",
+    "Sir Michael Caine dead at 93 as family confirms passing of legendary London-born actor"
+   ],
+   [
+    "France 24",
+    "1 Dec",
+    "https://www.france24.com/en/culture/20261201-british-actor-and-oscar-winner-michael-caine-dies-at-93",
+    "🔴 British Oscar-winning actor Michael Caine dies at 93"
+   ],
+   [
+    "Nottinghamshire Post",
+    "1 Dec",
+    "https://www.nottinghampost.com/news/celebs-tv/sir-michael-caine-dead-aged-11263183",
+    "Sir Michael Caine dies aged 93 as family confirms death of legendary British actor"
+   ],
+   [
+    "The West Australian",
+    "1 Dec",
+    "https://thewest.com.au/entertainment/uk-actor-michael-caine-dies-at-the-age-of-93-c-23239850",
+    "UK actor Michael Caine dies at the age of 93"
+   ],
+   [
+    "Twitchy",
+    "1 Dec",
+    "https://twitchy.com/samj/2026/12/01/michael-caine-passes-away-he-was-93-n2434940",
+    "English Actor Michael Caine Has Passed Away. He Was 93."
+   ],
+   [
+    "Evening Standard",
+    "1 Dec",
+    "https://www.standard.co.uk/showbiz/michael-caine-dead-cause-age-b1307251.html",
+    "Michael Caine death: Legendary actor dies at 93 ‘surrounded by family’"
+   ],
+   [
+    "Inc.com",
+    "1 Dec",
+    "https://www.inc.com/marc-berman/michael-caine-dead-93-obituary/91444812",
+    "Michael Caine Dead at 93: His 6-Decade Career Offers a Lesson in Reinvention"
+   ],
+   [
+    "Newstalk ZB",
+    "1 Dec",
+    "https://www.newstalkzb.co.nz/news/entertainment/sir-michael-caine-british-legendary-star-of-screen-dies-at-93/",
+    "Sir Michael Caine, British legendary star of screen, dies at 93"
+   ],
+   [
+    "North Wales Live",
+    "1 Dec",
+    "https://www.dailypost.co.uk/news/north-wales-news/sir-michael-caine-dies-peacefully-34996159",
+    "Sir Michael Caine dies peacefully aged 93"
+   ],
+   [
+    "Conservative Review",
+    "1 Dec",
+    "https://www.conservativereview.com/legendary-actor-michael-caine-dies-at-age-93-2678586344.html",
+    "Legendary actor Michael Caine dies at age 93"
+   ],
+   [
+    "The Journal",
+    "1 Dec",
+    "https://www.thejournal.ie/michael-caine-death-7244335-Dec2026/",
+    "Screen icon Michael Caine has died aged 93"
+   ],
+   [
+    "BBC News",
+    "1 Dec",
+    "https://www.bbc.co.uk/news/articles/cqqnkze7xzwo?at_medium=RSS&at_campaign=rss",
+    "Sir Michael Caine: Extraordinary life of an icon of British cinema"
+   ],
+   [
+    "Belfast Telegraph",
+    "1 Dec",
+    "https://www.belfasttelegraph.co.uk/entertainment/news/the-italian-job-and-dark-knight-star-sir-michael-caine-dies-at-93/a/165402991.html",
+    "The Italian Job and Dark Knight star Sir Michael Caine dies at 93"
+   ],
+   [
+    "Business Insider",
+    "1 Dec",
+    "https://www.businessinsider.com/michael-caine-dead-obituary",
+    "Oscar-winning actor Michael Caine dead at 93"
+   ],
+   [
+    "Daily Mirror",
+    "1 Dec",
+    "https://www.mirror.co.uk/news/uk-news/michael-caine-dead-sir-life-37934693",
+    "Michael Caine said he'd lived 'the best possible life I could have thought of'"
+   ],
+   [
+    "CNBC",
+    "1 Dec",
+    "https://www.cnbc.com/2026/12/01/michael-caine-the-oscar-winning-actor-whose-career-spanned-nearly-8-decades-has-died-at-93.html",
+    "Michael Caine, the Oscar-winning actor whose career spanned nearly 8 decades, has died at 93"
+   ],
+   [
+    "TechRadar",
+    "1 Dec",
+    "https://www.techradar.com/entertainment/tv-shows/how-to-watch-michael-caine-movies",
+    "How to watch Michael Caine Movies"
+   ],
+   [
+    "Channel 4 News",
+    "1 Dec",
+    "https://www.channel4.com/news/sir-michael-caine-hollywood-legend-remembered",
+    "Sir Michael Caine: Hollywood legend remembered"
+   ],
+   [
+    "Forbes",
+    "1 Dec",
+    "https://www.forbes.com/sites/desjahaltvater/2026/12/01/10-michael-caine-films-that-explain-his-hollywood-legacy/",
+    "10 Must-See Michael Caine Movies"
+   ],
+   [
+    "Daily Mail",
+    "1 Dec",
+    "https://www.dailymail.com/tvshowbiz/article-16336677/What-favourite-Sir-Michael-Caine-movie-Vote-Italian-Job-Man-King-following-death-aged-93.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+    "What is your favourite Sir Michael Caine movie? Vote for YOURS now - From The Italian Job to The Man Who Would Be King - following his death aged 93"
+   ],
+   [
+    "Military.com",
+    "1 Dec",
+    "https://www.military.com/michael-caine-dies-at-93-how-the-korean-war-shaped-actor-hollywood-career",
+    "Michael Caine Dies at 93: The 'Dark Knight' Actor Fought Alongside US Troops in Korea"
+   ],
+   [
+    "Greek Reporter",
+    "1 Dec",
+    "https://greekreporter.com/2026/12/01/michael-caine-dies-oscar-winning-actor/",
+    "Oscar-Winning Actor Michael Caine Dies at 93"
+   ],
+   [
+    "We Got This Covered",
+    "1 Dec",
+    "https://wegotthiscovered.com/news/michael-caines-family-says-the-oscar-winner-died-at-home-at-93-surrounded-by-his-beloved-wife-shakira-his-children-and-grandchildren/",
+    "Michael Caine’s family says the Oscar winner died at home at 93, surrounded by his ‘beloved wife, Shakira,’ his children, and grandchildren"
+   ],
+   [
+    "Daily Maverick",
+    "1 Dec",
+    "https://www.dailymaverick.co.za/article/2026-12-01-michael-caine-the-cockney-who-conquered-hollywood-dies-at-93/",
+    "Michael Caine, the Cockney who conquered Hollywood, dies at 93"
+   ],
+   [
+    "The US Sun",
+    "1 Dec",
+    "https://www.the-sun.com/entertainment/17386798/sir-michael-caine-legendary-film-career/",
+    "From Zulu and The Italian Job to Get Carter, legendary Sir Michael Caine sprinkled magic on every film he touched"
+   ],
+   [
+    "PBS NewsHour",
+    "1 Dec",
+    "https://www.pbs.org/newshour/show/remembering-cinema-icon-michael-caine-and-his-extraordinary-career",
+    "Remembering cinema icon Michael Caine and his extraordinary career"
+   ],
+   [
+    "Rappler",
+    "2 Dec",
+    "https://www.rappler.com/people/obituary/oscar-winner-british-actor-michael-caine-dies/",
+    "Oscar-winning British actor Michael Caine dies at 93"
+   ],
+   [
+    "CBS News",
+    "2 Dec",
+    "https://www.cbsnews.com/news/michael-caine-dies-age-93-oscar-actor/",
+    "Michael Caine, 2-time Oscar-winning actor, dies at age 93"
+   ],
+   [
+    "ABC7chicago.com",
+    "2 Dec",
+    "https://abc7chicago.com/story/michael-caine-celebrated-oscar-winning-actor-dies-93/20107225/",
+    "Michael Caine, celebrated Oscar-winning actor, dies at 93"
+   ],
+   [
+    "ABC7 New York",
+    "2 Dec",
+    "https://abc7ny.com/story/michael-caine-celebrated-oscar-winning-actor-dies-93/20107225/",
+    "Michael Caine, celebrated Oscar-winning actor, dies at 93"
+   ],
+   [
+    "KABC - Los Angeles News",
+    "2 Dec",
+    "https://abc7.com/story/michael-caine-celebrated-oscar-winning-actor-dies-93/20107225/",
+    "Michael Caine, celebrated Oscar-winning actor, dies at 93"
+   ],
+   [
+    "Time",
+    "2 Dec",
+    "https://time.com/article/2026/12/02/michael-caine-remembrance-legacy/",
+    "There Were So Many Versions of Michael Caine to Love"
+   ]
+  ],
+  "trump-claims-shared-views-eisenkot-iran-policy": [
+   [
+    "Haaretz",
+    "30 Nov",
+    "https://www.haaretz.com/israel-news/israel-security/2026-11-30/ty-article/.premium/bennetts-rebellion-poses-a-bigger-threat-to-eisenkot-than-netanyahu/000001a2-292b-d763-a5aa-69bf3f7c0000",
+    "Netanyahu talked up war with Iran. Eisenkot didn't blink"
+   ],
+   [
+    "Axios",
+    "30 Nov",
+    "https://www.axios.com/2026/11/30/trump-netanyahu-iran-strikes-new-government",
+    "Trump to Axios: Israel shouldn't attack Iran before new government is formed"
+   ],
+   [
+    "MercoPress",
+    "30 Nov",
+    "https://en.mercopress.com/2026/11/30/netanyahu-presses-trump-for-a-new-strike-on-iran-before-democrats-take-control-of-congress?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+    "Netanyahu presses Trump for a new strike on Iran before Democrats take control of Congress"
+   ],
+   [
+    "End Time Headlines",
+    "30 Nov",
+    "https://endtimeheadlines.org/2026/11/trump-tells-netanyahu-to-stand-down-on-iran-strikes-until-israel-forms-stable-government/",
+    "Trump Tells Netanyahu to Stand Down on Iran Strikes Until Israel Forms Stable Government"
+   ],
+   [
+    "Legal Insurrection",
+    "30 Nov",
+    "https://legalinsurrection.com/2026/11/eisenkot-echoes-trump-remarks-says-no-strikes-on-iran-until-new-govt-forms/?utm_source=rss&utm_medium=rss&utm_campaign=eisenkot-echoes-trump-remarks-says-no-strikes-on-iran-until-new-govt-forms",
+    "Eisenkot Echoes Trump Remarks, Says No Strikes On Iran Until New Govt Forms"
+   ],
+   [
+    "The Hindu",
+    "1 Dec",
+    "https://www.thehindu.com/news/international/israels-eisenkot-clinches-first-coalition-agreement-in-bid-to-form-government/article71740200.ece",
+    "Israel’s Eisenkot clinches first coalition agreement in bid to form government"
+   ],
+   [
+    "The Express Tribune",
+    "1 Dec",
+    "https://tribune.com.pk/story/2643292/iran-condemns-bessents-remarks-accuses-us-of-economic-terrorism",
+    "Trump says on 'same wavelength' as Eisenkot on Iran"
+   ],
+   [
+    "Iran International",
+    "1 Dec",
+    "https://www.iranintl.com/en/202612016142",
+    "Netanyahu struggles to secure backing for renewed Iran strikes"
+   ],
+   [
+    "Daily Maverick",
+    "1 Dec",
+    "https://www.dailymaverick.co.za/article/2026-12-01-israels-eisenkot-speaks-with-trump-as-coalition-talks-gain-steam/",
+    "Israel’s Eisenkot speaks with Trump as coalition talks gain steam"
+   ],
+   [
+    "Dawn",
+    "1 Dec",
+    "https://www.dawn.com/news/2048337/israels-eisenkot-speaks-to-trump-as-netanyahu-plans-last-stand",
+    "Israel's Eisenkot speaks to Trump as Netanyahu plans last stand"
+   ],
+   [
+    "Fox News",
+    "1 Dec",
+    "https://www.foxnews.com/world/netanyahu-step-away-striking-iran-failing-get-us-support-report-says",
+    "Netanyahu a 'step away' from striking Iran before failing to get US support, report says"
+   ],
+   [
+    "Euronews",
+    "1 Dec",
+    "https://www.euronews.com/2026/12/01/israels-gadi-eisenkot-agrees-coalition-deal-with-key-partners-his-yashar-party-says",
+    "Israel's Gadi Eisenkot agrees coalition deal with key partners, his Yashar party says"
+   ],
+   [
+    "The Jerusalem Post",
+    "1 Dec",
+    "https://www.jpost.com/israel-news/politics-and-diplomacy/article-916727",
+    "Bennett’s B’Yachad signs coalition deal with Yashar, bringing Eisenkot closer to forming gov't"
+   ],
+   [
+    "Jewish News Syndicate",
+    "1 Dec",
+    "https://www.jns.org/news/israel-news/eisenkot-says-bloc-agreed-on-coalition-deals-moves-to-form-government",
+    "Eisenkot says bloc agreed on coalition deals, will move to form government 'promptly'"
+   ],
+   [
+    "India Today",
+    "1 Dec",
+    "https://www.indiatoday.in/world/story/israel-gadi-eisenkot-seals-coalition-deal-with-netanyahu-rivals-to-form-unity-government-3051436-2026-12-01?utm_source=rss",
+    "Eisenkot seals coalition deal with Netanyahu's rivals to form unity govt in Israel"
+   ],
+   [
+    "Political Wire",
+    "1 Dec",
+    "https://politicalwire.com/2026/12/01/israels-eisenkot-poised-to-form-new-government/",
+    "Israel’s Eisenkot Poised to Form New Government"
+   ],
+   [
+    "CBS News",
+    "1 Dec",
+    "https://www.cbsnews.com/news/gadi-eizenkot-israel-coalition-government-netanyahu/",
+    "Israeli opposition leader says deal reached to form new government"
+   ],
+   [
+    "The New York Times",
+    "1 Dec",
+    "https://www.nytimes.com/2026/12/01/world/middleeast/netanyahu-eisenkot-iran.html",
+    "Will Israel Get a New Prime Minister, or Will There Be New Strikes on Iran?"
+   ],
+   [
+    "The West Australian",
+    "1 Dec",
+    "https://thewest.com.au/politics/eisenkot-nears-pm-role-in-israel-after-striking-deals-c-23239886",
+    "Eisenkot nears PM role in Israel after striking deals"
+   ],
+   [
+    "Times of India",
+    "1 Dec",
+    "https://timesofindia.indiatimes.com/world/us/not-looking-for-agreement-donald-trump-rules-out-deal-with-iran/articleshow/136344929.cms",
+    "'Not looking for agreement': Donald Trump rules out deal with Iran"
+   ],
+   [
+    "NDTV",
+    "1 Dec",
+    "https://www.ndtv.com/world-news/were-on-same-wavelength-donald-trump-on-israeli-opposition-leader-gadi-eisenkot-12404066#publisher=newsstand",
+    "\"We're On Same Wavelength\": Trump On Israeli Opposition Leader Gadi Eisenkot"
+   ],
+   [
+    "Hindustan Times",
+    "1 Dec",
+    "https://www.hindustantimes.com/world-news/us-news/trump-seeks-long-term-end-to-iran-war-says-tehrans-military-and-economy-in-very-bad-shape-101796143564054.html",
+    "Trump seeks 'long-term' end to Iran war, says Tehran's military and economy in 'very bad shape'"
+   ],
+   [
+    "BizPac Review",
+    "1 Dec",
+    "https://www.bizpacreview.com/2026/12/01/netanyahu-could-be-ousted-within-days-as-opposition-leader-strikes-coalition-deal-1669449/",
+    "Netanyahu could be ousted within days as opposition leader strikes coalition deal"
+   ],
+   [
+    "Daily Caller",
+    "1 Dec",
+    "https://dailycaller.com/2026/12/01/benjamin-netanyahu-gadi-eisenkot-coalition-deal-trump-call",
+    "Netanyahu Could Be Ousted Within Days As Opposition Leader Strikes Coalition Deal"
+   ],
+   [
+    "RedState",
+    "1 Dec",
+    "https://redstate.com/wardclark/2026/12/01/trumps-message-to-iran-were-done-looking-for-a-deal-n2210006",
+    "Trump's Message to Iran: We're Done Looking for a Deal"
+   ],
+   [
+    "ABC News (US)",
+    "1 Dec",
+    "https://abcnews.com/International/live-updates/iran-live-updates-centcom-claims-strike-iranian-minelaying/?id=138525913",
+    "Iran live updates: Trump says US 'not looking' for agreement with Iran"
+   ],
+   [
+    "The Guardian",
+    "1 Dec",
+    "https://www.theguardian.com/world/2026/dec/01/trump-says-he-and-eisenkot-on-same-wavelength-after-first-direct-talks",
+    "Trump hails talks with Eisenkot as Israeli opposition leader closes in on coalition deal"
+   ],
+   [
+    "Breitbart",
+    "1 Dec",
+    "https://www.breitbart.com/politics/2026/12/01/israels-gadi-eisenkot-secures-coalition-deals-moves-to-oust-benjamin-netanyahu-pm-calls-for-mass-protest/",
+    "Israel’s Gadi Eisenkot Secures Coalition Deals, Moves to Oust Benjamin Netanyahu — PM Calls for Mass Protest"
+   ],
+   [
+    "Las Vegas Review Journal",
+    "1 Dec",
+    "https://www.reviewjournal.com/news/politics-and-government/trump-says-he-and-israeli-opposition-leader-eisenkot-are-on-the-same-wavelength-on-iran-3921242/",
+    "Trump says he and Israeli opposition leader Eisenkot are on the ‘same wavelength’ on Iran"
+   ],
+   [
+    "NewsNation",
+    "1 Dec",
+    "https://www.newsnationnow.com/politics/trump-eisenkot-israeli-government/",
+    "Trump calls Eisenkot about forming Israeli government"
+   ],
+   [
+    "Al Jazeera English",
+    "1 Dec",
+    "https://www.aljazeera.com/video/newsfeed/2026/12/1/very-good-conversation-eisenkot-and-trump-speak-by-phone-2?traffic_source=rss",
+    "‘Very good conversation’: Eisenkot and Trump speak by phone"
+   ],
+   [
+    "The New American",
+    "1 Dec",
+    "https://thenewamerican.com/world-news/eisenkot-closes-in-on-government-as-netanyahu-fights-to-hold-on/",
+    "Eisenkot Says Coalition Deals Are Done, Moves to Unseat Netanyahu"
+   ],
+   [
+    "Financial Times",
+    "1 Dec",
+    "https://www.ft.com/content/56bce659-c810-49de-ad06-dd5ea245cd5c?syn-25a6b1a6=1",
+    "Eisenkot moves closer to forming government after coalition deals"
+   ],
+   [
+    "Middle East Eye",
+    "1 Dec",
+    "https://www.middleeasteye.net/live-blog/live-blog-update/trump-says-he-and-eisenkot-have-same-views-iran",
+    "Trump says he and Eisenkot have ‘same views’ on Iran"
+   ],
+   [
+    "The Hill",
+    "1 Dec",
+    "https://thehill.com/policy/international/6252331-eisenkot-israel-government-formation-plans/",
+    "Trump, after call, says he’s on ‘same wavelength’ on Iran as Israel’s Gadi Eisenkot"
+   ],
+   [
+    "Daily Mail",
+    "1 Dec",
+    "https://www.dailymail.com/news/article-16335815/Is-end-Netanyahu-Rival-Israeli-coalition-bloc-says-shortly-form-new-government.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+    "Is this the end for Netanyahu? Rival Israeli coalition bloc says it will form new government as Trump hails Gadi Eisenkot 'a good man' after phone call"
+   ],
+   [
+    "Washington Post",
+    "1 Dec",
+    "https://www.washingtonpost.com/world/2026/12/01/israeli-opposition-parties-near-final-agreement-coalition-oust-netanyahu/",
+    "Israeli opposition parties near final agreement on coalition to oust Netanyahu"
+   ],
+   [
+    "PBS NewsHour",
+    "1 Dec",
+    "https://www.pbs.org/newshour/show/israeli-opposition-leader-says-bloc-ready-to-form-new-government",
+    "Israeli opposition leader says bloc ready to form new government"
+   ],
+   [
+    "Japan Times",
+    "2 Dec",
+    "https://www.japantimes.co.jp/news/2026/12/02/world/politics/israel-eisenkot-deal-netanyahu/",
+    "Israel’s Eisenkot nears government deal that could oust Netanyahu"
+   ],
+   [
+    "Rappler",
+    "2 Dec",
+    "https://www.rappler.com/world/middle-east/israel-eisenkot-government-deal-oust-netanyahu/",
+    "Israel’s Eisenkot nears government deal that could oust Netanyahu"
+   ]
+  ],
+  "drunk-passenger-squatted-exposed-herself-flight-jailed": [
+   [
+    "Evening Standard",
+    "1 Dec",
+    "https://www.standard.co.uk/news/crime/tui-orlando-manchester-halifax-west-yorkshire-b1307222.html",
+    "Jail for drunk holiday flight ‘flasher’"
+   ],
+   [
+    "Yorkshire Post",
+    "1 Dec",
+    "https://www.yorkshirepost.co.uk/news/crime/drunk-halifax-woman-who-flashed-packed-holiday-jet-is-jailed-9385785",
+    "Drunk Halifax woman who ‘flashed’ packed holiday jet is jailed"
+   ],
+   [
+    "Metro",
+    "1 Dec",
+    "https://metro.co.uk/2026/12/01/drunk-passenger-squatted-exposed-flight-jailed-10-months-29830850/",
+    "Drunk passenger who squatted and exposed herself on flight jailed for 10 months"
+   ],
+   [
+    "Irish Mirror",
+    "1 Dec",
+    "https://www.irishmirror.ie/news/world-news/woman-banned-tui-life-after-37933974",
+    "Families' Orlando holiday flight descends into chaos after woman exposes herself"
+   ],
+   [
+    "Birmingham Mail",
+    "1 Dec",
+    "https://www.birminghammail.co.uk/news/midlands-news/drunk-birmingham-flight-flasher-jailed-34995400",
+    "Drunk Birmingham flight flasher jailed for pulling down shorts and pants"
+   ],
+   [
+    "PlymouthLive",
+    "1 Dec",
+    "https://www.plymouthherald.co.uk/news/uk-world-news/drunk-woman-exposes-herself-tui-11263061",
+    "Drunk woman exposes herself on TUI flight to Orlando forcing pilot to divert"
+   ],
+   [
+    "Liverpool Echo",
+    "1 Dec",
+    "https://www.liverpoolecho.co.uk/news/uk-world-news/drunk-woman-pulled-down-pants-34995115",
+    "Drunk woman pulled down her pants and exposed herself on Tui flight"
+   ],
+   [
+    "BBC News",
+    "1 Dec",
+    "https://www.bbc.co.uk/news/articles/cqzr5k3mdm88o?at_medium=RSS&at_campaign=rss",
+    "Drunk mum who exposed herself on flight jailed"
+   ],
+   [
+    "Daily Mail",
+    "1 Dec",
+    "https://www.dailymail.com/news/article-16336187/Drunk-passenger-pulled-underwear-packed-plane-Florida-jailed-10-months.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+    "Drunk passenger who pulled down underwear on packed plane to Florida is jailed for ten months"
+   ],
+   [
+    "North Wales Live",
+    "1 Dec",
+    "https://www.dailypost.co.uk/news/north-wales-news/woman-who-pulled-down-shorts-34996198",
+    "Woman who pulled down her shorts and pants on Tui flight jailed"
+   ],
+   [
+    "GB News",
+    "1 Dec",
+    "https://www.gbnews.com/news/drunk-mum-jailed-flashing-horrified-families-packed-flight-disney-world",
+    "Drunk mum jailed after pulling down her underwear and flashing horrified families on packed flight to Disney World"
+   ]
+  ],
+  "climate-change-increased-likelihood-intensity-current-el": [
+   [
+    "The Guardian",
+    "1 Dec",
+    "https://www.theguardian.com/environment/2026/dec/02/global-heating-makes-current-el-nino-six-times-more-likely-and-more-intense-study-finds",
+    "Global heating makes current El Niño six times more likely and more intense, study finds"
+   ],
+   [
+    "Carbon Brief",
+    "1 Dec",
+    "https://www.carbonbrief.org/climate-change-has-made-powerful-el-nino-6-5-times-more-likely",
+    "Climate change has made powerful El Niño ‘6.5 times more likely’"
+   ],
+   [
+    "Daily Mail",
+    "1 Dec",
+    "https://www.dailymail.com/sciencetech/article-16335647/Scientists-blame-climate-change-Super-El-Nino.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+    "Scientists blame climate change for Super El Niño: Record-breaking weather event was made 6 TIMES more likely by global warming"
+   ],
+   [
+    "Phys.org",
+    "1 Dec",
+    "https://phys.org/news/2026-12-climate-potentially-el-nio.html",
+    "Climate change makes a potentially record-breaking El Niño about six times as likely, study finds"
+   ]
+  ],
+  "house-passes-bill-compel-release-jeffrey-epstein": [
+   [
+    "The Hill",
+    "1 Dec",
+    "https://thehill.com/homenews/house/6250605-massie-epstein-transparency-act-vote/",
+    "Massie: Epstein Files Transparency Act II vote ‘likely’ on Tuesday"
+   ],
+   [
+    "CityNews Toronto",
+    "1 Dec",
+    "https://toronto.citynews.ca/2026/12/01/house-is-voting-on-a-bill-to-compel-the-release-of-more-epstein-records/",
+    "House passes bill to compel the release of more Epstein records"
+   ],
+   [
+    "Political Wire",
+    "1 Dec",
+    "https://politicalwire.com/2026/12/01/house-to-vote-on-another-epstein-files-transparency-bill/",
+    "House to Vote On Another Epstein Files Transparency Bill"
+   ],
+   [
+    "Axios",
+    "1 Dec",
+    "https://www.axios.com/2026/12/01/epstein-files-trump-massie-khanna-house-vote",
+    "House passes new bill to release Epstein files"
+   ],
+   [
+    "Bloomberg",
+    "1 Dec",
+    "https://www.bloomberg.com/news/articles/2026-12-01/new-epstein-disclosure-bill-passes-house-in-rebuke-to-trump-doj",
+    "New Epstein Disclosure Bill Passes House in Rebuke to DOJ"
+   ],
+   [
+    "The Guardian US",
+    "1 Dec",
+    "https://www.theguardian.com/us-news/2026/dec/01/house-epstein-files-transparency-act-ii",
+    "House passes second Epstein files transparency bill"
+   ],
+   [
+    "BizPac Review",
+    "1 Dec",
+    "https://www.bizpacreview.com/2026/12/01/house-passes-another-epstein-files-bill-1669464/",
+    "House passes another Epstein files bill"
+   ],
+   [
+    "Washington Examiner",
+    "1 Dec",
+    "https://www.washingtonexaminer.com/news/house/4819373/house-passes-second-epstein-files-bill/",
+    "House passes second Epstein files bill almost unanimously"
+   ],
+   [
+    "Hindustan Times",
+    "1 Dec",
+    "https://www.hindustantimes.com/world-news/us-news/us-house-overwhelmingly-approves-second-bill-seeking-release-of-more-epstein-files-101796166361768.html",
+    "US House overwhelmingly approves second bill seeking release of more Epstein files"
+   ],
+   [
+    "Daily Caller",
+    "1 Dec",
+    "https://dailycaller.com/2026/12/01/epstein-files-transparency-act-ii-thomas-massie",
+    "House Passes Another Epstein Files Bill"
+   ],
+   [
+    "The Hindu",
+    "1 Dec",
+    "https://www.thehindu.com/news/international/us-house-approves-bill-to-force-release-of-more-epstein-files/article71766965.ece",
+    "U.S. House approves Bill to force release of more Epstein files"
+   ],
+   [
+    "PBS NewsHour",
+    "1 Dec",
+    "https://www.pbs.org/newshour/politics/house-overwhelmingly-passes-bill-to-compel-the-release-of-more-epstein-records",
+    "House overwhelmingly passes bill to compel the release of more Epstein records"
+   ],
+   [
+    "Middle East Eye",
+    "1 Dec",
+    "https://www.middleeasteye.net/live-blog/live-blog-update/us-house-overwhelmingly-passes-bill-release-more-epstein-files",
+    "US House overwhelmingly passes bill to release more Epstein files"
+   ],
+   [
+    "The West Australian",
+    "1 Dec",
+    "https://thewest.com.au/news/crime/us-house-passes-bill-to-release-more-epstein-files-c-23240612",
+    "US House passes bill to release more Epstein files"
+   ],
+   [
+    "Off The Press",
+    "1 Dec",
+    "https://offthepress.com/r/186915?c=rss",
+    "House passes another Epstein files bill"
+   ],
+   [
+    "Newsweek",
+    "2 Dec",
+    "https://www.newsweek.com/full-list-of-house-republicans-who-voted-against-epstein-files-bill-12784577",
+    "Full List of House Republicans Who Voted Against Epstein Files Bill"
+   ],
+   [
+    "India Today",
+    "2 Dec",
+    "https://www.indiatoday.in/world/story/us-house-passes-bill-419-4-to-compel-release-of-more-epstein-files-3051702-2026-12-02?utm_source=rss",
+    "US House passes bill to force release of more Epstein files"
+   ],
+   [
+    "NDTV",
+    "2 Dec",
+    "https://www.ndtv.com/world-news/us-house-passes-bill-to-compel-release-of-more-epstein-records-12404563#publisher=newsstand",
+    "US House Passes Bill To Compel Release Of More Epstein Records"
+   ],
+   [
+    "Daily Mail",
+    "2 Dec",
+    "https://www.dailymail.com/news/article-16337557/Republicans-Trump-DOJ-withheld-Epstein-files.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+    "Republicans defy Trump's DOJ in crushing vote to let Congress sue for withheld Epstein files ... with four conspicuous 'no' votes"
+   ],
+   [
+    "ABC7chicago.com",
+    "2 Dec",
+    "https://abc7chicago.com/story/house-vote-2nd-epstein-files-transparency-bill-seeking-release-more/20107397/",
+    "House to vote on 2nd Epstein files transparency bill, seeking release of more files"
+   ],
+   [
+    "ABC7 New York",
+    "2 Dec",
+    "https://abc7ny.com/story/house-vote-2nd-epstein-files-transparency-bill-seeking-release-more/20107397/",
+    "House to vote on 2nd Epstein files transparency bill, seeking release of more files"
+   ],
+   [
+    "KABC - Los Angeles News",
+    "2 Dec",
+    "https://abc7.com/story/house-vote-2nd-epstein-files-transparency-bill-seeking-release-more/20107397/",
+    "House to vote on 2nd Epstein files transparency bill, seeking release of more files"
+   ],
+   [
+    "The Straits Times",
+    "2 Dec",
+    "https://www.straitstimes.com/world/united-states/us-house-approves-bill-to-force-release-of-more-epstein-files",
+    "US House approves Bill to force release of more Epstein files"
+   ],
+   [
+    "WFLA - Tampa Bay",
+    "2 Dec",
+    "https://www.wfla.com/news/national/house-passes-epstein-files-transparency-act-ii/",
+    "House passes Epstein Files Transparency Act II"
+   ],
+   [
+    "WJW - Cleveland News",
+    "2 Dec",
+    "https://fox8.com/news/house-passes-epstein-files-transparency-act-ii/",
+    "House passes Epstein Files Transparency Act II"
+   ]
+  ],
+  "amber-weather-warning-rain-flood": [
+   [
+    "North Wales Live",
+    "30 Nov",
+    "https://www.dailypost.co.uk/news/north-wales-news/rain-wind-live-weather-wales-34984168",
+    "Travel disruption as heavy rain and strong wind warnings for North Wales"
+   ],
+   [
+    "HuffPost UK",
+    "1 Dec",
+    "https://www.huffingtonpost.co.uk/entry/amber-weather-warning-rain-flood_uk_6b0eb2afe4b06187a5456a97",
+    "Amber Weather Warning: Where It Will Rain And Flood In The UK This Week"
+   ],
+   [
+    "Stoke-On-Trent Live",
+    "1 Dec",
+    "https://www.stokesentinel.co.uk/news/stoke-on-trent-news/hours-heavy-rain-stoke-trent-11262437",
+    "Hours of heavy rain for Stoke-on-Trent as Met Office issues UK amber warning"
+   ],
+   [
+    "Metro",
+    "1 Dec",
+    "https://metro.co.uk/2026/12/01/one-four-homes-risk-flooding-2050-prepare-this-weeks-heavy-rain-29829946/",
+    "One in four homes at risk of flooding by 2050 — how to prepare for this week’s heavy rain"
+   ],
+   [
+    "Evening Standard",
+    "1 Dec",
+    "https://www.standard.co.uk/news/environment/met-office-scotland-scottish-fire-and-rescue-service-highlands-perth-b1307260.html",
+    "Parts of Kilmarnock remain flooded as west of Scotland faces more rain"
+   ],
+   [
+    "Belfast Telegraph",
+    "1 Dec",
+    "https://www.belfasttelegraph.co.uk/news/uk/parts-of-kilmarnock-remain-flooded-as-west-of-scotland-faces-more-rain/a/165400835.html",
+    "Parts of Kilmarnock remain flooded as west of Scotland faces more rain"
+   ],
+   [
+    "Bristol Post",
+    "1 Dec",
+    "https://www.bristolpost.co.uk/news/bristol-news/heavy-rain-hit-west-country-11261910",
+    "Heavy rain to hit West Country hard overnight - updates"
+   ]
+  ],
+  "house-sends-landmark-permitting-reform-bill-trumps": [
+   [
+    "The Guardian",
+    "1 Dec",
+    "https://www.theguardian.com/us-news/2026/nov/20/what-to-know-permitting-bill-energy-passed",
+    "What to know about the US permitting bill, from datacenters to Trump’s arch"
+   ],
+   [
+    "The Hill",
+    "1 Dec",
+    "https://thehill.com/policy/energy-environment/6250766-permitting-reform-bill-baaja-house/",
+    "Permitting reform bill passes key procedural test in the House"
+   ],
+   [
+    "Axios",
+    "1 Dec",
+    "https://www.axios.com/2026/12/01/house-permitting-trump-fossil-fuels-climate-renewable-energy",
+    "The House sent a bill to President Trump's desk that would speed up energy permits"
+   ],
+   [
+    "Bloomberg",
+    "1 Dec",
+    "https://www.bloomberg.com/news/articles/2026-12-01/house-passes-landmark-permitting-overhaul-sending-bill-to-trump",
+    "House Passes Landmark Permitting Bill, Sending It to Trump"
+   ],
+   [
+    "BizPac Review",
+    "1 Dec",
+    "https://www.bizpacreview.com/2026/12/01/house-sends-major-permitting-reform-legislation-to-trumps-desk-1669466/",
+    "House sends major permitting reform legislation to Trump’s desk"
+   ],
+   [
+    "NBC News",
+    "1 Dec",
+    "https://www.nbcnews.com/politics/congress/house-passes-major-energy-projects-infrastructure-permitting-reform-rcna612247",
+    "House passes major bill to make it easier to build energy projects, sending it to Trump"
+   ],
+   [
+    "Daily Caller",
+    "1 Dec",
+    "https://dailycaller.com/2026/12/01/house-passes-permitting-reform-baaja-energy-prices",
+    "House Sends Major Permitting Reform Legislation To Trump’s Desk"
+   ],
+   [
+    "The Verge",
+    "1 Dec",
+    "https://www.theverge.com/policy/1048405/bipartisan-infrastructure-bill-baaja-passes-energy-data-centers",
+    "Congress passed a giant infrastructure bill"
+   ],
+   [
+    "Political Wire",
+    "1 Dec",
+    "https://politicalwire.com/2026/12/01/permitting-reform-has-passed-both-chambers-of-congress/",
+    "Permitting Reform Has Passed Both Chambers of Congress"
+   ],
+   [
+    "CNBC",
+    "1 Dec",
+    "https://www.cnbc.com/2026/12/01/baaja-permitting-bill-house-vote-trump.html",
+    "House passes BAAJA permitting bill sought by energy, tech sectors"
+   ],
+   [
+    "Off The Press",
+    "1 Dec",
+    "https://offthepress.com/r/186876?c=rss",
+    "House passes major permitting reform bill, sending legislation to Trump's desk"
+   ],
+   [
+    "PBS NewsHour",
+    "1 Dec",
+    "https://www.pbs.org/newshour/politics/house-passes-sweeping-overhaul-of-permitting-for-energy-and-infrastructure-projects",
+    "WATCH: House passes sweeping energy and permitting reform bill"
+   ],
+   [
+    "Politico",
+    "1 Dec",
+    "https://www.politico.com/live-updates/2026/12/01/congress/house-sends-landmark-permitting-reform-bill-to-trumps-desk-01187466",
+    "House sends landmark permitting reform bill to Trump's desk"
+   ],
+   [
+    "Forbes",
+    "1 Dec",
+    "https://www.forbes.com/sites/davidblackmon/2026/12/01/baaja-storms-across-the-finish-line/",
+    "BAAJA Storms Across The Finish Line"
+   ],
+   [
+    "Investors Business Daily",
+    "1 Dec",
+    "https://www.investors.com/news/baaja-republicans-pass-11th-hour-energy-bill-why-it-matters-investors/",
+    "Republicans Pass 11th-Hour Energy Bill: Why It Matters"
+   ],
+   [
+    "Fast Company",
+    "1 Dec",
+    "https://www.fastcompany.com/91651119/congress-permitting-bill-divided-climate-movement?partner=rss&amp;utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=rss+fastcompany&amp;utm_content=rss",
+    "Why Congress’s permitting bill has divided the climate movement"
+   ],
+   [
+    "Washington Examiner",
+    "1 Dec",
+    "https://www.washingtonexaminer.com/policy/energy-and-environment/4819419/46-democrats-joined-republicans-pass-permitting-reform-in-the-house/",
+    "The 46 Democrats who joined Republicans to pass permitting reform in the House"
+   ],
+   [
+    "Inside Climate News",
+    "1 Dec",
+    "https://insideclimatenews.org/news/01122026/bipartisan-permitting-bill-moves-through-congress/",
+    "Permitting Bill Clears Congress Amid Deep Divisions"
+   ],
+   [
+    "Techmeme",
+    "1 Dec",
+    "https://www.techmeme.com/261201/p55#a261201p55",
+    "The US House passes BAAJA, a permitting overhaul that would speed up energy projects and make data centers pay more for grid power; Trump said he would sign it (New York Times)"
+   ],
+   [
+    "RedState",
+    "1 Dec",
+    "https://redstate.com/sister-toldjah/2026/12/01/major-permitting-reform-bill-on-its-way-to-trumps-desk-after-house-passage-n2210013",
+    "Comprehensive Permitting Reform Bill on Its Way to Trump's Desk After House Passage"
+   ],
+   [
+    "Grist",
+    "2 Dec",
+    "https://grist.org/climate-energy/congress-passed-a-bill-that-speeds-up-clean-energy-environmentalists-hate-it/",
+    "Congress passed a bill that speeds up clean energy. Environmentalists hate it."
+   ],
+   [
+    "The Guardian US",
+    "2 Dec",
+    "https://www.theguardian.com/us-news/2026/dec/01/house-baaja-energy-bill",
+    "US House votes to pass sweeping reforms of federal permitting rules"
+   ],
+   [
+    "Breitbart",
+    "2 Dec",
+    "https://www.breitbart.com/politics/2026/12/01/house-easily-passes-trump-backed-permitting-reform-bill/",
+    "House Easily Passes Trump-Backed Permitting Reform Bill"
+   ],
+   [
+    "Mother Jones",
+    "2 Dec",
+    "https://www.motherjones.com/environment/2026/12/house-baaja-energy-clean-power-permit-reform-nepa-controversy/",
+    "Congress Passes Massive and Controversial Energy Permitting Bill"
+   ],
+   [
+    "Hot Air",
+    "2 Dec",
+    "https://hotair.com/tree-hugging-sister/2026/12/01/the-house-has-passed-the-permitting-bill-n3821514",
+    "The House Has Passed the Permitting Bill"
+   ]
+  ],
+  "west-bank-churches-attacked-surge-israeli-settler": [
+   [
+    "Haaretz",
+    "30 Nov",
+    "https://www.haaretz.com/israel-news/israel-crime/2026-11-30/ty-article/.premium/police-shin-bet-arrest-eight-israelis-over-group-inciting-west-bank-violence/000001a2-2b5d-d1b9-a9a6-ab5dcd800000",
+    "Israeli authorities arrest eight linked to West Bank settler violence"
+   ],
+   [
+    "BBC News",
+    "1 Dec",
+    "https://www.bbc.co.uk/news/articles/cv5y1pzre737o?at_medium=RSS&at_campaign=rss",
+    "The retired Israeli generals protecting Palestinians from West Bank settler attacks"
+   ],
+   [
+    "RTÉ News",
+    "1 Dec",
+    "https://www.rte.ie/news/middle-east/2026/1201/1601242-middle-east/",
+    "International outcry over West Bank church attacks"
+   ],
+   [
+    "Euronews",
+    "1 Dec",
+    "https://www.euronews.com/2026/12/01/israeli-settlers-set-fire-to-churches-and-priests-vehicle-in-occupied-west-bank",
+    "Israeli settlers set fire to churches and priest's vehicle in occupied West Bank"
+   ],
+   [
+    "The Journal",
+    "1 Dec",
+    "https://www.thejournal.ie/us-ambassador-describes-those-who-set-fire-catholic-church-in-west-bank-terrorists-7243598-Dec2026/",
+    "US Ambassador describes those who set fire to Catholic church in the West Bank as ‘terrorists’"
+   ],
+   [
+    "The Guardian",
+    "1 Dec",
+    "https://www.theguardian.com/world/2026/dec/01/israeli-militants-set-fire-churches-west-bank-acts-terrorism",
+    "Israeli militants burn nativity scene in ‘acts of terrorism’ at West Bank churches"
+   ],
+   [
+    "GB News",
+    "1 Dec",
+    "https://www.gbnews.com/news/world/israeli-settlers-set-fire-churches-palestinian-villages-act-terror",
+    "Israeli settlers set fire to two churches in Palestinian villages in 'acts of terror'"
+   ],
+   [
+    "Fox News",
+    "1 Dec",
+    "https://www.foxnews.com/world/west-bank-church-attacks-before-christmas-draw-us-envoys-scathing-rebuke-israel-vows-arrests-terrorists",
+    "West Bank church attacks before Christmas draw US envoy’s scathing rebuke as Israel vows arrests: ‘Terrorists’"
+   ],
+   [
+    "CBS News",
+    "1 Dec",
+    "https://www.cbsnews.com/news/west-bank-church-arson-attack-us-huckabee-condemns-israeli-terrorists/",
+    "U.S. envoy condemns \"Israeli terrorists\" for church arson attacks"
+   ],
+   [
+    "Times of Malta",
+    "1 Dec",
+    "https://timesofmalta.com/article/malta-joins-condemnation-israeli-settler-attacks-west-bank-churches.1137956",
+    "Malta joins condemnation of Israeli settler attacks on West Bank churches"
+   ],
+   [
+    "Breitbart",
+    "1 Dec",
+    "https://www.breitbart.com/faith/2026/12/01/alleged-israeli-terrorists-burn-and-vandalize-catholic-churches-in-west-bank/",
+    "Alleged Israeli 'Terrorists' Burn and Vandalize Catholic Churches in West Bank"
+   ],
+   [
+    "The Hindu",
+    "1 Dec",
+    "https://www.thehindu.com/news/international/israeli-settler-attacks-on-west-bank-churches-spark-outcry/article71766451.ece",
+    "Israeli settler attacks on West Bank churches spark outcry"
+   ],
+   [
+    "NDTV",
+    "1 Dec",
+    "https://www.ndtv.com/world-news/israeli-settlers-set-fire-to-3-churches-in-west-bank-ahead-of-christmas-12403987#publisher=newsstand",
+    "Israeli Settlers Set Fire To 3 Churches In West Bank Ahead Of Christmas"
+   ],
+   [
+    "The West Australian",
+    "1 Dec",
+    "https://thewest.com.au/news/conflict/italy-calls-settlers-west-bank-church-attacks-terror-c-23239897",
+    "Italy calls settlers' West Bank church attacks 'terror'"
+   ],
+   [
+    "The New York Times",
+    "1 Dec",
+    "https://www.nytimes.com/2026/12/01/world/middleeast/west-bank-settlers-violence.html",
+    "Israeli Extremists Attack 2 Churches in West Bank"
+   ],
+   [
+    "7NEWS",
+    "1 Dec",
+    "https://7news.com.au/news/middle-east/israeli-settlers-set-fire-to-churches-attack-monastery-in-latest-west-bank-violence-c-23239961",
+    "Israeli settlers set fire to churches, attack monastery in latest West Bank violence"
+   ],
+   [
+    "The Straits Times",
+    "1 Dec",
+    "https://www.straitstimes.com/world/middle-east/vatican-condemns-israeli-settler-attacks-on-west-bank-churches",
+    "Vatican condemns Israeli settler attacks on West Bank churches"
+   ],
+   [
+    "Channel 4 News",
+    "1 Dec",
+    "https://www.channel4.com/news/west-bank-churches-attacked-in-latest-surge-in-israeli-settler-violence",
+    "West Bank churches attacked in latest surge in Israeli settler violence"
+   ],
+   [
+    "Al-Monitor",
+    "1 Dec",
+    "https://www.al-monitor.com/originals/2026/12/vatican-condemns-israeli-settler-attacks-west-bank-churches",
+    "Vatican condemns Israeli settler attacks on West Bank churches"
+   ],
+   [
+    "Christian Science Monitor",
+    "1 Dec",
+    "https://www.csmonitor.com/World/Middle-East/2026/1201/israel-palestinian-christian-taybeh-settlers-church?icid=rss",
+    "West Bank Christians are the latest targets in a surge of Israeli settler violence"
+   ],
+   [
+    "Middle East Eye",
+    "1 Dec",
+    "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-arabia-qatar-egypt-jordan-kuwait-france-condemn-israeli-settler",
+    "Saudi Arabia, Qatar, Egypt, Jordan, Kuwait, France condemn Israeli settler attacks on Palestinians"
+   ],
+   [
+    "PBS NewsHour",
+    "1 Dec",
+    "https://www.pbs.org/newshour/show/palestinian-americans-in-west-bank-describe-violence-and-threats-from-israeli-settlers",
+    "Palestinian Americans in West Bank describe violence and threats from Israeli settlers"
+   ]
+  ],
+  "faa-contractor-confirms-cause-nationwide-ground-stop": [
+   [
+    "Hindustan Times",
+    "1 Dec",
+    "https://www.hindustantimes.com/world-news/us-news/faa-chief-to-face-congress-as-contractor-says-incompatible-routers-caused-nationwide-ground-stop-101796124023994.html",
+    "FAA chief to face Congress as contractor says incompatible routers caused nationwide ground stop"
+   ],
+   [
+    "WFLA - Tampa Bay",
+    "1 Dec",
+    "https://www.wfla.com/news/national/contractor-says-incompatible-routers-caused-nationwide-ground-stop-as-faa-leader-faces-congress/",
+    "Contractor says incompatible routers caused nationwide ground stop as FAA leader faces Congress"
+   ],
+   [
+    "WANE - Fort Wayne News",
+    "1 Dec",
+    "https://www.wane.com/top-stories/contractor-says-incompatible-routers-caused-nationwide-ground-stop-as-faa-leader-faces-congress/",
+    "Contractor says incompatible routers caused nationwide ground stop as FAA leader faces Congress"
+   ],
+   [
+    "Fox Business",
+    "1 Dec",
+    "https://www.foxbusiness.com/technology/faa-contractor-confirms-cause-nationwide-ground-stop",
+    "FAA contractor confirms cause of nationwide ground stop"
+   ],
+   [
+    "WGN News",
+    "1 Dec",
+    "https://wgntv.com/news/contractor-says-incompatible-routers-caused-nationwide-ground-stop-as-faa-leader-faces-congress/",
+    "Contractor says incompatible routers caused nationwide ground stop as FAA leader faces Congress"
+   ],
+   [
+    "The Hill",
+    "1 Dec",
+    "https://thehill.com/policy/transportation/6250490-l3harris-faa-ground-stop-router-incompatibility/",
+    "L3Harris attributes FAA ground stop to ‘incompatibility’ of network routers"
+   ],
+   [
+    "Williamsport Sun-Gazette",
+    "1 Dec",
+    "https://www.sungazette.com/news/2026/12/faa-leader-says-ground-stop-caused-by-bad-installation-of-new-router-and-flaw-in-a-fiber-optic-line/",
+    "FAA leader says ground stop caused by bad installation of new router and flaw in a fiber optic line"
+   ],
+   [
+    "The Globe and Mail",
+    "1 Dec",
+    "https://www.theglobeandmail.com/world/article-air-traffic-technology-arkansas-faa/",
+    "Faulty technology in Arkansas disrupted air traffic across U.S., aviation agency head says"
+   ],
+   [
+    "CNBC",
+    "1 Dec",
+    "https://www.cnbc.com/2026/12/01/air-traffic-us-ground-stop-router-failure.html",
+    "FAA head links 'bad' router installation, faulty cable to nationwide flight halt last month"
+   ],
+   [
+    "ABC7chicago.com",
+    "1 Dec",
+    "https://abc7.com/post/faa-chief-bryan-bedford-face-congress-contractor-l3harris-says-incompatible-routers-caused-nationwide-ground-stop/20106740/",
+    "FAA leader explains how faulty technology in Arkansas disrupted air traffic across the US"
+   ],
+   [
+    "Slashdot",
+    "1 Dec",
+    "https://slashdot.org/story/26/12/01/2247234/faa-links-bad-router-installation-faulty-cable-to-nationwide-flight-halt-last-month?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+    "FAA Links 'Bad' Router Installation, Faulty Cable to Nationwide Flight Halt Last Month"
+   ]
+  ],
+  "judge-delays-execution-fort-hood-shooter-nidal": [
+   [
+    "Citizen Free Press",
+    "30 Nov",
+    "https://citizenfreepress.com/breaking/ft-hood-shooter-appears-in-court/",
+    "Ft Hood killer wants to avoid execution."
+   ],
+   [
+    "Legal Insurrection",
+    "30 Nov",
+    "https://legalinsurrection.com/2026/11/judge-temporarily-halts-nidal-hasans-execution/?utm_source=rss&utm_medium=rss&utm_campaign=judge-temporarily-halts-nidal-hasans-execution",
+    "Judge Temporarily Halts Nidal Hasan’s Execution"
+   ],
+   [
+    "The Hindu",
+    "30 Nov",
+    "https://www.thehindu.com/news/international/we-are-a-nation-of-laws-us-judge-pauses-planned-execution-of-fort-hood-military-base-shooter/article71762925.ece",
+    "We are a nation of laws: U.S. Judge pauses planned execution of Fort Hood shooter"
+   ],
+   [
+    "RTÉ News",
+    "1 Dec",
+    "https://www.rte.ie/news/world/2026/1201/1601228-nidal-hasan-execution/",
+    "US judge pauses execution of military base shooter Hasan"
+   ],
+   [
+    "Daily Caller",
+    "1 Dec",
+    "https://dailycaller.com/2026/11/30/fort-hood-nidal-hasan-execution-stay-doj-appeal",
+    "Federal Judge Temporarily Halts Nidal Hasan’s Execution Slated For Thursday"
+   ],
+   [
+    "MercoPress",
+    "1 Dec",
+    "https://en.mercopress.com/2026/12/01/judge-halts-firing-squad-execution-of-fort-hood-gunman?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+    "Judge halts firing squad execution of Fort Hood gunman"
+   ],
+   [
+    "Euronews",
+    "1 Dec",
+    "https://www.euronews.com/2026/12/01/us-judge-pauses-scheduled-firing-squad-execution-of-fort-hood-shooter",
+    "US judge pauses scheduled firing-squad execution of Fort Hood shooter"
+   ],
+   [
+    "Dawn",
+    "1 Dec",
+    "https://www.dawn.com/news/2048309/us-judge-delays-execution-of-fort-hood-shooter-nidal-hasan",
+    "US judge delays execution of Fort Hood shooter Nidal Hasan"
+   ],
+   [
+    "SOFREP",
+    "1 Dec",
+    "https://sofrep.com/news/nidal-hasans-firing-squad-execution-halted-by-federal-judge-three-days-before-fort-hood-date/",
+    "Fort Hood Killer Spared For Now. Nidal Hasan’s Lawyers Say Trump and Hegseth Are the Reason He Can’t Be Executed."
+   ],
+   [
+    "MyNorthwest",
+    "2 Dec",
+    "https://mynorthwest.com/national/trump-and-hegseths-comments-could-help-the-fort-hood-shooter-avoid-execution/4306837",
+    "Trump and Hegseth’s comments could help the Fort Hood shooter avoid execution"
+   ]
+  ],
+  "indias-lower-house-passes-bill-expand-parliament": [
+   [
+    "South China Morning Post",
+    "30 Nov",
+    "https://www.scmp.com/news/asia/south-asia/article/3376267/indias-gandhi-warns-death-democracy-over-modis-parliament-expansion",
+    "India’s Gandhi warns of ‘death of democracy’ over Modi’s parliament expansion"
+   ],
+   [
+    "The New York Times",
+    "30 Nov",
+    "https://www.nytimes.com/2026/11/29/world/asia/india-parliament-session-seats-bill-modi.html",
+    "Modi’s Plan to Supersize India’s Parliament Heads to a Vote"
+   ],
+   [
+    "Japan Times",
+    "1 Dec",
+    "https://www.japantimes.co.jp/news/2026/12/01/japan/politics/seat-cut-bill-passes-lower-house/",
+    "Japan’s key parliamentary seat reduction bill passes Lower House"
+   ],
+   [
+    "The Express Tribune",
+    "1 Dec",
+    "https://tribune.com.pk/story/2643361/indian-parliaments-lower-house-approves-bill-to-expand-legislatures",
+    "Indian parliament's lower house approves bill to expand legislatures"
+   ],
+   [
+    "The Guardian",
+    "1 Dec",
+    "https://www.theguardian.com/world/2026/dec/01/india-passes-bill-increase-number-mps-redraw-political-map-modi",
+    "India’s lower house passes divisive bill to increase number of MPs and redraw political map"
+   ],
+   [
+    "BBC News",
+    "1 Dec",
+    "https://www.bbc.co.uk/news/articles/cmd91k1k1x98o?at_medium=RSS&at_campaign=rss",
+    "Modi government's bills to expand parliament clear first hurdle"
+   ],
+   [
+    "Dawn",
+    "1 Dec",
+    "https://www.dawn.com/news/2048348/indian-parliaments-lower-house-approves-bill-to-expand-legislatures",
+    "Indian parliament's lower house approves bill to expand legislatures"
+   ],
+   [
+    "Belfast Telegraph",
+    "1 Dec",
+    "https://www.belfasttelegraph.co.uk/news/world-news/indias-lower-house-passes-landmark-legislation-to-expand-parliament/a/165403269.html",
+    "India’s lower house passes landmark legislation to expand parliament"
+   ],
+   [
+    "Washington's Top News (WTOP)",
+    "2 Dec",
+    "https://wtop.com/world/2026/12/indias-lower-house-passes-landmark-legislation-to-expand-parliament-in-a-major-electoral-reform/",
+    "India’s lower house passes bill to expand Parliament and reserve a third of seats for women"
+   ]
+  ],
+  "china-tightening-export-controls-advanced-robots": [
+   [
+    "South China Morning Post",
+    "30 Nov",
+    "https://www.scmp.com/tech/tech-war/article/3376332/china-imposes-new-robot-export-controls-tech-rivalry-us-intensifies",
+    "China imposes new robot export controls as tech rivalry with US intensifies"
+   ],
+   [
+    "Financial Times",
+    "30 Nov",
+    "https://www.ft.com/content/0d6a477b-dd91-4a77-bfe8-b8895ee67d19?syn-25a6b1a6=1",
+    "China controls export of ‘legged’ robots with possible military use"
+   ],
+   [
+    "Slashdot",
+    "1 Dec",
+    "https://hardware.slashdot.org/story/26/11/30/2240222/china-curbs-some-humanoid-robot-exports-over-security-concerns?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+    "China Curbs Some Humanoid Robot Exports Over Security Concerns"
+   ],
+   [
+    "Citizen Free Press",
+    "1 Dec",
+    "https://citizenfreepress.com/breaking/china-restricts-exports-of-humanoid-robots-this-could-be-big/",
+    "China restricts exports of humanoid robots — this could be big."
+   ],
+   [
+    "The Information",
+    "1 Dec",
+    "https://www.theinformation.com/briefings/china-imposes-export-controls-advanced-robots",
+    "China Imposes Export Controls on Advanced Robots"
+   ],
+   [
+    "Android Authority",
+    "1 Dec",
+    "https://www.androidauthority.com/lg-ces-2027-bipedal-cloid-humanoid-robot-3741605/",
+    "LG is bringing a two-legged CLOiD robot to CES 2027"
+   ],
+   [
+    "Digital Trends",
+    "1 Dec",
+    "https://www.digitaltrends.com/home/lg-cloid-bipedal-humanoid-robot-ces-2027/",
+    "Everyone wants to make a humanoid robot, so LG is also bringing its bipedal Cloid to CES 2027 in January"
+   ],
+   [
+    "CNBC",
+    "1 Dec",
+    "https://www.cnbc.com/2026/12/01/china-humanoid-robot-export-controls.html",
+    "China restricts exports of humanoid robots — and underlying tech"
+   ],
+   [
+    "Fast Company",
+    "1 Dec",
+    "https://www.fastcompany.com/91650465/why-china-tightening-export-controls-advanced-robots?partner=rss&amp;utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=rss+fastcompany&amp;utm_content=rss",
+    "Why China is tightening export controls on advanced robots"
+   ]
+  ],
+  "china-tests-space-weapon-capable-attacking-satellites": [
+   [
+    "Economic Times",
+    "1 Dec",
+    "https://economictimes.indiatimes.com/news/defence/china-tested-new-space-weapon-in-orbit-in-october-sources-say/articleshow/136341499.cms",
+    "China tested new space weapon in orbit in October"
+   ],
+   [
+    "NDTV",
+    "1 Dec",
+    "https://www.ndtv.com/world-news/china-tested-space-weapon-in-orbit-capable-of-attacking-satellites-report-12404097#publisher=newsstand",
+    "China Tested Space Weapon In Orbit Capable Of Attacking Satellites: Report"
+   ],
+   [
+    "The Sun",
+    "1 Dec",
+    "https://www.thesun.co.uk/news/41224302/china-tests-satellite-killer-space-weapon/",
+    "China tests mystery space weapon that can shoot down satellites in ‘orbital dogfights’"
+   ],
+   [
+    "Daily Mail",
+    "1 Dec",
+    "https://www.dailymail.com/news/article-16336627/China-tests-mystery-new-space-weapon-orbit.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+    "China tests mystery new space weapon in orbit capable of attacking other satellites with missiles"
+   ],
+   [
+    "The Hindu",
+    "1 Dec",
+    "https://www.thehindu.com/sci-tech/science/china-tested-new-space-weapon-in-orbit-in-october-report/article71766747.ece",
+    "China tested new space weapon in orbit in October: report"
+   ],
+   [
+    "India Today",
+    "1 Dec",
+    "https://www.indiatoday.in/world/story/china-space-weapon-test-low-earth-orbit-satellite-warfare-3051689-2026-12-02?utm_source=rss",
+    "China secretly tested new space weapon capable of attacking satellites: Report"
+   ],
+   [
+    "Citizen Free Press",
+    "2 Dec",
+    "https://citizenfreepress.com/breaking/china-tests-new-space-weapon/",
+    "China tests new space weapon."
+   ],
+   [
+    "ABC News (US)",
+    "2 Dec",
+    "https://abcnews.com/International/china-tested-space-weapon-october-sources/story?id=138582735",
+    "China tested space weapon in October: Sources"
+   ]
+  ],
+  "meta-working-irl-social-app": [
+   [
+    "404 Media",
+    "30 Nov",
+    "https://www.404media.co/government-malware-was-just-sitting-on-the-apple-app-store-for-months/",
+    "Government Malware Was Just Sitting on the Apple App Store for Months"
+   ],
+   [
+    "9to5Mac",
+    "30 Nov",
+    "https://9to5mac.com/2026/11/30/report-researchers-uncover-spyware-disguised-as-a-diagnostics-app-on-the-app-store/",
+    "Report: Researchers uncover spyware disguised as a diagnostics app on the App Store"
+   ],
+   [
+    "Digital Trends",
+    "1 Dec",
+    "https://www.digitaltrends.com/phones/spyware-slipped-past-apples-app-store-review-and-stayed-there-for-half-a-year/",
+    "Spyware slipped past Apple’s App Store review and stayed there for half a year"
+   ],
+   [
+    "TechCrunch",
+    "1 Dec",
+    "https://techcrunch.com/2026/12/01/metas-next-social-app-irl-is-designed-to-get-people-offline/",
+    "Meta’s next social app, IRL, is designed to get people offline"
+   ],
+   [
+    "The Record",
+    "1 Dec",
+    "https://therecord.media/vkontakte-sneaks-back-onto-app-store-dog-owner-app",
+    "Russia’s VK sneaks back onto App Store disguised as an app for dog owners"
+   ],
+   [
+    "The Verge",
+    "1 Dec",
+    "https://www.theverge.com/tech/1048365/meta-irl-local-events-app",
+    "Meta is launching a new app to help you find local events"
+   ],
+   [
+    "MacRumors",
+    "1 Dec",
+    "https://www.macrumors.com/2026/12/01/meta-working-on-new-irl-social-app/",
+    "Meta Working on New 'IRL' Social App"
+   ],
+   [
+    "CNET",
+    "1 Dec",
+    "https://www.cnet.com/tech/services-and-software/meta-irl-new-app-for-local-events/",
+    "Meta’s New App Is Like Facebook Events, but IRL"
+   ]
+  ],
+  "los-angeles-faces-life-threatening-flash-flooding": [
+   [
+    "KTTV - Fox 11 - Los Angeles",
+    "30 Nov",
+    "https://www.foxla.com/news/live-police-chase-underway-involving-possible-assault-suspect-la-county",
+    "Possible assault suspect leads police chase across northeast Los Angeles roads"
+   ],
+   [
+    "KUSI-TV",
+    "30 Nov",
+    "https://fox5sandiego.com/weather/southern-california-flood-watch-pacific-storm/",
+    "Powerful storm could bring a month's worth of rain to the San Diego area"
+   ],
+   [
+    "The Guardian",
+    "30 Nov",
+    "https://www.theguardian.com/us-news/2026/nov/30/los-angeles-california-storm-remote-work",
+    "Los Angeles residents urged to work from home amid ‘life-threatening’ storm"
+   ],
+   [
+    "Wired",
+    "1 Dec",
+    "https://www.wired.com/story/los-angeles-faces-flash-flooding-from-massive-storm/",
+    "Los Angeles Faces an ‘Extreme Amount of Water’ From a Massive Storm"
+   ],
+   [
+    "The Hindu",
+    "1 Dec",
+    "https://www.thehindu.com/news/international/los-angeles-faces-life-threatening-flooding-as-potent-storm-brews/article71763583.ece",
+    "Los Angeles faces ‘life-threatening’ flooding as potent storm brews"
+   ],
+   [
+    "RTÉ News",
+    "1 Dec",
+    "https://www.rte.ie/news/2026/1201/1601236-storm-warning-la/",
+    "California braces for widespread flooding from storm"
+   ],
+   [
+    "Hindustan Times",
+    "1 Dec",
+    "https://www.hindustantimes.com/world-news/us-news/full-list-of-worst-floods-in-los-angeles-california-as-officials-prepare-for-life-threatening-situation-101796108534863.html",
+    "Worst floods that hit Los Angeles, California, as officials prepare for ‘life-threatening’ situation"
+   ],
+   [
+    "BBC News",
+    "1 Dec",
+    "https://www.bbc.co.uk/news/articles/cvze760e47ddo?at_medium=RSS&at_campaign=rss",
+    "Los Angeles braces for 'life-threatening' storms and flash floods"
+   ],
+   [
+    "Phys.org",
+    "1 Dec",
+    "https://phys.org/news/2026-12-los-angeles-life-threatening-potent.html",
+    "Los Angeles faces 'life-threatening' flooding as potent storm brews"
+   ],
+   [
+    "KDFW - Fox 4 - Dallas-Fort Worth",
+    "1 Dec",
+    "https://www.fox4news.com/news/rare-california-storm-system-bring-much-needed-rain-north-texas-thursday",
+    "Rare California storm system to bring much-needed rain to North Texas Thursday"
+   ],
+   [
+    "KTLA",
+    "1 Dec",
+    "https://ktla.com/news/california/december-storm-rain-totals/",
+    "Southern California rain totals surge past 9 inches in some areas: Here are the latest numbers"
+   ],
+   [
+    "The Straits Times",
+    "1 Dec",
+    "https://www.straitstimes.com/world/united-states/el-nino-fuelled-storm-begins-soaking-los-angeles",
+    "El Nino-fuelled storm begins soaking Los Angeles"
+   ],
+   [
+    "The Hill",
+    "1 Dec",
+    "https://thehill.com/homenews/state-watch/6251142-la-storm-flooding-universal-studios-zoo-dune-part-three/",
+    "LA storm closes Universal Studios, zoo"
+   ],
+   [
+    "PBS NewsHour",
+    "1 Dec",
+    "https://www.pbs.org/newshour/nation/storm-starts-pounding-southern-california-with-potential-for-deadly-flash-flooding",
+    "Storm starts pounding Southern California with potential for deadly flash flooding"
+   ],
+   [
+    "RedState",
+    "1 Dec",
+    "https://redstate.com/jenvanlaar/2026/12/01/debris-flows-swift-water-rescues-n2210007",
+    "WATCH: Southern California Inundated As Nearly 10 Inches of Rain Falls in a Matter of Hours"
+   ],
+   [
+    "NBC News",
+    "1 Dec",
+    "https://www.nbcnews.com/now/video/southern-california-hit-by-heavy-rains-and-flash-flooding-274447429675",
+    "Southern California hit by heavy rains and flash flooding"
+   ],
+   [
+    "Al Jazeera English",
+    "1 Dec",
+    "https://www.aljazeera.com/video/newsfeed/2026/12/1/heavy-rain-pummels-california-in-us-as-millions-face-flood-risk?traffic_source=rss",
+    "Heavy rain pummels California in US as millions face flood risk"
+   ],
+   [
+    "Daily Mail",
+    "1 Dec",
+    "https://www.dailymail.com/sciencetech/article-16335905/los-angeles-evacuations-rare-storm.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+    "Evacuations ordered in Los Angeles as millions in six US states brace for 'dangerous and rare storm' today"
+   ],
+   [
+    "ABC7chicago.com",
+    "1 Dec",
+    "https://abc7chicago.com/story/more-26-million-flood-watch-heavy-rain-hits-southern-california/20106721/",
+    "More than 26 million under flood watch as heavy rain hits Southern California"
+   ],
+   [
+    "ABC7 New York",
+    "1 Dec",
+    "https://abc7ny.com/story/more-26-million-flood-watch-heavy-rain-hits-southern-california/20106721/",
+    "More than 26 million under flood watch as heavy rain hits Southern California"
+   ],
+   [
+    "KABC - Los Angeles News",
+    "1 Dec",
+    "https://abc7.com/story/more-26-million-flood-watch-heavy-rain-hits-southern-california/20106721/",
+    "More than 26 million under flood watch as heavy rain hits Southern California"
+   ],
+   [
+    "France 24",
+    "1 Dec",
+    "https://www.france24.com/en/americas/20261201-california-storm-prompts-emergency-rescues-flooding-intensifies",
+    "California storm prompts emergency rescues as flooding intensifies"
+   ],
+   [
+    "Time",
+    "1 Dec",
+    "https://time.com/article/2026/12/01/climate-el-nino-southern-california-flooding/",
+    "How Climate Change and El Niño Are Making the Southern California Flooding More Intense"
+   ],
+   [
+    "Toledo Blade",
+    "1 Dec",
+    "https://www.toledoblade.com/news/nation/2026/12/01/storm-southern-california-extreme-rains-water-rescues/stories/20261201116",
+    "Storm pounding Southern California with extreme rains and causing water rescues"
+   ],
+   [
+    "Taipei Times",
+    "2 Dec",
+    "https://www.taipeitimes.com/News/world/archives/2026/12/02/2003868751",
+    "Los Angeles faces life-threatening flooding"
+   ],
+   [
+    "Breitbart",
+    "2 Dec",
+    "https://www.breitbart.com/weather/2026/12/01/monster-storm-rocks-los-angeles-as-heavy-rain-brings-flash-floods/",
+    "Monster Storm Rocks Los Angeles as Heavy Rain Brings Flash Floods"
+   ],
+   [
+    "Washington's Top News (WTOP)",
+    "2 Dec",
+    "https://wtop.com/national/2026/12/storm-starts-pounding-southern-california-with-potential-for-deadly-flash-flooding/",
+    "Massive Southern California storm unleashes mudslides and widespread flooding"
+   ]
+  ],
+  "nato-ally-shuts-border-russia-warns-other": [
+   [
+    "The Hindu",
+    "30 Nov",
+    "https://www.thehindu.com/news/international/estonia-to-close-border-with-russia-amid-sabotage-claims/article71762504.ece",
+    "Estonia to close border with Russia amid sabotage claims"
+   ],
+   [
+    "Fox News",
+    "30 Nov",
+    "https://www.foxnews.com/world/nato-ally-shuts-border-russia-warns-european-nations-follow-suit",
+    "NATO ally shuts border with Russia, warns other European nations could soon follow suit"
+   ],
+   [
+    "Euronews",
+    "1 Dec",
+    "https://www.euronews.com/video/2026/12/01/moment-closed-sign-goes-up-as-estonia-shuts-border-with-russia",
+    "Moment \"closed\" sign goes up as Estonia shuts border with Russia"
+   ],
+   [
+    "HuffPost UK",
+    "1 Dec",
+    "https://www.huffingtonpost.co.uk/entry/russia-estonia-putin-border-iron-curtain_uk_6b0eb1f7e4b075a289b557d3",
+    "'A New Iron Curtain': Kremlin Vows To Retaliate After Estonia Closes Its Border With Russia"
+   ],
+   [
+    "Washington Post",
+    "1 Dec",
+    "https://www.washingtonpost.com/world/2026/12/01/estonia-closes-border-some-russians-see-new-iron-curtain/",
+    "As Estonia closes border, some Russians see a new Iron Curtain"
+   ],
+   [
+    "ABC News (US)",
+    "1 Dec",
+    "https://abcnews.com/International/us-nato-push-putin-estonian-foreign-minister-tells/story?id=138514057",
+    "Putin's NATO demands 'impossible,' Estonian minister says as Tallinn shuts border"
+   ],
+   [
+    "France 24",
+    "1 Dec",
+    "https://www.france24.com/en/video/20261201-like-the-berlin-wall-estonia-closes-its-border-with-russia-amid-sabotage-fears",
+    "'Like the Berlin Wall': Estonia closes its border with Russia amid sabotage fears"
+   ],
+   [
+    "Japan Times",
+    "1 Dec",
+    "https://www.japantimes.co.jp/news/2026/12/02/world/politics/europe-shutting-border-russia/",
+    "Europe moves closer to shutting its border with Russia"
+   ],
+   [
+    "Taipei Times",
+    "2 Dec",
+    "https://www.taipeitimes.com/News/world/archives/2026/12/02/2003868750",
+    "Estonia shuts border with Russia"
+   ]
+  ]
+ },
+ "META": {
+  "editionId": "2026-12-02",
+  "dateLabel": "Wednesday 2 December 2026",
+  "range": "30 Nov–2 Dec",
+  "rangeLong": "30 Nov–2 December 2026",
+  "lastRun": "2 Dec 2026, 03:12",
+  "digest": [
+   "Oscar-winning actor Michael Caine dead at 93 (Business Insider)",
+   "Jensen Huang tells Congress he does not believe he gave sensitive information to alleged Chinese spy (MercoPress)",
+   "Trump claims shared views with Eisenkot on Iran policy (Middle East Eye)",
+   "Channel 4 Board Member Resigns Amid Backlash Over Huw Edwards Documentary (HuffPost UK)"
+  ],
+  "generated": "automatic",
+  "articlePolicy": "source-based-v1",
+  "writer": "local-qwen"
+ },
+ "LEGACY_IDS": {}
+}
