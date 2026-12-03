@@ -1,0 +1,3563 @@
+{
+ "TOPICS": [
+  {
+   "id": "uk",
+   "label": "UK"
+  },
+  {
+   "id": "world",
+   "label": "World"
+  },
+  {
+   "id": "science",
+   "label": "Science"
+  },
+  {
+   "id": "tech",
+   "label": "Tech"
+  },
+  {
+   "id": "business",
+   "label": "Business"
+  },
+  {
+   "id": "finance",
+   "label": "Finance"
+  }
+ ],
+ "CATS": {
+  "uk": {
+   "label": "UK news",
+   "topic": "uk"
+  },
+  "world": {
+   "label": "World news",
+   "topic": "world"
+  },
+  "science": {
+   "label": "Science",
+   "topic": "science"
+  },
+  "tech": {
+   "label": "Tech",
+   "topic": "tech"
+  },
+  "business": {
+   "label": "Business",
+   "topic": "business"
+  }
+ },
+ "CATALOG": [
+  [
+   "telegraph",
+   "The Telegraph",
+   "uk",
+   true
+  ],
+  [
+   "bbc",
+   "BBC News",
+   "uk",
+   false
+  ],
+  [
+   "guardian",
+   "The Guardian",
+   "uk",
+   false
+  ],
+  [
+   "times",
+   "The Times",
+   "uk",
+   true
+  ],
+  [
+   "independent",
+   "The Independent",
+   "uk",
+   false
+  ],
+  [
+   "sky",
+   "Sky News",
+   "uk",
+   false
+  ],
+  [
+   "reuters",
+   "Reuters",
+   "world",
+   false
+  ],
+  [
+   "ap",
+   "Associated Press",
+   "world",
+   false
+  ],
+  [
+   "nyt",
+   "The New York Times",
+   "world",
+   true
+  ],
+  [
+   "politico",
+   "Politico Europe",
+   "world",
+   false
+  ],
+  [
+   "economist",
+   "The Economist",
+   "business",
+   true
+  ],
+  [
+   "ft",
+   "Financial Times",
+   "business",
+   true
+  ],
+  [
+   "bloomberg",
+   "Bloomberg",
+   "business",
+   true
+  ],
+  [
+   "wsj",
+   "The Wall Street Journal",
+   "business",
+   true
+  ],
+  [
+   "newscientist",
+   "New Scientist",
+   "science",
+   true
+  ],
+  [
+   "naturenews",
+   "Nature News",
+   "science",
+   false
+  ],
+  [
+   "stat",
+   "STAT",
+   "science",
+   false
+  ],
+  [
+   "ars",
+   "Ars Technica",
+   "tech",
+   false
+  ],
+  [
+   "verge",
+   "The Verge",
+   "tech",
+   false
+  ],
+  [
+   "wired",
+   "Wired",
+   "tech",
+   true
+  ]
+ ],
+ "LEAN": {
+  "L": [
+   "Left",
+   "Left"
+  ],
+  "LL": [
+   "Lean left",
+   "Left-Center"
+  ],
+  "C": [
+   "Centre",
+   "Least Biased"
+  ],
+  "LR": [
+   "Lean right",
+   "Right-Center"
+  ],
+  "R": [
+   "Right",
+   "Right"
+  ],
+  "S": [
+   "Science",
+   "Pro-Science (not rated left–right)"
+  ],
+  "P": [
+   "Primary",
+   "Primary source, not a news outlet"
+  ],
+  "NR": [
+   "Unrated",
+   "No Media Bias/Fact Check rating found"
+  ],
+  "NC": [
+   "Unchecked",
+   "Rating not looked up yet"
+  ]
+ },
+ "FOLLOWED": [
+  {
+   "name": "BBC News",
+   "topic": "uk"
+  },
+  {
+   "name": "The Guardian",
+   "topic": "uk"
+  },
+  {
+   "name": "Sky News",
+   "topic": "uk"
+  },
+  {
+   "name": "The Telegraph",
+   "topic": "uk"
+  },
+  {
+   "name": "Daily Mail",
+   "topic": "uk"
+  },
+  {
+   "name": "ITV News",
+   "topic": "uk"
+  },
+  {
+   "name": "RTÉ News",
+   "topic": "uk"
+  },
+  {
+   "name": "Financial Times",
+   "topic": "finance"
+  },
+  {
+   "name": "The Economist",
+   "topic": "finance"
+  },
+  {
+   "name": "CNBC",
+   "topic": "finance"
+  },
+  {
+   "name": "City AM",
+   "topic": "finance"
+  },
+  {
+   "name": "The New York Times",
+   "topic": "world"
+  },
+  {
+   "name": "NPR",
+   "topic": "world"
+  },
+  {
+   "name": "Fox News",
+   "topic": "world"
+  },
+  {
+   "name": "Al Jazeera English",
+   "topic": "world"
+  },
+  {
+   "name": "France 24",
+   "topic": "world"
+  },
+  {
+   "name": "DW News",
+   "topic": "world"
+  },
+  {
+   "name": "Politico Europe",
+   "topic": "world"
+  },
+  {
+   "name": "Euronews",
+   "topic": "world"
+  },
+  {
+   "name": "South China Morning Post",
+   "topic": "world"
+  },
+  {
+   "name": "Nature News",
+   "topic": "science"
+  },
+  {
+   "name": "New Scientist",
+   "topic": "science"
+  },
+  {
+   "name": "ScienceDaily",
+   "topic": "science"
+  },
+  {
+   "name": "TechCrunch",
+   "topic": "tech"
+  },
+  {
+   "name": "The Verge",
+   "topic": "tech"
+  },
+  {
+   "name": "Ars Technica",
+   "topic": "tech"
+  }
+ ],
+ "STORIES": [
+  {
+   "id": "warren-buffett-billionaire-investor-philanthropist-dies-96",
+   "topic": "world",
+   "source": "Scroll.in",
+   "time": "2 Dec",
+   "url": "https://scroll.in/latest/1097462/warren-buffett-billionaire-investor-and-philanthropist-dies-at-96?utm_source=rss&utm_medium=public",
+   "headline": "Warren Buffett, billionaire investor and philanthropist, dies at 96",
+   "summary": "Warren Buffett, the renowned investor and founder of Berkshire Hathaway, died at 96, according to a company statement released on Tuesday.",
+   "points": [],
+   "publishedLabel": "2 Dec 2026",
+   "article": [
+    "Warren Buffett, the renowned investor and founder of Berkshire Hathaway, died at 96, according to a company statement released on Tuesday. Warren Buffett, known as the 'Oracle of Omaha,' passed away at age 96, leaving behind a legacy as one of the world's wealthiest individuals. At the time of his death, Warren Buffett's net worth was estimated at $158 billion by the Bloomberg Billionaires Index. For six decades, Buffett led Berkshire Hathaway, transforming it from a failing textile company into a diversified conglomerate spanning insurance, railroads, manufacturing, retail, and utilities.",
+    "Warren Buffett, the billionaire investor and founder of Berkshire Hathaway, has died at 96, the company announced today. Warren Buffett, known as the 'Oracle of Omaha,' died at 96, having built a fortune of over $160 billion through long-term value investing and co-founding the Giving Pledge with Bill Gates."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-03T07:27:35+00:00",
+   "articleSources": [
+    {
+     "name": "Scroll.in",
+     "url": "https://scroll.in/latest/1097462/warren-buffett-billionaire-investor-and-philanthropist-dies-at-96?utm_source=rss&utm_medium=public"
+    },
+    {
+     "name": "Slashdot",
+     "url": "https://slashdot.org/story/26/12/02/0145245/warren-buffett-billionaire-investor-of-berkshire-hathaway-dies-at-96?utm_source=rss1.0mainlinkanon&utm_medium=feed"
+    }
+   ],
+   "location": {
+    "label": "San Francisco Bay Area, USA",
+    "shortLabel": "California",
+    "lat": 37.4419,
+    "lng": -122.143
+   },
+   "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/9b67/live/247d19d0-ede8-11f1-8f7f-9f802976b4bc.jpg",
+   "imageAlt": "Warren Buffet greets shareholders during the Berkshire Hathaway Annual Shareholders' Meeting in Omaha in 2008.",
+   "imageCredit": "BBC News"
+  },
+  {
+   "id": "army-execute-fort-hood-shooter-firing-squad",
+   "topic": "world",
+   "source": "France 24",
+   "time": "3 Dec",
+   "url": "https://www.france24.com/en/americas/20261203-appeals-court-clears-way-for-fort-hood-shooter-execution-by-firing-squad",
+   "headline": "US Army says it will execute Fort Hood shooter by firing squad Saturday after appeals court ruling",
+   "summary": "A US appeals court overturned a judge’s order blocking the execution of Nidal Hasan, convicted of 13 deaths at Fort Hood in 2009.",
+   "points": [],
+   "publishedLabel": "3 Dec 2026",
+   "article": [
+    "A US appeals court overturned a judge’s order blocking the execution of Nidal Hasan, convicted of 13 deaths at Fort Hood in 2009.",
+    "A federal appeals court has cleared the way for the execution of Nidal Hasan, convicted of killing 13 at Fort Hood in Texas. A three-judge panel of the 10th Circuit found a federal judge made a legal error in halting the execution of Nidal Hasan. Nidal Hasan was found guilty of 13 premeditated murders in a 2013 military court-martial."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-03T07:29:38+00:00",
+   "articleSources": [
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/en/americas/20261203-appeals-court-clears-way-for-fort-hood-shooter-execution-by-firing-squad"
+    },
+    {
+     "name": "GB News",
+     "url": "https://www.gbnews.com/news/us/nidal-hasan-appeals-court-judges-rule-execution-of-fort-hood-shooter-can-go-ahead"
+    }
+   ],
+   "location": {
+    "label": "Austin, Texas, USA",
+    "shortLabel": "Texas",
+    "lat": 30.2672,
+    "lng": -97.7431
+   },
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/10/AFP__20101115__Was3545141__v1001__HighRes__FilesUsShootingCrime-1791281952.jpg?resize=1200%2C675",
+   "imageAlt": "Fort Hood attacker Nidal Hasan asks US Supreme Court to halt execution",
+   "imageCredit": "Al Jazeera English"
+  },
+  {
+   "id": "house-passes-bill-compel-release-jeffrey-epstein",
+   "topic": "world",
+   "source": "Political Wire",
+   "time": "2 Dec",
+   "url": "https://politicalwire.com/2026/12/02/second-epstein-transparency-bill-passes-congress/",
+   "headline": "Second Epstein Transparency Bill Passes Congress",
+   "summary": "The Senate passed the Epstein Files Transparency Act II unanimously on Wednesday, sending it to President Trump for signature.",
+   "points": [],
+   "publishedLabel": "2 Dec 2026",
+   "article": [
+    "The Senate passed the Epstein Files Transparency Act II unanimously on Wednesday, sending it to President Trump for signature. Survivors of Epstein’s abuse watched as Senator Jeff Merkley secured unanimous consent for the bill to pass without opposition.",
+    "The Senate passed a bill requiring the release of additional Jeffrey Epstein records and allowing survivors and officials to sue the DOJ over withheld files. The Senate passed the Epstein Files Transparency Act II on December 2, 2026, by unanimous consent, with Senator Jeff Merkley leading the effort and no opposition."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-03T07:32:21+00:00",
+   "articleSources": [
+    {
+     "name": "Political Wire",
+     "url": "https://politicalwire.com/2026/12/02/second-epstein-transparency-bill-passes-congress/"
+    },
+    {
+     "name": "We Got This Covered",
+     "url": "https://wegotthiscovered.com/news/us-senate-unanimously-passes-new-epstein-files-bill-after-overwhelming-house-vote-sending-it-to-trumps-desk/"
+    }
+   ],
+   "location": {
+    "label": "Washington, D.C., USA",
+    "shortLabel": "Washington, D.C.",
+    "lat": 38.9072,
+    "lng": -77.0369
+   },
+   "image": "https://i.dailymail.com/1s/2026/12/01/23/112845169-0-image-a-7_1796168902481.jpg",
+   "imageAlt": "House passes bill to compel release of Jeffrey Epstein records",
+   "imageCredit": "Daily Mail"
+  },
+  {
+   "id": "oscar-winning-actor-michael-caine-dead-93",
+   "topic": "world",
+   "source": "HuffPost UK",
+   "time": "1 Dec",
+   "url": "https://www.huffingtonpost.co.uk/entry/sir-michael-caine-dead-93_uk_6b0efdb5e4b06187a545a69f",
+   "headline": "British Acting Legend Sir Michael Caine Dies At 93",
+   "summary": "Sir Michael Caine, the iconic British actor, has died at the age of 93.",
+   "points": [],
+   "publishedLabel": "1 Dec 2026",
+   "article": [
+    "Sir Michael Caine, the iconic British actor, has died at the age of 93. The family announced in a statement that Sir Michael Caine died peacefully this morning at home, surrounded by his family, including his wife Shakira and children. Sir Michael Caine, known for his Cockney charm, had over 175 acting credits and a legacy in Hollywood. He won Academy Awards for Hannah and Her Sisters in 1986 and The Cider House Rules in 1999.",
+    "The family shared a statement expressing sadness over Sir Michael Caine’s peaceful passing at home, surrounded by loved ones. Born Maurice Micklewhite Jr. in 1933, Caine began his career on stage in Suffolk under the name Michael Scott before moving to London in 1954."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-03T07:35:35+00:00",
+   "articleSources": [
+    {
+     "name": "HuffPost UK",
+     "url": "https://www.huffingtonpost.co.uk/entry/sir-michael-caine-dead-93_uk_6b0efdb5e4b06187a545a69f"
+    },
+    {
+     "name": "Ars Technica",
+     "url": "https://arstechnica.com/features/2026/12/our-24-favorite-michael-caine-performances/"
+    }
+   ],
+   "location": {
+    "label": "London, UK",
+    "shortLabel": "London",
+    "lat": 51.5072,
+    "lng": -0.1276
+   },
+   "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/d650/live/129612b0-edb3-11f1-99a1-253766e7ad8b.jpg",
+   "imageAlt": "Michael Caine, throwing a punch, August 1965.",
+   "imageCredit": "BBC News"
+  },
+  {
+   "id": "rubio-ukraine-war-metastasizing",
+   "topic": "world",
+   "source": "Political Wire",
+   "time": "2 Dec",
+   "url": "https://politicalwire.com/2026/12/02/rubio-says-ukraine-war-metastasizing/",
+   "headline": "Rubio Says Ukraine War Metastasizing",
+   "summary": "U.S. Secretary of State Marco Rubio warned that the Russia-Ukraine war is increasingly at risk of spreading to other countries due to recent sabotage attacks blamed on the Kremlin.",
+   "points": [],
+   "publishedLabel": "2 Dec 2026",
+   "article": [
+    "U.S. Secretary of State Marco Rubio warned that the Russia-Ukraine war is increasingly at risk of spreading to other countries due to recent sabotage attacks blamed on the Kremlin. Rubio cautioned that Russian aggression could threaten NATO members beyond Ukraine, as foreign ministers gather in Brussels to assess growing security threats.",
+    "NATO foreign ministers convened in Brussels amid rising security threats, with Poland proposing missile and drone interception over Ukrainian territory to prevent attacks on alliance borders. Polish Foreign Minister Radek Sikorski claimed Russia is sending saboteurs, death squads, drones, and armed cruise missiles, urging NATO to prepare for threats ahead of the meeting. Sikorski emphasized that NATO must proactively neutralize threats rather than merely reacting to them, warning Russian aggression could escalate within weeks or months."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-03T07:36:53+00:00",
+   "articleSources": [
+    {
+     "name": "Political Wire",
+     "url": "https://politicalwire.com/2026/12/02/rubio-says-ukraine-war-metastasizing/"
+    },
+    {
+     "name": "Fox News",
+     "url": "https://www.foxnews.com/world/russian-death-squad-claims-put-nato-allies-high-alert-rubio-issues-stark-warning"
+    }
+   ],
+   "location": {
+    "label": "Brussels, Belgium",
+    "shortLabel": "Brussels",
+    "lat": 50.8503,
+    "lng": 4.3517
+   },
+   "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/79a5/live/689335c0-ee6d-11f1-b90e-97940d1d4fba.jpg",
+   "imageAlt": "Marco Rubio",
+   "imageCredit": "BBC News"
+  },
+  {
+   "id": "german-embassy-damaged-russia-bombards-kyiv-again",
+   "topic": "world",
+   "source": "Politico Europe",
+   "time": "2 Dec",
+   "url": "https://www.politico.eu/article/russian-strike-damages-german-embassy-kyiv/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+   "headline": "German embassy damaged as Russia bombards Kyiv again",
+   "summary": "Ukrainian President Volodymyr Zelenskyy stated on social media that Russian drones have been continuously attacking Kyiv and the region all day Wednesday.",
+   "points": [],
+   "publishedLabel": "2 Dec 2026",
+   "article": [
+    "Ukrainian President Volodymyr Zelenskyy stated on social media that Russian drones have been continuously attacking Kyiv and the region all day Wednesday. The Kyiv City Military Administration reported nine deaths by Wednesday evening, with six killed in a Kharkiv bus station attack.",
+    "A Russian drone struck both the German embassy and the Ukrainian National Opera in Kyiv, killing an orchestra member, hours after Moscow urged Western diplomats to evacuate. Six people were killed in a Kharkiv bus station strike earlier on Wednesday."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-03T07:38:53+00:00",
+   "articleSources": [
+    {
+     "name": "Politico Europe",
+     "url": "https://www.politico.eu/article/russian-strike-damages-german-embassy-kyiv/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
+    },
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/world/2026/dec/02/germany-rejects-call-nato-shoot-down-russian-missiles-over-ukraine"
+    }
+   ],
+   "location": {
+    "label": "Kyiv, Ukraine",
+    "shortLabel": "Ukraine",
+    "lat": 50.4501,
+    "lng": 30.5234
+   },
+   "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/f57a/live/a6d8d1b0-edef-11f1-a094-5fdc692f3e33.jpg",
+   "imageAlt": "BBC correspondent speaking in a street gesturing to the left in Kyiv, Ukraine after a Russian attack.",
+   "imageCredit": "BBC News"
+  },
+  {
+   "id": "flock-lays-off-almost-third-workforce-ongoing",
+   "topic": "tech",
+   "source": "Mashable",
+   "time": "2 Dec",
+   "url": "https://mashable.com/tech/flock-lays-off-hundreds-of-employees",
+   "headline": "Flock lays off almost a third of its workforce amid ongoing backlash",
+   "summary": "Flock is laying off nearly a third of its workforce, over 300 employees, as cities across the U.S. cancel contracts with the company’s Automatic License Plate Reader (ALPR) technology.",
+   "points": [],
+   "publishedLabel": "2 Dec 2026",
+   "article": [
+    "Flock is laying off nearly a third of its workforce, over 300 employees, as cities across the U.S. cancel contracts with the company’s Automatic License Plate Reader (ALPR) technology. Despite the challenges, Flock continues to receive gratitude from crime victims and recognition from law enforcement for heroic actions reported by customers.",
+    "Flock is cutting more than a quarter of its staff after calling the year its most challenging, as revealed in an internal email and a public announcement. The company’s internal email acknowledges past controversy, including reports of law enforcement using Flock’s system for ICE lookups and a Texas officer searching its cameras for a woman who performed an abortion. These reports sparked national debate over community trust in Flock’s cameras, leading many cities to discontinue or replace the technology with alternatives."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-03T07:30:53+00:00",
+   "articleSources": [
+    {
+     "name": "Mashable",
+     "url": "https://mashable.com/tech/flock-lays-off-hundreds-of-employees"
+    },
+    {
+     "name": "404 Media",
+     "url": "https://www.404media.co/flock-to-layoff-more-than-a-quarter-of-staff-after-the-companys-most-challenging-year-yet/"
+    }
+   ],
+   "location": {
+    "label": "Austin, Texas, USA",
+    "shortLabel": "Texas",
+    "lat": 30.2672,
+    "lng": -97.7431
+   },
+   "image": "https://media.wired.com/photos/6b1056d6ae82a2773d699478/191:100/w_1280,c_limit/Flock-Safety-Layoffs-Culture-2225774709.jpg",
+   "imageAlt": "Flock lays off almost a third of its workforce amid ongoing backlash",
+   "imageCredit": "Wired"
+  },
+  {
+   "id": "trump-administration-proposes-school-lunch-rules-defines",
+   "topic": "world",
+   "source": "WGN News",
+   "time": "3 Dec",
+   "url": "https://wgntv.com/politics-3/trump-administration-proposes-new-school-lunch-rules-and-a-definition-of-ultraprocessed-food/",
+   "headline": "Trump administration proposes new school lunch rules and defines ultra-processed food",
+   "summary": "Top Trump administration officials have proposed new school lunch rules and introduced a definition of ultraprocessed food.",
+   "points": [],
+   "publishedLabel": "3 Dec 2026",
+   "article": [
+    "Top Trump administration officials have proposed new school lunch rules and introduced a definition of ultraprocessed food. School meal programs will reduce sugar and increase protein under new federal nutrition guidelines announced Wednesday.",
+    "The Trump administration has released its long-anticipated definition of ultra-processed food, a key component of health secretary Robert F. Kennedy Jr.'s initiative. The definition, tied to Kennedy Jr.'s Make America Healthy Again campaign, sparked tensions with the White House and the food industry. Approximately 60% of foods in the U.S. food supply would be labeled as ultra-processed under the new federal standard. The proposal includes updated guidance to improve school meal health and align with recent federal dietary recommendations."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-03T07:39:36+00:00",
+   "articleSources": [
+    {
+     "name": "WGN News",
+     "url": "https://wgntv.com/politics-3/trump-administration-proposes-new-school-lunch-rules-and-a-definition-of-ultraprocessed-food/"
+    },
+    {
+     "name": "STAT",
+     "url": "https://www.statnews.com/2026/12/02/ultra-processed-food-definition-maha-movement-rfk-jr/?utm_campaign=rss"
+    }
+   ],
+   "location": {
+    "label": "Washington, D.C., USA",
+    "shortLabel": "Washington, D.C.",
+    "lat": 38.9072,
+    "lng": -77.0369
+   },
+   "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/7716x4340+0+0/resize/1400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fb8%2F1a%2Fa69f25be460aba4c65b1d9ee4ca8%2Fap26336807366852.jpg",
+   "imageAlt": "Trump administration proposes new school lunch rules and defines ultra-processed food",
+   "imageCredit": "NPR"
+  },
+  {
+   "id": "kim-jong-un-gets-look-chinas-urban",
+   "topic": "world",
+   "source": "Washington's Top News (WTOP)",
+   "time": "3 Dec",
+   "url": "https://wtop.com/world/2026/12/kim-jong-un-gets-a-look-at-chinas-urban-development-as-he-wraps-up-a-rare-state-visit/",
+   "headline": "Kim Jong Un gets a look at China’s urban development as he wraps up a rare state visit",
+   "summary": "During two days of talks in Beijing, Kim and President Xi Jinping committed to deepening bilateral relations and strengthening ties between the two nations.",
+   "points": [],
+   "publishedLabel": "3 Dec 2026",
+   "article": [
+    "During two days of talks in Beijing, Kim and President Xi Jinping committed to deepening bilateral relations and strengthening ties between the two nations. According to Korean Central News Agency, Kim departed Beijing on Wednesday after meeting with President Xi Jinping, marking the end of his state visit.",
+    "President Xi Jinping emphasized the stability of China-North Korea relations as a way to counter global uncertainties, highlighting mutual strategic interests. Kim has prioritized improving relations with China, a move that follows recent U.S. interest in engaging with him during a trip to Asia."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-03T07:41:45+00:00",
+   "articleSources": [
+    {
+     "name": "Washington's Top News (WTOP)",
+     "url": "https://wtop.com/world/2026/12/kim-jong-un-gets-a-look-at-chinas-urban-development-as-he-wraps-up-a-rare-state-visit/"
+    },
+    {
+     "name": "Armstrong Economics",
+     "url": "https://www.armstrongeconomics.com/international-news/china/kim-jong-un-visits-xi-jinping/"
+    }
+   ],
+   "location": {
+    "label": "Moscow, Russia",
+    "shortLabel": "Russia",
+    "lat": 55.7558,
+    "lng": 37.6173
+   },
+   "featured": false,
+   "image": "https://i.guim.co.uk/img/media/8465a2ec6ae84d38b1c83ac83f7dc60a38e55bdd/393_0_3100_2479/master/3100.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=c0e457f2c796f44c29a2b09e92957a05",
+   "imageAlt": "Kim Jong Un gets a look at China’s urban development as he wraps up a rare state visit",
+   "imageCredit": "The Guardian"
+  },
+  {
+   "id": "anthropics-cryptography-breakthrough-nsa-urges-national-security",
+   "topic": "tech",
+   "source": "Fortune",
+   "time": "3 Dec",
+   "url": "https://fortune.com/2026/12/02/days-after-anthropics-cryptography-breakthrough-the-nsa-urges-national-security-systems-to-speed-up-quantum-safe-upgrades/",
+   "headline": "Days after Anthropic’s cryptography breakthrough, the NSA urges national security systems to speed up quantum-",
+   "summary": "The NSA warned Wednesday that frontier AI companies have made discoveries that threaten current encryption systems used by government and businesses.",
+   "points": [],
+   "publishedLabel": "3 Dec 2026",
+   "article": [
+    "The NSA warned Wednesday that frontier AI companies have made discoveries that threaten current encryption systems used by government and businesses. The NSA stated that adversaries are already gathering encrypted data, which could be decrypted once quantum-capable AI systems become viable, and that unnamed AI firms have responsibly disclosed their findings.",
+    "The NSA warns that delaying the shift could expose sensitive data, increase costs, and leave critical infrastructure at risk from future attacks. The NSA noted that frontier AI companies have responsibly disclosed discoveries affecting the security of current cryptographic systems after engaging with U.S. government officials."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-03T07:33:40+00:00",
+   "articleSources": [
+    {
+     "name": "Fortune",
+     "url": "https://fortune.com/2026/12/02/days-after-anthropics-cryptography-breakthrough-the-nsa-urges-national-security-systems-to-speed-up-quantum-safe-upgrades/"
+    },
+    {
+     "name": "Slashdot",
+     "url": "https://yro.slashdot.org/story/26/12/02/1758224/nsa-advises-immediate-transition-to-post-quantum-cryptography?utm_source=rss1.0mainlinkanon&utm_medium=feed"
+    }
+   ],
+   "location": {
+    "label": "San Francisco Bay Area, USA",
+    "shortLabel": "California",
+    "lat": 37.4419,
+    "lng": -122.143
+   },
+   "image": "https://image.cnbcfm.com/api/v1/image/108553257-1795011104926-108553257-1794934447351-gettyimages-2271847749-boivin-notitle260421_npQYY.jpg?v=1795011114&w=1920&h=1080",
+   "imageAlt": "Days after Anthropic’s cryptography breakthrough, the NSA urges national security systems to speed up quantum-",
+   "imageCredit": "CNBC"
+  },
+  {
+   "id": "spotify-wrapped-2026-now-available-audio-twin",
+   "topic": "tech",
+   "source": "9to5Mac",
+   "time": "2 Dec",
+   "url": "https://9to5mac.com/2026/12/02/spotify-wrapped-2026/",
+   "headline": "Spotify Wrapped 2026 now available: Audio Twin, Listening Receipts, more",
+   "summary": "Spotify officially launched its 2026 Wrapped feature following Apple Music Replay's release on Monday.",
+   "points": [],
+   "publishedLabel": "2 Dec 2026",
+   "article": [
+    "Spotify officially launched its 2026 Wrapped feature following Apple Music Replay's release on Monday. Spotify Wrapped 2026 enables users to view their top songs, artists, albums, and more in a shareable format.",
+    "Spotify Wrapped 2026 is set to drop soon, as global music fans anticipate seeing their yearly listening highlights. Each December, Spotify users discover their most played songs, artists, and whether their listening habits are unexpectedly revealing. Spotify Wrapped has evolved into a cultural phenomenon, with users sharing their top picks on social media. Spotify users can expect the 2026 Wrapped release soon, with details on timing and features now available."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-03T07:35:03+00:00",
+   "articleSources": [
+    {
+     "name": "9to5Mac",
+     "url": "https://9to5mac.com/2026/12/02/spotify-wrapped-2026/"
+    },
+    {
+     "name": "HuffPost UK",
+     "url": "https://www.huffingtonpost.co.uk/entry/spotify-wrapped-2026-release-date_uk_6b0fe3e4e4b0d2eeb4349ddb"
+    }
+   ],
+   "location": {
+    "label": "New Delhi, India",
+    "shortLabel": "India",
+    "lat": 28.6139,
+    "lng": 77.209
+   },
+   "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/Spotify_26W_EntryPoints_01_Color-1440x810-1.jpg?quality=82&strip=all&resize=1200,628",
+   "imageAlt": "Spotify Wrapped 2026 now available: Audio Twin, Listening Receipts, more",
+   "imageCredit": "9to5Mac"
+  },
+  {
+   "id": "british-parliament-bans-smart-glasses-grounds",
+   "topic": "tech",
+   "source": "Dawn",
+   "time": "3 Dec",
+   "url": "https://www.dawn.com/news/2048666/british-parliament-bans-smart-glasses-on-its-grounds",
+   "headline": "British parliament bans smart glasses on its grounds",
+   "summary": "The UK parliament has banned smart glasses and other wearable camera technology on its central London site as part of new security measures.",
+   "points": [],
+   "publishedLabel": "3 Dec 2026",
+   "article": [
+    "The UK parliament has banned smart glasses and other wearable camera technology on its central London site as part of new security measures. Critics argue such devices pose a significant privacy risk by enabling unauthorized recording of individuals without consent. A parliamentary spokesperson confirmed the ban after consultation across both Houses, stating that all camera-enabled wearable devices will be prohibited on the estate.",
+    "The House of Commons stated that the ban applies to all camera-equipped wearables, excluding mobile phones and existing smartwatches."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-03T07:36:26+00:00",
+   "articleSources": [
+    {
+     "name": "Dawn",
+     "url": "https://www.dawn.com/news/2048666/british-parliament-bans-smart-glasses-on-its-grounds"
+    },
+    {
+     "name": "The Express Tribune",
+     "url": "https://tribune.com.pk/story/2643554/britain-bans-smart-glasses-from-parliament"
+    }
+   ],
+   "location": {
+    "label": "London, UK",
+    "shortLabel": "London",
+    "lat": 51.5072,
+    "lng": -0.1276
+   },
+   "image": "https://i.guim.co.uk/img/media/a7f6aef141b7eca9a7ab54e6631eca44ffde7b95/249_0_2788_2231/master/2788.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=a9841f4a409641886c5968547e5b0fd6",
+   "imageAlt": "British parliament bans smart glasses on its grounds",
+   "imageCredit": "The Guardian"
+  },
+  {
+   "id": "gaia-space-telescope-made-extraordinary-map-galaxy",
+   "topic": "science",
+   "source": "New Scientist",
+   "time": "2 Dec",
+   "url": "https://www.newscientist.com/article/2601819-the-gaia-space-telescope-has-made-an-extraordinary-map-of-our-galaxy/?utm_campaign=RSS|NSNS&utm_content=space&utm_medium=RSS&utm_source=NSNS",
+   "headline": "The Gaia space telescope has made an extraordinary map of our galaxy",
+   "summary": "Johannes Sahlmann, ESA's Gaia project scientist, stated that the data release marks the beginning of true scientific exploration of the galaxy.",
+   "points": [],
+   "publishedLabel": "2 Dec 2026",
+   "article": [
+    "Johannes Sahlmann, ESA's Gaia project scientist, stated that the data release marks the beginning of true scientific exploration of the galaxy. While most stars in the dataset are within the Milky Way, Gaia has also detected several in nearby galaxies, expanding our understanding of galactic structures.",
+    "Previously, only three dormant black holes were known; now, the discovery includes one with a mass equivalent to about 37 solar masses, setting a new record. The nearest black hole is situated approximately 650 light-years from Earth, and most black holes are typically detected when they actively consume matter."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-03T07:28:25+00:00",
+   "articleSources": [
+    {
+     "name": "New Scientist",
+     "url": "https://www.newscientist.com/article/2601819-the-gaia-space-telescope-has-made-an-extraordinary-map-of-our-galaxy/?utm_campaign=RSS|NSNS&utm_content=space&utm_medium=RSS&utm_source=NSNS"
+    },
+    {
+     "name": "Mashable",
+     "url": "https://mashable.com/science/gaia-space-telescope-data-release-dormant-black-holes"
+    }
+   ],
+   "image": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI_322677052.jpg",
+   "imageAlt": "The Gaia space telescope has made an extraordinary map of our galaxy",
+   "imageCredit": "New Scientist"
+  },
+  {
+   "id": "metas-muse-charm-ai-wearable-launches-299",
+   "topic": "tech",
+   "source": "Mashable",
+   "time": "1 Dec",
+   "url": "https://mashable.com/tech/meta-muse-charm-available-now",
+   "headline": "Metas Muse Charm AI wearable launches for $299. Can it succeed where others failed?",
+   "summary": "Meta has launched its Muse Charm wearable, a $299 device that allows users to interact with the Muse AI agent without wearing smart glasses.",
+   "points": [],
+   "publishedLabel": "1 Dec 2026",
+   "article": [
+    "Meta has launched its Muse Charm wearable, a $299 device that allows users to interact with the Muse AI agent without wearing smart glasses. The Muse Charm, priced at $299, launched on Tuesday with Mark Zuckerberg confirming users can order it via a chat with the Muse AI agent. The Muse Charm is exclusively purchasable through a chat with the Muse AI agent, as it runs on the Muse AI platform.",
+    "Meta has opened U.S. orders for the $299 Muse Charm, a pocket-sized device enabling users to chat with the same AI agent available on smartphones. U.S. buyers aged 18 and older can place orders through the Muse app while supplies last. Users can request the Muse agent to place and approve the purchase directly in a chat interface. The device includes 12 months of Verizon 5G service, valid from activation date, with eligibility requiring activation by December 31, 2027."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-03T07:47:04+00:00",
+   "articleSources": [
+    {
+     "name": "Mashable",
+     "url": "https://mashable.com/tech/meta-muse-charm-available-now"
+    },
+    {
+     "name": "Dallas Express",
+     "url": "https://dallasexpress.com/business-markets/meta-opens-u-s-orders-for-299-muse-charm-ai-device/"
+    }
+   ],
+   "location": {
+    "label": "London, UK",
+    "shortLabel": "London",
+    "lat": 51.5072,
+    "lng": -0.1276
+   },
+   "featured": false,
+   "image": "https://image.cnbcfm.com/api/v1/image/108438647-1796143566551-108438647-17925244782026-09-24t000901z_1665412453_rc2cpna3v83i_rtrmadp_0_meta-platforms-conference.jpg?v=1796143574&w=1920&h=1080",
+   "imageAlt": "Metas Muse Charm AI wearable launches for $299. Can it succeed where others failed?",
+   "imageCredit": "CNBC"
+  },
+  {
+   "id": "instagram-cracking-down-unlabeled-realistic-ai-content",
+   "topic": "tech",
+   "source": "MacRumors",
+   "time": "2 Dec",
+   "url": "https://www.macrumors.com/2026/12/02/instagram-cracking-down-ai-content-labeling/",
+   "headline": "Instagram Cracking Down on Unlabeled Realistic AI Content",
+   "summary": "Instagram has announced that posts without AI labeling will no longer appear in recommendation feeds.",
+   "points": [],
+   "publishedLabel": "2 Dec 2026",
+   "article": [
+    "Instagram has announced that posts without AI labeling will no longer appear in recommendation feeds. Creators who fail to label AI-generated content will receive a notice limiting their content reach. To qualify for recommendations, creators must self-disclose AI use or request a review if they believe a mistake was made.",
+    "Meta has introduced new rules requiring clear labeling of AI-generated content to prevent users from seeing unmarked AI fakes. Meta’s updated policy now bans photorealistic AI images from recommendations unless clearly labeled. The new rule expands existing AI disclosure requirements to include realistic images, aligning with broader efforts to combat AI-generated misinformation."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-03T07:49:52+00:00",
+   "articleSources": [
+    {
+     "name": "MacRumors",
+     "url": "https://www.macrumors.com/2026/12/02/instagram-cracking-down-ai-content-labeling/"
+    },
+    {
+     "name": "The Verge",
+     "url": "https://www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked"
+    }
+   ],
+   "location": {
+    "label": "San Francisco Bay Area, USA",
+    "shortLabel": "California",
+    "lat": 37.4419,
+    "lng": -122.143
+   },
+   "featured": false,
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Instagram-AI-content-recommendations.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+   "imageAlt": "Three examples of how Instagram’s new restrictions will appear around making unlabeled realistic AI content out of recommendations.",
+   "imageCredit": "The Verge"
+  },
+  {
+   "id": "watchdog-criticizes-ices-rapid-hiring-cut-training",
+   "topic": "world",
+   "source": "MyNorthwest",
+   "time": "2 Dec",
+   "url": "https://mynorthwest.com/national/watchdog-finds-ice-weakened-officer-readiness-by-sharply-cutting-training-for-hiring-spree/4307320",
+   "headline": "Watchdog report criticizes ICE's rapid hiring and cut training under Trump administration",
+   "summary": "The inspector general’s report condemned the hiring surge as a failure of training safeguards, directly challenging President Trump’s promise of mass deportation through expanded ICE staffing.",
+   "points": [],
+   "publishedLabel": "2 Dec 2026",
+   "article": [
+    "The inspector general’s report condemned the hiring surge as a failure of training safeguards, directly challenging President Trump’s promise of mass deportation through expanded ICE staffing. The report highlights concerns over officer safety and effectiveness, citing incidents in Minneapolis involving the deaths of U.S. citizens and aggressive enforcement tactics like ground wrestling and pepper spray use. AP reported that some newly hired ICE officers began duties before completing background checks and had prior financial, legal, or employment issues.",
+    "A training instructor described the reduced program as a 'catastrophic failure,' warning that newly trained officers might pose risks when deployed in the field. The report, focused on deportation officers, emerged amid growing scrutiny of ICE’s actions, including a U.S. citizen’s death in Minneapolis and aggressive tactics such as restraining individuals on airport bridges and using pepper spray at a supermarket."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-03T07:50:29+00:00",
+   "articleSources": [
+    {
+     "name": "MyNorthwest",
+     "url": "https://mynorthwest.com/national/watchdog-finds-ice-weakened-officer-readiness-by-sharply-cutting-training-for-hiring-spree/4307320"
+    },
+    {
+     "name": "KSTP-TV",
+     "url": "https://kstp.com/ap-top-news/ap-top-news-us-headlines/trumps-ice-hiring-surge-came-with-steep-cuts-to-officer-training-watchdog-finds/"
+    }
+   ],
+   "location": {
+    "label": "Washington, D.C., USA",
+    "shortLabel": "Washington, D.C.",
+    "lat": 38.9072,
+    "lng": -77.0369
+   },
+   "featured": false,
+   "image": "https://kstp.com/wp-content/uploads/apimg/2026/12/ICE_Training_91538.jpg",
+   "imageAlt": "Watchdog report criticizes ICE's rapid hiring and cut training under Trump administration",
+   "imageCredit": "KSTP-TV"
+  },
+  {
+   "id": "ayanna-pressley-hospitalized-debilitating-head-pain",
+   "topic": "world",
+   "source": "Politico",
+   "time": "2 Dec",
+   "url": "https://www.politico.com/live-updates/2026/12/01/congress/pressley-hospitalized-01188166",
+   "headline": "Ayanna Pressley hospitalized for ‘debilitating head pain’",
+   "summary": "Rep. Ayanna Pressley was hospitalized Tuesday evening after a medical emergency requiring ambulance transport from the Capitol.",
+   "points": [],
+   "publishedLabel": "2 Dec 2026",
+   "article": [
+    "Rep. Ayanna Pressley was hospitalized Tuesday evening after a medical emergency requiring ambulance transport from the Capitol. Pressley’s spokesperson said she suffered debilitating head pain, visited a closed Capitol infirmary, and was taken to the hospital for precautionary care. A Politico reporter saw emergency personnel move a person on a stretcher to an ambulance on the Capitol’s East Front around 6:20 p.m. The individual was covered by a sheet during transport, and Capitol Police secured the area where the medical response occurred.",
+    "Her office confirmed she was released early Wednesday and is expected to fully recover."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-03T07:52:26+00:00",
+   "articleSources": [
+    {
+     "name": "Politico",
+     "url": "https://www.politico.com/live-updates/2026/12/01/congress/pressley-hospitalized-01188166"
+    },
+    {
+     "name": "Political Wire",
+     "url": "https://politicalwire.com/2026/12/02/ayanna-pressley-treated-for-acute-severe-hypertension/"
+    }
+   ],
+   "location": {
+    "label": "Boston, Massachusetts, USA",
+    "shortLabel": "Boston",
+    "lat": 42.3601,
+    "lng": -71.0589
+   },
+   "featured": false,
+   "image": "https://i.abcnewsfe.com/a/261b2fa9-0eb8-47f0-a9fc-27a679c42af8/wirestory_61fc3eec003e225fdc0e7afc62f68d00_16x9.jpg?w=1600",
+   "imageAlt": "Ayanna Pressley hospitalized for ‘debilitating head pain’",
+   "imageCredit": "ABC News (US)"
+  },
+  {
+   "id": "heavy-rain-floods-tents-hospitals-gaza",
+   "topic": "world",
+   "source": "Dawn",
+   "time": "3 Dec",
+   "url": "https://www.dawn.com/news/2048667/heavy-rain-floods-tents-hospitals-in-gaza",
+   "headline": "Heavy rain floods tents, hospitals in Gaza",
+   "summary": "Displaced Palestinians in Gaza spent Tuesday night reinforcing tents with sandbags as heavy rain flooded many, submerging hospital wards and spreading mudwater.",
+   "points": [],
+   "publishedLabel": "3 Dec 2026",
+   "article": [
+    "Displaced Palestinians in Gaza spent Tuesday night reinforcing tents with sandbags as heavy rain flooded many, submerging hospital wards and spreading mudwater. Over 20,000 tents were flooded or damaged by rain and wind, worsening living conditions for more than 2 million people in Gaza after a year of ceasefire. Israel faces pressure from US and international bodies to allow more shelters and supplies after last month’s floods, with officials confirming over 20,000 tents affected.",
+    "Gaza residents are enduring their fourth rainy season since the war began, still living in tents or makeshift shelters amid ongoing displacement."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-03T07:54:38+00:00",
+   "articleSources": [
+    {
+     "name": "Dawn",
+     "url": "https://www.dawn.com/news/2048667/heavy-rain-floods-tents-hospitals-in-gaza"
+    },
+    {
+     "name": "Al-Monitor",
+     "url": "https://www.al-monitor.com/originals/2026/12/rain-floods-20000-tents-displaced-gazans-hamas"
+    }
+   ],
+   "location": {
+    "label": "Jerusalem, Israel",
+    "shortLabel": "Israel",
+    "lat": 31.7683,
+    "lng": 35.2137
+   },
+   "featured": false,
+   "image": "https://images.euronews.com/articles/stories/10/01/74/79/1200x675_cmsv2_f8c59518-ff6b-5b76-980f-2ef1b2c59670-10017479.jpg",
+   "imageAlt": "Heavy rain floods tents of displaced Palestinian families in Gaza Strip",
+   "imageCredit": "Euronews"
+  }
+ ],
+ "OUTLETS": {
+  "ITV News": "LR",
+  "RTÉ News": "C",
+  "Euronews": "LL",
+  "Times Higher Education": "NR",
+  "ScienceDaily": "S",
+  "EconoTimes": "NC",
+  "LHCb paper (arXiv)": "P",
+  "Bloomberg": "LL",
+  "TechCrunch": "LL",
+  "Latin Times": "LL",
+  "The Tech Portal": "NC",
+  "IBTimes UK": "LL",
+  "ONS (official statistics)": "P",
+  "Al Jazeera English": "LL",
+  "CNN": "LL",
+  "CBC News": "LL",
+  "PBS NewsHour": "LL",
+  "Truthout": "L",
+  "Gizmodo": "L",
+  "Archaeology Magazine": "NC",
+  "Sci.News": "NC",
+  "Axios": "LL",
+  "Reuters": "C",
+  "CBS News": "LR",
+  "CNBC": "LL",
+  "The Daily Beast": "L",
+  "Townhall": "R",
+  "City AM": "NR",
+  "Central Banking": "NC",
+  "Bank of England (speech)": "P",
+  "Ukrainska Pravda": "LL",
+  "TVP World": "NR",
+  "Euromaidan Press": "NC",
+  "Popular Science": "S",
+  "New Atlas": "S",
+  "SciTechDaily": "S",
+  "Quartz": "LL",
+  "Daily Voice": "NC",
+  "Portsmouth News": "NC",
+  "BusinessCloud": "NC",
+  "The Irish News": "LL",
+  "BMA (union statement)": "P",
+  "Phys.org": "S",
+  "Sky & Telescope": "S",
+  "IntoMobile": "NC",
+  "Tesla North": "NC",
+  "NewsBytes": "NC",
+  "Express & Star": "NR",
+  "BBC News": "LL",
+  "The Guardian": "LL",
+  "Sky News": "C",
+  "The Telegraph": "LR",
+  "Daily Mail": "R",
+  "Financial Times": "C",
+  "The Economist": "C",
+  "France 24": "C",
+  "DW News": "LL",
+  "Politico Europe": "LL",
+  "NPR": "LL",
+  "The New York Times": "LL",
+  "Fox News": "R",
+  "South China Morning Post": "LL",
+  "Times of India": "LR",
+  "MercoPress": "LL",
+  "Nature News": "S",
+  "New Scientist": "S",
+  "The Verge": "LL",
+  "Ars Technica": "C",
+  "Wired": "LL",
+  "MarketWatch": "LR",
+  "ABC News Australia": "LL",
+  "Techmeme": "NR",
+  "End Time Headlines": "LR",
+  "Political Wire": "C",
+  "Hindustan Times": "LL",
+  "Investing.com": "C",
+  "7NEWS": "C",
+  "The Hill": "C",
+  "BleepingComputer": "C",
+  "WGN News": "C",
+  "WANE - Fort Wayne News": "C",
+  "WFLA - Tampa Bay": "C",
+  "NewsNation": "LR",
+  "Greek Reporter": "R",
+  "Breitbart": "R",
+  "Middle East Eye": "LL",
+  "KSTP-TV": "C",
+  "MyNorthwest": "LR",
+  "CityNews Toronto": "C",
+  "CityNews Edmonton": "C",
+  "CityNews Halifax": "C",
+  "CityNews Vancouver": "C",
+  "CityNews - Winnipeg": "C",
+  "CityNews Montreal": "C",
+  "CityNews Kitchener": "C",
+  "CityNews Ottawa": "C",
+  "CityNews Calgary": "C",
+  "Dallas Express": "R",
+  "Daily Caller": "R",
+  "WJW - Cleveland News": "C",
+  "Global News": "LL",
+  "KTLA": "C",
+  "Legal Insurrection": "R",
+  "The West Australian": "LR",
+  "NBC News": "LL",
+  "Citizen Free Press": "R",
+  "The Journal": "LL",
+  "Washington Post": "LL",
+  "RedState": "R",
+  "Washington Examiner": "LR",
+  "The Hindu": "LL",
+  "Hot Air": "R",
+  "ABC News (US)": "LL",
+  "Washington's Top News (WTOP)": "C",
+  "Scientific American": "S",
+  "Tom's Hardware": "NR",
+  "Simon Willison": "NR",
+  "Live Science": "S",
+  "The Wall Street Journal": "LR",
+  "SiliconANGLE": "NR",
+  "Decrypt": "NR",
+  "The Information": "C",
+  "Slashdot": "NR",
+  "Japan Times": "C",
+  "GB News": "R",
+  "The Decoder": "NR",
+  "The Globe and Mail": "LR",
+  "Engadget": "LL",
+  "Nottinghamshire Post": "C",
+  "Wales Online": "LL",
+  "Evening Standard": "LR",
+  "The Straits Times": "LR",
+  "Irish Mirror": "LL",
+  "E! News": "C",
+  "India Today": "LR",
+  "Sydney Morning Herald": "LL",
+  "The Age": "LL",
+  "KTTV - Fox 11 - Los Angeles": "C",
+  "KTVU Fox 2": "C",
+  "The Post Millennial": "R",
+  "KABC - Los Angeles News": "C",
+  "American Wire News": "R",
+  "BizPac Review": "R",
+  "Taipei Times": "LL",
+  "Fast Company": "LL",
+  "The Conversation UK": "C",
+  "HuffPost UK": "NR",
+  "Investors Business Daily": "R",
+  "Inc.com": "C",
+  "Slate": "L",
+  "Digital Trends": "C",
+  "Fox Business": "LR",
+  "The Citizen": "LR",
+  "Armstrong Economics": "R",
+  "Yorkshire Post": "C",
+  "Conservative Review": "R",
+  "WFLD - Fox 32 - Chicago": "C",
+  "Channel 4 News": "NR",
+  "Al-Monitor": "LL",
+  "NDTV": "LR",
+  "Military.com": "C",
+  "Euractiv": "LL",
+  "i News": "LL",
+  "CNA": "C",
+  "SOFREP": "LR",
+  "Defense One": "C",
+  "The Sun": "R",
+  "The US Sun": "R",
+  "The Express Tribune": "C",
+  "Irish Independent": "LR",
+  "Rappler": "LL",
+  "KFGO - 790 AM - Fargo": "LR",
+  "Daily Mirror": "LL",
+  "Off The Press": "R",
+  "Livemint": "C",
+  "MoneyWeek": "NR",
+  "Naked Capitalism": "LL",
+  "Jacobin": "L",
+  "Times of Malta": "C",
+  "The Local France": "LL",
+  "Dawn": "LL",
+  "Android Authority": "NR",
+  "9to5Mac": "NR",
+  "ZDNET": "C",
+  "CNET": "C",
+  "The Hacker News": "NR",
+  "Daily Express": "R",
+  "Belfast Live": "C",
+  "Metro": "LL",
+  "Belfast Telegraph": "NR",
+  "The Sun - Nigeria": "LR",
+  "Guido Fawkes": "R",
+  "The Herald": "LL",
+  "Manchester Evening News": "LL",
+  "Hello Magazine": "C",
+  "Birmingham Mail": "LL",
+  "The Week UK": "L",
+  "9to5Google": "NR",
+  "Mother Jones": "LL",
+  "MacRumors": "NR",
+  "The New American": "R",
+  "Inside Climate News": "LL",
+  "New York Observer": "LR",
+  "Space.com": "S",
+  "Eos": "NR",
+  "How-To Geek": "C",
+  "Oilprice.com": "C",
+  "Medical Xpress": "S",
+  "MarketBeat": "C",
+  "The Next Web": "LL",
+  "The Rio Times": "LR",
+  "CoinDesk": "NR",
+  "The Block": "NR",
+  "Nautilus": "S",
+  "Big Think": "C",
+  "Toledo Blade": "LR",
+  "Mexico News Daily": "LL",
+  "New York Post": "LR",
+  "The Jerusalem Post": "LR",
+  "Mongabay": "LL",
+  "RNZ": "C",
+  "US Top News and Analysis": "LL",
+  "Institute for Government": "P",
+  "Toronto Sun": "R",
+  "This is Money": "LR",
+  "Benzinga": "C",
+  "Kiplinger": "C",
+  "Haaretz": "L",
+  "Derbyshire Live": "C",
+  "DublinLive": "C",
+  "WITI - FOX 6 - Milwaukee": "C",
+  "Bristol Post": "C",
+  "WOFL Fox 35 Orlando": "C",
+  "PlymouthLive": "C",
+  "Latest Science News -- ScienceDaily": "S",
+  "ABC7 New York": "C",
+  "Cointelegraph": "NR",
+  "Forbes": "C",
+  "Freightwaves": "NR",
+  "ONS": "P",
+  "Retail Gazette": "NR",
+  "SecurityWeek": "NR",
+  "ABC7chicago.com": "C",
+  "Indian Express": "LL",
+  "Premium Times": "LL",
+  "UnHerd": "LR",
+  "Powerline": "R",
+  "Mashable": "L",
+  "PCWorld": "NR",
+  "Irish Sun": "R",
+  "Seeking Alpha": "LR",
+  "Money Crashers": "C",
+  "SomersetLive": "C",
+  "Liverpool Echo": "C",
+  "Hull Daily Mail": "C",
+  "North Wales Live": "C",
+  "Gloucestershire Live": "C",
+  "Leicester Mercury": "LR",
+  "Spiked Magazine": "R",
+  "Electrek": "LL",
+  "InsideEVs": "LL",
+  "Motley Fool UK": "NR",
+  "Economic Times": "LR",
+  "Business Insider": "LL",
+  "Resolution Foundation": "NR",
+  "VnExpress International": "NR",
+  "Scroll.in": "LL",
+  "Time": "LL",
+  "Grist": "LL",
+  "Daily Maverick": "C",
+  "Environment + Energy – The Conversation": "C",
+  "The Scotsman": "C",
+  "The Register": "C",
+  "Finextra": "C",
+  "Smithsonian Magazine": "S",
+  "Computer Weekly": "NR",
+  "Tech.eu": "NR",
+  "Page Six": "LR",
+  "WTVT - Fox 13 - Tampa Bay": "C",
+  "Interesting Engineering": "S",
+  "Newstalk ZB": "LR",
+  "Iran International": "NR",
+  "LeedsLive": "C",
+  "Pulse": "NR",
+  "Retail Dive": "C",
+  "WNYW - Fox 5 -New York": "C",
+  "Mental Floss": "C",
+  "WPIX 11": "C",
+  "Winnipeg Free Press": "C",
+  "Las Vegas Review Journal": "LR",
+  "Colorado Springs Gazette": "LR",
+  "Manchester Union leader": "LR",
+  "KUSI-TV": "C",
+  "TechRadar": "NR",
+  "WTTG - Fox 5 - DC": "C",
+  "The Federalist": "R",
+  "Twitchy": "R",
+  "Bearing Arms": "R",
+  "Fortune": "LR",
+  "Newsweek": "LR",
+  "GeekWire": "C",
+  "The Guardian US": "LL",
+  "American Council on Science and Health (ACSH)": "LR",
+  "KSAZ - Fox 10 Phoenix": "C",
+  "Stoke-On-Trent Live": "C",
+  "Universe Today": "S",
+  "Irish Examiner": "LL",
+  "The Bulwark": "LR",
+  "The Conversation": "C",
+  "Hacker News": "C",
+  "MakeUseOf": "C",
+  "Newsbusters": "R",
+  "Organiser": "R",
+  "The Record": "NR",
+  "Glasgow Live": "C",
+  "Villages-News": "LR",
+  "KDFW - Fox 4 - Dallas-Fort Worth": "C",
+  "Williamsport Sun-Gazette": "LR",
+  "Jewish News Syndicate": "LR",
+  "Independent Online": "C",
+  "GOV.UK": "P",
+  "Bangkok Post": "LR",
+  "WAGA - Fox 5 - Atlanta": "C",
+  "We Got This Covered": "C",
+  "Yonhap": "NR",
+  "B92": "R",
+  "Philippine Daily Inquirer": "LL",
+  "Denver Gazette": "LR",
+  "Nation (Kenya)": "LL",
+  "Press Gazette": "C",
+  "Christian Science Monitor": "C",
+  "Politico": "LL",
+  "Politics.co.uk": "LL",
+  "Edinburgh Live": "C",
+  "Marginal Revolution": "LR",
+  "MyLondon": "C",
+  "Carbon Brief": "S",
+  "404 Media": "LL",
+  "Visual Capitalist": "C",
+  "ScienceAlert": "S",
+  "Science News": "S",
+  "New Statesman": "L",
+  "Reason": "LR",
+  "Popular Mechanics": "S",
+  "Foreign Affairs": "C",
+  "STAT": "LL",
+  "Android Police": "NR"
+ },
+ "QUESTIONABLE": [
+  "Breitbart",
+  "Economic Times",
+  "Fox News",
+  "GB News",
+  "Hindustan Times",
+  "NDTV",
+  "The Federalist"
+ ],
+ "COVERAGE": {
+  "warren-buffett-billionaire-investor-philanthropist-dies-96": [
+   [
+    "Investors Business Daily",
+    "1 Dec",
+    "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-nvidia-bloom-energy-lead-ai-rebound-okta/",
+    "Dow Jones Futures Rise, Techs Fall As Lawmakers Rip Nvidia CEO Jensen Huang; Warren Buffett Dies At 96"
+   ],
+   [
+    "Citizen Free Press",
+    "1 Dec",
+    "https://citizenfreepress.com/breaking/warren-buffett-passes-away-at-96/",
+    "Warren Buffett passes away at 96 — Video of young Buffett in 1962."
+   ],
+   [
+    "The Globe and Mail",
+    "1 Dec",
+    "https://www.theglobeandmail.com/business/article-warren-buffett-dead-obit-berkshire-hathaway/",
+    "Legendary investor Warren Buffett dies at 96, Berkshire Hathaway says"
+   ],
+   [
+    "The Post Millennial",
+    "1 Dec",
+    "https://thepostmillennial.com/news/breaking-former-berkshire-hathaway-ceo-warren-buffett-dead-at-96",
+    "BREAKING: Former Berkshire Hathaway CEO Warren Buffett dead at 96"
+   ],
+   [
+    "Fox Business",
+    "1 Dec",
+    "https://www.foxbusiness.com/business-leaders/warren-buffett-billionaire-investor-who-built-berkshire-hathaway-dies-96",
+    "Warren Buffett, billionaire investor who built Berkshire Hathaway, dies at 96"
+   ],
+   [
+    "NPR",
+    "1 Dec",
+    "https://www.npr.org/2026/12/01/nx-s1-1001421/warren-buffett-investor-obituary-berkshire-hathaway",
+    "Legendary investor Warren Buffett dies"
+   ],
+   [
+    "The Conversation",
+    "1 Dec",
+    "https://theconversation.com/warren-buffett-titan-of-the-investment-world-taught-the-power-of-patience-in-markets-270073",
+    "Warren Buffett, titan of the investment world, taught the power of patience in markets"
+   ],
+   [
+    "WGN News",
+    "1 Dec",
+    "https://wgntv.com/news/warren-buffett-berkshire-hathaways-oracle-of-omaha-and-billionaire-philanthropist-dies-at-96/",
+    "Warren Buffett, Berkshire Hathaway’s 'Oracle of Omaha' and billionaire philanthropist, dies at 96"
+   ],
+   [
+    "Cointelegraph",
+    "1 Dec",
+    "https://cointelegraph.com/news/warren-buffett-billionaire-investor-dies-at-96?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "Warren Buffett, billionaire investor and Berkshire icon, dies at 96"
+   ],
+   [
+    "WANE - Fort Wayne News",
+    "1 Dec",
+    "https://www.wane.com/top-stories/warren-buffett-dies-at-96/",
+    "Warren Buffett dies at 96"
+   ],
+   [
+    "Kiplinger",
+    "1 Dec",
+    "https://www.kiplinger.com/investing/warren-buffett-has-died-age-96",
+    "Warren Buffett Has Died, Age 96"
+   ],
+   [
+    "Legal Insurrection",
+    "1 Dec",
+    "https://legalinsurrection.com/2026/12/warren-buffett-passes-away-at-age-96/?utm_source=rss&utm_medium=rss&utm_campaign=warren-buffett-passes-away-at-age-96",
+    "Warren Buffett Passes Away at Age 96"
+   ],
+   [
+    "RTÉ News",
+    "2 Dec",
+    "https://www.rte.ie/news/2026/1202/1601383-buffett-investor-death/",
+    "Warren Buffett, investing legend, dies at 96"
+   ],
+   [
+    "Axios",
+    "2 Dec",
+    "https://www.axios.com/2026/12/01/warren-buffett-dies-berkshire-hathaway-obitutary",
+    "Warren Buffett dies at 96"
+   ],
+   [
+    "BBC News",
+    "2 Dec",
+    "https://www.bbc.co.uk/news/articles/cjqqwk5j03ko?at_medium=RSS&at_campaign=rss",
+    "Warren Buffett: 'The world's greatest investor' who pledged to give his fortune away"
+   ],
+   [
+    "The Wall Street Journal",
+    "2 Dec",
+    "https://www.wsj.com/finance/investing/warren-buffett-tribute-video-20c6dc84?mod=rss_markets_main",
+    "Warren Buffett, the ‘Oracle of Omaha,’ Dies at 96"
+   ],
+   [
+    "DW News",
+    "2 Dec",
+    "https://www.dw.com/en/warren-buffett-oracle-of-omaha-dies/a-80112770?maca=en-rss-en-bus-2091-xml-mrss",
+    "Warren Buffett: Oracle of Omaha dies"
+   ],
+   [
+    "The New York Times",
+    "2 Dec",
+    "https://www.nytimes.com/2026/12/01/your-money/warren-buffett-investing-index-funds.html",
+    "Warren Buffett Wanted Most People Investing in Index Funds"
+   ],
+   [
+    "The Information",
+    "2 Dec",
+    "https://www.theinformation.com/briefings/warren-buffett-dies-96",
+    "Warren Buffett Dies at 96"
+   ],
+   [
+    "MacRumors",
+    "2 Dec",
+    "https://www.macrumors.com/2026/12/01/cook-ternus-warren-buffett-tribute/",
+    "Tim Cook and John Ternus Pay Tribute to Warren Buffett"
+   ],
+   [
+    "Washington Post",
+    "2 Dec",
+    "https://www.washingtonpost.com/obituaries/2026/12/01/warren-buffett-homespun-investor-who-built-vast-fortune-dies-96/",
+    "Warren Buffett, homespun investor who built a vast fortune, dies at 96"
+   ],
+   [
+    "CNET",
+    "2 Dec",
+    "https://www.cnet.com/personal-finance/warren-buffett-dies-obituary/",
+    "Warren Buffett, the Billionaire ‘Oracle of Omaha,’ Dies at 96"
+   ],
+   [
+    "CNBC",
+    "2 Dec",
+    "https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html",
+    "Warren Buffett, the billionaire sage of investing, dies at age 96"
+   ],
+   [
+    "Time",
+    "2 Dec",
+    "https://time.com/article/2026/12/02/warren-buffett-dies/",
+    "Warren Buffett, ‘The Rock Star of Capitalism,’ Dies"
+   ],
+   [
+    "Slashdot",
+    "2 Dec",
+    "https://slashdot.org/story/26/12/02/0145245/warren-buffett-billionaire-investor-of-berkshire-hathaway-dies-at-96?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+    "Warren Buffett, Billionaire Investor of Berkshire Hathaway, Dies At 96"
+   ],
+   [
+    "The Hindu",
+    "2 Dec",
+    "https://www.thehindu.com/business/warren-buffet-death-tributes-pour-in-on-december-2-2026/article71767670.ece",
+    "World remembers Warren Buffett after his death at 96"
+   ],
+   [
+    "CBS News",
+    "2 Dec",
+    "https://www.cbsnews.com/news/warren-buffett-berkshire-hathaway-dies-age-96/",
+    "Warren Buffett, legendary investor and philanthropist, dies at 96"
+   ],
+   [
+    "MercoPress",
+    "2 Dec",
+    "https://en.mercopress.com/2026/12/02/warren-buffett-the-world-s-most-famous-investor-dies-at-96?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+    "Warren Buffett, the world's most famous investor, dies at 96"
+   ],
+   [
+    "Scroll.in",
+    "2 Dec",
+    "https://scroll.in/latest/1097462/warren-buffett-billionaire-investor-and-philanthropist-dies-at-96?utm_source=rss&utm_medium=public",
+    "Warren Buffett, billionaire investor and philanthropist, dies at 96"
+   ],
+   [
+    "Euronews",
+    "2 Dec",
+    "https://www.euronews.com/2026/12/02/investing-legend-and-billionaire-philantropist-warren-buffett-dies-at-age-96",
+    "Investing legend and billionaire philanthropist Warren Buffett dies at age 96"
+   ],
+   [
+    "Financial Times",
+    "2 Dec",
+    "https://www.ft.com/content/f46c6435-365c-41e3-866e-84f205931184?syn-25a6b1a6=1",
+    "Warren Buffett dies at 96"
+   ],
+   [
+    "KTVU Fox 2",
+    "2 Dec",
+    "https://www.ktvu.com/news/newsom-glide-ceo-honor-warren-buffett-following-his-death-age-96",
+    "Newsom and Glide CEO honor Warren Buffett following his death at age 96"
+   ],
+   [
+    "Livemint",
+    "2 Dec",
+    "https://www.livemint.com/companies/people/wholl-get-warren-buffett-158-billion-fortune-net-worth-inheritance-children-inside-billionaire-investor-giveaway-plan-11796194409505.html",
+    "Who'll get Warren Buffett's $158 billion fortune? Inside billionaire investor's giveaway plan"
+   ],
+   [
+    "Yorkshire Post",
+    "2 Dec",
+    "https://www.yorkshirepost.co.uk/business/heartbroken-bill-gates-and-barack-obama-lead-tributes-to-legendary-investor-warren-buffett-9387050",
+    "'Heartbroken': Bill Gates and Barack Obama lead tributes to legendary investor Warren Buffett"
+   ],
+   [
+    "The Citizen",
+    "2 Dec",
+    "https://www.citizen.co.za/news/news-world/warren-buffett-billionaire-investor-with-simple-tastes/",
+    "Warren Buffett: billionaire investor with simple tastes"
+   ],
+   [
+    "Powerline",
+    "2 Dec",
+    "https://www.powerlineblog.com/archives/2026/12/warren-buffett-rip.php",
+    "Warren Buffett, RIP"
+   ],
+   [
+    "NBC News",
+    "2 Dec",
+    "https://www.today.com/video/warren-buffett-legendary-billionaire-investor-dies-at-96-274488901589",
+    "Warren Buffett, Legendary Billionaire Investor, Dies at 96"
+   ],
+   [
+    "Fast Company",
+    "2 Dec",
+    "https://www.fastcompany.com/91651356/how-warren-buffett-became-a-tech-investor-and-made-billions-betting-on-apple-and-google?partner=rss&amp;utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=rss+fastcompany&amp;utm_content=rss",
+    "How Warren Buffett became a tech investor—and made billions betting on Apple and Google"
+   ],
+   [
+    "MarketBeat",
+    "2 Dec",
+    "https://www.marketbeat.com/articles/5-warren-buffett-investing-lessons-that-still-matter-today/",
+    "5 Warren Buffett Investing Lessons That Still Matter Today"
+   ],
+   [
+    "Iran International",
+    "2 Dec",
+    "https://www.iranintl.com/en/202612027272",
+    "Warren Buffett: How he built his fortune and what he thought of Iran"
+   ],
+   [
+    "The Guardian",
+    "2 Dec",
+    "https://www.theguardian.com/business/live/2026/dec/02/tributes-warren-buffett-death-oil-prices-climb-berkeley-housebuilders-live-updates",
+    "Tributes pour in for famed investor Warren Buffett, the ‘Oracle of Omaha’ who dies aged 96 – as it happened"
+   ],
+   [
+    "France 24",
+    "2 Dec",
+    "https://www.france24.com/en/video/20261202-warren-buffet-the-billionaire-investor-has-died-at-the-age-of-96",
+    "Warren Buffet:The billionaire investor has died at the age of 96"
+   ],
+   [
+    "WFLA - Tampa Bay",
+    "2 Dec",
+    "https://www.wfla.com/news/national/warren-buffetts-160-billion-fortune-heres-where-its-expected-to-go/",
+    "Warren Buffett's $160 billion fortune: Here's where it's expected to go"
+   ],
+   [
+    "New York Observer",
+    "2 Dec",
+    "https://observer.com/2026/12/warren-buffett-berkshire-hathaway-deals-greg-abel/",
+    "What Warren Buffett Offered the Owners Who Sold to Berkshire"
+   ],
+   [
+    "Inc.com",
+    "2 Dec",
+    "https://www.inc.com/minda-zetlin/think-you-knew-warren-buffett-here-are-3-of-the-most-surprising-things-about-him/91445416",
+    "Think You Knew Warren Buffett? Here Are 3 of the Most Surprising Things About Him"
+   ],
+   [
+    "City AM",
+    "2 Dec",
+    "https://www.cityam.com/the-new-warren-buffetts-are-lurking-in-the-shadows/",
+    "The new Warren Buffetts are lurking in the shadows"
+   ],
+   [
+    "Fortune",
+    "2 Dec",
+    "https://fortune.com/2026/12/02/warren-buffett-berkshire-hathaway-share-price-day-after-death-prediction/",
+    "Warren Buffett was right about almost everything. Even after his death, he managed to get one more prediction correct"
+   ],
+   [
+    "Daily Mail",
+    "2 Dec",
+    "https://www.dailymail.com/money/investing/article-16339709/Nine-investment-lessons-make-YOU-richer-Warren-Buffett-man-turned-1-000-61-MILLION.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+    "Nine investment lessons that could make YOU richer from Warren Buffett - the man who turned $1,000 into $61 MILLION"
+   ],
+   [
+    "This is Money",
+    "2 Dec",
+    "https://www.thisismoney.co.uk/money/investing/article-16339709/Nine-investment-lessons-make-YOU-richer-Warren-Buffett-man-turned-1-000-61-MILLION.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+    "Nine investment lessons that could make YOU richer from Warren Buffett - the man who turned $1,000 into $61 MILLION"
+   ],
+   [
+    "Visual Capitalist",
+    "2 Dec",
+    "https://www.visualcapitalist.com/warren-buffetts-life-in-6-charts/",
+    "Warren Buffett’s Life and Investing Philosophy in 6 Charts"
+   ],
+   [
+    "Channel 4 News",
+    "2 Dec",
+    "https://www.channel4.com/news/warren-buffett-the-billionaire-who-shunned-luxury",
+    "Warren Buffett: The billionaire who shunned luxury"
+   ],
+   [
+    "Business Insider",
+    "2 Dec",
+    "https://www.businessinsider.com/warren-buffett-investing-life-lessons-berkshire-hathaway-2026-12",
+    "Warren Buffett was Wall Street's last great teacher. Here's what he taught me."
+   ],
+   [
+    "Breitbart",
+    "2 Dec",
+    "https://www.breitbart.com/economy/2026/12/02/breitbart-business-digest-warren-buffett-the-monopolist-who-wanted-fewer-people/",
+    "Breitbart Business Digest: Warren Buffett, the Monopolist Who Wanted Fewer People"
+   ],
+   [
+    "Forbes",
+    "2 Dec",
+    "https://www.forbes.com/sites/forbestv/2026/12/02/remembering-warren-buffett-the-life-legacy-and-best-advice-from-the-oracle-of-omaha/",
+    "Remembering Warren Buffett: The Life, Legacy, And Best Advice From The ‘Oracle Of Omaha’"
+   ],
+   [
+    "Hindustan Times",
+    "3 Dec",
+    "https://www.hindustantimes.com/world-news/warren-buffett-was-america-s-greatest-investor-101796267389189.html",
+    "Warren Buffett was America’s greatest investor"
+   ],
+   [
+    "The Jerusalem Post",
+    "3 Dec",
+    "https://www.jpost.com/opinion/article-916909",
+    "He backed his love of Israel with action: Remembering Buffett, the Oracle of Omaha - editorial"
+   ]
+  ],
+  "gaia-space-telescope-made-extraordinary-map-galaxy": [
+   [
+    "Space.com",
+    "2 Dec",
+    "https://www.space.com/astronomy/watch-live-europe-unveils-gaia-space-telescopes-largest-goldmine-of-cosmic-data-today",
+    "Watch live: Europe unveils Gaia space telescope's largest 'goldmine of cosmic data' today"
+   ],
+   [
+    "ScienceAlert",
+    "2 Dec",
+    "https://www.sciencealert.com/most-detailed-map-of-the-milky-way-ever-made-reveals-earths-closest-known-black-hole",
+    "Most Detailed Map of The Milky Way Ever Made Reveals The Closest Known Black Hole to Earth"
+   ],
+   [
+    "Science News",
+    "2 Dec",
+    "https://www.sciencenews.org/article/gaia-spotted-26-hidden-black-holes-star",
+    "Gaia has now spotted 26 hidden black holes by tracking stars"
+   ],
+   [
+    "New Scientist",
+    "2 Dec",
+    "https://www.newscientist.com/article/2601819-the-gaia-space-telescope-has-made-an-extraordinary-map-of-our-galaxy/?utm_campaign=RSS|NSNS&utm_content=space&utm_medium=RSS&utm_source=NSNS",
+    "The Gaia space telescope has made an extraordinary map of our galaxy"
+   ],
+   [
+    "Mashable",
+    "2 Dec",
+    "https://mashable.com/science/gaia-space-telescope-data-release-dormant-black-holes",
+    "23 hidden black holes turn up in Gaias massive new map of the galaxy"
+   ],
+   [
+    "Phys.org",
+    "2 Dec",
+    "https://phys.org/news/2026-12-billions-stars-revealed-latest-milky.html",
+    "Billions of stars are revealed in latest map of the Milky Way by the Gaia space telescope"
+   ],
+   [
+    "Daily Mail",
+    "2 Dec",
+    "https://www.dailymail.com/sciencetech/article-16338403/Scientists-release-incredible-map-universe.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+    "See the universe like NEVER before: Scientists release incredible map charting 2.8 billion stars, exoplanets, and dormant black holes"
+   ],
+   [
+    "Sky News",
+    "2 Dec",
+    "https://news.sky.com/story/billions-of-stars-new-planets-and-hidden-black-holes-revealed-in-new-map-of-milky-way-13619113",
+    "Billions of stars, new planets and hidden black holes revealed in new map of Milky Way"
+   ],
+   [
+    "CNET",
+    "2 Dec",
+    "https://www.cnet.com/science/space/esa-gaia-release-most-detailed-milky-way-map/",
+    "The ESA’s Gaia Space Telescope Found 23 New Dormant Black Holes and an Exoplanet Nursery"
+   ],
+   [
+    "Live Science",
+    "2 Dec",
+    "https://www.livescience.com/space/astronomy/gaia-spacecrafts-largest-ever-map-of-the-milky-way-reveals-billions-of-stars-planets-and-black-holes-never-seen-before",
+    "Gaia spacecraft reveals largest-ever map of the Milky Way, charting billions of stars, planets and black holes"
+   ],
+   [
+    "PBS NewsHour",
+    "2 Dec",
+    "https://www.pbs.org/newshour/science/billions-of-stars-are-revealed-in-latest-map-of-the-milky-way-by-the-gaia-space-telescope",
+    "Billions of stars are revealed in latest map of the Milky Way by the Gaia space telescope"
+   ],
+   [
+    "Taipei Times",
+    "3 Dec",
+    "https://www.taipeitimes.com/News/world/archives/2026/12/03/2003868815",
+    "Gaia telescope reveals billions of stars in map"
+   ]
+  ],
+  "army-execute-fort-hood-shooter-firing-squad": [
+   [
+    "SOFREP",
+    "1 Dec",
+    "https://sofrep.com/news/nidal-hasans-firing-squad-execution-halted-by-federal-judge-three-days-before-fort-hood-date/",
+    "Fort Hood Killer Spared For Now. Nidal Hasan’s Lawyers Say Trump and Hegseth Are the Reason He Can’t Be Executed."
+   ],
+   [
+    "Citizen Free Press",
+    "1 Dec",
+    "https://citizenfreepress.com/breaking/new-bill-to-legalize-execution-by-firing-squad-in-tennessee/",
+    "New bill to legalize execution by firing squad in Tennessee."
+   ],
+   [
+    "Political Wire",
+    "2 Dec",
+    "https://politicalwire.com/2026/12/02/ruling-could-push-back-shooters-execution-for-years/",
+    "Ruling Could Push Back Shooter’s Execution for Years"
+   ],
+   [
+    "The Straits Times",
+    "2 Dec",
+    "https://www.straitstimes.com/world/united-states/us-appeals-court-allows-execution-of-fort-hood-shooter-to-proceed",
+    "US appeals court allows execution of Fort Hood shooter to proceed"
+   ],
+   [
+    "Manchester Union leader",
+    "2 Dec",
+    "https://www.unionleader.com/news/nation-world/update-1-us-appeals-court-allows-execution-of-fort-hood-shooter-to-proceed-76a0ac30",
+    "Appeals court allows execution of Fort Hood shooter to proceed"
+   ],
+   [
+    "NBC News",
+    "2 Dec",
+    "https://www.nbcnews.com/politics/national-security/federal-appeals-court-rules-firing-squad-execution-nidal-hasan-back-rcna610968",
+    "Army delays Fort Hood shooter’s execution by firing squad to Saturday"
+   ],
+   [
+    "Legal Insurrection",
+    "2 Dec",
+    "https://legalinsurrection.com/2026/12/appeals-court-allows-military-to-proceed-with-nidal-hasans-execution/?utm_source=rss&utm_medium=rss&utm_campaign=appeals-court-allows-military-to-proceed-with-nidal-hasans-execution",
+    "Appeals Court Allows Military to Proceed With Nidal Hasan’s Execution"
+   ],
+   [
+    "The Hindu",
+    "2 Dec",
+    "https://www.thehindu.com/news/international/us-appeals-court-allows-execution-of-fort-hood-shooter-to-proceed/article71770981.ece",
+    "U.S. appeals court allows execution of Fort Hood shooter to proceed"
+   ],
+   [
+    "Belfast Telegraph",
+    "2 Dec",
+    "https://www.belfasttelegraph.co.uk/news/world-news/fort-hood-gunmans-execution-by-firing-squad-can-proceed-us-appeals-court-rules/a/165466381.html",
+    "Fort Hood gunman’s execution by firing squad can proceed, US appeals court rules"
+   ],
+   [
+    "WFLA - Tampa Bay",
+    "2 Dec",
+    "https://www.wfla.com/news/national/ap-fort-hood-gunman-nidal-hasans-execution-by-firing-squad-can-proceed-us-appeals-court-rules/",
+    "Fort Hood gunman Nidal Hasan’s execution by firing squad can proceed, US appeals court rules"
+   ],
+   [
+    "Hindustan Times",
+    "2 Dec",
+    "https://www.hindustantimes.com/world-news/us-news/us-appeals-court-clears-way-for-fort-hood-shooter-nidal-hasans-execution-by-firing-squad-101796251967267.html",
+    "US appeals court clears way for Fort Hood shooter Nidal Hasan's execution by firing squad"
+   ],
+   [
+    "PBS NewsHour",
+    "2 Dec",
+    "https://www.pbs.org/newshour/nation/fort-hood-gunman-nidal-hasans-execution-by-firing-squad-can-proceed-us-appeals-court-rules",
+    "Fort Hood gunman Nidal Hasan's execution by firing squad can proceed, US appeals court rules"
+   ],
+   [
+    "RedState",
+    "2 Dec",
+    "https://redstate.com/jenniferoo/2026/12/02/the-execution-of-fort-hood-shooter-nidal-hasan-to-proceed-as-judge-grants-the-governments-appeal-n2210053",
+    "10th Circuit Clears the Way for Execution of Fort Hood Shooter Nidal Hasan"
+   ],
+   [
+    "NewsNation",
+    "2 Dec",
+    "https://www.newsnationnow.com/us-news/fort-hood-shooter-execution-proceed-appeals-court-ruling/",
+    "Fort Hood shooter asks Supreme Court to delay firing squad execution"
+   ],
+   [
+    "The Hill",
+    "2 Dec",
+    "https://thehill.com/regulation/court-battles/6255561-appeals-court-allows-hasan-execution/",
+    "Appeals court lifts block on Fort Hood shooter’s execution"
+   ],
+   [
+    "RTÉ News",
+    "3 Dec",
+    "https://www.rte.ie/news/us/2026/1203/1601517-nidal-hasan-execution/",
+    "Date set for Fort Hood gunman's execution by firing squad"
+   ],
+   [
+    "ABC7chicago.com",
+    "3 Dec",
+    "https://abc7chicago.com/story/fort-hood-gunman-nidal-hasans-execution-firing-squad-can-proceed-us-appeals-court-rules/20111609/",
+    "Fort Hood gunman Nidal Hasan’s execution by firing squad can proceed, US appeals court rules"
+   ],
+   [
+    "ABC7 New York",
+    "3 Dec",
+    "https://abc7ny.com/story/fort-hood-gunman-nidal-hasans-execution-firing-squad-can-proceed-us-appeals-court-rules/20111609/",
+    "Fort Hood gunman Nidal Hasan’s execution by firing squad can proceed, US appeals court rules"
+   ],
+   [
+    "KABC - Los Angeles News",
+    "3 Dec",
+    "https://abc7.com/story/fort-hood-gunman-nidal-hasans-execution-firing-squad-can-proceed-us-appeals-court-rules/20111609/",
+    "Fort Hood gunman Nidal Hasan’s execution by firing squad can proceed, US appeals court rules"
+   ],
+   [
+    "GB News",
+    "3 Dec",
+    "https://www.gbnews.com/news/us/nidal-hasan-appeals-court-judges-rule-execution-of-fort-hood-shooter-can-go-ahead",
+    "Appeals court rules execution of Fort Hood shooter Nidal Hasan can now go ahead"
+   ],
+   [
+    "Times of India",
+    "3 Dec",
+    "https://timesofindia.indiatimes.com/world/us/us-court-clears-way-for-firing-squad-execution-of-fort-hood-shooter-nidal-hasan/articleshow/136395764.cms",
+    "US court clears way for firing squad execution of Fort Hood shooter Nidal Hasan"
+   ],
+   [
+    "Daily Maverick",
+    "3 Dec",
+    "https://www.dailymaverick.co.za/article/2026-12-03-us-appeals-court-allows-execution-of-fort-hood-shooter-to-proceed/",
+    "US appeals court allows execution of Fort Hood shooter to proceed"
+   ],
+   [
+    "Al Jazeera English",
+    "3 Dec",
+    "https://www.aljazeera.com/news/2026/12/3/us-appeals-court-clears-the-way-for-nidal-hasans-execution?traffic_source=rss",
+    "Fort Hood attacker Nidal Hasan asks US Supreme Court to halt execution"
+   ],
+   [
+    "Newstalk ZB",
+    "3 Dec",
+    "https://www.newstalkzb.co.nz/news/world/us-appeals-court-clears-way-for-fort-hood-shooter-s-execution-by-firing-squad/",
+    "US appeals court clears way for Fort Hood shooter’s execution by firing squad"
+   ],
+   [
+    "France 24",
+    "3 Dec",
+    "https://www.france24.com/en/americas/20261203-appeals-court-clears-way-for-fort-hood-shooter-execution-by-firing-squad",
+    "US Army says it will execute Fort Hood shooter by firing squad Saturday after appeals court ruling"
+   ],
+   [
+    "Sky News",
+    "3 Dec",
+    "https://news.sky.com/story/fort-hood-shooter-nidal-hasan-set-to-be-executed-by-firing-squad-on-saturday-13619420",
+    "Fort Hood mass killer to be executed on Saturday by method not used since Second World War"
+   ],
+   [
+    "Bloomberg",
+    "3 Dec",
+    "https://www.bloomberg.com/news/audio/2026-12-03/nvidia-lawyer-on-capitol-hill-nidal-hasan-execution-set-more",
+    "Nvidia Lawyer on Capitol Hill, Nidal Hasan Execution Set, More"
+   ],
+   [
+    "The Guardian US",
+    "3 Dec",
+    "https://www.theguardian.com/us-news/2026/dec/02/fort-hood-shooter-execution-appeals-court-decision",
+    "Fort Hood shooter asks supreme court to halt execution"
+   ],
+   [
+    "Daily Mirror",
+    "3 Dec",
+    "https://www.mirror.co.uk/news/world-news/nidal-hasan-execution-change-court-37939854",
+    "US court rules on whether Fort Hood gunman Nidal Hasan's execution can go ahead"
+   ],
+   [
+    "Irish Independent",
+    "3 Dec",
+    "https://www.independent.ie/world-news/date-set-for-fort-hood-gunmans-execution-by-us-army-firing-squad/a/165467231.html",
+    "Date set for Fort Hood gunman’s execution by US Army firing squad"
+   ],
+   [
+    "Al-Monitor",
+    "3 Dec",
+    "https://www.al-monitor.com/originals/2026/12/fort-hood-shooter-asks-us-supreme-court-halt-execution",
+    "Fort Hood shooter asks US Supreme Court to halt execution"
+   ],
+   [
+    "The Sun",
+    "3 Dec",
+    "https://www.thesun.co.uk/news/41248653/terrorist-execution-firing-squad/",
+    "Terrorist set to be executed by firing squad in days after gunning down 13 on US army base"
+   ],
+   [
+    "Irish Sun",
+    "3 Dec",
+    "https://www.thesun.ie/news/18007345/terrorist-execution-firing-squad/",
+    "Terrorist set to be executed by firing squad in days after gunning down 13 on US army base"
+   ],
+   [
+    "The US Sun",
+    "3 Dec",
+    "https://www.the-sun.com/news/17392883/terrorist-execution-firing-squad/",
+    "Terrorist set to be executed by firing squad in days after gunning down 13 on US army base"
+   ],
+   [
+    "Independent Online",
+    "3 Dec",
+    "https://iol.co.za/news/world/2026-12-03-us-delays-nidal-hasans-firing-squad-execution-after-legal-challenge/",
+    "US delays Nidal Hasan's firing squad execution after legal challenge"
+   ],
+   [
+    "ABC News (US)",
+    "3 Dec",
+    "https://abcnews.com/Politics/appeals-court-clears-nidal-hasan-execution/story?id=138615379",
+    "Fort Hood shooter files emergency SCOTUS appeal, asking for stay of execution"
+   ],
+   [
+    "Washington's Top News (WTOP)",
+    "3 Dec",
+    "https://wtop.com/national/2026/12/us-appeals-court-allows-fort-hood-gunman-nidal-hasans-execution-by-firing-squad-to-proceed-reversing-a-judges-order/",
+    "Fort Hood gunman asks Supreme Court to delay his execution that Army says will happen Saturday"
+   ],
+   [
+    "Daily Mail",
+    "3 Dec",
+    "https://www.dailymail.com/news/article-16340611/Fort-Hood-Nidal-Hasan-execution-on.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+    "Fort Hood killer Nidal Hasan files emergency appeal to Supreme Court as he tries to stop his execution by firing squad"
+   ]
+  ],
+  "flock-lays-off-almost-third-workforce-ongoing": [
+   [
+    "Political Wire",
+    "2 Dec",
+    "https://politicalwire.com/2026/12/02/flock-is-laying-off-28-of-its-staff/",
+    "Flock Is Laying Off 28% of Its Staff"
+   ],
+   [
+    "WAGA - Fox 5 - Atlanta",
+    "2 Dec",
+    "https://www.fox5atlanta.com/news/flock-lays-off-28-staff-announces-anti-abuse-camera-tech",
+    "Flock lays off 28% of staff, announces anti-abuse camera tech"
+   ],
+   [
+    "404 Media",
+    "2 Dec",
+    "https://www.404media.co/flock-to-layoff-more-than-a-quarter-of-staff-after-the-companys-most-challenging-year-yet/",
+    "Flock to Layoff More Than a Quarter of Staff After the Company’s ‘Most Challenging’ Year Yet"
+   ],
+   [
+    "Bloomberg",
+    "2 Dec",
+    "https://www.bloomberg.com/news/articles/2026-12-02/flock-cuts-28-of-workers-after-growth-slows-privacy-backlash",
+    "Flock Cuts 28% of Workers as Surveillance Backlash Hits Growth"
+   ],
+   [
+    "Wired",
+    "2 Dec",
+    "https://www.wired.com/story/flock-cuts-hundreds-of-jobs-as-cities-abandon-its-license-plate-readers/",
+    "Flock Cuts Hundreds of Jobs as Cities Abandon Its License Plate Readers"
+   ],
+   [
+    "TechCrunch",
+    "2 Dec",
+    "https://techcrunch.com/2026/12/02/flock-to-lay-off-28-percent-of-its-staff/",
+    "Flock to lay off 28% of its staff"
+   ],
+   [
+    "Washington Post",
+    "2 Dec",
+    "https://www.washingtonpost.com/technology/2026/12/02/flock-safety-lay-off-28-percent-staff-after-most-challenging-year/",
+    "Flock Safety to lay off 28 percent of staff after ‘most challenging’ year"
+   ],
+   [
+    "The Hill",
+    "2 Dec",
+    "https://thehill.com/business/6254992-flock-safety-lays-off-staff/",
+    "Flock lays off more than a quarter of its staff amid camera scrutiny"
+   ],
+   [
+    "Financial Times",
+    "2 Dec",
+    "https://www.ft.com/content/553962fe-db72-4c99-b730-83230d4e1d98?syn-25a6b1a6=1",
+    "Flock to cut 28% of workforce as AI surveillance backlash takes toll"
+   ],
+   [
+    "The Record",
+    "2 Dec",
+    "https://therecord.media/flock-safety-cameras-layoffs",
+    "Flock announces major staff reduction amid ongoing backlash"
+   ],
+   [
+    "Engadget",
+    "2 Dec",
+    "https://www.engadget.com/2334277/flock-cuts-over-a-quarter-of-its-workforce-after-many-cities-ditch-its-despised-cameras/",
+    "Flock cuts over a quarter of its workforce after many cities ditch its contentious cameras"
+   ],
+   [
+    "Mashable",
+    "2 Dec",
+    "https://mashable.com/tech/flock-lays-off-hundreds-of-employees",
+    "Flock lays off almost a third of its workforce amid ongoing backlash"
+   ],
+   [
+    "The Wall Street Journal",
+    "2 Dec",
+    "https://www.wsj.com/tech/flock-safety-lays-off-28-of-its-staff-ac28611e?mod=rss_Technology",
+    "Flock Safety Lays Off 28% of Its Staff"
+   ],
+   [
+    "RedState",
+    "2 Dec",
+    "https://redstate.com/terichristoph/2026/12/02/flock-announces-huge-layoffs-n2210050",
+    "Big Brother Gets a Black Eye: Flock Safety Axes Hundreds As Surveillance Backlash Grows"
+   ],
+   [
+    "NewsNation",
+    "2 Dec",
+    "https://www.newsnationnow.com/business/tech/flock-layoffs-congress-grills-camera-network/",
+    "Flock layoffs hit as Congress grills camera network"
+   ],
+   [
+    "WFLA - Tampa Bay",
+    "2 Dec",
+    "https://www.wfla.com/news/national/flock-lays-off-more-than-a-quarter-of-its-staff-amid-camera-scrutiny/",
+    "Flock lays off more than a quarter of its staff amid camera scrutiny"
+   ],
+   [
+    "Slashdot",
+    "3 Dec",
+    "https://it.slashdot.org/story/26/12/02/2313220/flock-to-cut-28-of-workforce-amid-ai-surveillance-state-backlash?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+    "Flock To Cut 28% of Workforce Amid AI 'Surveillance State' Backlash"
+   ],
+   [
+    "Gizmodo",
+    "3 Dec",
+    "https://gizmodo.com/the-flock-gets-culled-as-surveillance-company-lays-off-28-of-workforce-2000848253",
+    "The Flock Gets Culled as Surveillance Company Lays Off 28% of Workforce"
+   ],
+   [
+    "KUSI-TV",
+    "3 Dec",
+    "https://fox5sandiego.com/news/flock-lays-off-more-than-a-quarter-of-its-staff-amid-camera-scrutiny/",
+    "Flock lays off more than a quarter of its staff amid camera scrutiny"
+   ],
+   [
+    "WJW - Cleveland News",
+    "3 Dec",
+    "https://fox8.com/news/flock-lays-off-more-than-a-quarter-of-its-staff-amid-camera-scrutiny/",
+    "Flock lays off more than a quarter of its staff amid camera scrutiny"
+   ],
+   [
+    "New York Post",
+    "3 Dec",
+    "https://nypost.com/2026/12/03/business/flock-safety-slashes-28-of-workforce-as-backlash-against-surveillance-cameras-mounts/",
+    "Flock Safety slashes 28% of workforce as backlash against surveillance cameras mounts"
+   ]
+  ],
+  "anthropics-cryptography-breakthrough-nsa-urges-national-security": [
+   [
+    "Hacker News",
+    "2 Dec",
+    "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
+    "NSA advises immediate transition to post-quantum cryptography"
+   ],
+   [
+    "The Record",
+    "2 Dec",
+    "https://therecord.media/cisa-oncd-nsa-cryptography-warnings-quantum-resistance-guidance",
+    "Feds: AI firms disclosed ‘recent discoveries’ on cryptography; NSA wants quicker switch to quantum resistance"
+   ],
+   [
+    "Slashdot",
+    "2 Dec",
+    "https://yro.slashdot.org/story/26/12/02/1758224/nsa-advises-immediate-transition-to-post-quantum-cryptography?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+    "NSA Advises Immediate Transition to Post-Quantum Cryptography"
+   ],
+   [
+    "Axios",
+    "2 Dec",
+    "https://www.axios.com/2026/12/02/nsa-ai-encryption-upgrade-warning",
+    "NSA calls for immediate encryption upgrade after private warnings from frontier AI companies"
+   ],
+   [
+    "The Block",
+    "2 Dec",
+    "https://www.theblock.co/news/ecosystems/2026-12-02-nsa-urges-faster-post-quantum-shift-as-crypto-weighs-anthropics-lattice-research-449534",
+    "NSA urges faster post-quantum shift as crypto weighs Anthropic’s lattice research"
+   ],
+   [
+    "Defense One",
+    "2 Dec",
+    "https://www.defenseone.com/threats/2026/12/nsa-urges-faster-shift-quantum-resistant-encryption/417520/",
+    "NSA urges faster shift to quantum-resistant encryption"
+   ],
+   [
+    "Digital Trends",
+    "2 Dec",
+    "https://www.digitaltrends.com/computing/nsa-calls-for-quantum-resistant-encryption/",
+    "NSA wants an urgent move to post-quantum encryption, and it seems AI is the big scare"
+   ],
+   [
+    "CNBC",
+    "2 Dec",
+    "https://www.cnbc.com/2026/12/02/nsa-post-quantum-cryptography-ai-risk.html",
+    "NSA urges faster encryption upgrades as AI discovery raises security risks"
+   ],
+   [
+    "Cointelegraph",
+    "2 Dec",
+    "https://cointelegraph.com/news/nsa-shift-quantum-resistant-security-ai-breakthroughs?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "NSA urges immediate shift to quantum-resistant security after AI breakthroughs"
+   ],
+   [
+    "The Register",
+    "2 Dec",
+    "https://www.theregister.com/security/2026/12/02/nsa-pushes-post-quantum-cryptography-but-quantum-computers-not-the-cause/5314095",
+    "NSA pushes post-quantum cryptography, but quantum computers not the cause"
+   ],
+   [
+    "Decrypt",
+    "2 Dec",
+    "https://decrypt.co/384450/nsa-urges-post-quantum-cryptography-ai-discoveries",
+    "NSA Urges Immediate Switch to Post-Quantum Cryptography After AI Discoveries"
+   ],
+   [
+    "The Information",
+    "2 Dec",
+    "https://www.theinformation.com/briefings/nsa-advises-immediate-switch-post-quantum-cryptography-ai-findings",
+    "NSA Advises Immediate Switch to Post-Quantum Cryptography After AI Findings"
+   ],
+   [
+    "Gizmodo",
+    "2 Dec",
+    "https://gizmodo.com/nsa-urges-immediate-encryption-upgrades-following-discoveries-by-ai-companies-2000848325",
+    "NSA Urges Immediate Encryption Upgrades Following ‘Discoveries’ by AI Companies"
+   ],
+   [
+    "Hindustan Times",
+    "3 Dec",
+    "https://www.hindustantimes.com/world-news/us-news/nsa-says-ai-firms-disclosed-recent-discoveries-on-cryptography-urges-immediate-encryption-upgrade-101796257513839.html",
+    "NSA says AI firms disclosed ‘recent discoveries’ on cryptography, urges immediate encryption upgrade"
+   ],
+   [
+    "SiliconANGLE",
+    "3 Dec",
+    "https://siliconangle.com/2026/12/02/nsa-urges-faster-post-quantum-cryptography-rollouts-amid-ai-advances/",
+    "NSA urges faster post-quantum cryptography rollouts amid AI advances"
+   ],
+   [
+    "Fortune",
+    "3 Dec",
+    "https://fortune.com/2026/12/02/days-after-anthropics-cryptography-breakthrough-the-nsa-urges-national-security-systems-to-speed-up-quantum-safe-upgrades/",
+    "Days after Anthropic’s cryptography breakthrough, the NSA urges national security systems to speed up quantum-safe upgrades"
+   ],
+   [
+    "The Hill",
+    "3 Dec",
+    "https://thehill.com/policy/technology/6255787-nsa-urges-pqc-transition/",
+    "NSA calls for encryption update after AI security risk discoveries"
+   ],
+   [
+    "The Wall Street Journal",
+    "3 Dec",
+    "https://www.wsj.com/tech/ai/nsa-urges-immediate-cryptographic-upgrade-citing-ai-and-quantum-advances-da78cdfc?mod=rss_Technology",
+    "NSA Urges Immediate Cryptographic Upgrade, Citing AI and Quantum Advances"
+   ]
+  ],
+  "spotify-wrapped-2026-now-available-audio-twin": [
+   [
+    "HuffPost UK",
+    "2 Dec",
+    "https://www.huffingtonpost.co.uk/entry/spotify-wrapped-2026-release-date_uk_6b0fe3e4e4b0d2eeb4349ddb",
+    "Spotify Wrapped 2026 ‘Drops Soon’ — Here’s Everything We Know So Far"
+   ],
+   [
+    "Android Authority",
+    "2 Dec",
+    "https://www.androidauthority.com/spotify-messages-missing-bug-3742141/",
+    "Can’t use Spotify Messages? You’re not alone, and Spotify is looking into it"
+   ],
+   [
+    "Engadget",
+    "2 Dec",
+    "https://www.engadget.com/2333246/spotify-wrapped-2026-will-reveal-an-audio-twin-that-shares-your-musical-tastes/",
+    "Spotify Wrapped 2026 will reveal an 'Audio Twin' that shares your musical tastes"
+   ],
+   [
+    "Mashable",
+    "2 Dec",
+    "https://mashable.com/life/spotify-wrapped-2026-meet-your-audio-twin",
+    "Spotify Wrapped 2026 is here. Meet your Audio Twin."
+   ],
+   [
+    "CNET",
+    "2 Dec",
+    "https://www.cnet.com/tech/services-and-software/spotify-wrapped-top-childrens-audiobooks-harry-potter/",
+    "Spotify Wrapped Shows Young Audiobook Listeners Are Still Under This Series’ Spell"
+   ],
+   [
+    "Daily Mail",
+    "2 Dec",
+    "https://www.dailymail.com/sciencetech/article-16338549/Spotify-Wrapped-2026-played-songs.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+    "Spotify Wrapped is out NOW: How to find your most played songs, artists and podcasts of 2026"
+   ],
+   [
+    "9to5Mac",
+    "2 Dec",
+    "https://9to5mac.com/2026/12/02/spotify-wrapped-2026/",
+    "Spotify Wrapped 2026 now available: Audio Twin, Listening Receipts, more"
+   ],
+   [
+    "The Scotsman",
+    "2 Dec",
+    "https://www.scotsman.com/arts-and-culture/music/spotify-wrapped-2026-how-to-find-app-update-how-to-fix-9386972",
+    "Spotify Wrapped 2026: Here’s how to find Wrapped 2026 - and 5 quick fixes if yours isn’t working"
+   ],
+   [
+    "9to5Google",
+    "2 Dec",
+    "https://9to5google.com/2026/12/02/spotify-wrapped-2026/",
+    "Spotify Wrapped 2026 rolls out with your ‘Audio Twin,’ more – here’s how to access it [Gallery]"
+   ],
+   [
+    "Digital Trends",
+    "2 Dec",
+    "https://www.digitaltrends.com/home-theater/spotify-wrapped-2026-is-here-with-new-ways-to-explore-share-and-compare-your-music-taste/",
+    "Spotify Wrapped 2026 is here with new ways to explore, share, and compare your music taste"
+   ],
+   [
+    "MacRumors",
+    "2 Dec",
+    "https://www.macrumors.com/2026/12/02/spotify-wrapped-2026-now-available/",
+    "Spotify Wrapped 2026 Now Available"
+   ],
+   [
+    "KDFW - Fox 4 - Dallas-Fort Worth",
+    "2 Dec",
+    "https://www.fox4news.com/news/spotify-wrapped-2026-ella-langley-drake-top-dallas-streaming-lists",
+    "Spotify Wrapped 2026: Ella Langley, Drake top Dallas streaming lists"
+   ],
+   [
+    "TechCrunch",
+    "2 Dec",
+    "https://techcrunch.com/2026/12/02/someone-made-a-website-to-help-you-find-your-spotify-wrapped-audio-twin/",
+    "Someone made a website to help you find your Spotify Wrapped Audio Twin"
+   ],
+   [
+    "WFLD - Fox 32 - Chicago",
+    "2 Dec",
+    "https://www.fox32chicago.com/news/song-about-chicago-tops-spotify-wrapped-four-years-after-its-debut",
+    "A song about Chicago tops Spotify Wrapped four years after its debut"
+   ],
+   [
+    "WPIX 11",
+    "2 Dec",
+    "https://pix11.com/news/local-news/spotify-wrapped-2026-top-artists-and-songs-among-new-yorkers/",
+    "Spotify Wrapped 2026: Top artists and songs among New Yorkers"
+   ],
+   [
+    "CNA",
+    "3 Dec",
+    "https://www.channelnewsasia.com/lifestyle/entertainment/spotify-wrapped-audio-twin-how-find-6601006",
+    "Spotify Wrapped's new Audio Twin feature has users searching the internet for their musical soulmates"
+   ]
+  ],
+  "british-parliament-bans-smart-glasses-grounds": [
+   [
+    "Euractiv",
+    "1 Dec",
+    "https://www.rapporteur.com/news/virkkunen-warns-against-facial-recognition-on-smart-glasses/",
+    "Virkkunen warns against facial recognition on smart glasses"
+   ],
+   [
+    "Reason",
+    "1 Dec",
+    "https://reason.com/2026/12/01/u-k-party-wants-to-ban-smart-glasses-for-anyone-who-isnt-blind/",
+    "U.K. Party Wants To Ban Smart Glasses for Anyone Who Isn't Blind"
+   ],
+   [
+    "9to5Google",
+    "1 Dec",
+    "https://9to5google.com/2026/12/01/i-just-found-a-hidden-meta-glasses-sale-that-starts-at-224/",
+    "I just found a hidden Meta Glasses sale that starts at $224"
+   ],
+   [
+    "The Express Tribune",
+    "2 Dec",
+    "https://tribune.com.pk/story/2643554/britain-bans-smart-glasses-from-parliament",
+    "Britain bans smart glasses from parliament"
+   ],
+   [
+    "Guido Fawkes",
+    "2 Dec",
+    "https://order-order.com/2026/12/02/smart-glasses-banned-from-parliamentary-estate/",
+    "Smart Glasses Banned From Parliamentary Estate"
+   ],
+   [
+    "Daily Mail",
+    "2 Dec",
+    "https://www.dailymail.com/news/article-16339685/Parliament-bans-smart-glasses-security-clampdown.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+    "Parliament bans 'smart glasses' in security clampdown over fears they can be used by perverts and spies to film people without consent"
+   ],
+   [
+    "Financial Times",
+    "2 Dec",
+    "https://www.ft.com/content/01981c95-b3fb-4a54-b6c6-766730987c26?syn-25a6b1a6=1",
+    "‘Pervert glasses’ and my part in their (I hope) downfall"
+   ],
+   [
+    "Android Authority",
+    "2 Dec",
+    "https://www.androidauthority.com/meta-smart-glasses-mercedes-benz-integration-3742226/",
+    "Mercedes-Benz is turning Meta’s smart glasses into a private in-car audio channel"
+   ],
+   [
+    "The Guardian",
+    "2 Dec",
+    "https://www.theguardian.com/technology/2026/dec/02/smart-glasses-perv-glasses-banned-uk-parliament-security-meta",
+    "Smart glasses to be banned from UK parliament amid security concerns"
+   ],
+   [
+    "Popular Mechanics",
+    "2 Dec",
+    "https://www.popularmechanics.com/technology/gear/a74590385/meta-ray-ban-burbank-audio-smart-glasses-review/",
+    "Meta Ray-Ban Burbank Audio Glasses Keep the Smarts, Ditch the Camera"
+   ],
+   [
+    "Phys.org",
+    "2 Dec",
+    "https://techxplore.com/news/2026-12-uk-parliament-smart-glasses-grounds.html",
+    "UK Parliament bans smart glasses on its grounds"
+   ],
+   [
+    "InsideEVs",
+    "2 Dec",
+    "https://insideevs.com/news/817571/mercedes-benz-meta-glasses-partnership/",
+    "Mercedes And Meta Want To Make Smart Glasses Work With Your Car"
+   ],
+   [
+    "Dawn",
+    "3 Dec",
+    "https://www.dawn.com/news/2048666/british-parliament-bans-smart-glasses-on-its-grounds",
+    "British parliament bans smart glasses on its grounds"
+   ]
+  ],
+  "rubio-ukraine-war-metastasizing": [
+   [
+    "RTÉ News",
+    "2 Dec",
+    "https://www.rte.ie/news/ukraine/2026/1202/1601406-ukraine-war-nato/",
+    "Risk of Ukraine war spillover with 'unimaginable dangers'"
+   ],
+   [
+    "Foreign Affairs",
+    "2 Dec",
+    "https://www.foreignaffairs.com/ukraine/europes-path-peace-russia-shapiro",
+    "Europe’s Path to Peace With Russia"
+   ],
+   [
+    "Euractiv",
+    "2 Dec",
+    "https://www.rapporteur.com/news/rubio-warns-ukraine-war-risks-metastasising-beyond-its-border/",
+    "Rubio warns Ukraine war risks ‘metastasising’ beyond its border"
+   ],
+   [
+    "South China Morning Post",
+    "2 Dec",
+    "https://www.scmp.com/news/asia/southeast-asia/article/3376593/cambodia-investigates-viral-plea-man-forced-fight-ukraine-war",
+    "Cambodia investigates viral plea from man forced to fight in Ukraine war"
+   ],
+   [
+    "Financial Times",
+    "2 Dec",
+    "https://www.ft.com/content/dfc62b1e-32d7-4cfe-83b4-f69f9ecf1c25?syn-25a6b1a6=1",
+    "Putin’s war with Ukraine pushes Russia into expensive borrowing"
+   ],
+   [
+    "Political Wire",
+    "2 Dec",
+    "https://politicalwire.com/2026/12/02/rubio-says-ukraine-war-metastasizing/",
+    "Rubio Says Ukraine War Metastasizing"
+   ],
+   [
+    "US Top News and Analysis",
+    "2 Dec",
+    "https://www.cnbc.com/2026/12/02/rubio-ukraine-war-nato-border-security.html",
+    "Rubio warns Ukraine war ‘metastasizing’ across Europe as Russia’s neighbors tighten borders"
+   ],
+   [
+    "End Time Headlines",
+    "2 Dec",
+    "https://endtimeheadlines.org/2026/12/u-s-warns-ukraine-war-metastasizing-into-nato-territory/",
+    "U.S warns Ukraine war ‘metastasizing’ into NATO territory"
+   ],
+   [
+    "SOFREP",
+    "2 Dec",
+    "https://sofrep.com/news/putins-ukraine-war-spirals-out-of-control/",
+    "Putin’s Ukraine War Spirals Out of Control"
+   ],
+   [
+    "Washington Post",
+    "2 Dec",
+    "https://www.washingtonpost.com/world/2026/12/02/rubio-warns-growing-risk-war-ukraine-spreading-other-countries/",
+    "Rubio warns of a growing risk of Ukraine war spreading to other countries"
+   ],
+   [
+    "BizPac Review",
+    "2 Dec",
+    "https://www.bizpacreview.com/2026/12/02/rubio-sounds-alarm-as-russia-ukraine-war-spills-beyond-borders-1669552/",
+    "Rubio sounds alarm as Russia-Ukraine war spills beyond borders"
+   ],
+   [
+    "CBS News",
+    "2 Dec",
+    "https://www.cbsnews.com/news/russia-ukraine-war-poland-missiles-nato-marco-rubio/",
+    "Rubio warns Russia's war in Ukraine could \"metastasize\""
+   ],
+   [
+    "Christian Science Monitor",
+    "2 Dec",
+    "https://www.csmonitor.com/World/Europe/2026/1202/russia-ukraine-war-peace-talks-europe-nato?icid=rss",
+    "Russia scans West’s shifting politics for opportunity as Ukraine war grinds on"
+   ],
+   [
+    "GB News",
+    "2 Dec",
+    "https://www.gbnews.com/news/world/russia-ukraine-war-risks-european-conflict-marco-rubio",
+    "Russia-Ukraine war risks spiralling into wider European conflict, US warns"
+   ],
+   [
+    "Fox News",
+    "2 Dec",
+    "https://www.foxnews.com/world/russian-death-squad-claims-put-nato-allies-high-alert-rubio-issues-stark-warning",
+    "Russian ‘death squad’ claims put NATO allies on alert as Rubio sounds alarm over Ukraine war"
+   ],
+   [
+    "PBS NewsHour",
+    "2 Dec",
+    "https://www.pbs.org/newshour/world/rubio-warns-against-widening-the-ukraine-war-as-poland-seeks-missile-shootdowns-at-nato",
+    "Rubio warns against widening the Ukraine war as Poland seeks missile shootdowns at NATO"
+   ],
+   [
+    "The Hindu",
+    "2 Dec",
+    "https://www.thehindu.com/news/international/rubio-warns-of-growing-threat-of-ukraine-war-spilling-over/article71768534.ece",
+    "Rubio warns against widening Ukraine war as Poland seeks missile shootdowns at NATO"
+   ],
+   [
+    "BBC News",
+    "2 Dec",
+    "https://www.bbc.co.uk/news/articles/cqe85n2mmkg3o?at_medium=RSS&at_campaign=rss",
+    "Rubio warns Ukraine war risks spreading into other countries"
+   ],
+   [
+    "Toledo Blade",
+    "2 Dec",
+    "https://www.toledoblade.com/news/World/2026/12/02/rubio-warns-against-widening-the-ukraine-war-as-poland-seeks-missile-shootdowns-at-nato-1/stories/20261202137",
+    "Rubio warns against widening the Ukraine war"
+   ],
+   [
+    "Taipei Times",
+    "3 Dec",
+    "https://www.taipeitimes.com/News/world/archives/2026/12/03/2003868811",
+    "Rubio warns of Ukraine war spillover"
+   ],
+   [
+    "Japan Times",
+    "3 Dec",
+    "https://www.japantimes.co.jp/news/2026/12/03/world/rubio-russia-ukraine-war-dangers/",
+    "Rubio warns of Russia-Ukraine war spillover with ‘unimaginable’ dangers"
+   ],
+   [
+    "Al Jazeera English",
+    "3 Dec",
+    "https://www.aljazeera.com/news/2026/12/3/as-rubio-warns-ukraine-war-could-spread-how-could-nato-be-drawn-in?traffic_source=rss",
+    "As Rubio warns Ukraine war could spread, how could NATO be drawn in?"
+   ],
+   [
+    "Bloomberg",
+    "3 Dec",
+    "https://www.bloomberg.com/news/videos/2026-12-03/rubio-says-russia-s-war-is-at-risk-of-expanding-video",
+    "Rubio Says Russia’s War Is at Risk of Expanding"
+   ],
+   [
+    "Winnipeg Free Press",
+    "3 Dec",
+    "https://www.winnipegfreepress.com/opinion/analysis/2026/12/03/fightin-war-of-attrition-in-ukraine",
+    "Fightin war of attrition in Ukraine"
+   ]
+  ],
+  "german-embassy-damaged-russia-bombards-kyiv-again": [
+   [
+    "HuffPost UK",
+    "1 Dec",
+    "https://www.huffingtonpost.co.uk/entry/burnham-russia-uk-ambassadors-residence-hit_uk_6b0ebdbae4b06187a545753c",
+    "Andy Burnham Condemns Russia After UK Ambassador's Residence Hit In 'Reckless' Attack On Ukraine"
+   ],
+   [
+    "Daily Mirror",
+    "1 Dec",
+    "https://www.mirror.co.uk/news/politics/russia-attack-uk-ambassador-kyiv-37932811",
+    "UK ambassador's residence in Ukraine struck by shrapnel from 'reckless' Russian attack"
+   ],
+   [
+    "Guido Fawkes",
+    "1 Dec",
+    "https://order-order.com/2026/12/01/russian-shrapnel-hits-british-ambassadors-residence-in-kyiv/",
+    "Russian Shrapnel Hits British Ambassador’s Residence in Kyiv"
+   ],
+   [
+    "The Hindu",
+    "1 Dec",
+    "https://www.thehindu.com/news/international/russian-day-time-missile-strikes-on-kyiv-kill-at-least-five/article71766601.ece",
+    "Russian day-time missile strikes on Kyiv kill at least five"
+   ],
+   [
+    "Fox News",
+    "1 Dec",
+    "https://www.foxnews.com/world/russia-warns-diplomats-flee-kyiv-deadly-strikes-damage-british-ambassadors-home",
+    "Russia warns diplomats to flee Kyiv as deadly daylight strike damages UK ambassador's home"
+   ],
+   [
+    "BBC News",
+    "2 Dec",
+    "https://www.bbc.co.uk/news/videos/ck8dvy601v6zo?at_medium=RSS&at_campaign=rss",
+    "BBC at scene in Kyiv neighbourhood after deadly daytime Russian attack"
+   ],
+   [
+    "RTÉ News",
+    "2 Dec",
+    "https://www.rte.ie/news/world/2026/1202/1601394-ukraine-russia/",
+    "17 killed in Russian drone strikes across Ukraine"
+   ],
+   [
+    "France 24",
+    "2 Dec",
+    "https://www.france24.com/en/video/20261202-people-are-extremely-scared-deadly-russian-drone-attack-hits-central-kyiv",
+    "'People are extremely scared': Deadly Russian drone attack hits central Kyiv"
+   ],
+   [
+    "Hindustan Times",
+    "2 Dec",
+    "https://www.hindustantimes.com/world-news/russian-strikes-kill-at-least-17-in-ukraine-eight-of-them-in-kyiv-german-embassy-damaged-101796230617627.html",
+    "Russian strikes kill at least 17 in Ukraine, eight of them in Kyiv; German embassy damaged"
+   ],
+   [
+    "PBS NewsHour",
+    "2 Dec",
+    "https://www.pbs.org/newshour/world/russian-attacks-in-the-cities-of-kyiv-and-kharkiv-kill-a-total-of-14-people-ukrainian-officials-say",
+    "Russian attacks in the cities of Kyiv and Kharkiv kill a total of 14 people, Ukrainian officials say"
+   ],
+   [
+    "Ukrainska Pravda",
+    "2 Dec",
+    "https://www.pravda.com.ua/eng/news/2026/12/02/8065730/",
+    "Death toll in Kyiv rises to 10 as Russian strikes across Ukraine kill 24"
+   ],
+   [
+    "Daily Mail",
+    "2 Dec",
+    "https://www.dailymail.com/news/article-16339005/Zelensky-fury-Trump-Putin-friendship-Russian-strike-kills-six.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+    "Putin drones hit German embassy in Kyiv shortly after slaughtering civilians at a bus station: Zelensky condemns 'vile Russian terror'"
+   ],
+   [
+    "Politico Europe",
+    "2 Dec",
+    "https://www.politico.eu/article/russian-strike-damages-german-embassy-kyiv/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+    "German embassy damaged as Russia bombards Kyiv again"
+   ],
+   [
+    "BizPac Review",
+    "2 Dec",
+    "https://www.bizpacreview.com/2026/12/02/russian-strikes-rock-nato-allies-embassies-as-ukraine-war-drags-on-1669629/",
+    "Russian strikes rock NATO allies’ embassies as Ukraine war drags on"
+   ],
+   [
+    "Channel 4 News",
+    "2 Dec",
+    "https://www.channel4.com/news/russian-terror-in-ukraine-kills-17-as-us-warns-war-is-spreading",
+    "Russian ‘terror’ in Ukraine kills 17 as US warns war is spreading"
+   ],
+   [
+    "The New York Times",
+    "2 Dec",
+    "https://www.nytimes.com/2026/12/02/world/europe/kyiv-russian-strikes-civilians.html",
+    "Russian Strikes, Including on Opera House, Kill Civilians in Kyiv"
+   ],
+   [
+    "The Guardian",
+    "2 Dec",
+    "https://www.theguardian.com/world/2026/dec/02/germany-rejects-call-nato-shoot-down-russian-missiles-over-ukraine",
+    "German embassy and Ukrainian opera house damaged in Russian attacks on Kyiv"
+   ],
+   [
+    "Washington Post",
+    "2 Dec",
+    "https://www.washingtonpost.com/world/2026/12/02/russian-strike-central-kyiv-kills-8-damages-german-embassy/",
+    "Strike in Kyiv kills 10, damages another European diplomatic building"
+   ],
+   [
+    "Times of India",
+    "3 Dec",
+    "https://timesofindia.indiatimes.com/world/europe/russian-drone-strikes-kill-17-across-ukraine-damage-german-embassy-in-kyiv/articleshow/136396348.cms",
+    "Russian drone strikes kill 17 across Ukraine, damage German embassy in Kyiv"
+   ],
+   [
+    "7NEWS",
+    "3 Dec",
+    "https://7news.com.au/news/conflict/russian-attacks-in-kyiv-damage-german-embassy-and-kill-locals-shocking-in-its-brutality-c-23246042",
+    "Russian attacks in Kyiv damage German embassy and kill locals: ‘Shocking in its brutality’"
+   ],
+   [
+    "NDTV",
+    "3 Dec",
+    "https://www.ndtv.com/world-news/17-killed-german-embassy-damaged-in-russian-strikes-on-ukraine-12409431#publisher=newsstand",
+    "24 Killed, German Embassy Damaged In Russian Strikes On Ukraine"
+   ],
+   [
+    "Al Jazeera English",
+    "3 Dec",
+    "https://www.aljazeera.com/video/newsfeed/2026/12/3/moment-missile-hits-central-kyiv?traffic_source=rss",
+    "Moment missile hits central Kyiv"
+   ],
+   [
+    "Euronews",
+    "3 Dec",
+    "https://www.euronews.com/video/2026/12/03/ukraine-russian-daytime-drone-attacks-kill-10-and-injure-dozens-in-kyiv-meta-description",
+    "Ukraine: Russian daytime drone attacks kill 10 and injure dozens in Kyiv Meta description"
+   ]
+  ],
+  "trump-administration-proposes-school-lunch-rules-defines": [
+   [
+    "Bloomberg",
+    "2 Dec",
+    "https://www.bloomberg.com/news/articles/2026-12-02/us-sets-rules-for-ultraprocessed-food-after-months-of-debate",
+    "RFK Jr. Offers His Long-Awaited Ultraprocessed Food Definition"
+   ],
+   [
+    "NBC News",
+    "2 Dec",
+    "https://www.nbcnews.com/health/health-news/ultraprocessed-food-definition-school-meal-changes-trump-admin-rcna612360",
+    "Trump administration proposes definition of ultraprocessed food and changes to school meals"
+   ],
+   [
+    "STAT",
+    "2 Dec",
+    "https://www.statnews.com/2026/12/02/ultra-processed-food-definition-maha-movement-rfk-jr/?utm_campaign=rss",
+    "Kennedy’s definition of ultra-processed foods is here at last"
+   ],
+   [
+    "PBS NewsHour",
+    "2 Dec",
+    "https://www.pbs.org/newshour/health/watch-rollins-and-rfk-jr-unveil-definition-of-ultraprocessed-food-proposed-school-lunch-rules",
+    "WATCH: Rollins and RFK Jr. unveil definition of ultraprocessed food, proposed school lunch rules"
+   ],
+   [
+    "Forbes",
+    "2 Dec",
+    "https://www.forbes.com/sites/antoniopequenoiv/2026/12/02/trump-administration-proposes-first-ever-official-definition-of-ultraprocessed-foods/",
+    "Trump Administration Proposes First-Ever Official Definition Of Ultraprocessed Foods"
+   ],
+   [
+    "Manchester Union leader",
+    "2 Dec",
+    "https://www.unionleader.com/news/nation-world/rfk-jr-usda-announce-proposed-new-guidelines-for-school-lunches-50b714e8",
+    "RFK Jr., USDA announce proposed new guidelines for school lunches"
+   ],
+   [
+    "Toledo Blade",
+    "2 Dec",
+    "https://www.toledoblade.com/news/nation/2026/12/02/trump-administration-proposes-school-lunch-rules-definition-ultraprocessed-food/stories/20261202133",
+    "Trump administration proposes new school lunch rules and a definition of ultraprocessed food"
+   ],
+   [
+    "The Hill",
+    "2 Dec",
+    "https://thehill.com/policy/healthcare/6255189-trump-unveils-upf-definition/",
+    "USDA, HHS announce proposed federal definition of ultraprocessed foods, new school meal requirements"
+   ],
+   [
+    "WFLA - Tampa Bay",
+    "2 Dec",
+    "https://www.wfla.com/news/national/trump-administration-proposes-new-school-lunch-rules-definition-of-ultraprocessed-food/",
+    "Trump administration proposes new school lunch rules, definition of ultraprocessed food"
+   ],
+   [
+    "The New York Times",
+    "2 Dec",
+    "https://www.nytimes.com/2026/12/02/well/eat/ultraprocessed-foods-definition-rfk-jr.html",
+    "Trump Administration Proposes First Definition for Ultraprocessed Foods"
+   ],
+   [
+    "The Guardian US",
+    "2 Dec",
+    "https://www.theguardian.com/us-news/2026/dec/02/rfk-jr-trump-school-meals-guidelines",
+    "‘Real food on children’s plates’: RFK Jr proposes new standards for US school lunches"
+   ],
+   [
+    "The Straits Times",
+    "3 Dec",
+    "https://www.straitstimes.com/world/united-states/us-government-issues-its-first-definition-of-ultra-processed-foods",
+    "US government issues its first definition of ultra-processed foods"
+   ],
+   [
+    "CNBC",
+    "3 Dec",
+    "https://www.cnbc.com/2026/12/02/ultraprocessed-foods-federal-definition.html",
+    "Trump administration proposes first definition for ultraprocessed foods, new school lunch rules"
+   ],
+   [
+    "WGN News",
+    "3 Dec",
+    "https://wgntv.com/politics-3/trump-administration-proposes-new-school-lunch-rules-and-a-definition-of-ultraprocessed-food/",
+    "Trump administration proposes new school lunch rules and a definition of ultraprocessed food"
+   ],
+   [
+    "ABC7chicago.com",
+    "3 Dec",
+    "https://abc7chicago.com/story/trump-administration-announce-school-meals-guidelines-definition-ultra-processed-food/20111308/",
+    "Trump administration to announce school meals guidelines, definition of ultra-processed food"
+   ],
+   [
+    "ABC7 New York",
+    "3 Dec",
+    "https://abc7ny.com/story/trump-administration-announce-school-meals-guidelines-definition-ultra-processed-food/20111308/",
+    "Trump administration to announce school meals guidelines, definition of ultra-processed food"
+   ],
+   [
+    "KABC - Los Angeles News",
+    "3 Dec",
+    "https://abc7.com/story/trump-administration-announce-school-meals-guidelines-definition-ultra-processed-food/20111308/",
+    "Trump administration to announce school meals guidelines, definition of ultra-processed food"
+   ],
+   [
+    "Off The Press",
+    "3 Dec",
+    "https://offthepress.com/r/187565?c=rss",
+    "Trump and RFK Jr. target ultra-processed food with official definition"
+   ],
+   [
+    "NPR",
+    "3 Dec",
+    "https://www.npr.org/2026/12/02/nx-s1-6062911/trump-administration-proposes-new-school-lunch-rules-and-a-definition-of-ultraprocessed-food",
+    "Trump administration proposes new school lunch rules and a definition of ultraprocessed food"
+   ],
+   [
+    "Seeking Alpha",
+    "3 Dec",
+    "https://seekingalpha.com/news/4678984-trump-administration-proposes-school-meal-reforms-draft-definition-of-ultra-processed-foods?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+    "Trump administration proposes school meal reforms, draft definition of ultra-processed foods"
+   ]
+  ],
+  "kim-jong-un-gets-look-chinas-urban": [
+   [
+    "The Hindu",
+    "1 Dec",
+    "https://www.thehindu.com/news/international/north-korea-leader-kim-jong-un-china-visit-xi-jinping/article71763634.ece",
+    "North Korea's Kim Jong-un arrives in Beijing for his first state visit to China"
+   ],
+   [
+    "Euronews",
+    "1 Dec",
+    "https://www.euronews.com/2026/12/01/north-koreas-leader-kim-jong-un-arrives-in-beijing-for-historic-state-visit",
+    "North Korea's leader Kim Jong-un arrives in Beijing for historic state visit"
+   ],
+   [
+    "CBS News",
+    "1 Dec",
+    "https://www.cbsnews.com/news/china-kim-jong-un-state-visit-xi-jinping-north-korea-nuclear-power-status/",
+    "China rolls out the red carpet for North Korea's Kim Jong Un"
+   ],
+   [
+    "The New York Times",
+    "1 Dec",
+    "https://www.nytimes.com/2026/12/01/world/asia/kim-jong-un-beijing-status-xi-nuclear.html",
+    "What Did North Korea’s Kim Jong-un Get in Beijing?"
+   ],
+   [
+    "Washington Post",
+    "1 Dec",
+    "https://www.washingtonpost.com/world/2026/12/01/kim-jong-un-meets-xi-jinping-state-visit-effort-strengthen-ties/",
+    "Kim Jong Un meets Xi Jinping in state visit, in effort to strengthen ties"
+   ],
+   [
+    "Armstrong Economics",
+    "2 Dec",
+    "https://www.armstrongeconomics.com/international-news/china/kim-jong-un-visits-xi-jinping/",
+    "Kim Jong-un Visits Xi Jinping"
+   ],
+   [
+    "RTÉ News",
+    "2 Dec",
+    "https://www.rte.ie/news/world/2026/1202/1601392-china-northkorea-meeting/",
+    "'Important' agreements reached during Kim visit to China"
+   ],
+   [
+    "The Guardian",
+    "2 Dec",
+    "https://www.theguardian.com/world/2026/dec/02/xi-has-rolled-out-the-red-carpet-for-kim-jong-un-its-a-signal-to-both-trump-and-putin",
+    "By rolling out red carpet for Kim, China is positioning itself as world’s mediator"
+   ],
+   [
+    "Yonhap",
+    "2 Dec",
+    "https://en.yna.co.kr/view/AEN20261202001454315",
+    "(5th LD) N. Korea's Kim, Xi agree on jointly defending sovereignty, security in Beijing talks: KCNA"
+   ],
+   [
+    "Daily Maverick",
+    "2 Dec",
+    "https://www.dailymaverick.co.za/article/2026-12-02-kim-tells-chinas-xi-north-koreas-primary-strategic-task-is-boosting-their-ties-kcna/",
+    "Kim tells China’s Xi North Korea’s primary strategic task is boosting their ties, KCNA"
+   ],
+   [
+    "The Week UK",
+    "2 Dec",
+    "https://theweek.com/world-news/kim-jong-un-in-china-a-diplomatic-upgrade",
+    "Kim Jong Un in China: a diplomatic upgrade"
+   ],
+   [
+    "Christian Science Monitor",
+    "2 Dec",
+    "https://www.csmonitor.com/World/Asia-Pacific/2026/1202/kim-china-trip-north-korea-hermit-kingdom?icid=rss",
+    "Recognition for the ‘hermit kingdom’: What Kim got from his China visit"
+   ],
+   [
+    "Bloomberg",
+    "3 Dec",
+    "https://www.bloomberg.com/news/articles/2026-12-03/kim-jong-un-heads-home-after-state-visit-to-china-yonhap-says",
+    "Kim Jong Un Heads Home With Xi’s Backing as Nuclear Rift Lingers"
+   ],
+   [
+    "PBS NewsHour",
+    "3 Dec",
+    "https://www.pbs.org/newshour/world/xi-and-kim-agree-to-deepen-cooperation-between-china-and-north-korea",
+    "Xi and Kim agree to deepen cooperation between China and North Korea"
+   ],
+   [
+    "Political Wire",
+    "3 Dec",
+    "https://politicalwire.com/2026/12/02/kim-jong-un-heads-home/",
+    "Kim Jong Un Heads Home"
+   ],
+   [
+    "Financial Times",
+    "3 Dec",
+    "https://www.ft.com/content/8cb3bb86-7c5c-4053-924d-5bdacad05031?syn-25a6b1a6=1",
+    "Why China rolled out the red carpet for North Korea’s Kim"
+   ],
+   [
+    "Japan Times",
+    "3 Dec",
+    "https://www.japantimes.co.jp/news/2026/12/03/asia-pacific/politics/xi-kim-jong-un-red-carpet-trump/",
+    "How Xi gave Kim Jong Un the same red carpet treatment as Trump"
+   ],
+   [
+    "Washington's Top News (WTOP)",
+    "3 Dec",
+    "https://wtop.com/world/2026/12/kim-jong-un-gets-a-look-at-chinas-urban-development-as-he-wraps-up-a-rare-state-visit/",
+    "Kim Jong Un gets a look at China’s urban development as he wraps up a rare state visit"
+   ]
+  ],
+  "metas-muse-charm-ai-wearable-launches-299": [
+   [
+    "CNBC",
+    "1 Dec",
+    "https://www.cnbc.com/2026/12/01/meta-muse-ai-agent-advertising.html",
+    "Meta is skirting the tech slide. Here’s why Muse could be key"
+   ],
+   [
+    "TechCrunch",
+    "1 Dec",
+    "https://techcrunch.com/2026/12/01/metas-muse-charm-is-officially-on-sale/",
+    "Meta’s Muse Charm is officially on sale"
+   ],
+   [
+    "Mashable",
+    "1 Dec",
+    "https://mashable.com/tech/meta-muse-charm-available-now",
+    "Metas Muse Charm AI wearable launches for $299. Can it succeed where others failed?"
+   ],
+   [
+    "MarketBeat",
+    "2 Dec",
+    "https://www.marketbeat.com/articles/meta-platforms-push-beyond-advertising-could-be-its-next-big-catalyst/",
+    "Meta Platforms’ Push Beyond Advertising Could Be Its Next Big Catalyst"
+   ],
+   [
+    "The Decoder",
+    "2 Dec",
+    "https://the-decoder.com/meta-puts-its-muse-ai-agent-into-a-299-pocket-gadget-for-us-buyers-as-eu-users-wait-beyond-the-uk-rollout/",
+    "Meta puts its Muse AI agent into a $299 pocket gadget for US buyers as EU users wait beyond the UK rollout"
+   ],
+   [
+    "Dallas Express",
+    "2 Dec",
+    "https://dallasexpress.com/business-markets/meta-opens-u-s-orders-for-299-muse-charm-ai-device/",
+    "Meta Opens U.S. Orders For $299 Muse Charm AI Device"
+   ],
+   [
+    "Benzinga",
+    "2 Dec",
+    "https://www.benzinga.com/markets/tech/26/12/63795344/whats-going-on-with-meta-platforms-stock-wednesday-6",
+    "What's Going On With Meta Platforms Stock Wednesday?"
+   ],
+   [
+    "TechRadar",
+    "2 Dec",
+    "https://www.techradar.com/ai-platforms-assistants/i-just-met-metas-muse-charm-this-pocket-sized-home-for-your-ai-avatar-is-fun-useful-and-not-at-all-weird",
+    "I just met Meta’s Muse Charm — this pocket-sized home for your AI avatar is fun, useful, and not at all weird"
+   ],
+   [
+    "Inc.com",
+    "2 Dec",
+    "https://www.inc.com/kit-eaton/metas-muse-charm-costs-300-the-privacy-concerns-at-your-office-will-come-for-free/91445732",
+    "Meta’s Muse Charm Costs $300. The Privacy Concerns at Your Office Will Come for Free"
+   ],
+   [
+    "Android Police",
+    "3 Dec",
+    "https://www.androidpolice.com/muse-charm-drops-at-299/",
+    "Meta's $299 Muse Charm brings AI to your keychain"
+   ]
+  ],
+  "instagram-cracking-down-unlabeled-realistic-ai-content": [
+   [
+    "TechCrunch",
+    "2 Dec",
+    "https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/",
+    "Instagram cracks down on undisclosed realistic AI-generated content"
+   ],
+   [
+    "Engadget",
+    "2 Dec",
+    "https://www.engadget.com/2333080/meta-will-start-penalizing-accounts-that-dont-label-realistic-ai-content/",
+    "Meta will start penalizing accounts that don't label 'realistic' AI content"
+   ],
+   [
+    "The Verge",
+    "2 Dec",
+    "https://www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked",
+    "Instagram bans ‘unlabeled realistic AI content’ from recommendations"
+   ],
+   [
+    "Hindustan Times",
+    "2 Dec",
+    "https://www.hindustantimes.com/world-news/us-news/instagram-to-stop-recommending-realistic-ai-generated-content-posted-without-labels-101796237413296.html",
+    "Instagram to stop recommending realistic AI-generated content posted without labels"
+   ],
+   [
+    "Mashable",
+    "2 Dec",
+    "https://mashable.com/tech/meta-facebook-instagram-ai-content-labels-penalties",
+    "Facebook and Instagram will penalize accounts that dont label realistic AI imagery"
+   ],
+   [
+    "Gizmodo",
+    "2 Dec",
+    "https://gizmodo.com/instagram-is-coming-for-unlabeled-ai-slop-2000848155",
+    "Instagram Is Coming for Unlabeled AI Slop"
+   ],
+   [
+    "Interesting Engineering",
+    "2 Dec",
+    "https://interestingengineering.com/ai-robotics/instagram-restricts-unlabeled-generated-content",
+    "Instagram clamps down on unlabeled realistic generated content with reach restrictions"
+   ],
+   [
+    "MacRumors",
+    "2 Dec",
+    "https://www.macrumors.com/2026/12/02/instagram-cracking-down-ai-content-labeling/",
+    "Instagram Cracking Down on Unlabeled Realistic AI Content"
+   ],
+   [
+    "Digital Trends",
+    "3 Dec",
+    "https://www.digitaltrends.com/social-media/instagram-unlabeled-ai-posts-recommendations/",
+    "Instagram is bringing down the hammer on unlabeled AI content"
+   ]
+  ],
+  "watchdog-criticizes-ices-rapid-hiring-cut-training": [
+   [
+    "KSTP-TV",
+    "2 Dec",
+    "https://kstp.com/ap-top-news/ap-top-news-us-headlines/trumps-ice-hiring-surge-came-with-steep-cuts-to-officer-training-watchdog-finds/",
+    "Trump’s ICE hiring surge came with steep cuts to officer training, watchdog finds"
+   ],
+   [
+    "MyNorthwest",
+    "2 Dec",
+    "https://mynorthwest.com/national/watchdog-finds-ice-weakened-officer-readiness-by-sharply-cutting-training-for-hiring-spree/4307320",
+    "Watchdog finds ICE ‘weakened officer readiness’ by sharply cutting training for hiring spree"
+   ],
+   [
+    "Newsweek",
+    "3 Dec",
+    "https://www.newsweek.com/trumps-push-to-hire-12000-ice-officers-weakened-readiness-watchdog-12788567",
+    "Trump's ICE Hiring Push Led to Training Cuts That 'Weakened Officer Readiness': Watchdog"
+   ],
+   [
+    "The Guardian US",
+    "3 Dec",
+    "https://www.theguardian.com/us-news/2026/dec/02/ice-watchdog-training-hiring",
+    "Watchdog finds ICE training ‘ineffective’ after sharp cuts for hiring spree"
+   ],
+   [
+    "PBS NewsHour",
+    "3 Dec",
+    "https://www.pbs.org/newshour/politics/ice-weakened-officer-readiness-by-sharply-cutting-training-for-hiring-spree-watchdog-finds",
+    "ICE 'weakened officer readiness' by sharply cutting training for hiring spree, watchdog finds"
+   ],
+   [
+    "The Straits Times",
+    "3 Dec",
+    "https://www.straitstimes.com/world/united-states/trumps-ice-hiring-surge-came-with-steep-cuts-to-officer-training-watchdog-finds",
+    "Trump’s ICE hiring surge came with steep cuts to officer training, watchdog finds"
+   ],
+   [
+    "Off The Press",
+    "3 Dec",
+    "https://offthepress.com/r/187564?c=rss",
+    "ICE weakened training protocols as it ramped up hiring, watchdog report finds"
+   ]
+  ],
+  "ayanna-pressley-hospitalized-debilitating-head-pain": [
+   [
+    "Politico",
+    "2 Dec",
+    "https://www.politico.com/live-updates/2026/12/01/congress/pressley-hospitalized-01188166",
+    "Ayanna Pressley hospitalized for ‘debilitating head pain’"
+   ],
+   [
+    "The Hill",
+    "2 Dec",
+    "https://thehill.com/homenews/house/6253071-ayanna-pressley-medical-emergency/",
+    "Ayanna Pressley hospitalized with ‘debilitating head pain’"
+   ],
+   [
+    "Citizen Free Press",
+    "2 Dec",
+    "https://citizenfreepress.com/breaking/ayanna-pressley-hospitalized/",
+    "Ayanna Pressley hospitalized."
+   ],
+   [
+    "WGN News",
+    "2 Dec",
+    "https://wgntv.com/news/rep-ayanna-pressley-hospitalized-with-debilitating-head-pain/",
+    "Rep. Ayanna Pressley hospitalized with 'debilitating head pain'"
+   ],
+   [
+    "Political Wire",
+    "2 Dec",
+    "https://politicalwire.com/2026/12/02/ayanna-pressley-treated-for-acute-severe-hypertension/",
+    "Ayanna Pressley Treated for ‘Acute Severe Hypertension’"
+   ],
+   [
+    "The Post Millennial",
+    "2 Dec",
+    "https://thepostmillennial.com/news/squad-democrat-ayanna-pressley-taken-to-hospital-during-house-votes",
+    "Squad Democrat Ayanna Pressley taken to hospital during House votes"
+   ],
+   [
+    "Legal Insurrection",
+    "2 Dec",
+    "https://legalinsurrection.com/2026/12/ma-rep-ayanna-pressley-rushed-to-hospital-with-debilitating-head-pain/?utm_source=rss&utm_medium=rss&utm_campaign=ma-rep-ayanna-pressley-rushed-to-hospital-with-debilitating-head-pain",
+    "MA Rep. Ayanna Pressley Rushed to Hospital With ‘Debilitating’ Head Pain"
+   ],
+   [
+    "ABC News (US)",
+    "2 Dec",
+    "https://abcnews.com/Politics/wireStory/rep-ayanna-pressley-hospitalized-after-debilitating-head-pain-138590366",
+    "Rep. Ayanna Pressley released from hospital after treatment for severe hypertension"
+   ]
+  ],
+  "heavy-rain-floods-tents-hospitals-gaza": [
+   [
+    "Haaretz",
+    "1 Dec",
+    "https://www.haaretz.com/israel-news/2026-12-01/ty-article/.premium/israel-braces-for-heavy-rain-as-floods-threaten-gazas-tent-camps/000001a2-31eb-d9d7-ada3-33ef828f0000",
+    "Israel braces for days of heavy rain as floods threaten Palestinians in Gaza's tents"
+   ],
+   [
+    "Euronews",
+    "2 Dec",
+    "https://www.euronews.com/video/2026/12/02/heavy-rain-floods-tents-of-displaced-palestinian-families-in-gaza-strip",
+    "Heavy rain floods tents of displaced Palestinian families in Gaza Strip"
+   ],
+   [
+    "The Hindu",
+    "2 Dec",
+    "https://www.thehindu.com/news/international/heavy-rain-floods-tents-hospitals-in-war-battered-gaza/article71770524.ece",
+    "Heavy rain floods tents, hospitals in war-battered Gaza"
+   ],
+   [
+    "Al-Monitor",
+    "2 Dec",
+    "https://www.al-monitor.com/originals/2026/12/rain-floods-20000-tents-displaced-gazans-hamas",
+    "Rain floods 20,000 tents for displaced Gazans: Hamas"
+   ],
+   [
+    "The Journal",
+    "2 Dec",
+    "https://www.thejournal.ie/gaza-tent-flooding-7246006-Dec2026/",
+    "Rain floods 20,000 tents belonging to displaced Palestinians in Gaza"
+   ],
+   [
+    "RTÉ News",
+    "2 Dec",
+    "https://www.rte.ie/news/middle-east/2026/1202/1601502-gaza-floods-israel/",
+    "Heavy rain floods tents, hospitals in war-battered Gaza"
+   ],
+   [
+    "Dawn",
+    "3 Dec",
+    "https://www.dawn.com/news/2048667/heavy-rain-floods-tents-hospitals-in-gaza",
+    "Heavy rain floods tents, hospitals in Gaza"
+   ]
+  ],
+  "house-passes-bill-compel-release-jeffrey-epstein": [
+   [
+    "Axios",
+    "1 Dec",
+    "https://www.axios.com/2026/12/01/epstein-files-trump-massie-khanna-house-vote",
+    "House passes new bill to release Epstein files"
+   ],
+   [
+    "WFLA - Tampa Bay",
+    "2 Dec",
+    "https://www.wfla.com/news/national/house-passes-epstein-files-transparency-act-ii/",
+    "House passes Epstein Files Transparency Act II"
+   ],
+   [
+    "WANE - Fort Wayne News",
+    "2 Dec",
+    "https://www.wane.com/news/national-world/house-passes-epstein-files-transparency-act-ii/",
+    "House passes Epstein Files Transparency Act II"
+   ],
+   [
+    "The Hindu",
+    "2 Dec",
+    "https://www.thehindu.com/news/international/us-house-approves-bill-to-force-release-of-more-epstein-files/article71766965.ece",
+    "U.S. House approves Bill to force release of more Epstein files"
+   ],
+   [
+    "Euronews",
+    "2 Dec",
+    "https://www.euronews.com/2026/12/02/us-house-of-representatives-passes-bill-to-compel-the-release-of-more-epstein-records",
+    "US House of Representatives passes bill to compel the release of more Epstein records"
+   ],
+   [
+    "The Hill",
+    "2 Dec",
+    "https://thehill.com/homenews/house/6253377-buddy-carter-donald-trump-thomas-massie-jeffrey-epstein-files-transparency-act-2/",
+    "Trump expected to sign second House-passed Epstein bill: GOP rep"
+   ],
+   [
+    "Politico",
+    "2 Dec",
+    "https://www.politico.com/news/2026/12/02/senate-epstein-files-release-01188508",
+    "Senate passes new bill compelling the release of more Epstein files"
+   ],
+   [
+    "Political Wire",
+    "2 Dec",
+    "https://politicalwire.com/2026/12/02/second-epstein-transparency-bill-passes-congress/",
+    "Second Epstein Transparency Bill Passes Congress"
+   ],
+   [
+    "France 24",
+    "2 Dec",
+    "https://www.france24.com/en/americas/20261202-us-senate-unanimously-passes-bill-to-release-more-epstein-files-sends-to-trump",
+    "Bill to release more Epstein files awaits Trump signature after unanimously passing Senate"
+   ],
+   [
+    "Time",
+    "2 Dec",
+    "https://time.com/article/2026/12/02/four-republican-lawmakers-who-voted-against-release-of-more-epstein-files/",
+    "The Four Republican Lawmakers Who Voted Against the Release of More Epstein Files"
+   ],
+   [
+    "Hindustan Times",
+    "2 Dec",
+    "https://www.hindustantimes.com/world-news/us-congress-passes-epstein-files-transparency-act-ii-by-unanimous-consent-sends-it-to-trump-101796231171326.html",
+    "US Congress passes Epstein Files Transparency Act II by unanimous consent, sends it to Trump"
+   ],
+   [
+    "BizPac Review",
+    "2 Dec",
+    "https://www.bizpacreview.com/2026/12/02/senate-passes-epstein-files-transparency-act-ll-1669563/",
+    "Senate passes Epstein Files Transparency Act ll"
+   ],
+   [
+    "US Top News and Analysis",
+    "2 Dec",
+    "https://www.cnbc.com/2026/12/02/senate-epstein-files-bill-trump.html",
+    "Senate unanimously passes expanded Epstein Transparency Act, sends it to Trump"
+   ],
+   [
+    "American Wire News",
+    "2 Dec",
+    "https://americanwirenews.com/four-house-republicans-break-ranks-on-second-epstein-files-transparency-bill/",
+    "Four House Republicans break ranks on second Epstein files transparency bill"
+   ],
+   [
+    "DW News",
+    "2 Dec",
+    "https://www.dw.com/en/us-congress-seeks-further-epstein-files-release/a-80122636?maca=en-rss-en-world-4025-xml-mrss",
+    "US Congress seeks further 'Epstein files' release"
+   ],
+   [
+    "The Straits Times",
+    "2 Dec",
+    "https://www.straitstimes.com/world/united-states/us-congress-passes-bill-to-force-release-of-more-epstein-files",
+    "US Congress passes Bill to force release of more Epstein files"
+   ],
+   [
+    "Breitbart",
+    "2 Dec",
+    "https://www.breitbart.com/politics/2026/12/02/senate-unanimously-passes-second-epstein-files-transparency-act/",
+    "Senate Unanimously Passes Second Epstein Files Transparency Act"
+   ],
+   [
+    "Daily Maverick",
+    "2 Dec",
+    "https://www.dailymaverick.co.za/article/2026-12-02-us-senate-unanimously-passes-epstein-bill-trump-signing-uncertain/",
+    "US Senate unanimously passes Epstein bill, Trump signing uncertain"
+   ],
+   [
+    "RedState",
+    "2 Dec",
+    "https://redstate.com/terichristoph/2026/12/02/congress-just-raised-the-stakes-on-epstein-files-n2210046",
+    "Whoa: Congress Just Dropped an Epstein Files Bombshell That Could Put Federal Officials Behind Bars"
+   ],
+   [
+    "The New American",
+    "2 Dec",
+    "https://thenewamerican.com/us/crime/a-law-to-make-the-law-work-congress-passes-epstein-act-ii/",
+    "A Law to Make the Law Work: Congress Passes Epstein Act II"
+   ],
+   [
+    "Daily Mail",
+    "2 Dec",
+    "https://www.dailymail.com/news/article-16339895/trump-epstein-files-doj-lawsuit.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+    "Trump confronted with uncomfortable Epstein showdown after Senate unanimously rams through bill letting victims sue DOJ to release secret files"
+   ],
+   [
+    "The Journal",
+    "2 Dec",
+    "https://www.thejournal.ie/us-senate-passes-bill-states-victims-sue-for-epstein-files-7246088-Dec2026/",
+    "US Senate unanimously passes bill allowing states and victims to sue for Epstein files"
+   ],
+   [
+    "ABC News (US)",
+    "2 Dec",
+    "https://abcnews.com/US/house-vote-2nd-epstein-files-transparency-bill-seeking/story?id=138559138",
+    "Senate passes 2nd Epstein files transparency bill, sends it to Trump"
+   ],
+   [
+    "ABC7chicago.com",
+    "2 Dec",
+    "https://abc7chicago.com/story/house-vote-2nd-epstein-files-transparency-bill-seeking-release-more/20107397/",
+    "House overwhelmingly passes 2nd Epstein files transparency bill"
+   ],
+   [
+    "ABC7 New York",
+    "2 Dec",
+    "https://abc7ny.com/story/house-vote-2nd-epstein-files-transparency-bill-seeking-release-more/20107397/",
+    "House overwhelmingly passes 2nd Epstein files transparency bill"
+   ],
+   [
+    "KABC - Los Angeles News",
+    "2 Dec",
+    "https://abc7.com/story/house-vote-2nd-epstein-files-transparency-bill-seeking-release-more/20107397/",
+    "House overwhelmingly passes 2nd Epstein files transparency bill"
+   ],
+   [
+    "PBS NewsHour",
+    "2 Dec",
+    "https://www.pbs.org/newshour/show/news-wrap-congress-approves-bill-to-force-release-of-more-epstein-records",
+    "News Wrap: Congress approves bill to force release of more Epstein records"
+   ],
+   [
+    "The Bulwark",
+    "2 Dec",
+    "https://www.thebulwark.com/p/the-epstein-vote-shows-how-much-the",
+    "The Epstein Vote Shows How Much the Political Winds Have Shifted"
+   ],
+   [
+    "We Got This Covered",
+    "3 Dec",
+    "https://wegotthiscovered.com/news/us-senate-unanimously-passes-new-epstein-files-bill-after-overwhelming-house-vote-sending-it-to-trumps-desk/",
+    "US Senate unanimously passes new Epstein files bill after overwhelming House vote, sending it to Trump’s desk"
+   ],
+   [
+    "Al Jazeera English",
+    "3 Dec",
+    "https://www.aljazeera.com/video/newsfeed/2026/12/3/congress-votes-to-release-more-epstein-files?traffic_source=rss",
+    "Congress votes to release more Epstein files"
+   ],
+   [
+    "Japan Times",
+    "3 Dec",
+    "https://www.japantimes.co.jp/news/2026/12/03/world/politics/epstein-disclosure-bill-senate-trump/",
+    "New Epstein disclosure bill passes Senate, goes to Trump"
+   ]
+  ],
+  "oscar-winning-actor-michael-caine-dead-93": [
+   [
+    "Citizen Free Press",
+    "1 Dec",
+    "https://citizenfreepress.com/breaking/michael-caine-recites-his-favorite-poem/",
+    "Michael Caine recites his favorite poem."
+   ],
+   [
+    "HuffPost UK",
+    "1 Dec",
+    "https://www.huffingtonpost.co.uk/entry/sir-michael-caine-dead-93_uk_6b0efdb5e4b06187a545a69f",
+    "British Acting Legend Sir Michael Caine Dies At 93"
+   ],
+   [
+    "The Guardian",
+    "1 Dec",
+    "https://www.theguardian.com/film/2026/dec/01/michael-caine-sensationally-charismatic-actor-unmistakable-movie-brand",
+    "Michael Caine was a sensationally charismatic actor who became an unmistakable movie brand"
+   ],
+   [
+    "The Post Millennial",
+    "1 Dec",
+    "https://thepostmillennial.com/culture/breaking-actor-michael-caine-dies-at-93",
+    "BREAKING: Actor Michael Caine dies at 93"
+   ],
+   [
+    "NBC News",
+    "1 Dec",
+    "https://www.nbcnews.com/pop-culture/pop-culture-news/michael-caine-oscar-winning-actor-alfie-batman-dies-rcna260657",
+    "Michael Caine, Oscar-winning film icon beloved for roguish charisma, dies at 93"
+   ],
+   [
+    "Breitbart",
+    "1 Dec",
+    "https://www.breitbart.com/entertainment/2026/12/01/michael-caine-oscar-winning-star-of-hannah-and-her-sisters-batman-alfie-dies-at-93/",
+    "Michael Caine, Oscar-Winning Star of ‘Hannah and Her Sisters’, 'Batman,' 'Alfie,’ Dies at 93"
+   ],
+   [
+    "Marginal Revolution",
+    "1 Dec",
+    "https://marginalrevolution.com/marginalrevolution/2026/12/michael-caine-rip.html?utm_source=rss&utm_medium=rss&utm_campaign=michael-caine-rip",
+    "Michael Caine, RIP"
+   ],
+   [
+    "The Conversation",
+    "1 Dec",
+    "https://theconversation.com/michael-caine-blew-the-bloody-doors-off-charming-complex-and-very-colourful-237466",
+    "Michael Caine ‘blew the bloody doors off’: charming, complex and very colourful"
+   ],
+   [
+    "MyLondon",
+    "1 Dec",
+    "https://www.mylondon.news/news/celebs/sir-michael-caine-dead-93-34996066",
+    "Sir Michael Caine dead at 93 as family confirms passing of legendary London-born actor"
+   ],
+   [
+    "North Wales Live",
+    "1 Dec",
+    "https://www.dailypost.co.uk/news/north-wales-news/sir-michael-caine-dies-peacefully-34996159",
+    "Sir Michael Caine dies peacefully aged 93"
+   ],
+   [
+    "The Bulwark",
+    "1 Dec",
+    "https://www.thebulwark.com/p/michael-caine-rip-1933-2026",
+    "Michael Caine, 1933–2026"
+   ],
+   [
+    "CNET",
+    "1 Dec",
+    "https://www.cnet.com/tech/michael-caine-dies-age-93/",
+    "Michael Caine, Screen Legend Who Played Everything From Spies to Scrooge, Dies at 93"
+   ],
+   [
+    "Haaretz",
+    "1 Dec",
+    "https://www.haaretz.com/us-news/2026-12-02/ty-article/.premium/remembering-michael-caine-from-shabbos-goy-to-batmans-butler/000001a2-33dd-d445-a3ab-f7ff6f900000",
+    "Remembering Michael Caine, from shabbos goy to Batman's butler"
+   ],
+   [
+    "UnHerd",
+    "2 Dec",
+    "https://unherd.com/2026/12/how-the-korean-war-made-michael-caine/?edition=us",
+    "How the Korean War made Michael Caine"
+   ],
+   [
+    "CBS News",
+    "2 Dec",
+    "https://www.cbsnews.com/news/michael-caine-dies-age-93-oscar-actor/",
+    "Michael Caine, 2-time Oscar-winning actor, dies at age 93"
+   ],
+   [
+    "Time",
+    "2 Dec",
+    "https://time.com/article/2026/12/02/michael-caine-remembrance-legacy/",
+    "There Were So Many Versions of Michael Caine to Love"
+   ],
+   [
+    "MercoPress",
+    "2 Dec",
+    "https://en.mercopress.com/2026/12/02/michael-caine-two-time-oscar-winning-british-actor-dies-at-93?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+    "Michael Caine, two-time Oscar-winning British actor, dies at 93"
+   ],
+   [
+    "The Express Tribune",
+    "2 Dec",
+    "https://tribune.com.pk/story/2643510/michael-caine-10-films-that-celebrate-the-legacy-of-a-british-cinema-legend",
+    "Michael Caine: 10 films that celebrate the legacy of a British cinema legend"
+   ],
+   [
+    "Edinburgh Live",
+    "2 Dec",
+    "https://www.edinburghlive.co.uk/news/edinburgh-news/remembering-sir-michael-caine-jumped-34996871",
+    "Remembering when Sir Michael Caine jumped to defend Edinburgh pal Sean Connery"
+   ],
+   [
+    "RTÉ News",
+    "2 Dec",
+    "https://www.rte.ie/entertainment/2026/1202/1601401-shaw-credits-caine-for-making-acting-for-everybody/",
+    "Film world pays tribute to Michael Caine"
+   ],
+   [
+    "The Citizen",
+    "2 Dec",
+    "https://www.citizen.co.za/lifestyle/entertainment/celebrity-news/tributes-pour-in-for-zulu-and-the-dark-knight-trilogy-actor-michael-caine/",
+    "‘The world lost a legend’: Tributes pour in for ‘Zulu’ and ‘The Dark Knight trilogy’ actor Michael Caine"
+   ],
+   [
+    "The Scotsman",
+    "2 Dec",
+    "https://www.scotsman.com/arts-and-culture/film-and-tv/michael-caine-in-his-own-words-here-are-20-touching-and-funny-quotes-from-the-late-actor-including-on-acting-and-getting-old-9387386",
+    "Michael Caine in his own words: Here are 20 touching and funny quotes from the late actor - including on acting and getting old"
+   ],
+   [
+    "SOFREP",
+    "2 Dec",
+    "https://sofrep.com/news/combat-veteran-and-actor-michael-caine-dies-at-age-93/",
+    "Combat Veteran And Actor Michael Caine Dies At Age 93"
+   ],
+   [
+    "Spiked Magazine",
+    "2 Dec",
+    "https://www.spiked-online.com/2026/12/02/michael-caine-icon-of-the-sharp-suited-working-class/",
+    "Michael Caine: icon of the sharp-suited working class"
+   ],
+   [
+    "New Statesman",
+    "2 Dec",
+    "https://www.newstatesman.com/appreciation/2026/12/goodbye-michael-caine-our-best-ever-scrooge",
+    "Goodbye Michael Caine, our best ever Scrooge"
+   ],
+   [
+    "Conservative Review",
+    "2 Dec",
+    "https://www.conservativereview.com/michael-caine-a-master-craftsman-with-no-time-for-bulls-t-2678596544.html",
+    "Michael Caine: A master craftsman with no time for 'bulls**t'"
+   ],
+   [
+    "Daily Mail",
+    "2 Dec",
+    "https://www.dailymail.com/news/article-16338531/Michael-Caines-millions-south-London-Beverly-Hills-Oxfordshire-estate.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+    "From a council prefab to Beverly Hills mansion: Why Michael Caine cherished the blue plaque on his birthplace more than his Oscars"
+   ],
+   [
+    "The Journal",
+    "2 Dec",
+    "https://www.thejournal.ie/michael-caine-7245206-Dec2026/",
+    "'He was always the same Michael Caine': Mario Rosenstock on why we all love impersonating Caine"
+   ],
+   [
+    "Ars Technica",
+    "2 Dec",
+    "https://arstechnica.com/features/2026/12/our-24-favorite-michael-caine-performances/",
+    "Our 24 favorite Michael Caine performances"
+   ],
+   [
+    "Taipei Times",
+    "3 Dec",
+    "https://www.taipeitimes.com/News/world/archives/2026/12/03/2003868813",
+    "Cockney superstar actor Sir Michael Caine dies aged 93"
+   ]
+  ]
+ },
+ "META": {
+  "editionId": "2026-12-03",
+  "dateLabel": "Thursday 3 December 2026",
+  "range": "1–3 Dec",
+  "rangeLong": "1–3 December 2026",
+  "lastRun": "3 Dec 2026, 07:54",
+  "digest": [
+   "Warren Buffett, billionaire investor and philanthropist, dies at 96 (Scroll.in)",
+   "US Army says it will execute Fort Hood shooter by firing squad Saturday after appeals court ruling (France 24)",
+   "Second Epstein Transparency Bill Passes Congress (Political Wire)",
+   "British Acting Legend Sir Michael Caine Dies At 93 (HuffPost UK)"
+  ],
+  "generated": "automatic",
+  "articlePolicy": "source-based-v1",
+  "writer": "local-qwen"
+ },
+ "LEGACY_IDS": {}
+}
