@@ -81,6 +81,7 @@ jobs:
           python3 -m pip install --quiet --upgrade 'edge-tts>=7.3.0' kokoro-onnx
       - name: Build the public site
         env:
+          PHEME_SEC_USER_AGENT: ${{ vars.PHEME_SEC_USER_AGENT }}
           OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
           ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
           PHEME_ELEVENLABS_MODEL: eleven_multilingual_v2
@@ -96,7 +97,7 @@ jobs:
           python3 -m backend.phemica_input --reader build/site/assets/reader-cache/index.json --events feeds/phemica-plan-events.json --out build/site/api/phemica/v1/input.json --revision "$GITHUB_SHA"
           python3 scripts/build-static-news.py build/site
           cp -R api/. build/site/api/
-          PHEME_SEC_USER_AGENT='${{ vars.PHEME_SEC_USER_AGENT }}' python3 scripts/collect-sec-fundamentals.py --out build/site/api/fundamentals/v1/input.json
+          python3 scripts/collect-sec-fundamentals.py --out build/site/api/fundamentals/v1/input.json
           node scripts/scrape-indian-express.mjs build/site/assets/indian-express
           if [ -n "$ELEVENLABS_API_KEY" ]; then
             echo "Generating all Pheme narration using ElevenLabs Multilingual v2."
