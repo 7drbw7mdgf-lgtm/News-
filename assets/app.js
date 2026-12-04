@@ -1897,7 +1897,7 @@
     });
   }
 
-  /* ---------- Trading: native Pheme widgets (no third-party embeds) ----------
+  /* ---------- Trading: native Pheme widgets and a separate TradingView chart ----------
      Licence-safe sources only: daily index closes (markets.json), ECB euro
      reference rates (forex.json), an official-source economic calendar
      (economic-calendar.json) and Pheme's publisher feeds. Company prices come
@@ -2450,8 +2450,46 @@
       '<div id="ws-discover-results">' + discoverRows() + '</div>', 'ws-discover-panel');
   }
 
+  function marketWorkspaceTradingView() {
+    return widget('TradingView', 'Interactive price charts, indicators and drawing tools. Market data may be delayed by the exchange.',
+      '<div id="ws-tradingview-chart" style="height:clamp(440px,72vh,800px);width:100%;min-width:0"></div>' +
+      '<p class="ws-note">Chart data supplied by TradingView. Display only; not an Octal Engine data feed or a Trading 212 order interface. ' +
+      '<a href="https://www.tradingview.com/chart/" target="_blank" rel="noopener noreferrer">Open TradingView directly</a> if the chart is blocked.</p>', 'ws-tradingview');
+  }
+
+  function mountTradingViewChart() {
+    var host = app.querySelector('#ws-tradingview-chart');
+    if (!host) return;
+    var container = document.createElement('div');
+    container.className = 'tradingview-widget-container';
+    container.style.width = '100%';
+    container.style.height = '100%';
+    var chart = document.createElement('div');
+    chart.className = 'tradingview-widget-container__widget';
+    chart.style.width = '100%';
+    chart.style.height = 'calc(100% - 32px)';
+    container.appendChild(chart);
+    var attribution = document.createElement('div');
+    attribution.className = 'tradingview-widget-copyright';
+    attribution.innerHTML = '<a href="https://www.tradingview.com/" rel="noopener nofollow noreferrer" target="_blank"><span class="blue-text">Market charts</span></a> <span class="trademark">by TradingView</span>';
+    container.appendChild(attribution);
+    var script = document.createElement('script');
+    script.type = 'text/javascript';
+    script.src = 'https://s3.tradingview.com/external-embedding/embed-widget-advanced-chart.js';
+    script.async = true;
+    script.textContent = JSON.stringify({
+      autosize: true, symbol: 'NASDAQ:AAPL', interval: 'D', timezone: 'Europe/London',
+      theme: 'light', style: '1', locale: 'en', allow_symbol_change: true,
+      hide_side_toolbar: false, hide_top_toolbar: false, hide_legend: false,
+      hide_volume: false, withdateranges: true, save_image: true,
+      calendar: false, details: false, hotlist: false, studies: [], compareSymbols: []
+    });
+    container.appendChild(script);
+    host.replaceChildren(container);
+  }
+
   var MARKET_WORKSPACES = [
-    {id:'overview',label:'Overview'}, {id:'company',label:'Company'},
+    {id:'overview',label:'Overview'}, {id:'tradingview',label:'TradingView'}, {id:'company',label:'Company'},
     {id:'heatmap',label:'Heatmap'}, {id:'movers',label:'Movers & FX'}, {id:'calendar',label:'Calendar'},
     {id:'news',label:'News'}, {id:'octal',label:'Octal Bot'}, {id:'evidence',label:'Evidence Bot'}, {id:'resources',label:'Resource network'}, {id:'map',label:'World map'}, {id:'discover',label:'Discover'}
   ];
@@ -2473,6 +2511,7 @@
     var results = marketSearchResultsHtml();
     var panel =
       tab === 'overview' ? marketWorkspaceOverview() :
+      tab === 'tradingview' ? marketWorkspaceTradingView() :
       tab === 'company' ? marketWorkspaceCompany() :
       tab === 'heatmap' ? marketWorkspaceHeatmap() :
       tab === 'movers' ? marketWorkspaceMovers() :
@@ -4017,6 +4056,7 @@
     mountPublisherMap();
     mountExchangeMap();
     enhanceMarketWidgets();
+    mountTradingViewChart();
     updateReadProgress();
     if (opts && opts.focus) {
       var el = document.getElementById(opts.focus);
