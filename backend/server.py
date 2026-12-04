@@ -5,6 +5,7 @@ collected data, and pushes metadata to Supabase through a secured Edge Function.
 Publisher full text is never collected unless permissions explicitly allow it.
 """
 import concurrent.futures
+from datetime import date
 import datetime
 import importlib.util
 import json
@@ -41,6 +42,9 @@ corroboration_spec.loader.exec_module(CORROBORATION)
 octal_spec = importlib.util.spec_from_file_location("pheme_octal", ROOT / "backend" / "octal_engine.py")
 OCTAL = importlib.util.module_from_spec(octal_spec)
 octal_spec.loader.exec_module(OCTAL)
+fundamental_spec = importlib.util.spec_from_file_location('pheme_fundamentals', ROOT / 'backend' / 'fundamentals.py')
+FUNDAMENTALS = importlib.util.module_from_spec(fundamental_spec)
+fundamental_spec.loader.exec_module(FUNDAMENTALS)
 
 primary_cost_spec = importlib.util.spec_from_file_location("pheme_primary_costs", ROOT / "backend" / "primary_costs.py")
 PRIMARY_COSTS = importlib.util.module_from_spec(primary_cost_spec)
@@ -327,11 +331,24 @@ class Handler(BaseHTTPRequestHandler):
                 self.respond({"error": "Article not in verified cache"}, 404)
                 return
             assessed = CORROBORATION.corroborate(key, snapshot)
+            inference = OCTAL.infer_from_corroboration(assessed)
+            symbol = (query.get("symbol") or [""])[0]
+            if symbol:
+                financials = {"symbol": symbol, "status": "unavailable", "execution": "disabled"}
+                if symbol in FUNDAMENTALS.COMPANIES:
+                    try:
+                        request = urllib.request.Request("https://pheme24.online/api/fundamentals/v1/input.json",
+                                                         headers={"User-Agent": "Pheme Octal Engine/1.0"})
+                        with urllib.request.urlopen(request, timeout=5) as response:
+                            feed = json.load(response)
+                        financials = FUNDAMENTALS.context(feed, symbol, date.today().isoformat())
+                    except (OSError, ValueError, TypeError, KeyError, AttributeError):
+                        pass
+                inference["financialContext"] = financials
             self.respond({
-                "article": key,
-                "engine": "PHEME-8",
+                "article": key, "engine": "PHEME-8",
                 "model": "octal-normalized-multiplication-and-filtering-v2",
-                "inference": OCTAL.infer_from_corroboration(assessed),
+                "inference": inference,
             })
             return
         if path.path == "/v1/resource-scenario":
