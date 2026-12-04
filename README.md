@@ -68,7 +68,9 @@ Headlines, comparison citations and coverage links open Pheme’s native reader.
 
 ### Markets (Trading view)
 
-Every Markets widget is drawn by Pheme itself (SVG and HTML in `assets/app.js`, styles in `assets/trading.css`); no third-party widgets are embedded. All eleven sections stay: Overview, Company, Heatmap, Movers & FX, Calendar, News, Octal Bot, Evidence Bot, Resource network, World map and Discover.
+Pheme's native market widgets remain unchanged (SVG and HTML in `assets/app.js`, styles in `assets/trading.css`). The twelve sections are Overview, TradingView, Company, Heatmap, Movers & FX, Calendar, News, Octal Bot, Evidence Bot, Resource network, World map and Discover.
+
+The dedicated TradingView section (`?view=trading&workspace=tradingview`) loads the provider's official Advanced Chart widget on demand, with symbol search, intervals, indicators and drawing tools. It retains TradingView attribution and a direct-site fallback; availability and delays depend on TradingView and exchange permissions. The embed is for visual inspection only: it does not supply licensed machine-readable data to the Octal Engine or execute Trading 212 orders.
 
 | Data | File | Source | Refreshed by |
 | --- | --- | --- | --- |
