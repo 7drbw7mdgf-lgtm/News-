@@ -104,12 +104,12 @@ test('the phone menu contains main navigation, topics and world clocks', () => {
   assert.match(ui.html(), /<h1>Markets<\/h1>/);
   const picker = ui.html().match(/<select id="ws-mobile-section"[^>]*>(.*?)<\/select>/s)[1];
   const options = [...picker.matchAll(/<option value="([^"]+)"/g)].map(match => match[1]);
-  assert.deepEqual(options, ['overview', 'tradingview', 'company', 'heatmap', 'movers', 'calendar', 'news', 'octal', 'evidence', 'resources', 'map', 'discover']);
+  assert.deepEqual(options, ['overview', 'tradingview', 'company', 'heatmap', 'movers', 'calendar', 'news', 'octal', 'map', 'discover']);
   for (const workspace of options) {
     ui.select(workspace);
     assert.ok(ui.html().includes('<option value="' + workspace + '" selected>'), workspace);
   }
-  ui.select('evidence');
+  ui.select('octal');
   assert.match(ui.html(), /title="Private Trading 212 account"/);
 });
 
@@ -310,11 +310,30 @@ test('the map counts the entire directory and switches between country and city 
 test('existing Trading sections retain native charts', async () => {
   const ui = boot(1440, '?view=trading', DATA);
   await settle();
-  for (const section of ['overview', 'company', 'heatmap', 'movers', 'calendar', 'news', 'octal', 'evidence', 'resources', 'map', 'discover']) {
+  for (const section of ['overview', 'company', 'heatmap', 'movers', 'calendar', 'news', 'octal', 'map', 'discover']) {
     ui.click({'data-act': 'wstab', 'data-id': section});
     const html = ui.html();
     assert.doesNotMatch(html, /id="ws-tradingview-chart"/, section);
     assert.match(html, new RegExp('ws-panel-' + section), section);
+  }
+});
+
+test('Octal modules share a single workspace and old addresses remain valid', () => {
+  for (const width of [360,1440]) {
+    const ui = boot(width, '?view=trading&workspace=evidence');
+    assert.match(ui.html(), /<option value="octal" selected>Octal Engine/);
+    assert.doesNotMatch(ui.html(), /<option value="(?:evidence|resources)">/);
+    assert.match(ui.html(), /aria-label="Octal Engine sections"/);
+    for (const section of ['signals','broker','evidence','resources','financials']) {
+      assert.match(ui.html(), new RegExp('id="ws-octal-' + section + '"'));
+    }
+    assert.equal((ui.html().match(/title="Private Trading 212 account"/g) || []).length, 1);
+    assert.equal(ui.location.search, '?view=trading&workspace=octal&company=AAPL');
+    ui.select('NASDAQ:MSFT','ws-octal-company');
+    assert.match(ui.html(), /<option value="NASDAQ:MSFT" selected>/);
+    assert.equal(new URLSearchParams(ui.location.search).get('company'), 'NASDAQ:MSFT');
+    ui.back('?view=trading&workspace=resources');
+    assert.match(ui.html(), /ws-panel-octal/);
   }
 });
 
