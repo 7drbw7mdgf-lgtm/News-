@@ -244,6 +244,17 @@ def main():
         collect(args.max_days, args.budget_minutes * 60)
     except (OSError, ValueError) as error:
         print(f"::warning::IEX HIST listing unavailable: {type(error).__name__}: {str(error)[:160]}", flush=True)
+        # Record who refused us (CDN/firewall vs IEX's own server) to diagnose access problems.
+        response_headers = getattr(error, "headers", None)
+        if response_headers is not None:
+            wanted = ("server", "via", "cf-ray", "x-amz-cf-id", "x-cache", "x-iinfo", "akamai-grn", "content-type", "date")
+            shown = {k: v for k, v in response_headers.items() if k.lower() in wanted}
+            print(f"IEX response headers: {shown}", flush=True)
+            try:
+                body = error.read(300).decode("utf-8", "replace").replace("\n", " ")
+                print(f"IEX response body starts: {body}", flush=True)
+            except Exception:  # diagnostic only
+                pass
     return 0
 
 
