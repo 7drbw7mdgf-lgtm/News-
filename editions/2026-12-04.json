@@ -1,0 +1,2737 @@
+{
+ "TOPICS": [
+  {
+   "id": "uk",
+   "label": "UK"
+  },
+  {
+   "id": "world",
+   "label": "World"
+  },
+  {
+   "id": "science",
+   "label": "Science"
+  },
+  {
+   "id": "tech",
+   "label": "Tech"
+  },
+  {
+   "id": "business",
+   "label": "Business"
+  },
+  {
+   "id": "finance",
+   "label": "Finance"
+  }
+ ],
+ "CATS": {
+  "uk": {
+   "label": "UK news",
+   "topic": "uk"
+  },
+  "world": {
+   "label": "World news",
+   "topic": "world"
+  },
+  "science": {
+   "label": "Science",
+   "topic": "science"
+  },
+  "tech": {
+   "label": "Tech",
+   "topic": "tech"
+  },
+  "business": {
+   "label": "Business",
+   "topic": "business"
+  }
+ },
+ "CATALOG": [
+  [
+   "telegraph",
+   "The Telegraph",
+   "uk",
+   true
+  ],
+  [
+   "bbc",
+   "BBC News",
+   "uk",
+   false
+  ],
+  [
+   "guardian",
+   "The Guardian",
+   "uk",
+   false
+  ],
+  [
+   "times",
+   "The Times",
+   "uk",
+   true
+  ],
+  [
+   "independent",
+   "The Independent",
+   "uk",
+   false
+  ],
+  [
+   "sky",
+   "Sky News",
+   "uk",
+   false
+  ],
+  [
+   "reuters",
+   "Reuters",
+   "world",
+   false
+  ],
+  [
+   "ap",
+   "Associated Press",
+   "world",
+   false
+  ],
+  [
+   "nyt",
+   "The New York Times",
+   "world",
+   true
+  ],
+  [
+   "politico",
+   "Politico Europe",
+   "world",
+   false
+  ],
+  [
+   "economist",
+   "The Economist",
+   "business",
+   true
+  ],
+  [
+   "ft",
+   "Financial Times",
+   "business",
+   true
+  ],
+  [
+   "bloomberg",
+   "Bloomberg",
+   "business",
+   true
+  ],
+  [
+   "wsj",
+   "The Wall Street Journal",
+   "business",
+   true
+  ],
+  [
+   "newscientist",
+   "New Scientist",
+   "science",
+   true
+  ],
+  [
+   "naturenews",
+   "Nature News",
+   "science",
+   false
+  ],
+  [
+   "stat",
+   "STAT",
+   "science",
+   false
+  ],
+  [
+   "ars",
+   "Ars Technica",
+   "tech",
+   false
+  ],
+  [
+   "verge",
+   "The Verge",
+   "tech",
+   false
+  ],
+  [
+   "wired",
+   "Wired",
+   "tech",
+   true
+  ]
+ ],
+ "LEAN": {
+  "L": [
+   "Left",
+   "Left"
+  ],
+  "LL": [
+   "Lean left",
+   "Left-Center"
+  ],
+  "C": [
+   "Centre",
+   "Least Biased"
+  ],
+  "LR": [
+   "Lean right",
+   "Right-Center"
+  ],
+  "R": [
+   "Right",
+   "Right"
+  ],
+  "S": [
+   "Science",
+   "Pro-Science (not rated left–right)"
+  ],
+  "P": [
+   "Primary",
+   "Primary source, not a news outlet"
+  ],
+  "NR": [
+   "Unrated",
+   "No Media Bias/Fact Check rating found"
+  ],
+  "NC": [
+   "Unchecked",
+   "Rating not looked up yet"
+  ]
+ },
+ "FOLLOWED": [
+  {
+   "name": "BBC News",
+   "topic": "uk"
+  },
+  {
+   "name": "The Guardian",
+   "topic": "uk"
+  },
+  {
+   "name": "Sky News",
+   "topic": "uk"
+  },
+  {
+   "name": "The Telegraph",
+   "topic": "uk"
+  },
+  {
+   "name": "Daily Mail",
+   "topic": "uk"
+  },
+  {
+   "name": "ITV News",
+   "topic": "uk"
+  },
+  {
+   "name": "RTÉ News",
+   "topic": "uk"
+  },
+  {
+   "name": "Financial Times",
+   "topic": "finance"
+  },
+  {
+   "name": "The Economist",
+   "topic": "finance"
+  },
+  {
+   "name": "CNBC",
+   "topic": "finance"
+  },
+  {
+   "name": "City AM",
+   "topic": "finance"
+  },
+  {
+   "name": "The New York Times",
+   "topic": "world"
+  },
+  {
+   "name": "NPR",
+   "topic": "world"
+  },
+  {
+   "name": "Fox News",
+   "topic": "world"
+  },
+  {
+   "name": "Al Jazeera English",
+   "topic": "world"
+  },
+  {
+   "name": "France 24",
+   "topic": "world"
+  },
+  {
+   "name": "DW News",
+   "topic": "world"
+  },
+  {
+   "name": "Politico Europe",
+   "topic": "world"
+  },
+  {
+   "name": "Euronews",
+   "topic": "world"
+  },
+  {
+   "name": "South China Morning Post",
+   "topic": "world"
+  },
+  {
+   "name": "Nature News",
+   "topic": "science"
+  },
+  {
+   "name": "New Scientist",
+   "topic": "science"
+  },
+  {
+   "name": "ScienceDaily",
+   "topic": "science"
+  },
+  {
+   "name": "TechCrunch",
+   "topic": "tech"
+  },
+  {
+   "name": "The Verge",
+   "topic": "tech"
+  },
+  {
+   "name": "Ars Technica",
+   "topic": "tech"
+  }
+ ],
+ "STORIES": [
+  {
+   "id": "alice-huang-know-woman-nvidia-ceo-jensen",
+   "topic": "world",
+   "source": "WTTG - Fox 5 - DC",
+   "time": "3 Dec",
+   "url": "https://www.fox5dc.com/news/alice-huang-where-is-she-what-know-about-woman-nvidia-ceo-jensen-huangs-scandal",
+   "headline": "Alice Huang: Where is she and what to know about the woman in Nvidia CEO Jensen Huang’s scandal",
+   "summary": "Nvidia CEO Jensen Huang admitted chips may have been improperly smuggled but denied any evidence that Alice Huang diverted them to China.",
+   "points": [],
+   "publishedLabel": "3 Dec 2026",
+   "article": [
+    "Nvidia CEO Jensen Huang admitted chips may have been improperly smuggled but denied any evidence that Alice Huang diverted them to China. During a Senate Banking Committee hearing, Huang claimed supply chain complexity made tracking chip movements impossible and insisted no intentional diversion occurred.",
+    "Huang stated in prepared remarks that he did not believe he shared sensitive information with Alice Huang, whom he claimed was not known to be a spy. Allegations that Huang had an affair with Alice Huang, a former Singapore data-center executive under US investigation for chip smuggling, caused Nvidia shares to drop and led to his initial resignation. Nvidia’s board reinstated Jensen Huang after President Trump assured them he had not compromised US national security."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-04T07:59:08+00:00",
+   "articleSources": [
+    {
+     "name": "WTTG - Fox 5 - DC",
+     "url": "https://www.fox5dc.com/news/alice-huang-where-is-she-what-know-about-woman-nvidia-ceo-jensen-huangs-scandal"
+    },
+    {
+     "name": "The Express Tribune",
+     "url": "https://tribune.com.pk/story/2643727/us-senators-to-grill-nvidia-ceo-jensen-huang-over-china-in-first-public-hearing"
+    }
+   ],
+   "location": {
+    "label": "Beijing, China",
+    "shortLabel": "Beijing",
+    "lat": 39.9042,
+    "lng": 116.4074
+   },
+   "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/f701/live/9f60ef70-eefe-11f1-a094-5fdc692f3e33.jpg",
+   "imageAlt": "A screengrab from CTI video footage shows a woman identified as Alice Huang speaking to Jensen Huang",
+   "imageCredit": "BBC News"
+  },
+  {
+   "id": "anthropics-cryptography-breakthrough-nsa-urges-national-security",
+   "topic": "tech",
+   "source": "Dallas Express",
+   "time": "3 Dec",
+   "url": "https://dallasexpress.com/business-markets/nsa-eight-tech-giants-urge-encryption-upgrades-after-ai-discoveries/",
+   "headline": "NSA, Eight Tech Giants Urge Encryption Upgrades After AI Discoveries",
+   "summary": "The NSA has called for faster security upgrades to national systems after AI companies revealed flaws in current cryptographic protections.",
+   "points": [],
+   "publishedLabel": "3 Dec 2026",
+   "article": [
+    "The NSA has called for faster security upgrades to national systems after AI companies revealed flaws in current cryptographic protections. Amazon, Apple, Google, Microsoft, OpenAI, Oracle, Cloudflare, and Anthropic jointly urged organizations to adopt NIST’s post-quantum encryption standards. He confirmed being briefed by AI companies on a major discovery, stressing that the situation is no longer hypothetical.",
+    "Eight top tech firms have issued a joint warning urging businesses to urgently upgrade to stronger encryption methods. The warning follows an NSA disclosure that leading AI labs have privately identified vulnerabilities in current cryptographic systems. While the US government notes no immediate widespread threat, it is pushing for a faster shift to more secure encryption standards. Matthew Prince, Cloudflare CEO, stated on X that the situation is no longer a drill, confirming he was briefed by AI companies on a serious threat with no precise details disclosed."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-04T08:01:39+00:00",
+   "articleSources": [
+    {
+     "name": "Dallas Express",
+     "url": "https://dallasexpress.com/business-markets/nsa-eight-tech-giants-urge-encryption-upgrades-after-ai-discoveries/"
+    },
+    {
+     "name": "The Conversation UK",
+     "url": "https://theconversation.com/tech-companies-call-for-urgent-upgrade-to-advanced-encryption-how-worried-should-people-be-298278"
+    }
+   ],
+   "location": {
+    "label": "London, UK",
+    "shortLabel": "London",
+    "lat": 51.5072,
+    "lng": -0.1276
+   },
+   "image": "https://image.cnbcfm.com/api/v1/image/108553257-1795011104926-108553257-1794934447351-gettyimages-2271847749-boivin-notitle260421_npQYY.jpg?v=1795011114&w=1920&h=1080",
+   "imageAlt": "Days after Anthropic’s cryptography breakthrough, the NSA urges national security systems to speed up quantum-",
+   "imageCredit": "CNBC"
+  },
+  {
+   "id": "david-jason-denies-online-allegations-sexual-predator",
+   "topic": "uk",
+   "source": "Channel 4 News",
+   "time": "3 Dec",
+   "url": "https://www.channel4.com/news/david-jason-denies-online-allegations-of-being-a-sexual-predator",
+   "headline": "David Jason Denies Online Allegations of Sexual Predator Claims",
+   "summary": "Sir David Jason has denied online allegations accusing him of being a 'sexual predator', calling them 'nasty and false'.",
+   "points": [],
+   "publishedLabel": "3 Dec 2026",
+   "article": [
+    "Sir David Jason has denied online allegations accusing him of being a 'sexual predator', calling them 'nasty and false'.",
+    "The Daily Mail revealed an upcoming exclusive interview with a major celebrity addressing false sex abuse claims and being 'cancelled' online, set for Thursday afternoon. David Jason confirmed to The Times that he was the celebrity referenced, rejecting the 'nasty and false' online content directed at him. In a statement, Jason described the online attacks as a 'terrible time' and denied being the celebrity who obtained a legal injunction against further misconduct allegations."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-04T07:59:56+00:00",
+   "articleSources": [
+    {
+     "name": "Channel 4 News",
+     "url": "https://www.channel4.com/news/david-jason-denies-online-allegations-of-being-a-sexual-predator"
+    },
+    {
+     "name": "HuffPost UK",
+     "url": "https://www.huffingtonpost.co.uk/entry/david-jason_uk_6b118d55e4b0aec87acd1d95"
+    }
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/29e4/live/7c8a9520-ef38-11f1-8877-c55f6d31b950.jpg",
+   "imageAlt": "Sir David Jason",
+   "imageCredit": "BBC News"
+  },
+  {
+   "id": "trump-signs-63-pardons-commutations-drug-charges",
+   "topic": "world",
+   "source": "KSTP-TV",
+   "time": "3 Dec",
+   "url": "https://kstp.com/kstp-news/top-news/trump-signs-63-pardons-and-commutations-including-for-drug-charges-and-clean-air-act-violations/",
+   "headline": "Trump signs 63 pardons and commutations for drug charges and Clean Air Act violations",
+   "summary": "President Donald Trump signed 63 pardons and commutations on Thursday, including for individuals convicted of drug offenses and Clean Air Act violations.",
+   "points": [],
+   "publishedLabel": "3 Dec 2026",
+   "article": [
+    "President Donald Trump signed 63 pardons and commutations on Thursday, including for individuals convicted of drug offenses and Clean Air Act violations. Trump’s second-term clemency actions have primarily benefited friends, allies, and high-profile figures he believes were unfairly prosecuted. Trump’s total pardons in his second term now surpass his first-term total of 144 and represent the highest number since Bill Clinton’s presidency.",
+    "Trump has repeatedly argued that those who modified their vehicles were unfairly targeted by prosecutors. This move expands the growing list of clemency decisions made by the president during his second term."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-04T08:22:33+00:00",
+   "articleSources": [
+    {
+     "name": "KSTP-TV",
+     "url": "https://kstp.com/kstp-news/top-news/trump-signs-63-pardons-and-commutations-including-for-drug-charges-and-clean-air-act-violations/"
+    },
+    {
+     "name": "GB News",
+     "url": "https://www.gbnews.com/politics/us/donald-trump-pardons-sentences-63-convicted-criminals"
+    }
+   ],
+   "location": {
+    "label": "Washington, D.C., USA",
+    "shortLabel": "Washington, D.C.",
+    "lat": 38.9072,
+    "lng": -77.0369
+   },
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b11f3a05e4c6-1796338592.jpg?resize=1920%2C1440",
+   "imageAlt": "Trump issues 63 pardons and commutations, White House says",
+   "imageCredit": "Al Jazeera English"
+  },
+  {
+   "id": "very-dangerous-supreme-court-hears-cases-challenging",
+   "topic": "world",
+   "source": "WJBK - Fox 2 - Detroit",
+   "time": "3 Dec",
+   "url": "https://www.fox2detroit.com/news/its-very-dangerous-supreme-court-hears-cases-challenging-ar-15-bans-across-us",
+   "headline": "'It’s very dangerous:' Supreme Court hears cases challenging AR-15 bans across the US",
+   "summary": "The U.S. Supreme Court heard oral arguments on whether state and local bans on AR-15-style rifles violate the Second Amendment.",
+   "points": [],
+   "publishedLabel": "3 Dec 2026",
+   "article": [
+    "The U.S. Supreme Court heard oral arguments on whether state and local bans on AR-15-style rifles violate the Second Amendment. Gun rights advocates argue AR-15s are widely used for self-defense and sport, citing their popularity and constitutional protection under the Second Amendment. Defenders of the bans claim AR-15s are military-style weapons capable of mass casualties, referencing the Sandy Hook shooting as a key example of their danger.",
+    "The Court heard arguments in cases challenging bans in Cook County, Illinois, and Connecticut, both of which have longstanding restrictions tied to past mass shootings."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-04T08:23:34+00:00",
+   "articleSources": [
+    {
+     "name": "WJBK - Fox 2 - Detroit",
+     "url": "https://www.fox2detroit.com/news/its-very-dangerous-supreme-court-hears-cases-challenging-ar-15-bans-across-us"
+    },
+    {
+     "name": "Time",
+     "url": "https://time.com/article/2026/12/02/supreme-court-ar-15-assault-semiautomatic-rifle-bans-constitutional-arguments/"
+    }
+   ],
+   "location": {
+    "label": "Chicago, Illinois, USA",
+    "shortLabel": "Chicago",
+    "lat": 41.8781,
+    "lng": -87.6298
+   },
+   "image": "https://media.townhall.com/cdn/hodl/2024/183/2e95f80a-23a4-48a1-b102-456c43353f75-1200x630.jpg",
+   "imageAlt": "'It’s very dangerous:' Supreme Court hears cases challenging AR-15 bans across the US",
+   "imageCredit": "Bearing Arms"
+  },
+  {
+   "id": "china-tests-space-based-kinetic-weapon-capable",
+   "topic": "world",
+   "source": "Ars Technica",
+   "time": "3 Dec",
+   "url": "https://arstechnica.com/space/2026/12/pentagon-official-confirms-report-of-chinese-space-weapon-demo/",
+   "headline": "China tests space-based kinetic weapon capable of attacking satellites",
+   "summary": "The Pentagon confirmed Wednesday that China has tested a space-based weapon, signaling further militarization of space.",
+   "points": [],
+   "publishedLabel": "3 Dec 2026",
+   "article": [
+    "The Pentagon confirmed Wednesday that China has tested a space-based weapon, signaling further militarization of space. A U.S. military admission in September of its own space weapons deployment preceded China's reported orbital test. Reuters first reported the test in Tuesday, citing four individuals familiar with the matter. The test, reportedly in late October in low-Earth orbit, involved a kinetic system designed to strike another satellite with a missile or projectile.",
+    "The trial occurred in late October in low-Earth orbit, several months after the system was launched into space. One insider stated the system is capable of attacking another satellite using a missile or physical projectile. The test has raised concerns among U.S. officials, with insiders suggesting possible ties to the sources' affiliations."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-04T08:28:41+00:00",
+   "articleSources": [
+    {
+     "name": "Ars Technica",
+     "url": "https://arstechnica.com/space/2026/12/pentagon-official-confirms-report-of-chinese-space-weapon-demo/"
+    },
+    {
+     "name": "Tom's Hardware",
+     "url": "https://www.tomshardware.com/tech-industry/space/china-tested-kinetic-space-weapon-that-can-fire-missiles-or-projectiles-at-other-satellites-report-claims-four-insiders-claim-a-low-earth-orbit-trial-of-satellite-attacking-tech-took-place-last-month"
+    }
+   ],
+   "location": {
+    "label": "Moscow, Russia",
+    "shortLabel": "Russia",
+    "lat": 55.7558,
+    "lng": 37.6173
+   },
+   "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2268527287-1152x648.jpg",
+   "imageAlt": "China tests space-based kinetic weapon capable of attacking satellites",
+   "imageCredit": "Ars Technica"
+  },
+  {
+   "id": "trump-nobel-chairs-ouster-shows-peace-prize",
+   "topic": "world",
+   "source": "Manchester Union leader",
+   "time": "3 Dec",
+   "url": "https://www.unionleader.com/news/nation-world/update-3-trump-says-nobel-chairs-ouster-shows-peace-prize-politically-controlled-729e5fd0",
+   "headline": "Trump says Nobel chair's ouster shows Peace Prize 'politically controlled'",
+   "summary": "The Nobel Peace Prize has long drawn international criticism, with both China and the U.S. questioning its independence despite being appointed by parliament.",
+   "points": [],
+   "publishedLabel": "3 Dec 2026",
+   "article": [
+    "The Nobel Peace Prize has long drawn international criticism, with both China and the U.S. questioning its independence despite being appointed by parliament. Trump stated on Truth Social that the removal of the committee chair reflects political manipulation of the prize, which he has long criticized.",
+    "Bloomberg reports that Norway’s ruling party has replaced the head of the Nobel Peace Prize committee, raising concerns about the award’s political independence. Norwegian leaders, including Prime Minister Jonas Gahr Støre, have faced intense pressure to clarify their stance on the prize’s political influence."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-04T08:29:31+00:00",
+   "articleSources": [
+    {
+     "name": "Manchester Union leader",
+     "url": "https://www.unionleader.com/news/nation-world/update-3-trump-says-nobel-chairs-ouster-shows-peace-prize-politically-controlled-729e5fd0"
+    },
+    {
+     "name": "Political Wire",
+     "url": "https://politicalwire.com/2026/12/03/nobel-peace-prize-head-ousted/"
+    }
+   ],
+   "location": {
+    "label": "Beijing, China",
+    "shortLabel": "Beijing",
+    "lat": 39.9042,
+    "lng": 116.4074
+   },
+   "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/14fa/live/671f4810-eee9-11f1-99a1-253766e7ad8b.jpg",
+   "imageAlt": "close up of the head of the Norwegian Nobel Committee, Jørgen Watne Frydnes",
+   "imageCredit": "BBC News"
+  },
+  {
+   "id": "spotify-wrapped-2026-now-available-audio-twin",
+   "topic": "tech",
+   "source": "9to5Mac",
+   "time": "2 Dec",
+   "url": "https://9to5mac.com/2026/12/02/spotify-wrapped-2026/",
+   "headline": "Spotify Launches Wrapped 2026 Feature",
+   "summary": "Spotify Wrapped 2026 enables users to explore their most-listened-to songs, artists, albums, and genres in a shareable, year-in-review format.",
+   "points": [],
+   "publishedLabel": "2 Dec 2026",
+   "article": [
+    "Spotify Wrapped 2026 enables users to explore their most-listened-to songs, artists, albums, and genres in a shareable, year-in-review format.",
+    "Spotify has released its 2026 Wrapped feature, giving users insights into their top songs, musicians, and genres based on listening habits. Spotify Wrapped has been a yearly tradition since 2015, initially called 'Year In Music' before being rebranded in 2016. The data for Spotify Wrapped 2026 comes from objective listening trends and metrics collected throughout the year. Some users report the 2026 Wrapped results feel inaccurate, with experts like Gilad Zilberman noting it's fun and dramatic but not a true reflection of individual musical preferences."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-04T08:11:16+00:00",
+   "articleSources": [
+    {
+     "name": "9to5Mac",
+     "url": "https://9to5mac.com/2026/12/02/spotify-wrapped-2026/"
+    },
+    {
+     "name": "HuffPost UK",
+     "url": "https://www.huffingtonpost.co.uk/entry/why-spotify-wrapped-feels-inaccurate_uk_6b0feb2ce4b0d2eeb434a1bd"
+    }
+   ],
+   "location": {
+    "label": "San Francisco Bay Area, USA",
+    "shortLabel": "California",
+    "lat": 37.4419,
+    "lng": -122.143
+   },
+   "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/Spotify_26W_EntryPoints_01_Color-1440x810-1.jpg?quality=82&strip=all&resize=1200,628",
+   "imageAlt": "Spotify Wrapped 2026 now available: Audio Twin, Listening Receipts, more",
+   "imageCredit": "9to5Mac"
+  },
+  {
+   "id": "ford-recalls-704-152-suvs-potential-carbon",
+   "topic": "world",
+   "source": "Dallas Express",
+   "time": "3 Dec",
+   "url": "https://dallasexpress.com/national/ford-recalls-704152-suvs-after-two-deaths-potentially-linked-to-carbon-monoxide-leak/",
+   "headline": "Ford recalls 704,152 SUVs over potential carbon monoxide leak linked to two deaths",
+   "summary": "Ford is recalling 704,152 SUVs in the U.S. due to a risk of carbon monoxide entering the cabin during idling.",
+   "points": [],
+   "publishedLabel": "3 Dec 2026",
+   "article": [
+    "Ford is recalling 704,152 SUVs in the U.S. due to a risk of carbon monoxide entering the cabin during idling. Two deaths may be linked to carbon monoxide poisoning from exhaust leaks in Ford SUVs, according to federal safety regulators. The recall includes 270,179 Ford Escapes (2020–2022) and 433,973 Ford Bronco Sports (2021–2024), all with 1.5-liter engines. Ford estimates 18% of recalled vehicles have a cracked weld at the catalytic converter inlet that allows untreated exhaust to enter the cabin during prolonged idling.",
+    "Ford’s 90th recall of the year affects 270,179 Ford Escapes (2020–2022) and 433,973 Bronco Sports (2021–2024), all with 1.5-liter engines, after two deaths from carbon monoxide poisoning. Ford began investigating in 2023 and identified 169 possible warranty claims and survey data indicating a potential issue."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-04T08:36:08+00:00",
+   "articleSources": [
+    {
+     "name": "Dallas Express",
+     "url": "https://dallasexpress.com/national/ford-recalls-704152-suvs-after-two-deaths-potentially-linked-to-carbon-monoxide-leak/"
+    },
+    {
+     "name": "Ars Technica",
+     "url": "https://arstechnica.com/cars/2026/12/ford-recalls-704000-light-trucks-after-two-deaths-from-carbon-monoxide/"
+    }
+   ],
+   "location": {
+    "label": "Ottawa, Canada",
+    "shortLabel": "Canada",
+    "lat": 45.4215,
+    "lng": -75.6972
+   },
+   "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/2190/live/e4b733c0-ee97-11f1-84ef-d165e8353ef2.jpg",
+   "imageAlt": "Ford Bronco sports utility vehicles (SUVs) at a dealership in Granger, Iowa, US.",
+   "imageCredit": "BBC News"
+  },
+  {
+   "id": "washington-judge-pauses-enforcement-transgender-girls-sports",
+   "topic": "world",
+   "source": "The Guardian",
+   "time": "3 Dec",
+   "url": "https://www.theguardian.com/us-news/2026/dec/03/washington-sex-verification-girls-sports",
+   "headline": "Washington judge pauses enforcement of transgender girls' sports verification law",
+   "summary": "A Seattle county judge has ordered a temporary halt to the enforcement of Initiative 638, which requires transgender girls to verify their biological sex to join girls’ school sports.",
+   "points": [],
+   "publishedLabel": "3 Dec 2026",
+   "article": [
+    "A Seattle county judge has ordered a temporary halt to the enforcement of Initiative 638, which requires transgender girls to verify their biological sex to join girls’ school sports.",
+    "King County Judge Maureen McKee ruled Thursday that the law must be blocked temporarily, citing its exclusion of transgender girls and lack of equivalent provisions for transgender boys under the state’s Equal Rights Amendment. The law, which requires medical verification of biological sex for girls’ sports, is deemed exclusionary because it does not apply to transgender boys, raising constitutional concerns under the state’s Equal Rights Amendment."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-04T08:37:02+00:00",
+   "articleSources": [
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/us-news/2026/dec/03/washington-sex-verification-girls-sports"
+    },
+    {
+     "name": "Washington Examiner",
+     "url": "https://www.washingtonexaminer.com/policy/education/4822713/judge-blocks-washington-state-girls-sports-law-amid-lawsuit/"
+    }
+   ],
+   "location": {
+    "label": "Seattle, Washington, USA",
+    "shortLabel": "Seattle",
+    "lat": 47.6062,
+    "lng": -122.3321
+   },
+   "featured": false,
+   "image": "https://i.guim.co.uk/img/media/caec218d14cbe88d565a401da9681346ae52dcc0/500_0_5000_4000/master/5000.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=19085f6d40bf66e2886405da64e4a84c",
+   "imageAlt": "Washington judge pauses enforcement of transgender girls' sports verification law",
+   "imageCredit": "The Guardian"
+  },
+  {
+   "id": "gaia-space-telescope-made-extraordinary-map-galaxy",
+   "topic": "science",
+   "source": "New Scientist",
+   "time": "2 Dec",
+   "url": "https://www.newscientist.com/article/2601819-the-gaia-space-telescope-has-made-an-extraordinary-map-of-our-galaxy/?utm_campaign=RSS|NSNS&utm_content=space&utm_medium=RSS&utm_source=NSNS",
+   "headline": "Gaia space telescope releases major dataset mapping the Milky Way and beyond",
+   "summary": "The European Space Agency's Gaia telescope has mapped stars and detected black holes across the Milky Way over 11 years.",
+   "points": [],
+   "publishedLabel": "2 Dec 2026",
+   "article": [
+    "The European Space Agency's Gaia telescope has mapped stars and detected black holes across the Milky Way over 11 years. Johannes Sahlmann, ESA's Gaia project scientist, stated that the data release signifies the beginning of true scientific exploration. While most stars in the dataset are within the Milky Way, many are found in nearby galaxies.",
+    "Gaia has released the largest dataset ever from its galaxy-mapping mission, dramatically expanding our understanding of the Milky Way. Even among astronomy's vast datasets, Gaia's latest release stands out for its scale and detail. Gaia Data Release 4 includes data on 2.8 billion stars, with over 400 terabytes of information on positions, motions, and characteristics. The telescope gathered its data over 66 months, from July 2014 to January 2020."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-04T08:00:46+00:00",
+   "articleSources": [
+    {
+     "name": "New Scientist",
+     "url": "https://www.newscientist.com/article/2601819-the-gaia-space-telescope-has-made-an-extraordinary-map-of-our-galaxy/?utm_campaign=RSS|NSNS&utm_content=space&utm_medium=RSS&utm_source=NSNS"
+    },
+    {
+     "name": "Live Science",
+     "url": "https://www.livescience.com/space/astronomy/gaia-spacecrafts-largest-ever-map-of-the-milky-way-reveals-billions-of-stars-planets-and-black-holes-never-seen-before"
+    }
+   ],
+   "image": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI_322677052.jpg",
+   "imageAlt": "The Gaia space telescope has made an extraordinary map of our galaxy",
+   "imageCredit": "New Scientist"
+  },
+  {
+   "id": "youtube-tv-price-climbs-again-now-nearly",
+   "topic": "tech",
+   "source": "MacRumors",
+   "time": "3 Dec",
+   "url": "https://www.macrumors.com/2026/12/03/youtube-tv-price-increase-2026/",
+   "headline": "YouTube TV Price Climbs Again, Now Nearly $90 a Month",
+   "summary": "YouTube TV is increasing its standard plan price by $7, raising it from $82.99 to $89.99 monthly.",
+   "points": [],
+   "publishedLabel": "3 Dec 2026",
+   "article": [
+    "YouTube TV is increasing its standard plan price by $7, raising it from $82.99 to $89.99 monthly. A YouTube spokesperson cited rising content costs and platform investment as reasons for the price increase. The standard plan includes over 100 channels, three streams, unlimited DVR, and up to six family accounts.",
+    "Google has raised the standard YouTube TV plan by $7, increasing the monthly cost from $83 to $90. YouTube TV, once a budget alternative to cable, has seen multiple price hikes that have diminished its affordability. While cheaper genre bundles are available, the full channel lineup now requires a higher monthly fee."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-04T08:21:38+00:00",
+   "articleSources": [
+    {
+     "name": "MacRumors",
+     "url": "https://www.macrumors.com/2026/12/03/youtube-tv-price-increase-2026/"
+    },
+    {
+     "name": "Android Police",
+     "url": "https://www.androidpolice.com/youtube-tvs-latest-price-hike-pushes-its-annual-cost-past-1000/"
+    }
+   ],
+   "location": {
+    "label": "San Francisco Bay Area, USA",
+    "shortLabel": "California",
+    "lat": 37.4419,
+    "lng": -122.143
+   },
+   "image": "https://techcrunch.com/wp-content/uploads/2021/12/GettyImages-1184040131.jpg?w=1024",
+   "imageAlt": "YouTube TV Price Climbs Again, Now Nearly $90 a Month",
+   "imageCredit": "TechCrunch"
+  },
+  {
+   "id": "coinbase-ceo-calls-code-red-prepare-threat",
+   "topic": "business",
+   "source": "Business Insider",
+   "time": "3 Dec",
+   "url": "https://www.businessinsider.com/coinbase-ceo-brian-armstrong-code-red-post-quantum-cryptography-nsa-2026-12",
+   "headline": "Coinbase CEO calls a ‘code red’ to prepare for a new threat to crypto",
+   "summary": "In a memo shared on X, Armstrong explained that a 'code red' allows teams to interrupt current work and join the effort, calling it a short-term sprint to secure crypto systems.",
+   "points": [],
+   "publishedLabel": "3 Dec 2026",
+   "article": [
+    "In a memo shared on X, Armstrong explained that a 'code red' allows teams to interrupt current work and join the effort, calling it a short-term sprint to secure crypto systems.",
+    "On Thursday, Coinbase CEO Brian Armstrong shared a memo declaring an internal 'code red' to accelerate post-quantum security upgrades following an NSA warning. The announcement sparked confusion and speculation about the nature and timing of a new threat to crypto security, especially amid social media chatter. While no evidence exists that Bitcoin’s encryption has been broken, there is growing urgency to upgrade crypto and national computer systems' security. A plain-English Q&A explains the situation, citing expert analysis and interviews with former NSA and crypto experts."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-04T08:12:20+00:00",
+   "articleSources": [
+    {
+     "name": "Business Insider",
+     "url": "https://www.businessinsider.com/coinbase-ceo-brian-armstrong-code-red-post-quantum-cryptography-nsa-2026-12"
+    },
+    {
+     "name": "Fortune",
+     "url": "https://fortune.com/2026/12/03/bitcoin-anthropic-coinbase-ai-encryption/"
+    }
+   ],
+   "location": {
+    "label": "San Francisco Bay Area, USA",
+    "shortLabel": "California",
+    "lat": 37.4419,
+    "lng": -122.143
+   },
+   "image": "https://i.insider.com/6b11d26a8af5445f55e0e93b?width=1200&format=jpeg",
+   "imageAlt": "Coinbase CEO calls a ‘code red’ to prepare for a new threat to crypto",
+   "imageCredit": "Business Insider"
+  }
+ ],
+ "OUTLETS": {
+  "ITV News": "LR",
+  "RTÉ News": "C",
+  "Euronews": "LL",
+  "Times Higher Education": "NR",
+  "ScienceDaily": "S",
+  "EconoTimes": "NC",
+  "LHCb paper (arXiv)": "P",
+  "Bloomberg": "LL",
+  "TechCrunch": "LL",
+  "Latin Times": "LL",
+  "The Tech Portal": "NC",
+  "IBTimes UK": "LL",
+  "ONS (official statistics)": "P",
+  "Al Jazeera English": "LL",
+  "CNN": "LL",
+  "CBC News": "LL",
+  "PBS NewsHour": "LL",
+  "Truthout": "L",
+  "Gizmodo": "L",
+  "Archaeology Magazine": "NC",
+  "Sci.News": "NC",
+  "Axios": "LL",
+  "Reuters": "C",
+  "CBS News": "LR",
+  "CNBC": "LL",
+  "The Daily Beast": "L",
+  "Townhall": "R",
+  "City AM": "NR",
+  "Central Banking": "NC",
+  "Bank of England (speech)": "P",
+  "Ukrainska Pravda": "LL",
+  "TVP World": "NR",
+  "Euromaidan Press": "NC",
+  "Popular Science": "S",
+  "New Atlas": "S",
+  "SciTechDaily": "S",
+  "Quartz": "LL",
+  "Daily Voice": "NC",
+  "Portsmouth News": "NC",
+  "BusinessCloud": "NC",
+  "The Irish News": "LL",
+  "BMA (union statement)": "P",
+  "Phys.org": "S",
+  "Sky & Telescope": "S",
+  "IntoMobile": "NC",
+  "Tesla North": "NC",
+  "NewsBytes": "NC",
+  "Express & Star": "NR",
+  "BBC News": "LL",
+  "The Guardian": "LL",
+  "Sky News": "C",
+  "The Telegraph": "R",
+  "Daily Mail": "R",
+  "Financial Times": "C",
+  "The Economist": "C",
+  "France 24": "C",
+  "DW News": "LL",
+  "Politico Europe": "LL",
+  "NPR": "LL",
+  "The New York Times": "LL",
+  "Fox News": "R",
+  "South China Morning Post": "LL",
+  "Times of India": "LR",
+  "MercoPress": "LL",
+  "Nature News": "S",
+  "New Scientist": "S",
+  "The Verge": "LL",
+  "Ars Technica": "C",
+  "Wired": "LL",
+  "MarketWatch": "LR",
+  "ABC News Australia": "LL",
+  "Techmeme": "NR",
+  "End Time Headlines": "LR",
+  "Political Wire": "C",
+  "Hindustan Times": "LL",
+  "Investing.com": "C",
+  "7NEWS": "C",
+  "The Hill": "C",
+  "BleepingComputer": "C",
+  "WGN News": "C",
+  "WANE - Fort Wayne News": "C",
+  "WFLA - Tampa Bay": "C",
+  "NewsNation": "LR",
+  "Greek Reporter": "R",
+  "Breitbart": "R",
+  "Middle East Eye": "LL",
+  "KSTP-TV": "C",
+  "MyNorthwest": "LR",
+  "CityNews Toronto": "C",
+  "CityNews Edmonton": "C",
+  "CityNews Halifax": "C",
+  "CityNews Vancouver": "C",
+  "CityNews - Winnipeg": "C",
+  "CityNews Montreal": "C",
+  "CityNews Kitchener": "C",
+  "CityNews Ottawa": "C",
+  "CityNews Calgary": "C",
+  "Dallas Express": "R",
+  "Daily Caller": "R",
+  "WJW - Cleveland News": "C",
+  "Global News": "LL",
+  "KTLA": "C",
+  "Legal Insurrection": "R",
+  "The West Australian": "LR",
+  "NBC News": "LL",
+  "Citizen Free Press": "R",
+  "The Journal": "LL",
+  "Washington Post": "LL",
+  "RedState": "R",
+  "Washington Examiner": "LR",
+  "The Hindu": "LL",
+  "Hot Air": "R",
+  "ABC News (US)": "LL",
+  "Washington's Top News (WTOP)": "C",
+  "Scientific American": "S",
+  "Tom's Hardware": "NR",
+  "Simon Willison": "NR",
+  "Live Science": "S",
+  "The Wall Street Journal": "LR",
+  "SiliconANGLE": "NR",
+  "Decrypt": "NR",
+  "The Information": "C",
+  "Slashdot": "NR",
+  "Japan Times": "C",
+  "GB News": "R",
+  "The Decoder": "NR",
+  "The Globe and Mail": "LR",
+  "Engadget": "LL",
+  "Nottinghamshire Post": "C",
+  "Wales Online": "LL",
+  "Evening Standard": "LR",
+  "The Straits Times": "LR",
+  "Irish Mirror": "LL",
+  "E! News": "C",
+  "India Today": "LR",
+  "Sydney Morning Herald": "LL",
+  "The Age": "LL",
+  "KTTV - Fox 11 - Los Angeles": "C",
+  "KTVU Fox 2": "C",
+  "The Post Millennial": "R",
+  "KABC - Los Angeles News": "C",
+  "American Wire News": "R",
+  "BizPac Review": "R",
+  "Taipei Times": "LL",
+  "Fast Company": "LL",
+  "The Conversation UK": "C",
+  "HuffPost UK": "NR",
+  "Investors Business Daily": "R",
+  "Inc.com": "C",
+  "Slate": "L",
+  "Digital Trends": "C",
+  "Fox Business": "LR",
+  "The Citizen": "LR",
+  "Armstrong Economics": "R",
+  "Yorkshire Post": "C",
+  "Conservative Review": "R",
+  "WFLD - Fox 32 - Chicago": "C",
+  "Channel 4 News": "NR",
+  "Al-Monitor": "LL",
+  "NDTV": "LR",
+  "Military.com": "C",
+  "Euractiv": "LL",
+  "i News": "LL",
+  "CNA": "C",
+  "SOFREP": "LR",
+  "Defense One": "C",
+  "The Sun": "R",
+  "The US Sun": "R",
+  "The Express Tribune": "C",
+  "Irish Independent": "LR",
+  "Rappler": "LL",
+  "KFGO - 790 AM - Fargo": "LR",
+  "Daily Mirror": "LL",
+  "Off The Press": "R",
+  "Livemint": "C",
+  "MoneyWeek": "NR",
+  "Naked Capitalism": "LL",
+  "Jacobin": "L",
+  "Times of Malta": "C",
+  "The Local France": "LL",
+  "Dawn": "LL",
+  "Android Authority": "NR",
+  "9to5Mac": "NR",
+  "ZDNET": "C",
+  "CNET": "C",
+  "The Hacker News": "NR",
+  "Daily Express": "R",
+  "Belfast Live": "C",
+  "Metro": "LL",
+  "Belfast Telegraph": "NR",
+  "The Sun - Nigeria": "LR",
+  "Guido Fawkes": "R",
+  "The Herald": "LL",
+  "Manchester Evening News": "LL",
+  "Hello Magazine": "C",
+  "Birmingham Mail": "LL",
+  "The Week UK": "L",
+  "9to5Google": "NR",
+  "Mother Jones": "LL",
+  "MacRumors": "NR",
+  "The New American": "R",
+  "Inside Climate News": "LL",
+  "New York Observer": "LR",
+  "Space.com": "S",
+  "Eos": "NR",
+  "How-To Geek": "C",
+  "Oilprice.com": "C",
+  "Medical Xpress": "S",
+  "MarketBeat": "C",
+  "The Next Web": "LL",
+  "The Rio Times": "LR",
+  "CoinDesk": "NR",
+  "The Block": "NR",
+  "Nautilus": "S",
+  "Big Think": "C",
+  "Toledo Blade": "LR",
+  "Mexico News Daily": "LL",
+  "New York Post": "LR",
+  "The Jerusalem Post": "LR",
+  "Mongabay": "LL",
+  "RNZ": "C",
+  "US Top News and Analysis": "LL",
+  "Institute for Government": "P",
+  "Toronto Sun": "R",
+  "This is Money": "LR",
+  "Benzinga": "C",
+  "Kiplinger": "C",
+  "Haaretz": "L",
+  "Derbyshire Live": "C",
+  "DublinLive": "C",
+  "WITI - FOX 6 - Milwaukee": "C",
+  "Bristol Post": "C",
+  "WOFL Fox 35 Orlando": "C",
+  "PlymouthLive": "C",
+  "Latest Science News -- ScienceDaily": "S",
+  "ABC7 New York": "C",
+  "Cointelegraph": "NR",
+  "Forbes": "C",
+  "Freightwaves": "NR",
+  "ONS": "P",
+  "Retail Gazette": "NR",
+  "SecurityWeek": "NR",
+  "ABC7chicago.com": "C",
+  "Indian Express": "LL",
+  "Premium Times": "LL",
+  "UnHerd": "LR",
+  "Powerline": "R",
+  "Mashable": "L",
+  "PCWorld": "NR",
+  "Irish Sun": "R",
+  "Seeking Alpha": "LR",
+  "Money Crashers": "C",
+  "SomersetLive": "C",
+  "Liverpool Echo": "C",
+  "Hull Daily Mail": "C",
+  "North Wales Live": "C",
+  "Gloucestershire Live": "C",
+  "Leicester Mercury": "LR",
+  "Spiked Magazine": "R",
+  "Electrek": "LL",
+  "InsideEVs": "LL",
+  "Motley Fool UK": "NR",
+  "Economic Times": "LR",
+  "Business Insider": "LL",
+  "Resolution Foundation": "NR",
+  "VnExpress International": "NR",
+  "Scroll.in": "LL",
+  "Time": "LL",
+  "Grist": "LL",
+  "Daily Maverick": "C",
+  "Environment + Energy – The Conversation": "C",
+  "The Scotsman": "C",
+  "The Register": "C",
+  "Finextra": "C",
+  "Smithsonian Magazine": "S",
+  "Computer Weekly": "NR",
+  "Tech.eu": "NR",
+  "Page Six": "LR",
+  "WTVT - Fox 13 - Tampa Bay": "C",
+  "Interesting Engineering": "S",
+  "Newstalk ZB": "LR",
+  "Iran International": "NR",
+  "LeedsLive": "C",
+  "Pulse": "NR",
+  "Retail Dive": "C",
+  "WNYW - Fox 5 -New York": "C",
+  "Mental Floss": "C",
+  "WPIX 11": "C",
+  "Winnipeg Free Press": "C",
+  "Las Vegas Review Journal": "LR",
+  "Colorado Springs Gazette": "LR",
+  "Manchester Union leader": "LR",
+  "KUSI-TV": "C",
+  "TechRadar": "NR",
+  "WTTG - Fox 5 - DC": "C",
+  "The Federalist": "R",
+  "Twitchy": "R",
+  "Bearing Arms": "R",
+  "Fortune": "LR",
+  "Newsweek": "LR",
+  "GeekWire": "C",
+  "The Guardian US": "LL",
+  "American Council on Science and Health (ACSH)": "LR",
+  "KSAZ - Fox 10 Phoenix": "C",
+  "Stoke-On-Trent Live": "C",
+  "Universe Today": "S",
+  "Irish Examiner": "LL",
+  "The Bulwark": "LR",
+  "The Conversation": "C",
+  "Hacker News": "C",
+  "MakeUseOf": "C",
+  "Newsbusters": "R",
+  "Organiser": "R",
+  "The Record": "NR",
+  "Glasgow Live": "C",
+  "Villages-News": "LR",
+  "KDFW - Fox 4 - Dallas-Fort Worth": "C",
+  "Williamsport Sun-Gazette": "LR",
+  "Jewish News Syndicate": "LR",
+  "Independent Online": "C",
+  "GOV.UK": "P",
+  "Bangkok Post": "LR",
+  "WAGA - Fox 5 - Atlanta": "C",
+  "We Got This Covered": "C",
+  "Yonhap": "NR",
+  "B92": "R",
+  "Philippine Daily Inquirer": "LL",
+  "Denver Gazette": "LR",
+  "Nation (Kenya)": "LL",
+  "Press Gazette": "C",
+  "Christian Science Monitor": "C",
+  "Politico": "LL",
+  "Politics.co.uk": "LL",
+  "Edinburgh Live": "C",
+  "Marginal Revolution": "LR",
+  "MyLondon": "C",
+  "Carbon Brief": "S",
+  "404 Media": "LL",
+  "Visual Capitalist": "C",
+  "ScienceAlert": "S",
+  "Science News": "S",
+  "New Statesman": "L",
+  "Reason": "LR",
+  "Popular Mechanics": "S",
+  "Foreign Affairs": "C",
+  "STAT": "LL",
+  "Android Police": "NR",
+  "The New Yorker": "L",
+  "The Atlantic": "LL",
+  "WJBK - Fox 2 - Detroit": "C",
+  "The Pour Over": "LR"
+ },
+ "QUESTIONABLE": [
+  "Breitbart",
+  "Economic Times",
+  "Fox News",
+  "GB News",
+  "Hindustan Times",
+  "NDTV",
+  "The Federalist"
+ ],
+ "COVERAGE": {
+  "alice-huang-know-woman-nvidia-ceo-jensen": [
+   [
+    "South China Morning Post",
+    "2 Dec",
+    "https://www.scmp.com/plus/tech/tech-war/article/3376578/nvidias-huang-denies-sharing-chip-secrets-marathon-testimony",
+    "Nvidia’s Huang denies sharing chip secrets in marathon testimony"
+   ],
+   [
+    "The New Yorker",
+    "2 Dec",
+    "https://www.newyorker.com/news/global-notes/jensen-huang-and-the-risks-of-american-chips-reaching-china",
+    "Jensen Huang and the Risks of American Chips Reaching China"
+   ],
+   [
+    "Tom's Hardware",
+    "2 Dec",
+    "https://www.tomshardware.com/tech-industry/policy/jensen-huang-accused-of-willful-blindness-over-testimony-given-in-committee-hearings-admitted-chips-were-diverted-to-china-lawmakers-complain-nvidia-ceo-couldnt-recall-key-details-about-megaspeed-affair-with-alice-huang",
+    "Jensen Huang accused of ‘willful blindness’ over testimony given in committee hearings, admitted chips were diverted to China"
+   ],
+   [
+    "CNBC",
+    "2 Dec",
+    "https://www.cnbc.com/2026/11/25/jensen-huang-nvidia-ai-talent-race.html",
+    "Jensen Huang's Nvidia return shows the U.S.-China AI race is about more than chips"
+   ],
+   [
+    "Citizen Free Press",
+    "2 Dec",
+    "https://citizenfreepress.com/breaking/jensen-huang-admits-some-chips-may-have-been-diverted-to-china/",
+    "Jensen Huang admits ‘some chips’ may have been diverted to China."
+   ],
+   [
+    "The Globe and Mail",
+    "2 Dec",
+    "https://www.theglobeandmail.com/business/article-nvidia-ceo-jensen-huang-on-capitol-hill-again-on-wednesday-morning/",
+    "Nvidia CEO Jensen Huang on Capitol Hill again on Wednesday morning"
+   ],
+   [
+    "TechCrunch",
+    "2 Dec",
+    "https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes/",
+    "Nvidia CEO Jensen Huang’s hearing in a word: Yikes"
+   ],
+   [
+    "The Guardian US",
+    "2 Dec",
+    "https://www.theguardian.com/technology/video/2026/dec/02/us-republican-lawmaker-accuses-nvidia-ceo-jensen-huang-of-wilful-blindness-video",
+    "US Republican lawmaker accuses Nvidia CEO Jensen Huang of 'wilful blindness' – video"
+   ],
+   [
+    "Washington Post",
+    "2 Dec",
+    "https://www.washingtonpost.com/technology/2026/12/02/nvidia-executive-who-allegedly-had-affair-with-jensen-huang-is-leave/",
+    "Nvidia executive who allegedly had affair with Jensen Huang is on leave"
+   ],
+   [
+    "Mashable",
+    "2 Dec",
+    "https://mashable.com/tech/how-to-watch-jensen-huang-testimony",
+    "How to watch Jensen Huangs Capitol Hill testimony"
+   ],
+   [
+    "PBS NewsHour",
+    "2 Dec",
+    "https://www.pbs.org/newshour/politics/watch-live-nvidias-jensen-huang-expected-to-testify-in-senate-hearing-after-alleged-spy-affair",
+    "WATCH: Nvidia's Jensen Huang testifies in Senate hearing after alleged spy affair"
+   ],
+   [
+    "Wired",
+    "2 Dec",
+    "https://www.wired.com/story/congress-isnt-going-to-be-done-with-jensen-huang-and-nvidia-anytime-soon/",
+    "Congress Isn’t Going to Be Done With Jensen Huang and Nvidia Anytime Soon"
+   ],
+   [
+    "France 24",
+    "2 Dec",
+    "https://www.france24.com/en/jensen-huang-jokes-about-ouster-in-surprise-nvidia-appearance",
+    "Jensen Huang jokes about ouster in surprise Nvidia appearance"
+   ],
+   [
+    "Slate",
+    "2 Dec",
+    "https://slate.com/news-and-politics/2026/12/jensen-huang-public-testimony-congress-questions-to-ask.html?via=rss",
+    "What Congress Should Ask Jensen Huang Tomorrow"
+   ],
+   [
+    "New Statesman",
+    "2 Dec",
+    "https://www.newstatesman.com/world/2026/12/congress-is-coming-for-jensen-huang",
+    "Congress is coming for Jensen Huang"
+   ],
+   [
+    "The Wall Street Journal",
+    "3 Dec",
+    "https://www.wsj.com/politics/national-security/nvidias-general-counsel-briefs-lawmakers-on-chip-smuggling-allegations-67f9f272?mod=rss_Technology",
+    "Jensen Huang Makes Surprise Appearance at Nvidia Conference a Day Before Senate Hearing"
+   ],
+   [
+    "WFLA - Tampa Bay",
+    "3 Dec",
+    "https://www.wfla.com/news/national/alice-huang-asked-jensen-huang-for-job-at-nvidia-says-counsel/",
+    "Alice Huang asked Jensen Huang for job at Nvidia, says counsel"
+   ],
+   [
+    "RTÉ News",
+    "3 Dec",
+    "https://www.rte.ie/news/us/2026/1203/1601519-nvidia-congress/",
+    "Huang concedes Nvidia chips smuggled into China"
+   ],
+   [
+    "The Hill",
+    "3 Dec",
+    "https://thehill.com/homenews/senate/6255804-nvidia-ceo-denies-china-intel/",
+    "Huang denies chip diversion to China ahead of Senate Banking hearing"
+   ],
+   [
+    "ABC News (US)",
+    "3 Dec",
+    "https://abcnews.com/US/nvidia-general-counsel-faces-questions-lawmakers-export-controls/story?id=138592889",
+    "Lawmakers say testimony from Nvidia general counsel differed from Jensen Huang's"
+   ],
+   [
+    "Financial Times",
+    "3 Dec",
+    "https://www.ft.com/content/ebfa26cc-fae7-4c5e-9068-ae3e974aded4?syn-25a6b1a6=1",
+    "Nvidia CEO Jensen Huang to publicly testify about spy scandal"
+   ],
+   [
+    "The Hindu",
+    "3 Dec",
+    "https://www.thehindu.com/news/international/nvidia-ceo-jensen-huang-faces-public-grilling-at-us-senate/article71772059.ece",
+    "Nvidia CEO Jensen Huang faces public grilling at U.S. Senate"
+   ],
+   [
+    "The Information",
+    "3 Dec",
+    "https://www.theinformation.com/briefings/jensen-huang-deny-chip-smuggling-promise-investigate-megaspeed-senate-hearing",
+    "Jensen Huang to Deny Chip Smuggling, Promise to Investigate Megaspeed in Senate Hearing"
+   ],
+   [
+    "Fox Business",
+    "3 Dec",
+    "https://www.foxbusiness.com/business-leaders/nvidia-ceo-faces-fresh-questions-over-chip-diversion-ahead-senate-testimony",
+    "Nvidia CEO faces fresh questions over chip diversion ahead of Senate testimony"
+   ],
+   [
+    "Euronews",
+    "3 Dec",
+    "https://www.euronews.com/2026/12/03/nvidia-ceo-jensen-huang-to-testify-publicly-as-us-chip-inquiry-widens",
+    "Nvidia CEO Jensen Huang to testify publicly as US chip inquiry widens"
+   ],
+   [
+    "The Express Tribune",
+    "3 Dec",
+    "https://tribune.com.pk/story/2643727/us-senators-to-grill-nvidia-ceo-jensen-huang-over-china-in-first-public-hearing",
+    "US senators to grill Nvidia CEO Jensen Huang over China in first public hearing"
+   ],
+   [
+    "NPR",
+    "3 Dec",
+    "https://www.npr.org/2026/12/03/nx-s1-6058837/nvidia-jensen-huang-senate-hearing",
+    "Nvidia CEO Jensen Huang testifies to Senate committee"
+   ],
+   [
+    "Time",
+    "3 Dec",
+    "https://time.com/article/2026/12/03/jensen-huang-nvidia-affair-china-megaspeed-testimony-senate/",
+    "Nvidia CEO Jensen Huang to Face Senators in Televised Hearing"
+   ],
+   [
+    "NBC News",
+    "3 Dec",
+    "https://www.nbcnews.com/business/corporations/jensen-huang-senate-testimony-nvidia-saga-rcna612539",
+    "Jensen Huang’s testimony leaves Washington with more questions than answers"
+   ],
+   [
+    "The New York Times",
+    "3 Dec",
+    "https://www.nytimes.com/2026/12/03/technology/jensen-huang-nvidia-senate-testimony.html",
+    "Jensen Huang Faces Senate Grilling in First Public Testimony"
+   ],
+   [
+    "BBC News",
+    "3 Dec",
+    "https://www.bbc.co.uk/news/articles/ckqx5ywn9r5lo?at_medium=RSS&at_campaign=rss",
+    "Suspected China spy Alice Huang asked Jensen Huang for Nvidia job, says lawmaker"
+   ],
+   [
+    "Engadget",
+    "3 Dec",
+    "https://www.engadget.com/2334274/nvidia-ceo-jensen-huang-senate-testimony-live-blog/",
+    "Jensen Huang testimony: Live updates from the NVIDIA CEO's Senate hearing"
+   ],
+   [
+    "Political Wire",
+    "3 Dec",
+    "https://politicalwire.com/2026/12/03/jensen-huang-and-the-audience-of-one/",
+    "Jensen Huang and the Audience of One"
+   ],
+   [
+    "BizPac Review",
+    "3 Dec",
+    "https://www.bizpacreview.com/2026/12/03/jensen-huang-claims-feds-never-warned-him-his-lover-was-suspected-chinese-spy-1669687/",
+    "Jensen Huang claims feds never warned him his lover was suspected Chinese spy"
+   ],
+   [
+    "Breitbart",
+    "3 Dec",
+    "https://www.breitbart.com/tech/2026/12/03/4-key-subjects-jensen-huang-will-face-questions-on-during-senate-hearing/",
+    "4 Key Subjects Jensen Huang Will Face Questions On During Senate Hearing"
+   ],
+   [
+    "Politico",
+    "3 Dec",
+    "https://www.politico.com/live-updates/2026/12/03/congress/huang-faces-the-music-01190850",
+    "Jensen Huang takes his Senate hot seat"
+   ],
+   [
+    "CBS News",
+    "3 Dec",
+    "https://www.cbsnews.com/news/jensen-huang-house-testimony-china-megaspeed-chips/",
+    "Huang's testimony contrasts with past remarks on China and chips"
+   ],
+   [
+    "Reason",
+    "3 Dec",
+    "https://reason.com/2026/12/03/huang-testifies/",
+    "Huang Testifies"
+   ],
+   [
+    "DW News",
+    "3 Dec",
+    "https://www.dw.com/en/nvidia-s-jensen-huang-tells-senate-of-leakages-in-chip-supply-chain/a-80131631?maca=en-rss-en-world-4025-xml-mrss",
+    "Nvidia's Jensen Huang tells Senate of 'leakages' in chip supply chain"
+   ],
+   [
+    "WGN News",
+    "3 Dec",
+    "https://wgntv.com/politics-3/ap-jensen-huang-to-testify-publicly-as-nvidia-scrutiny-deepens-on-capitol-hill/",
+    "Jensen Huang testifies publicly as the scrutiny of Nvidia deepens on Capitol Hill"
+   ],
+   [
+    "CNET",
+    "3 Dec",
+    "https://www.cnet.com/tech/services-and-software/nvidia-jensen-huang-senate-hearing-export-controls-2026-news/",
+    "Senators Grill Nvidia CEO Jensen Huang on Chip Smuggling, Affairs and Trump"
+   ],
+   [
+    "Investors Business Daily",
+    "3 Dec",
+    "https://www.investors.com/news/technology/nvidia-stock-nvda-ceo-jensen-huang-senate/",
+    "Nvidia CEO Grilled: 'Our National Security Was Jeopardized'"
+   ],
+   [
+    "Hindustan Times",
+    "3 Dec",
+    "https://www.hindustantimes.com/world-news/us-news/nvidia-ceo-jensen-huang-says-computers-with-its-chips-are-being-smuggled-points-to-supply-chain-leaks-101796312686835.html",
+    "Nvidia CEO Jensen Huang says computers with its chips are being smuggled, points to supply chain leaks"
+   ],
+   [
+    "Livemint",
+    "3 Dec",
+    "https://www.livemint.com/companies/people/jensen-huang-makes-big-admission-on-nvidia-chips-smuggled-into-china-what-he-told-us-senators-11796313283747.html",
+    "Jensen Huang makes big admission on Nvidia chips smuggled into China. What he told US senators"
+   ],
+   [
+    "City AM",
+    "3 Dec",
+    "https://www.cityam.com/nvidia-chips-are-being-smuggled-into-china-huang-admits/",
+    "Huang admits Nvidia chips are being smuggled into China as senators accuse him of lying to investors"
+   ],
+   [
+    "Dawn",
+    "3 Dec",
+    "https://www.dawn.com/news/2048797/nvidia-boss-concedes-in-us-senate-grilling-that-top-chips-were-smuggled",
+    "Nvidia boss concedes in US Senate grilling that top chips were smuggled"
+   ],
+   [
+    "Business Insider",
+    "3 Dec",
+    "https://www.businessinsider.com/jensen-huang-sex-alice-huang-affair-timeline-2026-12",
+    "Jensen Huang shares when he began having sex with Alice Huang"
+   ],
+   [
+    "Daily Caller",
+    "3 Dec",
+    "https://dailycaller.com/2026/12/03/huang-says-americans-should-get-first-crack-at-ai-chips-how-does-nvidia-decide-who-gets-them",
+    "Something Went Huang: Nvidia CEO Says He Believes Smugglers Imported Chips Into China"
+   ],
+   [
+    "Axios",
+    "3 Dec",
+    "https://www.axios.com/2026/12/03/jensen-huang-hearing",
+    "Jensen Huang testimony: \"Possible\" chips were diverted to China"
+   ],
+   [
+    "WTTG - Fox 5 - DC",
+    "3 Dec",
+    "https://www.fox5dc.com/news/alice-huang-where-is-she-what-know-about-woman-nvidia-ceo-jensen-huangs-scandal",
+    "Alice Huang: Where is she and what to know about the woman in Nvidia CEO Jensen Huang’s scandal"
+   ],
+   [
+    "The Post Millennial",
+    "3 Dec",
+    "https://thepostmillennial.com/news/trump-slams-elizabeth-warren-after-she-says-jensen-huang-lied-to-the-public-about-nvidia-chips",
+    "Trump SLAMS Elizabeth Warren after she says Jensen Huang lied to the public about Nvidia chips going to China"
+   ],
+   [
+    "Gizmodo",
+    "3 Dec",
+    "https://gizmodo.com/jensen-huang-i-did-not-share-information-about-my-sex-with-alice-2000848673",
+    "Jensen Huang: ‘I Did Not Share Information About My Sex With Alice’"
+   ],
+   [
+    "Daily Mail",
+    "3 Dec",
+    "https://www.dailymail.com/news/article-16341161/Jensen-Huangs-speech-uncomfortable-grilling-Chinese-spy-affair.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+    "Jensen Huang's lawyer reveals 'incredible contradiction' in 'Chinese spy' scandal... as Nvidia boss faces intense public grilling today"
+   ],
+   [
+    "India Today",
+    "3 Dec",
+    "https://www.indiatoday.in/newsmo/short-videos/did-jensen-huang-know-nvidia-chips-were-being-smuggled-into-china-3053474-2026-12-04?utm_source=rss",
+    "Did Jensen Huang know NVIDIA chips were being smuggled into China?"
+   ],
+   [
+    "The Straits Times",
+    "3 Dec",
+    "https://www.straitstimes.com/world/united-states/takeaways-on-nvidia-ceo-jensen-huangs-grilling-by-us-senators",
+    "Takeaways from Nvidia CEO Jensen Huang’s grilling by US senators"
+   ],
+   [
+    "Bloomberg",
+    "3 Dec",
+    "https://www.bloomberg.com/news/articles/2026-12-03/warren-presses-huang-on-us-finding-that-ceo-not-a-security-risk",
+    "Warren Presses Huang on Finding That CEO Not a Security Risk"
+   ],
+   [
+    "The Telegraph",
+    "3 Dec",
+    "https://www.telegraph.co.uk/business/2026/12/03/jensen-huang-nvidia-congress-hearing-china-chips-spy-market/",
+    "Huang admits suspected spy applied for job at Nvidia"
+   ],
+   [
+    "The Guardian",
+    "3 Dec",
+    "https://www.theguardian.com/technology/video/2026/dec/03/jensen-huang-nvidia-senate-hearing-in-three-minutes-video",
+    "Nvidia CEO's contentious Senate hearing in three minutes – video"
+   ],
+   [
+    "RedState",
+    "3 Dec",
+    "https://redstate.com/terichristoph/2026/12/03/trump-torches-warren-after-her-nvidia-hearing-grandstanding-n2210083",
+    "Trump Takes a Wrecking Ball to Elizabeth Warren After She Accuses Nvidia CEO of Lying"
+   ],
+   [
+    "Twitchy",
+    "3 Dec",
+    "https://twitchy.com/videos/2026/12/03/elizabeth-warren-loses-control-during-hectic-jensen-huang-testimony-n2435020",
+    "Elizabeth Warren Loses Control During Hectic Jensen Huang Testimony"
+   ],
+   [
+    "Hot Air",
+    "3 Dec",
+    "https://hotair.com/videos/2026/12/03/elizabeth-warren-loses-control-during-hectic-jensen-huang-testimony-n3821575",
+    "Elizabeth Warren Loses Control During Hectic Jensen Huang Testimony"
+   ],
+   [
+    "Bearing Arms",
+    "3 Dec",
+    "https://bearingarms.com/videos/2026/12/03/elizabeth-warren-loses-control-during-hectic-jensen-huang-testimony-n1234697",
+    "Elizabeth Warren Loses Control During Hectic Jensen Huang Testimony"
+   ],
+   [
+    "Channel 4 News",
+    "3 Dec",
+    "https://www.channel4.com/news/huang-faces-senate-hearing-over-affairs-and-national-security-threats",
+    "Huang faces Senate hearing over affairs and national security threats"
+   ],
+   [
+    "Kiplinger",
+    "3 Dec",
+    "https://www.kiplinger.com/investing/tech-stocks/is-nvidia-ceo-jensen-huang-a-national-security-risk-key-takeaways-from-todays-hearing",
+    "Is Nvidia CEO Jensen Huang a National Security Risk?"
+   ],
+   [
+    "Inc.com",
+    "3 Dec",
+    "https://www.inc.com/melissa-angell/jensen-huang-admits-nvidia-chips-were-smuggled-into-china-at-senate-hearing/91446586",
+    "Jensen Huang Admits Nvidia Chips Were Smuggled Into China at Senate Hearing"
+   ],
+   [
+    "Cointelegraph",
+    "3 Dec",
+    "https://cointelegraph.com/news/nvidia-ceo-tells-senate-companys-chips-smuggled-china?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "Nvidia CEO tells Senate he believes company’s chips are being smuggled to China"
+   ],
+   [
+    "The Atlantic",
+    "3 Dec",
+    "https://www.theatlantic.com/technology/2026/12/jensen-huang-senate-hearing-nvidia/689656/?utm_source=feed",
+    "The Myth of Jensen Huang Is Unraveling"
+   ],
+   [
+    "7NEWS",
+    "3 Dec",
+    "https://7news.com.au/business/spies-sex-and-ai-reinstated-nvidia-boss-jensen-huang-fronts-faces-grilling-in-senate-probe-c-23250480",
+    "Spies, sex and AI: Reinstated Nvidia boss Jensen Huang fronts faces grilling in Senate probe"
+   ],
+   [
+    "Forbes",
+    "3 Dec",
+    "https://www.forbes.com/sites/saradorn/2026/12/03/heres-what-we-learned-from-jensen-huangs-senate-testimony/",
+    "Here’s What We Learned From Jensen Huang’s Senate Testimony"
+   ],
+   [
+    "The Verge",
+    "3 Dec",
+    "https://www.theverge.com/policy/1049918/jensen-huang-nvidia-senate-banking-hearing",
+    "Congress to Jensen: Seriously?"
+   ],
+   [
+    "Conservative Review",
+    "3 Dec",
+    "https://www.conservativereview.com/nvidia-ceo-faces-a-firestorm-of-questions-at-senate-hearing-2678613150.html",
+    "Nvidia CEO faces a firestorm of questions at Senate hearing"
+   ],
+   [
+    "Legal Insurrection",
+    "3 Dec",
+    "https://legalinsurrection.com/2026/12/huang-faces-bipartisan-grilling-over-alleged-china-chip-smuggling/?utm_source=rss&utm_medium=rss&utm_campaign=huang-faces-bipartisan-grilling-over-alleged-china-chip-smuggling",
+    "Huang Faced Bipartisan Grilling Over Alleged Chinese Spy, Chip Smuggling"
+   ],
+   [
+    "Fortune",
+    "3 Dec",
+    "https://fortune.com/2026/12/03/leave-it-to-jensen-huangs-i-dont-recall-to-bring-bipartisanship-back-to-capitol-hill/",
+    "Leave it to Jensen Huang’s ‘I don’t recall’ to bring bipartisanship back to Capitol Hill"
+   ],
+   [
+    "Toledo Blade",
+    "3 Dec",
+    "https://www.toledoblade.com/news/nation/2026/12/03/jensen-huang-faces-bruising-questions-affairs-chip-smuggling/stories/20261203113",
+    "Jensen Huang faces bruising questions over affairs, chip smuggling at contentious Senate hearing"
+   ],
+   [
+    "The Journal",
+    "3 Dec",
+    "https://www.thejournal.ie/nvidia-chief-jensen-huang-to-face-public-grilling-at-us-senate-7246213-Dec2026/",
+    "Nvidia's Jensen Huang grilled at US Senate hearing over affairs and smuggled AI chips"
+   ],
+   [
+    "The Bulwark",
+    "3 Dec",
+    "https://www.thebulwark.com/p/jensen-huang-is-in-even-more-trouble",
+    "Jensen Huang Got His Ass Kicked on Capitol Hill (w/ Elliot Williams)"
+   ],
+   [
+    "ABC7chicago.com",
+    "3 Dec",
+    "https://abc7chicago.com/story/key-takeaways-jensen-huangs-heated-congressional-hearing/20115187/",
+    "Key takeaways from Jensen Huang's heated congressional hearing"
+   ],
+   [
+    "ABC7 New York",
+    "3 Dec",
+    "https://abc7ny.com/story/key-takeaways-jensen-huangs-heated-congressional-hearing/20115187/",
+    "Key takeaways from Jensen Huang's heated congressional hearing"
+   ],
+   [
+    "KABC - Los Angeles News",
+    "3 Dec",
+    "https://abc7.com/story/key-takeaways-jensen-huangs-heated-congressional-hearing/20115187/",
+    "Key takeaways from Jensen Huang's heated congressional hearing"
+   ],
+   [
+    "WANE - Fort Wayne News",
+    "3 Dec",
+    "https://www.wane.com/top-stories/takeaways-from-a-combative-senate-hearing-for-nvidia-ceo-jensen-huang/",
+    "Takeaways from a combative Senate hearing for Nvidia CEO Jensen Huang"
+   ],
+   [
+    "MercoPress",
+    "3 Dec",
+    "https://en.mercopress.com/2026/12/03/jensen-huang-tells-senate-computers-containing-nvidia-chips-are-being-smuggled-into-china?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+    "Jensen Huang tells Senate computers containing Nvidia chips are being smuggled into China"
+   ],
+   [
+    "Taipei Times",
+    "4 Dec",
+    "https://www.taipeitimes.com/News/world/archives/2026/12/04/2003868874",
+    "Alleged spy sought job: Nvidia lawyer"
+   ],
+   [
+    "VnExpress International",
+    "4 Dec",
+    "https://e.vnexpress.net/news/news/huang-acknowledges-sensitive-nvidia-chips-being-smuggled-overseas-5152131.html",
+    "Huang acknowledges sensitive Nvidia chips being smuggled overseas"
+   ],
+   [
+    "RNZ",
+    "4 Dec",
+    "https://www.rnz.co.nz/news/world/2999315/key-takeaways-from-jensen-huang-s-senate-grilling-on-nvidia-chips-scandal",
+    "Key takeaways from Jensen Huang's Senate grilling on Nvidia chips scandal"
+   ],
+   [
+    "SiliconANGLE",
+    "4 Dec",
+    "https://siliconangle.com/2026/12/03/tough-day-for-jensen-huang-as-senators-grill-him-over-affair-with-alleged-chinese-spy/",
+    "Tough day for Jensen Huang as senators grill him over affair with alleged Chinese spy"
+   ],
+   [
+    "Washington Examiner",
+    "4 Dec",
+    "https://www.washingtonexaminer.com/news/senate/4822680/elizabeth-warren-considering-criminal-referral-jensen-huang/",
+    "Elizabeth Warren eyeing criminal referral for Jensen Huang after Senate hearing"
+   ],
+   [
+    "Techmeme",
+    "4 Dec",
+    "https://www.techmeme.com/261203/p68#a261203p68",
+    "Nvidia says Jensen Huang's Thursday testimony demonstrates the company's \"broad commitment\" to \"promote national security and American technology leadership\" (Shikhar Gupta/CNBC)"
+   ],
+   [
+    "Interesting Engineering",
+    "4 Dec",
+    "https://interestingengineering.com/culture/jensen-huang-faces-senate-questioning-nvidia",
+    "Jensen Huang faces brutal Senate grilling over alleged affair and Nvidia’s China ties"
+   ],
+   [
+    "GB News",
+    "4 Dec",
+    "https://www.gbnews.com/politics/us/nvidia-ceo-jensen-huang-affair-us-senate-chinese-spy",
+    "'We were not in love' Nvidia CEO Jensen Huang admits he failed to disclose 'Chinese spy' affair in US Senate grilling"
+   ],
+   [
+    "NDTV",
+    "4 Dec",
+    "https://www.ndtv.com/world-news/sex-china-trump-sherlock-jensen-huang-grilled-at-senate-hearing-12415080#publisher=newsstand",
+    "\"You Think You Can Land On Sun If...?\" Jensen Huang Mocked At Senate Hearing"
+   ],
+   [
+    "Daily Mirror",
+    "4 Dec",
+    "https://www.mirror.co.uk/news/world-news/jensen-huang-senate-moments-nvidia-37943633",
+    "Nvidia boss Jensen Huang's five outrageous moments during intense Senate hearing"
+   ]
+  ],
+  "david-jason-denies-online-allegations-sexual-predator": [
+   [
+    "Evening Standard",
+    "3 Dec",
+    "https://www.standard.co.uk/showbiz/celebrity-sexual-abuse-allegations-daily-mail-gb-news-b1307544.html",
+    "High-profile celebrity ‘to speak out on sexual misconduct allegations tonight’"
+   ],
+   [
+    "Sky News",
+    "3 Dec",
+    "https://news.sky.com/story/david-jason-brands-online-sexual-abuse-rumours-nasty-and-false-13619689",
+    "David Jason denies being 'a sexual predator' as he attacks online rumours"
+   ],
+   [
+    "HuffPost UK",
+    "3 Dec",
+    "https://www.huffingtonpost.co.uk/entry/david-jason_uk_6b118d55e4b0aec87acd1d95",
+    "David Jason Denies Allegations Of Sexual Abuse Made On Social Media"
+   ],
+   [
+    "Daily Mail",
+    "3 Dec",
+    "https://www.dailymail.com/news/article-16341643/Household-celebrity-break-silence-sex-abuse-allegations-Daily-Mail-tonight.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+    "Household name celebrity will break his silence on sex abuse allegations on the Daily Mail TONIGHT"
+   ],
+   [
+    "Metro",
+    "3 Dec",
+    "https://metro.co.uk/2026/12/03/sir-david-jason-revealed-household-name-facing-allegations-sexual-abuse-29834524/",
+    "Sir David Jason revealed as household name facing allegations of sexual abuse"
+   ],
+   [
+    "Wales Online",
+    "3 Dec",
+    "https://www.walesonline.co.uk/news/uk-news/david-jason-denies-nasty-false-35006901",
+    "David Jason denies 'nasty and false' rumours accusing him of sexual abuse"
+   ],
+   [
+    "Liverpool Echo",
+    "3 Dec",
+    "https://www.liverpoolecho.co.uk/news/uk-world-news/only-fools-horses-star-david-35007022",
+    "Only Fools and Horses star David Jason speaks out on 'nasty' sex abuse allegations made online"
+   ],
+   [
+    "RTÉ News",
+    "3 Dec",
+    "https://www.rte.ie/entertainment/2026/1203/1601620-david-jason-confronts-false-sex-abuse-allegations/",
+    "David Jason confronts 'false' sex abuse allegations"
+   ],
+   [
+    "Yorkshire Post",
+    "3 Dec",
+    "https://www.yorkshirepost.co.uk/news/crime/sir-david-jason-confronts-nasty-false-sex-abuse-online-allegations-9436065",
+    "Sir David Jason confronts ‘nasty and false’ sex abuse allegations made online"
+   ],
+   [
+    "Birmingham Mail",
+    "3 Dec",
+    "https://www.birminghammail.co.uk/news/midlands-news/sir-david-jason-denies-nasty-35007246",
+    "Sir David Jason denies 'nasty and false' sexual abuse rumours after losing Channel 5 role"
+   ],
+   [
+    "The Journal",
+    "3 Dec",
+    "https://www.thejournal.ie/actor-david-jason-says-sexual-abuse-accusations-against-him-are-nasty-and-false-7247365-Dec2026/",
+    "Actor David Jason says sexual abuse accusations against him are ‘nasty and false’"
+   ],
+   [
+    "BBC News",
+    "3 Dec",
+    "https://www.bbc.co.uk/news/articles/c6x28yxye5eno?at_medium=RSS&at_campaign=rss",
+    "David Jason says online allegations of being sexual predator are 'nasty and false'"
+   ],
+   [
+    "Irish Mirror",
+    "3 Dec",
+    "https://www.irishmirror.ie/showbiz/celebrity-news/sir-david-jason-denies-nasty-37943138",
+    "Sir David Jason denies 'nasty and false' sexual abuse rumours in first statement"
+   ],
+   [
+    "Channel 4 News",
+    "3 Dec",
+    "https://www.channel4.com/news/david-jason-denies-online-allegations-of-being-a-sexual-predator",
+    "David Jason denies online allegations of being a ‘sexual predator’"
+   ],
+   [
+    "The Guardian",
+    "3 Dec",
+    "https://www.theguardian.com/tv-and-radio/2026/dec/03/only-fools-and-horses-actor-david-jason-denies-claims",
+    "Only Fools and Horses actor David Jason denies online claims of sexual misconduct"
+   ],
+   [
+    "Irish Independent",
+    "4 Dec",
+    "https://www.independent.ie/world-news/david-jason-confronts-nasty-and-false-sex-abuse-allegations-made-online/a/165524108.html",
+    "David Jason confronts ‘nasty and false’ sex abuse allegations made online"
+   ],
+   [
+    "MyLondon",
+    "4 Dec",
+    "https://www.mylondon.news/news/celebs/sir-david-jasons-life-rise-35007977",
+    "Sir David Jason's life and rise to fame as he slams 'false' sex abuse allegations"
+   ]
+  ],
+  "coinbase-ceo-calls-code-red-prepare-threat": [
+   [
+    "Business Insider",
+    "3 Dec",
+    "https://www.businessinsider.com/coinbase-ceo-brian-armstrong-code-red-post-quantum-cryptography-nsa-2026-12",
+    "Coinbase CEO calls a ‘code red’ to prepare for a new threat to crypto"
+   ],
+   [
+    "Cointelegraph",
+    "3 Dec",
+    "https://cointelegraph.com/news/coinbase-declares-code-red-speed-up-quantum-security-upgrades?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "Coinbase declares ‘Code Red’ as quantum fears could reshape crypto investing"
+   ],
+   [
+    "Decrypt",
+    "3 Dec",
+    "https://decrypt.co/384535/code-red-coinbase-ceo-orders-employees-accelerate-post-quantum",
+    "'Code Red': Coinbase CEO Orders Employees to Accelerate Post-Quantum Protections"
+   ],
+   [
+    "Fortune",
+    "3 Dec",
+    "https://fortune.com/2026/12/03/bitcoin-anthropic-coinbase-ai-encryption/",
+    "Coinbase CEO declares Code Red: What you need to know about the NSA warning, Anthropic, and Bitcoin"
+   ],
+   [
+    "Techmeme",
+    "4 Dec",
+    "https://www.techmeme.com/261203/p71#a261203p71",
+    "Memo: Coinbase CEO Brian Armstrong calls a \"code red\" to prioritize post-quantum security, saying it has been \"preparing for years\" and upgrades are \"underway\" (Lloyd Lee/Business Insider)"
+   ]
+  ],
+  "youtube-tv-price-climbs-again-now-nearly": [
+   [
+    "Android Authority",
+    "3 Dec",
+    "https://www.androidauthority.com/youtube-tv-base-plan-price-hike-3742750/",
+    "YouTube TV raises its base plan to $89.99 per month"
+   ],
+   [
+    "9to5Google",
+    "3 Dec",
+    "https://9to5google.com/2026/12/03/youtube-tv-standard-plan-90-price-hike/",
+    "YouTube TV’s standard plan hits $90 starting next month, a $7-per-month price hike"
+   ],
+   [
+    "Engadget",
+    "3 Dec",
+    "https://www.engadget.com/2335101/youtube-tvs-base-plan-now-costs-90-per-month-after-the-latest-price-hike/",
+    "YouTube TV's base plan now costs $90 per month after the latest price hike"
+   ],
+   [
+    "TechCrunch",
+    "3 Dec",
+    "https://techcrunch.com/2026/12/03/youtube-tvs-base-plan-price-is-increasing-by-7/",
+    "YouTube TV’s base plan price is increasing by $7"
+   ],
+   [
+    "CNET",
+    "3 Dec",
+    "https://www.cnet.com/tech/services-and-software/youtube-tv-base-plan-price-hike/",
+    "YouTube TV Hikes Its Base Plan Price by $7"
+   ],
+   [
+    "PCWorld",
+    "3 Dec",
+    "https://www.pcworld.com/article/3109634/youtube-tvs-hidden-genre-plans-what-they-are-and-how-find-them.html",
+    "YouTube TV’s hidden ‘genre’ plans: What they are and how to find them"
+   ],
+   [
+    "MacRumors",
+    "3 Dec",
+    "https://www.macrumors.com/2026/12/03/youtube-tv-price-increase-2026/",
+    "YouTube TV Price Climbs Again, Now Nearly $90 a Month"
+   ],
+   [
+    "Android Police",
+    "4 Dec",
+    "https://www.androidpolice.com/youtube-tvs-latest-price-hike-pushes-its-annual-cost-past-1000/",
+    "YouTube TV’s latest $7 price hike pushes its annual cost past $1,000"
+   ]
+  ],
+  "trump-signs-63-pardons-commutations-drug-charges": [
+   [
+    "Citizen Free Press",
+    "3 Dec",
+    "https://citizenfreepress.com/breaking/trump-issues-full-pardon-to-joe-louis/",
+    "Trump issues full pardon to Joe Louis."
+   ],
+   [
+    "Political Wire",
+    "3 Dec",
+    "https://politicalwire.com/2026/12/03/trump-issues-posthumous-pardon-to-joe-louis/",
+    "Trump Issues Posthumous Pardon to Joe Louis"
+   ],
+   [
+    "The Hill",
+    "3 Dec",
+    "https://thehill.com/homenews/administration/6257092-trump-pardons-joe-louis/",
+    "Trump gives posthumous pardon to boxing legend Joe Louis"
+   ],
+   [
+    "Hindustan Times",
+    "3 Dec",
+    "https://www.hindustantimes.com/world-news/us-news/donald-trump-expected-to-issue-over-60-pardons-and-commutations-amid-scrutiny-over-clemency-process-report-101796326648849.html",
+    "Trump issues 63 pardons and commutations, including for drug-related offences"
+   ],
+   [
+    "KSTP-TV",
+    "3 Dec",
+    "https://kstp.com/kstp-news/top-news/trump-signs-63-pardons-and-commutations-including-for-drug-charges-and-clean-air-act-violations/",
+    "Trump signs 63 pardons and commutations, including for drug charges and Clean Air Act violations"
+   ],
+   [
+    "CityNews Toronto",
+    "3 Dec",
+    "https://toronto.citynews.ca/2026/12/03/trump-signs-63-pardons-and-commutations-including-for-drug-charges-and-clean-air-act-violations/",
+    "Trump signs 63 pardons and commutations, including for drug charges and Clean Air Act violations"
+   ],
+   [
+    "Bloomberg",
+    "3 Dec",
+    "https://www.bloomberg.com/news/articles/2026-12-03/trump-signs-63-pardons-commutations-in-flex-of-clemency-powers",
+    "Trump Signs 63 Pardons, Commutations in Flex of Clemency Powers"
+   ],
+   [
+    "GB News",
+    "3 Dec",
+    "https://www.gbnews.com/politics/us/donald-trump-pardons-sentences-63-convicted-criminals",
+    "Donald Trump pardons and commutes sentences of 63 convicted criminals in sweeping clemency blitz"
+   ],
+   [
+    "ABC7chicago.com",
+    "4 Dec",
+    "https://abc7chicago.com/story/trump-grants-pardons-commutations-63-individuals/20114797/",
+    "Trump grants pardons, commutations to 63 individuals"
+   ],
+   [
+    "ABC7 New York",
+    "4 Dec",
+    "https://abc7ny.com/story/trump-grants-pardons-commutations-63-individuals/20114797/",
+    "Trump grants pardons, commutations to 63 individuals"
+   ],
+   [
+    "KABC - Los Angeles News",
+    "4 Dec",
+    "https://abc7.com/story/trump-grants-pardons-commutations-63-individuals/20114797/",
+    "Trump grants pardons, commutations to 63 individuals"
+   ],
+   [
+    "Al Jazeera English",
+    "4 Dec",
+    "https://www.aljazeera.com/news/2026/12/4/white-house-says-trump-has-issued-63-pardons-and-commutations?traffic_source=rss",
+    "Trump issues 63 pardons and commutations, White House says"
+   ],
+   [
+    "Daily Mail",
+    "4 Dec",
+    "https://www.dailymail.com/news/article-16343587/Trump-pardons-commutations-criminals.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+    "Trump issues sweeping pardons and commutations to over 60 convicted criminals in massive clemency wave"
+   ],
+   [
+    "Washington's Top News (WTOP)",
+    "4 Dec",
+    "https://wtop.com/national/2026/12/trump-signs-63-pardons-and-commutations-including-for-people-convicted-on-drug-charges-and-clean-air-act-violations/",
+    "Trump signs 63 pardons and commutations, including for drug charges and Clean Air Act violations"
+   ]
+  ],
+  "very-dangerous-supreme-court-hears-cases-challenging": [
+   [
+    "Time",
+    "2 Dec",
+    "https://time.com/article/2026/12/02/supreme-court-ar-15-assault-semiautomatic-rifle-bans-constitutional-arguments/",
+    "Supreme Court Appears Divided Over State and Local AR-15 Bans in Major Gun Rights Case"
+   ],
+   [
+    "Reason",
+    "2 Dec",
+    "https://reason.com/2026/12/02/court-weighs-gun-bans/",
+    "Court Weighs Gun Bans"
+   ],
+   [
+    "Axios",
+    "2 Dec",
+    "https://www.axios.com/2026/12/02/supreme-court-ar-15-bans-second-amendment-arguments",
+    "Supreme Court asks: Are AR-15s too popular to ban?"
+   ],
+   [
+    "The Post Millennial",
+    "2 Dec",
+    "https://thepostmillennial.com/news/scotus-considers-bans-on-legal-ownership-of-ar-15-after-oral-arguments-on-laws-in-connecticut",
+    "SCOTUS considers bans on legal ownership of AR-15 after oral arguments on laws in Connecticut, Illinois"
+   ],
+   [
+    "Legal Insurrection",
+    "2 Dec",
+    "https://legalinsurrection.com/2026/12/supreme-court-hears-major-second-amendment-challenges-to-ar-15-bans/?utm_source=rss&utm_medium=rss&utm_campaign=supreme-court-hears-major-second-amendment-challenges-to-ar-15-bans",
+    "Supreme Court Hears Major Second Amendment Challenges to AR-15 Bans"
+   ],
+   [
+    "BizPac Review",
+    "2 Dec",
+    "https://www.bizpacreview.com/2026/12/02/one-side-of-the-gun-debate-holds-flashy-rallies-the-other-funds-real-solutions-1669643/",
+    "One side of the gun debate holds flashy rallies. The other funds real solutions"
+   ],
+   [
+    "Bearing Arms",
+    "2 Dec",
+    "https://bearingarms.com/kerry-slone/2026/12/02/striking-down-ar-15-bans-may-not-be-the-second-amendment-victory-we-are-hoping-for-n1234681",
+    "Striking Down AR-15 Bans May Not Be the Second Amendment Victory We Are Hoping For"
+   ],
+   [
+    "WGN News",
+    "2 Dec",
+    "https://wgntv.com/news/ap-supreme-court-weighs-assault-weapons-bans-in-a-major-second-amendment-showdown/",
+    "Supreme Court seems split on whether assault weapons bans violate the Second Amendment"
+   ],
+   [
+    "Slate",
+    "2 Dec",
+    "https://slate.com/news-and-politics/2026/12/supreme-court-news-elena-kagan-ar-15-bans.html?via=rss",
+    "Elena Kagan Blew Up the Case Against AR-15 Bans in One Line"
+   ],
+   [
+    "Citizen Free Press",
+    "3 Dec",
+    "https://citizenfreepress.com/breaking/watch-live-supreme-court-holds-oral-arguments-in-closely-watched-ar-15-case-happening-right-now/",
+    "Full Replay | Supreme Court holds oral arguments in closely watched AR-15 case."
+   ],
+   [
+    "WJBK - Fox 2 - Detroit",
+    "3 Dec",
+    "https://www.fox2detroit.com/news/its-very-dangerous-supreme-court-hears-cases-challenging-ar-15-bans-across-us",
+    "'It’s very dangerous:' Supreme Court hears cases challenging AR-15 bans across the US"
+   ],
+   [
+    "WTVT - Fox 13 - Tampa Bay",
+    "3 Dec",
+    "https://www.fox13news.com/news/u-s-supreme-court-justices-weigh-second-amendment-challenge-assault-style-weapon-bans",
+    "U.S. Supreme Court: Justices weigh Second Amendment challenge to assault-style weapon bans"
+   ],
+   [
+    "The Federalist",
+    "3 Dec",
+    "https://thefederalist.com/2026/12/03/supreme-court-puts-democrats-ar-15-bans-in-its-crosshairs/?utm_source=rss&utm_medium=rss&utm_campaign=supreme-court-puts-democrats-ar-15-bans-in-its-crosshairs",
+    "Supreme Court Puts Democrats’ AR-15 Bans In Its Crosshairs"
+   ],
+   [
+    "Conservative Review",
+    "3 Dec",
+    "https://www.conservativereview.com/supreme-court-puts-democrats-ar-15-bans-in-its-crosshairs-2678607004.html",
+    "Supreme Court Puts Democrats’ AR-15 Bans In Its Crosshairs"
+   ],
+   [
+    "Forbes",
+    "3 Dec",
+    "https://www.forbes.com/sites/forbestv/2026/12/03/are-ar-15s-too-popular-to-outlaw-attorney-reacts-to-supreme-court-hearing-on-assault-weapons-bans/",
+    "Are AR-15s Too Popular To Outlaw? Attorney Reacts To Supreme Court Hearing On Assault Weapons Bans"
+   ],
+   [
+    "WFLD - Fox 32 - Chicago",
+    "4 Dec",
+    "https://www.fox32chicago.com/news/where-can-you-own-assault-weapon",
+    "Where can you own an assault weapon?"
+   ]
+  ],
+  "china-tests-space-based-kinetic-weapon-capable": [
+   [
+    "The Hindu",
+    "2 Dec",
+    "https://www.thehindu.com/sci-tech/science/china-tested-new-space-weapon-in-orbit-in-october-report/article71766747.ece",
+    "China tested new space weapon in orbit in October: report"
+   ],
+   [
+    "Euronews",
+    "2 Dec",
+    "https://www.euronews.com/2026/12/02/china-recently-conducted-space-based-weapons-system-test-pentagon-says",
+    "China recently conducted space-based weapons system test, Pentagon says"
+   ],
+   [
+    "Space.com",
+    "2 Dec",
+    "https://www.space.com/space-exploration/satellites/china-just-tested-a-mysterious-satellite-smashing-weapon-in-earth-orbit-report",
+    "China just tested a mysterious satellite-smashing weapon in Earth orbit: report"
+   ],
+   [
+    "WGN News",
+    "2 Dec",
+    "https://wgntv.com/news/pentagon-says-china-recently-tested-a-space-weapon/",
+    "Pentagon says China recently tested a space weapon"
+   ],
+   [
+    "CBS News",
+    "2 Dec",
+    "https://www.cbsnews.com/news/china-test-space-weapon-trump-beijing-us-russia-race-militarize-space/",
+    "China tested an orbiting weapon amid the race to militarize space"
+   ],
+   [
+    "Washington Post",
+    "2 Dec",
+    "https://www.washingtonpost.com/politics/2026/12/02/china-recently-tested-space-weapon-pentagon-says/",
+    "China recently tested space weapon, Pentagon says"
+   ],
+   [
+    "Ars Technica",
+    "3 Dec",
+    "https://arstechnica.com/space/2026/12/pentagon-official-confirms-report-of-chinese-space-weapon-demo/",
+    "Here's what we know about China's recent test of a space weapon"
+   ],
+   [
+    "Defense One",
+    "3 Dec",
+    "https://www.defenseone.com/threats/2026/12/chinas-recent-space-test-adds-orbital-weapon-drumbeat/417530/",
+    "China’s recent space test adds to orbital weapon drumbeat"
+   ],
+   [
+    "Tom's Hardware",
+    "3 Dec",
+    "https://www.tomshardware.com/tech-industry/space/china-tested-kinetic-space-weapon-that-can-fire-missiles-or-projectiles-at-other-satellites-report-claims-four-insiders-claim-a-low-earth-orbit-trial-of-satellite-attacking-tech-took-place-last-month",
+    "China tested kinetic space weapon that can fire missiles or projectiles at other satellites, report claims"
+   ],
+   [
+    "The Pour Over",
+    "4 Dec",
+    "https://thepourover.org/space-weapons/",
+    "Space Weapons"
+   ]
+  ],
+  "trump-nobel-chairs-ouster-shows-peace-prize": [
+   [
+    "The Hindu",
+    "3 Dec",
+    "https://www.thehindu.com/news/international/norway-ruling-party-to-axe-nobel-peace-prize-committee-chief/article71772052.ece",
+    "Norway ruling party to axe Nobel Peace Prize committee chief"
+   ],
+   [
+    "Political Wire",
+    "3 Dec",
+    "https://politicalwire.com/2026/12/03/nobel-peace-prize-head-ousted/",
+    "Nobel Peace Prize Head Ousted"
+   ],
+   [
+    "Washington Post",
+    "3 Dec",
+    "https://www.washingtonpost.com/world/2026/12/03/trump-lauds-norways-decision-replace-nobel-peace-prize-committee-chair/",
+    "Trump lauds Norway’s decision to replace Nobel Peace Prize committee chair"
+   ],
+   [
+    "BBC News",
+    "3 Dec",
+    "https://www.bbc.co.uk/news/articles/cw987n7qrqnyo?at_medium=RSS&at_campaign=rss",
+    "Norway ousts Nobel Peace Prize chair in rare move"
+   ],
+   [
+    "The Hill",
+    "3 Dec",
+    "https://thehill.com/homenews/administration/6257110-trump-nobel-peace-prize-politics/",
+    "Trump again argues he should have won Nobel Prize in remarks on committee chief’s departure"
+   ],
+   [
+    "The New York Times",
+    "3 Dec",
+    "https://www.nytimes.com/2026/12/02/world/europe/norway-nobel-committee.html",
+    "Norway’s Governing Party Ousts Chair of Nobel Peace Prize Committee"
+   ],
+   [
+    "Manchester Union leader",
+    "3 Dec",
+    "https://www.unionleader.com/news/nation-world/update-3-trump-says-nobel-chairs-ouster-shows-peace-prize-politically-controlled-729e5fd0",
+    "Trump says Nobel chair's ouster shows Peace Prize 'politically controlled'"
+   ],
+   [
+    "Hindustan Times",
+    "4 Dec",
+    "https://www.hindustantimes.com/world-news/us-news/trump-says-nobel-peace-prize-is-politically-controlled-after-norway-replaces-committee-chair-101796343140401.html",
+    "Trump says Nobel Peace Prize is ‘politically controlled’ after Norway replaces committee chair"
+   ],
+   [
+    "NPR",
+    "4 Dec",
+    "https://www.npr.org/2026/12/04/nx-s1-6064747/head-nobel-peace-prize-ousted",
+    "Head of Nobel Peace Prize committee won't get second term in rare move"
+   ]
+  ],
+  "ford-recalls-704-152-suvs-potential-carbon": [
+   [
+    "The Wall Street Journal",
+    "2 Dec",
+    "https://www.wsj.com/business/autos/ford-recall-carbon-monoxide-poisoning-6ae4f2b8?mod=pls_whats_news_us_business_f",
+    "Ford Recalls Over 700,000 Cars After Two Deaths From Carbon Monoxide Poisoning"
+   ],
+   [
+    "WGN News",
+    "2 Dec",
+    "https://wgntv.com/news/recalls/ford-recalls-over-704000-vehicles-due-to-possible-carbon-monoxide-leak/",
+    "Ford recalls over 704,000 vehicles due to possible carbon monoxide leak"
+   ],
+   [
+    "The New York Times",
+    "2 Dec",
+    "https://www.nytimes.com/2026/12/02/business/ford-bronco-recall-exhaust.html",
+    "Ford Recalls 700,000 Vehicles Over Carbon Monoxide Safety Defect"
+   ],
+   [
+    "CBS News",
+    "2 Dec",
+    "https://www.cbsnews.com/news/ford-recall-carbon-monoxide-leak-escape-bronco-sport/",
+    "Ford recalls 704,000 cars due to carbon monoxide risk, 2 deaths"
+   ],
+   [
+    "BBC News",
+    "2 Dec",
+    "https://www.bbc.co.uk/news/articles/cq98x906k86go?at_medium=RSS&at_campaign=rss",
+    "Ford recalls more than 700,000 cars due to potential carbon monoxide leaks"
+   ],
+   [
+    "Dallas Express",
+    "3 Dec",
+    "https://dallasexpress.com/national/ford-recalls-704152-suvs-after-two-deaths-potentially-linked-to-carbon-monoxide-leak/",
+    "Ford Recalls 704,152 SUVs After Two Deaths Potentially Linked To Carbon Monoxide Leak"
+   ],
+   [
+    "The Globe and Mail",
+    "3 Dec",
+    "https://www.theglobeandmail.com/world/article-ford-recall-bronco-escape-suvs-exhaust-issue/",
+    "Ford recalls more than 80,000 vehicles in Canada over carbon monoxide risk tied to two deaths"
+   ],
+   [
+    "Ars Technica",
+    "3 Dec",
+    "https://arstechnica.com/cars/2026/12/ford-recalls-704000-light-trucks-after-two-deaths-from-carbon-monoxide/",
+    "Ford issues massive recall after exhaust leaks kill two"
+   ],
+   [
+    "Daily Caller",
+    "3 Dec",
+    "https://dailycaller.com/2026/12/03/ford-closed-exhaust-probe-nearly-four-years-before-recalling-700000-suvs",
+    "Ford Closed Exhaust Probe Nearly 4 Years Before Recalling 700,000 SUVs"
+   ],
+   [
+    "CNET",
+    "3 Dec",
+    "https://www.cnet.com/roadshow/ford-recalls-escape-and-bronco-sport-suvs/",
+    "Ford Recalls More Than 700,000 SUVs Over Issue Tied to 2 Deaths"
+   ]
+  ],
+  "washington-judge-pauses-enforcement-transgender-girls-sports": [
+   [
+    "KSTP-TV",
+    "3 Dec",
+    "https://kstp.com/kstp-news/top-news/girls-flag-football-earns-emerging-sport-status-amid-growth-in-minnesota-mshsl-forwards-change-to-transgender-athlete-policy/",
+    "Girls flag football earns ’emerging sport’ status amid growth in Minnesota; MSHSL forwards change to transgender athlete policy"
+   ],
+   [
+    "Hindustan Times",
+    "3 Dec",
+    "https://www.hindustantimes.com/world-news/us-news/a-transgender-athlete-ban-requires-girls-to-show-medical-proof-of-their-sex-what-this-could-mean-101796336114213.html",
+    "A transgender athlete ban requires girls to show medical proof of their sex. What this could mean"
+   ],
+   [
+    "The Guardian",
+    "3 Dec",
+    "https://www.theguardian.com/us-news/2026/dec/03/washington-sex-verification-girls-sports",
+    "Washington judge orders pause on enforcement of sex-verification law for girls’ sports"
+   ],
+   [
+    "The Post Millennial",
+    "3 Dec",
+    "https://thepostmillennial.com/news/breaking-wa-judge-overrules-voters-blocks-state-ban-on-boys-in-girls-sports",
+    "BREAKING: WA judge overrules voters, blocks state ban on boys in girls' sports"
+   ],
+   [
+    "PBS NewsHour",
+    "4 Dec",
+    "https://www.pbs.org/newshour/politics/washington-judge-halts-new-ban-on-transgender-girls-from-girls-school-sports",
+    "Washington judge halts new ban on transgender girls from girls school sports"
+   ],
+   [
+    "Citizen Free Press",
+    "4 Dec",
+    "https://citizenfreepress.com/breaking/washington-judge-blocks-ban-against-biological-males-playing-girls-sports/",
+    "Washington judge blocks ban against biological males playing girls sports."
+   ],
+   [
+    "RedState",
+    "4 Dec",
+    "https://redstate.com/beccalower/2026/12/03/judge-places-temporary-injunction-new-washington-state-ban-transgender-athletes-from-girls-sports-n2210096",
+    "Judge Places Temporary Injunction on New WA Law Banning Transgender Athletes From Girls' Sports"
+   ],
+   [
+    "NBC News",
+    "4 Dec",
+    "https://www.nbcnews.com/politics/politics-news/judge-blocks-washington-state-transgender-sports-law-rcna612739",
+    "Washington judge pauses state ban on transgender athletes in girls’ sports at last minute"
+   ],
+   [
+    "Washington Examiner",
+    "4 Dec",
+    "https://www.washingtonexaminer.com/policy/education/4822713/judge-blocks-washington-state-girls-sports-law-amid-lawsuit/",
+    "Judge blocks Washington state’s girls’ sports law amid lawsuit"
+   ]
+  ],
+  "anthropics-cryptography-breakthrough-nsa-urges-national-security": [
+   [
+    "Axios",
+    "2 Dec",
+    "https://www.axios.com/2026/12/02/nsa-ai-encryption-upgrade-warning",
+    "NSA calls for immediate encryption upgrade after private warnings from frontier AI companies"
+   ],
+   [
+    "CNBC",
+    "2 Dec",
+    "https://www.cnbc.com/2026/12/02/nsa-post-quantum-cryptography-ai-risk.html",
+    "NSA urges faster encryption upgrades as AI discovery raises security risks"
+   ],
+   [
+    "Cointelegraph",
+    "2 Dec",
+    "https://cointelegraph.com/news/nsa-shift-quantum-resistant-security-ai-breakthroughs?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "NSA urges immediate shift to quantum-resistant security after AI breakthroughs"
+   ],
+   [
+    "The Register",
+    "2 Dec",
+    "https://www.theregister.com/security/2026/12/02/nsa-pushes-post-quantum-cryptography-but-quantum-computers-not-the-cause/5314095",
+    "NSA pushes post-quantum cryptography, but quantum computers not the cause"
+   ],
+   [
+    "Decrypt",
+    "2 Dec",
+    "https://decrypt.co/384450/nsa-urges-post-quantum-cryptography-ai-discoveries",
+    "NSA Urges Immediate Switch to Post-Quantum Cryptography After AI Discoveries"
+   ],
+   [
+    "Nature News",
+    "3 Dec",
+    "https://www.nature.com/articles/d41586-026-03971-7",
+    "Internet security needs urgent ‘post-quantum’ upgrade — what you need to know"
+   ],
+   [
+    "The Wall Street Journal",
+    "3 Dec",
+    "https://www.wsj.com/tech/ai/nsa-urges-immediate-cryptographic-upgrade-citing-ai-and-quantum-advances-da78cdfc?mod=rss_Technology",
+    "NSA, Tech Giants Urge Immediate Action Over Encryption Threat"
+   ],
+   [
+    "9to5Mac",
+    "3 Dec",
+    "https://9to5mac.com/2026/12/02/apple-and-other-tech-giants-back-us-governments-new-encryption-guidance/",
+    "Apple and other tech giants back US government’s new encryption guidance"
+   ],
+   [
+    "Computer Weekly",
+    "3 Dec",
+    "https://www.computerweekly.com/news/366655714/Tech-companies-warn-of-threat-to-encryption-from-AI-and-quantum-computing",
+    "Tech companies warn of threat to encryption from AI and quantum computing"
+   ],
+   [
+    "The Hacker News",
+    "3 Dec",
+    "https://thehackernews.com/2026/12/nsa-urges-immediate-post-quantum.html",
+    "NSA Urges Immediate Post-Quantum Migration After Undisclosed AI Cryptography Discoveries"
+   ],
+   [
+    "RTÉ News",
+    "3 Dec",
+    "https://www.rte.ie/news/business/2026/1203/1601527-security-tech-encryption/",
+    "'Do not ignore' - Tech firms urge improved AI security"
+   ],
+   [
+    "Fox Business",
+    "3 Dec",
+    "https://www.foxbusiness.com/technology/major-tech-companies-urge-immediate-action-following-alarming-nsa-advisory",
+    "Major tech companies urge immediate action following alarming NSA advisory"
+   ],
+   [
+    "Engadget",
+    "3 Dec",
+    "https://www.engadget.com/2334508/tech-giants-advise-shift-to-new-encryption-methods-over-impending-ai-threat/",
+    "Tech giants advise shift to new encryption methods over impending AI threat"
+   ],
+   [
+    "Euractiv",
+    "3 Dec",
+    "https://www.rapporteur.com/news/us-security-agencies-call-for-encryption-upgrades-after-ai-findings/",
+    "US security agencies call for encryption upgrades after AI findings"
+   ],
+   [
+    "7NEWS",
+    "3 Dec",
+    "https://7news.com.au/technology/do-not-ignore-this-tech-giants-issue-urgent-call-to-upgrade-security-over-ai-threat-c-23249593",
+    "‘Do not ignore this’: Tech giants issue urgent call to upgrade security over AI threat"
+   ],
+   [
+    "Daily Maverick",
+    "3 Dec",
+    "https://www.dailymaverick.co.za/article/2026-12-03-do-not-ignore-this-us-tech-companies-urge-adoption-of-advanced-encryption-as/",
+    "‘Do not ignore this’ — US tech companies urge adoption of advanced encryption"
+   ],
+   [
+    "Mashable",
+    "3 Dec",
+    "https://mashable.com/tech/tech-companies-warning-ai-cryptography",
+    "U.S. tech giants issue warning about AI cryptography threat"
+   ],
+   [
+    "The Globe and Mail",
+    "3 Dec",
+    "https://www.theglobeandmail.com/world/article-big-tech-issues-urgent-appeal-to-adopt-advanced-encryption-as-ai/",
+    "Tech giants issue urgent call to upgrade cybersecurity as AI fears mount"
+   ],
+   [
+    "MacRumors",
+    "3 Dec",
+    "https://www.macrumors.com/2026/12/03/apple-backs-warning-ai-threat-encryption/",
+    "Apple Backs US Warning Over AI Threat to Encryption"
+   ],
+   [
+    "Financial Times",
+    "3 Dec",
+    "https://www.ft.com/content/ce38c7d0-13b6-4dbf-a939-93d15781d07b?syn-25a6b1a6=1",
+    "FirstFT: Tech firms and US warn of urgent encryption threat"
+   ],
+   [
+    "New Scientist",
+    "3 Dec",
+    "https://www.newscientist.com/article/2602229-what-is-post-quantum-cryptography-and-why-does-it-matter/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+    "What is post-quantum cryptography and why does it matter?"
+   ],
+   [
+    "WFLA - Tampa Bay",
+    "3 Dec",
+    "https://www.wfla.com/news/national/nsa-calls-for-encryption-update-after-ai-security-risk-discoveries/",
+    "NSA calls for encryption update after AI security risk discoveries"
+   ],
+   [
+    "The Express Tribune",
+    "3 Dec",
+    "https://tribune.com.pk/story/2643746/big-tech-sounds-encryption-alarm-as-ai-fuels-cryptosecurity-fears",
+    "Big Tech sounds encryption alarm as AI fuels cryptosecurity fears"
+   ],
+   [
+    "Wired",
+    "3 Dec",
+    "https://www.wired.com/story/openai-and-anthropic-among-those-to-sound-big-alarm-over-global-cyber-security/",
+    "‘Do Not Ignore This’: Tech Giants Sound Urgent Alarm on New Threats to Encryption"
+   ],
+   [
+    "Livemint",
+    "3 Dec",
+    "https://www.livemint.com/companies/anthropics-ai-research-rattles-encryption-debate-why-amazon-google-and-openai-are-backing-us-warning-11796299619072.html",
+    "Anthropic's AI research rattles encryption debate: Why Amazon, Google and OpenAI are backing US warning"
+   ],
+   [
+    "Daily Mail",
+    "3 Dec",
+    "https://www.dailymail.com/sciencetech/article-16341551/Encryption-no-longer-safe-Anthropic.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+    "Encryption is no longer safe: Tech giants including Amazon, Anthropic, Apple and Google join forces to warn online key systems could be cracked"
+   ],
+   [
+    "Daily Mirror",
+    "3 Dec",
+    "https://www.mirror.co.uk/news/world-news/ai-threat-microsoft-google-amazon-37940030",
+    "Microsoft, Google, and Amazon among tech giants issuing urgent AI encryption threat warning - 'do not ignore this'"
+   ],
+   [
+    "Inc.com",
+    "3 Dec",
+    "https://www.inc.com/jason-aten/the-nsa-just-issued-an-urgent-warning-about-ai-the-biggest-tech-companies-agree/91446378",
+    "The NSA Just Issued an Urgent Warning About AI. The Biggest Tech Companies Agree"
+   ],
+   [
+    "The Hill",
+    "3 Dec",
+    "https://thehill.com/policy/technology/6256090-tech-firms-advanced-encryption-calls/",
+    "Tech giants press for advanced encryption adoption: ‘Do not ignore this’"
+   ],
+   [
+    "SecurityWeek",
+    "3 Dec",
+    "https://www.securityweek.com/governments-tech-giants-urge-faster-transition-to-post-quantum-cryptography/",
+    "Governments, Tech Giants Urge Faster Transition to Post-Quantum Cryptography"
+   ],
+   [
+    "Breitbart",
+    "3 Dec",
+    "https://www.breitbart.com/tech/2026/12/03/tech-giants-urge-rapid-shift-to-quantum-resistant-encryption-after-nsa-warning-on-ai/",
+    "Tech Giants Urge Rapid Shift to 'Quantum-Resistant' Encryption After NSA Warning on AI"
+   ],
+   [
+    "9to5Google",
+    "3 Dec",
+    "https://9to5google.com/2026/12/03/google-anthropic-openai-big-tech-encryption-push/",
+    "Google, Anthropic, OpenAI, more back joint statement in a push for upgraded encryption"
+   ],
+   [
+    "BBC News",
+    "3 Dec",
+    "https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no?at_medium=RSS&at_campaign=rss",
+    "Tech companies issue urgent call for advanced security over AI threat"
+   ],
+   [
+    "Dallas Express",
+    "3 Dec",
+    "https://dallasexpress.com/business-markets/nsa-eight-tech-giants-urge-encryption-upgrades-after-ai-discoveries/",
+    "NSA, Eight Tech Giants Urge Encryption Upgrades After AI Discoveries"
+   ],
+   [
+    "The Guardian",
+    "3 Dec",
+    "https://www.theguardian.com/business/live/2026/dec/03/tech-advanced-encryption-asian-shares-ftse-100-record-high-thames-water-live-news-updates",
+    "No 10 says UK has ‘some of strongest defences in world’ after tech giants’ encryption warning; Bitcoin tumbles most in four years – as it happened"
+   ],
+   [
+    "The Record",
+    "3 Dec",
+    "https://therecord.media/uk-cryptography-cyber-encryption",
+    "UK cyber agency confirms new encryption threat, separate from Anthropic research"
+   ],
+   [
+    "Slashdot",
+    "3 Dec",
+    "https://it.slashdot.org/story/26/12/03/0648257/us-tech-companies-tell-organizations-to-migrate-to-advanced-encryption-asap?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+    "US Tech Companies Tell Organizations To Migrate To Advanced Encryption ASAP"
+   ],
+   [
+    "Live Science",
+    "3 Dec",
+    "https://www.livescience.com/technology/quantum/is-post-quantum-cryptography-still-unhackable",
+    "Is post-quantum cryptography still 'unhackable'?"
+   ],
+   [
+    "The Conversation UK",
+    "3 Dec",
+    "https://theconversation.com/tech-companies-call-for-urgent-upgrade-to-advanced-encryption-how-worried-should-people-be-298278",
+    "Tech companies call for urgent upgrade to advanced encryption – how worried should people be?"
+   ],
+   [
+    "PBS NewsHour",
+    "3 Dec",
+    "https://www.pbs.org/newshour/nation/tech-companies-back-u-s-call-to-upgrade-encryption-systems-as-cybersecurity-fears-mount",
+    "Tech companies back U.S. call to upgrade encryption systems as cybersecurity fears mount"
+   ],
+   [
+    "Washington Post",
+    "3 Dec",
+    "https://www.washingtonpost.com/technology/2026/12/03/tech-giants-issue-urgent-warning-over-encryption-security/",
+    "What to make of the urgent warnings about encryption security"
+   ],
+   [
+    "Time",
+    "3 Dec",
+    "https://time.com/article/2026/12/03/encryption-ai-cybersecurity-concerns/",
+    "What to Know About the Growing AI Encryption Threat"
+   ],
+   [
+    "Ars Technica",
+    "3 Dec",
+    "https://arstechnica.com/security/2026/12/nsa-advises-immediate-transition-to-quantum-safe-crypto-what-you-should-know/",
+    "NSA advises immediate transition to quantum-safe crypto. What you should know."
+   ],
+   [
+    "CBS News",
+    "3 Dec",
+    "https://www.cbsnews.com/news/nsa-post-quantum-security-ai-quantum-computing/",
+    "NSA urges tech industry to prep for \"post-quantum\" security threats"
+   ],
+   [
+    "SiliconANGLE",
+    "3 Dec",
+    "https://siliconangle.com/2026/12/03/tech-giants-ai-labs-back-push-to-accelerate-post-quantum-cryptography-adoption/",
+    "Tech giants, AI labs back push to accelerate post-quantum cryptography adoption"
+   ],
+   [
+    "Taipei Times",
+    "4 Dec",
+    "https://www.taipeitimes.com/News/front/archives/2026/12/04/2003868851",
+    "Big Tech sounds encryption alarm as AI fuels fears"
+   ],
+   [
+    "End Time Headlines",
+    "4 Dec",
+    "https://endtimeheadlines.org/2026/12/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-national-security-systems/",
+    "NSA Advises Immediate Transition to Post-Quantum Cryptography to Protect National Security Systems"
+   ],
+   [
+    "NDTV",
+    "4 Dec",
+    "https://www.ndtv.com/artificial-intelligence/us-sounds-urgent-alarm-on-critical-systems-amid-encryption-breakthroughs-12410332#publisher=newsstand",
+    "US Sounds Urgent Alarm On Critical Systems Amid Encryption Breakthroughs"
+   ]
+  ],
+  "spotify-wrapped-2026-now-available-audio-twin": [
+   [
+    "Android Authority",
+    "2 Dec",
+    "https://www.androidauthority.com/spotify-messages-missing-bug-3742141/",
+    "Can’t use Spotify Messages? You’re not alone, and Spotify is looking into it"
+   ],
+   [
+    "HuffPost UK",
+    "2 Dec",
+    "https://www.huffingtonpost.co.uk/entry/why-spotify-wrapped-feels-inaccurate_uk_6b0feb2ce4b0d2eeb434a1bd",
+    "There's A Reason Your Spotify Wrapped 2026 Might Not Feel Accurate"
+   ],
+   [
+    "Daily Mail",
+    "2 Dec",
+    "https://www.dailymail.com/sciencetech/article-16338549/Spotify-Wrapped-2026-played-songs.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+    "Spotify Wrapped is out NOW: How to find your most played songs, artists and podcasts of 2026"
+   ],
+   [
+    "9to5Mac",
+    "2 Dec",
+    "https://9to5mac.com/2026/12/02/spotify-wrapped-2026/",
+    "Spotify Wrapped 2026 now available: Audio Twin, Listening Receipts, more"
+   ],
+   [
+    "9to5Google",
+    "2 Dec",
+    "https://9to5google.com/2026/12/02/spotify-wrapped-2026/",
+    "Spotify Wrapped 2026 rolls out with your ‘Audio Twin,’ more – here’s how to access it [Gallery]"
+   ],
+   [
+    "Mashable",
+    "2 Dec",
+    "https://mashable.com/life/spotify-wrapped-top-audiobooks-2026",
+    "Spotify Wrapped reveals the 10 most popular audiobooks of 2026"
+   ],
+   [
+    "Metro",
+    "3 Dec",
+    "https://metro.co.uk/2026/12/03/spotifys-audio-twins-anonymous-just-given-us-a-glimmer-hope-29834027/",
+    "Spotify’s audio twins are anonymous — but have they just given us a glimmer of hope?"
+   ],
+   [
+    "Inc.com",
+    "3 Dec",
+    "https://www.inc.com/kamya-marwah/spotify-wrapped-2026-copycat-recaps-shared-identity/91446282",
+    "Spotify Wrapped Still Wins Every December. Here’s Why Copycat Recaps Miss the Point"
+   ],
+   [
+    "TechCrunch",
+    "3 Dec",
+    "https://techcrunch.com/2026/12/03/sorry-folks-you-might-not-be-your-spotify-wrapped-audio-twins-twin/",
+    "Sorry, folks, you might not be your Spotify Wrapped Audio Twin’s twin"
+   ]
+  ],
+  "gaia-space-telescope-made-extraordinary-map-galaxy": [
+   [
+    "Science News",
+    "2 Dec",
+    "https://www.sciencenews.org/article/gaia-spotted-26-hidden-black-holes-star",
+    "Gaia has now spotted 26 hidden black holes by tracking stars"
+   ],
+   [
+    "New Scientist",
+    "2 Dec",
+    "https://www.newscientist.com/article/2601819-the-gaia-space-telescope-has-made-an-extraordinary-map-of-our-galaxy/?utm_campaign=RSS|NSNS&utm_content=space&utm_medium=RSS&utm_source=NSNS",
+    "The Gaia space telescope has made an extraordinary map of our galaxy"
+   ],
+   [
+    "Phys.org",
+    "2 Dec",
+    "https://phys.org/news/2026-12-billions-stars-revealed-latest-milky.html",
+    "Billions of stars are revealed in latest map of the Milky Way by the Gaia space telescope"
+   ],
+   [
+    "Daily Mail",
+    "2 Dec",
+    "https://www.dailymail.com/sciencetech/article-16338403/Scientists-release-incredible-map-universe.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+    "See the universe like NEVER before: Scientists release incredible map charting 2.8 billion stars, exoplanets, and dormant black holes"
+   ],
+   [
+    "Space.com",
+    "2 Dec",
+    "https://www.space.com/astronomy/heres-what-2-8-billion-stars-look-like-inside-gaia-spacecrafts-massive-new-map-of-the-universe-video",
+    "Here's what 2.8 billion stars look like: Inside Gaia spacecraft's massive new map of the universe (video)"
+   ],
+   [
+    "CNET",
+    "2 Dec",
+    "https://www.cnet.com/science/space/esa-gaia-release-most-detailed-milky-way-map/",
+    "The ESA’s Gaia Space Telescope Found 23 New Dormant Black Holes and an Exoplanet Nursery"
+   ],
+   [
+    "Live Science",
+    "2 Dec",
+    "https://www.livescience.com/space/astronomy/gaia-spacecrafts-largest-ever-map-of-the-milky-way-reveals-billions-of-stars-planets-and-black-holes-never-seen-before",
+    "Gaia spacecraft reveals largest-ever map of the Milky Way, charting billions of stars, planets and black holes"
+   ],
+   [
+    "PBS NewsHour",
+    "2 Dec",
+    "https://www.pbs.org/newshour/science/billions-of-stars-are-revealed-in-latest-map-of-the-milky-way-by-the-gaia-space-telescope",
+    "Billions of stars are revealed in latest map of the Milky Way by the Gaia space telescope"
+   ],
+   [
+    "Mashable",
+    "3 Dec",
+    "https://mashable.com/science/gaia-data-release-4-milky-way-3d-movie",
+    "The Milky Way used to be a snapshot. Now its a 3D movie."
+   ],
+   [
+    "The Express Tribune",
+    "3 Dec",
+    "https://tribune.com.pk/story/2643741/gaia-telescope-data-offers-most-extensive-survey-yet-of-the-milky-way",
+    "Gaia telescope data offers most extensive survey yet of the Milky Way"
+   ],
+   [
+    "Engadget",
+    "3 Dec",
+    "https://www.engadget.com/2334980/gaia-telescope-maps-thousands-of-possible-exoplanets-and-23-new-dormant-black-holes-in-the-milky-way/",
+    "Gaia telescope maps thousands of possible exoplanets and 23 new dormant black holes in the Milky Way"
+   ]
+  ]
+ },
+ "META": {
+  "editionId": "2026-12-04",
+  "dateLabel": "Friday 4 December 2026",
+  "range": "2–4 Dec",
+  "rangeLong": "2–4 December 2026",
+  "lastRun": "4 Dec 2026, 08:37",
+  "digest": [
+   "Alice Huang: Where is she and what to know about the woman in Nvidia CEO Jensen Huang’s scandal (WTTG - Fox 5 - DC)",
+   "NSA, Eight Tech Giants Urge Encryption Upgrades After AI Discoveries (Dallas Express)",
+   "David Jason Denies Online Allegations of Sexual Predator Claims (Channel 4 News)",
+   "Trump signs 63 pardons and commutations for drug charges and Clean Air Act violations (KSTP-TV)"
+  ],
+  "generated": "automatic",
+  "articlePolicy": "source-based-v1",
+  "writer": "local-qwen"
+ },
+ "LEGACY_IDS": {}
+}
