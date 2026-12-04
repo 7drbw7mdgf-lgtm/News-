@@ -80,7 +80,9 @@ The dedicated TradingView section (`?view=trading&workspace=tradingview`) loads 
 | Company prices, history, profiles | `assets/company-market-data.json` | Twelve Data / FMP, **only** when `PHEME_MARKET_DATA_PUBLIC_DISPLAY=approved` | `scripts/collect-company-markets.py` |
 | Company directory | `assets/companies.json` | Pheme's directory (name, exchange, sector) | `scripts/build-company-directory.py` |
 
-`.github/workflows/markets.yml` runs the collectors every six hours and redeploys when anything changes. Until the licence flag is approved, company price, technicals, financials, heatmap and movers panels say so rather than showing data; they fill in automatically once licensed data is published (see `docs/market-data-setup.md`).
+`.github/workflows/markets.yml` runs the collectors every six hours and redeploys when anything changes. Until the licence flag is approved, native company price, technicals, heatmap and movers panels say so rather than showing data; they fill in automatically once licensed data is published (see `docs/market-data-setup.md`).
+
+The Company → Financials panel embeds TradingView's Fundamental Data widget for the selected listing, with responsive sizing, attribution and a direct-site fallback. Any separately licensed profile metrics remain available. The widget does not require Pheme to store or redistribute vendor figures, and does not provide data to the Octal Engine. Coverage varies by listing.
 
 To extend the calendar, add events with a `sourceUrl` on the issuing body's own site; the check rejects other sources.
 
