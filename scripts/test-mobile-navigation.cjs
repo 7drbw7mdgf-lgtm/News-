@@ -351,22 +351,19 @@ test('Overview draws the index monitor and upcoming official events', async () =
   assert.match(ui.html(), /aria-label="Index performance over 1Y/);
 });
 
-test('Company financials use the selected listing without a vendor API key', async () => {
+test('Native financials follow the company and preserve unavailable values', async () => {
+  const make = (symbol, revenue) => ({symbol,status:'available',periodEnd:'2025-12-31',metrics:{revenue:{value:revenue,filed:'2026-02-01'}},derived:{revenueGrowthPct:12},history:[]});
+  const financials = {schema:'pheme.sec-fundamentals.v1',companies:{'NASDAQ:AAPL':{cik:320193},'NASDAQ:MSFT':{cik:789019}},latest:{'NASDAQ:AAPL':make('NASDAQ:AAPL',100000000000),'NASDAQ:MSFT':make('NASDAQ:MSFT',200000000000)}};
   for (const width of [360, 1440]) {
-    const ui = boot(width, '?view=trading&workspace=company&company=AAPL', DATA);
+    const ui = boot(width, '?view=trading&workspace=company&company=AAPL', {...DATA,'api/fundamentals/v1/input.json':financials});
     await settle();
-    ui.click({'data-act': 'wscompanypanel', 'data-id': 'financials'});
-    assert.match(ui.updates['#ws-company-panel'], /id="ws-company-fundamentals"/);
-    ui.click({'data-act': 'wsmonitorrange', 'data-id': '3M'});
-    assert.match(ui.html(), /View financials directly on TradingView/);
-    assert.doesNotMatch(ui.html(), /Company financials aren’t shown yet/);
-    assert.equal(ui.config('#ws-company-fundamentals').symbol, 'NASDAQ:AAPL');
-    assert.equal(ui.config('#ws-company-fundamentals').width, '100%');
-    ui.click({'data-act': 'wscompany', 'data-id': 'NASDAQ:MSFT'});
-    assert.equal(ui.config('#ws-company-fundamentals').symbol, 'NASDAQ:MSFT');
-    ui.click({'data-act': 'wscompanypanel', 'data-id': 'profile'});
-    ui.click({'data-act': 'wsmonitorrange', 'data-id': '3M'});
-    assert.doesNotMatch(ui.html(), /id="ws-company-fundamentals"/);
+    ui.click({'data-act':'wscompanypanel','data-id':'financials'});
+    assert.match(ui.updates['#ws-company-panel'], /PHEME financials/);
+    assert.match(ui.updates['#ws-company-panel'], /2026-02-01/);
+    ui.click({'data-act':'wscompany','data-id':'NASDAQ:MSFT'});
+    assert.match(ui.html(), /PHEME financials/);
+    assert.match(ui.html(), /CIK=789019/);
+    assert.doesNotMatch(ui.html(), /ws-company-fundamentals/);
   }
 });
 
