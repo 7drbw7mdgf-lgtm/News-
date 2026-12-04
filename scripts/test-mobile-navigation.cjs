@@ -313,7 +313,7 @@ test('existing Trading sections retain native charts', async () => {
   for (const section of ['overview', 'company', 'heatmap', 'movers', 'calendar', 'news', 'octal', 'map', 'discover']) {
     ui.click({'data-act': 'wstab', 'data-id': section});
     const html = ui.html();
-    assert.doesNotMatch(html, /id="ws-tradingview-chart"/, section);
+    assert.doesNotMatch(html, /tradingview-widget-container|embed-widget-/, section);
     assert.match(html, new RegExp('ws-panel-' + section), section);
   }
 });
@@ -354,24 +354,23 @@ test('Octal workspace renders server results rather than editable assumptions', 
   assert.doesNotMatch(ui.html(), /octal-scenario-form|rg-new-label|rg-coefficient/);
 });
 
-test('TradingView is a dedicated mobile and desktop workspace', async () => {
-  for (const width of [360, 1440]) {
-    const ui = boot(width, '?view=trading&workspace=tradingview', DATA);
+const DERIVED_MARKETS = {'api/markets/v1/derived.json':{schema:'pheme.market-derived.v1',companies:Object.fromEntries(['AAPL','NVDA','MSFT'].map(t=>['NASDAQ:'+t,{symbol:'NASDAQ:'+t,name:t,asOf:'2026-12-03',weeklyAverage:[{date:'2026-11-02',meanUSD:170},{date:'2026-11-09',meanUSD:175},{date:'2026-11-16',meanUSD:180},{date:'2026-11-23',meanUSD:185}],distanceFromSMA:{'20':2.5,'50':4,'200':null},rsi14:58.2,returns:{'1D':1.2,'1W':3,'1M':5,'3M':null,'1Y':null}}])),errors:{}}};
+
+test('Charts workspace draws native SVG with a company selector and preserves legacy routes', async () => {
+  for (const width of [360,1440]) {
+    const ui = boot(width, '?view=trading&workspace=tradingview&company=NVDA', {...DATA,...DERIVED_MARKETS});
     await settle();
     assert.match(ui.html(), /ws-panel-tradingview/);
-    assert.match(ui.html(), /Market data may be delayed/);
-    assert.match(ui.html(), /Open TradingView directly/);
-    assert.doesNotMatch(ui.html(), /Private Trading 212 account/);
-    const config = ui.config('#ws-tradingview-chart');
-    assert.equal(config.autosize, true);
-    assert.equal(config.symbol, 'NASDAQ:AAPL');
-    assert.equal(config.allow_symbol_change, true);
-    assert.equal(config.hide_side_toolbar, false);
-    assert.equal(config.timezone, 'Europe/London');
+    assert.match(ui.html(), /PHEME Charts/);
+    assert.match(ui.html(), /Nvidia weekly mean closing price/);
+    assert.match(ui.html(), /Trend and momentum/);
+    assert.doesNotMatch(ui.html(), /tradingview-widget-container|embed-widget-|<iframe/);
+    ui.select('NASDAQ:MSFT','ws-native-chart-company');
+    assert.match(ui.html(), /Microsoft weekly mean closing price/);
     ui.select('overview');
-    assert.doesNotMatch(ui.html(), /id="ws-tradingview-chart"/);
-    ui.back('?view=trading&workspace=tradingview');
-    assert.match(ui.html(), /ws-panel-tradingview/);
+    assert.doesNotMatch(ui.html(), /ws-native-chart-company/);
+    ui.back('?view=trading&workspace=tradingview&company=NVDA');
+    assert.match(ui.html(), /Nvidia weekly mean closing price/);
   }
 });
 
@@ -403,30 +402,25 @@ test('Native financials follow the company and preserve unavailable values', asy
   }
 });
 
-test('Company price and technical panels use attributed embeds when native prices are unavailable', async () => {
+test('Company price and technical panels use native derived data or explicit missing states', async () => {
   const ui = boot(1440, '?view=trading&workspace=company&company=AAPL', DATA);
   await settle();
-  assert.match(ui.html(), /data-act="wscompanypanel" data-id="profile" aria-pressed="true"/);
-  // The harness DOM does not reflect in-place panel swaps, so force a full render after switching.
-  const rerender = view => view.click({'data-act': 'wsmonitorrange', 'data-id': '3M'});
-  ui.click({'data-act': 'wscompanypanel', 'data-id': 'chart'});
+  const rerender = view => view.click({'data-act':'wsmonitorrange','data-id':'3M'});
+  ui.click({'data-act':'wscompanypanel','data-id':'chart'});
   rerender(ui);
-  assert.match(ui.html(), /Open AAPL price chart on TradingView/);
-  assert.equal(ui.config('#ws-company-market-widget').symbol, 'NASDAQ:AAPL');
-  assert.equal(ui.config('#ws-company-market-widget').allow_symbol_change, false);
+  assert.match(ui.html(), /Loading PHEME market analysis|No published market observations/);
   for (const width of [360,1440]) {
-    const nvda = boot(width, '?view=trading&workspace=company&company=NVDA&panel=technicals', DATA);
+    const nvda=boot(width,'?view=trading&workspace=company&company=NVDA&panel=technicals',{...DATA,...DERIVED_MARKETS});
     await settle();
-    assert.match(nvda.html(), /Open NVDA technicals on TradingView/);
-    assert.equal(nvda.config('#ws-company-market-widget').symbol, 'NASDAQ:NVDA');
-    assert.equal(nvda.config('#ws-company-market-widget').showIntervalTabs, true);
-    assert.equal(nvda.config('#ws-company-market-widget').interval, '1D');
-    assert.doesNotMatch(nvda.html(), /Technical indicators aren’t shown yet/);
+    assert.match(nvda.html(), /PHEME technical analysis/);
+    assert.match(nvda.html(), /58.2/);
+    assert.match(nvda.html(), /200-day average distance/);
+    assert.match(nvda.html(), /Unavailable/);
+    assert.doesNotMatch(nvda.html(), /Technical indicators aren’t shown yet|embed-widget-/);
     nvda.click({'data-act':'wscompany','data-id':'NASDAQ:MSFT'});
-    assert.equal(nvda.config('#ws-company-market-widget').symbol, 'NASDAQ:MSFT');
+    assert.match(nvda.html(), /PHEME technical analysis · NASDAQ:MSFT/);
     nvda.back('?view=trading&workspace=company&company=NVDA&panel=chart');
-    assert.equal(nvda.config('#ws-company-market-widget').symbol, 'NASDAQ:NVDA');
-    assert.equal(nvda.config('#ws-company-market-widget').allow_symbol_change, false);
+    assert.match(nvda.html(), /Nvidia weekly mean closing price/);
   }
   const licensed = boot(1440, '?view=trading&workspace=company&company=AAPL', Object.assign({}, DATA, {
     'assets/company-market-data.json': { status: 'available', quotes: { AAPL: { symbol: 'AAPL', name: 'Apple', price: 200, changePercent: 1.2, currency: 'USD', source: 'Twelve Data' } },
