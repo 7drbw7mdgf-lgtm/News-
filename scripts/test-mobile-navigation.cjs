@@ -351,6 +351,25 @@ test('Overview draws the index monitor and upcoming official events', async () =
   assert.match(ui.html(), /aria-label="Index performance over 1Y/);
 });
 
+test('Company financials use the selected listing without a vendor API key', async () => {
+  for (const width of [360, 1440]) {
+    const ui = boot(width, '?view=trading&workspace=company&company=AAPL', DATA);
+    await settle();
+    ui.click({'data-act': 'wscompanypanel', 'data-id': 'financials'});
+    assert.match(ui.updates['#ws-company-panel'], /id="ws-company-fundamentals"/);
+    ui.click({'data-act': 'wsmonitorrange', 'data-id': '3M'});
+    assert.match(ui.html(), /View financials directly on TradingView/);
+    assert.doesNotMatch(ui.html(), /Company financials aren’t shown yet/);
+    assert.equal(ui.config('#ws-company-fundamentals').symbol, 'NASDAQ:AAPL');
+    assert.equal(ui.config('#ws-company-fundamentals').width, '100%');
+    ui.click({'data-act': 'wscompany', 'data-id': 'NASDAQ:MSFT'});
+    assert.equal(ui.config('#ws-company-fundamentals').symbol, 'NASDAQ:MSFT');
+    ui.click({'data-act': 'wscompanypanel', 'data-id': 'profile'});
+    ui.click({'data-act': 'wsmonitorrange', 'data-id': '3M'});
+    assert.doesNotMatch(ui.html(), /id="ws-company-fundamentals"/);
+  }
+});
+
 test('Company price panels wait for licensed data instead of embedding a provider', async () => {
   const ui = boot(1440, '?view=trading&workspace=company&company=AAPL', DATA);
   await settle();
