@@ -619,7 +619,7 @@
     } else if (view === 'trading') {
       p.set('view', 'trading');
       if (opts.workspace && opts.workspace !== 'overview') p.set('workspace', opts.workspace);
-      if ((opts.workspace === 'company' || opts.workspace === 'octal') && opts.company) p.set('company', opts.company);
+      if ((opts.workspace === 'company' || opts.workspace === 'octal' || opts.workspace === 'tradingview') && opts.company) p.set('company', opts.company);
       if (opts.workspace === 'company' && opts.companyPanel && opts.companyPanel !== 'profile') p.set('panel', opts.companyPanel);
     } else {
       if (opts.topic && opts.topic !== 'all') p.set('topic', opts.topic);
@@ -686,7 +686,7 @@
       state.view = 'trading';
       state.marketWorkspaceTab = isMarketWorkspace(workspace) ? workspace : 'overview';
       var company = cleanSymbol(params.get('company'));
-      if (company && (state.marketWorkspaceTab === 'company' || state.marketWorkspaceTab === 'octal')) state.marketSelectedCompany = company;
+      if (company && (state.marketWorkspaceTab === 'company' || state.marketWorkspaceTab === 'octal' || state.marketWorkspaceTab === 'tradingview')) state.marketSelectedCompany = company;
       if (state.marketWorkspaceTab === 'company') {
         var requestedPanel = params.get('panel');
         state.marketCompanyPanel = ['profile','chart','technicals','financials'].indexOf(requestedPanel) !== -1 ? requestedPanel : 'profile';
@@ -1831,11 +1831,12 @@
       return MARKET_DIRECTORY.find(function (company) { return company.tv === name || company.name === name || company.ticker === name; });
     }).filter(Boolean);
     return saved.length ? saved.map(function (company) {
-      var quote = companyQuote(company.ticker);
+      var quote = company.tv === 'NASDAQ:'+company.ticker ? companyQuote(company.ticker) : null;
+      var analytics = derivedCompany(company);
       return '<div class="ws-watch-entry"><button type="button" class="ws-watch-row" data-act="wscompany" data-id="' + esc(company.tv) +
         '" aria-label="Open ' + esc(company.name) + ' company details"><strong>' + esc(company.ticker) + '</strong><span>' + esc(company.name) +
         '<small>' + esc(company.exchange) + ' · ' + esc(company.sector) + '</small></span>' +
-        (quote ? '<span class="ws-watch-price">' + marketNumber(quote.price) + '<em class="' + moveClass(quote.changePercent) + '">' + signedPct(quote.changePercent) + '</em></span>' : '') + '</button>' +
+        (quote ? '<span class="ws-watch-price">' + marketNumber(quote.price) + '<em class="' + moveClass(quote.changePercent) + '">' + signedPct(quote.changePercent) + '</em></span>' : analytics && Number.isFinite(analytics.returns?.['1D']) ? '<span class="ws-watch-price"><em class="' + moveClass(analytics.returns['1D']) + '">' + signedPct(analytics.returns['1D'],1) + '</em><small>Daily return · ' + esc(analytics.asOf) + '</small></span>' : '') + '</button>' +
         '<button type="button" class="ws-watch-remove" data-act="wsremove" data-id="' + esc(company.tv) +
         '" aria-label="Remove ' + esc(company.name) + ' from watchlist" title="Remove from watchlist">×</button></div>';
     }).join('') : '<p class="ws-empty">Your watchlist is empty. Search for a company to add it.</p>';
@@ -1915,6 +1916,7 @@
   var calendarData = null, calendarState = 'idle';
   var companyMarketState = 'idle';
   var fundamentalsFeed = null, fundamentalsState = 'idle';
+  var derivedMarketFeed = null, derivedMarketState = 'idle';
   var octalNews = null, octalNewsState = 'idle', octalNewsRequest = 0;
   var FX_CODES = ['GBP', 'USD', 'EUR', 'JPY', 'CHF', 'CAD', 'AUD', 'INR'];
   var FX_PAIRS = [['GBP','USD'], ['EUR','GBP'], ['EUR','USD'], ['USD','JPY'], ['GBP','EUR'], ['USD','CHF'], ['AUD','USD'], ['USD','CAD'], ['USD','INR'], ['USD','CNY']];
@@ -1948,6 +1950,13 @@
         fundamentalsFeed = d; fundamentalsState = 'ready';
       }, function () { fundamentalsState = 'error'; });
     }
+    if (derivedMarketState === 'idle') {
+      derivedMarketState = 'loading';
+      load('api/markets/v1/derived.json', function(d) {
+        if (!d || d.schema !== 'pheme.market-derived.v1' || !d.companies) throw new Error('derived markets');
+        derivedMarketFeed = d; derivedMarketState = 'ready';
+      }, function() { derivedMarketState = 'error'; });
+    }
     if (companyMarketState === 'idle') {
       companyMarketState = 'loading';
       load('assets/company-market-data.json', function (d) {
@@ -1957,6 +1966,13 @@
     }
   }
 
+  function derivedCompany(company) {
+    return derivedMarketFeed && Object.hasOwn(derivedMarketFeed.companies, company.tv) ? derivedMarketFeed.companies[company.tv] : null;
+  }
+  function derivedSource(row) {
+    return '<p class="ws-note">PHEME calculations from split-adjusted historical daily bars supplied by <a href="https://getmarkethistory.com/docs/guides/historical-stock-market-data" target="_blank" rel="noopener noreferrer">Market History</a>. Last observation: ' + esc(row.asOf) + '. Not live; no raw price series republished.' +
+      (derivedMarketFeed.errors && derivedMarketFeed.errors[row.symbol] ? ' Latest refresh failed; retained previous analysis.' : '') + '</p>';
+  }
   function companyDataLicensed() { return !!(companyMarketData && companyMarketData.status === 'available'); }
   function companyQuote(ticker) { return companyDataLicensed() && companyMarketData.quotes && companyMarketData.quotes[ticker] || null; }
   function companyHistory(ticker) {
@@ -2176,7 +2192,7 @@
       var d = recent[i].close - recent[i - 1].close;
       if (d > 0) gain += d; else loss -= d;
     }
-    if (!loss) return 100;
+    if (!loss) return gain ? 100 : 50;
     return 100 - 100 / (1 + gain / loss);
   }
   function factList(rows) {
@@ -2192,10 +2208,10 @@
 
   function companyFundamentalsHtml(company) {
     var data = fundamentalsFeed && fundamentalsFeed.latest[company.tv];
-    var link = 'https://www.tradingview.com/symbols/' + encodeURIComponent(company.tv.replace(':', '-')) + '/financials-overview/';
+    var link = 'https://www.sec.gov/edgar/search/';
     if (!data || data.status !== 'available') return '<p class="ws-note">' +
       (fundamentalsState === 'loading' ? 'Loading annual SEC filings…' : 'Native annual financial data unavailable for this listing.') +
-      ' <a href="' + esc(link) + '" target="_blank" rel="noopener noreferrer">View external financials</a>.</p>';
+      ' <a href="' + esc(link) + '" target="_blank" rel="noopener noreferrer">Search official SEC filings</a>.</p>';
     var labels = {revenue:'Revenue',netIncome:'Net income',operatingIncome:'Operating income',operatingCashFlow:'Operating cash flow',capitalExpenditure:'Capital expenditure',assets:'Total assets',liabilities:'Total liabilities',equity:'Shareholders’ equity',cash:'Cash and equivalents',dilutedEPS:'Diluted EPS'};
     var money = function(v) { return Number.isFinite(v) ? 'USD ' + bigNumber(v) : '—'; };
     var percent = function(v) { return Number.isFinite(v) ? v.toFixed(1) + '%' : '—'; };
@@ -2214,45 +2230,23 @@
   }
 
   function companyMarketWidgetHtml(company, technical) {
-    var link = 'https://www.tradingview.com/symbols/' + encodeURIComponent(company.tv.replace(':', '-')) + (technical ? '/technicals/' : '/');
-    return '<div id="ws-company-market-widget" style="width:100%;min-width:0;height:' + (technical ? '480px' : 'clamp(420px,65vh,690px)') + '"></div>' +
-      '<p class="ws-note">Market data and ' + (technical ? 'technical ratings' : 'price charts') + ' displayed directly by TradingView. Exchange coverage and delays vary. ' +
-      '<a href="' + esc(link) + '" target="_blank" rel="noopener noreferrer">Open ' + esc(company.ticker) + ' ' + (technical ? 'technicals' : 'price chart') + ' on TradingView</a> if the widget is unavailable. Display only; no machine-readable price feed.</p>';
-  }
-
-  function mountCompanyMarketWidget() {
-    var host = app.querySelector('#ws-company-market-widget');
-    if (!host) return;
-    var company = selectedMarketCompany(), technical = state.marketCompanyPanel === 'technicals';
-    var link = 'https://www.tradingview.com/symbols/' + encodeURIComponent(company.tv.replace(':', '-')) + (technical ? '/technicals/' : '/');
-    var container = document.createElement('div');
-    container.className = 'tradingview-widget-container';
-    container.style.width = '100%';
-    container.style.height = '100%';
-    var view = document.createElement('div');
-    view.className = 'tradingview-widget-container__widget';
-    view.style.width = '100%';
-    view.style.height = 'calc(100% - 32px)';
-    container.appendChild(view);
-    var attribution = document.createElement('div');
-    attribution.className = 'tradingview-widget-copyright';
-    attribution.innerHTML = '<a href="' + esc(link) + '" target="_blank" rel="noopener nofollow noreferrer"><span class="blue-text">' + esc(company.ticker) + (technical ? ' technical analysis' : ' chart') + '</span></a> <span class="trademark">by TradingView</span>';
-    container.appendChild(attribution);
-    var script = document.createElement('script');
-    script.type = 'text/javascript';
-    script.async = true;
-    script.src = 'https://s3.tradingview.com/external-embedding/embed-widget-' + (technical ? 'technical-analysis' : 'advanced-chart') + '.js';
-    script.textContent = JSON.stringify(technical ? {
-      symbol: company.tv, colorTheme: 'light', displayMode: 'multiple', isTransparent: false,
-      locale: 'en', interval: '1D', disableInterval: false, showIntervalTabs: true, width: '100%', height: '100%'
-    } : {
-      symbol: company.tv, autosize: true, interval: 'D', timezone: 'Europe/London',
-      theme: 'light', style: '1', locale: 'en', allow_symbol_change: false,
-      hide_side_toolbar: false, hide_top_toolbar: false, hide_legend: false,
-      hide_volume: false, withdateranges: true, save_image: true, studies: []
-    });
-    host.replaceChildren(container);
-    container.appendChild(script);
+    var data = derivedCompany(company);
+    if (!data) return '<p class="ws-empty">' + (derivedMarketState === 'loading' ? 'Loading PHEME market analysis…' : 'No published market observations for ' + esc(company.tv) + '.') + '</p><p class="ws-note">Native chart and indicator calculations require source observations. No estimated prices are shown.</p>';
+    var display = function(v) { return Number.isFinite(v) ? signedPct(v,1) : 'Unavailable'; };
+    var change = function(v) { return Number.isFinite(v) ? '<span class="' + moveClass(v) + '">' + display(v) + '</span>' : 'Unavailable'; };
+    if (technical) {
+      var sma = data.distanceFromSMA || {}, returns = data.returns || {};
+      return '<div class="ws-kicker">PHEME technical analysis · ' + esc(company.tv) + '</div><h3>Trend and momentum</h3>' +
+        factList([['20-day average distance',change(sma['20'])],['50-day average distance',change(sma['50'])],['200-day average distance',change(sma['200'])],
+          ['RSI (14 days)',Number.isFinite(data.rsi14) ? data.rsi14.toFixed(1) + (data.rsi14 >= 70 ? ' · overbought zone' : data.rsi14 <= 30 ? ' · oversold zone' : '') : 'Unavailable'],
+          ['Latest daily return',change(returns['1D'])],['5-session return',change(returns['1W'])],['21-session return',change(returns['1M'])],['252-session return',change(returns['1Y'])]]) + derivedSource(data);
+    }
+    var weekly = (data.weeklyAverage || []).filter(function(p){return typeof p.date === 'string' && /^\d{4}-\d{2}-\d{2}$/.test(p.date) && Number.isFinite(p.meanUSD);}).map(function(p){return {date:p.date,close:p.meanUSD};});
+    var points = pointsSince(weekly, PERIOD_DAYS[state.monitorRange] || 91);
+    return '<div class="ws-kicker">PHEME price trends · ' + esc(company.tv) + '</div><h3>Weekly mean closing price · USD, rounded</h3>' +
+      rangeButtons('wsmonitorrange', state.monitorRange, ['1M','3M','6M','1Y']) + priceChart(points, company.name + ' weekly mean closing price') +
+      factList([['Latest daily return',change((data.returns || {})['1D'])],['21-session return',change((data.returns || {})['1M'])],['252-session return',change((data.returns || {})['1Y'])]]) +
+      '<p class="ws-note">Completed multi-session weekly averages, rounded to whole dollars; not daily quotes or tradeable prices.</p>' + derivedSource(data);
   }
 
   function companyPanel(company) {
@@ -2332,16 +2326,17 @@
       // Positive means the pound bought more of that currency over the period.
       return { label: 'GBP/' + c, sub: 'Pound vs ' + c, change: periodChange(fxSeries('GBP', c), period) };
     }) : [];
-    var quotes = companyDataLicensed() ? Object.keys(companyMarketData.quotes || {}).map(function (t) {
-      var q = companyMarketData.quotes[t];
-      return { id: t, act: 'wscompany', label: t, sub: q.name, change: q.changePercent };
-    }) : [];
+    var quotes = LICENSED_SYMBOLS.map(function(t) {
+      var c = findMarketCompany('NASDAQ:'+t), h = companyHistory(t), d = c && derivedCompany(c);
+      var change = h ? periodChange(h,period) : d && d.returns && d.returns[period];
+      return {id:'NASDAQ:'+t,act:'wscompany',label:t,sub:c ? c.name : t,change:change};
+    }).filter(function(q){return Number.isFinite(q.change);});
     return '<div class="ws-toolbar"><p>Colour shows the change over the period: <span class="is-up">green rose</span>, <span class="is-down">red fell</span>. Stronger colour means a bigger move (±3% or more is darkest).</p>' +
       rangeButtons('wsheatrange', period, ['1D', '1W', '1M', '3M']) + '</div>' +
       '<div class="ws-grid">' +
       widget('Stock indices', 'Completed daily closes', heatTiles(indices), 'ws-span-12') +
       widget('The pound against other currencies', 'ECB reference rates', fx.length ? heatTiles(fx) : currencyTable(), 'ws-span-12') +
-      widget('Companies', 'Daily move', quotes.length ? heatTiles(quotes) : licenceNotice('Company price moves'), 'ws-span-12') +
+      widget('Companies', 'Historical returns · selected period; derived session returns when licensed closes are unavailable', quotes.length ? heatTiles(quotes) + '<p class="ws-note">Derived observations: Market History; not live.</p>' : '<p class="ws-empty">No company return observations available.</p>', 'ws-span-12') +
       '</div>' + sourceLine();
   }
 
@@ -2370,14 +2365,16 @@
     }).join('') + '</ol>';
   }
   function marketWorkspaceMovers() {
-    var quotes = companyDataLicensed() ? Object.keys(companyMarketData.quotes || {}).map(function (t) { return companyMarketData.quotes[t]; })
-      .filter(function (q) { return Number.isFinite(q.changePercent); }).sort(function (a, b) { return b.changePercent - a.changePercent; }) : [];
+    var quotes = LICENSED_SYMBOLS.map(function(t){
+      var c = findMarketCompany('NASDAQ:'+t), h = companyHistory(t), d = c && derivedCompany(c);
+      return {symbol:t,name:c ? c.name : t,changePercent:h ? periodChange(h,'1D') : d && d.returns && d.returns['1D'],asOf:h ? h[h.length-1].date : d && d.asOf};
+    }).filter(function(q){return Number.isFinite(q.changePercent);}).sort(function(a,b){return b.changePercent-a.changePercent;});
     return '<div class="ws-grid">' +
       widget('Biggest moves', 'Latest daily change, indices and currencies', moversList(), 'ws-span-5') +
       widget('Cross rates', 'Derived from ECB euro reference rates', crossRateMatrix(), 'ws-span-7') +
-      widget('Company movers', 'Gainers and fallers', quotes.length ? '<ol class="ws-movers">' + quotes.map(function (q) {
-        return '<li><span class="ws-mover-name">' + esc(q.symbol) + '<small>' + esc(q.name) + '</small></span><span></span><strong class="' + moveClass(q.changePercent) + '">' + signedPct(q.changePercent) + '</strong></li>';
-      }).join('') + '</ol>' : licenceNotice('Company gainers and fallers'), 'ws-span-12') +
+      widget('Company movers', 'Historical daily returns · not live', quotes.length ? '<ol class="ws-movers">' + quotes.map(function (q) {
+        return '<li><span class="ws-mover-name">' + esc(q.symbol) + '<small>' + esc(q.name) + ' · ' + esc(q.asOf || '') + '</small></span><span></span><strong class="' + moveClass(q.changePercent) + '">' + signedPct(q.changePercent) + '</strong></li>';
+      }).join('') + '</ol>' : '<p class="ws-empty">No company return observations available.</p>', 'ws-span-12') +
       '</div>' + sourceLine();
   }
 
@@ -2515,7 +2512,7 @@
       }).join('') + (licensed ? '<th scope="col" class="num">Price</th>' : '') + '<th scope="col"><span class="sr-only">Watchlist</span></th></tr></thead><tbody>' +
       rows.map(function (c) {
         var watched = state.marketWatch.indexOf(c.tv) !== -1 || state.marketWatch.indexOf(c.name) !== -1;
-        var q = licensed && companyQuote(c.ticker);
+        var q = licensed && c.tv === 'NASDAQ:'+c.ticker && companyQuote(c.ticker);
         return '<tr><td><button type="button" class="ws-link-button ws-ticker" data-act="wscompany" data-id="' + esc(c.tv) + '">' + esc(c.ticker) + '</button></td>' +
           '<td><button type="button" class="ws-link-button" data-act="wscompany" data-id="' + esc(c.tv) + '">' + esc(c.name) + '</button></td><td>' + esc(c.exchange) + '</td><td>' + esc(c.sector) + '</td>' +
           (licensed ? '<td class="num">' + (q ? marketNumber(q.price) : '—') + '</td>' : '') +
@@ -2533,45 +2530,18 @@
   }
 
   function marketWorkspaceTradingView() {
-    return widget('TradingView', 'Interactive price charts, indicators and drawing tools. Market data may be delayed by the exchange.',
-      '<div id="ws-tradingview-chart" style="height:clamp(440px,72vh,800px);width:100%;min-width:0"></div>' +
-      '<p class="ws-note">Chart data supplied by TradingView. Display only; not an Octal Engine data feed or a Trading 212 order interface. ' +
-      '<a href="https://www.tradingview.com/chart/" target="_blank" rel="noopener noreferrer">Open TradingView directly</a> if the chart is blocked.</p>', 'ws-tradingview');
-  }
-
-  function mountTradingViewChart() {
-    var host = app.querySelector('#ws-tradingview-chart');
-    if (!host) return;
-    var container = document.createElement('div');
-    container.className = 'tradingview-widget-container';
-    container.style.width = '100%';
-    container.style.height = '100%';
-    var chart = document.createElement('div');
-    chart.className = 'tradingview-widget-container__widget';
-    chart.style.width = '100%';
-    chart.style.height = 'calc(100% - 32px)';
-    container.appendChild(chart);
-    var attribution = document.createElement('div');
-    attribution.className = 'tradingview-widget-copyright';
-    attribution.innerHTML = '<a href="https://www.tradingview.com/" rel="noopener nofollow noreferrer" target="_blank"><span class="blue-text">Market charts</span></a> <span class="trademark">by TradingView</span>';
-    container.appendChild(attribution);
-    var script = document.createElement('script');
-    script.type = 'text/javascript';
-    script.src = 'https://s3.tradingview.com/external-embedding/embed-widget-advanced-chart.js';
-    script.async = true;
-    script.textContent = JSON.stringify({
-      autosize: true, symbol: 'NASDAQ:AAPL', interval: 'D', timezone: 'Europe/London',
-      theme: 'light', style: '1', locale: 'en', allow_symbol_change: true,
-      hide_side_toolbar: false, hide_top_toolbar: false, hide_legend: false,
-      hide_volume: false, withdateranges: true, save_image: true,
-      calendar: false, details: false, hotlist: false, studies: [], compareSymbols: []
-    });
-    container.appendChild(script);
-    host.replaceChildren(container);
+    var company = selectedMarketCompany();
+    var choices = LICENSED_SYMBOLS.map(function(t){return findMarketCompany('NASDAQ:'+t);}).filter(Boolean);
+    if (!choices.some(function(c){return c.tv===company.tv;})) choices.unshift(company);
+    var select = '<label for="ws-native-chart-company">Company</label> <select id="ws-native-chart-company" aria-label="Chart company">' +
+      choices.map(function(c){return '<option value="' + esc(c.tv) + '"' + (c.tv===company.tv ? ' selected' : '') + '>' + esc(c.name+' · '+c.ticker) + '</option>';}).join('') + '</select>';
+    var history = company.tv === 'NASDAQ:'+company.ticker ? companyHistory(company.ticker) : null;
+    var price = history ? rangeButtons('wsmonitorrange', state.monitorRange, ['1M','3M','6M','1Y']) + priceChart(pointsSince(history, PERIOD_DAYS[state.monitorRange] || 91),company.name+' daily closes') + '<p class="ws-note">Licensed historical daily closes · not live.</p>' : companyMarketWidgetHtml(company,false);
+    return widget('PHEME Charts', 'Native stock charts and technical analysis', '<div class="ws-toolbar">' + select + '</div>' + price + (history ? '' : companyMarketWidgetHtml(company,true)), 'ws-native-charts');
   }
 
   var MARKET_WORKSPACES = [
-    {id:'overview',label:'Overview'}, {id:'tradingview',label:'TradingView'}, {id:'company',label:'Company'},
+    {id:'overview',label:'Overview'}, {id:'tradingview',label:'Charts'}, {id:'company',label:'Company'},
     {id:'heatmap',label:'Heatmap'}, {id:'movers',label:'Movers & FX'}, {id:'calendar',label:'Calendar'},
     {id:'news',label:'News'}, {id:'octal',label:'Octal Engine'}, {id:'map',label:'World map'}, {id:'discover',label:'Discover'}
   ];
@@ -4207,8 +4177,6 @@
     mountPublisherMap();
     mountExchangeMap();
     enhanceMarketWidgets();
-    mountTradingViewChart();
-    mountCompanyMarketWidget();
     updateReadProgress();
     if (opts && opts.focus) {
       var el = document.getElementById(opts.focus);
@@ -4237,6 +4205,11 @@
       state.discover[event.target.id === 'ws-discover-exchange' ? 'exchange' : 'sector'] = event.target.value;
       state.discover.page = 0;
       refreshDiscoverResults();
+      return;
+    }
+    if (event.target?.id === 'ws-native-chart-company' && state.marketWorkspaceTab === 'tradingview') {
+      var chartCompany = findMarketCompany(event.target.value);
+      if (chartCompany) { state.marketSelectedCompany = chartCompany.tv; render({focus:'ws-native-chart-company'}); }
       return;
     }
     if (event.target?.id === 'ws-octal-company' && state.marketWorkspaceTab === 'octal') {
@@ -4325,7 +4298,6 @@
         var companyPanelBox = app.querySelector('#ws-company-panel');
         if (companyPanelBox) {
           companyPanelBox.innerHTML = companyPanel(selectedMarketCompany());
-          mountCompanyMarketWidget();
         } else render();
         break;
       case 'wsmonitorrange':
