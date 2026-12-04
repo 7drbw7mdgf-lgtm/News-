@@ -354,23 +354,37 @@ test('Octal workspace renders server results rather than editable assumptions', 
   assert.doesNotMatch(ui.html(), /octal-scenario-form|rg-new-label|rg-coefficient/);
 });
 
-const DERIVED_MARKETS = {'api/markets/v1/derived.json':{schema:'pheme.market-derived.v1',companies:Object.fromEntries(['AAPL','NVDA','MSFT'].map(t=>['NASDAQ:'+t,{symbol:'NASDAQ:'+t,name:t,asOf:'2026-12-03',weeklyAverage:[{date:'2026-11-02',meanUSD:170},{date:'2026-11-09',meanUSD:175},{date:'2026-11-16',meanUSD:180},{date:'2026-11-23',meanUSD:185}],distanceFromSMA:{'20':2.5,'50':4,'200':null},rsi14:58.2,returns:{'1D':1.2,'1W':3,'1M':5,'3M':null,'1Y':null}}])),errors:{}}};
+// IEX fixtures. Shard numbers come from scripts/build-iex-site.py (FNV-1a % 128): AAPL 11, MSFT 115, NVDA 86.
+const IEX_DATES = Array.from({length: 260}, (_, i) => new Date(Date.UTC(2025, 11, 1) + i * 86400000).toISOString().slice(0, 10));
+const iexBars = (start, step, split) => IEX_DATES.map((d, i) => { const c = +(start + i * step) / (split && i >= split ? 10 : 1); return [i, c, c + 1, c - 1, c, 50000 + i, 300]; });
+const iexMeta = {schema:'pheme.iex-daily.v1', attribution:'Data provided for free by IEX.', asOf: IEX_DATES[259], firstDate: IEX_DATES[0], tradingDays: 260};
+const IEX_MARKETS = {
+  'api/markets/v1/iex/index.json': {...iexMeta, shards:128, symbols:{
+    AAPL:{tv:'NASDAQ:AAPL',date:IEX_DATES[259],close:359,trades:900,returns:{'1D':0.28,'1W':1.4,'1M':6.2,'3M':20.1}},
+    NVDA:{tv:'NASDAQ:NVDA',date:IEX_DATES[259],close:15.9,trades:900,returns:{'1D':-4.2,'1W':2}},
+    MSFT:{tv:'NASDAQ:MSFT',date:IEX_DATES[259],close:400,trades:50,returns:{'1D':9.9}}}},
+  'api/markets/v1/iex/shard-011.json': {...iexMeta, shard:11, dates:IEX_DATES, symbols:{AAPL:{tv:'NASDAQ:AAPL', bars:iexBars(100, 1), possibleSplits:[]}}},
+  'api/markets/v1/iex/shard-086.json': {...iexMeta, shard:86, dates:IEX_DATES, symbols:{NVDA:{tv:'NASDAQ:NVDA', bars:iexBars(1000, 1, 200), possibleSplits:[IEX_DATES[200]]}}},
+  'api/markets/v1/iex/shard-115.json': {...iexMeta, shard:115, dates:IEX_DATES, symbols:{}}
+};
 
-test('Charts workspace draws native SVG with a company selector and preserves legacy routes', async () => {
+test('Charts workspace draws IEX daily closes with a company selector and preserves legacy routes', async () => {
   for (const width of [360,1440]) {
-    const ui = boot(width, '?view=trading&workspace=tradingview&company=NVDA', {...DATA,...DERIVED_MARKETS});
+    const ui = boot(width, '?view=trading&workspace=tradingview&company=NVDA', {...DATA,...IEX_MARKETS});
     await settle();
     assert.match(ui.html(), /ws-panel-tradingview/);
     assert.match(ui.html(), /PHEME Charts/);
-    assert.match(ui.html(), /Nvidia weekly mean closing price/);
-    assert.match(ui.html(), /Trend and momentum/);
-    assert.doesNotMatch(ui.html(), /tradingview-widget-container|embed-widget-|<iframe/);
-    ui.select('NASDAQ:MSFT','ws-native-chart-company');
-    assert.match(ui.html(), /Microsoft weekly mean closing price/);
+    assert.match(ui.html(), /aria-label="Nvidia daily closes on IEX"/);
+    assert.match(ui.html(), /possible share split/);
+    assert.match(ui.html(), /Data provided for free by IEX\. By accessing or using IEX Historical Data, you agree to the <a href="https:\/\/www\.iex\.io\/legal\/hist-data-terms"/);
+    assert.doesNotMatch(ui.html(), /tradingview-widget-container|embed-widget-|<iframe|Market History/);
+    ui.select('NASDAQ:AAPL','ws-native-chart-company');
+    await settle();
+    assert.match(ui.html(), /aria-label="Apple daily closes on IEX"/);
     ui.select('overview');
     assert.doesNotMatch(ui.html(), /ws-native-chart-company/);
     ui.back('?view=trading&workspace=tradingview&company=NVDA');
-    assert.match(ui.html(), /Nvidia weekly mean closing price/);
+    assert.match(ui.html(), /aria-label="Nvidia daily closes on IEX"/);
   }
 });
 
@@ -402,26 +416,33 @@ test('Native financials follow the company and preserve unavailable values', asy
   }
 });
 
-test('Company price and technical panels use native derived data or explicit missing states', async () => {
-  const ui = boot(1440, '?view=trading&workspace=company&company=AAPL', DATA);
-  await settle();
+test('Company price and technical panels use IEX history or explicit missing states', async () => {
   const rerender = view => view.click({'data-act':'wsmonitorrange','data-id':'3M'});
-  ui.click({'data-act':'wscompanypanel','data-id':'chart'});
-  rerender(ui);
-  assert.match(ui.html(), /Loading PHEME market analysis|No published market observations/);
+  const empty = boot(1440, '?view=trading&workspace=company&company=AAPL&panel=chart', DATA);
+  await settle();
+  assert.match(empty.html(), /Loading IEX price history|still collecting IEX price history/);
   for (const width of [360,1440]) {
-    const nvda=boot(width,'?view=trading&workspace=company&company=NVDA&panel=technicals',{...DATA,...DERIVED_MARKETS});
+    const nvda = boot(width,'?view=trading&workspace=company&company=NVDA&panel=technicals',{...DATA,...IEX_MARKETS});
     await settle();
-    assert.match(nvda.html(), /PHEME technical analysis/);
-    assert.match(nvda.html(), /58.2/);
-    assert.match(nvda.html(), /200-day average distance/);
-    assert.match(nvda.html(), /Unavailable/);
-    assert.doesNotMatch(nvda.html(), /Technical indicators aren’t shown yet|embed-widget-/);
+    assert.match(nvda.html(), /Technical analysis · NASDAQ:NVDA/);
+    assert.match(nvda.html(), /Last trade on IEX/);
+    assert.match(nvda.html(), /Calculated by Pheme from 60 daily sessions/, 'indicators start after the possible split');
+    assert.match(nvda.html(), /200-day average<\/dt><dd>Needs 200 sessions/);
+    assert.doesNotMatch(nvda.html(), /Market History|embed-widget-/);
     nvda.click({'data-act':'wscompany','data-id':'NASDAQ:MSFT'});
-    assert.match(nvda.html(), /PHEME technical analysis · NASDAQ:MSFT/);
+    await settle();
+    assert.match(nvda.html(), /No IEX trades recorded for MSFT in the 260 trading days/);
     nvda.back('?view=trading&workspace=company&company=NVDA&panel=chart');
-    assert.match(nvda.html(), /Nvidia weekly mean closing price/);
+    await settle();
+    assert.match(nvda.html(), /aria-label="Nvidia daily closes on IEX"/);
   }
+  const aapl = boot(1440, '?view=trading&workspace=company&company=AAPL&panel=technicals', {...DATA,...IEX_MARKETS});
+  await settle();
+  assert.match(aapl.html(), /200-day average<\/dt><dd>\d/);
+  assert.match(aapl.html(), /RSI \(14 days\)<\/dt><dd>100\.0 · overbought zone/);
+  const lse = boot(1440, '?view=trading&workspace=company&company=LSE:SHEL&panel=chart', {...DATA,...IEX_MARKETS});
+  await settle();
+  assert.match(lse.html(), /covers US-listed companies/);
   const licensed = boot(1440, '?view=trading&workspace=company&company=AAPL', Object.assign({}, DATA, {
     'assets/company-market-data.json': { status: 'available', quotes: { AAPL: { symbol: 'AAPL', name: 'Apple', price: 200, changePercent: 1.2, currency: 'USD', source: 'Twelve Data' } },
       history: { AAPL: Array.from({length: 60}, (_, i) => ({ date: new Date(Date.UTC(2026, 8, 1 + i)).toISOString().slice(0, 10), close: 150 + i })) }, profiles: {} }
@@ -430,9 +451,19 @@ test('Company price and technical panels use native derived data or explicit mis
   licensed.click({'data-act': 'wscompanypanel', 'data-id': 'chart'});
   rerender(licensed);
   assert.match(licensed.html(), /<svg class="ws-chart"[^>]*aria-label="Apple daily closes"/);
-  licensed.click({'data-act': 'wscompanypanel', 'data-id': 'technicals'});
-  rerender(licensed);
-  assert.match(licensed.html(), /20-day average/);
+});
+
+test('Movers, heatmap and watchlist use the IEX index', async () => {
+  const movers = boot(1440, '?view=trading&workspace=movers', {...DATA,...IEX_MARKETS});
+  await settle();
+  const html = movers.html();
+  assert.match(html, /Biggest risers/);
+  assert.match(html, /data-id="NASDAQ:AAPL">AAPL<\/button>/);
+  assert.doesNotMatch(html, /data-id="NASDAQ:MSFT">MSFT</, 'fewer than 200 IEX trades: excluded');
+  const heat = boot(1440, '?view=trading&workspace=heatmap', {...DATA,...IEX_MARKETS});
+  await settle();
+  heat.click({'data-act':'wsheatrange','data-id':'1M'});
+  assert.match(heat.html(), /AAPL<\/span><strong>\+6\.20%/);
 });
 
 test('Calendar lists only official sources and filters by region and type', async () => {

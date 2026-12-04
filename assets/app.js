@@ -1832,11 +1832,11 @@
     }).filter(Boolean);
     return saved.length ? saved.map(function (company) {
       var quote = company.tv === 'NASDAQ:'+company.ticker ? companyQuote(company.ticker) : null;
-      var analytics = derivedCompany(company);
+      var iex = iexRow(company), iexDay = iex && iex.returns && iex.returns['1D'];
       return '<div class="ws-watch-entry"><button type="button" class="ws-watch-row" data-act="wscompany" data-id="' + esc(company.tv) +
         '" aria-label="Open ' + esc(company.name) + ' company details"><strong>' + esc(company.ticker) + '</strong><span>' + esc(company.name) +
         '<small>' + esc(company.exchange) + ' · ' + esc(company.sector) + '</small></span>' +
-        (quote ? '<span class="ws-watch-price">' + marketNumber(quote.price) + '<em class="' + moveClass(quote.changePercent) + '">' + signedPct(quote.changePercent) + '</em></span>' : analytics && Number.isFinite(analytics.returns?.['1D']) ? '<span class="ws-watch-price"><em class="' + moveClass(analytics.returns['1D']) + '">' + signedPct(analytics.returns['1D'],1) + '</em><small>Daily return · ' + esc(analytics.asOf) + '</small></span>' : '') + '</button>' +
+        (quote ? '<span class="ws-watch-price">' + marketNumber(quote.price) + '<em class="' + moveClass(quote.changePercent) + '">' + signedPct(quote.changePercent) + '</em></span>' : iex ? '<span class="ws-watch-price">' + marketNumber(iex.close) + (Number.isFinite(iexDay) ? '<em class="' + moveClass(iexDay) + '">' + signedPct(iexDay) + '</em>' : '') + '<small>IEX · ' + esc(marketDate(iex.date)) + '</small></span>' : '') + '</button>' +
         '<button type="button" class="ws-watch-remove" data-act="wsremove" data-id="' + esc(company.tv) +
         '" aria-label="Remove ' + esc(company.name) + ' from watchlist" title="Remove from watchlist">×</button></div>';
     }).join('') : '<p class="ws-empty">Your watchlist is empty. Search for a company to add it.</p>';
@@ -1916,7 +1916,53 @@
   var calendarData = null, calendarState = 'idle';
   var companyMarketState = 'idle';
   var fundamentalsFeed = null, fundamentalsState = 'idle';
-  var derivedMarketFeed = null, derivedMarketState = 'idle';
+  /* IEX daily history: Pheme's own US stock bars, built from IEX's free historical data
+     (scripts/collect-iex-history.py -> scripts/build-iex-site.py). Trades on IEX only. */
+  var IEX_SHARDS = 128, IEX_TERMS = 'https://www.iex.io/legal/hist-data-terms';
+  var iexIndex = null, iexIndexState = 'idle', iexShards = Object.create(null), iexShardState = Object.create(null);
+  var US_EXCHANGE = /^(NASDAQ|NYSE|AMEX|CBOE):/;
+  function fnv1a32(text) {
+    var hash = 0x811c9dc5, bytes = unescape(encodeURIComponent(text));
+    for (var i = 0; i < bytes.length; i++) hash = Math.imul(hash ^ bytes.charCodeAt(i), 0x01000193) >>> 0;
+    return hash >>> 0;
+  }
+  function iexSymbolFor(company) { return company && US_EXCHANGE.test(company.tv || '') ? company.tv.split(':')[1] : null; }
+  function iexRow(company) {
+    var symbol = iexSymbolFor(company);
+    return symbol && iexIndex && Object.hasOwn(iexIndex.symbols, symbol) ? iexIndex.symbols[symbol] : null;
+  }
+  function loadIexShard(n) {
+    if (iexShardState[n]) return;
+    iexShardState[n] = 'loading';
+    fetch('api/markets/v1/iex/shard-' + String(n).padStart(3, '0') + '.json' + buildCacheSuffix(), { cache: 'no-cache' })
+      .then(function (r) { if (!r.ok) throw new Error('iex shard'); return r.json(); })
+      .then(function (d) {
+        if (!d || d.schema !== 'pheme.iex-daily.v1' || !Array.isArray(d.dates) || !d.symbols) throw new Error('iex shard');
+        iexShards[n] = d; iexShardState[n] = 'ready';
+      })
+      .catch(function () { iexShardState[n] = 'error'; })
+      .finally(function () { if (state.view === 'trading' && !state.reading && !state.publisherArticle) render(); });
+  }
+  /* {points, sinceSplit, split} for a company; 'loading' while its shard downloads; null when absent. */
+  function iexHistory(company) {
+    var symbol = iexSymbolFor(company);
+    if (!symbol) return null;
+    var n = fnv1a32(symbol) % IEX_SHARDS;
+    if (iexShardState[n] !== 'ready') { loadIexShard(n); return iexShardState[n] === 'error' ? null : 'loading'; }
+    var shard = iexShards[n], entry = Object.hasOwn(shard.symbols, symbol) ? shard.symbols[symbol] : null;
+    if (!entry || !Array.isArray(entry.bars) || !entry.bars.length) return null;
+    var points = entry.bars.map(function (b) { return { date: shard.dates[b[0]], open: b[1], high: b[2], low: b[3], close: b[4], volume: b[5], trades: b[6] }; })
+      .filter(function (p) { return typeof p.date === 'string' && Number.isFinite(p.close) && p.close > 0; });
+    var split = (entry.possibleSplits || []).filter(function (d) { return typeof d === 'string'; }).pop() || null;
+    return { points: points, sinceSplit: split ? points.filter(function (p) { return p.date >= split; }) : points, split: split };
+  }
+  function iexAttribution() {
+    return '<p class="ws-note ws-iex-credit">Data provided for free by IEX. By accessing or using IEX Historical Data, you agree to the <a href="' + IEX_TERMS + '" target="_blank" rel="noopener noreferrer">IEX Historical Data Terms of Use</a>.</p>';
+  }
+  function iexCaveat(history) {
+    return '<p class="ws-note">Last trade on IEX in the regular session (IEX handles about 2–3% of US trading), so it can differ slightly from the official close. ' +
+      'Next-day data, not live. Not adjusted for dividends.' + (history && history.split ? ' A possible share split on ' + esc(marketDate(history.split, true)) + ' means earlier prices aren’t comparable, so charts and indicators start from that date.' : '') + '</p>';
+  }
   var octalNews = null, octalNewsState = 'idle', octalNewsRequest = 0;
   var FX_CODES = ['GBP', 'USD', 'EUR', 'JPY', 'CHF', 'CAD', 'AUD', 'INR'];
   var FX_PAIRS = [['GBP','USD'], ['EUR','GBP'], ['EUR','USD'], ['USD','JPY'], ['GBP','EUR'], ['USD','CHF'], ['AUD','USD'], ['USD','CAD'], ['USD','INR'], ['USD','CNY']];
@@ -1950,12 +1996,12 @@
         fundamentalsFeed = d; fundamentalsState = 'ready';
       }, function () { fundamentalsState = 'error'; });
     }
-    if (derivedMarketState === 'idle') {
-      derivedMarketState = 'loading';
-      load('api/markets/v1/derived.json', function(d) {
-        if (!d || d.schema !== 'pheme.market-derived.v1' || !d.companies) throw new Error('derived markets');
-        derivedMarketFeed = d; derivedMarketState = 'ready';
-      }, function() { derivedMarketState = 'error'; });
+    if (iexIndexState === 'idle') {
+      iexIndexState = 'loading';
+      load('api/markets/v1/iex/index.json', function (d) {
+        if (!d || d.schema !== 'pheme.iex-daily.v1' || !d.symbols) throw new Error('iex index');
+        iexIndex = d; iexIndexState = 'ready';
+      }, function () { iexIndexState = 'error'; });
     }
     if (companyMarketState === 'idle') {
       companyMarketState = 'loading';
@@ -1966,13 +2012,6 @@
     }
   }
 
-  function derivedCompany(company) {
-    return derivedMarketFeed && Object.hasOwn(derivedMarketFeed.companies, company.tv) ? derivedMarketFeed.companies[company.tv] : null;
-  }
-  function derivedSource(row) {
-    return '<p class="ws-note">PHEME calculations from split-adjusted historical daily bars supplied by <a href="https://getmarkethistory.com/docs/guides/historical-stock-market-data" target="_blank" rel="noopener noreferrer">Market History</a>. Last observation: ' + esc(row.asOf) + '. Not live; no raw price series republished.' +
-      (derivedMarketFeed.errors && derivedMarketFeed.errors[row.symbol] ? ' Latest refresh failed; retained previous analysis.' : '') + '</p>';
-  }
   function companyDataLicensed() { return !!(companyMarketData && companyMarketData.status === 'available'); }
   function companyQuote(ticker) { return companyDataLicensed() && companyMarketData.quotes && companyMarketData.quotes[ticker] || null; }
   function companyHistory(ticker) {
@@ -2230,23 +2269,34 @@
   }
 
   function companyMarketWidgetHtml(company, technical) {
-    var data = derivedCompany(company);
-    if (!data) return '<p class="ws-empty">' + (derivedMarketState === 'loading' ? 'Loading PHEME market analysis…' : 'No published market observations for ' + esc(company.tv) + '.') + '</p><p class="ws-note">Native chart and indicator calculations require source observations. No estimated prices are shown.</p>';
-    var display = function(v) { return Number.isFinite(v) ? signedPct(v,1) : 'Unavailable'; };
-    var change = function(v) { return Number.isFinite(v) ? '<span class="' + moveClass(v) + '">' + display(v) + '</span>' : 'Unavailable'; };
-    if (technical) {
-      var sma = data.distanceFromSMA || {}, returns = data.returns || {};
-      return '<div class="ws-kicker">PHEME technical analysis · ' + esc(company.tv) + '</div><h3>Trend and momentum</h3>' +
-        factList([['20-day average distance',change(sma['20'])],['50-day average distance',change(sma['50'])],['200-day average distance',change(sma['200'])],
-          ['RSI (14 days)',Number.isFinite(data.rsi14) ? data.rsi14.toFixed(1) + (data.rsi14 >= 70 ? ' · overbought zone' : data.rsi14 <= 30 ? ' · oversold zone' : '') : 'Unavailable'],
-          ['Latest daily return',change(returns['1D'])],['5-session return',change(returns['1W'])],['21-session return',change(returns['1M'])],['252-session return',change(returns['1Y'])]]) + derivedSource(data);
+    if (!iexSymbolFor(company)) return '<p class="ws-empty">Pheme’s price history covers US-listed companies (from IEX). ' + esc(company.name) + ' is listed on ' + esc(company.exchange) + '.</p>';
+    var history = iexHistory(company);
+    if (history === 'loading') return '<p class="ws-empty">Loading IEX price history…</p>';
+    if (!history || history.sinceSplit.length < 2) {
+      var days = iexIndex && iexIndex.tradingDays;
+      return '<p class="ws-empty">' + (days ? 'No IEX trades recorded for ' + esc(company.ticker) + ' in the ' + days + ' trading days Pheme has collected.' : 'Pheme is still collecting IEX price history. It fills in a little more after each trading day.') + '</p>' + iexAttribution();
     }
-    var weekly = (data.weeklyAverage || []).filter(function(p){return typeof p.date === 'string' && /^\d{4}-\d{2}-\d{2}$/.test(p.date) && Number.isFinite(p.meanUSD);}).map(function(p){return {date:p.date,close:p.meanUSD};});
-    var points = pointsSince(weekly, PERIOD_DAYS[state.monitorRange] || 91);
-    return '<div class="ws-kicker">PHEME price trends · ' + esc(company.tv) + '</div><h3>Weekly mean closing price · USD, rounded</h3>' +
-      rangeButtons('wsmonitorrange', state.monitorRange, ['1M','3M','6M','1Y']) + priceChart(points, company.name + ' weekly mean closing price') +
-      factList([['Latest daily return',change((data.returns || {})['1D'])],['21-session return',change((data.returns || {})['1M'])],['252-session return',change((data.returns || {})['1Y'])]]) +
-      '<p class="ws-note">Completed multi-session weekly averages, rounded to whole dollars; not daily quotes or tradeable prices.</p>' + derivedSource(data);
+    var pts = history.sinceSplit, last = pts[pts.length - 1], dayMove = periodChange(pts, '1D');
+    if (technical) {
+      var year = pointsSince(pts, 366);
+      var hi = Math.max.apply(null, year.map(function (p) { return p.high || p.close; })), lo = Math.min.apply(null, year.map(function (p) { return p.low || p.close; }));
+      var vs = function (n) { var m = sma(pts, n); return Number.isFinite(m) ? marketNumber(m) + ' <span class="' + moveClass(last.close - m) + '">' + (last.close >= m ? 'above' : 'below') + '</span>' : 'Needs ' + n + ' sessions'; };
+      var r = rsi(pts, 14);
+      var ret = function (label) { var v = periodChange(pts, label); return Number.isFinite(v) ? '<span class="' + moveClass(v) + '">' + signedPct(v) + '</span>' : 'Not enough history yet'; };
+      return '<div class="ws-kicker">Technical analysis · ' + esc(company.tv) + '</div><h3>Trend and momentum</h3>' +
+        factList([
+          ['Last trade on IEX', marketNumber(last.close) + ' <small>' + esc(marketDate(last.date, true)) + '</small>'], ['20-day average', vs(20)], ['50-day average', vs(50)], ['200-day average', vs(200)],
+          ['RSI (14 days)', Number.isFinite(r) ? r.toFixed(1) + (r >= 70 ? ' · overbought zone' : r <= 30 ? ' · oversold zone' : '') : 'Needs 15 sessions'],
+          ['High in period shown', marketNumber(hi)], ['Low in period shown', marketNumber(lo)],
+          ['1 week', ret('1W')], ['1 month', ret('1M')], ['1 year', ret('1Y')],
+          ['IEX volume (latest)', Number(last.volume || 0).toLocaleString('en-GB') + ' shares']
+        ]) + '<p class="ws-note">Calculated by Pheme from ' + pts.length + ' daily sessions. Indicators describe past prices; they are not advice.</p>' + iexCaveat(history) + iexAttribution();
+    }
+    var shown = pointsSince(pts, PERIOD_DAYS[state.monitorRange] || 91);
+    return '<div class="ws-price-head"><strong>' + marketNumber(last.close) + ' <small>USD</small></strong>' +
+      '<span class="' + moveClass(dayMove) + '">' + signedPct(dayMove) + ' on the day</span><span>Last trade on IEX · ' + esc(marketDate(last.date, true)) + '</span></div>' +
+      rangeButtons('wsmonitorrange', state.monitorRange, ['1M', '3M', '6M', '1Y']) + priceChart(shown, company.name + ' daily closes on IEX') +
+      iexCaveat(history) + iexAttribution();
   }
 
   function companyPanel(company) {
@@ -2326,17 +2376,18 @@
       // Positive means the pound bought more of that currency over the period.
       return { label: 'GBP/' + c, sub: 'Pound vs ' + c, change: periodChange(fxSeries('GBP', c), period) };
     }) : [];
-    var quotes = LICENSED_SYMBOLS.map(function(t) {
-      var c = findMarketCompany('NASDAQ:'+t), h = companyHistory(t), d = c && derivedCompany(c);
-      var change = h ? periodChange(h,period) : d && d.returns && d.returns[period];
-      return {id:'NASDAQ:'+t,act:'wscompany',label:t,sub:c ? c.name : t,change:change};
-    }).filter(function(q){return Number.isFinite(q.change);});
+    var quotes = heatmapCompanies().map(function (c) {
+      var h = c.tv === 'NASDAQ:' + c.ticker ? companyHistory(c.ticker) : null, row = iexRow(c);
+      var change = h ? periodChange(h, period) : row && row.returns ? row.returns[period] : NaN;
+      return { id: c.tv, act: 'wscompany', label: c.ticker, sub: c.name, change: change };
+    }).filter(function (q) { return Number.isFinite(q.change); });
     return '<div class="ws-toolbar"><p>Colour shows the change over the period: <span class="is-up">green rose</span>, <span class="is-down">red fell</span>. Stronger colour means a bigger move (±3% or more is darkest).</p>' +
       rangeButtons('wsheatrange', period, ['1D', '1W', '1M', '3M']) + '</div>' +
       '<div class="ws-grid">' +
       widget('Stock indices', 'Completed daily closes', heatTiles(indices), 'ws-span-12') +
       widget('The pound against other currencies', 'ECB reference rates', fx.length ? heatTiles(fx) : currencyTable(), 'ws-span-12') +
-      widget('Companies', 'Historical returns · selected period; derived session returns when licensed closes are unavailable', quotes.length ? heatTiles(quotes) + '<p class="ws-note">Derived observations: Market History; not live.</p>' : '<p class="ws-empty">No company return observations available.</p>', 'ws-span-12') +
+      widget('Companies', 'Your watchlist and large US companies · change over the selected period, from IEX trades', quotes.length ? heatTiles(quotes) + iexAttribution() :
+        '<p class="ws-empty">' + (iexIndexState === 'loading' ? 'Loading IEX price history…' : 'Company moves appear once Pheme has collected enough IEX trading days.') + '</p>', 'ws-span-12') +
       '</div>' + sourceLine();
   }
 
@@ -2364,17 +2415,39 @@
         '<span class="ws-mover-bar"><i class="' + moveClass(m.change) + '" style="width:' + w.toFixed(1) + '%"></i></span><strong class="' + moveClass(m.change) + '">' + signedPct(m.change) + '</strong></li>';
     }).join('') + '</ol>';
   }
+  function heatmapCompanies() {
+    var seen = Object.create(null), list = [];
+    state.marketWatch.concat(LICENSED_SYMBOLS.map(function (t) { return 'NASDAQ:' + t; })).forEach(function (id) {
+      var c = findMarketCompany(id) || MARKET_DIRECTORY.find(function (x) { return x.name === id || x.ticker === id; });
+      if (c && !seen[c.tv]) { seen[c.tv] = true; list.push(c); }
+    });
+    return list.slice(0, 18);
+  }
+  /* Biggest risers and fallers on IEX's latest session, among companies with enough IEX trades to be meaningful. */
+  function iexMovers(limit) {
+    if (!iexIndex || !iexIndex.asOf) return [];
+    var rows = Object.keys(iexIndex.symbols).map(function (symbol) {
+      var row = iexIndex.symbols[symbol];
+      return { symbol: symbol, tv: row.tv, close: row.close, change: row.returns && row.returns['1D'], ok: row.date === iexIndex.asOf && row.trades >= 200 };
+    }).filter(function (r) { return r.ok && Number.isFinite(r.change); });
+    rows.sort(function (a, b) { return b.change - a.change; });
+    return { up: rows.slice(0, limit), down: rows.slice(-limit).reverse() };
+  }
+  function moverRows(rows) {
+    return '<ol class="ws-movers">' + rows.map(function (q) {
+      var c = findMarketCompany(q.tv);
+      return '<li><span class="ws-mover-name"><button type="button" class="ws-link-button" data-act="wscompany" data-id="' + esc(q.tv) + '">' + esc(q.symbol) + '</button><small>' + esc(c ? c.name : q.tv) + ' · ' + marketNumber(q.close) + '</small></span><span></span><strong class="' + moveClass(q.change) + '">' + signedPct(q.change) + '</strong></li>';
+    }).join('') + '</ol>';
+  }
   function marketWorkspaceMovers() {
-    var quotes = LICENSED_SYMBOLS.map(function(t){
-      var c = findMarketCompany('NASDAQ:'+t), h = companyHistory(t), d = c && derivedCompany(c);
-      return {symbol:t,name:c ? c.name : t,changePercent:h ? periodChange(h,'1D') : d && d.returns && d.returns['1D'],asOf:h ? h[h.length-1].date : d && d.asOf};
-    }).filter(function(q){return Number.isFinite(q.changePercent);}).sort(function(a,b){return b.changePercent-a.changePercent;});
+    var movers = iexMovers(8);
     return '<div class="ws-grid">' +
       widget('Biggest moves', 'Latest daily change, indices and currencies', moversList(), 'ws-span-5') +
       widget('Cross rates', 'Derived from ECB euro reference rates', crossRateMatrix(), 'ws-span-7') +
-      widget('Company movers', 'Historical daily returns · not live', quotes.length ? '<ol class="ws-movers">' + quotes.map(function (q) {
-        return '<li><span class="ws-mover-name">' + esc(q.symbol) + '<small>' + esc(q.name) + ' · ' + esc(q.asOf || '') + '</small></span><span></span><strong class="' + moveClass(q.changePercent) + '">' + signedPct(q.changePercent) + '</strong></li>';
-      }).join('') + '</ol>' : '<p class="ws-empty">No company return observations available.</p>', 'ws-span-12') +
+      (movers.up && movers.up.length ?
+        widget('Biggest risers', 'US companies · IEX session of ' + esc(marketDate(iexIndex.asOf, true)) + ' · at least 200 IEX trades', moverRows(movers.up), 'ws-span-6') +
+        widget('Biggest fallers', 'Same session and threshold', moverRows(movers.down) + iexAttribution(), 'ws-span-6') :
+        widget('Company movers', 'US companies, from IEX trades', '<p class="ws-empty">' + (iexIndexState === 'loading' ? 'Loading IEX price history…' : 'Company movers appear once Pheme has collected IEX trading days.') + '</p>', 'ws-span-12')) +
       '</div>' + sourceLine();
   }
 
@@ -2531,7 +2604,7 @@
 
   function marketWorkspaceTradingView() {
     var company = selectedMarketCompany();
-    var choices = LICENSED_SYMBOLS.map(function(t){return findMarketCompany('NASDAQ:'+t);}).filter(Boolean);
+    var choices = heatmapCompanies().filter(function (c) { return iexSymbolFor(c); });
     if (!choices.some(function(c){return c.tv===company.tv;})) choices.unshift(company);
     var select = '<label for="ws-native-chart-company">Company</label> <select id="ws-native-chart-company" aria-label="Chart company">' +
       choices.map(function(c){return '<option value="' + esc(c.tv) + '"' + (c.tv===company.tv ? ' selected' : '') + '>' + esc(c.name+' · '+c.ticker) + '</option>';}).join('') + '</select>';

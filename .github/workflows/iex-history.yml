@@ -1,0 +1,55 @@
+name: Collect IEX daily stock history
+
+# IEX publishes each trading day's TOPS file the next day (T+1), free.
+# Each run fills in missing days newest-first, so the first runs also backfill.
+on:
+  schedule:
+    - cron: '17 10,16,22 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - scripts/collect-iex-history.py
+      - .github/workflows/iex-history.yml
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: pheme-iex-history
+  cancel-in-progress: false
+
+jobs:
+  collect:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 175
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Collect missing trading days from IEX HIST
+        run: python3 scripts/collect-iex-history.py --max-days 25 --budget-minutes 140
+      - name: Validate stored history
+        run: python3 scripts/collect-iex-history.py --check
+      - name: Commit new trading days
+        id: commit
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add data/iex/days
+          if git diff --cached --quiet; then echo 'No new trading days.'; exit 0; fi
+          git commit -m "Add IEX daily history ($(git diff --cached --name-only | wc -l) days) [skip ci]"
+          for i in 1 2 3 4 5; do
+            if git pull --rebase origin main && git push origin HEAD:main; then echo 'pushed=true' >> "$GITHUB_OUTPUT"; exit 0; fi
+            sleep 10
+          done
+          exit 1
+      - name: Publish
+        if: steps.commit.outputs.pushed == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: gh workflow run deploy-website.yml --ref main
