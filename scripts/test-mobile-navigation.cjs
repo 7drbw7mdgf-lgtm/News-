@@ -403,7 +403,7 @@ test('Native financials follow the company and preserve unavailable values', asy
   }
 });
 
-test('Company price panels wait for licensed data instead of embedding a provider', async () => {
+test('Company price and technical panels use attributed embeds when native prices are unavailable', async () => {
   const ui = boot(1440, '?view=trading&workspace=company&company=AAPL', DATA);
   await settle();
   assert.match(ui.html(), /data-act="wscompanypanel" data-id="profile" aria-pressed="true"/);
@@ -411,7 +411,23 @@ test('Company price panels wait for licensed data instead of embedding a provide
   const rerender = view => view.click({'data-act': 'wsmonitorrange', 'data-id': '3M'});
   ui.click({'data-act': 'wscompanypanel', 'data-id': 'chart'});
   rerender(ui);
-  assert.match(ui.html(), /Share prices aren’t shown yet/);
+  assert.match(ui.html(), /Open AAPL price chart on TradingView/);
+  assert.equal(ui.config('#ws-company-market-widget').symbol, 'NASDAQ:AAPL');
+  assert.equal(ui.config('#ws-company-market-widget').allow_symbol_change, false);
+  for (const width of [360,1440]) {
+    const nvda = boot(width, '?view=trading&workspace=company&company=NVDA&panel=technicals', DATA);
+    await settle();
+    assert.match(nvda.html(), /Open NVDA technicals on TradingView/);
+    assert.equal(nvda.config('#ws-company-market-widget').symbol, 'NASDAQ:NVDA');
+    assert.equal(nvda.config('#ws-company-market-widget').showIntervalTabs, true);
+    assert.equal(nvda.config('#ws-company-market-widget').interval, '1D');
+    assert.doesNotMatch(nvda.html(), /Technical indicators aren’t shown yet/);
+    nvda.click({'data-act':'wscompany','data-id':'NASDAQ:MSFT'});
+    assert.equal(nvda.config('#ws-company-market-widget').symbol, 'NASDAQ:MSFT');
+    nvda.back('?view=trading&workspace=company&company=NVDA&panel=chart');
+    assert.equal(nvda.config('#ws-company-market-widget').symbol, 'NASDAQ:NVDA');
+    assert.equal(nvda.config('#ws-company-market-widget').allow_symbol_change, false);
+  }
   const licensed = boot(1440, '?view=trading&workspace=company&company=AAPL', Object.assign({}, DATA, {
     'assets/company-market-data.json': { status: 'available', quotes: { AAPL: { symbol: 'AAPL', name: 'Apple', price: 200, changePercent: 1.2, currency: 'USD', source: 'Twelve Data' } },
       history: { AAPL: Array.from({length: 60}, (_, i) => ({ date: new Date(Date.UTC(2026, 8, 1 + i)).toISOString().slice(0, 10), close: 150 + i })) }, profiles: {} }
