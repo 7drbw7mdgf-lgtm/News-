@@ -1910,6 +1910,7 @@
   var calendarData = null, calendarState = 'idle';
   var companyMarketState = 'idle';
   var fundamentalsFeed = null, fundamentalsState = 'idle';
+  var octalNews = null, octalNewsState = 'idle', octalNewsRequest = 0;
   var FX_CODES = ['GBP', 'USD', 'EUR', 'JPY', 'CHF', 'CAD', 'AUD', 'INR'];
   var FX_PAIRS = [['GBP','USD'], ['EUR','GBP'], ['EUR','USD'], ['USD','JPY'], ['GBP','EUR'], ['USD','CHF'], ['AUD','USD'], ['USD','CAD'], ['USD','INR'], ['USD','CNY']];
   var SERIES_COLOURS = ['#2F5D50', '#B5651D', '#5B6FA8', '#9C4F7D'];
@@ -2538,27 +2539,76 @@
       'src="https://pheme-reader-api-production.up.railway.app/trading212/widget"></iframe></section>';
   }
 
+  function loadOctalNews(force) {
+    if (octalNewsState === 'loading' || (!force && octalNewsState !== 'idle')) return;
+    octalNewsState = 'loading';
+    var request = ++octalNewsRequest;
+    fetch('https://pheme-reader-api-production.up.railway.app/v1/octal-news', {credentials:'omit',cache:'no-store'})
+      .then(function(r) { if (!r.ok) throw new Error('Octal feed unavailable'); return r.json(); })
+      .then(function(data) {
+        if (data.schema !== 'pheme.octal-news.v1' || !Array.isArray(data.inferences) || !Array.isArray(data.links)) throw new Error('Invalid Octal feed');
+        if (request === octalNewsRequest) { octalNews = data; octalNewsState = 'ready'; }
+      }).catch(function() { if (request === octalNewsRequest) octalNewsState = 'error'; })
+      .finally(function() { if (state.view === 'trading' && state.marketWorkspaceTab === 'octal' && !state.reading && !state.publisherArticle) render(); });
+  }
+
+  function octalSource(row) {
+    var url = safeExternalUrl(row.url);
+    return (url ? '<a href="' + esc(url) + '" target="_blank" rel="noopener noreferrer">' + esc(row.headline || 'Source article') + '</a>' : esc(row.headline || 'Source article')) +
+      '<small class="ws-note"> · ' + esc(row.publisher || '') + ' · ' + esc(row.published || '') + '</small>';
+  }
+
+  function octalNewsPanels() {
+    if (!octalNews) {
+      var unavailable = '<p class="ws-empty" role="status">' + (octalNewsState === 'error' ? 'Backend news intelligence unavailable. No example data substituted.' : 'Loading the backend news analysis…') + '</p>';
+      return {signals:unavailable,evidence:unavailable,resources:unavailable};
+    }
+    var d = octalNews;
+    var labels = {supported:'Supported',filtered:'Filtered',contested:'Contested',unknown:'Unknown',blocked:'Blocked'};
+    var score = function(n){return Number.isInteger(n) && n >= 0 && n <= 7 ? esc(n) + '/7' : 'Unknown';};
+    var signals = '<p class="ws-note" role="status">Backend snapshot: ' + esc(d.generatedAt) + ' · ' + esc(d.articleCount) + ' recent articles · ' + esc(d.evaluatedArticleCount) + ' automatic inferences' +
+      (d.claimsTruncated ? ' · bounded shortlist' : '') + (octalNewsState === 'error' || d.status === 'degraded' ? ' · refresh degraded; showing last available analysis' : '') + '</p>';
+    signals += d.inferences.length ? d.inferences.map(function(row){
+      var inf = row.inference || {};
+      return '<article class="ws-octal-record"><h3>' + octalSource(row) + '</h3><p><strong>' + esc(labels[inf.status] || inf.status || 'Unknown') +
+        '</strong> · Octal evidence: ' + score(inf.octalResult) + '</p><p class="ws-note">' + esc(inf.reason || '') + '</p></article>';
+    }).join('') : '<p class="ws-empty">No qualifying economic propositions in the current news window.</p>';
+    var evidence = d.inferences.flatMap(function(row){return row.propositions || [];}).map(function(p){
+      return '<article class="ws-octal-record"><h3>' + esc(p.key) + '</h3><p>' + esc(p.status) + ' · ' + score(p.octalCorroboration) + ' · ' + esc(p.supportingPublishers) + ' supporting / ' + esc(p.contradictingPublishers) + ' contradicting publishers</p>' +
+      '<details><summary>Source evidence</summary>' + [p.anchor].concat(p.supporting || [],p.contradicting || [],p.qualified || []).filter(Boolean).map(function(row){return '<p>' + octalSource(row) + '</p>';}).join('') + '</details></article>';
+    }).join('') || '<p class="ws-empty">No eligible claims extracted.</p>';
+    var resources = Object.values(d.resources || {}).filter(function(r){return r.articles && r.articles.length;}).map(function(r){
+      return '<article class="ws-octal-record"><h3>' + esc(r.node) + '</h3><p>' + esc(r.status) + ' · ' + esc(r.direction || 'Direction unknown') + ' · ' + score(r.octalCorroboration) + '</p><details><summary>Publisher reports</summary>' +
+        r.articles.map(function(row){return '<p>' + octalSource(row) + '</p>';}).join('') + '</details></article>';
+    }).join('') || '<p class="ws-empty">No resource signals extracted.</p>';
+    resources += '<h3>Reported dependencies</h3>' + (d.links.length ? d.links.map(function(link){return '<article class="ws-octal-record"><strong>' + esc(link.source) + ' → ' + esc(link.target) + '</strong><p class="ws-note">Reported candidate · ' + esc(link.publisherCount) + ' publisher(s) · magnitude unknown</p>' + (link.evidence || []).map(function(row){return '<p>' + octalSource(row) + '</p>';}).join('') + '</article>';}).join('') : '<p class="ws-empty">No explicit resource dependency candidates extracted.</p>');
+    resources += '<p class="ws-note">' + esc(d.scenario && d.scenario.reason || 'No calibrated cost scenario available.') + '</p>';
+    return {signals:signals,evidence:evidence,resources:resources};
+  }
+
   function marketWorkspaceOctal() {
+    loadOctalNews(false);
+    var news = octalNewsPanels();
     var company = selectedMarketCompany();
     var choices = LICENSED_SYMBOLS.map(function(ticker) { return findMarketCompany('NASDAQ:' + ticker); }).filter(Boolean);
     if (!choices.some(function(c) { return c.tv === company.tv; })) choices.unshift(company);
     var sections = [
-      ['ws-octal-signals','Signals & scenarios'], ['ws-octal-broker','Trading 212'],
-      ['ws-octal-evidence','Evidence & replay'], ['ws-octal-resources','Resource network'],
+      ['ws-octal-signals','Automatic inference'], ['ws-octal-broker','Trading 212'],
+      ['ws-octal-evidence','Source evidence'], ['ws-octal-resources','Resource network'],
       ['ws-octal-financials','Company financials']
     ];
     return '<div class="ws-octal-hub"><header class="ws-widget ws-octal-intro"><div class="ws-kicker">PHEME-8 · Research workspace</div>' +
-      '<h2>Octal Engine</h2><p>Inspect economic evidence, resource dependencies, company filings and hypothetical cost scenarios in one place. Broker orders remain manually confirmed.</p>' +
+      '<h2>Octal Engine</h2><p>All news extraction and inference run on the backend automatically. Reported dependencies are not calibrated cost forecasts. Broker orders remain manually confirmed.</p>' +
       '<div class="ws-octal-company"><label for="ws-octal-company">Company financial context</label><select id="ws-octal-company">' +
       choices.map(function(c) { return '<option value="' + esc(c.tv) + '"' + (c.tv === company.tv ? ' selected' : '') + '>' + esc(c.name + ' · ' + c.ticker) + '</option>'; }).join('') +
       '</select></div><nav class="ws-octal-jumps" aria-label="Octal Engine sections">' +
       sections.map(function(item) { return '<button type="button" data-act="wsoctaljump" data-id="' + item[0] + '">' + item[1] + '</button>'; }).join('') + '</nav></header>' +
       '<section id="ws-octal-signals" tabindex="-1" aria-label="Signals and scenarios">' +
-      (window.PhemeOctalBot ? window.PhemeOctalBot.html(trading212Widget(true)) : '<p class="ws-empty">Octal Bot unavailable.</p>' + trading212Widget(true)) + '</section>' +
+      widget('Automatic news inference', 'Read-only backend analysis · recent publisher reports', news.signals, 'ws-octal-news', '<button type="button" class="ws-text-button" data-act="wsoctalrefresh">Refresh results</button>') + '</section>' + trading212Widget(true) +
       '<section id="ws-octal-evidence" tabindex="-1" aria-label="Evidence and historical replay">' +
-      (window.PhemeEvidenceBot ? window.PhemeEvidenceBot.html() : '<p class="ws-empty">Evidence Bot unavailable.</p>') + '</section>' +
+      widget('Source evidence', 'Supporting, contradictory and qualified claims', news.evidence, 'ws-octal-news') + '</section>' +
       '<section id="ws-octal-resources" tabindex="-1" aria-label="Resource network">' +
-      (window.PhemeResourceGraph ? window.PhemeResourceGraph.html() : '<p class="ws-empty">Resource network unavailable.</p>') + '</section>' +
+      widget('News-derived resource network', 'Reported relationships only · no example graph or assumed coefficients', news.resources, 'ws-octal-news') + '</section>' +
       '<section id="ws-octal-financials" tabindex="-1" aria-label="Company financials">' +
       widget('Company financial context', 'Reported accounting data, separate from evidence scores', companyFundamentalsHtml(company), 'ws-financial-context') + '</section></div>';
   }
@@ -4105,9 +4155,6 @@
       }
     }
     if (state.view === 'trading') loadCompanyDirectory();
-    if (state.view === 'trading' && state.marketWorkspaceTab === 'octal' && !state.reading && !state.publisherArticle && window.PhemeResourceGraph) window.PhemeResourceGraph.refresh(false);
-    if (window.PhemeEvidenceBot) window.PhemeEvidenceBot.mount();
-    if (window.PhemeOctalBot) window.PhemeOctalBot.mount();
     mountWorldMap();
     mountPublisherMap();
     mountExchangeMap();
@@ -4203,6 +4250,9 @@
             setTimeout(function () { if (exchangeMap) exchangeMap.invalidateSize(); }, 0);
           }
         }
+        break;
+      case 'wsoctalrefresh':
+        if (state.marketWorkspaceTab === 'octal') { loadOctalNews(true); render(); }
         break;
       case 'wsoctaljump':
         if (state.marketWorkspaceTab !== 'octal' || !/^ws-octal-(signals|broker|evidence|resources|financials)$/.test(id)) break;
@@ -4810,6 +4860,7 @@
   loadServerReaderCache();
   loadPublisherFeeds();
   setInterval(loadPublisherFeeds, 5 * 60 * 1000);
+  setInterval(function() { if (state.view === 'trading' && state.marketWorkspaceTab === 'octal' && !state.reading && !state.publisherArticle) loadOctalNews(true); }, 5 * 60 * 1000);
   loadAudioManifest();
   setInterval(function () { updateClocks(); updateSessionCards(); }, 1000);
 })();
