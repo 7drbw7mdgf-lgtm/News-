@@ -1713,6 +1713,8 @@
     return entry;
   }
 
+  window.PhemeFinancialSymbol = function () { return selectedMarketCompany().tv; };
+
   function selectedMarketCompany() {
     return findMarketCompany(state.marketSelectedCompany) || ensureCustomCompany(state.marketSelectedCompany) || MARKET_DIRECTORY[0];
   }
@@ -1906,6 +1908,7 @@
   var forexData = null, forexState = 'idle';
   var calendarData = null, calendarState = 'idle';
   var companyMarketState = 'idle';
+  var fundamentalsFeed = null, fundamentalsState = 'idle';
   var FX_CODES = ['GBP', 'USD', 'EUR', 'JPY', 'CHF', 'CAD', 'AUD', 'INR'];
   var FX_PAIRS = [['GBP','USD'], ['EUR','GBP'], ['EUR','USD'], ['USD','JPY'], ['GBP','EUR'], ['USD','CHF'], ['AUD','USD'], ['USD','CAD'], ['USD','INR'], ['USD','CNY']];
   var SERIES_COLOURS = ['#2F5D50', '#B5651D', '#5B6FA8', '#9C4F7D'];
@@ -1930,6 +1933,13 @@
         if (!d || !Array.isArray(d.events)) throw new Error('calendar');
         calendarData = d; calendarState = 'ready';
       }, function () { calendarState = 'error'; });
+    }
+    if (fundamentalsState === 'idle') {
+      fundamentalsState = 'loading';
+      load('api/fundamentals/v1/input.json', function (d) {
+        if (!d || d.schema !== 'pheme.sec-fundamentals.v1' || !d.latest) throw new Error('fundamentals');
+        fundamentalsFeed = d; fundamentalsState = 'ready';
+      }, function () { fundamentalsState = 'error'; });
     }
     if (companyMarketState === 'idle') {
       companyMarketState = 'loading';
@@ -2174,40 +2184,26 @@
   }
 
   function companyFundamentalsHtml(company) {
-    var url = 'https://www.tradingview.com/symbols/' + encodeURIComponent(company.tv.replace(':', '-')) + '/financials-overview/';
-    return '<div id="ws-company-fundamentals" style="width:100%;min-width:0;height:650px"></div>' +
-      '<p class="ws-note">Company fundamentals supplied by TradingView. Coverage, reporting periods and figures depend on the selected listing. ' +
-      '<a href="' + esc(url) + '" target="_blank" rel="noopener noreferrer">View financials directly on TradingView</a> if the widget is unavailable. Display only, not a machine-readable feed.</p>';
-  }
-
-  function mountCompanyFundamentals() {
-    var host = app.querySelector('#ws-company-fundamentals');
-    if (!host) return;
-    var company = selectedMarketCompany();
-    var url = 'https://www.tradingview.com/symbols/' + encodeURIComponent(company.tv.replace(':', '-')) + '/financials-overview/';
-    var container = document.createElement('div');
-    container.className = 'tradingview-widget-container';
-    container.style.width = '100%';
-    container.style.height = '100%';
-    var widget = document.createElement('div');
-    widget.className = 'tradingview-widget-container__widget';
-    widget.style.width = '100%';
-    widget.style.height = 'calc(100% - 32px)';
-    container.appendChild(widget);
-    var attribution = document.createElement('div');
-    attribution.className = 'tradingview-widget-copyright';
-    attribution.innerHTML = '<a href="' + esc(url) + '" rel="noopener nofollow noreferrer" target="_blank"><span class="blue-text">' + esc(company.ticker) + ' fundamentals</span></a> <span class="trademark">by TradingView</span>';
-    container.appendChild(attribution);
-    var script = document.createElement('script');
-    script.type = 'text/javascript';
-    script.async = true;
-    script.src = 'https://s3.tradingview.com/external-embedding/embed-widget-financials.js';
-    script.textContent = JSON.stringify({
-      symbol: company.tv, colorTheme: 'light', displayMode: 'adaptive',
-      isTransparent: false, locale: 'en', width: '100%', height: '100%'
-    });
-    container.appendChild(script);
-    host.replaceChildren(container);
+    var data = fundamentalsFeed && fundamentalsFeed.latest[company.tv];
+    var link = 'https://www.tradingview.com/symbols/' + encodeURIComponent(company.tv.replace(':', '-')) + '/financials-overview/';
+    if (!data || data.status !== 'available') return '<p class="ws-note">' +
+      (fundamentalsState === 'loading' ? 'Loading annual SEC filings…' : 'Native annual financial data unavailable for this listing.') +
+      ' <a href="' + esc(link) + '" target="_blank" rel="noopener noreferrer">View external financials</a>.</p>';
+    var labels = {revenue:'Revenue',netIncome:'Net income',operatingIncome:'Operating income',operatingCashFlow:'Operating cash flow',capitalExpenditure:'Capital expenditure',assets:'Total assets',liabilities:'Total liabilities',equity:'Shareholders’ equity',cash:'Cash and equivalents',dilutedEPS:'Diluted EPS'};
+    var money = function(v) { return Number.isFinite(v) ? 'USD ' + bigNumber(v) : '—'; };
+    var percent = function(v) { return Number.isFinite(v) ? v.toFixed(1) + '%' : '—'; };
+    var rows = Object.keys(labels).map(function(k) {
+      var f = data.metrics[k];
+      return '<tr><th scope="row">' + labels[k] + '</th><td class="num">' + (f ? money(f.value) : '—') +
+        '</td><td>' + (f ? esc(f.filed) : '—') + '</td></tr>';
+    }).join('');
+    var history = (data.history || []).slice().reverse().filter(function(h){return h.revenue && Number.isFinite(h.revenue.value);});
+    var max = Math.max(1, ...history.map(function(h){return Math.abs(h.revenue.value);}));
+    return '<div class="ws-kicker">PHEME financials · Annual SEC filings · USD</div><h3>Fiscal year ended ' + esc(data.periodEnd) + '</h3>' +
+      factList([['Revenue growth',percent(data.derived.revenueGrowthPct)],['Net margin',percent(data.derived.netMarginPct)],['Operating margin',percent(data.derived.operatingMarginPct)],['Free cash flow',money(data.derived.freeCashFlowUSD)]]) +
+      '<h3>Annual revenue</h3>' + history.map(function(h){return '<div style="display:grid;grid-template-columns: minmax(75px,1fr) 2fr minmax(65px,1fr);gap:8px;align-items:center;margin:8px 0"><span>' + esc(h.end) + '</span><div style="height:12px;background:var(--paper-alt)"><div style="height:100%;background:var(--blue);width:' + Math.min(100,Math.abs(h.revenue.value)/max*100).toFixed(2) + '%"></div></div><span>' + esc(bigNumber(h.revenue.value)) + '</span></div>';}).join('') +
+      '<h3>Reported financial statements</h3><div style="overflow-x:auto"><table class="ws-table"><thead><tr><th>Metric</th><th>USD / USD per share</th><th>Filed</th></tr></thead><tbody>' + rows + '</tbody></table></div>' +
+      '<p class="ws-note">Source: <a href="https://www.sec.gov/edgar/browse/?CIK=' + encodeURIComponent(fundamentalsFeed.companies[company.tv].cik) + '" target="_blank" rel="noopener noreferrer">SEC EDGAR filings</a>. Missing values are not estimated. Annual data, not current share prices. <a href="api/fundamentals/v1/input.json">Machine-readable JSON</a>.</p>';
   }
 
   function companyPanel(company) {
@@ -2553,7 +2549,7 @@
       tab === 'movers' ? marketWorkspaceMovers() :
       tab === 'calendar' ? marketWorkspaceCalendar() :
       tab === 'news' ? marketWorkspaceNews() :
-      tab === 'octal' ? (window.PhemeOctalBot ? window.PhemeOctalBot.html(trading212Widget(true)) : '<p class="ws-empty">Octal Bot unavailable.</p>') :
+      tab === 'octal' ? (window.PhemeOctalBot ? window.PhemeOctalBot.html(trading212Widget(true)) + widget('Company financial context', 'Reported accounting data, separate from evidence scores', companyFundamentalsHtml(selectedMarketCompany()), 'ws-financial-context') : '<p class="ws-empty">Octal Bot unavailable.</p>') :
       tab === 'evidence' ? (window.PhemeEvidenceBot ? window.PhemeEvidenceBot.html() : '<p class="ws-empty">Evidence Bot unavailable.</p>') + trading212Widget(false) :
       tab === 'resources' ? (window.PhemeResourceGraph ? window.PhemeResourceGraph.html() : '<p class="ws-empty">Resource network unavailable.</p>') :
       tab === 'map' ? marketWorkspaceMap() : marketWorkspaceDiscover();
@@ -4093,7 +4089,6 @@
     mountExchangeMap();
     enhanceMarketWidgets();
     mountTradingViewChart();
-    mountCompanyFundamentals();
     updateReadProgress();
     if (opts && opts.focus) {
       var el = document.getElementById(opts.focus);
@@ -4193,7 +4188,6 @@
         var companyPanelBox = app.querySelector('#ws-company-panel');
         if (companyPanelBox) {
           companyPanelBox.innerHTML = companyPanel(selectedMarketCompany());
-          mountCompanyFundamentals();
         } else render();
         break;
       case 'wsmonitorrange':
