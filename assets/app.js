@@ -620,6 +620,7 @@
       p.set('view', 'trading');
       if (opts.workspace && opts.workspace !== 'overview') p.set('workspace', opts.workspace);
       if ((opts.workspace === 'company' || opts.workspace === 'octal') && opts.company) p.set('company', opts.company);
+      if (opts.workspace === 'company' && opts.companyPanel && opts.companyPanel !== 'profile') p.set('panel', opts.companyPanel);
     } else {
       if (opts.topic && opts.topic !== 'all') p.set('topic', opts.topic);
       if (opts.query && opts.query.trim()) p.set('q', opts.query.trim());
@@ -631,7 +632,7 @@
     if (state.publisherArticle) return publisherArticleHref(state.publisherArticle, state.publisherArticle.name);
     if (state.reading) return state.readingSource ? sourceHref(state.reading, state.readingSource) : storyHref(state.reading);
     return viewHref(state.view, {
-      paper: state.paper, workspace: state.marketWorkspaceTab, company: state.marketSelectedCompany,
+      paper: state.paper, workspace: state.marketWorkspaceTab, company: state.marketSelectedCompany, companyPanel: state.marketCompanyPanel,
       topic: state.topic, query: state.query, country: paperDirectoryCountry
     });
   }
@@ -686,6 +687,10 @@
       state.marketWorkspaceTab = isMarketWorkspace(workspace) ? workspace : 'overview';
       var company = cleanSymbol(params.get('company'));
       if (company && (state.marketWorkspaceTab === 'company' || state.marketWorkspaceTab === 'octal')) state.marketSelectedCompany = company;
+      if (state.marketWorkspaceTab === 'company') {
+        var requestedPanel = params.get('panel');
+        state.marketCompanyPanel = ['profile','chart','technicals','financials'].indexOf(requestedPanel) !== -1 ? requestedPanel : 'profile';
+      }
     } else {
       state.view = 'briefing';
     }
@@ -2208,11 +2213,54 @@
       '<p class="ws-note">Source: <a href="https://www.sec.gov/edgar/browse/?CIK=' + encodeURIComponent(fundamentalsFeed.companies[company.tv].cik) + '" target="_blank" rel="noopener noreferrer">SEC EDGAR filings</a>. Missing values are not estimated. Annual data, not current share prices. <a href="api/fundamentals/v1/input.json">Machine-readable JSON</a>.</p>';
   }
 
+  function companyMarketWidgetHtml(company, technical) {
+    var link = 'https://www.tradingview.com/symbols/' + encodeURIComponent(company.tv.replace(':', '-')) + (technical ? '/technicals/' : '/');
+    return '<div id="ws-company-market-widget" style="width:100%;min-width:0;height:' + (technical ? '480px' : 'clamp(420px,65vh,690px)') + '"></div>' +
+      '<p class="ws-note">Market data and ' + (technical ? 'technical ratings' : 'price charts') + ' displayed directly by TradingView. Exchange coverage and delays vary. ' +
+      '<a href="' + esc(link) + '" target="_blank" rel="noopener noreferrer">Open ' + esc(company.ticker) + ' ' + (technical ? 'technicals' : 'price chart') + ' on TradingView</a> if the widget is unavailable. Display only; no machine-readable price feed.</p>';
+  }
+
+  function mountCompanyMarketWidget() {
+    var host = app.querySelector('#ws-company-market-widget');
+    if (!host) return;
+    var company = selectedMarketCompany(), technical = state.marketCompanyPanel === 'technicals';
+    var link = 'https://www.tradingview.com/symbols/' + encodeURIComponent(company.tv.replace(':', '-')) + (technical ? '/technicals/' : '/');
+    var container = document.createElement('div');
+    container.className = 'tradingview-widget-container';
+    container.style.width = '100%';
+    container.style.height = '100%';
+    var view = document.createElement('div');
+    view.className = 'tradingview-widget-container__widget';
+    view.style.width = '100%';
+    view.style.height = 'calc(100% - 32px)';
+    container.appendChild(view);
+    var attribution = document.createElement('div');
+    attribution.className = 'tradingview-widget-copyright';
+    attribution.innerHTML = '<a href="' + esc(link) + '" target="_blank" rel="noopener nofollow noreferrer"><span class="blue-text">' + esc(company.ticker) + (technical ? ' technical analysis' : ' chart') + '</span></a> <span class="trademark">by TradingView</span>';
+    container.appendChild(attribution);
+    var script = document.createElement('script');
+    script.type = 'text/javascript';
+    script.async = true;
+    script.src = 'https://s3.tradingview.com/external-embedding/embed-widget-' + (technical ? 'technical-analysis' : 'advanced-chart') + '.js';
+    script.textContent = JSON.stringify(technical ? {
+      symbol: company.tv, colorTheme: 'light', displayMode: 'multiple', isTransparent: false,
+      locale: 'en', interval: '1D', disableInterval: false, showIntervalTabs: true, width: '100%', height: '100%'
+    } : {
+      symbol: company.tv, autosize: true, interval: 'D', timezone: 'Europe/London',
+      theme: 'light', style: '1', locale: 'en', allow_symbol_change: false,
+      hide_side_toolbar: false, hide_top_toolbar: false, hide_legend: false,
+      hide_volume: false, withdateranges: true, save_image: true, studies: []
+    });
+    host.replaceChildren(container);
+    container.appendChild(script);
+  }
+
   function companyPanel(company) {
-    var history = companyHistory(company.ticker), profile = companyProfile(company.ticker), quote = companyQuote(company.ticker);
+    var eligible = LICENSED_SYMBOLS.indexOf(company.ticker) !== -1 && company.tv === 'NASDAQ:' + company.ticker;
+    var history = eligible ? companyHistory(company.ticker) : null, profile = eligible ? companyProfile(company.ticker) : null, quote = eligible ? companyQuote(company.ticker) : null;
     switch (state.marketCompanyPanel) {
       case 'technicals':
-        if (!history) return licenceNotice('Technical indicators');
+        if (!history) return companyMarketWidgetHtml(company, true);
         var last = history[history.length - 1].close, year = pointsSince(history, 366);
         var hi = Math.max.apply(null, year.map(function (p) { return p.close; })), lo = Math.min.apply(null, year.map(function (p) { return p.close; }));
         var vs = function (n) { var m = sma(history, n); return Number.isFinite(m) ? marketNumber(m) + ' <span class="' + moveClass(last - m) + '">' + (last >= m ? 'above' : 'below') + '</span>' : '—'; };
@@ -2237,7 +2285,7 @@
           ['Website', profile && profile.website ? '<a href="' + esc(profile.website) + '" target="_blank" rel="noopener noreferrer">' + esc(profile.website.replace(/^https:\/\//, '')) + '</a>' : '']
         ]) + (profile && profile.description ? '<p class="ws-company-about">' + esc(profile.description) + '</p>' : '<p class="ws-note">From Pheme’s company directory. A fuller profile appears once licensed company data is switched on.</p>');
       default:
-        if (!history) return licenceNotice('Share prices');
+        if (!history) return companyMarketWidgetHtml(company, false);
         var pts = pointsSince(history, PERIOD_DAYS[state.monitorRange] || 91);
         var lastPt = history[history.length - 1], day = periodChange(history, '1D');
         return '<div class="ws-price-head"><strong>' + marketNumber(lastPt.close) + (quote && quote.currency ? ' <small>' + esc(quote.currency) + '</small>' : '') + '</strong>' +
@@ -4160,6 +4208,7 @@
     mountExchangeMap();
     enhanceMarketWidgets();
     mountTradingViewChart();
+    mountCompanyMarketWidget();
     updateReadProgress();
     if (opts && opts.focus) {
       var el = document.getElementById(opts.focus);
@@ -4269,12 +4318,14 @@
       case 'wscompanypanel':
         if (!COMPANY_PANELS.some(function (p) { return p.id === id; })) break;
         state.marketCompanyPanel = id;
+        syncUrl();
         app.querySelectorAll('[data-act="wscompanypanel"]').forEach(function (button) {
           button.setAttribute('aria-pressed', String(button.getAttribute('data-id') === id));
         });
         var companyPanelBox = app.querySelector('#ws-company-panel');
         if (companyPanelBox) {
           companyPanelBox.innerHTML = companyPanel(selectedMarketCompany());
+          mountCompanyMarketWidget();
         } else render();
         break;
       case 'wsmonitorrange':
