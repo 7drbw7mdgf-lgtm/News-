@@ -2194,12 +2194,12 @@
     var percent = function(v) { return Number.isFinite(v) ? v.toFixed(1) + '%' : '—'; };
     var rows = Object.keys(labels).map(function(k) {
       var f = data.metrics[k];
-      return '<tr><th scope="row">' + labels[k] + '</th><td class="num">' + (f ? money(f.value) : '—') +
+      return '<tr><th scope="row">' + labels[k] + '</th><td class="num">' + (f ? (k === 'dilutedEPS' ? 'USD ' + f.value.toFixed(2) + ' / share' : money(f.value)) : '—') +
         '</td><td>' + (f ? esc(f.filed) : '—') + '</td></tr>';
     }).join('');
     var history = (data.history || []).slice().reverse().filter(function(h){return h.revenue && Number.isFinite(h.revenue.value);});
     var max = Math.max(1, ...history.map(function(h){return Math.abs(h.revenue.value);}));
-    return '<div class="ws-kicker">PHEME financials · Annual SEC filings · USD</div><h3>Fiscal year ended ' + esc(data.periodEnd) + '</h3>' +
+    return '<div class="ws-kicker">PHEME financials · ' + esc(company.tv) + ' · Annual SEC filings · USD</div><h3>Fiscal year ended ' + esc(data.periodEnd) + '</h3>' +
       factList([['Revenue growth',percent(data.derived.revenueGrowthPct)],['Net margin',percent(data.derived.netMarginPct)],['Operating margin',percent(data.derived.operatingMarginPct)],['Free cash flow',money(data.derived.freeCashFlowUSD)]]) +
       '<h3>Annual revenue</h3>' + history.map(function(h){return '<div style="display:grid;grid-template-columns: minmax(75px,1fr) 2fr minmax(65px,1fr);gap:8px;align-items:center;margin:8px 0"><span>' + esc(h.end) + '</span><div style="height:12px;background:var(--paper-alt)"><div style="height:100%;background:var(--blue);width:' + Math.min(100,Math.abs(h.revenue.value)/max*100).toFixed(2) + '%"></div></div><span>' + esc(bigNumber(h.revenue.value)) + '</span></div>';}).join('') +
       '<h3>Reported financial statements</h3><div style="overflow-x:auto"><table class="ws-table"><thead><tr><th>Metric</th><th>USD / USD per share</th><th>Filed</th></tr></thead><tbody>' + rows + '</tbody></table></div>' +
