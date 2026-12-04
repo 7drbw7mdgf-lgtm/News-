@@ -104,7 +104,7 @@ test('the phone menu contains main navigation, topics and world clocks', () => {
   assert.match(ui.html(), /<h1>Markets<\/h1>/);
   const picker = ui.html().match(/<select id="ws-mobile-section"[^>]*>(.*?)<\/select>/s)[1];
   const options = [...picker.matchAll(/<option value="([^"]+)"/g)].map(match => match[1]);
-  assert.deepEqual(options, ['overview', 'company', 'heatmap', 'movers', 'calendar', 'news', 'octal', 'evidence', 'resources', 'map', 'discover']);
+  assert.deepEqual(options, ['overview', 'tradingview', 'company', 'heatmap', 'movers', 'calendar', 'news', 'octal', 'evidence', 'resources', 'map', 'discover']);
   for (const workspace of options) {
     ui.select(workspace);
     assert.ok(ui.html().includes('<option value="' + workspace + '" selected>'), workspace);
@@ -307,14 +307,35 @@ test('the map counts the entire directory and switches between country and city 
   }
 });
 
-test('every Trading section renders natively with no third-party embeds', async () => {
+test('existing Trading sections retain native charts', async () => {
   const ui = boot(1440, '?view=trading', DATA);
   await settle();
   for (const section of ['overview', 'company', 'heatmap', 'movers', 'calendar', 'news', 'octal', 'evidence', 'resources', 'map', 'discover']) {
     ui.click({'data-act': 'wstab', 'data-id': section});
     const html = ui.html();
-    assert.doesNotMatch(html, /tradingview/i, section);
+    assert.doesNotMatch(html, /id="ws-tradingview-chart"/, section);
     assert.match(html, new RegExp('ws-panel-' + section), section);
+  }
+});
+
+test('TradingView is a dedicated mobile and desktop workspace', async () => {
+  for (const width of [360, 1440]) {
+    const ui = boot(width, '?view=trading&workspace=tradingview', DATA);
+    await settle();
+    assert.match(ui.html(), /ws-panel-tradingview/);
+    assert.match(ui.html(), /Market data may be delayed/);
+    assert.match(ui.html(), /Open TradingView directly/);
+    assert.doesNotMatch(ui.html(), /Private Trading 212 account/);
+    const config = ui.config('#ws-tradingview-chart');
+    assert.equal(config.autosize, true);
+    assert.equal(config.symbol, 'NASDAQ:AAPL');
+    assert.equal(config.allow_symbol_change, true);
+    assert.equal(config.hide_side_toolbar, false);
+    assert.equal(config.timezone, 'Europe/London');
+    ui.select('overview');
+    assert.doesNotMatch(ui.html(), /id="ws-tradingview-chart"/);
+    ui.back('?view=trading&workspace=tradingview');
+    assert.match(ui.html(), /ws-panel-tradingview/);
   }
 });
 
