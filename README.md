@@ -49,7 +49,7 @@ Every view has its own address, so it can be bookmarked, shared, reloaded or ope
 | `?view=newspapers` | Newspaper directory |
 | `?publisher=NAME` | One newspaper |
 | `?view=saved` | Saved stories |
-| `?view=trading` | Trading; add `&workspace=TAB` for a tab (e.g. `news`, `calendar`, `octal`) and `&company=SYMBOL` on the company tab |
+| `?view=trading` | Trading; add `&workspace=TAB` for a tab (e.g. `news`, `calendar`, `octal`) and `&company=SYMBOL&panel=technicals` (or `chart`, `financials`, `profile`) on the company tab |
 | `?story=EVENT-ID` | A story |
 
 `render()` in `assets/app.js` keeps the address in step with what is on screen. The page title follows the view too. The older `?workspace=octal` links still work.
@@ -80,7 +80,7 @@ The dedicated TradingView section (`?view=trading&workspace=tradingview`) loads 
 | Company prices, history, profiles | `assets/company-market-data.json` | Twelve Data / FMP, **only** when `PHEME_MARKET_DATA_PUBLIC_DISPLAY=approved` | `scripts/collect-company-markets.py` |
 | Company directory | `assets/companies.json` | Pheme's directory (name, exchange, sector) | `scripts/build-company-directory.py` |
 
-`.github/workflows/markets.yml` runs the collectors every six hours and redeploys when anything changes. Until the licence flag is approved, native company price, technicals, heatmap and movers panels say so rather than showing data; they fill in automatically once licensed data is published (see `docs/market-data-setup.md`).
+`.github/workflows/markets.yml` runs the collectors every six hours and redeploys when anything changes. The Company Price and Technicals panels use native daily-close charts and calculations when matching licensed history exists; otherwise they embed TradingView's official chart or Technical Analysis widget for the selected exchange-qualified symbol, with attribution and a direct fallback link. Native heatmap and movers still require approved machine-readable data (see `docs/market-data-setup.md`).
 
 The Company → Financials panel renders native annual statements and revenue trends from SEC EDGAR Company Facts. Initial coverage: AAPL, MSFT, NVDA, TSLA, GOOGL and AMZN. Other listings have a direct external financials link. Deployments generate api/fundamentals/v1/input.json with filing dates, accession IDs, units and historical revisions; failed refreshes retain prior snapshots when available. Set PHEME_SEC_USER_AGENT to the project name and operator contact for SEC fair access. The Octal Bot displays the selected issuer's accounting context and its inference API accepts an optional symbol parameter; financials remain separate from corroboration scores. The API change requires Railway redeployment.
 
