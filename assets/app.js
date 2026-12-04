@@ -619,7 +619,7 @@
     } else if (view === 'trading') {
       p.set('view', 'trading');
       if (opts.workspace && opts.workspace !== 'overview') p.set('workspace', opts.workspace);
-      if (opts.workspace === 'company' && opts.company) p.set('company', opts.company);
+      if ((opts.workspace === 'company' || opts.workspace === 'octal') && opts.company) p.set('company', opts.company);
     } else {
       if (opts.topic && opts.topic !== 'all') p.set('topic', opts.topic);
       if (opts.query && opts.query.trim()) p.set('q', opts.query.trim());
@@ -663,6 +663,7 @@
     var articleUrl = safeExternalUrl(params.get('article'));
     var view = params.get('view');
     var workspace = params.get('workspace');
+    if (workspace === 'evidence' || workspace === 'resources') workspace = 'octal';
     var country = (params.get('country') || '').slice(0, 80);
     if (paperDirectoryCountry !== country) paperDirectoryPage = 0;
     paperDirectoryCountry = country;
@@ -684,7 +685,7 @@
       state.view = 'trading';
       state.marketWorkspaceTab = isMarketWorkspace(workspace) ? workspace : 'overview';
       var company = cleanSymbol(params.get('company'));
-      if (company && state.marketWorkspaceTab === 'company') state.marketSelectedCompany = company;
+      if (company && (state.marketWorkspaceTab === 'company' || state.marketWorkspaceTab === 'octal')) state.marketSelectedCompany = company;
     } else {
       state.view = 'briefing';
     }
@@ -2523,7 +2524,7 @@
   var MARKET_WORKSPACES = [
     {id:'overview',label:'Overview'}, {id:'tradingview',label:'TradingView'}, {id:'company',label:'Company'},
     {id:'heatmap',label:'Heatmap'}, {id:'movers',label:'Movers & FX'}, {id:'calendar',label:'Calendar'},
-    {id:'news',label:'News'}, {id:'octal',label:'Octal Bot'}, {id:'evidence',label:'Evidence Bot'}, {id:'resources',label:'Resource network'}, {id:'map',label:'World map'}, {id:'discover',label:'Discover'}
+    {id:'news',label:'News'}, {id:'octal',label:'Octal Engine'}, {id:'map',label:'World map'}, {id:'discover',label:'Discover'}
   ];
 
   function isMarketWorkspace(id) {
@@ -2531,10 +2532,35 @@
   }
 
   function trading212Widget(note) {
-    return '<section class="ws-widget ws-trading212"><div class="ws-widget-head"><div><h2>Trading 212</h2>' +
+    return '<section id="ws-octal-broker" class="ws-widget ws-trading212" tabindex="-1"><div class="ws-widget-head"><div><h2>Trading 212</h2>' +
       (note ? '<p>Unlock the private widget to preview and confirm a manual demo order.</p>' : '') + '</div></div>' +
       '<iframe title="Private Trading 212 account" loading="lazy" referrerpolicy="no-referrer" sandbox="allow-scripts allow-same-origin allow-forms" ' +
       'src="https://pheme-reader-api-production.up.railway.app/trading212/widget"></iframe></section>';
+  }
+
+  function marketWorkspaceOctal() {
+    var company = selectedMarketCompany();
+    var choices = LICENSED_SYMBOLS.map(function(ticker) { return findMarketCompany('NASDAQ:' + ticker); }).filter(Boolean);
+    if (!choices.some(function(c) { return c.tv === company.tv; })) choices.unshift(company);
+    var sections = [
+      ['ws-octal-signals','Signals & scenarios'], ['ws-octal-broker','Trading 212'],
+      ['ws-octal-evidence','Evidence & replay'], ['ws-octal-resources','Resource network'],
+      ['ws-octal-financials','Company financials']
+    ];
+    return '<div class="ws-octal-hub"><header class="ws-widget ws-octal-intro"><div class="ws-kicker">PHEME-8 · Research workspace</div>' +
+      '<h2>Octal Engine</h2><p>Inspect economic evidence, resource dependencies, company filings and hypothetical cost scenarios in one place. Broker orders remain manually confirmed.</p>' +
+      '<div class="ws-octal-company"><label for="ws-octal-company">Company financial context</label><select id="ws-octal-company">' +
+      choices.map(function(c) { return '<option value="' + esc(c.tv) + '"' + (c.tv === company.tv ? ' selected' : '') + '>' + esc(c.name + ' · ' + c.ticker) + '</option>'; }).join('') +
+      '</select></div><nav class="ws-octal-jumps" aria-label="Octal Engine sections">' +
+      sections.map(function(item) { return '<button type="button" data-act="wsoctaljump" data-id="' + item[0] + '">' + item[1] + '</button>'; }).join('') + '</nav></header>' +
+      '<section id="ws-octal-signals" tabindex="-1" aria-label="Signals and scenarios">' +
+      (window.PhemeOctalBot ? window.PhemeOctalBot.html(trading212Widget(true)) : '<p class="ws-empty">Octal Bot unavailable.</p>' + trading212Widget(true)) + '</section>' +
+      '<section id="ws-octal-evidence" tabindex="-1" aria-label="Evidence and historical replay">' +
+      (window.PhemeEvidenceBot ? window.PhemeEvidenceBot.html() : '<p class="ws-empty">Evidence Bot unavailable.</p>') + '</section>' +
+      '<section id="ws-octal-resources" tabindex="-1" aria-label="Resource network">' +
+      (window.PhemeResourceGraph ? window.PhemeResourceGraph.html() : '<p class="ws-empty">Resource network unavailable.</p>') + '</section>' +
+      '<section id="ws-octal-financials" tabindex="-1" aria-label="Company financials">' +
+      widget('Company financial context', 'Reported accounting data, separate from evidence scores', companyFundamentalsHtml(company), 'ws-financial-context') + '</section></div>';
   }
 
   function renderTrading() {
@@ -2549,9 +2575,7 @@
       tab === 'movers' ? marketWorkspaceMovers() :
       tab === 'calendar' ? marketWorkspaceCalendar() :
       tab === 'news' ? marketWorkspaceNews() :
-      tab === 'octal' ? (window.PhemeOctalBot ? window.PhemeOctalBot.html(trading212Widget(true)) + widget('Company financial context', 'Reported accounting data, separate from evidence scores', companyFundamentalsHtml(selectedMarketCompany()), 'ws-financial-context') : '<p class="ws-empty">Octal Bot unavailable.</p>') :
-      tab === 'evidence' ? (window.PhemeEvidenceBot ? window.PhemeEvidenceBot.html() : '<p class="ws-empty">Evidence Bot unavailable.</p>') + trading212Widget(false) :
-      tab === 'resources' ? (window.PhemeResourceGraph ? window.PhemeResourceGraph.html() : '<p class="ws-empty">Resource network unavailable.</p>') :
+      tab === 'octal' ? marketWorkspaceOctal() :
       tab === 'map' ? marketWorkspaceMap() : marketWorkspaceDiscover();
     return '<div class="ws-shell"><header class="ws-header">' +
       '<div class="ws-heading"><div><h1>Markets</h1><p>Stock indices, currencies and the economic calendar, with business news from Pheme’s publishers.</p></div>' +
@@ -4081,7 +4105,7 @@
       }
     }
     if (state.view === 'trading') loadCompanyDirectory();
-    if (state.view === 'trading' && state.marketWorkspaceTab === 'resources' && window.PhemeResourceGraph) window.PhemeResourceGraph.refresh(false);
+    if (state.view === 'trading' && state.marketWorkspaceTab === 'octal' && !state.reading && !state.publisherArticle && window.PhemeResourceGraph) window.PhemeResourceGraph.refresh(false);
     if (window.PhemeEvidenceBot) window.PhemeEvidenceBot.mount();
     if (window.PhemeOctalBot) window.PhemeOctalBot.mount();
     mountWorldMap();
@@ -4117,6 +4141,14 @@
       state.discover[event.target.id === 'ws-discover-exchange' ? 'exchange' : 'sector'] = event.target.value;
       state.discover.page = 0;
       refreshDiscoverResults();
+      return;
+    }
+    if (event.target?.id === 'ws-octal-company' && state.marketWorkspaceTab === 'octal') {
+      var issuer = findMarketCompany(event.target.value);
+      if (issuer && issuer.tv !== selectedMarketCompany().tv) {
+        state.marketSelectedCompany = issuer.tv;
+        render({focus: 'ws-octal-company'});
+      }
       return;
     }
     if (!event.target || event.target.id !== 'ws-mobile-section') return;
@@ -4171,6 +4203,11 @@
             setTimeout(function () { if (exchangeMap) exchangeMap.invalidateSize(); }, 0);
           }
         }
+        break;
+      case 'wsoctaljump':
+        if (state.marketWorkspaceTab !== 'octal' || !/^ws-octal-(signals|broker|evidence|resources|financials)$/.test(id)) break;
+        var destination = document.getElementById(id);
+        if (destination) { destination.focus({preventScroll:true}); destination.scrollIntoView({block:'start',behavior:'auto'}); }
         break;
       case 'wstab':
         if (!isMarketWorkspace(id)) break;
