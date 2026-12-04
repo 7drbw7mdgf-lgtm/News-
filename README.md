@@ -82,7 +82,7 @@ The dedicated TradingView section (`?view=trading&workspace=tradingview`) loads 
 
 `.github/workflows/markets.yml` runs the collectors every six hours and redeploys when anything changes. Until the licence flag is approved, native company price, technicals, heatmap and movers panels say so rather than showing data; they fill in automatically once licensed data is published (see `docs/market-data-setup.md`).
 
-The Company → Financials panel embeds TradingView's Fundamental Data widget for the selected listing, with responsive sizing, attribution and a direct-site fallback. Any separately licensed profile metrics remain available. The widget does not require Pheme to store or redistribute vendor figures, and does not provide data to the Octal Engine. Coverage varies by listing.
+The Company → Financials panel renders native annual statements and revenue trends from SEC EDGAR Company Facts. Initial coverage: AAPL, MSFT, NVDA, TSLA, GOOGL and AMZN. Other listings have a direct external financials link. Deployments generate api/fundamentals/v1/input.json with filing dates, accession IDs, units and historical revisions; failed refreshes retain prior snapshots when available. Set PHEME_SEC_USER_AGENT to the project name and operator contact for SEC fair access. The Octal Bot displays the selected issuer's accounting context and its inference API accepts an optional symbol parameter; financials remain separate from corroboration scores. The API change requires Railway redeployment.
 
 To extend the calendar, add events with a `sourceUrl` on the issuing body's own site; the check rejects other sources.
 
