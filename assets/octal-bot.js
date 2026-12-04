@@ -299,7 +299,8 @@
     paintInference();
     document.getElementById('octal-inference-title')?.focus();
     try {
-      const data = await read('infer', {url});
+      const symbol = window.PhemeFinancialSymbol?.();
+      const data = await read('infer', symbol ? {url, symbol} : {url});
       if (!data?.inference) throw new Error('Invalid response');
       if (request === inferenceRequest) inference.result = data.inference;
     } catch (error) {
