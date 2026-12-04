@@ -57,6 +57,11 @@ resource_graph_spec.loader.exec_module(RESOURCE_GRAPH)
 resource_evidence_spec = importlib.util.spec_from_file_location("pheme_resource_evidence", ROOT / "backend" / "resource_evidence.py")
 RESOURCE_EVIDENCE = importlib.util.module_from_spec(resource_evidence_spec)
 resource_evidence_spec.loader.exec_module(RESOURCE_EVIDENCE)
+news_spec = importlib.util.spec_from_file_location('pheme_octal_news', ROOT / 'backend' / 'octal_news.py')
+OCTAL_NEWS = importlib.util.module_from_spec(news_spec)
+news_spec.loader.exec_module(OCTAL_NEWS)
+OCTAL_NEWS_SNAPSHOT = None
+OCTAL_NEWS_ERROR = None
 
 scenario_spec = importlib.util.spec_from_file_location("pheme_scenario", ROOT / "backend" / "resource_scenario.py")
 SCENARIO = importlib.util.module_from_spec(scenario_spec)
@@ -191,6 +196,19 @@ def publish_to_supabase(items):
     print("Supabase synced", total, "records", flush=True)
 
 
+def refresh_octal(items):
+    global OCTAL_NEWS_SNAPSHOT, OCTAL_NEWS_ERROR
+    try:
+        snapshot = OCTAL_NEWS.build(items, CORROBORATION, OCTAL, RESOURCE_EVIDENCE)
+        with LOCK:
+            OCTAL_NEWS_SNAPSHOT = snapshot
+            OCTAL_NEWS_ERROR = None
+    except Exception as exc:
+        with LOCK:
+            OCTAL_NEWS_ERROR = type(exc).__name__
+        print("Octal news refresh failed:", type(exc).__name__, flush=True)
+
+
 def refresh():
     global ITEMS
     with LOCK:
@@ -213,6 +231,7 @@ def refresh():
         tmp = CACHE_DIR / "index.tmp"
         tmp.write_text(json.dumps({"items": updated}, ensure_ascii=False), encoding="utf-8")
         tmp.replace(CACHE_FILE)
+        refresh_octal(updated)
         publish_to_supabase(updated)
         print("Reader refreshed:", sources, "feeds;", len(updated), "articles", flush=True)
     except Exception as exc:
@@ -360,6 +379,17 @@ class Handler(BaseHTTPRequestHandler):
             except (ValueError, TypeError):
                 self.respond({"error": "Invalid resource shock or percentage (-100 to 100)"}, 400)
             return
+        if path.path == "/v1/octal-news":
+            with LOCK:
+                snapshot = OCTAL_NEWS_SNAPSHOT
+                error = OCTAL_NEWS_ERROR
+                last_success = STATE["lastSuccess"]
+                reader_status = STATE["status"]
+            if snapshot is None:
+                return self.respond({"schema": OCTAL_NEWS.SCHEMA, "status": "unavailable",
+                                     "execution": "disabled", "reason": "News analysis has not completed"}, 503)
+            return self.respond({**snapshot, "readerLastSuccess": last_success, "readerStatus": reader_status,
+                                 "analysisError": error, "status": "degraded" if error or reader_status == "degraded" else "available"})
         if path.path == "/v1/resource-evidence":
             node = (query.get("node") or [None])[0]
             if node is not None and (len(node) > 40 or node not in RESOURCE_EVIDENCE.LEXICON):
@@ -407,6 +437,8 @@ class Handler(BaseHTTPRequestHandler):
 def main():
     CACHE_DIR.mkdir(parents=True, exist_ok=True)
     read_cached()
+    if ITEMS:
+        refresh_octal(dict(ITEMS))
     port = int(os.environ.get("PORT", "8080"))
     threading.Thread(target=scheduler, name="feed-collector", daemon=True).start()
     server = ThreadingHTTPServer(("0.0.0.0", port), Handler)
