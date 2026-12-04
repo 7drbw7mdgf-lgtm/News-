@@ -39,6 +39,7 @@ jobs:
           python3 -m unittest discover -s scripts -p 'test_corroboration.py'
           python3 -m unittest discover -s scripts -p 'test_octal_engine.py'
           python3 -m unittest discover -s scripts -p 'test_fundamentals.py'
+          python3 -m unittest discover -s scripts -p 'test_octal_news.py'
           python3 -m unittest discover -s scripts -p 'test_primary_costs.py'
           python3 -m unittest discover -s scripts -p 'test_resource_graph.py'
           python3 -m unittest discover -s scripts -p 'test_resource_evidence.py'
