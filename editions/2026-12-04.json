@@ -315,63 +315,205 @@
  ],
  "STORIES": [
   {
-   "id": "alice-huang-know-woman-nvidia-ceo-jensen",
+   "id": "supreme-court-denies-halt-nidal-hasans-firing",
    "topic": "world",
-   "source": "WTTG - Fox 5 - DC",
-   "time": "3 Dec",
-   "url": "https://www.fox5dc.com/news/alice-huang-where-is-she-what-know-about-woman-nvidia-ceo-jensen-huangs-scandal",
-   "headline": "Alice Huang: Where is she and what to know about the woman in Nvidia CEO Jensen Huang’s scandal",
-   "summary": "Nvidia CEO Jensen Huang admitted chips may have been improperly smuggled but denied any evidence that Alice Huang diverted them to China.",
+   "source": "MyNorthwest",
+   "time": "4 Dec",
+   "url": "https://mynorthwest.com/national/supreme-court-wont-halt-firing-squad-execution-of-nidal-hasan-who-killed-13-people-at-fort-hood/4308147",
+   "headline": "Supreme Court denies halt to Nidal Hasan's firing squad execution at Fort Hood",
+   "summary": "The military will proceed with its first execution since 1961, following a final court challenge that the Supreme Court rejected.",
    "points": [],
-   "publishedLabel": "3 Dec 2026",
+   "publishedLabel": "4 Dec 2026",
    "article": [
-    "Nvidia CEO Jensen Huang admitted chips may have been improperly smuggled but denied any evidence that Alice Huang diverted them to China. During a Senate Banking Committee hearing, Huang claimed supply chain complexity made tracking chip movements impossible and insisted no intentional diversion occurred.",
-    "Huang stated in prepared remarks that he did not believe he shared sensitive information with Alice Huang, whom he claimed was not known to be a spy. Allegations that Huang had an affair with Alice Huang, a former Singapore data-center executive under US investigation for chip smuggling, caused Nvidia shares to drop and led to his initial resignation. Nvidia’s board reinstated Jensen Huang after President Trump assured them he had not compromised US national security."
+    "The military will proceed with its first execution since 1961, following a final court challenge that the Supreme Court rejected. Hasan’s legal team argued he would be the first modern military prisoner executed without a prior federal court appeal. The Trump administration maintained that Hasan delayed filing a civilian court challenge and his arguments were weak.",
+    "The decision allows Hasan to be executed by firing squad this weekend for the 2009 attack that killed 13 at Fort Hood. The ruling came less than 24 hours before the scheduled execution, which would mark the first military execution in the U.S. since 1961. Family members of victims and survivors traveled to Texas after a lower court delayed the execution, which had been set for Thursday."
    ],
    "articleStatus": "ready",
    "articleOrigin": "generated",
-   "articleUpdatedAt": "2026-12-04T07:59:08+00:00",
+   "articleUpdatedAt": "2026-12-04T21:02:29+00:00",
    "articleSources": [
     {
-     "name": "WTTG - Fox 5 - DC",
-     "url": "https://www.fox5dc.com/news/alice-huang-where-is-she-what-know-about-woman-nvidia-ceo-jensen-huangs-scandal"
+     "name": "MyNorthwest",
+     "url": "https://mynorthwest.com/national/supreme-court-wont-halt-firing-squad-execution-of-nidal-hasan-who-killed-13-people-at-fort-hood/4308147"
     },
     {
-     "name": "The Express Tribune",
-     "url": "https://tribune.com.pk/story/2643727/us-senators-to-grill-nvidia-ceo-jensen-huang-over-china-in-first-public-hearing"
+     "name": "Washington's Top News (WTOP)",
+     "url": "https://wtop.com/national/2026/12/supreme-court-wont-halt-firing-squad-execution-of-nidal-hasan-who-killed-13-people-at-fort-hood/"
     }
    ],
    "location": {
-    "label": "Beijing, China",
-    "shortLabel": "Beijing",
-    "lat": 39.9042,
-    "lng": 116.4074
+    "label": "Austin, Texas, USA",
+    "shortLabel": "Texas",
+    "lat": 30.2672,
+    "lng": -97.7431
    },
-   "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/f701/live/9f60ef70-eefe-11f1-a094-5fdc692f3e33.jpg",
-   "imageAlt": "A screengrab from CTI video footage shows a woman identified as Alice Huang speaking to Jensen Huang",
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b131a06-1796413958.jpg?resize=1920%2C1440",
+   "imageAlt": "Nidal Hasan execution to proceed after US Supreme Court denies appeal",
+   "imageCredit": "Al Jazeera English"
+  },
+  {
+   "id": "five-killed-fire-russian-nuclear-research-facility",
+   "topic": "world",
+   "source": "The Guardian",
+   "time": "4 Dec",
+   "url": "https://www.theguardian.com/world/2026/dec/04/russian-nuclear-research-centre-serious-incident",
+   "headline": "Five killed in fire at Russian nuclear research facility",
+   "summary": "A powder charge in a conventional ammunition manufacturing facility ignited and exploded, causing the fire, which was quickly contained and extinguished.",
+   "points": [],
+   "publishedLabel": "4 Dec 2026",
+   "article": [
+    "A powder charge in a conventional ammunition manufacturing facility ignited and exploded, causing the fire, which was quickly contained and extinguished.",
+    "Five people died in a fire at Russia’s main nuclear weapons research center in Sarov, as reported by the Emergency Ministry on Friday. The fire occurred at a non-nuclear industrial site and posed no threat to the public or environment, according to the research center’s statement. The facility confirmed no risk to fissile material storage, with the incident fully contained and no recurrence possible."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-04T21:05:57+00:00",
+   "articleSources": [
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/world/2026/dec/04/russian-nuclear-research-centre-serious-incident"
+    },
+    {
+     "name": "Fox News",
+     "url": "https://www.foxnews.com/world/five-people-killed-fire-russias-main-nuclear-weapons-research-center"
+    }
+   ],
+   "location": {
+    "label": "Moscow, Russia",
+    "shortLabel": "Russia",
+    "lat": 55.7558,
+    "lng": 37.6173
+   },
+   "image": "https://i.guim.co.uk/img/media/8af18a1211c1e28872163b467da5d17ff125ba4c/519_0_4371_3497/master/4371.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=9cf6e4566895b28c241529356485411d",
+   "imageAlt": "Five killed in fire at Russian nuclear research facility",
+   "imageCredit": "The Guardian"
+  },
+  {
+   "id": "doordash-hackers-used-ai-break-systems",
+   "topic": "tech",
+   "source": "Android Authority",
+   "time": "4 Dec",
+   "url": "https://www.androidauthority.com/doordash-hack-ai-customer-data-breach-3742837/",
+   "headline": "DoorDash says hackers used AI to break into its systems",
+   "summary": "The breach exposed customer contact details like names, emails, and delivery addresses, but not passwords or payment card information.",
+   "points": [],
+   "publishedLabel": "4 Dec 2026",
+   "article": [
+    "The breach exposed customer contact details like names, emails, and delivery addresses, but not passwords or payment card information.",
+    "DoorDash reported that hackers used AI tools to access delivery riders' names, phone numbers, and delivery addresses. No passwords or payment card data were accessed; the company has not disclosed the number of affected users or the AI tools' method of use. In a November security incident, DoorDash said AI tools were used to access user data such as delivery addresses and drop-off locations. Most of the compromised data consisted of contact information, including email addresses, according to a company blog post."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-04T20:56:52+00:00",
+   "articleSources": [
+    {
+     "name": "Android Authority",
+     "url": "https://www.androidauthority.com/doordash-hack-ai-customer-data-breach-3742837/"
+    },
+    {
+     "name": "Business Insider",
+     "url": "https://www.businessinsider.com/doordash-hacked-ai-access-delivery-addresses-2026-12"
+    }
+   ],
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/23999787/acastro_STK073_01.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+   "imageAlt": "An image showing the DoorDash logo",
+   "imageCredit": "The Verge"
+  },
+  {
+   "id": "russia-threatens-france-fake-phone-call-between",
+   "topic": "uk",
+   "source": "Channel 4 News",
+   "time": "4 Dec",
+   "url": "https://www.channel4.com/news/russia-threatens-uk-and-france-with-retaliatory-action-over-fake-burnham-macron-call",
+   "headline": "Russia threatens UK and France over fake phone call between Burnham and Macron",
+   "summary": "Officials confirmed no danger to the public or environment, asserting all systems are functioning normally.",
+   "points": [],
+   "publishedLabel": "4 Dec 2026",
+   "article": [
+    "Officials confirmed no danger to the public or environment, asserting all systems are functioning normally. Russia has warned Britain and France of retaliatory measures over a forged transcript claiming a call between Andy Burnham and Emmanuel Macron. Both the UK and France have denied the call ever occurred, blaming the Kremlin for spreading disinformation.",
+    "Vladimir Putin has summoned the British ambassador in response to a fabricated phone call allegedly between Andy Burnham and Emmanuel Macron. The Kremlin claims the fake call occurred on October 16, first appearing on a Japanese online platform Medium without context. The disputed transcript claims Burnham and Macron planned to prolong the Ukraine conflict until 2029 to seize Kaliningrad and push Moscow back into the steppes."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-04T20:55:24+00:00",
+   "articleSources": [
+    {
+     "name": "Channel 4 News",
+     "url": "https://www.channel4.com/news/russia-threatens-uk-and-france-with-retaliatory-action-over-fake-burnham-macron-call"
+    },
+    {
+     "name": "GB News",
+     "url": "https://www.gbnews.com/news/world/vladimir-putin-british-ambassador-fake-phone-call-plans-invade-russia"
+    }
+   ],
+   "location": {
+    "label": "Kyiv, Ukraine",
+    "shortLabel": "Ukraine",
+    "lat": 50.4501,
+    "lng": 30.5234
+   },
+   "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/d280/live/f6a83770-ef44-11f1-ac9e-c777e43aa98b.png",
+   "imageAlt": "A man with a moustache alongside another screengrab showing a pilot",
+   "imageCredit": "BBC News"
+  },
+  {
+   "id": "joshua-kerry-pleads-guilty-murder-ann-widdecombe",
+   "topic": "uk",
+   "source": "The Sun",
+   "time": "4 Dec",
+   "url": "https://www.thesun.co.uk/news/41264950/man-denies-murdering-widdecombe/",
+   "headline": "Joshua Kerry pleads not guilty to murder of Ann Widdecombe and terror plot against Nigel Farage",
+   "summary": "Joshua Kerry, 28, has pleaded not guilty to the murder of former MP Ann Widdecombe and plotting terrorist acts against Nigel Farage.",
+   "points": [],
+   "publishedLabel": "4 Dec 2026",
+   "article": [
+    "Joshua Kerry, 28, has pleaded not guilty to the murder of former MP Ann Widdecombe and plotting terrorist acts against Nigel Farage.",
+    "Joshua Kerry, 28, denied charges of preparing terrorist acts, including a plot against Nigel Farage. Joshua Kerry of Rotherham was charged under the Terrorism Act 2006 following the July 8 discovery of Ann Widdecombe bludgeoned to death in Devon. Over nearly two years prior to her death, Kerry allegedly researched prominent figures and attempted to enter Nigel Farage’s south London home on April 19 of the previous year."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-04T21:03:06+00:00",
+   "articleSources": [
+    {
+     "name": "The Sun",
+     "url": "https://www.thesun.co.uk/news/41264950/man-denies-murdering-widdecombe/"
+    },
+    {
+     "name": "GB News",
+     "url": "https://www.gbnews.com/news/joshua-kerry-pleads-not-guilty-ann-widdecombe-court"
+    }
+   ],
+   "location": {
+    "label": "Bradford, West Yorkshire, UK",
+    "shortLabel": "Bradford",
+    "lat": 53.796,
+    "lng": -1.7594
+   },
+   "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/eac8/live/962b3190-f002-11f1-8e99-17a57ee02872.jpg",
+   "imageAlt": "Court drawing of Joshua Kerry appearing by videolink from HMP Belmarsh at the Old Bailey. He has sat on a red chair with his arms crossed and looking straight ahead.",
    "imageCredit": "BBC News"
   },
   {
    "id": "anthropics-cryptography-breakthrough-nsa-urges-national-security",
    "topic": "tech",
-   "source": "Dallas Express",
+   "source": "Axios",
    "time": "3 Dec",
-   "url": "https://dallasexpress.com/business-markets/nsa-eight-tech-giants-urge-encryption-upgrades-after-ai-discoveries/",
-   "headline": "NSA, Eight Tech Giants Urge Encryption Upgrades After AI Discoveries",
-   "summary": "The NSA has called for faster security upgrades to national systems after AI companies revealed flaws in current cryptographic protections.",
+   "url": "https://www.axios.com/2026/12/03/tech-giants-join-us-in-urgent-encryption-warning",
+   "headline": "\"Do not ignore this. Do not underestimate it.\" Tech giants issue urgent AI encryption warning",
+   "summary": "A joint statement from Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, Oracle, and the NSA highlights a new AI threat to encryption standards protecting sensitive data.",
    "points": [],
    "publishedLabel": "3 Dec 2026",
    "article": [
-    "The NSA has called for faster security upgrades to national systems after AI companies revealed flaws in current cryptographic protections. Amazon, Apple, Google, Microsoft, OpenAI, Oracle, Cloudflare, and Anthropic jointly urged organizations to adopt NIST’s post-quantum encryption standards. He confirmed being briefed by AI companies on a major discovery, stressing that the situation is no longer hypothetical.",
-    "Eight top tech firms have issued a joint warning urging businesses to urgently upgrade to stronger encryption methods. The warning follows an NSA disclosure that leading AI labs have privately identified vulnerabilities in current cryptographic systems. While the US government notes no immediate widespread threat, it is pushing for a faster shift to more secure encryption standards. Matthew Prince, Cloudflare CEO, stated on X that the situation is no longer a drill, confirming he was briefed by AI companies on a serious threat with no precise details disclosed."
+    "A joint statement from Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, Oracle, and the NSA highlights a new AI threat to encryption standards protecting sensitive data. Cloudflare CEO Matthew Prince emphasized on X that the threat is real and urgent, stating, 'Do not ignore this. Do not underestimate it,' and calling for a shift to 'post-AI' encryption. The companies and federal agencies jointly recommended adopting updated encryption standards from NIST, developed to counter emerging AI-based attacks on cryptographic security.",
+    "Matthew Prince, Cloudflare’s CEO, confirmed he was briefed by AI companies and stated on X that the situation is no longer hypothetical, stressing the need for immediate action without revealing exact details."
    ],
    "articleStatus": "ready",
    "articleOrigin": "generated",
-   "articleUpdatedAt": "2026-12-04T08:01:39+00:00",
+   "articleUpdatedAt": "2026-12-04T21:01:00+00:00",
    "articleSources": [
     {
-     "name": "Dallas Express",
-     "url": "https://dallasexpress.com/business-markets/nsa-eight-tech-giants-urge-encryption-upgrades-after-ai-discoveries/"
+     "name": "Axios",
+     "url": "https://www.axios.com/2026/12/03/tech-giants-join-us-in-urgent-encryption-warning"
     },
     {
      "name": "The Conversation UK",
@@ -389,172 +531,30 @@
    "imageCredit": "CNBC"
   },
   {
-   "id": "david-jason-denies-online-allegations-sexual-predator",
-   "topic": "uk",
-   "source": "Channel 4 News",
-   "time": "3 Dec",
-   "url": "https://www.channel4.com/news/david-jason-denies-online-allegations-of-being-a-sexual-predator",
-   "headline": "David Jason Denies Online Allegations of Sexual Predator Claims",
-   "summary": "Sir David Jason has denied online allegations accusing him of being a 'sexual predator', calling them 'nasty and false'.",
-   "points": [],
-   "publishedLabel": "3 Dec 2026",
-   "article": [
-    "Sir David Jason has denied online allegations accusing him of being a 'sexual predator', calling them 'nasty and false'.",
-    "The Daily Mail revealed an upcoming exclusive interview with a major celebrity addressing false sex abuse claims and being 'cancelled' online, set for Thursday afternoon. David Jason confirmed to The Times that he was the celebrity referenced, rejecting the 'nasty and false' online content directed at him. In a statement, Jason described the online attacks as a 'terrible time' and denied being the celebrity who obtained a legal injunction against further misconduct allegations."
-   ],
-   "articleStatus": "ready",
-   "articleOrigin": "generated",
-   "articleUpdatedAt": "2026-12-04T07:59:56+00:00",
-   "articleSources": [
-    {
-     "name": "Channel 4 News",
-     "url": "https://www.channel4.com/news/david-jason-denies-online-allegations-of-being-a-sexual-predator"
-    },
-    {
-     "name": "HuffPost UK",
-     "url": "https://www.huffingtonpost.co.uk/entry/david-jason_uk_6b118d55e4b0aec87acd1d95"
-    }
-   ],
-   "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/29e4/live/7c8a9520-ef38-11f1-8877-c55f6d31b950.jpg",
-   "imageAlt": "Sir David Jason",
-   "imageCredit": "BBC News"
-  },
-  {
-   "id": "trump-signs-63-pardons-commutations-drug-charges",
+   "id": "chinese-neuroscience-researcher-princeton-university-released-ice",
    "topic": "world",
-   "source": "KSTP-TV",
-   "time": "3 Dec",
-   "url": "https://kstp.com/kstp-news/top-news/trump-signs-63-pardons-and-commutations-including-for-drug-charges-and-clean-air-act-violations/",
-   "headline": "Trump signs 63 pardons and commutations for drug charges and Clean Air Act violations",
-   "summary": "President Donald Trump signed 63 pardons and commutations on Thursday, including for individuals convicted of drug offenses and Clean Air Act violations.",
+   "source": "MyNorthwest",
+   "time": "4 Dec",
+   "url": "https://mynorthwest.com/national/chinese-neuroscience-researcher-from-princeton-university-is-released-from-ice-detention/4308120",
+   "headline": "Chinese neuroscience researcher from Princeton University is released from ICE detention",
+   "summary": "A Chinese neuroscience researcher at Princeton University was released from an immigrant detention facility in Virginia after being detained two weeks prior while attempting to board a flight from Washington.",
    "points": [],
-   "publishedLabel": "3 Dec 2026",
+   "publishedLabel": "4 Dec 2026",
    "article": [
-    "President Donald Trump signed 63 pardons and commutations on Thursday, including for individuals convicted of drug offenses and Clean Air Act violations. Trump’s second-term clemency actions have primarily benefited friends, allies, and high-profile figures he believes were unfairly prosecuted. Trump’s total pardons in his second term now surpass his first-term total of 144 and represent the highest number since Bill Clinton’s presidency.",
-    "Trump has repeatedly argued that those who modified their vehicles were unfairly targeted by prosecutors. This move expands the growing list of clemency decisions made by the president during his second term."
+    "A Chinese neuroscience researcher at Princeton University was released from an immigrant detention facility in Virginia after being detained two weeks prior while attempting to board a flight from Washington. Judge Trenga mandated that future detentions of Xie must include a formal notice of appearance or justification for flight risk or danger, emphasizing the rule of law in the case. The Department of Homeland Security claims Xie overstayed her visa and lacks legal authorization to study in the U.S.",
+    "A district judge ruled that Eva Yi Xie, detained at a DC airport two weeks ago, must be freed, as she is a Chinese neuroscience researcher at Princeton University."
    ],
    "articleStatus": "ready",
    "articleOrigin": "generated",
-   "articleUpdatedAt": "2026-12-04T08:22:33+00:00",
+   "articleUpdatedAt": "2026-12-04T21:15:21+00:00",
    "articleSources": [
     {
-     "name": "KSTP-TV",
-     "url": "https://kstp.com/kstp-news/top-news/trump-signs-63-pardons-and-commutations-including-for-drug-charges-and-clean-air-act-violations/"
+     "name": "MyNorthwest",
+     "url": "https://mynorthwest.com/national/chinese-neuroscience-researcher-from-princeton-university-is-released-from-ice-detention/4308120"
     },
     {
-     "name": "GB News",
-     "url": "https://www.gbnews.com/politics/us/donald-trump-pardons-sentences-63-convicted-criminals"
-    }
-   ],
-   "location": {
-    "label": "Washington, D.C., USA",
-    "shortLabel": "Washington, D.C.",
-    "lat": 38.9072,
-    "lng": -77.0369
-   },
-   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b11f3a05e4c6-1796338592.jpg?resize=1920%2C1440",
-   "imageAlt": "Trump issues 63 pardons and commutations, White House says",
-   "imageCredit": "Al Jazeera English"
-  },
-  {
-   "id": "very-dangerous-supreme-court-hears-cases-challenging",
-   "topic": "world",
-   "source": "WJBK - Fox 2 - Detroit",
-   "time": "3 Dec",
-   "url": "https://www.fox2detroit.com/news/its-very-dangerous-supreme-court-hears-cases-challenging-ar-15-bans-across-us",
-   "headline": "'It’s very dangerous:' Supreme Court hears cases challenging AR-15 bans across the US",
-   "summary": "The U.S. Supreme Court heard oral arguments on whether state and local bans on AR-15-style rifles violate the Second Amendment.",
-   "points": [],
-   "publishedLabel": "3 Dec 2026",
-   "article": [
-    "The U.S. Supreme Court heard oral arguments on whether state and local bans on AR-15-style rifles violate the Second Amendment. Gun rights advocates argue AR-15s are widely used for self-defense and sport, citing their popularity and constitutional protection under the Second Amendment. Defenders of the bans claim AR-15s are military-style weapons capable of mass casualties, referencing the Sandy Hook shooting as a key example of their danger.",
-    "The Court heard arguments in cases challenging bans in Cook County, Illinois, and Connecticut, both of which have longstanding restrictions tied to past mass shootings."
-   ],
-   "articleStatus": "ready",
-   "articleOrigin": "generated",
-   "articleUpdatedAt": "2026-12-04T08:23:34+00:00",
-   "articleSources": [
-    {
-     "name": "WJBK - Fox 2 - Detroit",
-     "url": "https://www.fox2detroit.com/news/its-very-dangerous-supreme-court-hears-cases-challenging-ar-15-bans-across-us"
-    },
-    {
-     "name": "Time",
-     "url": "https://time.com/article/2026/12/02/supreme-court-ar-15-assault-semiautomatic-rifle-bans-constitutional-arguments/"
-    }
-   ],
-   "location": {
-    "label": "Chicago, Illinois, USA",
-    "shortLabel": "Chicago",
-    "lat": 41.8781,
-    "lng": -87.6298
-   },
-   "image": "https://media.townhall.com/cdn/hodl/2024/183/2e95f80a-23a4-48a1-b102-456c43353f75-1200x630.jpg",
-   "imageAlt": "'It’s very dangerous:' Supreme Court hears cases challenging AR-15 bans across the US",
-   "imageCredit": "Bearing Arms"
-  },
-  {
-   "id": "china-tests-space-based-kinetic-weapon-capable",
-   "topic": "world",
-   "source": "Ars Technica",
-   "time": "3 Dec",
-   "url": "https://arstechnica.com/space/2026/12/pentagon-official-confirms-report-of-chinese-space-weapon-demo/",
-   "headline": "China tests space-based kinetic weapon capable of attacking satellites",
-   "summary": "The Pentagon confirmed Wednesday that China has tested a space-based weapon, signaling further militarization of space.",
-   "points": [],
-   "publishedLabel": "3 Dec 2026",
-   "article": [
-    "The Pentagon confirmed Wednesday that China has tested a space-based weapon, signaling further militarization of space. A U.S. military admission in September of its own space weapons deployment preceded China's reported orbital test. Reuters first reported the test in Tuesday, citing four individuals familiar with the matter. The test, reportedly in late October in low-Earth orbit, involved a kinetic system designed to strike another satellite with a missile or projectile.",
-    "The trial occurred in late October in low-Earth orbit, several months after the system was launched into space. One insider stated the system is capable of attacking another satellite using a missile or physical projectile. The test has raised concerns among U.S. officials, with insiders suggesting possible ties to the sources' affiliations."
-   ],
-   "articleStatus": "ready",
-   "articleOrigin": "generated",
-   "articleUpdatedAt": "2026-12-04T08:28:41+00:00",
-   "articleSources": [
-    {
-     "name": "Ars Technica",
-     "url": "https://arstechnica.com/space/2026/12/pentagon-official-confirms-report-of-chinese-space-weapon-demo/"
-    },
-    {
-     "name": "Tom's Hardware",
-     "url": "https://www.tomshardware.com/tech-industry/space/china-tested-kinetic-space-weapon-that-can-fire-missiles-or-projectiles-at-other-satellites-report-claims-four-insiders-claim-a-low-earth-orbit-trial-of-satellite-attacking-tech-took-place-last-month"
-    }
-   ],
-   "location": {
-    "label": "Moscow, Russia",
-    "shortLabel": "Russia",
-    "lat": 55.7558,
-    "lng": 37.6173
-   },
-   "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2268527287-1152x648.jpg",
-   "imageAlt": "China tests space-based kinetic weapon capable of attacking satellites",
-   "imageCredit": "Ars Technica"
-  },
-  {
-   "id": "trump-nobel-chairs-ouster-shows-peace-prize",
-   "topic": "world",
-   "source": "Manchester Union leader",
-   "time": "3 Dec",
-   "url": "https://www.unionleader.com/news/nation-world/update-3-trump-says-nobel-chairs-ouster-shows-peace-prize-politically-controlled-729e5fd0",
-   "headline": "Trump says Nobel chair's ouster shows Peace Prize 'politically controlled'",
-   "summary": "The Nobel Peace Prize has long drawn international criticism, with both China and the U.S. questioning its independence despite being appointed by parliament.",
-   "points": [],
-   "publishedLabel": "3 Dec 2026",
-   "article": [
-    "The Nobel Peace Prize has long drawn international criticism, with both China and the U.S. questioning its independence despite being appointed by parliament. Trump stated on Truth Social that the removal of the committee chair reflects political manipulation of the prize, which he has long criticized.",
-    "Bloomberg reports that Norway’s ruling party has replaced the head of the Nobel Peace Prize committee, raising concerns about the award’s political independence. Norwegian leaders, including Prime Minister Jonas Gahr Støre, have faced intense pressure to clarify their stance on the prize’s political influence."
-   ],
-   "articleStatus": "ready",
-   "articleOrigin": "generated",
-   "articleUpdatedAt": "2026-12-04T08:29:31+00:00",
-   "articleSources": [
-    {
-     "name": "Manchester Union leader",
-     "url": "https://www.unionleader.com/news/nation-world/update-3-trump-says-nobel-chairs-ouster-shows-peace-prize-politically-controlled-729e5fd0"
-    },
-    {
-     "name": "Political Wire",
-     "url": "https://politicalwire.com/2026/12/03/nobel-peace-prize-head-ousted/"
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/education/2026/dec/04/chinese-princeton-student-ice-release"
     }
    ],
    "location": {
@@ -563,178 +563,299 @@
     "lat": 39.9042,
     "lng": 116.4074
    },
-   "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/14fa/live/671f4810-eee9-11f1-99a1-253766e7ad8b.jpg",
-   "imageAlt": "close up of the head of the Norwegian Nobel Committee, Jørgen Watne Frydnes",
-   "imageCredit": "BBC News"
-  },
-  {
-   "id": "spotify-wrapped-2026-now-available-audio-twin",
-   "topic": "tech",
-   "source": "9to5Mac",
-   "time": "2 Dec",
-   "url": "https://9to5mac.com/2026/12/02/spotify-wrapped-2026/",
-   "headline": "Spotify Launches Wrapped 2026 Feature",
-   "summary": "Spotify Wrapped 2026 enables users to explore their most-listened-to songs, artists, albums, and genres in a shareable, year-in-review format.",
-   "points": [],
-   "publishedLabel": "2 Dec 2026",
-   "article": [
-    "Spotify Wrapped 2026 enables users to explore their most-listened-to songs, artists, albums, and genres in a shareable, year-in-review format.",
-    "Spotify has released its 2026 Wrapped feature, giving users insights into their top songs, musicians, and genres based on listening habits. Spotify Wrapped has been a yearly tradition since 2015, initially called 'Year In Music' before being rebranded in 2016. The data for Spotify Wrapped 2026 comes from objective listening trends and metrics collected throughout the year. Some users report the 2026 Wrapped results feel inaccurate, with experts like Gilad Zilberman noting it's fun and dramatic but not a true reflection of individual musical preferences."
-   ],
-   "articleStatus": "ready",
-   "articleOrigin": "generated",
-   "articleUpdatedAt": "2026-12-04T08:11:16+00:00",
-   "articleSources": [
-    {
-     "name": "9to5Mac",
-     "url": "https://9to5mac.com/2026/12/02/spotify-wrapped-2026/"
-    },
-    {
-     "name": "HuffPost UK",
-     "url": "https://www.huffingtonpost.co.uk/entry/why-spotify-wrapped-feels-inaccurate_uk_6b0feb2ce4b0d2eeb434a1bd"
-    }
-   ],
-   "location": {
-    "label": "San Francisco Bay Area, USA",
-    "shortLabel": "California",
-    "lat": 37.4419,
-    "lng": -122.143
-   },
-   "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/Spotify_26W_EntryPoints_01_Color-1440x810-1.jpg?quality=82&strip=all&resize=1200,628",
-   "imageAlt": "Spotify Wrapped 2026 now available: Audio Twin, Listening Receipts, more",
-   "imageCredit": "9to5Mac"
-  },
-  {
-   "id": "ford-recalls-704-152-suvs-potential-carbon",
-   "topic": "world",
-   "source": "Dallas Express",
-   "time": "3 Dec",
-   "url": "https://dallasexpress.com/national/ford-recalls-704152-suvs-after-two-deaths-potentially-linked-to-carbon-monoxide-leak/",
-   "headline": "Ford recalls 704,152 SUVs over potential carbon monoxide leak linked to two deaths",
-   "summary": "Ford is recalling 704,152 SUVs in the U.S. due to a risk of carbon monoxide entering the cabin during idling.",
-   "points": [],
-   "publishedLabel": "3 Dec 2026",
-   "article": [
-    "Ford is recalling 704,152 SUVs in the U.S. due to a risk of carbon monoxide entering the cabin during idling. Two deaths may be linked to carbon monoxide poisoning from exhaust leaks in Ford SUVs, according to federal safety regulators. The recall includes 270,179 Ford Escapes (2020–2022) and 433,973 Ford Bronco Sports (2021–2024), all with 1.5-liter engines. Ford estimates 18% of recalled vehicles have a cracked weld at the catalytic converter inlet that allows untreated exhaust to enter the cabin during prolonged idling.",
-    "Ford’s 90th recall of the year affects 270,179 Ford Escapes (2020–2022) and 433,973 Bronco Sports (2021–2024), all with 1.5-liter engines, after two deaths from carbon monoxide poisoning. Ford began investigating in 2023 and identified 169 possible warranty claims and survey data indicating a potential issue."
-   ],
-   "articleStatus": "ready",
-   "articleOrigin": "generated",
-   "articleUpdatedAt": "2026-12-04T08:36:08+00:00",
-   "articleSources": [
-    {
-     "name": "Dallas Express",
-     "url": "https://dallasexpress.com/national/ford-recalls-704152-suvs-after-two-deaths-potentially-linked-to-carbon-monoxide-leak/"
-    },
-    {
-     "name": "Ars Technica",
-     "url": "https://arstechnica.com/cars/2026/12/ford-recalls-704000-light-trucks-after-two-deaths-from-carbon-monoxide/"
-    }
-   ],
-   "location": {
-    "label": "Ottawa, Canada",
-    "shortLabel": "Canada",
-    "lat": 45.4215,
-    "lng": -75.6972
-   },
-   "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/2190/live/e4b733c0-ee97-11f1-84ef-d165e8353ef2.jpg",
-   "imageAlt": "Ford Bronco sports utility vehicles (SUVs) at a dealership in Granger, Iowa, US.",
-   "imageCredit": "BBC News"
-  },
-  {
-   "id": "washington-judge-pauses-enforcement-transgender-girls-sports",
-   "topic": "world",
-   "source": "The Guardian",
-   "time": "3 Dec",
-   "url": "https://www.theguardian.com/us-news/2026/dec/03/washington-sex-verification-girls-sports",
-   "headline": "Washington judge pauses enforcement of transgender girls' sports verification law",
-   "summary": "A Seattle county judge has ordered a temporary halt to the enforcement of Initiative 638, which requires transgender girls to verify their biological sex to join girls’ school sports.",
-   "points": [],
-   "publishedLabel": "3 Dec 2026",
-   "article": [
-    "A Seattle county judge has ordered a temporary halt to the enforcement of Initiative 638, which requires transgender girls to verify their biological sex to join girls’ school sports.",
-    "King County Judge Maureen McKee ruled Thursday that the law must be blocked temporarily, citing its exclusion of transgender girls and lack of equivalent provisions for transgender boys under the state’s Equal Rights Amendment. The law, which requires medical verification of biological sex for girls’ sports, is deemed exclusionary because it does not apply to transgender boys, raising constitutional concerns under the state’s Equal Rights Amendment."
-   ],
-   "articleStatus": "ready",
-   "articleOrigin": "generated",
-   "articleUpdatedAt": "2026-12-04T08:37:02+00:00",
-   "articleSources": [
-    {
-     "name": "The Guardian",
-     "url": "https://www.theguardian.com/us-news/2026/dec/03/washington-sex-verification-girls-sports"
-    },
-    {
-     "name": "Washington Examiner",
-     "url": "https://www.washingtonexaminer.com/policy/education/4822713/judge-blocks-washington-state-girls-sports-law-amid-lawsuit/"
-    }
-   ],
-   "location": {
-    "label": "Seattle, Washington, USA",
-    "shortLabel": "Seattle",
-    "lat": 47.6062,
-    "lng": -122.3321
-   },
    "featured": false,
-   "image": "https://i.guim.co.uk/img/media/caec218d14cbe88d565a401da9681346ae52dcc0/500_0_5000_4000/master/5000.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=19085f6d40bf66e2886405da64e4a84c",
-   "imageAlt": "Washington judge pauses enforcement of transgender girls' sports verification law",
+   "image": "https://i.guim.co.uk/img/media/ad14d93459ddc83320b32b34e7e9d5ae0968f250/308_0_3334_2667/master/3334.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=048b6cbe4cdce097494e2ec5130c3ce1",
+   "imageAlt": "Chinese neuroscience researcher from Princeton University is released from ICE detention",
    "imageCredit": "The Guardian"
   },
   {
-   "id": "gaia-space-telescope-made-extraordinary-map-galaxy",
-   "topic": "science",
-   "source": "New Scientist",
-   "time": "2 Dec",
-   "url": "https://www.newscientist.com/article/2601819-the-gaia-space-telescope-has-made-an-extraordinary-map-of-our-galaxy/?utm_campaign=RSS|NSNS&utm_content=space&utm_medium=RSS&utm_source=NSNS",
-   "headline": "Gaia space telescope releases major dataset mapping the Milky Way and beyond",
-   "summary": "The European Space Agency's Gaia telescope has mapped stars and detected black holes across the Milky Way over 11 years.",
+   "id": "trump-calls-john-wayne-airport-name-change",
+   "topic": "world",
+   "source": "Political Wire",
+   "time": "4 Dec",
+   "url": "https://politicalwire.com/2026/12/04/trump-calls-john-wayne-airport-name-change-terrible/",
+   "headline": "Trump Calls John Wayne Airport Name Change ‘Terrible’",
+   "summary": "President Trump said Friday that his administration is considering actions, including withholding federal funds, to block Orange County from removing John Wayne’s name from its main airport.",
    "points": [],
-   "publishedLabel": "2 Dec 2026",
+   "publishedLabel": "4 Dec 2026",
    "article": [
-    "The European Space Agency's Gaia telescope has mapped stars and detected black holes across the Milky Way over 11 years. Johannes Sahlmann, ESA's Gaia project scientist, stated that the data release signifies the beginning of true scientific exploration. While most stars in the dataset are within the Milky Way, many are found in nearby galaxies.",
-    "Gaia has released the largest dataset ever from its galaxy-mapping mission, dramatically expanding our understanding of the Milky Way. Even among astronomy's vast datasets, Gaia's latest release stands out for its scale and detail. Gaia Data Release 4 includes data on 2.8 billion stars, with over 400 terabytes of information on positions, motions, and characteristics. The telescope gathered its data over 66 months, from July 2014 to January 2020."
+    "President Trump said Friday that his administration is considering actions, including withholding federal funds, to block Orange County from removing John Wayne’s name from its main airport. Trump questioned at the White House whether the federal government, including through funding, has the power to stop the airport from dropping John Wayne’s name.",
+    "On Thursday, workers were observed scraping John Wayne’s name off a wall at the Orange County airport, which was previously named in his honor. The name removal followed a Democratic-led decision to revert the airport’s original name, citing a 1971 interview with John Wayne, though the motive remains debated and politically charged. The removal of John Wayne’s name from the airport wall reflects broader political tensions, with critics suggesting it targets conservative white male icons, particularly those associated with traditional American values."
    ],
    "articleStatus": "ready",
    "articleOrigin": "generated",
-   "articleUpdatedAt": "2026-12-04T08:00:46+00:00",
+   "articleUpdatedAt": "2026-12-04T21:16:02+00:00",
    "articleSources": [
     {
-     "name": "New Scientist",
-     "url": "https://www.newscientist.com/article/2601819-the-gaia-space-telescope-has-made-an-extraordinary-map-of-our-galaxy/?utm_campaign=RSS|NSNS&utm_content=space&utm_medium=RSS&utm_source=NSNS"
+     "name": "Political Wire",
+     "url": "https://politicalwire.com/2026/12/04/trump-calls-john-wayne-airport-name-change-terrible/"
+    },
+    {
+     "name": "American Wire News",
+     "url": "https://americanwirenews.com/workers-waste-no-time-erasing-john-waynes-name-off-orange-county-airport-wall/"
+    }
+   ],
+   "location": {
+    "label": "San Francisco Bay Area, USA",
+    "shortLabel": "California",
+    "lat": 37.4419,
+    "lng": -122.143
+   },
+   "featured": false,
+   "image": "https://americanwirenews.com/wp-content/uploads/2026/12/sg-john-wayne.jpg",
+   "imageAlt": "Trump Calls John Wayne Airport Name Change ‘Terrible’",
+   "imageCredit": "American Wire News"
+  },
+  {
+   "id": "eisenkot-promises-israel-government-next-rejecting-netanyahu",
+   "topic": "world",
+   "source": "Times of Malta",
+   "time": "4 Dec",
+   "url": "https://timesofmalta.com/article/eisenkot-promises-new-israel-government-next-week-rejecting-netanyahu.1138157",
+   "headline": "Eisenkot promises new Israel government next week, rejecting Netanyahu",
+   "summary": "Israel's former military chief Gadi Eisenkot announced plans to present a new government next week, rejecting a final unity proposal from Benjamin Netanyahu.",
+   "points": [],
+   "publishedLabel": "4 Dec 2026",
+   "article": [
+    "Israel's former military chief Gadi Eisenkot announced plans to present a new government next week, rejecting a final unity proposal from Benjamin Netanyahu. Eisenkot is seeking support from ultra-Orthodox Jewish lawmakers to build a broad coalition after close elections, signaling a shift away from Netanyahu's leadership.",
+    "Gadi Eisenkot has secured alliances with Arab and ultra-Orthodox parties to form a coalition aimed at replacing caretaker PM Benjamin Netanyahu before the Sunday deadline. Eisenkot, backed by 67 lawmakers through Yashar's endorsement, was appointed by President Isaac Herzog to form a coalition government before the Sunday deadline."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-04T21:17:23+00:00",
+   "articleSources": [
+    {
+     "name": "Times of Malta",
+     "url": "https://timesofmalta.com/article/eisenkot-promises-new-israel-government-next-week-rejecting-netanyahu.1138157"
+    },
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/world/2026/dec/04/israel-eisenkot-races-to-form-government-before-sunday-deadline"
+    }
+   ],
+   "location": {
+    "label": "Jerusalem, Israel",
+    "shortLabel": "Israel",
+    "lat": 31.7683,
+    "lng": 35.2137
+   },
+   "featured": false,
+   "image": "https://i.guim.co.uk/img/media/b410a15cb09f873253035017f6dce9efa7ba9dec/0_1079_2490_1992/master/2490.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=8de0977aac33e171497686fa72af6244",
+   "imageAlt": "Eisenkot promises new Israel government next week, rejecting Netanyahu",
+   "imageCredit": "The Guardian"
+  },
+  {
+   "id": "senate-committee-subpoena-howard-lutnick-if-hes",
+   "topic": "world",
+   "source": "BizPac Review",
+   "time": "3 Dec",
+   "url": "https://www.bizpacreview.com/2026/12/03/senate-committee-to-subpoena-howard-lutnick-if-hes-no-show-at-planned-hearing-1669756/",
+   "headline": "Senate committee to subpoena Howard Lutnick if he’s no-show at planned hearing",
+   "summary": "Lutnick faced criticism for omitting Singapore-based Megaspeed from the trade blacklist amid concerns over illegal Nvidia chip transfers to Chinese officials during the AI chip export review.",
+   "points": [],
+   "publishedLabel": "3 Dec 2026",
+   "article": [
+    "Lutnick faced criticism for omitting Singapore-based Megaspeed from the trade blacklist amid concerns over illegal Nvidia chip transfers to Chinese officials during the AI chip export review.",
+    "Multiple direct talks, subpoena threats, and a White House call were needed to persuade Commerce Secretary Howard Lutnick to testify before the Senate. This reflects growing Republican disagreement over the administration’s approach to Nvidia CEO Jensen Huang’s testimony. Senate Banking Chair Tim Scott (R-S.C.) reportedly had several phone calls with Lutnick on Wednesday to negotiate the terms of the hearing. Scott reaffirmed his willingness to issue a subpoena to compel Lutnick’s testimony."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-04T21:18:07+00:00",
+   "articleSources": [
+    {
+     "name": "BizPac Review",
+     "url": "https://www.bizpacreview.com/2026/12/03/senate-committee-to-subpoena-howard-lutnick-if-hes-no-show-at-planned-hearing-1669756/"
+    },
+    {
+     "name": "Axios",
+     "url": "https://www.axios.com/2026/12/03/lutnick-senate-testimony-nvidia"
+    }
+   ],
+   "location": {
+    "label": "Beijing, China",
+    "shortLabel": "Beijing",
+    "lat": 39.9042,
+    "lng": 116.4074
+   },
+   "featured": false,
+   "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5112x2875+0+515/resize/1400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F75%2F3e%2Fc5ae29784fd88e6c4a8b2e226241%2Fgettyimages-2307454220.jpg",
+   "imageAlt": "Senate committee to subpoena Howard Lutnick if he’s no-show at planned hearing",
+   "imageCredit": "NPR"
+  },
+  {
+   "id": "dior-presents-irish-craft-inspired-collection-jonathan",
+   "topic": "uk",
+   "source": "KFGO - 790 AM - Fargo",
+   "time": "4 Dec",
+   "url": "https://kfgo.com/2026/12/04/dior-presents-irish-craft-inspired-collection-in-jonathan-andersons-return-to-dublin/",
+   "headline": "Dior presents Irish craft-inspired collection in Jonathan Anderson’s return to Dublin",
+   "summary": "Northern Ireland-born Anderson, now creative chief for Dior’s womenswear and menswear, described the show at Trinity College Dublin’s Old Library as a personal celebration of Irish craftsmanship.",
+   "points": [],
+   "publishedLabel": "4 Dec 2026",
+   "article": [
+    "Northern Ireland-born Anderson, now creative chief for Dior’s womenswear and menswear, described the show at Trinity College Dublin’s Old Library as a personal celebration of Irish craftsmanship. Celebrity guests such as Sabrina Carpenter and Josh O’Connor arrived at the cobbled Front Square, where students watched from windows as the event unfolded. Irish stars including Sharon Horgan, Ruth Negga, and Rejjie Snow attended, and the 18th-century Long Room, housing the Book of Kells, was transformed into a runway.",
+    "Dior’s creative director used Irish beetled linen and Donegal tweed in its first-ever fashion show in Ireland, held on Duke Street in the heart of Dublin. Trinity College’s Old Library was converted into a runway with seating for 200, while a watch party was organized at the Pygmalion bar and a crowd gathered outside the Shelbourne hotel for Sabrina Carpenter’s appearance."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-04T21:06:44+00:00",
+   "articleSources": [
+    {
+     "name": "KFGO - 790 AM - Fargo",
+     "url": "https://kfgo.com/2026/12/04/dior-presents-irish-craft-inspired-collection-in-jonathan-andersons-return-to-dublin/"
+    },
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/fashion/2026/dec/04/dublin-buzzes-for-jonathan-anderson-dior-showcase"
+    }
+   ],
+   "location": {
+    "label": "Belfast, Northern Ireland",
+    "shortLabel": "Belfast",
+    "lat": 54.5973,
+    "lng": -5.9301
+   },
+   "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/5e88/live/fa323030-f002-11f1-8e99-17a57ee02872.jpg",
+   "imageAlt": "Four models wearing a range of clothing which are part of Dior's new clothing range.",
+   "imageCredit": "BBC News"
+  },
+  {
+   "id": "openai-makes-revenue-north-star-ahead-planned",
+   "topic": "tech",
+   "source": "The Next Web",
+   "time": "4 Dec",
+   "url": "https://thenextweb.com/news/openai-brockman-memo-revenue-north-star-ipo",
+   "headline": "OpenAI makes revenue its ‘north star’ ahead of its planned IPO",
+   "summary": "OpenAI president Greg Brockman has stated that near-term revenue, not user growth, is now the company’s top priority as it prepares for its upcoming IPO.",
+   "points": [],
+   "publishedLabel": "4 Dec 2026",
+   "article": [
+    "OpenAI president Greg Brockman has stated that near-term revenue, not user growth, is now the company’s top priority as it prepares for its upcoming IPO. Internal reports indicate OpenAI’s revenue has fallen 20% below target, with projects now set for a six-month timeline instead of two years.",
+    "A The Guardian report cites internal data showing OpenAI is falling short on revenue targets, adding pressure ahead of a potential stock market debut and triggering a tech stock sell-off. OpenAI has failed to boost sales since September, with weak performance from its GPT-6.2 launch contributing to a shortfall in quarterly revenue targets."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-04T21:04:23+00:00",
+   "articleSources": [
+    {
+     "name": "The Next Web",
+     "url": "https://thenextweb.com/news/openai-brockman-memo-revenue-north-star-ipo"
+    },
+    {
+     "name": "Slashdot",
+     "url": "https://slashdot.org/story/26/12/04/1532212/fears-over-openai-missing-revenue-targets-prompt-tech-sell-off?utm_source=rss1.0mainlinkanon&utm_medium=feed"
+    }
+   ],
+   "location": {
+    "label": "San Francisco Bay Area, USA",
+    "shortLabel": "California",
+    "lat": 37.4419,
+    "lng": -122.143
+   },
+   "image": "https://i.guim.co.uk/img/media/afa227f056660d072021f84c9ba658f3100733f4/441_141_2662_2131/master/2662.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=5e9955550e9518dbf538117ed78e3bea",
+   "imageAlt": "OpenAI makes revenue its ‘north star’ ahead of its planned IPO",
+   "imageCredit": "The Guardian"
+  },
+  {
+   "id": "major-tech-companies-urge-immediate-action-following",
+   "topic": "tech",
+   "source": "Fox Business",
+   "time": "3 Dec",
+   "url": "https://www.foxbusiness.com/technology/major-tech-companies-urge-immediate-action-following-alarming-nsa-advisory",
+   "headline": "Major tech companies urge immediate action following alarming NSA advisory",
+   "summary": "The NSA issued an urgent warning Wednesday about emerging threats to encryption systems, prompting major tech companies to call for immediate action.",
+   "points": [],
+   "publishedLabel": "3 Dec 2026",
+   "article": [
+    "The NSA issued an urgent warning Wednesday about emerging threats to encryption systems, prompting major tech companies to call for immediate action. Cloudflare CEO Matthew Prince emphasized the urgency, stating his company was briefed on a development but cannot yet disclose all details publicly. Prince stated on X: 'Do not ignore this. Do not underestimate it,' adding that his company was briefed on a significant development.",
+    "Quantum computers are on the horizon and could threaten current encryption methods before they are fully realized. An NSA Dec. 2 warning noted that AI could enhance quantum computing's ability to break cryptographic systems, though it does not currently pose an immediate widespread threat. This story was originally published on April 4, 2025, and updated and republished in December."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-04T21:08:18+00:00",
+   "articleSources": [
+    {
+     "name": "Fox Business",
+     "url": "https://www.foxbusiness.com/technology/major-tech-companies-urge-immediate-action-following-alarming-nsa-advisory"
     },
     {
      "name": "Live Science",
-     "url": "https://www.livescience.com/space/astronomy/gaia-spacecrafts-largest-ever-map-of-the-milky-way-reveals-billions-of-stars-planets-and-black-holes-never-seen-before"
+     "url": "https://www.livescience.com/technology/quantum/is-post-quantum-cryptography-still-unhackable"
     }
    ],
-   "image": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI_322677052.jpg",
-   "imageAlt": "The Gaia space telescope has made an extraordinary map of our galaxy",
-   "imageCredit": "New Scientist"
+   "location": {
+    "label": "San Francisco Bay Area, USA",
+    "shortLabel": "California",
+    "lat": 37.4419,
+    "lng": -122.143
+   },
+   "image": "https://a57.foxnews.com/static.foxbusiness.com/foxbusiness.com/content/uploads/2026/12/0/0/cloudflare-ceo-matthew-prince-encryption-warning.jpg?ve=1&tl=1",
+   "imageAlt": "Major tech companies urge immediate action following alarming NSA advisory",
+   "imageCredit": "Fox Business"
   },
   {
-   "id": "youtube-tv-price-climbs-again-now-nearly",
-   "topic": "tech",
-   "source": "MacRumors",
-   "time": "3 Dec",
-   "url": "https://www.macrumors.com/2026/12/03/youtube-tv-price-increase-2026/",
-   "headline": "YouTube TV Price Climbs Again, Now Nearly $90 a Month",
-   "summary": "YouTube TV is increasing its standard plan price by $7, raising it from $82.99 to $89.99 monthly.",
+   "id": "girl-dies-incident-small-boat-trying-cross",
+   "topic": "uk",
+   "source": "The Guardian",
+   "time": "4 Dec",
+   "url": "https://www.theguardian.com/uk-news/2026/dec/04/girl-dies-small-boat-channel",
+   "headline": "Girl dies after incident on small boat trying to cross Channel",
+   "summary": "A girl believed to be of primary school age died after an incident on a small boat attempting to cross the English Channel.",
    "points": [],
-   "publishedLabel": "3 Dec 2026",
+   "publishedLabel": "4 Dec 2026",
    "article": [
-    "YouTube TV is increasing its standard plan price by $7, raising it from $82.99 to $89.99 monthly. A YouTube spokesperson cited rising content costs and platform investment as reasons for the price increase. The standard plan includes over 100 channels, three streams, unlimited DVR, and up to six family accounts.",
-    "Google has raised the standard YouTube TV plan by $7, increasing the monthly cost from $83 to $90. YouTube TV, once a budget alternative to cable, has seen multiple price hikes that have diminished its affordability. While cheaper genre bundles are available, the full channel lineup now requires a higher monthly fee."
+    "A girl believed to be of primary school age died after an incident on a small boat attempting to cross the English Channel. Kent Police were informed at 9.15am on Friday that a young girl was receiving medical treatment on a vessel attempting to cross the Channel.",
+    "A child has died following a small boat incident while attempting to cross the English Channel, according to Kent Police. The child was airlifted to hospital and later declared dead; police are currently investigating the circumstances of her death."
    ],
    "articleStatus": "ready",
    "articleOrigin": "generated",
-   "articleUpdatedAt": "2026-12-04T08:21:38+00:00",
+   "articleUpdatedAt": "2026-12-04T21:11:34+00:00",
    "articleSources": [
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/uk-news/2026/dec/04/girl-dies-small-boat-channel"
+    },
+    {
+     "name": "GB News",
+     "url": "https://www.gbnews.com/news/migrant-crisis-child-dies-small-boat-cross-channel"
+    }
+   ],
+   "location": {
+    "label": "London, UK",
+    "shortLabel": "London",
+    "lat": 51.5072,
+    "lng": -0.1276
+   },
+   "featured": false,
+   "image": "https://i.guim.co.uk/img/media/5b99f9f2589f2e5f3178dc9e8a1d5f4a55a5fa3a/723_0_4340_3472/master/4340.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=fa7b782308cd91d72b3646e0cb304270",
+   "imageAlt": "Girl dies after incident on small boat trying to cross Channel",
+   "imageCredit": "The Guardian"
+  },
+  {
+   "id": "meta-explores-phone-like-device-smartwatch-expansion",
+   "topic": "tech",
+   "source": "Android Authority",
+   "time": "3 Dec",
+   "url": "https://www.androidauthority.com/meta-open-to-phone-like-device-muse-3742776/",
+   "headline": "Meta explores phone-like device and smartwatch expansion for its Muse AI agent",
+   "summary": "Meta CTO Andrew Bosworth says he supports building a phone-like device for Muse AI.",
+   "points": [],
+   "publishedLabel": "3 Dec 2026",
+   "article": [
+    "Meta CTO Andrew Bosworth says he supports building a phone-like device for Muse AI. Meta is reconsidering past hardware projects, including smartwatches and home devices for Muse AI. The $299 Muse Charm is now available, offering a small screen for voice interaction with Muse AI without using a phone.",
+    "Meta is reviving smartwatch plans and considering a device similar to the iPhone as part of its Muse-focused hardware strategy. In a Bloomberg podcast interview, Meta CTO Andrew Bosworth said the company would consider a larger, rectangular touchscreen device like a smartphone. Bosworth cited watching media as a reason for a bigger screen, referencing Apple’s foldable iPhone Duo. While smart glasses remain Meta’s priority, the company also wants to support users who prefer handheld or wrist-worn devices."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-04T21:10:20+00:00",
+   "articleSources": [
+    {
+     "name": "Android Authority",
+     "url": "https://www.androidauthority.com/meta-open-to-phone-like-device-muse-3742776/"
+    },
     {
      "name": "MacRumors",
-     "url": "https://www.macrumors.com/2026/12/03/youtube-tv-price-increase-2026/"
-    },
-    {
-     "name": "Android Police",
-     "url": "https://www.androidpolice.com/youtube-tvs-latest-price-hike-pushes-its-annual-cost-past-1000/"
+     "url": "https://www.macrumors.com/2026/12/03/meta-considers-iphone-rival-and-smartwatch/"
     }
    ],
    "location": {
@@ -743,46 +864,121 @@
     "lat": 37.4419,
     "lng": -122.143
    },
-   "image": "https://techcrunch.com/wp-content/uploads/2021/12/GettyImages-1184040131.jpg?w=1024",
-   "imageAlt": "YouTube TV Price Climbs Again, Now Nearly $90 a Month",
-   "imageCredit": "TechCrunch"
+   "image": "https://www.cnet.com/wp-content/uploads/sites/2/AdobeStock_2230395593_Editorial_Use_Only.jpeg",
+   "imageAlt": "Muse AI logo mobile app on a screen smartphone iPhone closeup",
+   "imageCredit": "CNET"
   },
   {
-   "id": "coinbase-ceo-calls-code-red-prepare-threat",
-   "topic": "business",
-   "source": "Business Insider",
-   "time": "3 Dec",
-   "url": "https://www.businessinsider.com/coinbase-ceo-brian-armstrong-code-red-post-quantum-cryptography-nsa-2026-12",
-   "headline": "Coinbase CEO calls a ‘code red’ to prepare for a new threat to crypto",
-   "summary": "In a memo shared on X, Armstrong explained that a 'code red' allows teams to interrupt current work and join the effort, calling it a short-term sprint to secure crypto systems.",
+   "id": "trump-administration-proposes-school-lunch-rules-defines",
+   "topic": "science",
+   "source": "KSTP-TV",
+   "time": "4 Dec",
+   "url": "https://kstp.com/kstp-news/top-news/trump-administration-proposes-new-school-lunch-rules-and-a-definition-of-ultraprocessed-food-2/",
+   "headline": "Trump administration proposes new school lunch rules and defines ultraprocessed food",
+   "summary": "Top Trump administration officials have proposed new school lunch rules and introduced a definition of ultraprocessed food.",
    "points": [],
-   "publishedLabel": "3 Dec 2026",
+   "publishedLabel": "4 Dec 2026",
    "article": [
-    "In a memo shared on X, Armstrong explained that a 'code red' allows teams to interrupt current work and join the effort, calling it a short-term sprint to secure crypto systems.",
-    "On Thursday, Coinbase CEO Brian Armstrong shared a memo declaring an internal 'code red' to accelerate post-quantum security upgrades following an NSA warning. The announcement sparked confusion and speculation about the nature and timing of a new threat to crypto security, especially amid social media chatter. While no evidence exists that Bitcoin’s encryption has been broken, there is growing urgency to upgrade crypto and national computer systems' security. A plain-English Q&A explains the situation, citing expert analysis and interviews with former NSA and crypto experts."
+    "Top Trump administration officials have proposed new school lunch rules and introduced a definition of ultraprocessed food. Schools across the U.S. are required to reduce sugar and increase protein in meals under the newly proposed federal nutrition standards.",
+    "Agriculture Secretary Brooke Rollins and Health Secretary Robert F. Kennedy Jr. jointly proposed new school nutrition standards and defined ultraprocessed foods for the first time. The policy change affects 30 million school lunches and 15 million breakfasts daily through federal meal programs. Rollins stated during a 'Special Report' appearance that the reform will replace processed foods with local, nutrient-rich ingredients. The update aims to improve children’s diets by eliminating artificial sweeteners and reintroducing whole milk, without altering food taste."
    ],
    "articleStatus": "ready",
    "articleOrigin": "generated",
-   "articleUpdatedAt": "2026-12-04T08:12:20+00:00",
+   "articleUpdatedAt": "2026-12-04T21:03:50+00:00",
    "articleSources": [
     {
-     "name": "Business Insider",
-     "url": "https://www.businessinsider.com/coinbase-ceo-brian-armstrong-code-red-post-quantum-cryptography-nsa-2026-12"
+     "name": "KSTP-TV",
+     "url": "https://kstp.com/kstp-news/top-news/trump-administration-proposes-new-school-lunch-rules-and-a-definition-of-ultraprocessed-food-2/"
     },
     {
-     "name": "Fortune",
-     "url": "https://fortune.com/2026/12/03/bitcoin-anthropic-coinbase-ai-encryption/"
+     "name": "Fox News",
+     "url": "https://www.foxnews.com/health/whole-milk-back-fake-sweeteners-out-major-school-lunch-shake-up-americas-kids"
     }
    ],
    "location": {
-    "label": "San Francisco Bay Area, USA",
-    "shortLabel": "California",
-    "lat": 37.4419,
-    "lng": -122.143
+    "label": "Washington, D.C., USA",
+    "shortLabel": "Washington, D.C.",
+    "lat": 38.9072,
+    "lng": -77.0369
    },
-   "image": "https://i.insider.com/6b11d26a8af5445f55e0e93b?width=1200&format=jpeg",
-   "imageAlt": "Coinbase CEO calls a ‘code red’ to prepare for a new threat to crypto",
-   "imageCredit": "Business Insider"
+   "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/7716x4340+0+0/resize/1400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fb8%2F1a%2Fa69f25be460aba4c65b1d9ee4ca8%2Fap26336807366852.jpg",
+   "imageAlt": "Trump administration proposes new school lunch rules and defines ultraprocessed food",
+   "imageCredit": "NPR"
+  },
+  {
+   "id": "best-meteor-shower-coming-heres-see-geminids",
+   "topic": "science",
+   "source": "HuffPost UK",
+   "time": "4 Dec",
+   "url": "https://www.huffingtonpost.co.uk/entry/geminids-meteor-shower-uk-2026_uk_6b12da7be4b0a71739b05a29",
+   "headline": "The 'Best' Meteor Shower Is Coming To The UK – Here’s When To See The Geminids",
+   "summary": "At its peak, the Geminids can produce over 120 vivid, multi-coloured meteors per hour under clear, dark skies.",
+   "points": [],
+   "publishedLabel": "4 Dec 2026",
+   "article": [
+    "At its peak, the Geminids can produce over 120 vivid, multi-coloured meteors per hour under clear, dark skies. What sets the Geminids apart is their vibrant colour spectrum, ranging from white to red, green, and blue. The meteors appear to radiate from near the bright star Castor in the constellation Gemini.",
+    "The Geminid meteor shower has started, with Earth entering the debris trail of asteroid 3200 Phaethon, promising one of the year’s most dazzling displays. Meteors from the Geminids streak across the sky at speeds up to 79,000 mph, glowing brightly as they burn up in Earth’s atmosphere. The peak of the shower occurs overnight on Dec. 13–14, when Earth passes through the densest part of Phaethon’s debris field. Under ideal dark sky conditions, skywatchers could see up to 150 meteors per hour, with the radiant point in Gemini at its highest elevation."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-04T21:09:41+00:00",
+   "articleSources": [
+    {
+     "name": "HuffPost UK",
+     "url": "https://www.huffingtonpost.co.uk/entry/geminids-meteor-shower-uk-2026_uk_6b12da7be4b0a71739b05a29"
+    },
+    {
+     "name": "Space.com",
+     "url": "https://www.space.com/stargazing/meteor-showers/the-geminid-meteor-shower-has-begun-what-to-expect-from-one-of-the-best-shooting-star-displays-of-2026"
+    }
+   ],
+   "location": {
+    "label": "London, UK",
+    "shortLabel": "London",
+    "lat": 51.5072,
+    "lng": -0.1276
+   },
+   "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/ac83/live/1eadda50-eefe-11f1-a5b4-fff2d6983830.jpg",
+   "imageAlt": "A meteor shower can be seen in the night sky over a field with trees in the horizon.",
+   "imageCredit": "BBC News"
+  },
+  {
+   "id": "nasas-europa-clipper-performs-earth-flyby-journey",
+   "topic": "science",
+   "source": "Space.com",
+   "time": "3 Dec",
+   "url": "https://www.space.com/space-exploration/launches-spacecraft/nasas-europa-clipper-slingshots-around-earth-today-on-its-way-to-the-jupiter-system",
+   "headline": "NASA's Europa Clipper performs Earth flyby on its journey to Jupiter",
+   "summary": "During the flyby, the mission team calibrated the spacecraft’s science instruments, with observations to be shared in the coming days.",
+   "points": [],
+   "publishedLabel": "3 Dec 2026",
+   "article": [
+    "During the flyby, the mission team calibrated the spacecraft’s science instruments, with observations to be shared in the coming days.",
+    "NASA’s Europa Clipper will pass Earth Thursday afternoon for a gravity-assist speed boost on its journey to Jupiter’s moon. Launched in 2024, the Europa Clipper is designed to investigate a potential subsurface ocean on Europa, which may harbor microbial life. NASA used gravity assists from Mars and Earth to optimize the mission’s path, reducing fuel needs and testing instruments during the flyby. The spacecraft will pass approximately 2,000 miles from Earth during its gravity-assist maneuver en route to Jupiter."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-04T21:12:21+00:00",
+   "articleSources": [
+    {
+     "name": "Space.com",
+     "url": "https://www.space.com/space-exploration/launches-spacecraft/nasas-europa-clipper-slingshots-around-earth-today-on-its-way-to-the-jupiter-system"
+    },
+    {
+     "name": "Axios",
+     "url": "https://www.axios.com/2026/12/03/europa-clipper-earth-flyby"
+    }
+   ],
+   "location": {
+    "label": "Austin, Texas, USA",
+    "shortLabel": "Texas",
+    "lat": 30.2672,
+    "lng": -97.7431
+   },
+   "featured": false,
+   "image": "https://static.scientificamerican.com/dam/asset/6cbb0c1e-dbb8-4e1b-86c0-ad472f9d8f9f/Europa-Clipper-flyby.jpg?m=1796313302.086&w=1200",
+   "imageAlt": "Europa Clipper flying by Earth illustration",
+   "imageCredit": "Scientific American"
   }
  ],
  "OUTLETS": {
@@ -1136,7 +1332,8 @@
   "The New Yorker": "L",
   "The Atlantic": "LL",
   "WJBK - Fox 2 - Detroit": "C",
-  "The Pour Over": "LR"
+  "The Pour Over": "LR",
+  "Novaya Gazeta Europe": "NR"
  },
  "QUESTIONABLE": [
   "Breitbart",
@@ -1148,1179 +1345,1001 @@
   "The Federalist"
  ],
  "COVERAGE": {
-  "alice-huang-know-woman-nvidia-ceo-jensen": [
+  "russia-threatens-france-fake-phone-call-between": [
    [
-    "South China Morning Post",
-    "2 Dec",
-    "https://www.scmp.com/plus/tech/tech-war/article/3376578/nvidias-huang-denies-sharing-chip-secrets-marathon-testimony",
-    "Nvidia’s Huang denies sharing chip secrets in marathon testimony"
-   ],
-   [
-    "The New Yorker",
-    "2 Dec",
-    "https://www.newyorker.com/news/global-notes/jensen-huang-and-the-risks-of-american-chips-reaching-china",
-    "Jensen Huang and the Risks of American Chips Reaching China"
-   ],
-   [
-    "Tom's Hardware",
-    "2 Dec",
-    "https://www.tomshardware.com/tech-industry/policy/jensen-huang-accused-of-willful-blindness-over-testimony-given-in-committee-hearings-admitted-chips-were-diverted-to-china-lawmakers-complain-nvidia-ceo-couldnt-recall-key-details-about-megaspeed-affair-with-alice-huang",
-    "Jensen Huang accused of ‘willful blindness’ over testimony given in committee hearings, admitted chips were diverted to China"
-   ],
-   [
-    "CNBC",
-    "2 Dec",
-    "https://www.cnbc.com/2026/11/25/jensen-huang-nvidia-ai-talent-race.html",
-    "Jensen Huang's Nvidia return shows the U.S.-China AI race is about more than chips"
-   ],
-   [
-    "Citizen Free Press",
-    "2 Dec",
-    "https://citizenfreepress.com/breaking/jensen-huang-admits-some-chips-may-have-been-diverted-to-china/",
-    "Jensen Huang admits ‘some chips’ may have been diverted to China."
-   ],
-   [
-    "The Globe and Mail",
-    "2 Dec",
-    "https://www.theglobeandmail.com/business/article-nvidia-ceo-jensen-huang-on-capitol-hill-again-on-wednesday-morning/",
-    "Nvidia CEO Jensen Huang on Capitol Hill again on Wednesday morning"
-   ],
-   [
-    "TechCrunch",
-    "2 Dec",
-    "https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes/",
-    "Nvidia CEO Jensen Huang’s hearing in a word: Yikes"
-   ],
-   [
-    "The Guardian US",
-    "2 Dec",
-    "https://www.theguardian.com/technology/video/2026/dec/02/us-republican-lawmaker-accuses-nvidia-ceo-jensen-huang-of-wilful-blindness-video",
-    "US Republican lawmaker accuses Nvidia CEO Jensen Huang of 'wilful blindness' – video"
-   ],
-   [
-    "Washington Post",
-    "2 Dec",
-    "https://www.washingtonpost.com/technology/2026/12/02/nvidia-executive-who-allegedly-had-affair-with-jensen-huang-is-leave/",
-    "Nvidia executive who allegedly had affair with Jensen Huang is on leave"
-   ],
-   [
-    "Mashable",
-    "2 Dec",
-    "https://mashable.com/tech/how-to-watch-jensen-huang-testimony",
-    "How to watch Jensen Huangs Capitol Hill testimony"
-   ],
-   [
-    "PBS NewsHour",
-    "2 Dec",
-    "https://www.pbs.org/newshour/politics/watch-live-nvidias-jensen-huang-expected-to-testify-in-senate-hearing-after-alleged-spy-affair",
-    "WATCH: Nvidia's Jensen Huang testifies in Senate hearing after alleged spy affair"
-   ],
-   [
-    "Wired",
-    "2 Dec",
-    "https://www.wired.com/story/congress-isnt-going-to-be-done-with-jensen-huang-and-nvidia-anytime-soon/",
-    "Congress Isn’t Going to Be Done With Jensen Huang and Nvidia Anytime Soon"
-   ],
-   [
-    "France 24",
-    "2 Dec",
-    "https://www.france24.com/en/jensen-huang-jokes-about-ouster-in-surprise-nvidia-appearance",
-    "Jensen Huang jokes about ouster in surprise Nvidia appearance"
-   ],
-   [
-    "Slate",
-    "2 Dec",
-    "https://slate.com/news-and-politics/2026/12/jensen-huang-public-testimony-congress-questions-to-ask.html?via=rss",
-    "What Congress Should Ask Jensen Huang Tomorrow"
-   ],
-   [
-    "New Statesman",
-    "2 Dec",
-    "https://www.newstatesman.com/world/2026/12/congress-is-coming-for-jensen-huang",
-    "Congress is coming for Jensen Huang"
-   ],
-   [
-    "The Wall Street Journal",
+    "Novaya Gazeta Europe",
     "3 Dec",
-    "https://www.wsj.com/politics/national-security/nvidias-general-counsel-briefs-lawmakers-on-chip-smuggling-allegations-67f9f272?mod=rss_Technology",
-    "Jensen Huang Makes Surprise Appearance at Nvidia Conference a Day Before Senate Hearing"
-   ],
-   [
-    "WFLA - Tampa Bay",
-    "3 Dec",
-    "https://www.wfla.com/news/national/alice-huang-asked-jensen-huang-for-job-at-nvidia-says-counsel/",
-    "Alice Huang asked Jensen Huang for job at Nvidia, says counsel"
-   ],
-   [
-    "RTÉ News",
-    "3 Dec",
-    "https://www.rte.ie/news/us/2026/1203/1601519-nvidia-congress/",
-    "Huang concedes Nvidia chips smuggled into China"
-   ],
-   [
-    "The Hill",
-    "3 Dec",
-    "https://thehill.com/homenews/senate/6255804-nvidia-ceo-denies-china-intel/",
-    "Huang denies chip diversion to China ahead of Senate Banking hearing"
-   ],
-   [
-    "ABC News (US)",
-    "3 Dec",
-    "https://abcnews.com/US/nvidia-general-counsel-faces-questions-lawmakers-export-controls/story?id=138592889",
-    "Lawmakers say testimony from Nvidia general counsel differed from Jensen Huang's"
-   ],
-   [
-    "Financial Times",
-    "3 Dec",
-    "https://www.ft.com/content/ebfa26cc-fae7-4c5e-9068-ae3e974aded4?syn-25a6b1a6=1",
-    "Nvidia CEO Jensen Huang to publicly testify about spy scandal"
-   ],
-   [
-    "The Hindu",
-    "3 Dec",
-    "https://www.thehindu.com/news/international/nvidia-ceo-jensen-huang-faces-public-grilling-at-us-senate/article71772059.ece",
-    "Nvidia CEO Jensen Huang faces public grilling at U.S. Senate"
-   ],
-   [
-    "The Information",
-    "3 Dec",
-    "https://www.theinformation.com/briefings/jensen-huang-deny-chip-smuggling-promise-investigate-megaspeed-senate-hearing",
-    "Jensen Huang to Deny Chip Smuggling, Promise to Investigate Megaspeed in Senate Hearing"
-   ],
-   [
-    "Fox Business",
-    "3 Dec",
-    "https://www.foxbusiness.com/business-leaders/nvidia-ceo-faces-fresh-questions-over-chip-diversion-ahead-senate-testimony",
-    "Nvidia CEO faces fresh questions over chip diversion ahead of Senate testimony"
-   ],
-   [
-    "Euronews",
-    "3 Dec",
-    "https://www.euronews.com/2026/12/03/nvidia-ceo-jensen-huang-to-testify-publicly-as-us-chip-inquiry-widens",
-    "Nvidia CEO Jensen Huang to testify publicly as US chip inquiry widens"
-   ],
-   [
-    "The Express Tribune",
-    "3 Dec",
-    "https://tribune.com.pk/story/2643727/us-senators-to-grill-nvidia-ceo-jensen-huang-over-china-in-first-public-hearing",
-    "US senators to grill Nvidia CEO Jensen Huang over China in first public hearing"
-   ],
-   [
-    "NPR",
-    "3 Dec",
-    "https://www.npr.org/2026/12/03/nx-s1-6058837/nvidia-jensen-huang-senate-hearing",
-    "Nvidia CEO Jensen Huang testifies to Senate committee"
-   ],
-   [
-    "Time",
-    "3 Dec",
-    "https://time.com/article/2026/12/03/jensen-huang-nvidia-affair-china-megaspeed-testimony-senate/",
-    "Nvidia CEO Jensen Huang to Face Senators in Televised Hearing"
-   ],
-   [
-    "NBC News",
-    "3 Dec",
-    "https://www.nbcnews.com/business/corporations/jensen-huang-senate-testimony-nvidia-saga-rcna612539",
-    "Jensen Huang’s testimony leaves Washington with more questions than answers"
-   ],
-   [
-    "The New York Times",
-    "3 Dec",
-    "https://www.nytimes.com/2026/12/03/technology/jensen-huang-nvidia-senate-testimony.html",
-    "Jensen Huang Faces Senate Grilling in First Public Testimony"
+    "https://novayagazeta.eu/articles/2026/12/03/pro-kremlin-media-circulate-transcript-of-purported-macron-burnham-call-in-which-uk-pm-calls-for-russia-to-lose-kaliningrad-en-news",
+    "Pro-Kremlin media spread unverified ‘transcript’ alleging Macron and Burnham discussed stripping Russia of Kaliningrad"
    ],
    [
     "BBC News",
     "3 Dec",
-    "https://www.bbc.co.uk/news/articles/ckqx5ywn9r5lo?at_medium=RSS&at_campaign=rss",
-    "Suspected China spy Alice Huang asked Jensen Huang for Nvidia job, says lawmaker"
+    "https://www.bbc.co.uk/news/articles/c6kgvyl8405jo?at_medium=RSS&at_campaign=rss",
+    "Why is Russia making a big deal over a fake Burnham-Macron call?"
    ],
    [
-    "Engadget",
+    "The Hindu",
     "3 Dec",
-    "https://www.engadget.com/2334274/nvidia-ceo-jensen-huang-senate-testimony-live-blog/",
-    "Jensen Huang testimony: Live updates from the NVIDIA CEO's Senate hearing"
+    "https://www.thehindu.com/news/international/russia-summons-uk-french-ambassadors-over-allegedburnham-macron-call-on-ukraine-war/article71774600.ece",
+    "Russia summons U.K., French Ambassadors over alleged Burnham-Macron call on Ukraine war"
    ],
    [
-    "Political Wire",
+    "Citizen Free Press",
     "3 Dec",
-    "https://politicalwire.com/2026/12/03/jensen-huang-and-the-audience-of-one/",
-    "Jensen Huang and the Audience of One"
+    "https://citizenfreepress.com/breaking/russia-will-not-negotiate-with-france-or-britain/",
+    "Russia will not negotiate with France or Britain."
    ],
    [
-    "BizPac Review",
+    "Fox News",
     "3 Dec",
-    "https://www.bizpacreview.com/2026/12/03/jensen-huang-claims-feds-never-warned-him-his-lover-was-suspected-chinese-spy-1669687/",
-    "Jensen Huang claims feds never warned him his lover was suspected Chinese spy"
-   ],
-   [
-    "Breitbart",
-    "3 Dec",
-    "https://www.breitbart.com/tech/2026/12/03/4-key-subjects-jensen-huang-will-face-questions-on-during-senate-hearing/",
-    "4 Key Subjects Jensen Huang Will Face Questions On During Senate Hearing"
-   ],
-   [
-    "Politico",
-    "3 Dec",
-    "https://www.politico.com/live-updates/2026/12/03/congress/huang-faces-the-music-01190850",
-    "Jensen Huang takes his Senate hot seat"
-   ],
-   [
-    "CBS News",
-    "3 Dec",
-    "https://www.cbsnews.com/news/jensen-huang-house-testimony-china-megaspeed-chips/",
-    "Huang's testimony contrasts with past remarks on China and chips"
-   ],
-   [
-    "Reason",
-    "3 Dec",
-    "https://reason.com/2026/12/03/huang-testifies/",
-    "Huang Testifies"
-   ],
-   [
-    "DW News",
-    "3 Dec",
-    "https://www.dw.com/en/nvidia-s-jensen-huang-tells-senate-of-leakages-in-chip-supply-chain/a-80131631?maca=en-rss-en-world-4025-xml-mrss",
-    "Nvidia's Jensen Huang tells Senate of 'leakages' in chip supply chain"
-   ],
-   [
-    "WGN News",
-    "3 Dec",
-    "https://wgntv.com/politics-3/ap-jensen-huang-to-testify-publicly-as-nvidia-scrutiny-deepens-on-capitol-hill/",
-    "Jensen Huang testifies publicly as the scrutiny of Nvidia deepens on Capitol Hill"
-   ],
-   [
-    "CNET",
-    "3 Dec",
-    "https://www.cnet.com/tech/services-and-software/nvidia-jensen-huang-senate-hearing-export-controls-2026-news/",
-    "Senators Grill Nvidia CEO Jensen Huang on Chip Smuggling, Affairs and Trump"
-   ],
-   [
-    "Investors Business Daily",
-    "3 Dec",
-    "https://www.investors.com/news/technology/nvidia-stock-nvda-ceo-jensen-huang-senate/",
-    "Nvidia CEO Grilled: 'Our National Security Was Jeopardized'"
-   ],
-   [
-    "Hindustan Times",
-    "3 Dec",
-    "https://www.hindustantimes.com/world-news/us-news/nvidia-ceo-jensen-huang-says-computers-with-its-chips-are-being-smuggled-points-to-supply-chain-leaks-101796312686835.html",
-    "Nvidia CEO Jensen Huang says computers with its chips are being smuggled, points to supply chain leaks"
-   ],
-   [
-    "Livemint",
-    "3 Dec",
-    "https://www.livemint.com/companies/people/jensen-huang-makes-big-admission-on-nvidia-chips-smuggled-into-china-what-he-told-us-senators-11796313283747.html",
-    "Jensen Huang makes big admission on Nvidia chips smuggled into China. What he told US senators"
-   ],
-   [
-    "City AM",
-    "3 Dec",
-    "https://www.cityam.com/nvidia-chips-are-being-smuggled-into-china-huang-admits/",
-    "Huang admits Nvidia chips are being smuggled into China as senators accuse him of lying to investors"
-   ],
-   [
-    "Dawn",
-    "3 Dec",
-    "https://www.dawn.com/news/2048797/nvidia-boss-concedes-in-us-senate-grilling-that-top-chips-were-smuggled",
-    "Nvidia boss concedes in US Senate grilling that top chips were smuggled"
-   ],
-   [
-    "Business Insider",
-    "3 Dec",
-    "https://www.businessinsider.com/jensen-huang-sex-alice-huang-affair-timeline-2026-12",
-    "Jensen Huang shares when he began having sex with Alice Huang"
-   ],
-   [
-    "Daily Caller",
-    "3 Dec",
-    "https://dailycaller.com/2026/12/03/huang-says-americans-should-get-first-crack-at-ai-chips-how-does-nvidia-decide-who-gets-them",
-    "Something Went Huang: Nvidia CEO Says He Believes Smugglers Imported Chips Into China"
-   ],
-   [
-    "Axios",
-    "3 Dec",
-    "https://www.axios.com/2026/12/03/jensen-huang-hearing",
-    "Jensen Huang testimony: \"Possible\" chips were diverted to China"
-   ],
-   [
-    "WTTG - Fox 5 - DC",
-    "3 Dec",
-    "https://www.fox5dc.com/news/alice-huang-where-is-she-what-know-about-woman-nvidia-ceo-jensen-huangs-scandal",
-    "Alice Huang: Where is she and what to know about the woman in Nvidia CEO Jensen Huang’s scandal"
-   ],
-   [
-    "The Post Millennial",
-    "3 Dec",
-    "https://thepostmillennial.com/news/trump-slams-elizabeth-warren-after-she-says-jensen-huang-lied-to-the-public-about-nvidia-chips",
-    "Trump SLAMS Elizabeth Warren after she says Jensen Huang lied to the public about Nvidia chips going to China"
-   ],
-   [
-    "Gizmodo",
-    "3 Dec",
-    "https://gizmodo.com/jensen-huang-i-did-not-share-information-about-my-sex-with-alice-2000848673",
-    "Jensen Huang: ‘I Did Not Share Information About My Sex With Alice’"
-   ],
-   [
-    "Daily Mail",
-    "3 Dec",
-    "https://www.dailymail.com/news/article-16341161/Jensen-Huangs-speech-uncomfortable-grilling-Chinese-spy-affair.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-    "Jensen Huang's lawyer reveals 'incredible contradiction' in 'Chinese spy' scandal... as Nvidia boss faces intense public grilling today"
-   ],
-   [
-    "India Today",
-    "3 Dec",
-    "https://www.indiatoday.in/newsmo/short-videos/did-jensen-huang-know-nvidia-chips-were-being-smuggled-into-china-3053474-2026-12-04?utm_source=rss",
-    "Did Jensen Huang know NVIDIA chips were being smuggled into China?"
+    "https://www.foxnews.com/world/russia-accuses-nato-allies-plotting-nuclear-war-phone-call-never-happened",
+    "Russia accuses NATO allies of plotting nuclear war over phone call they say never happened"
    ],
    [
     "The Straits Times",
-    "3 Dec",
-    "https://www.straitstimes.com/world/united-states/takeaways-on-nvidia-ceo-jensen-huangs-grilling-by-us-senators",
-    "Takeaways from Nvidia CEO Jensen Huang’s grilling by US senators"
-   ],
-   [
-    "Bloomberg",
-    "3 Dec",
-    "https://www.bloomberg.com/news/articles/2026-12-03/warren-presses-huang-on-us-finding-that-ceo-not-a-security-risk",
-    "Warren Presses Huang on Finding That CEO Not a Security Risk"
-   ],
-   [
-    "The Telegraph",
-    "3 Dec",
-    "https://www.telegraph.co.uk/business/2026/12/03/jensen-huang-nvidia-congress-hearing-china-chips-spy-market/",
-    "Huang admits suspected spy applied for job at Nvidia"
-   ],
-   [
-    "The Guardian",
-    "3 Dec",
-    "https://www.theguardian.com/technology/video/2026/dec/03/jensen-huang-nvidia-senate-hearing-in-three-minutes-video",
-    "Nvidia CEO's contentious Senate hearing in three minutes – video"
-   ],
-   [
-    "RedState",
-    "3 Dec",
-    "https://redstate.com/terichristoph/2026/12/03/trump-torches-warren-after-her-nvidia-hearing-grandstanding-n2210083",
-    "Trump Takes a Wrecking Ball to Elizabeth Warren After She Accuses Nvidia CEO of Lying"
-   ],
-   [
-    "Twitchy",
-    "3 Dec",
-    "https://twitchy.com/videos/2026/12/03/elizabeth-warren-loses-control-during-hectic-jensen-huang-testimony-n2435020",
-    "Elizabeth Warren Loses Control During Hectic Jensen Huang Testimony"
-   ],
-   [
-    "Hot Air",
-    "3 Dec",
-    "https://hotair.com/videos/2026/12/03/elizabeth-warren-loses-control-during-hectic-jensen-huang-testimony-n3821575",
-    "Elizabeth Warren Loses Control During Hectic Jensen Huang Testimony"
-   ],
-   [
-    "Bearing Arms",
-    "3 Dec",
-    "https://bearingarms.com/videos/2026/12/03/elizabeth-warren-loses-control-during-hectic-jensen-huang-testimony-n1234697",
-    "Elizabeth Warren Loses Control During Hectic Jensen Huang Testimony"
-   ],
-   [
-    "Channel 4 News",
-    "3 Dec",
-    "https://www.channel4.com/news/huang-faces-senate-hearing-over-affairs-and-national-security-threats",
-    "Huang faces Senate hearing over affairs and national security threats"
-   ],
-   [
-    "Kiplinger",
-    "3 Dec",
-    "https://www.kiplinger.com/investing/tech-stocks/is-nvidia-ceo-jensen-huang-a-national-security-risk-key-takeaways-from-todays-hearing",
-    "Is Nvidia CEO Jensen Huang a National Security Risk?"
-   ],
-   [
-    "Inc.com",
-    "3 Dec",
-    "https://www.inc.com/melissa-angell/jensen-huang-admits-nvidia-chips-were-smuggled-into-china-at-senate-hearing/91446586",
-    "Jensen Huang Admits Nvidia Chips Were Smuggled Into China at Senate Hearing"
-   ],
-   [
-    "Cointelegraph",
-    "3 Dec",
-    "https://cointelegraph.com/news/nvidia-ceo-tells-senate-companys-chips-smuggled-china?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "Nvidia CEO tells Senate he believes company’s chips are being smuggled to China"
-   ],
-   [
-    "The Atlantic",
-    "3 Dec",
-    "https://www.theatlantic.com/technology/2026/12/jensen-huang-senate-hearing-nvidia/689656/?utm_source=feed",
-    "The Myth of Jensen Huang Is Unraveling"
-   ],
-   [
-    "7NEWS",
-    "3 Dec",
-    "https://7news.com.au/business/spies-sex-and-ai-reinstated-nvidia-boss-jensen-huang-fronts-faces-grilling-in-senate-probe-c-23250480",
-    "Spies, sex and AI: Reinstated Nvidia boss Jensen Huang fronts faces grilling in Senate probe"
-   ],
-   [
-    "Forbes",
-    "3 Dec",
-    "https://www.forbes.com/sites/saradorn/2026/12/03/heres-what-we-learned-from-jensen-huangs-senate-testimony/",
-    "Here’s What We Learned From Jensen Huang’s Senate Testimony"
-   ],
-   [
-    "The Verge",
-    "3 Dec",
-    "https://www.theverge.com/policy/1049918/jensen-huang-nvidia-senate-banking-hearing",
-    "Congress to Jensen: Seriously?"
-   ],
-   [
-    "Conservative Review",
-    "3 Dec",
-    "https://www.conservativereview.com/nvidia-ceo-faces-a-firestorm-of-questions-at-senate-hearing-2678613150.html",
-    "Nvidia CEO faces a firestorm of questions at Senate hearing"
-   ],
-   [
-    "Legal Insurrection",
-    "3 Dec",
-    "https://legalinsurrection.com/2026/12/huang-faces-bipartisan-grilling-over-alleged-china-chip-smuggling/?utm_source=rss&utm_medium=rss&utm_campaign=huang-faces-bipartisan-grilling-over-alleged-china-chip-smuggling",
-    "Huang Faced Bipartisan Grilling Over Alleged Chinese Spy, Chip Smuggling"
-   ],
-   [
-    "Fortune",
-    "3 Dec",
-    "https://fortune.com/2026/12/03/leave-it-to-jensen-huangs-i-dont-recall-to-bring-bipartisanship-back-to-capitol-hill/",
-    "Leave it to Jensen Huang’s ‘I don’t recall’ to bring bipartisanship back to Capitol Hill"
-   ],
-   [
-    "Toledo Blade",
-    "3 Dec",
-    "https://www.toledoblade.com/news/nation/2026/12/03/jensen-huang-faces-bruising-questions-affairs-chip-smuggling/stories/20261203113",
-    "Jensen Huang faces bruising questions over affairs, chip smuggling at contentious Senate hearing"
-   ],
-   [
-    "The Journal",
-    "3 Dec",
-    "https://www.thejournal.ie/nvidia-chief-jensen-huang-to-face-public-grilling-at-us-senate-7246213-Dec2026/",
-    "Nvidia's Jensen Huang grilled at US Senate hearing over affairs and smuggled AI chips"
-   ],
-   [
-    "The Bulwark",
-    "3 Dec",
-    "https://www.thebulwark.com/p/jensen-huang-is-in-even-more-trouble",
-    "Jensen Huang Got His Ass Kicked on Capitol Hill (w/ Elliot Williams)"
-   ],
-   [
-    "ABC7chicago.com",
-    "3 Dec",
-    "https://abc7chicago.com/story/key-takeaways-jensen-huangs-heated-congressional-hearing/20115187/",
-    "Key takeaways from Jensen Huang's heated congressional hearing"
-   ],
-   [
-    "ABC7 New York",
-    "3 Dec",
-    "https://abc7ny.com/story/key-takeaways-jensen-huangs-heated-congressional-hearing/20115187/",
-    "Key takeaways from Jensen Huang's heated congressional hearing"
-   ],
-   [
-    "KABC - Los Angeles News",
-    "3 Dec",
-    "https://abc7.com/story/key-takeaways-jensen-huangs-heated-congressional-hearing/20115187/",
-    "Key takeaways from Jensen Huang's heated congressional hearing"
-   ],
-   [
-    "WANE - Fort Wayne News",
-    "3 Dec",
-    "https://www.wane.com/top-stories/takeaways-from-a-combative-senate-hearing-for-nvidia-ceo-jensen-huang/",
-    "Takeaways from a combative Senate hearing for Nvidia CEO Jensen Huang"
-   ],
-   [
-    "MercoPress",
-    "3 Dec",
-    "https://en.mercopress.com/2026/12/03/jensen-huang-tells-senate-computers-containing-nvidia-chips-are-being-smuggled-into-china?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
-    "Jensen Huang tells Senate computers containing Nvidia chips are being smuggled into China"
-   ],
-   [
-    "Taipei Times",
     "4 Dec",
-    "https://www.taipeitimes.com/News/world/archives/2026/12/04/2003868874",
-    "Alleged spy sought job: Nvidia lawyer"
-   ],
-   [
-    "VnExpress International",
-    "4 Dec",
-    "https://e.vnexpress.net/news/news/huang-acknowledges-sensitive-nvidia-chips-being-smuggled-overseas-5152131.html",
-    "Huang acknowledges sensitive Nvidia chips being smuggled overseas"
-   ],
-   [
-    "RNZ",
-    "4 Dec",
-    "https://www.rnz.co.nz/news/world/2999315/key-takeaways-from-jensen-huang-s-senate-grilling-on-nvidia-chips-scandal",
-    "Key takeaways from Jensen Huang's Senate grilling on Nvidia chips scandal"
-   ],
-   [
-    "SiliconANGLE",
-    "4 Dec",
-    "https://siliconangle.com/2026/12/03/tough-day-for-jensen-huang-as-senators-grill-him-over-affair-with-alleged-chinese-spy/",
-    "Tough day for Jensen Huang as senators grill him over affair with alleged Chinese spy"
-   ],
-   [
-    "Washington Examiner",
-    "4 Dec",
-    "https://www.washingtonexaminer.com/news/senate/4822680/elizabeth-warren-considering-criminal-referral-jensen-huang/",
-    "Elizabeth Warren eyeing criminal referral for Jensen Huang after Senate hearing"
-   ],
-   [
-    "Techmeme",
-    "4 Dec",
-    "https://www.techmeme.com/261203/p68#a261203p68",
-    "Nvidia says Jensen Huang's Thursday testimony demonstrates the company's \"broad commitment\" to \"promote national security and American technology leadership\" (Shikhar Gupta/CNBC)"
-   ],
-   [
-    "Interesting Engineering",
-    "4 Dec",
-    "https://interestingengineering.com/culture/jensen-huang-faces-senate-questioning-nvidia",
-    "Jensen Huang faces brutal Senate grilling over alleged affair and Nvidia’s China ties"
-   ],
-   [
-    "GB News",
-    "4 Dec",
-    "https://www.gbnews.com/politics/us/nvidia-ceo-jensen-huang-affair-us-senate-chinese-spy",
-    "'We were not in love' Nvidia CEO Jensen Huang admits he failed to disclose 'Chinese spy' affair in US Senate grilling"
-   ],
-   [
-    "NDTV",
-    "4 Dec",
-    "https://www.ndtv.com/world-news/sex-china-trump-sherlock-jensen-huang-grilled-at-senate-hearing-12415080#publisher=newsstand",
-    "\"You Think You Can Land On Sun If...?\" Jensen Huang Mocked At Senate Hearing"
+    "https://www.straitstimes.com/world/europe/russia-trades-barbs-and-diplomatic-summons-with-uk-and-france-over-alleged-call-transcript",
+    "France, Britain accuse Russia of stooping to ‘new low’ over ‘fake’ phone call transcript"
    ],
    [
     "Daily Mirror",
     "4 Dec",
-    "https://www.mirror.co.uk/news/world-news/jensen-huang-senate-moments-nvidia-37943633",
-    "Nvidia boss Jensen Huang's five outrageous moments during intense Senate hearing"
-   ]
-  ],
-  "david-jason-denies-online-allegations-sexual-predator": [
-   [
-    "Evening Standard",
-    "3 Dec",
-    "https://www.standard.co.uk/showbiz/celebrity-sexual-abuse-allegations-daily-mail-gb-news-b1307544.html",
-    "High-profile celebrity ‘to speak out on sexual misconduct allegations tonight’"
+    "https://www.mirror.co.uk/news/politics/burnham-macron-call-russia-ukraine-37944141",
+    "UK and France slam Vladimir Putin for ‘new low’ over Burnham-Macron phone call accusations"
    ],
    [
-    "Sky News",
-    "3 Dec",
-    "https://news.sky.com/story/david-jason-brands-online-sexual-abuse-rumours-nasty-and-false-13619689",
-    "David Jason denies being 'a sexual predator' as he attacks online rumours"
+    "The West Australian",
+    "4 Dec",
+    "https://thewest.com.au/politics/diplomacy/russia-uk-and-france-trade-barbs-over-alleged-call-c-23254507",
+    "Russia, UK and France trade barbs over alleged call"
    ],
    [
     "HuffPost UK",
-    "3 Dec",
-    "https://www.huffingtonpost.co.uk/entry/david-jason_uk_6b118d55e4b0aec87acd1d95",
-    "David Jason Denies Allegations Of Sexual Abuse Made On Social Media"
-   ],
-   [
-    "Daily Mail",
-    "3 Dec",
-    "https://www.dailymail.com/news/article-16341643/Household-celebrity-break-silence-sex-abuse-allegations-Daily-Mail-tonight.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-    "Household name celebrity will break his silence on sex abuse allegations on the Daily Mail TONIGHT"
-   ],
-   [
-    "Metro",
-    "3 Dec",
-    "https://metro.co.uk/2026/12/03/sir-david-jason-revealed-household-name-facing-allegations-sexual-abuse-29834524/",
-    "Sir David Jason revealed as household name facing allegations of sexual abuse"
-   ],
-   [
-    "Wales Online",
-    "3 Dec",
-    "https://www.walesonline.co.uk/news/uk-news/david-jason-denies-nasty-false-35006901",
-    "David Jason denies 'nasty and false' rumours accusing him of sexual abuse"
-   ],
-   [
-    "Liverpool Echo",
-    "3 Dec",
-    "https://www.liverpoolecho.co.uk/news/uk-world-news/only-fools-horses-star-david-35007022",
-    "Only Fools and Horses star David Jason speaks out on 'nasty' sex abuse allegations made online"
-   ],
-   [
-    "RTÉ News",
-    "3 Dec",
-    "https://www.rte.ie/entertainment/2026/1203/1601620-david-jason-confronts-false-sex-abuse-allegations/",
-    "David Jason confronts 'false' sex abuse allegations"
-   ],
-   [
-    "Yorkshire Post",
-    "3 Dec",
-    "https://www.yorkshirepost.co.uk/news/crime/sir-david-jason-confronts-nasty-false-sex-abuse-online-allegations-9436065",
-    "Sir David Jason confronts ‘nasty and false’ sex abuse allegations made online"
-   ],
-   [
-    "Birmingham Mail",
-    "3 Dec",
-    "https://www.birminghammail.co.uk/news/midlands-news/sir-david-jason-denies-nasty-35007246",
-    "Sir David Jason denies 'nasty and false' sexual abuse rumours after losing Channel 5 role"
-   ],
-   [
-    "The Journal",
-    "3 Dec",
-    "https://www.thejournal.ie/actor-david-jason-says-sexual-abuse-accusations-against-him-are-nasty-and-false-7247365-Dec2026/",
-    "Actor David Jason says sexual abuse accusations against him are ‘nasty and false’"
-   ],
-   [
-    "BBC News",
-    "3 Dec",
-    "https://www.bbc.co.uk/news/articles/c6x28yxye5eno?at_medium=RSS&at_campaign=rss",
-    "David Jason says online allegations of being sexual predator are 'nasty and false'"
-   ],
-   [
-    "Irish Mirror",
-    "3 Dec",
-    "https://www.irishmirror.ie/showbiz/celebrity-news/sir-david-jason-denies-nasty-37943138",
-    "Sir David Jason denies 'nasty and false' sexual abuse rumours in first statement"
-   ],
-   [
-    "Channel 4 News",
-    "3 Dec",
-    "https://www.channel4.com/news/david-jason-denies-online-allegations-of-being-a-sexual-predator",
-    "David Jason denies online allegations of being a ‘sexual predator’"
-   ],
-   [
-    "The Guardian",
-    "3 Dec",
-    "https://www.theguardian.com/tv-and-radio/2026/dec/03/only-fools-and-horses-actor-david-jason-denies-claims",
-    "Only Fools and Horses actor David Jason denies online claims of sexual misconduct"
-   ],
-   [
-    "Irish Independent",
     "4 Dec",
-    "https://www.independent.ie/world-news/david-jason-confronts-nasty-and-false-sex-abuse-allegations-made-online/a/165524108.html",
-    "David Jason confronts ‘nasty and false’ sex abuse allegations made online"
+    "https://www.huffingtonpost.co.uk/entry/ed-miliband-blasts-desperate-putin_uk_6b129bf3e4b0a5ac15f879f4",
+    "'Ridiculous Nonsense': Ed Miliband Blasts 'Desperate' Putin Over Fake Burnham Phone Call"
    ],
    [
-    "MyLondon",
+    "Evening Standard",
     "4 Dec",
-    "https://www.mylondon.news/news/celebs/sir-david-jasons-life-rise-35007977",
-    "Sir David Jason's life and rise to fame as he slams 'false' sex abuse allegations"
-   ]
-  ],
-  "coinbase-ceo-calls-code-red-prepare-threat": [
-   [
-    "Business Insider",
-    "3 Dec",
-    "https://www.businessinsider.com/coinbase-ceo-brian-armstrong-code-red-post-quantum-cryptography-nsa-2026-12",
-    "Coinbase CEO calls a ‘code red’ to prepare for a new threat to crypto"
+    "https://www.standard.co.uk/news/politics/ed-miliband-russia-andy-burnham-ukraine-kremlin-b1307660.html",
+    "Fake Burnham phone call move shows Russia is desperate, Miliband claims"
    ],
    [
-    "Cointelegraph",
-    "3 Dec",
-    "https://cointelegraph.com/news/coinbase-declares-code-red-speed-up-quantum-security-upgrades?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "Coinbase declares ‘Code Red’ as quantum fears could reshape crypto investing"
-   ],
-   [
-    "Decrypt",
-    "3 Dec",
-    "https://decrypt.co/384535/code-red-coinbase-ceo-orders-employees-accelerate-post-quantum",
-    "'Code Red': Coinbase CEO Orders Employees to Accelerate Post-Quantum Protections"
-   ],
-   [
-    "Fortune",
-    "3 Dec",
-    "https://fortune.com/2026/12/03/bitcoin-anthropic-coinbase-ai-encryption/",
-    "Coinbase CEO declares Code Red: What you need to know about the NSA warning, Anthropic, and Bitcoin"
-   ],
-   [
-    "Techmeme",
+    "Daily Express",
     "4 Dec",
-    "https://www.techmeme.com/261203/p71#a261203p71",
-    "Memo: Coinbase CEO Brian Armstrong calls a \"code red\" to prioritize post-quantum security, saying it has been \"preparing for years\" and upgrades are \"underway\" (Lloyd Lee/Business Insider)"
-   ]
-  ],
-  "youtube-tv-price-climbs-again-now-nearly": [
-   [
-    "Android Authority",
-    "3 Dec",
-    "https://www.androidauthority.com/youtube-tv-base-plan-price-hike-3742750/",
-    "YouTube TV raises its base plan to $89.99 per month"
+    "https://www.express.co.uk/news/politics/2271675/ed-miliband-tears-into-vladimir",
+    "Andy Burnham tears into Vladimir Putin over ‘new low’ fake call plot"
    ],
    [
-    "9to5Google",
-    "3 Dec",
-    "https://9to5google.com/2026/12/03/youtube-tv-standard-plan-90-price-hike/",
-    "YouTube TV’s standard plan hits $90 starting next month, a $7-per-month price hike"
-   ],
-   [
-    "Engadget",
-    "3 Dec",
-    "https://www.engadget.com/2335101/youtube-tvs-base-plan-now-costs-90-per-month-after-the-latest-price-hike/",
-    "YouTube TV's base plan now costs $90 per month after the latest price hike"
-   ],
-   [
-    "TechCrunch",
-    "3 Dec",
-    "https://techcrunch.com/2026/12/03/youtube-tvs-base-plan-price-is-increasing-by-7/",
-    "YouTube TV’s base plan price is increasing by $7"
-   ],
-   [
-    "CNET",
-    "3 Dec",
-    "https://www.cnet.com/tech/services-and-software/youtube-tv-base-plan-price-hike/",
-    "YouTube TV Hikes Its Base Plan Price by $7"
-   ],
-   [
-    "PCWorld",
-    "3 Dec",
-    "https://www.pcworld.com/article/3109634/youtube-tvs-hidden-genre-plans-what-they-are-and-how-find-them.html",
-    "YouTube TV’s hidden ‘genre’ plans: What they are and how to find them"
-   ],
-   [
-    "MacRumors",
-    "3 Dec",
-    "https://www.macrumors.com/2026/12/03/youtube-tv-price-increase-2026/",
-    "YouTube TV Price Climbs Again, Now Nearly $90 a Month"
-   ],
-   [
-    "Android Police",
+    "The Express Tribune",
     "4 Dec",
-    "https://www.androidpolice.com/youtube-tvs-latest-price-hike-pushes-its-annual-cost-past-1000/",
-    "YouTube TV’s latest $7 price hike pushes its annual cost past $1,000"
-   ]
-  ],
-  "trump-signs-63-pardons-commutations-drug-charges": [
-   [
-    "Citizen Free Press",
-    "3 Dec",
-    "https://citizenfreepress.com/breaking/trump-issues-full-pardon-to-joe-louis/",
-    "Trump issues full pardon to Joe Louis."
-   ],
-   [
-    "Political Wire",
-    "3 Dec",
-    "https://politicalwire.com/2026/12/03/trump-issues-posthumous-pardon-to-joe-louis/",
-    "Trump Issues Posthumous Pardon to Joe Louis"
-   ],
-   [
-    "The Hill",
-    "3 Dec",
-    "https://thehill.com/homenews/administration/6257092-trump-pardons-joe-louis/",
-    "Trump gives posthumous pardon to boxing legend Joe Louis"
-   ],
-   [
-    "Hindustan Times",
-    "3 Dec",
-    "https://www.hindustantimes.com/world-news/us-news/donald-trump-expected-to-issue-over-60-pardons-and-commutations-amid-scrutiny-over-clemency-process-report-101796326648849.html",
-    "Trump issues 63 pardons and commutations, including for drug-related offences"
-   ],
-   [
-    "KSTP-TV",
-    "3 Dec",
-    "https://kstp.com/kstp-news/top-news/trump-signs-63-pardons-and-commutations-including-for-drug-charges-and-clean-air-act-violations/",
-    "Trump signs 63 pardons and commutations, including for drug charges and Clean Air Act violations"
-   ],
-   [
-    "CityNews Toronto",
-    "3 Dec",
-    "https://toronto.citynews.ca/2026/12/03/trump-signs-63-pardons-and-commutations-including-for-drug-charges-and-clean-air-act-violations/",
-    "Trump signs 63 pardons and commutations, including for drug charges and Clean Air Act violations"
-   ],
-   [
-    "Bloomberg",
-    "3 Dec",
-    "https://www.bloomberg.com/news/articles/2026-12-03/trump-signs-63-pardons-commutations-in-flex-of-clemency-powers",
-    "Trump Signs 63 Pardons, Commutations in Flex of Clemency Powers"
+    "https://tribune.com.pk/story/2643948/russia-to-confirm-or-deny-authenticity-of-alleged-macron-burnham-phone-call",
+    "Russia calls on French, UK envoys to confirm or deny authenticity of alleged Macron-Burnham phone call"
    ],
    [
     "GB News",
-    "3 Dec",
-    "https://www.gbnews.com/politics/us/donald-trump-pardons-sentences-63-convicted-criminals",
-    "Donald Trump pardons and commutes sentences of 63 convicted criminals in sweeping clemency blitz"
+    "4 Dec",
+    "https://www.gbnews.com/news/world/vladimir-putin-british-ambassador-fake-phone-call-plans-invade-russia",
+    "Vladimir Putin summons British ambassador over 'fake' phone call detailing UK plan to invade Russia"
    ],
    [
-    "ABC7chicago.com",
+    "France 24",
     "4 Dec",
-    "https://abc7chicago.com/story/trump-grants-pardons-commutations-63-individuals/20114797/",
-    "Trump grants pardons, commutations to 63 individuals"
+    "https://www.france24.com/en/video/20261204-why-is-russia-digging-in-over-fake-burnham-macron-call-transcript",
+    "Why is Russia digging in over 'fake' Burnham-Macron call transcript?"
    ],
    [
-    "ABC7 New York",
+    "Belfast Telegraph",
     "4 Dec",
-    "https://abc7ny.com/story/trump-grants-pardons-commutations-63-individuals/20114797/",
-    "Trump grants pardons, commutations to 63 individuals"
+    "https://www.belfasttelegraph.co.uk/news/uk/uk-and-france-vehemently-deny-phone-call-and-accuse-russia-of-new-low/a/165573918.html",
+    "UK and France ‘vehemently’ deny phone call and accuse Russia of ‘new low’"
    ],
    [
-    "KABC - Los Angeles News",
+    "The Sun",
     "4 Dec",
-    "https://abc7.com/story/trump-grants-pardons-commutations-63-individuals/20114797/",
-    "Trump grants pardons, commutations to 63 individuals"
-   ],
-   [
-    "Al Jazeera English",
-    "4 Dec",
-    "https://www.aljazeera.com/news/2026/12/4/white-house-says-trump-has-issued-63-pardons-and-commutations?traffic_source=rss",
-    "Trump issues 63 pardons and commutations, White House says"
+    "https://www.thesun.co.uk/news/41267556/burnham-macron-slam-kremlin-nuclear-threats/",
+    "‘It’s a new low’: Burnham & Macron slam Kremlin ‘nuclear war’ call claims & demand Russia stops ‘irresponsible’ threats"
    ],
    [
     "Daily Mail",
     "4 Dec",
-    "https://www.dailymail.com/news/article-16343587/Trump-pardons-commutations-criminals.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-    "Trump issues sweeping pardons and commutations to over 60 convicted criminals in massive clemency wave"
+    "https://www.dailymail.com/news/article-16344515/British-ambassador-slams-fake-Russian-claim-UK-France-planning-nuclear-war.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+    "Burnham and Macron say Russia touting fake call about them planning a nuclear war is a 'new low'"
    ],
    [
-    "Washington's Top News (WTOP)",
+    "NDTV",
     "4 Dec",
-    "https://wtop.com/national/2026/12/trump-signs-63-pardons-and-commutations-including-for-people-convicted-on-drug-charges-and-clean-air-act-violations/",
-    "Trump signs 63 pardons and commutations, including for drug charges and Clean Air Act violations"
-   ]
-  ],
-  "very-dangerous-supreme-court-hears-cases-challenging": [
-   [
-    "Time",
-    "2 Dec",
-    "https://time.com/article/2026/12/02/supreme-court-ar-15-assault-semiautomatic-rifle-bans-constitutional-arguments/",
-    "Supreme Court Appears Divided Over State and Local AR-15 Bans in Major Gun Rights Case"
+    "https://www.ndtv.com/world-news/new-low-france-and-britain-slam-russia-for-fake-ukraine-war-transcript-12419571#publisher=newsstand",
+    "\"New Low\": France And Britain Slam Russia For Fake Ukraine War Transcript"
    ],
    [
-    "Reason",
-    "2 Dec",
-    "https://reason.com/2026/12/02/court-weighs-gun-bans/",
-    "Court Weighs Gun Bans"
-   ],
-   [
-    "Axios",
-    "2 Dec",
-    "https://www.axios.com/2026/12/02/supreme-court-ar-15-bans-second-amendment-arguments",
-    "Supreme Court asks: Are AR-15s too popular to ban?"
-   ],
-   [
-    "The Post Millennial",
-    "2 Dec",
-    "https://thepostmillennial.com/news/scotus-considers-bans-on-legal-ownership-of-ar-15-after-oral-arguments-on-laws-in-connecticut",
-    "SCOTUS considers bans on legal ownership of AR-15 after oral arguments on laws in Connecticut, Illinois"
-   ],
-   [
-    "Legal Insurrection",
-    "2 Dec",
-    "https://legalinsurrection.com/2026/12/supreme-court-hears-major-second-amendment-challenges-to-ar-15-bans/?utm_source=rss&utm_medium=rss&utm_campaign=supreme-court-hears-major-second-amendment-challenges-to-ar-15-bans",
-    "Supreme Court Hears Major Second Amendment Challenges to AR-15 Bans"
-   ],
-   [
-    "BizPac Review",
-    "2 Dec",
-    "https://www.bizpacreview.com/2026/12/02/one-side-of-the-gun-debate-holds-flashy-rallies-the-other-funds-real-solutions-1669643/",
-    "One side of the gun debate holds flashy rallies. The other funds real solutions"
-   ],
-   [
-    "Bearing Arms",
-    "2 Dec",
-    "https://bearingarms.com/kerry-slone/2026/12/02/striking-down-ar-15-bans-may-not-be-the-second-amendment-victory-we-are-hoping-for-n1234681",
-    "Striking Down AR-15 Bans May Not Be the Second Amendment Victory We Are Hoping For"
-   ],
-   [
-    "WGN News",
-    "2 Dec",
-    "https://wgntv.com/news/ap-supreme-court-weighs-assault-weapons-bans-in-a-major-second-amendment-showdown/",
-    "Supreme Court seems split on whether assault weapons bans violate the Second Amendment"
-   ],
-   [
-    "Slate",
-    "2 Dec",
-    "https://slate.com/news-and-politics/2026/12/supreme-court-news-elena-kagan-ar-15-bans.html?via=rss",
-    "Elena Kagan Blew Up the Case Against AR-15 Bans in One Line"
-   ],
-   [
-    "Citizen Free Press",
-    "3 Dec",
-    "https://citizenfreepress.com/breaking/watch-live-supreme-court-holds-oral-arguments-in-closely-watched-ar-15-case-happening-right-now/",
-    "Full Replay | Supreme Court holds oral arguments in closely watched AR-15 case."
-   ],
-   [
-    "WJBK - Fox 2 - Detroit",
-    "3 Dec",
-    "https://www.fox2detroit.com/news/its-very-dangerous-supreme-court-hears-cases-challenging-ar-15-bans-across-us",
-    "'It’s very dangerous:' Supreme Court hears cases challenging AR-15 bans across the US"
-   ],
-   [
-    "WTVT - Fox 13 - Tampa Bay",
-    "3 Dec",
-    "https://www.fox13news.com/news/u-s-supreme-court-justices-weigh-second-amendment-challenge-assault-style-weapon-bans",
-    "U.S. Supreme Court: Justices weigh Second Amendment challenge to assault-style weapon bans"
-   ],
-   [
-    "The Federalist",
-    "3 Dec",
-    "https://thefederalist.com/2026/12/03/supreme-court-puts-democrats-ar-15-bans-in-its-crosshairs/?utm_source=rss&utm_medium=rss&utm_campaign=supreme-court-puts-democrats-ar-15-bans-in-its-crosshairs",
-    "Supreme Court Puts Democrats’ AR-15 Bans In Its Crosshairs"
-   ],
-   [
-    "Conservative Review",
-    "3 Dec",
-    "https://www.conservativereview.com/supreme-court-puts-democrats-ar-15-bans-in-its-crosshairs-2678607004.html",
-    "Supreme Court Puts Democrats’ AR-15 Bans In Its Crosshairs"
-   ],
-   [
-    "Forbes",
-    "3 Dec",
-    "https://www.forbes.com/sites/forbestv/2026/12/03/are-ar-15s-too-popular-to-outlaw-attorney-reacts-to-supreme-court-hearing-on-assault-weapons-bans/",
-    "Are AR-15s Too Popular To Outlaw? Attorney Reacts To Supreme Court Hearing On Assault Weapons Bans"
-   ],
-   [
-    "WFLD - Fox 32 - Chicago",
+    "Channel 4 News",
     "4 Dec",
-    "https://www.fox32chicago.com/news/where-can-you-own-assault-weapon",
-    "Where can you own an assault weapon?"
-   ]
-  ],
-  "china-tests-space-based-kinetic-weapon-capable": [
-   [
-    "The Hindu",
-    "2 Dec",
-    "https://www.thehindu.com/sci-tech/science/china-tested-new-space-weapon-in-orbit-in-october-report/article71766747.ece",
-    "China tested new space weapon in orbit in October: report"
-   ],
-   [
-    "Euronews",
-    "2 Dec",
-    "https://www.euronews.com/2026/12/02/china-recently-conducted-space-based-weapons-system-test-pentagon-says",
-    "China recently conducted space-based weapons system test, Pentagon says"
-   ],
-   [
-    "Space.com",
-    "2 Dec",
-    "https://www.space.com/space-exploration/satellites/china-just-tested-a-mysterious-satellite-smashing-weapon-in-earth-orbit-report",
-    "China just tested a mysterious satellite-smashing weapon in Earth orbit: report"
-   ],
-   [
-    "WGN News",
-    "2 Dec",
-    "https://wgntv.com/news/pentagon-says-china-recently-tested-a-space-weapon/",
-    "Pentagon says China recently tested a space weapon"
-   ],
-   [
-    "CBS News",
-    "2 Dec",
-    "https://www.cbsnews.com/news/china-test-space-weapon-trump-beijing-us-russia-race-militarize-space/",
-    "China tested an orbiting weapon amid the race to militarize space"
-   ],
-   [
-    "Washington Post",
-    "2 Dec",
-    "https://www.washingtonpost.com/politics/2026/12/02/china-recently-tested-space-weapon-pentagon-says/",
-    "China recently tested space weapon, Pentagon says"
-   ],
-   [
-    "Ars Technica",
-    "3 Dec",
-    "https://arstechnica.com/space/2026/12/pentagon-official-confirms-report-of-chinese-space-weapon-demo/",
-    "Here's what we know about China's recent test of a space weapon"
-   ],
-   [
-    "Defense One",
-    "3 Dec",
-    "https://www.defenseone.com/threats/2026/12/chinas-recent-space-test-adds-orbital-weapon-drumbeat/417530/",
-    "China’s recent space test adds to orbital weapon drumbeat"
-   ],
-   [
-    "Tom's Hardware",
-    "3 Dec",
-    "https://www.tomshardware.com/tech-industry/space/china-tested-kinetic-space-weapon-that-can-fire-missiles-or-projectiles-at-other-satellites-report-claims-four-insiders-claim-a-low-earth-orbit-trial-of-satellite-attacking-tech-took-place-last-month",
-    "China tested kinetic space weapon that can fire missiles or projectiles at other satellites, report claims"
-   ],
-   [
-    "The Pour Over",
-    "4 Dec",
-    "https://thepourover.org/space-weapons/",
-    "Space Weapons"
-   ]
-  ],
-  "trump-nobel-chairs-ouster-shows-peace-prize": [
-   [
-    "The Hindu",
-    "3 Dec",
-    "https://www.thehindu.com/news/international/norway-ruling-party-to-axe-nobel-peace-prize-committee-chief/article71772052.ece",
-    "Norway ruling party to axe Nobel Peace Prize committee chief"
-   ],
-   [
-    "Political Wire",
-    "3 Dec",
-    "https://politicalwire.com/2026/12/03/nobel-peace-prize-head-ousted/",
-    "Nobel Peace Prize Head Ousted"
-   ],
-   [
-    "Washington Post",
-    "3 Dec",
-    "https://www.washingtonpost.com/world/2026/12/03/trump-lauds-norways-decision-replace-nobel-peace-prize-committee-chair/",
-    "Trump lauds Norway’s decision to replace Nobel Peace Prize committee chair"
-   ],
-   [
-    "BBC News",
-    "3 Dec",
-    "https://www.bbc.co.uk/news/articles/cw987n7qrqnyo?at_medium=RSS&at_campaign=rss",
-    "Norway ousts Nobel Peace Prize chair in rare move"
-   ],
-   [
-    "The Hill",
-    "3 Dec",
-    "https://thehill.com/homenews/administration/6257110-trump-nobel-peace-prize-politics/",
-    "Trump again argues he should have won Nobel Prize in remarks on committee chief’s departure"
-   ],
-   [
-    "The New York Times",
-    "3 Dec",
-    "https://www.nytimes.com/2026/12/02/world/europe/norway-nobel-committee.html",
-    "Norway’s Governing Party Ousts Chair of Nobel Peace Prize Committee"
-   ],
-   [
-    "Manchester Union leader",
-    "3 Dec",
-    "https://www.unionleader.com/news/nation-world/update-3-trump-says-nobel-chairs-ouster-shows-peace-prize-politically-controlled-729e5fd0",
-    "Trump says Nobel chair's ouster shows Peace Prize 'politically controlled'"
-   ],
-   [
-    "Hindustan Times",
-    "4 Dec",
-    "https://www.hindustantimes.com/world-news/us-news/trump-says-nobel-peace-prize-is-politically-controlled-after-norway-replaces-committee-chair-101796343140401.html",
-    "Trump says Nobel Peace Prize is ‘politically controlled’ after Norway replaces committee chair"
-   ],
-   [
-    "NPR",
-    "4 Dec",
-    "https://www.npr.org/2026/12/04/nx-s1-6064747/head-nobel-peace-prize-ousted",
-    "Head of Nobel Peace Prize committee won't get second term in rare move"
-   ]
-  ],
-  "ford-recalls-704-152-suvs-potential-carbon": [
-   [
-    "The Wall Street Journal",
-    "2 Dec",
-    "https://www.wsj.com/business/autos/ford-recall-carbon-monoxide-poisoning-6ae4f2b8?mod=pls_whats_news_us_business_f",
-    "Ford Recalls Over 700,000 Cars After Two Deaths From Carbon Monoxide Poisoning"
-   ],
-   [
-    "WGN News",
-    "2 Dec",
-    "https://wgntv.com/news/recalls/ford-recalls-over-704000-vehicles-due-to-possible-carbon-monoxide-leak/",
-    "Ford recalls over 704,000 vehicles due to possible carbon monoxide leak"
-   ],
-   [
-    "The New York Times",
-    "2 Dec",
-    "https://www.nytimes.com/2026/12/02/business/ford-bronco-recall-exhaust.html",
-    "Ford Recalls 700,000 Vehicles Over Carbon Monoxide Safety Defect"
-   ],
-   [
-    "CBS News",
-    "2 Dec",
-    "https://www.cbsnews.com/news/ford-recall-carbon-monoxide-leak-escape-bronco-sport/",
-    "Ford recalls 704,000 cars due to carbon monoxide risk, 2 deaths"
-   ],
-   [
-    "BBC News",
-    "2 Dec",
-    "https://www.bbc.co.uk/news/articles/cq98x906k86go?at_medium=RSS&at_campaign=rss",
-    "Ford recalls more than 700,000 cars due to potential carbon monoxide leaks"
-   ],
-   [
-    "Dallas Express",
-    "3 Dec",
-    "https://dallasexpress.com/national/ford-recalls-704152-suvs-after-two-deaths-potentially-linked-to-carbon-monoxide-leak/",
-    "Ford Recalls 704,152 SUVs After Two Deaths Potentially Linked To Carbon Monoxide Leak"
-   ],
-   [
-    "The Globe and Mail",
-    "3 Dec",
-    "https://www.theglobeandmail.com/world/article-ford-recall-bronco-escape-suvs-exhaust-issue/",
-    "Ford recalls more than 80,000 vehicles in Canada over carbon monoxide risk tied to two deaths"
-   ],
-   [
-    "Ars Technica",
-    "3 Dec",
-    "https://arstechnica.com/cars/2026/12/ford-recalls-704000-light-trucks-after-two-deaths-from-carbon-monoxide/",
-    "Ford issues massive recall after exhaust leaks kill two"
-   ],
-   [
-    "Daily Caller",
-    "3 Dec",
-    "https://dailycaller.com/2026/12/03/ford-closed-exhaust-probe-nearly-four-years-before-recalling-700000-suvs",
-    "Ford Closed Exhaust Probe Nearly 4 Years Before Recalling 700,000 SUVs"
-   ],
-   [
-    "CNET",
-    "3 Dec",
-    "https://www.cnet.com/roadshow/ford-recalls-escape-and-bronco-sport-suvs/",
-    "Ford Recalls More Than 700,000 SUVs Over Issue Tied to 2 Deaths"
-   ]
-  ],
-  "washington-judge-pauses-enforcement-transgender-girls-sports": [
-   [
-    "KSTP-TV",
-    "3 Dec",
-    "https://kstp.com/kstp-news/top-news/girls-flag-football-earns-emerging-sport-status-amid-growth-in-minnesota-mshsl-forwards-change-to-transgender-athlete-policy/",
-    "Girls flag football earns ’emerging sport’ status amid growth in Minnesota; MSHSL forwards change to transgender athlete policy"
-   ],
-   [
-    "Hindustan Times",
-    "3 Dec",
-    "https://www.hindustantimes.com/world-news/us-news/a-transgender-athlete-ban-requires-girls-to-show-medical-proof-of-their-sex-what-this-could-mean-101796336114213.html",
-    "A transgender athlete ban requires girls to show medical proof of their sex. What this could mean"
-   ],
-   [
-    "The Guardian",
-    "3 Dec",
-    "https://www.theguardian.com/us-news/2026/dec/03/washington-sex-verification-girls-sports",
-    "Washington judge orders pause on enforcement of sex-verification law for girls’ sports"
-   ],
-   [
-    "The Post Millennial",
-    "3 Dec",
-    "https://thepostmillennial.com/news/breaking-wa-judge-overrules-voters-blocks-state-ban-on-boys-in-girls-sports",
-    "BREAKING: WA judge overrules voters, blocks state ban on boys in girls' sports"
+    "https://www.channel4.com/news/russia-threatens-uk-and-france-with-retaliatory-action-over-fake-burnham-macron-call",
+    "Russia threatens UK and France with “retaliatory action” over fake Burnham-Macron call"
    ],
    [
     "PBS NewsHour",
     "4 Dec",
-    "https://www.pbs.org/newshour/politics/washington-judge-halts-new-ban-on-transgender-girls-from-girls-school-sports",
-    "Washington judge halts new ban on transgender girls from girls school sports"
+    "https://www.pbs.org/newshour/world/russia-complains-to-uk-and-france-over-alleged-macron-burnham-transcript-branded-as-a-fake",
+    "Russia complains to UK and France over alleged Macron-Burnham transcript branded as a fake"
+   ]
+  ],
+  "doordash-hackers-used-ai-break-systems": [
+   [
+    "The Post Millennial",
+    "3 Dec",
+    "https://thepostmillennial.com/news/breaking-doordash-hacked-in-ai-powered-cyberattack-customers-personal-data-stolen",
+    "BREAKING: DoorDash hacked in AI-powered cyberattack, customers' personal data stolen"
+   ],
+   [
+    "The Globe and Mail",
+    "3 Dec",
+    "https://www.theglobeandmail.com/business/article-doordash-says-ai-powered-attack-exposed-user-contact-information/",
+    "DoorDash says AI-powered attack exposed user contact information"
+   ],
+   [
+    "BleepingComputer",
+    "4 Dec",
+    "https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/",
+    "DoorDash discloses data breach caused by AI-powered cyberattack"
+   ],
+   [
+    "Android Authority",
+    "4 Dec",
+    "https://www.androidauthority.com/doordash-hack-ai-customer-data-breach-3742837/",
+    "DoorDash says hackers used AI to break into its systems"
+   ],
+   [
+    "End Time Headlines",
+    "4 Dec",
+    "https://endtimeheadlines.org/2026/12/doordash-struck-by-cyberattack-that-used-ai-to-access-names-email-addresses-phone-numbers-and-delivery-addresses/",
+    "DoorDash struck by cyberattack that used AI to access names, email addresses, phone numbers and delivery addresses"
+   ],
+   [
+    "Digital Trends",
+    "4 Dec",
+    "https://www.digitaltrends.com/phones/doordash-is-the-latest-victim-of-an-ai-powered-cyberattack/",
+    "Doordash is the latest victim of an AI-powered cyberattack"
+   ],
+   [
+    "Engadget",
+    "4 Dec",
+    "https://www.engadget.com/2335781/doordash-confirms-user-data-was-lost-in-ai-enabled-data-breach/",
+    "DoorDash confirms user data was lost in AI-enabled data breach"
+   ],
+   [
+    "SecurityWeek",
+    "4 Dec",
+    "https://www.securityweek.com/doordash-user-information-compromised-in-ai-assisted-attack/",
+    "DoorDash User Information Compromised in AI-Assisted Attack"
+   ],
+   [
+    "The Wall Street Journal",
+    "4 Dec",
+    "https://www.wsj.com/tech/cybersecurity/doordash-says-customer-data-exposed-by-ai-enabled-cyberattack-61839607?mod=rss_Technology",
+    "DoorDash Says Customer Data Exposed by AI-Enabled Cyberattack"
+   ],
+   [
+    "Washington Post",
+    "4 Dec",
+    "https://www.washingtonpost.com/business/2026/12/04/doordash-says-hackers-deployed-automated-ai-tools-breach-user-data/",
+    "DoorDash says hackers deployed ‘automated AI tools’ to breach user data"
+   ],
+   [
+    "Business Insider",
+    "4 Dec",
+    "https://www.businessinsider.com/doordash-hacked-ai-access-delivery-addresses-2026-12",
+    "DoorDash says hackers used AI to access customers’ delivery addresses"
+   ],
+   [
+    "The Verge",
+    "4 Dec",
+    "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach",
+    "DoorDash systems were hacked using ‘automated AI tools’"
+   ],
+   [
+    "The Register",
+    "4 Dec",
+    "https://www.theregister.com/cyber-crime/2026/12/04/ai-wielding-crooks-help-themselves-to-doordash-user-data/5314694",
+    "AI-wielding crooks help themselves to DoorDash user data"
+   ],
+   [
+    "The Record",
+    "4 Dec",
+    "https://therecord.media/doordash-data-breach-used-ai-tools",
+    "DoorDash says AI tools used to steal user data"
+   ],
+   [
+    "Breitbart",
+    "4 Dec",
+    "https://www.breitbart.com/tech/2026/12/04/doordash-reveals-ai-assisted-hackers-breached-customer-data/",
+    "Doordash Reveals AI-Assisted Hackers Breached Customer Data"
+   ],
+   [
+    "Slashdot",
+    "4 Dec",
+    "https://it.slashdot.org/story/26/12/04/1829229/doordash-says-automated-ai-tools-were-used-to-hack-customers?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+    "DoorDash Says 'Automated AI Tools' Were Used to Hack Customers"
+   ],
+   [
+    "TechRadar",
+    "4 Dec",
+    "https://www.techradar.com/pro/security/doordash-confirms-data-breach-following-ai-powered-cyberattack-customers-and-contractor-information-reportedly-hit",
+    "DoorDash confirms data breach following AI-powered cyberattack — customers and contractor information reportedly hit"
+   ],
+   [
+    "WFLA - Tampa Bay",
+    "4 Dec",
+    "https://www.wfla.com/news/national/doordash-impacted-by-an-ai-cyberattack-what-to-know/",
+    "DoorDash impacted by an AI cyberattack: What to know"
+   ],
+   [
+    "WGN News",
+    "4 Dec",
+    "https://wgntv.com/news/doordash-impacted-by-an-ai-cyberattack-what-to-know/",
+    "DoorDash impacted by an AI cyberattack: What to know"
+   ],
+   [
+    "WPIX 11",
+    "4 Dec",
+    "https://pix11.com/news/doordash-impacted-by-an-ai-cyberattack-what-to-know/",
+    "DoorDash impacted by an AI cyberattack: What to know"
+   ],
+   [
+    "CNET",
+    "4 Dec",
+    "https://www.cnet.com/tech/services-and-software/doordash-ai-data-breach/",
+    "DoorDash Customers Face Another Data Breach, but This Time AI Is to Blame"
+   ],
+   [
+    "The Hill",
+    "4 Dec",
+    "https://thehill.com/policy/technology/6260030-doordash-ai-cybersecurity-breach-what-to-know/",
+    "DoorDash impacted by an AI cyberattack: Here’s what to know"
+   ],
+   [
+    "Off The Press",
+    "4 Dec",
+    "https://offthepress.com/r/188471?c=rss",
+    "DoorDash hit by cyberattack"
+   ],
+   [
+    "Inc.com",
+    "4 Dec",
+    "https://www.inc.com/chloe-aiello/doordash-says-hackers-used-ai-tools-to-breach-its-customer-data-this-is-the-info-they-stole/91447342",
+    "DoorDash Says Hackers Used AI Tools to Breach Its Customer Data. This Is the Info They Stole"
+   ]
+  ],
+  "supreme-court-denies-halt-nidal-hasans-firing": [
+   [
+    "The Hindu",
+    "2 Dec",
+    "https://www.thehindu.com/news/international/us-appeals-court-allows-execution-of-fort-hood-shooter-to-proceed/article71770981.ece",
+    "U.S. appeals court allows execution of Fort Hood shooter to proceed"
+   ],
+   [
+    "Newstalk ZB",
+    "3 Dec",
+    "https://www.newstalkzb.co.nz/news/world/us-appeals-court-clears-way-for-fort-hood-shooter-s-execution-by-firing-squad/",
+    "US appeals court clears way for Fort Hood shooter’s execution by firing squad"
+   ],
+   [
+    "American Wire News",
+    "3 Dec",
+    "https://americanwirenews.com/fort-hood-shooters-legal-team-files-11th-hour-appeal-to-delay-renewed-execution/",
+    "Fort Hood shooter’s legal team files 11th hour appeal to delay renewed execution date"
+   ],
+   [
+    "Legal Insurrection",
+    "3 Dec",
+    "https://legalinsurrection.com/2026/12/nidal-hasan-appeals-to-supreme-court-to-stop-his-execution/?utm_source=rss&utm_medium=rss&utm_campaign=nidal-hasan-appeals-to-supreme-court-to-stop-his-execution",
+    "Nidal Hasan Appeals to Supreme Court to Stop His Execution"
    ],
    [
     "Citizen Free Press",
-    "4 Dec",
-    "https://citizenfreepress.com/breaking/washington-judge-blocks-ban-against-biological-males-playing-girls-sports/",
-    "Washington judge blocks ban against biological males playing girls sports."
+    "3 Dec",
+    "https://citizenfreepress.com/breaking/nidal-hasan-to-face-firing-squad-in-48-hours/",
+    "Nidal Hasan to face firing squad in 48 hours."
    ],
    [
-    "RedState",
+    "Reason",
+    "3 Dec",
+    "https://reason.com/volokh/2026/12/03/tenth-circuit-lifts-stay-of-execution-of-the-fort-hood-multiple-murderer/",
+    "Tenth Circuit Lifts Stay of Execution of the Fort Hood Multiple Murderer"
+   ],
+   [
+    "SOFREP",
+    "3 Dec",
+    "https://sofrep.com/news/long-awaited-execution-of-islamist-terrorist-nidal-hasan-will-be-carried-out-on-dec-5-at-fort-hood/",
+    "Long-Awaited Execution of Islamist Terrorist Nidal Hasan Will Be Carried Out on Dec. 5 at Fort Hood"
+   ],
+   [
+    "Bearing Arms",
+    "3 Dec",
+    "https://bearingarms.com/tomknighton/2026/12/03/why-lessons-of-fort-hood-still-matter-n1234686",
+    "Why the Lessons of Fort Hood Still Matter"
+   ],
+   [
+    "WFLA - Tampa Bay",
+    "3 Dec",
+    "https://www.wfla.com/news/national/how-does-a-military-execution-by-firing-squad-work/",
+    "How does a military execution by firing squad work?"
+   ],
+   [
+    "PBS NewsHour",
+    "3 Dec",
+    "https://www.pbs.org/newshour/show/news-wrap-execution-of-fort-hood-shooter-rescheduled-to-saturday",
+    "News Wrap: Execution of Fort Hood shooter rescheduled to Saturday"
+   ],
+   [
+    "BizPac Review",
     "4 Dec",
-    "https://redstate.com/beccalower/2026/12/03/judge-places-temporary-injunction-new-washington-state-ban-transgender-athletes-from-girls-sports-n2210096",
-    "Judge Places Temporary Injunction on New WA Law Banning Transgender Athletes From Girls' Sports"
+    "https://www.bizpacreview.com/2026/12/04/fort-hood-shooter-says-trump-approved-execution-due-to-anti-muslim-enthusiasm-1669788/",
+    "Fort Hood shooter says Trump approved execution due to ‘anti-Muslim enthusiasm’"
+   ],
+   [
+    "Military.com",
+    "4 Dec",
+    "https://www.military.com/video/anti-death-penalty-demo-outside-fort-hood-as-army-prepares-for-firing-squad-execution-of-nidal-hasan",
+    "Anti-Death Penalty Demo Outside Fort Hood as Army Prepares for Firing Squad Execution of Nidal Hasan"
+   ],
+   [
+    "NewsNation",
+    "4 Dec",
+    "https://www.newsnationnow.com/crime/nidal-hasans-fort-hood-survivor/",
+    "Fort Hood shooting survivor says she was 'top of Nidal Hasan's hit list'"
+   ],
+   [
+    "The Straits Times",
+    "4 Dec",
+    "https://www.straitstimes.com/world/explainer-what-to-know-about-fort-hood-shooter-nidal-hasans-execution-in-us",
+    "Explainer-What to know about Fort Hood shooter Nidal Hasan's execution in US"
+   ],
+   [
+    "Sky News",
+    "4 Dec",
+    "https://news.sky.com/story/firing-squad-execution-of-mass-killer-nidal-hasan-set-to-go-ahead-tomorrow-after-us-supreme-court-declines-to-stop-it-13620076",
+    "Fort Hood killer to face firing squad tomorrow as US Supreme Court declines to intervene"
+   ],
+   [
+    "Bloomberg",
+    "4 Dec",
+    "https://www.bloomberg.com/news/articles/2026-12-04/supreme-court-allows-fort-hood-shooter-s-firing-squad-execution",
+    "Supreme Court Allows Fort Hood Shooter’s Firing Squad Execution"
+   ],
+   [
+    "MyNorthwest",
+    "4 Dec",
+    "https://mynorthwest.com/national/supreme-court-wont-halt-firing-squad-execution-of-nidal-hasan-who-killed-13-people-at-fort-hood/4308147",
+    "Supreme Court won’t halt firing squad execution of Nidal Hasan, who killed 13 people at Fort Hood"
    ],
    [
     "NBC News",
     "4 Dec",
-    "https://www.nbcnews.com/politics/politics-news/judge-blocks-washington-state-transgender-sports-law-rcna612739",
-    "Washington judge pauses state ban on transgender athletes in girls’ sports at last minute"
+    "https://www.nbcnews.com/politics/supreme-court/supreme-court-allows-nidal-hasan-execution-move-forward-rcna612189",
+    "Supreme Court allows Fort Hood shooter’s execution to move forward"
    ],
    [
     "Washington Examiner",
     "4 Dec",
-    "https://www.washingtonexaminer.com/policy/education/4822713/judge-blocks-washington-state-girls-sports-law-amid-lawsuit/",
-    "Judge blocks Washington state’s girls’ sports law amid lawsuit"
-   ]
-  ],
-  "anthropics-cryptography-breakthrough-nsa-urges-national-security": [
+    "https://www.washingtonexaminer.com/policy/defense/4822414/supreme-court-rules-hasan-execution-army-happen-saturday/",
+    "Nidal Hasan’s Supreme Court Hail Mary fails: Firing squad execution to take place Saturday"
+   ],
+   [
+    "Hindustan Times",
+    "4 Dec",
+    "https://www.hindustantimes.com/world-news/us-news/supreme-court-won-t-halt-firing-squad-execution-of-nidal-hasan-who-killed-13-people-at-fort-hood-101796412359499.html",
+    "Supreme Court won’t halt firing squad execution of Nidal Hasan, who killed 13 people at Fort Hood"
+   ],
+   [
+    "The Hill",
+    "4 Dec",
+    "https://thehill.com/regulation/court-battles/6260119-supreme-court-firing-squad-execution-foot-hood-shooter-nidal-hasan/",
+    "Supreme Court declines to halt firing squad execution of Fort Hood shooter Nidal Hasan"
+   ],
+   [
+    "Belfast Telegraph",
+    "4 Dec",
+    "https://www.belfasttelegraph.co.uk/news/world-news/us-supreme-court-refuses-to-halt-execution-of-fort-hood-gunman/a/165583583.html",
+    "US Supreme Court refuses to halt execution of Fort Hood gunman"
+   ],
+   [
+    "Political Wire",
+    "4 Dec",
+    "https://politicalwire.com/2026/12/04/supreme-court-declines-to-halt-shooters-execution/",
+    "Supreme Court Declines to Halt Firing Squad Execution"
+   ],
+   [
+    "Off The Press",
+    "4 Dec",
+    "https://offthepress.com/r/188445?c=rss",
+    "Supreme Court allows execution by firing squad of Fort Hood gunman Nidal Hasan to proceed"
+   ],
    [
     "Axios",
+    "4 Dec",
+    "https://www.axios.com/2026/12/04/supreme-court-fort-hood-execution-nidal-hasan",
+    "Supreme Court clears way for first U.S. military execution in 65 years"
+   ],
+   [
+    "ABC7chicago.com",
+    "4 Dec",
+    "https://abc7chicago.com/story/nidal-hasan-execution-supreme-court-wont-halt-firing-squad-man-killed-13-people-fort-hood/20118594/",
+    "Nidal Hasan execution: Supreme Court won’t halt firing squad execution of man who killed 13 people at Fort Hood"
+   ],
+   [
+    "ABC7 New York",
+    "4 Dec",
+    "https://abc7ny.com/story/nidal-hasan-execution-supreme-court-wont-halt-firing-squad-man-killed-13-people-fort-hood/20118594/",
+    "Nidal Hasan execution: Supreme Court won’t halt firing squad execution of man who killed 13 people at Fort Hood"
+   ],
+   [
+    "KABC - Los Angeles News",
+    "4 Dec",
+    "https://abc7.com/story/nidal-hasan-execution-supreme-court-wont-halt-firing-squad-man-killed-13-people-fort-hood/20118594/",
+    "Nidal Hasan execution: Supreme Court won’t halt firing squad execution of man who killed 13 people at Fort Hood"
+   ],
+   [
+    "RTÉ News",
+    "4 Dec",
+    "https://www.rte.ie/news/us/2026/1204/1601761-us-execution/",
+    "US Supreme Court won't halt Fort Hood shooter's execution"
+   ],
+   [
+    "Irish Independent",
+    "4 Dec",
+    "https://www.independent.ie/world-news/us-supreme-court-wont-halt-fort-hood-shooters-execution/a/165583821.html",
+    "US Supreme Court won't halt Fort Hood shooter's execution"
+   ],
+   [
+    "ABC News (US)",
+    "4 Dec",
+    "https://abcnews.com/Politics/appeals-court-clears-nidal-hasan-execution/story?id=138615379",
+    "Supreme Court declines to halt execution of Fort Hood shooter Nidal Hasan"
+   ],
+   [
+    "RedState",
+    "4 Dec",
+    "https://redstate.com/sister-toldjah/2026/12/04/supreme-court-on-nidal-hasan-firing-squad-case-n2210125",
+    "Nidal Hasan Runs Out of Options After Supreme Court Denies Stay of Execution"
+   ],
+   [
+    "Global News",
+    "4 Dec",
+    "https://globalnews.ca/news/12179519/fort-hood-execution-nidal-hasan-firing-sqaud/",
+    "U.S. Supreme Court won’t block execution of Fort Hood shooter Nidal Hasan"
+   ],
+   [
+    "Al Jazeera English",
+    "4 Dec",
+    "https://www.aljazeera.com/news/2026/12/4/nidal-hasan-execution-to-proceed-after-us-supreme-court-denies-appeal?traffic_source=rss",
+    "Nidal Hasan execution to proceed after US Supreme Court denies appeal"
+   ],
+   [
+    "Daily Mail",
+    "4 Dec",
+    "https://www.dailymail.com/news/article-16346207/Fort-Hood-execution-Supreme-Court-allows-Nidal-Hasan.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+    "Supreme Court green-lights firing squad execution of wheelchair-bound Fort Hood terrorist Nidal Hasan"
+   ],
+   [
+    "Washington's Top News (WTOP)",
+    "4 Dec",
+    "https://wtop.com/national/2026/12/supreme-court-wont-halt-firing-squad-execution-of-nidal-hasan-who-killed-13-people-at-fort-hood/",
+    "Supreme Court won’t halt firing squad execution of Nidal Hasan, who killed 13 people at Fort Hood"
+   ]
+  ],
+  "joshua-kerry-pleads-guilty-murder-ann-widdecombe": [
+   [
+    "Sky News",
+    "4 Dec",
+    "https://news.sky.com/story/man-pleads-not-guilty-to-murdering-ann-widdecombe-and-preparing-terrorist-acts-against-nigel-farage-13619888",
+    "Man pleads not guilty to murdering Ann Widdecombe and preparing terrorist acts against Nigel Farage"
+   ],
+   [
+    "The Sun",
+    "4 Dec",
+    "https://www.thesun.co.uk/news/41264950/man-denies-murdering-widdecombe/",
+    "Man, 28, pleads not guilty to murdering ex-MP Ann Widdecombe and plotting terror attack on Nigel Farage"
+   ],
+   [
+    "Belfast Telegraph",
+    "4 Dec",
+    "https://www.belfasttelegraph.co.uk/news/uk/man-denies-murdering-ann-widdecombe-and-preparing-terrorist-acts/a/165567896.html",
+    "Man denies murdering Ann Widdecombe and preparing terrorist acts"
+   ],
+   [
+    "Daily Mirror",
+    "4 Dec",
+    "https://www.mirror.co.uk/news/uk-news/joshua-kerry-ann-widdecombe-farage-37946095",
+    "Joshua Kerry denies murdering Ann Widdecombe and preparing terrorist acts"
+   ],
+   [
+    "Yorkshire Post",
+    "4 Dec",
+    "https://www.yorkshirepost.co.uk/news/crime/joshua-kerry-ann-widdecombe-murder-court-9439932",
+    "Yorkshire man denies murdering Ann Widdecombe and preparing terrorist acts"
+   ],
+   [
+    "Daily Express",
+    "4 Dec",
+    "https://www.express.co.uk/news/uk/2271731/man-denies-murdering-ann-widdecombe",
+    "Man denies murdering Ann Widdecombe and planning Farage attack"
+   ],
+   [
+    "Nottinghamshire Post",
+    "4 Dec",
+    "https://www.nottinghampost.com/news/uk-world-news/joshua-kerry-denies-murdering-ann-11267406",
+    "Joshua Kerry denies murdering Ann Widdecombe and preparing terror acts at Old Bailey"
+   ],
+   [
+    "GB News",
+    "4 Dec",
+    "https://www.gbnews.com/news/joshua-kerry-pleads-not-guilty-ann-widdecombe-court",
+    "Joshua Kerry pleads not guilty to murdering former MP Ann Widdecombe and terror plot against Nigel Farage"
+   ],
+   [
+    "The Straits Times",
+    "4 Dec",
+    "https://www.straitstimes.com/world/europe/uk-man-pleads-not-guilty-to-murder-of-ex-minister-widdecombe-plot-against-farage",
+    "UK man pleads not guilty to Ann Widdecombe murder, plot against Nigel Farage"
+   ],
+   [
+    "Bloomberg",
+    "4 Dec",
+    "https://www.bloomberg.com/news/articles/2026-12-04/man-denies-murdering-widdecombe-trying-to-enter-farage-s-home",
+    "Man Denies Murdering Widdecombe, Trying to Enter Farage’s Home"
+   ],
+   [
+    "Liverpool Echo",
+    "4 Dec",
+    "https://www.liverpoolecho.co.uk/news/uk-world-news/man-denies-murdering-ann-widdecombe-35012159",
+    "Man denies murdering Ann Widdecombe and preparing terrorist acts against politicians"
+   ],
+   [
+    "BBC News",
+    "4 Dec",
+    "https://www.bbc.co.uk/news/articles/cmpw4n9wyz2eo?at_medium=RSS&at_campaign=rss",
+    "Man, 28, denies killing politician Ann Widdecombe"
+   ],
+   [
+    "Manchester Evening News",
+    "4 Dec",
+    "https://www.manchestereveningnews.co.uk/news/uk-news/man-denies-murdering-ann-widdecombe-35012652",
+    "Man denies murdering Ann Widdecombe and preparing terrorist acts at court hearing"
+   ],
+   [
+    "Breitbart",
+    "4 Dec",
+    "https://www.breitbart.com/europe/2026/12/04/british-man-pleads-not-guilty-to-killing-ann-widdecombe-and-plotting-a-farage-attack/",
+    "British Man Pleads Not Guilty to Killing Ann Widdecombe and Plotting a Farage Attack"
+   ],
+   [
+    "Evening Standard",
+    "4 Dec",
+    "https://www.standard.co.uk/news/crime/nigel-farage-devon-old-bailey-kemi-badenoch-reform-uk-b1307727.html",
+    "Man denies murdering Ann Widdecombe and preparing terrorist acts"
+   ],
+   [
+    "Daily Mail",
+    "4 Dec",
+    "https://www.dailymail.com/news/article-16345617/Joshua-Kerry-pleads-not-guilty-murdering-Ann-Widdecombe.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+    "Man pleads not guilty to murdering former MP Ann Widdecombe and preparing terrorist attacks against Nigel Farage"
+   ],
+   [
+    "The West Australian",
+    "4 Dec",
+    "https://thewest.com.au/news/crime/man-pleads-not-guilty-to-murder-of-uk-former-minister-c-23255198",
+    "Man pleads not guilty to murder of UK former minister"
+   ],
+   [
+    "The Jerusalem Post",
+    "4 Dec",
+    "https://www.jpost.com/international/article-917135",
+    "British-Iranian national pleads not guilty to assisting Iranian intelligence"
+   ]
+  ],
+  "trump-administration-proposes-school-lunch-rules-defines": [
+   [
+    "The New York Times",
     "2 Dec",
-    "https://www.axios.com/2026/12/02/nsa-ai-encryption-upgrade-warning",
-    "NSA calls for immediate encryption upgrade after private warnings from frontier AI companies"
+    "https://www.nytimes.com/2026/12/02/well/eat/ultraprocessed-foods-definition-rfk-jr.html",
+    "Trump Administration Proposes First Definition for Ultraprocessed Foods"
+   ],
+   [
+    "NPR",
+    "3 Dec",
+    "https://www.npr.org/2026/12/02/nx-s1-6062911/trump-administration-proposes-new-school-lunch-rules-and-a-definition-of-ultraprocessed-food",
+    "Trump administration proposes new school lunch rules and a definition of ultraprocessed food"
+   ],
+   [
+    "The Federalist",
+    "3 Dec",
+    "https://thefederalist.com/2026/12/03/big-food-says-70-percent-of-americas-food-is-ultraprocessed-under-new-maha-definition/?utm_source=rss&utm_medium=rss&utm_campaign=big-food-says-70-percent-of-americas-food-is-ultraprocessed-under-new-maha-definition",
+    "Big Food Says 70 Percent Of America’s Food Is Ultraprocessed Under New MAHA Definition"
    ],
    [
     "CNBC",
-    "2 Dec",
-    "https://www.cnbc.com/2026/12/02/nsa-post-quantum-cryptography-ai-risk.html",
-    "NSA urges faster encryption upgrades as AI discovery raises security risks"
+    "3 Dec",
+    "https://www.cnbc.com/2026/12/02/ultraprocessed-foods-federal-definition.html",
+    "Trump administration proposes first definition for ultraprocessed foods, new school lunch rules"
    ],
    [
-    "Cointelegraph",
-    "2 Dec",
-    "https://cointelegraph.com/news/nsa-shift-quantum-resistant-security-ai-breakthroughs?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "NSA urges immediate shift to quantum-resistant security after AI breakthroughs"
+    "Fox News",
+    "3 Dec",
+    "https://www.foxnews.com/health/whole-milk-back-fake-sweeteners-out-major-school-lunch-shake-up-americas-kids",
+    "Whole milk is back, fake sweeteners out in major school lunch shake-up for America’s kids"
    ],
+   [
+    "KSTP-TV",
+    "4 Dec",
+    "https://kstp.com/kstp-news/top-news/trump-administration-proposes-new-school-lunch-rules-and-a-definition-of-ultraprocessed-food-2/",
+    "Trump administration proposes new school lunch rules and a definition of ultraprocessed food"
+   ]
+  ],
+  "openai-makes-revenue-north-star-ahead-planned": [
+   [
+    "The Wall Street Journal",
+    "4 Dec",
+    "https://www.wsj.com/tech/ai/anthropic-ipo-openai-funding-a98add56?mod=rss_Technology",
+    "OpenAI Trails Internal Targets in Year-End Push to Increase Revenue"
+   ],
+   [
+    "Investors Business Daily",
+    "4 Dec",
+    "https://www.investors.com/news/technology/openai-revenue-stalling-wsj-report-revives-ai-fears/",
+    "OpenAI Revenue Report Revives Artificial Intelligence Fears; AI Stocks Fall"
+   ],
+   [
+    "City AM",
+    "4 Dec",
+    "https://www.cityam.com/openai-falls-behind-internal-revenue-target/",
+    "OpenAI falls behind internal revenue target"
+   ],
+   [
+    "Citizen Free Press",
+    "4 Dec",
+    "https://citizenfreepress.com/breaking/open-ai-revenue-growth-has-stalled/",
+    "Open AI revenue growth has stalled."
+   ],
+   [
+    "The Decoder",
+    "4 Dec",
+    "https://the-decoder.com/openai-falls-nearly-20-percent-short-of-its-own-revenue-forecast-ahead-of-potential-ipo-report-says/",
+    "OpenAI falls nearly 20 percent short of its own revenue forecast ahead of potential IPO, report says"
+   ],
+   [
+    "The Guardian",
+    "4 Dec",
+    "https://www.theguardian.com/technology/2026/dec/04/openai-missing-revenue-targets-tech-sell-off",
+    "Fears over OpenAI missing revenue targets prompt tech sell-off"
+   ],
+   [
+    "Slashdot",
+    "4 Dec",
+    "https://slashdot.org/story/26/12/04/1532212/fears-over-openai-missing-revenue-targets-prompt-tech-sell-off?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+    "Fears Over OpenAI Missing Revenue Targets Prompt Tech Sell-Off"
+   ],
+   [
+    "Bloomberg",
+    "4 Dec",
+    "https://www.bloomberg.com/news/articles/2026-12-04/openai-tells-staff-to-target-revenue-as-north-star-before-ipo",
+    "OpenAI Tells Staff to Target Revenue as ‘North Star’ Before IPO"
+   ],
+   [
+    "Techmeme",
+    "4 Dec",
+    "https://www.techmeme.com/261204/p29#a261204p29",
+    "Internal memo: OpenAI plans to shift from user numbers to \"time-discounted revenue\" as its north star ahead of its IPO, asks staff to focus on growing revenue (Bloomberg)"
+   ],
+   [
+    "CNBC",
+    "4 Dec",
+    "https://www.cnbc.com/2026/12/04/openai-revenue-target-wsj.html",
+    "Neoclouds, chip stocks plunge as WSJ reports OpenAI fourth-quarter revenue weakness"
+   ],
+   [
+    "The Next Web",
+    "4 Dec",
+    "https://thenextweb.com/news/openai-brockman-memo-revenue-north-star-ipo",
+    "OpenAI makes revenue its ‘north star’ ahead of its planned IPO"
+   ],
+   [
+    "Seeking Alpha",
+    "4 Dec",
+    "https://seekingalpha.com/news/4679702-openai-prez-shifts-priority-to-revenue-gains-efficiency-ahead-of-ipo-report?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+    "OpenAI prez shifts priority to revenue gains, efficiency ahead of IPO: report"
+   ],
+   [
+    "Taipei Times",
+    "5 Dec",
+    "https://www.taipeitimes.com/News/biz/archives/2026/12/05/2003868893",
+    "OpenAI trailing internal revenue goal"
+   ]
+  ],
+  "five-killed-fire-russian-nuclear-research-facility": [
+   [
+    "Sky News",
+    "4 Dec",
+    "https://news.sky.com/story/five-die-in-fire-at-russias-main-nuclear-research-centre-13618708",
+    "Five die at Russian nuclear arms centre"
+   ],
+   [
+    "Hindustan Times",
+    "4 Dec",
+    "https://www.hindustantimes.com/world-news/emergency-at-russias-nuclear-research-centre-during-routine-operations-101796371310066.html",
+    "Russian nuclear research centre reports serious incident, no risk to the public"
+   ],
+   [
+    "RTÉ News",
+    "4 Dec",
+    "https://www.rte.ie/news/2026/1204/1601679-russian-nuclear-centre/",
+    "5 dead after explosion at Russian nuclear research centre"
+   ],
+   [
+    "The West Australian",
+    "4 Dec",
+    "https://thewest.com.au/news/five-dead-at-russian-nuclear-arms-research-centre-c-23254311",
+    "Five dead at Russian nuclear arms research centre"
+   ],
+   [
+    "Euronews",
+    "4 Dec",
+    "https://www.euronews.com/2026/12/04/five-dead-in-russian-nuclear-centre-incident-with-casualties-among-staff",
+    "Munitions blast kills five at Russian nuclear research centre"
+   ],
+   [
+    "NBC News",
+    "4 Dec",
+    "https://www.nbcnews.com/world/russia/russian-nuclear-research-center-sarov-nizhny-novgorod-emergency-fire-rcna612771",
+    "Blast at Russia’s main nuclear research center kills 5"
+   ],
+   [
+    "NDTV",
+    "4 Dec",
+    "https://www.ndtv.com/world-news/russia-nuclear-research-centre-fire-sarov-5-killed-in-fire-at-russias-main-nuclear-research-centre-12416787#publisher=newsstand",
+    "5 Killed In Fire At Russia's Main Nuclear Research Centre"
+   ],
+   [
+    "7NEWS",
+    "4 Dec",
+    "https://7news.com.au/news/world/five-workers-dead-after-incident-at-secretive-russian-nuclear-site-c-23254427",
+    "Five workers dead after incident at secretive Russian nuclear site"
+   ],
+   [
+    "The Straits Times",
+    "4 Dec",
+    "https://www.straitstimes.com/world/europe/what-is-russias-sarov-nuclear-arms-research-centre-where-five-staff-were-killed",
+    "What is Russia's Sarov nuclear arms research centre, where five staff were killed?"
+   ],
+   [
+    "The Journal",
+    "4 Dec",
+    "https://www.thejournal.ie/five-dead-after-fire-at-russian-nuclear-research-centre-7247786-Dec2026/",
+    "Five dead after fire at Russian nuclear research centre, officials say there is no wider 'threat'"
+   ],
+   [
+    "The Hindu",
+    "4 Dec",
+    "https://www.thehindu.com/news/international/emergency-at-russias-main-nuclear-research-centre-leaves-five-dead/article71776566.ece",
+    "Emergency at Russia's main nuclear research centre leaves five dead"
+   ],
+   [
+    "Japan Times",
+    "4 Dec",
+    "https://www.japantimes.co.jp/news/2026/12/04/world/russia-nuclear-arms-facility-incident/",
+    "Five staff dead at Russian nuclear arms research facility in unspecified incident"
+   ],
+   [
+    "Financial Times",
+    "4 Dec",
+    "https://www.ft.com/content/6629b2a3-b696-4435-a61c-5ac3d256dca1?syn-25a6b1a6=1",
+    "Explosion at Russia’s secretive nuclear weapons centre kills five"
+   ],
+   [
+    "Euractiv",
+    "4 Dec",
+    "https://www.rapporteur.com/news/fire-at-russian-nuclear-centre-caused-by-munitions-blast-authorities/",
+    "Fire at Russian nuclear centre caused by munitions blast: authorities"
+   ],
+   [
+    "Breitbart",
+    "4 Dec",
+    "https://www.breitbart.com/europe/2026/12/04/blast-inside-russias-main-nuclear-research-center-kills-five/",
+    "Blast Inside Russia's Main Nuclear Research Center Kills Five"
+   ],
+   [
+    "BBC News",
+    "4 Dec",
+    "https://www.bbc.co.uk/news/videos/cqkgmkv87g0vo?at_medium=RSS&at_campaign=rss",
+    "What we know about deadly accident at Russian nuclear centre"
+   ],
+   [
+    "End Time Headlines",
+    "4 Dec",
+    "https://endtimeheadlines.org/2026/12/developing-explosion-at-nuclear-facility-that-birthed-the-soviet-atomic-bomb-has-killed-five-people/",
+    "DEVELOPING: Explosion at nuclear facility that birthed the Soviet atomic bomb has killed five people"
+   ],
+   [
+    "WFLA - Tampa Bay",
+    "4 Dec",
+    "https://www.wfla.com/news/national/blast-inside-russias-main-nuclear-research-center-kills-5-officials-say-no-radiation-leak/",
+    "Blast inside Russia's main nuclear research center kills 5; officials say no radiation leak"
+   ],
+   [
+    "Gizmodo",
+    "4 Dec",
+    "https://gizmodo.com/five-killed-after-gunpowder-blast-sparks-fire-at-secretive-russian-nuclear-facility-2000849079",
+    "Five Killed After Gunpowder Blast Sparks Fire at Secretive Russian Nuclear Facility"
+   ],
+   [
+    "Washington Post",
+    "4 Dec",
+    "https://www.washingtonpost.com/world/2026/12/04/5-dead-russian-nuclear-facility-incident/",
+    "5 killed in spontaneous blast at Russian nuclear facility, officials say"
+   ],
+   [
+    "CBS News",
+    "4 Dec",
+    "https://www.cbsnews.com/news/russia-sarov-nuclear-facility-fire-five-deaths/",
+    "Russian officials say fire at nuclear research facility kills 5"
+   ],
+   [
+    "WGN News",
+    "4 Dec",
+    "https://wgntv.com/news/international/blast-inside-russias-main-nuclear-research-center-kills-5-officials-say-no-radiation-leak/",
+    "Blast inside Russia's main nuclear research center kills 5; officials say no radiation leak"
+   ],
+   [
+    "Citizen Free Press",
+    "4 Dec",
+    "https://citizenfreepress.com/breaking/fire-at-russias-largest-nuclear-weapons-facility-leaving-5-dead/",
+    "Fire at Russia’s largest nuclear weapons facility, leaving 5 dead."
+   ],
+   [
+    "GB News",
+    "4 Dec",
+    "https://www.gbnews.com/news/world/russia-five-killed-nuclear-facility-major-emergency-declared",
+    "Five killed at Russian nuclear facility as major emergency declared"
+   ],
+   [
+    "The Guardian",
+    "4 Dec",
+    "https://www.theguardian.com/world/2026/dec/04/russian-nuclear-research-centre-serious-incident",
+    "Five killed in fire at Russian nuclear research centre"
+   ],
+   [
+    "Daily Mail",
+    "4 Dec",
+    "https://www.dailymail.com/news/article-16344533/Serious-emergency-incident-declared-Russias-secretive-nuclear-research-centre-Officials-claim-no-threat-public.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+    "Explosion kills five at Russian nuclear research centre after gunpowder charge detonates, wiping out 'experimental unit' workers"
+   ],
+   [
+    "Fox News",
+    "4 Dec",
+    "https://www.foxnews.com/world/five-people-killed-fire-russias-main-nuclear-weapons-research-center",
+    "Five people killed during fire at Russia's main nuclear weapons research center"
+   ],
+   [
+    "CNA",
+    "4 Dec",
+    "https://www.channelnewsasia.com/world/five-dead-russian-nuclear-arms-research-facility-after-ammunition-explosion-6605751",
+    "Five dead at Russian nuclear arms research facility after ammunition explosion"
+   ],
+   [
+    "Politico Europe",
+    "4 Dec",
+    "https://www.politico.eu/article/emergency-at-russian-biggest-nuclear-facility-kills-5/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+    "Kremlin says everything is ‘under control’ after 5 die at major Russian nuclear facility"
+   ],
+   [
+    "The New York Times",
+    "4 Dec",
+    "https://www.nytimes.com/2026/12/04/world/europe/russia-sarov-nuclear.html",
+    "Blast at a Top Russian Nuclear Weapons Center Kills 5, Officials Say"
+   ],
+   [
+    "BizPac Review",
+    "4 Dec",
+    "https://www.bizpacreview.com/2026/12/04/deadly-explosion-rocks-russias-top-nuclear-weapons-facility-leaves-five-dead-1669880/",
+    "Deadly explosion rocks Russia’s top nuclear weapons facility, leaves five dead"
+   ],
+   [
+    "Daily Caller",
+    "4 Dec",
+    "https://dailycaller.com/2026/12/04/deadly-explosion-russia-sarov-nuclear-weapons-research-facility",
+    "Deadly Explosion Rocks Russia’s Top Nuclear Weapons Facility, Leaves Five Dead"
+   ],
+   [
+    "Al Jazeera English",
+    "4 Dec",
+    "https://www.aljazeera.com/news/2026/12/4/what-is-sarov-and-why-is-it-central-to-russias-nuclear-weapons-programme?traffic_source=rss",
+    "What is Sarov, and why is it central to Russia’s nuclear weapons programme?"
+   ],
+   [
+    "Taipei Times",
+    "5 Dec",
+    "https://www.taipeitimes.com/News/front/archives/2026/12/05/2003868910",
+    "Five die in fire at Russian nuclear research center"
+   ]
+  ],
+  "dior-presents-irish-craft-inspired-collection-jonathan": [
+   [
+    "RTÉ News",
+    "3 Dec",
+    "https://www.rte.ie/news/ireland/2026/1203/1601548-dior-runway-show-trinity-preparing/",
+    "Dior fashion show to put 'spotlight' on Ireland"
+   ],
+   [
+    "The Journal",
+    "4 Dec",
+    "https://www.thejournal.ie/dior-show-trinity-college-7247554-Dec2026/",
+    "Secretive build-up for exclusive Dior fashion show in Trinity as designer teases Irish influence"
+   ],
+   [
+    "Evening Standard",
+    "4 Dec",
+    "https://www.standard.co.uk/news/uk/jonathan-anderson-ireland-dior-derry-press-association-b1307712.html",
+    "Dior to host first runway show in Ireland"
+   ],
+   [
+    "Belfast Telegraph",
+    "4 Dec",
+    "https://www.belfasttelegraph.co.uk/life/fashion-beauty/jonathan-andersons-dior-brings-dublin-to-a-standstill-as-a-listers-and-hundreds-of-fans-turn-out-for-historic-fashion-show/a/165507958.html",
+    "Jonathan Anderson’s Dior brings Dublin to a standstill as A-listers and hundreds of fans turn out for historic fashion show"
+   ],
+   [
+    "Irish Independent",
+    "4 Dec",
+    "https://www.independent.ie/county/dublin/sabrina-carpenter-and-more-a-list-celebs-attend-dior-fashion-show-in-dublin/a/165549142.html",
+    "Sabrina Carpenter and more A-list celebs attend Dior fashion show in Dublin"
+   ],
+   [
+    "Belfast Live",
+    "4 Dec",
+    "https://www.belfastlive.co.uk/news/gallery/dior-dazzles-dublin-stars-flock-35013274",
+    "Dior dazzles Dublin as stars flock to Trinity College for NI designer's showcase"
+   ],
+   [
+    "BBC News",
+    "4 Dec",
+    "https://www.bbc.co.uk/news/articles/cmkgdnqxznkno?at_medium=RSS&at_campaign=rss",
+    "Dior Dublin show is 'not a cliché', says Jonathan Anderson"
+   ],
+   [
+    "Irish Examiner",
+    "4 Dec",
+    "https://www.irishexaminer.com/lifestyle/fashionandbeauty/arid-41946699.html",
+    "Inside Dublin’s Dior show as Jonathan Anderson blends couture with Irish craft"
+   ],
+   [
+    "Irish Mirror",
+    "4 Dec",
+    "https://www.irishmirror.ie/news/sabrina-carpenter-among-list-celebs-37946852",
+    "Sabrina Carpenter among A-list celebs at Dior fashion show in Dublin"
+   ],
+   [
+    "The Guardian",
+    "4 Dec",
+    "https://www.theguardian.com/fashion/2026/dec/04/dublin-buzzes-for-jonathan-anderson-dior-showcase",
+    "‘Bursting with pride’: Dublin buzzes for Jonathan Anderson’s Dior show"
+   ],
+   [
+    "New York Post",
+    "4 Dec",
+    "https://pagesix.com/2026/12/04/style/all-the-celebs-at-the-dior-pre-fall-2027-runway-show-in-ireland/",
+    "All the celebs at the Dior fashion show in Ireland: Sabrina Carpenter, Mia Goth and more"
+   ],
+   [
+    "KFGO - 790 AM - Fargo",
+    "4 Dec",
+    "https://kfgo.com/2026/12/04/dior-presents-irish-craft-inspired-collection-in-jonathan-andersons-return-to-dublin/",
+    "Dior presents Irish craft-inspired collection in Jonathan Anderson’s return to Dublin"
+   ]
+  ],
+  "major-tech-companies-urge-immediate-action-following": [
    [
     "The Register",
     "2 Dec",
@@ -2334,28 +2353,10 @@
     "NSA Urges Immediate Switch to Post-Quantum Cryptography After AI Discoveries"
    ],
    [
-    "Nature News",
-    "3 Dec",
-    "https://www.nature.com/articles/d41586-026-03971-7",
-    "Internet security needs urgent ‘post-quantum’ upgrade — what you need to know"
-   ],
-   [
     "The Wall Street Journal",
     "3 Dec",
     "https://www.wsj.com/tech/ai/nsa-urges-immediate-cryptographic-upgrade-citing-ai-and-quantum-advances-da78cdfc?mod=rss_Technology",
     "NSA, Tech Giants Urge Immediate Action Over Encryption Threat"
-   ],
-   [
-    "9to5Mac",
-    "3 Dec",
-    "https://9to5mac.com/2026/12/02/apple-and-other-tech-giants-back-us-governments-new-encryption-guidance/",
-    "Apple and other tech giants back US government’s new encryption guidance"
-   ],
-   [
-    "Computer Weekly",
-    "3 Dec",
-    "https://www.computerweekly.com/news/366655714/Tech-companies-warn-of-threat-to-encryption-from-AI-and-quantum-computing",
-    "Tech companies warn of threat to encryption from AI and quantum computing"
    ],
    [
     "The Hacker News",
@@ -2364,40 +2365,634 @@
     "NSA Urges Immediate Post-Quantum Migration After Undisclosed AI Cryptography Discoveries"
    ],
    [
-    "RTÉ News",
-    "3 Dec",
-    "https://www.rte.ie/news/business/2026/1203/1601527-security-tech-encryption/",
-    "'Do not ignore' - Tech firms urge improved AI security"
-   ],
-   [
     "Fox Business",
     "3 Dec",
     "https://www.foxbusiness.com/technology/major-tech-companies-urge-immediate-action-following-alarming-nsa-advisory",
     "Major tech companies urge immediate action following alarming NSA advisory"
    ],
    [
-    "Engadget",
+    "Cointelegraph",
     "3 Dec",
-    "https://www.engadget.com/2334508/tech-giants-advise-shift-to-new-encryption-methods-over-impending-ai-threat/",
-    "Tech giants advise shift to new encryption methods over impending AI threat"
+    "https://cointelegraph.com/news/crypto-protocols-accelerate-post-quantum-upgrades-nsa-warning?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "Crypto teams set timelines for quantum defenses after NSA warning"
    ],
    [
-    "Euractiv",
+    "Live Science",
     "3 Dec",
-    "https://www.rapporteur.com/news/us-security-agencies-call-for-encryption-upgrades-after-ai-findings/",
-    "US security agencies call for encryption upgrades after AI findings"
+    "https://www.livescience.com/technology/quantum/is-post-quantum-cryptography-still-unhackable",
+    "Is post-quantum cryptography still 'unhackable'?"
+   ],
+   [
+    "Ars Technica",
+    "3 Dec",
+    "https://arstechnica.com/security/2026/12/nsa-advises-immediate-transition-to-quantum-safe-crypto-what-you-should-know/",
+    "NSA advises immediate transition to quantum-safe crypto. What you should know."
+   ],
+   [
+    "CBS News",
+    "3 Dec",
+    "https://www.cbsnews.com/news/nsa-post-quantum-security-ai-quantum-computing/",
+    "NSA urges tech industry to prep for \"post-quantum\" security threats"
+   ],
+   [
+    "Citizen Free Press",
+    "3 Dec",
+    "https://citizenfreepress.com/breaking/nsa-issues-warning-do-not-ignore-this/",
+    "NSA issues warning — Do not ignore this."
+   ],
+   [
+    "End Time Headlines",
+    "4 Dec",
+    "https://endtimeheadlines.org/2026/12/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-national-security-systems/",
+    "NSA Advises Immediate Transition to Post-Quantum Cryptography to Protect National Security Systems"
+   ],
+   [
+    "Al Jazeera English",
+    "4 Dec",
+    "https://www.aljazeera.com/video/newsfeed/2026/12/4/nsa-releases-unprecedented-alert-about-cyber-security?traffic_source=rss",
+    "NSA releases unprecedented alert about cyber security"
+   ]
+  ],
+  "best-meteor-shower-coming-heres-see-geminids": [
+   [
+    "BBC News",
+    "3 Dec",
+    "https://www.bbc.co.uk/news/articles/ckj051gz1pm7o?at_medium=RSS&at_campaign=rss",
+    "Where to spot Geminid meteor shower in the West"
+   ],
+   [
+    "Wired",
+    "4 Dec",
+    "https://www.wired.com/story/the-geminid-meteor-shower-will-soon-be-at-its-peak-heres-how-to-watch-it/",
+    "The Geminid Meteor Shower Will Soon Be at Its Peak. Here’s How to Watch It"
+   ],
+   [
+    "Space.com",
+    "4 Dec",
+    "https://www.space.com/stargazing/meteor-showers/the-geminid-meteor-shower-has-begun-what-to-expect-from-one-of-the-best-shooting-star-displays-of-2026",
+    "The Geminid meteor shower has begun! What to expect from one of the best shooting star displays of 2026"
+   ],
+   [
+    "Scientific American",
+    "4 Dec",
+    "https://www.scientificamerican.com/article/see-the-geminid-meteor-shower-light-up-the-winter-night-sky/",
+    "See the Geminid meteor shower light up the winter night sky"
+   ],
+   [
+    "HuffPost UK",
+    "4 Dec",
+    "https://www.huffingtonpost.co.uk/entry/geminids-meteor-shower-uk-2026_uk_6b12da7be4b0a71739b05a29",
+    "The 'Best' Meteor Shower Is Coming To The UK – Here’s When To See The Geminids"
+   ]
+  ],
+  "meta-explores-phone-like-device-smartwatch-expansion": [
+   [
+    "MacRumors",
+    "3 Dec",
+    "https://www.macrumors.com/2026/12/03/meta-considers-iphone-rival-and-smartwatch/",
+    "Meta Considers iPhone Rival and Revives Smartwatch Plans"
+   ],
+   [
+    "Digital Trends",
+    "3 Dec",
+    "https://www.digitaltrends.com/cool-tech/meta-is-open-to-a-phone-like-device-and-a-smartwatch-with-muse-seems-likely-too/",
+    "Meta is open to a phone-like device, and a smartwatch with Muse seems likely, too"
+   ],
+   [
+    "Retail Dive",
+    "3 Dec",
+    "https://www.retaildive.com/news/destination-xl-joins-metas-muse-ai-shopping/875782/",
+    "Destination XL joins Meta’s Muse as shoppers shift to AI"
+   ],
+   [
+    "Engadget",
+    "3 Dec",
+    "https://www.engadget.com/2335192/meta-wont-rule-out-a-phone-like-device-for-muse-ai/",
+    "Meta won't rule out a phone-like device for Muse AI"
+   ],
+   [
+    "Android Authority",
+    "3 Dec",
+    "https://www.androidauthority.com/meta-open-to-phone-like-device-muse-3742776/",
+    "Meta says Muse could expand to watches, home devices, and a phone-like device"
+   ],
+   [
+    "9to5Google",
+    "3 Dec",
+    "https://9to5google.com/2026/12/03/metas-muse-charm-is-so-popular-its-reportedly-reviving-the-companys-smartphone-and-smartwatch-plans/",
+    "Meta’s Muse Charm is so popular, it’s reportedly reviving the company’s smartphone and smartwatch plans"
+   ],
+   [
+    "Gizmodo",
+    "4 Dec",
+    "https://gizmodo.com/meta-muse-ai-gadgets-phone-smartwatch-2000849084",
+    "More Meta Muse Hardware Could Be in the Pipeline"
+   ],
+   [
+    "Benzinga",
+    "4 Dec",
+    "https://www.benzinga.com/trading-ideas/long-ideas/26/12/63880894/apple-chief-building-meta-iphone-challenger",
+    "Apple’s Former Design Chief Now Building Meta’s iPhone Challenger"
+   ],
+   [
+    "Bloomberg",
+    "4 Dec",
+    "https://www.bloomberg.com/news/videos/2026-12-04/power-on-cto-andrew-bosworth-on-meta-s-muse-ai-driven-platform",
+    "Power On: CTO Andrew Bosworth on Meta’s Muse AI-Driven Platform"
+   ],
+   [
+    "CNET",
+    "4 Dec",
+    "https://www.cnet.com/tech/services-and-software/meta-muse-ai-hardware-facebook-phone/",
+    "Could Meta Muse Revive the Facebook Phone?"
+   ]
+  ],
+  "girl-dies-incident-small-boat-trying-cross": [
+   [
+    "Sky News",
+    "4 Dec",
+    "https://news.sky.com/story/child-migrant-dies-after-incident-on-small-boat-in-english-channel-13620003",
+    "Child migrant dies after incident on small boat in English Channel"
+   ],
+   [
+    "Daily Mirror",
+    "4 Dec",
+    "https://www.mirror.co.uk/news/uk-news/channel-small-boats-child-dies-37946392",
+    "Primary school-age girl dies after tragic incident involving small boat in English Channel"
+   ],
+   [
+    "GB News",
+    "4 Dec",
+    "https://www.gbnews.com/news/migrant-crisis-child-dies-small-boat-cross-channel",
+    "Child dies in small boat incident while trying to cross Channel"
+   ],
+   [
+    "The Sun",
+    "4 Dec",
+    "https://www.thesun.co.uk/news/41267329/migrant-child-dies-airlifted-hospital-small-boat-english-channel/",
+    "Young migrant child dies after being airlifted to hospital from small boat in English Channel"
+   ],
+   [
+    "Daily Express",
+    "4 Dec",
+    "https://www.express.co.uk/news/uk/2271750/child-dies-small-boat-incident",
+    "Child dies after small boat incident in the Channel"
+   ],
+   [
+    "Evening Standard",
+    "4 Dec",
+    "https://www.standard.co.uk/news/world/child-dies-small-boat-incident-english-channel-b1307741.html",
+    "Child dies after small boat incident in English Channel"
+   ],
+   [
+    "Daily Mail",
+    "4 Dec",
+    "https://www.dailymail.com/news/article-16345805/Child-migrant-dies-English-Channel-small-boat-crossing.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+    "Child migrant dies in English Channel during small boat crossing"
+   ],
+   [
+    "BBC News",
+    "4 Dec",
+    "https://www.bbc.co.uk/news/articles/cx4gn01ypemno?at_medium=RSS&at_campaign=rss",
+    "Girl dies after Channel small boat crossing attempt"
+   ],
+   [
+    "Manchester Evening News",
+    "4 Dec",
+    "https://www.manchestereveningnews.co.uk/news/uk-news/child-migrant-dies-after-small-35013030",
+    "Child migrant dies after small boat incident in the English Channel"
+   ],
+   [
+    "The Guardian",
+    "4 Dec",
+    "https://www.theguardian.com/uk-news/2026/dec/04/girl-dies-small-boat-channel",
+    "Girl dies after incident on small boat trying to cross Channel"
+   ]
+  ],
+  "nasas-europa-clipper-performs-earth-flyby-journey": [
+   [
+    "SciTechDaily",
+    "2 Dec",
+    "https://scitechdaily.com/nasas-largest-deep-space-spacecraft-is-about-to-slingshot-past-earth/",
+    "NASA’s Largest Deep-Space Spacecraft Is About To Slingshot Past Earth"
+   ],
+   [
+    "Space.com",
+    "3 Dec",
+    "https://www.space.com/space-exploration/launches-spacecraft/nasas-europa-clipper-slingshots-around-earth-today-on-its-way-to-the-jupiter-system",
+    "NASA's Europa Clipper slingshots around Earth on its way to the Jupiter system"
+   ],
+   [
+    "Axios",
+    "3 Dec",
+    "https://www.axios.com/2026/12/03/europa-clipper-earth-flyby",
+    "NASA's Europa probe is about to zoom past Earth for a speed boost"
+   ],
+   [
+    "Scientific American",
+    "3 Dec",
+    "https://www.scientificamerican.com/article/nasa-spacecraft-slingshots-past-earth-on-its-way-to-jupiters-icy-moon-europa/",
+    "NASA spacecraft slingshots past Earth on its way to Jupiter’s icy moon Europa"
+   ],
+   [
+    "Phys.org",
+    "4 Dec",
+    "https://phys.org/news/2026-12-nasa-europa-clipper-earth-jupiter.html",
+    "NASA's Europa Clipper buzzes Earth on its way to Jupiter and its icy moon"
+   ]
+  ],
+  "chinese-neuroscience-researcher-princeton-university-released-ice": [
+   [
+    "WTTG - Fox 5 - DC",
+    "3 Dec",
+    "https://www.fox5dc.com/news/princeton-phd-student-challenges-ice-detention-federal-court",
+    "Federal judge orders release of Princeton PhD student from ICE detention after Virginia arrest"
+   ],
+   [
+    "Hindustan Times",
+    "4 Dec",
+    "https://www.hindustantimes.com/world-news/us-news/princeton-student-eva-yi-xies-ice-detention-ruled-unlawful-judge-orders-immediate-release-101796369564916.html",
+    "Princeton student Eva Yi Xie's ICE detention ruled unlawful, judge orders immediate release"
+   ],
+   [
+    "The Hill",
+    "4 Dec",
+    "https://thehill.com/homenews/education/6259241-princeton-student-ice-dhs-china/",
+    "Judge orders release of Princeton student detained by ICE"
+   ],
+   [
+    "MyNorthwest",
+    "4 Dec",
+    "https://mynorthwest.com/national/chinese-neuroscience-researcher-from-princeton-university-is-released-from-ice-detention/4308120",
+    "Chinese neuroscience researcher from Princeton University is released from ICE detention"
+   ],
+   [
+    "CityNews Toronto",
+    "4 Dec",
+    "https://toronto.citynews.ca/2026/12/04/chinese-neuroscience-researcher-from-princeton-university-is-released-from-ice-detention/",
+    "Chinese neuroscience researcher from Princeton University is released from ICE detention"
+   ],
+   [
+    "CityNews Edmonton",
+    "4 Dec",
+    "https://edmonton.citynews.ca/2026/12/04/chinese-neuroscience-researcher-from-princeton-university-is-released-from-ice-detention/",
+    "Chinese neuroscience researcher from Princeton University is released from ICE detention"
+   ],
+   [
+    "CityNews Halifax",
+    "4 Dec",
+    "https://halifax.citynews.ca/2026/12/04/chinese-neuroscience-researcher-from-princeton-university-is-released-from-ice-detention/",
+    "Chinese neuroscience researcher from Princeton University is released from ICE detention"
+   ],
+   [
+    "CityNews Vancouver",
+    "4 Dec",
+    "https://vancouver.citynews.ca/2026/12/04/chinese-neuroscience-researcher-from-princeton-university-is-released-from-ice-detention/",
+    "Chinese neuroscience researcher from Princeton University is released from ICE detention"
+   ],
+   [
+    "CityNews - Winnipeg",
+    "4 Dec",
+    "https://winnipeg.citynews.ca/2026/12/04/chinese-neuroscience-researcher-from-princeton-university-is-released-from-ice-detention/",
+    "Chinese neuroscience researcher from Princeton University is released from ICE detention"
+   ],
+   [
+    "CityNews Montreal",
+    "4 Dec",
+    "https://montreal.citynews.ca/2026/12/04/chinese-neuroscience-researcher-from-princeton-university-is-released-from-ice-detention/",
+    "Chinese neuroscience researcher from Princeton University is released from ICE detention"
+   ],
+   [
+    "CityNews Kitchener",
+    "4 Dec",
+    "https://kitchener.citynews.ca/2026/12/04/chinese-neuroscience-researcher-from-princeton-university-is-released-from-ice-detention/",
+    "Chinese neuroscience researcher from Princeton University is released from ICE detention"
+   ],
+   [
+    "CityNews Ottawa",
+    "4 Dec",
+    "https://ottawa.citynews.ca/2026/12/04/chinese-neuroscience-researcher-from-princeton-university-is-released-from-ice-detention/",
+    "Chinese neuroscience researcher from Princeton University is released from ICE detention"
+   ],
+   [
+    "CityNews Calgary",
+    "4 Dec",
+    "https://calgary.citynews.ca/2026/12/04/chinese-neuroscience-researcher-from-princeton-university-is-released-from-ice-detention/",
+    "Chinese neuroscience researcher from Princeton University is released from ICE detention"
+   ],
+   [
+    "PBS NewsHour",
+    "4 Dec",
+    "https://www.pbs.org/newshour/nation/chinese-neuroscience-researcher-at-princeton-released-from-ice-detention",
+    "Chinese neuroscience researcher at Princeton released from ICE detention"
+   ],
+   [
+    "The Guardian",
+    "4 Dec",
+    "https://www.theguardian.com/education/2026/dec/04/chinese-princeton-student-ice-release",
+    "Chinese Princeton student ordered to be released from ICE detention facility"
+   ]
+  ],
+  "trump-calls-john-wayne-airport-name-change": [
+   [
+    "The Post Millennial",
+    "2 Dec",
+    "https://thepostmillennial.com/news/orange-county-supervisor-complains-public-not-angrier-about-ice-than-john-wayne-airport-name",
+    "Orange County supervisor complains public not angrier about ICE than John Wayne Airport name change as Trump threatens action"
+   ],
+   [
+    "The New American",
+    "2 Dec",
+    "https://thenewamerican.com/us/democrats-remove-john-waynes-name-from-orange-county-calif-airport/",
+    "Democrats Remove John Wayne’s Name From Orange County, Calif., Airport"
+   ],
+   [
+    "KTTV - Fox 11 - Los Angeles",
+    "3 Dec",
+    "https://www.foxla.com/news/orange-county-votes-rename-john-wayne-airport-drawing-trumps-criticism",
+    "Orange County votes to rename John Wayne Airport, drawing Trump’s criticism"
+   ],
+   [
+    "Hot Air",
+    "4 Dec",
+    "https://hotair.com/headlines/2026/12/03/john-wayne-american-n3821526",
+    "John Wayne, American"
+   ],
+   [
+    "The Federalist",
+    "4 Dec",
+    "https://thefederalist.com/2026/12/04/john-wayne-was-right-the-united-states-wasnt-built-on-stolen-land/?utm_source=rss&utm_medium=rss&utm_campaign=john-wayne-was-right-the-united-states-wasnt-built-on-stolen-land",
+    "John Wayne Was Right: The United States Wasn’t Built On ‘Stolen Land’"
+   ],
+   [
+    "Conservative Review",
+    "4 Dec",
+    "https://www.conservativereview.com/john-wayne-was-right-the-united-states-wasnt-built-on-stolen-land-2678618978.html",
+    "John Wayne Was Right: The United States Wasn’t Built On ‘Stolen Land’"
+   ],
+   [
+    "American Wire News",
+    "4 Dec",
+    "https://americanwirenews.com/workers-waste-no-time-erasing-john-waynes-name-off-orange-county-airport-wall/",
+    "Workers waste no time erasing John Wayne’s name off Orange County Airport wall"
+   ],
+   [
+    "BizPac Review",
+    "4 Dec",
+    "https://www.bizpacreview.com/2026/12/04/workers-waste-no-time-erasing-john-waynes-name-off-orange-county-airport-wall-1669826/",
+    "Workers waste no time erasing John Wayne’s name off Orange County Airport wall"
+   ],
+   [
+    "Breitbart",
+    "4 Dec",
+    "https://www.breitbart.com/entertainment/2026/12/04/ron-perlman-opposes-renaming-john-wayne-airport-grow-a-fing-pair/",
+    "Ron Perlman Bashes California County Board Renaming John Wayne Airport: 'Grow a F**king Pair'"
+   ],
+   [
+    "Political Wire",
+    "4 Dec",
+    "https://politicalwire.com/2026/12/04/trump-calls-john-wayne-airport-name-change-terrible/",
+    "Trump Calls John Wayne Airport Name Change ‘Terrible’"
+   ],
+   [
+    "Citizen Free Press",
+    "4 Dec",
+    "https://citizenfreepress.com/breaking/faa-will-not-change-name-of-john-wayne-airport/",
+    "FAA will continue using John Wayne name."
+   ],
+   [
+    "Newsbusters",
+    "4 Dec",
+    "https://www.newsbusters.org/blogs/culture/larry-elder/2026/12/04/john-wayne-canceled-what-about-jfk-rfk-and-mlk",
+    "John Wayne Canceled — What About JFK, RFK and MLK?"
+   ],
+   [
+    "Off The Press",
+    "4 Dec",
+    "https://offthepress.com/r/188427?c=rss",
+    "Transportation Secretary Duffy directs FAA to continue using John Wayne Airport name in aviation charts"
+   ],
+   [
+    "Newsweek",
+    "4 Dec",
+    "https://www.newsweek.com/john-waynes-son-thanks-trump-admin-for-honoring-his-fathers-legacy-12795683",
+    "John Wayne’s Son Thanks Trump Admin for Honoring His Father’s Legacy"
+   ],
+   [
+    "KTLA",
+    "4 Dec",
+    "https://ktla.com/news/orange-county/faa-keeps-john-wayne-airport-name/",
+    "Duffy: FAA will keep John Wayne Airport name on federal maps"
+   ],
+   [
+    "RedState",
+    "4 Dec",
+    "https://redstate.com/jenniferoo/2026/12/04/sean-duffy-locks-in-john-wayne-airport-for-the-faa-and-on-sky-navigation-points-n2210118",
+    "Sean Duffy Locks in 'John Wayne Airport' on Federal Aviation Charts, Adds Tribute to the Duke"
+   ],
+   [
+    "The Hill",
+    "4 Dec",
+    "https://thehill.com/homenews/state-watch/6260138-duffy-keeps-john-wayne-airport/",
+    "Duffy to keep John Wayne Airport’s name in FAA’s system despite removal vote"
+   ]
+  ],
+  "eisenkot-promises-israel-government-next-rejecting-netanyahu": [
+   [
+    "Washington Post",
+    "2 Dec",
+    "https://www.washingtonpost.com/world/2026/12/02/israels-eisenkot-racing-stich-coalition-together-deadline-nears/",
+    "Israel’s Eisenkot racing to stitch coalition together as deadline nears"
+   ],
+   [
+    "Haaretz",
+    "2 Dec",
+    "https://www.haaretz.com/opinion/2026-12-03/ty-article-opinion/.premium/the-world-is-waiting-for-eisenkot-to-stop-settler-terror-but-for-how-long/000001a2-3879-d445-a3ab-fefb742e0000",
+    "The West Bank is where Eisenkot will face his first international test"
+   ],
+   [
+    "The Hindu",
+    "3 Dec",
+    "https://www.thehindu.com/news/international/israeli-mps-enter-talks-with-eisenkot-after-their-leader-tried-to-veto-coalition/article71772378.ece",
+    "Israeli MPs enter talks with Eisenkot after Naftali Bennett tried to veto coalition"
+   ],
+   [
+    "The New York Times",
+    "3 Dec",
+    "https://www.nytimes.com/2026/12/02/world/middleeast/israel-ultra-orthodox-party-netanyahu-eisenkot.html",
+    "Eisenkot’s Ability to Oust Netanyahu May Rely on Two Rabbis"
+   ],
+   [
+    "Axios",
+    "3 Dec",
+    "https://www.axios.com/2026/12/03/eisenkot-new-government-netanyahu-bennett",
+    "Israel inches toward new government after night of political drama"
+   ],
+   [
+    "Political Wire",
+    "4 Dec",
+    "https://politicalwire.com/2026/12/04/israel-inches-toward-new-government/",
+    "Israel Inches Toward New Government"
+   ],
+   [
+    "The Guardian",
+    "4 Dec",
+    "https://www.theguardian.com/world/2026/dec/04/israel-eisenkot-races-to-form-government-before-sunday-deadline",
+    "Israel’s Eisenkot races to form government before Sunday deadline"
+   ],
+   [
+    "Al-Monitor",
+    "4 Dec",
+    "https://www.al-monitor.com/originals/2026/12/eisenkot-promises-new-israel-government-next-week-rejecting-netanyahu",
+    "Eisenkot promises new Israel government next week, rejecting Netanyahu"
+   ],
+   [
+    "Al Jazeera English",
+    "4 Dec",
+    "https://www.aljazeera.com/news/2026/12/4/eisenkots-party-insists-netanyahu-must-go-as-israeli-pm-offers-concessions?traffic_source=rss",
+    "Eisenkot’s party insists Netanyahu must go as Israeli PM offers concessions"
+   ],
+   [
+    "Times of Malta",
+    "4 Dec",
+    "https://timesofmalta.com/article/eisenkot-promises-new-israel-government-next-week-rejecting-netanyahu.1138157",
+    "Eisenkot promises new Israel government next week, rejecting Netanyahu"
+   ],
+   [
+    "Euronews",
+    "4 Dec",
+    "https://www.euronews.com/2026/12/04/eisenkot-promises-new-israel-government-next-week-without-netanyahu",
+    "Eisenkot promises new Israel government next week without Netanyahu"
+   ],
+   [
+    "CNA",
+    "4 Dec",
+    "https://www.channelnewsasia.com/world/eisenkot-promises-new-israel-government-next-week-rejecting-netanyahu-6605641",
+    "Eisenkot promises new Israel government next week, rejecting Netanyahu"
+   ],
+   [
+    "The Jerusalem Post",
+    "4 Dec",
+    "https://www.jpost.com/opinion/article-917006",
+    "Eight critical questions Gadi Eisenkot has yet to answer about Israel’s future - opinion"
+   ]
+  ],
+  "senate-committee-subpoena-howard-lutnick-if-hes": [
+   [
+    "The New York Times",
+    "2 Dec",
+    "https://www.nytimes.com/2026/12/01/business/economy/lutnick-nvidia-testify.html",
+    "Lutnick Plans to Testify on Nvidia as Trump Expresses His Support"
+   ],
+   [
+    "Axios",
+    "3 Dec",
+    "https://www.axios.com/2026/12/03/lutnick-senate-testimony-nvidia",
+    "How Lutnick went from \"no\" to \"LFG\" on Jensen Huang testimony"
+   ],
+   [
+    "Politico",
+    "3 Dec",
+    "https://www.politico.com/news/2026/12/02/tim-scott-nvidia-lutnick-huang-01190741",
+    "Tim Scott’s approach to Nvidia scandal rankles fellow Republicans"
+   ],
+   [
+    "The Hill",
+    "3 Dec",
+    "https://thehill.com/homenews/senate/6257476-senate-banking-subpoena-howard-lutnick/",
+    "Senate Banking panel moves to subpoena Lutnick if he doesn’t appear for hearing"
+   ],
+   [
+    "BizPac Review",
+    "3 Dec",
+    "https://www.bizpacreview.com/2026/12/03/senate-committee-to-subpoena-howard-lutnick-if-hes-no-show-at-planned-hearing-1669756/",
+    "Senate committee to subpoena Howard Lutnick if he’s no-show at planned hearing"
+   ],
+   [
+    "Daily Caller",
+    "3 Dec",
+    "https://dailycaller.com/2026/12/03/howard-lutnick-senate-banking-committee-subpoena",
+    "Senate Committee To Subpoena Howard Lutnick If He’s No-Show At Planned Hearing"
+   ],
+   [
+    "Breitbart",
+    "4 Dec",
+    "https://www.breitbart.com/clips/2026/12/03/ro-khanna-calls-for-howard-lutnick-to-be-impeached/",
+    "Ro Khanna Calls for Howard Lutnick to Be Impeached"
+   ],
+   [
+    "Political Wire",
+    "4 Dec",
+    "https://politicalwire.com/2026/12/04/gop-hunger-to-remove-lutnick-rises-in-the-senate/",
+    "GOP ‘Hunger’ to Remove Lutnick Rises in the Senate"
+   ],
+   [
+    "NPR",
+    "4 Dec",
+    "https://www.npr.org/2026/12/04/nx-s1-6063602/nvidia-jensen-huang-van-hollen-trump-lutnick",
+    "Sen. Van Hollen on Nvidia scandal: 'Howard Lutnick is right at the middle of this'"
+   ],
+   [
+    "CNBC",
+    "4 Dec",
+    "https://www.cnbc.com/2026/12/04/jensen-huang-hearing-nvidia-tech-download.html",
+    "Jensen Huang’s brutal congressional hearing was just the start for Nvidia. Here’s what comes next"
+   ],
+   [
+    "Hindustan Times",
+    "4 Dec",
+    "https://www.hindustantimes.com/world-news/us-news/us-commerce-secretary-howard-lutnick-faces-senate-scrutiny-over-alleged-mishandling-of-nvidia-chip-export-probes-report-101796400309611.html",
+    "Republicans eye Commerce Secretary Lutnick's removal over handling of Nvidia chip export investigations: Report"
+   ],
+   [
+    "KFGO - 790 AM - Fargo",
+    "4 Dec",
+    "https://kfgo.com/2026/12/04/pressure-mounts-on-lutnick-ahead-of-us-hearing-on-nvidia-china-chips/",
+    "Pressure mounts on Lutnick ahead of US hearing on Nvidia, China chips"
+   ],
+   [
+    "Investing.com",
+    "4 Dec",
+    "https://www.investing.com/news/stock-market-news/pressure-mounts-on-lutnick-ahead-of-us-hearing-on-nvidia-china-chips-5067949",
+    "Pressure mounts on Lutnick ahead of US hearing on Nvidia, China chips"
+   ]
+  ],
+  "anthropics-cryptography-breakthrough-nsa-urges-national-security": [
+   [
+    "9to5Mac",
+    "3 Dec",
+    "https://9to5mac.com/2026/12/02/apple-and-other-tech-giants-back-us-governments-new-encryption-guidance/",
+    "Apple and other tech giants back US government’s new encryption guidance"
+   ],
+   [
+    "Simon Willison",
+    "3 Dec",
+    "https://simonwillison.net/2026/Dec/3/matthew-prince/",
+    "Quoting Matthew Prince"
+   ],
+   [
+    "Computer Weekly",
+    "3 Dec",
+    "https://www.computerweekly.com/news/366655714/Tech-companies-warn-of-threat-to-encryption-from-AI-and-quantum-computing",
+    "Tech companies warn of threat to encryption from AI and quantum computing"
+   ],
+   [
+    "Axios",
+    "3 Dec",
+    "https://www.axios.com/2026/12/03/tech-giants-join-us-in-urgent-encryption-warning",
+    "\"Do not ignore this. Do not underestimate it.\" Tech giants issue urgent AI encryption warning"
+   ],
+   [
+    "RTÉ News",
+    "3 Dec",
+    "https://www.rte.ie/news/business/2026/1203/1601527-security-tech-encryption/",
+    "'Do not ignore' - Tech firms urge improved AI security"
    ],
    [
     "7NEWS",
     "3 Dec",
     "https://7news.com.au/technology/do-not-ignore-this-tech-giants-issue-urgent-call-to-upgrade-security-over-ai-threat-c-23249593",
     "‘Do not ignore this’: Tech giants issue urgent call to upgrade security over AI threat"
-   ],
-   [
-    "Daily Maverick",
-    "3 Dec",
-    "https://www.dailymaverick.co.za/article/2026-12-03-do-not-ignore-this-us-tech-companies-urge-adoption-of-advanced-encryption-as/",
-    "‘Do not ignore this’ — US tech companies urge adoption of advanced encryption"
    ],
    [
     "Mashable",
@@ -2412,46 +3007,10 @@
     "Tech giants issue urgent call to upgrade cybersecurity as AI fears mount"
    ],
    [
-    "MacRumors",
-    "3 Dec",
-    "https://www.macrumors.com/2026/12/03/apple-backs-warning-ai-threat-encryption/",
-    "Apple Backs US Warning Over AI Threat to Encryption"
-   ],
-   [
-    "Financial Times",
-    "3 Dec",
-    "https://www.ft.com/content/ce38c7d0-13b6-4dbf-a939-93d15781d07b?syn-25a6b1a6=1",
-    "FirstFT: Tech firms and US warn of urgent encryption threat"
-   ],
-   [
-    "New Scientist",
-    "3 Dec",
-    "https://www.newscientist.com/article/2602229-what-is-post-quantum-cryptography-and-why-does-it-matter/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
-    "What is post-quantum cryptography and why does it matter?"
-   ],
-   [
-    "WFLA - Tampa Bay",
-    "3 Dec",
-    "https://www.wfla.com/news/national/nsa-calls-for-encryption-update-after-ai-security-risk-discoveries/",
-    "NSA calls for encryption update after AI security risk discoveries"
-   ],
-   [
-    "The Express Tribune",
-    "3 Dec",
-    "https://tribune.com.pk/story/2643746/big-tech-sounds-encryption-alarm-as-ai-fuels-cryptosecurity-fears",
-    "Big Tech sounds encryption alarm as AI fuels cryptosecurity fears"
-   ],
-   [
     "Wired",
     "3 Dec",
     "https://www.wired.com/story/openai-and-anthropic-among-those-to-sound-big-alarm-over-global-cyber-security/",
     "‘Do Not Ignore This’: Tech Giants Sound Urgent Alarm on New Threats to Encryption"
-   ],
-   [
-    "Livemint",
-    "3 Dec",
-    "https://www.livemint.com/companies/anthropics-ai-research-rattles-encryption-debate-why-amazon-google-and-openai-are-backing-us-warning-11796299619072.html",
-    "Anthropic's AI research rattles encryption debate: Why Amazon, Google and OpenAI are backing US warning"
    ],
    [
     "Daily Mail",
@@ -2460,40 +3019,10 @@
     "Encryption is no longer safe: Tech giants including Amazon, Anthropic, Apple and Google join forces to warn online key systems could be cracked"
    ],
    [
-    "Daily Mirror",
+    "New Scientist",
     "3 Dec",
-    "https://www.mirror.co.uk/news/world-news/ai-threat-microsoft-google-amazon-37940030",
-    "Microsoft, Google, and Amazon among tech giants issuing urgent AI encryption threat warning - 'do not ignore this'"
-   ],
-   [
-    "Inc.com",
-    "3 Dec",
-    "https://www.inc.com/jason-aten/the-nsa-just-issued-an-urgent-warning-about-ai-the-biggest-tech-companies-agree/91446378",
-    "The NSA Just Issued an Urgent Warning About AI. The Biggest Tech Companies Agree"
-   ],
-   [
-    "The Hill",
-    "3 Dec",
-    "https://thehill.com/policy/technology/6256090-tech-firms-advanced-encryption-calls/",
-    "Tech giants press for advanced encryption adoption: ‘Do not ignore this’"
-   ],
-   [
-    "SecurityWeek",
-    "3 Dec",
-    "https://www.securityweek.com/governments-tech-giants-urge-faster-transition-to-post-quantum-cryptography/",
-    "Governments, Tech Giants Urge Faster Transition to Post-Quantum Cryptography"
-   ],
-   [
-    "Breitbart",
-    "3 Dec",
-    "https://www.breitbart.com/tech/2026/12/03/tech-giants-urge-rapid-shift-to-quantum-resistant-encryption-after-nsa-warning-on-ai/",
-    "Tech Giants Urge Rapid Shift to 'Quantum-Resistant' Encryption After NSA Warning on AI"
-   ],
-   [
-    "9to5Google",
-    "3 Dec",
-    "https://9to5google.com/2026/12/03/google-anthropic-openai-big-tech-encryption-push/",
-    "Google, Anthropic, OpenAI, more back joint statement in a push for upgraded encryption"
+    "https://www.newscientist.com/article/2602183-is-encryption-in-danger-and-do-we-need-to-move-fast-to-fix-it/?utm_campaign=RSS|NSNS&utm_content=technology&utm_medium=RSS&utm_source=NSNS",
+    "Is encryption in danger, and do we need to move fast to fix it?"
    ],
    [
     "BBC News",
@@ -2502,34 +3031,10 @@
     "Tech companies issue urgent call for advanced security over AI threat"
    ],
    [
-    "Dallas Express",
-    "3 Dec",
-    "https://dallasexpress.com/business-markets/nsa-eight-tech-giants-urge-encryption-upgrades-after-ai-discoveries/",
-    "NSA, Eight Tech Giants Urge Encryption Upgrades After AI Discoveries"
-   ],
-   [
     "The Guardian",
     "3 Dec",
-    "https://www.theguardian.com/business/live/2026/dec/03/tech-advanced-encryption-asian-shares-ftse-100-record-high-thames-water-live-news-updates",
-    "No 10 says UK has ‘some of strongest defences in world’ after tech giants’ encryption warning; Bitcoin tumbles most in four years – as it happened"
-   ],
-   [
-    "The Record",
-    "3 Dec",
-    "https://therecord.media/uk-cryptography-cyber-encryption",
-    "UK cyber agency confirms new encryption threat, separate from Anthropic research"
-   ],
-   [
-    "Slashdot",
-    "3 Dec",
-    "https://it.slashdot.org/story/26/12/03/0648257/us-tech-companies-tell-organizations-to-migrate-to-advanced-encryption-asap?utm_source=rss1.0mainlinkanon&utm_medium=feed",
-    "US Tech Companies Tell Organizations To Migrate To Advanced Encryption ASAP"
-   ],
-   [
-    "Live Science",
-    "3 Dec",
-    "https://www.livescience.com/technology/quantum/is-post-quantum-cryptography-still-unhackable",
-    "Is post-quantum cryptography still 'unhackable'?"
+    "https://www.theguardian.com/technology/2026/dec/03/microsoft-google-apple-anthropic-open-ai-joint-statement-urge-to-switch-to-advanced-encryption",
+    "‘No longer a drill’: OpenAI, Anthropic and Microsoft call for urgent switch to advanced encryption"
    ],
    [
     "The Conversation UK",
@@ -2556,178 +3061,30 @@
     "What to Know About the Growing AI Encryption Threat"
    ],
    [
-    "Ars Technica",
-    "3 Dec",
-    "https://arstechnica.com/security/2026/12/nsa-advises-immediate-transition-to-quantum-safe-crypto-what-you-should-know/",
-    "NSA advises immediate transition to quantum-safe crypto. What you should know."
-   ],
-   [
-    "CBS News",
-    "3 Dec",
-    "https://www.cbsnews.com/news/nsa-post-quantum-security-ai-quantum-computing/",
-    "NSA urges tech industry to prep for \"post-quantum\" security threats"
-   ],
-   [
-    "SiliconANGLE",
-    "3 Dec",
-    "https://siliconangle.com/2026/12/03/tech-giants-ai-labs-back-push-to-accelerate-post-quantum-cryptography-adoption/",
-    "Tech giants, AI labs back push to accelerate post-quantum cryptography adoption"
-   ],
-   [
-    "Taipei Times",
-    "4 Dec",
-    "https://www.taipeitimes.com/News/front/archives/2026/12/04/2003868851",
-    "Big Tech sounds encryption alarm as AI fuels fears"
-   ],
-   [
-    "End Time Headlines",
-    "4 Dec",
-    "https://endtimeheadlines.org/2026/12/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-national-security-systems/",
-    "NSA Advises Immediate Transition to Post-Quantum Cryptography to Protect National Security Systems"
-   ],
-   [
-    "NDTV",
-    "4 Dec",
-    "https://www.ndtv.com/artificial-intelligence/us-sounds-urgent-alarm-on-critical-systems-amid-encryption-breakthroughs-12410332#publisher=newsstand",
-    "US Sounds Urgent Alarm On Critical Systems Amid Encryption Breakthroughs"
-   ]
-  ],
-  "spotify-wrapped-2026-now-available-audio-twin": [
-   [
-    "Android Authority",
-    "2 Dec",
-    "https://www.androidauthority.com/spotify-messages-missing-bug-3742141/",
-    "Can’t use Spotify Messages? You’re not alone, and Spotify is looking into it"
-   ],
-   [
-    "HuffPost UK",
-    "2 Dec",
-    "https://www.huffingtonpost.co.uk/entry/why-spotify-wrapped-feels-inaccurate_uk_6b0feb2ce4b0d2eeb434a1bd",
-    "There's A Reason Your Spotify Wrapped 2026 Might Not Feel Accurate"
-   ],
-   [
-    "Daily Mail",
-    "2 Dec",
-    "https://www.dailymail.com/sciencetech/article-16338549/Spotify-Wrapped-2026-played-songs.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-    "Spotify Wrapped is out NOW: How to find your most played songs, artists and podcasts of 2026"
-   ],
-   [
-    "9to5Mac",
-    "2 Dec",
-    "https://9to5mac.com/2026/12/02/spotify-wrapped-2026/",
-    "Spotify Wrapped 2026 now available: Audio Twin, Listening Receipts, more"
-   ],
-   [
-    "9to5Google",
-    "2 Dec",
-    "https://9to5google.com/2026/12/02/spotify-wrapped-2026/",
-    "Spotify Wrapped 2026 rolls out with your ‘Audio Twin,’ more – here’s how to access it [Gallery]"
-   ],
-   [
-    "Mashable",
-    "2 Dec",
-    "https://mashable.com/life/spotify-wrapped-top-audiobooks-2026",
-    "Spotify Wrapped reveals the 10 most popular audiobooks of 2026"
-   ],
-   [
-    "Metro",
-    "3 Dec",
-    "https://metro.co.uk/2026/12/03/spotifys-audio-twins-anonymous-just-given-us-a-glimmer-hope-29834027/",
-    "Spotify’s audio twins are anonymous — but have they just given us a glimmer of hope?"
-   ],
-   [
-    "Inc.com",
-    "3 Dec",
-    "https://www.inc.com/kamya-marwah/spotify-wrapped-2026-copycat-recaps-shared-identity/91446282",
-    "Spotify Wrapped Still Wins Every December. Here’s Why Copycat Recaps Miss the Point"
-   ],
-   [
-    "TechCrunch",
-    "3 Dec",
-    "https://techcrunch.com/2026/12/03/sorry-folks-you-might-not-be-your-spotify-wrapped-audio-twins-twin/",
-    "Sorry, folks, you might not be your Spotify Wrapped Audio Twin’s twin"
-   ]
-  ],
-  "gaia-space-telescope-made-extraordinary-map-galaxy": [
-   [
-    "Science News",
-    "2 Dec",
-    "https://www.sciencenews.org/article/gaia-spotted-26-hidden-black-holes-star",
-    "Gaia has now spotted 26 hidden black holes by tracking stars"
-   ],
-   [
-    "New Scientist",
-    "2 Dec",
-    "https://www.newscientist.com/article/2601819-the-gaia-space-telescope-has-made-an-extraordinary-map-of-our-galaxy/?utm_campaign=RSS|NSNS&utm_content=space&utm_medium=RSS&utm_source=NSNS",
-    "The Gaia space telescope has made an extraordinary map of our galaxy"
-   ],
-   [
     "Phys.org",
-    "2 Dec",
-    "https://phys.org/news/2026-12-billions-stars-revealed-latest-milky.html",
-    "Billions of stars are revealed in latest map of the Milky Way by the Gaia space telescope"
+    "4 Dec",
+    "https://techxplore.com/news/2026-12-tech-companies-digital-ai-mount.html",
+    "Tech companies back US call to upgrade digital security systems as AI fears mount"
    ],
    [
-    "Daily Mail",
-    "2 Dec",
-    "https://www.dailymail.com/sciencetech/article-16338403/Scientists-release-incredible-map-universe.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-    "See the universe like NEVER before: Scientists release incredible map charting 2.8 billion stars, exoplanets, and dormant black holes"
-   ],
-   [
-    "Space.com",
-    "2 Dec",
-    "https://www.space.com/astronomy/heres-what-2-8-billion-stars-look-like-inside-gaia-spacecrafts-massive-new-map-of-the-universe-video",
-    "Here's what 2.8 billion stars look like: Inside Gaia spacecraft's massive new map of the universe (video)"
-   ],
-   [
-    "CNET",
-    "2 Dec",
-    "https://www.cnet.com/science/space/esa-gaia-release-most-detailed-milky-way-map/",
-    "The ESA’s Gaia Space Telescope Found 23 New Dormant Black Holes and an Exoplanet Nursery"
-   ],
-   [
-    "Live Science",
-    "2 Dec",
-    "https://www.livescience.com/space/astronomy/gaia-spacecrafts-largest-ever-map-of-the-milky-way-reveals-billions-of-stars-planets-and-black-holes-never-seen-before",
-    "Gaia spacecraft reveals largest-ever map of the Milky Way, charting billions of stars, planets and black holes"
-   ],
-   [
-    "PBS NewsHour",
-    "2 Dec",
-    "https://www.pbs.org/newshour/science/billions-of-stars-are-revealed-in-latest-map-of-the-milky-way-by-the-gaia-space-telescope",
-    "Billions of stars are revealed in latest map of the Milky Way by the Gaia space telescope"
-   ],
-   [
-    "Mashable",
-    "3 Dec",
-    "https://mashable.com/science/gaia-data-release-4-milky-way-3d-movie",
-    "The Milky Way used to be a snapshot. Now its a 3D movie."
-   ],
-   [
-    "The Express Tribune",
-    "3 Dec",
-    "https://tribune.com.pk/story/2643741/gaia-telescope-data-offers-most-extensive-survey-yet-of-the-milky-way",
-    "Gaia telescope data offers most extensive survey yet of the Milky Way"
-   ],
-   [
-    "Engadget",
-    "3 Dec",
-    "https://www.engadget.com/2334980/gaia-telescope-maps-thousands-of-possible-exoplanets-and-23-new-dormant-black-holes-in-the-milky-way/",
-    "Gaia telescope maps thousands of possible exoplanets and 23 new dormant black holes in the Milky Way"
+    "Daily Mirror",
+    "4 Dec",
+    "https://www.mirror.co.uk/news/world-news/ai-threat-microsoft-google-amazon-37940030",
+    "Microsoft, Google, and Amazon among tech giants issuing urgent AI encryption threat warning - 'do not ignore this'"
    ]
   ]
  },
  "META": {
   "editionId": "2026-12-04",
   "dateLabel": "Friday 4 December 2026",
-  "range": "2–4 Dec",
-  "rangeLong": "2–4 December 2026",
-  "lastRun": "4 Dec 2026, 08:37",
+  "range": "2–5 Dec",
+  "rangeLong": "2–5 December 2026",
+  "lastRun": "4 Dec 2026, 21:18",
   "digest": [
-   "Alice Huang: Where is she and what to know about the woman in Nvidia CEO Jensen Huang’s scandal (WTTG - Fox 5 - DC)",
-   "NSA, Eight Tech Giants Urge Encryption Upgrades After AI Discoveries (Dallas Express)",
-   "David Jason Denies Online Allegations of Sexual Predator Claims (Channel 4 News)",
-   "Trump signs 63 pardons and commutations for drug charges and Clean Air Act violations (KSTP-TV)"
+   "Supreme Court denies halt to Nidal Hasan's firing squad execution at Fort Hood (MyNorthwest)",
+   "Five killed in fire at Russian nuclear research facility (The Guardian)",
+   "DoorDash says hackers used AI to break into its systems (Android Authority)",
+   "Russia threatens UK and France over fake phone call between Burnham and Macron (Channel 4 News)"
   ],
   "generated": "automatic",
   "articlePolicy": "source-based-v1",
