@@ -2173,6 +2173,43 @@
     return v.toLocaleString('en-GB');
   }
 
+  function companyFundamentalsHtml(company) {
+    var url = 'https://www.tradingview.com/symbols/' + encodeURIComponent(company.tv.replace(':', '-')) + '/financials-overview/';
+    return '<div id="ws-company-fundamentals" style="width:100%;min-width:0;height:650px"></div>' +
+      '<p class="ws-note">Company fundamentals supplied by TradingView. Coverage, reporting periods and figures depend on the selected listing. ' +
+      '<a href="' + esc(url) + '" target="_blank" rel="noopener noreferrer">View financials directly on TradingView</a> if the widget is unavailable. Display only, not a machine-readable feed.</p>';
+  }
+
+  function mountCompanyFundamentals() {
+    var host = app.querySelector('#ws-company-fundamentals');
+    if (!host) return;
+    var company = selectedMarketCompany();
+    var url = 'https://www.tradingview.com/symbols/' + encodeURIComponent(company.tv.replace(':', '-')) + '/financials-overview/';
+    var container = document.createElement('div');
+    container.className = 'tradingview-widget-container';
+    container.style.width = '100%';
+    container.style.height = '100%';
+    var widget = document.createElement('div');
+    widget.className = 'tradingview-widget-container__widget';
+    widget.style.width = '100%';
+    widget.style.height = 'calc(100% - 32px)';
+    container.appendChild(widget);
+    var attribution = document.createElement('div');
+    attribution.className = 'tradingview-widget-copyright';
+    attribution.innerHTML = '<a href="' + esc(url) + '" rel="noopener nofollow noreferrer" target="_blank"><span class="blue-text">' + esc(company.ticker) + ' fundamentals</span></a> <span class="trademark">by TradingView</span>';
+    container.appendChild(attribution);
+    var script = document.createElement('script');
+    script.type = 'text/javascript';
+    script.async = true;
+    script.src = 'https://s3.tradingview.com/external-embedding/embed-widget-financials.js';
+    script.textContent = JSON.stringify({
+      symbol: company.tv, colorTheme: 'light', displayMode: 'adaptive',
+      isTransparent: false, locale: 'en', width: '100%', height: '100%'
+    });
+    container.appendChild(script);
+    host.replaceChildren(container);
+  }
+
   function companyPanel(company) {
     var history = companyHistory(company.ticker), profile = companyProfile(company.ticker), quote = companyQuote(company.ticker);
     switch (state.marketCompanyPanel) {
@@ -2190,12 +2227,11 @@
           ['1 year', '<span class="' + moveClass(periodChange(history, '1Y')) + '">' + signedPct(periodChange(history, '1Y')) + '</span>']
         ]) + '<p class="ws-note">Calculated by Pheme from daily closes. Indicators describe past prices; they are not advice.</p>';
       case 'financials':
-        if (!profile) return licenceNotice('Company financials');
-        return factList([
+        return companyFundamentalsHtml(company) + (profile ? factList([
           ['Market value', profile.marketCap ? bigNumber(profile.marketCap) + (quote && quote.currency ? ' ' + esc(quote.currency) : '') : '—'],
           ['Beta', Number.isFinite(profile.beta) ? profile.beta.toFixed(2) : '—'], ['Last dividend', Number.isFinite(profile.lastDividend) ? marketNumber(profile.lastDividend) : '—'],
           ['52-week range', esc(profile.range52w || '')], ['Employees', Number.isFinite(profile.employees) ? profile.employees.toLocaleString('en-GB') : '—']
-        ]) + '<p class="ws-note">Source: ' + esc(profile.source || 'licensed provider') + '.</p>';
+        ]) + '<p class="ws-note">Additional metrics: ' + esc(profile.source || 'licensed provider') + '.</p>' : '');
       case 'profile':
         return factList([
           ['Ticker', esc(company.ticker)], ['Exchange', esc(company.exchange)], ['Sector', esc(profile && profile.sector || company.sector)],
@@ -4057,6 +4093,7 @@
     mountExchangeMap();
     enhanceMarketWidgets();
     mountTradingViewChart();
+    mountCompanyFundamentals();
     updateReadProgress();
     if (opts && opts.focus) {
       var el = document.getElementById(opts.focus);
@@ -4154,8 +4191,10 @@
           button.setAttribute('aria-pressed', String(button.getAttribute('data-id') === id));
         });
         var companyPanelBox = app.querySelector('#ws-company-panel');
-        if (companyPanelBox) companyPanelBox.innerHTML = companyPanel(selectedMarketCompany());
-        else render();
+        if (companyPanelBox) {
+          companyPanelBox.innerHTML = companyPanel(selectedMarketCompany());
+          mountCompanyFundamentals();
+        } else render();
         break;
       case 'wsmonitorrange':
         if (!PERIOD_DAYS[id]) break;
