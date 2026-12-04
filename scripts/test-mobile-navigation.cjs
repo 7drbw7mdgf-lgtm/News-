@@ -337,6 +337,23 @@ test('Octal modules share a single workspace and old addresses remain valid', ()
   }
 });
 
+test('Octal workspace renders server results rather than editable assumptions', async () => {
+  const url = 'https://pheme-reader-api-production.up.railway.app/v1/octal-news';
+  const source = {headline:'Gas drives electricity costs',url:'https://example.com/report',publisher:'Test paper',published:'2026-11-23T09:00:00+00:00'};
+  const payload = {schema:'pheme.octal-news.v1',status:'available',generatedAt:'2026-11-23T10:00:00+00:00',articleCount:1,evaluatedArticleCount:1,
+    inferences:[{...source,inference:{status:'filtered',octalResult:null,reason:'Input filtering blocked a compound inference'},propositions:[]}],
+    resources:{gas:{node:'gas',status:'unverified',articles:[source],octalCorroboration:null}},
+    links:[{source:'gas',target:'power',publisherCount:1,evidence:[source]}],scenario:{reason:'No independently calibrated pass-through coefficients.'}};
+  const ui = boot(360, '?view=trading&workspace=octal', {...DATA,[url]:payload});
+  await settle();
+  assert.ok(ui.requests.includes(url));
+  assert.match(ui.html(), /Automatic news inference/);
+  assert.match(ui.html(), /Gas drives electricity costs/);
+  assert.match(ui.html(), /gas → power/);
+  assert.match(ui.html(), /magnitude unknown/);
+  assert.doesNotMatch(ui.html(), /octal-scenario-form|rg-new-label|rg-coefficient/);
+});
+
 test('TradingView is a dedicated mobile and desktop workspace', async () => {
   for (const width of [360, 1440]) {
     const ui = boot(width, '?view=trading&workspace=tradingview', DATA);
