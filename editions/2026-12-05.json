@@ -1,0 +1,2609 @@
+{
+ "TOPICS": [
+  {
+   "id": "uk",
+   "label": "UK"
+  },
+  {
+   "id": "world",
+   "label": "World"
+  },
+  {
+   "id": "science",
+   "label": "Science"
+  },
+  {
+   "id": "tech",
+   "label": "Tech"
+  },
+  {
+   "id": "business",
+   "label": "Business"
+  },
+  {
+   "id": "finance",
+   "label": "Finance"
+  }
+ ],
+ "CATS": {
+  "uk": {
+   "label": "UK news",
+   "topic": "uk"
+  },
+  "world": {
+   "label": "World news",
+   "topic": "world"
+  },
+  "science": {
+   "label": "Science",
+   "topic": "science"
+  },
+  "tech": {
+   "label": "Tech",
+   "topic": "tech"
+  },
+  "business": {
+   "label": "Business",
+   "topic": "business"
+  }
+ },
+ "CATALOG": [
+  [
+   "telegraph",
+   "The Telegraph",
+   "uk",
+   true
+  ],
+  [
+   "bbc",
+   "BBC News",
+   "uk",
+   false
+  ],
+  [
+   "guardian",
+   "The Guardian",
+   "uk",
+   false
+  ],
+  [
+   "times",
+   "The Times",
+   "uk",
+   true
+  ],
+  [
+   "independent",
+   "The Independent",
+   "uk",
+   false
+  ],
+  [
+   "sky",
+   "Sky News",
+   "uk",
+   false
+  ],
+  [
+   "reuters",
+   "Reuters",
+   "world",
+   false
+  ],
+  [
+   "ap",
+   "Associated Press",
+   "world",
+   false
+  ],
+  [
+   "nyt",
+   "The New York Times",
+   "world",
+   true
+  ],
+  [
+   "politico",
+   "Politico Europe",
+   "world",
+   false
+  ],
+  [
+   "economist",
+   "The Economist",
+   "business",
+   true
+  ],
+  [
+   "ft",
+   "Financial Times",
+   "business",
+   true
+  ],
+  [
+   "bloomberg",
+   "Bloomberg",
+   "business",
+   true
+  ],
+  [
+   "wsj",
+   "The Wall Street Journal",
+   "business",
+   true
+  ],
+  [
+   "newscientist",
+   "New Scientist",
+   "science",
+   true
+  ],
+  [
+   "naturenews",
+   "Nature News",
+   "science",
+   false
+  ],
+  [
+   "stat",
+   "STAT",
+   "science",
+   false
+  ],
+  [
+   "ars",
+   "Ars Technica",
+   "tech",
+   false
+  ],
+  [
+   "verge",
+   "The Verge",
+   "tech",
+   false
+  ],
+  [
+   "wired",
+   "Wired",
+   "tech",
+   true
+  ]
+ ],
+ "LEAN": {
+  "L": [
+   "Left",
+   "Left"
+  ],
+  "LL": [
+   "Lean left",
+   "Left-Center"
+  ],
+  "C": [
+   "Centre",
+   "Least Biased"
+  ],
+  "LR": [
+   "Lean right",
+   "Right-Center"
+  ],
+  "R": [
+   "Right",
+   "Right"
+  ],
+  "S": [
+   "Science",
+   "Pro-Science (not rated left–right)"
+  ],
+  "P": [
+   "Primary",
+   "Primary source, not a news outlet"
+  ],
+  "NR": [
+   "Unrated",
+   "No Media Bias/Fact Check rating found"
+  ],
+  "NC": [
+   "Unchecked",
+   "Rating not looked up yet"
+  ]
+ },
+ "FOLLOWED": [
+  {
+   "name": "BBC News",
+   "topic": "uk"
+  },
+  {
+   "name": "The Guardian",
+   "topic": "uk"
+  },
+  {
+   "name": "Sky News",
+   "topic": "uk"
+  },
+  {
+   "name": "The Telegraph",
+   "topic": "uk"
+  },
+  {
+   "name": "Daily Mail",
+   "topic": "uk"
+  },
+  {
+   "name": "ITV News",
+   "topic": "uk"
+  },
+  {
+   "name": "RTÉ News",
+   "topic": "uk"
+  },
+  {
+   "name": "Financial Times",
+   "topic": "finance"
+  },
+  {
+   "name": "The Economist",
+   "topic": "finance"
+  },
+  {
+   "name": "CNBC",
+   "topic": "finance"
+  },
+  {
+   "name": "City AM",
+   "topic": "finance"
+  },
+  {
+   "name": "The New York Times",
+   "topic": "world"
+  },
+  {
+   "name": "NPR",
+   "topic": "world"
+  },
+  {
+   "name": "Fox News",
+   "topic": "world"
+  },
+  {
+   "name": "Al Jazeera English",
+   "topic": "world"
+  },
+  {
+   "name": "France 24",
+   "topic": "world"
+  },
+  {
+   "name": "DW News",
+   "topic": "world"
+  },
+  {
+   "name": "Politico Europe",
+   "topic": "world"
+  },
+  {
+   "name": "Euronews",
+   "topic": "world"
+  },
+  {
+   "name": "South China Morning Post",
+   "topic": "world"
+  },
+  {
+   "name": "Nature News",
+   "topic": "science"
+  },
+  {
+   "name": "New Scientist",
+   "topic": "science"
+  },
+  {
+   "name": "ScienceDaily",
+   "topic": "science"
+  },
+  {
+   "name": "TechCrunch",
+   "topic": "tech"
+  },
+  {
+   "name": "The Verge",
+   "topic": "tech"
+  },
+  {
+   "name": "Ars Technica",
+   "topic": "tech"
+  }
+ ],
+ "STORIES": [
+  {
+   "id": "trump-appoints-mike-waltz-white-house-press",
+   "topic": "world",
+   "source": "Dawn",
+   "time": "5 Dec",
+   "url": "https://www.dawn.com/news/2049184/trump-names-un-ambassador-mike-waltz-as-white-house-press-secretary",
+   "headline": "Trump appoints Mike Waltz as White House Press Secretary",
+   "summary": "US President Donald Trump announced that UN ambassador Mike Waltz will become the next White House Press Secretary.",
+   "points": [],
+   "publishedLabel": "5 Dec 2026",
+   "article": [
+    "US President Donald Trump announced that UN ambassador Mike Waltz will become the next White House Press Secretary. Trump praised Mike Waltz as outstanding and said he will succeed Karoline Leavitt in the press secretary role on Truth Social. The White House Press Secretary position has been vacant since Katie Zacharia departed on October 16 after just one week.",
+    "Trump announced on Friday that UN ambassador Mike Waltz will start as White House Press Secretary on January 1, citing his strong performance at all levels. In a Truth Social post, Trump named Mike Waltz, the US ambassador to the UN, as the next White House Press Secretary, calling him 'distinguished'."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-05T08:01:24+00:00",
+   "articleSources": [
+    {
+     "name": "Dawn",
+     "url": "https://www.dawn.com/news/2049184/trump-names-un-ambassador-mike-waltz-as-white-house-press-secretary"
+    },
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/us-news/2026/dec/05/trump-picks-mike-waltz-as-next-white-house-press-secretary"
+    }
+   ],
+   "location": {
+    "label": "Mountain View, California, USA",
+    "shortLabel": "California",
+    "lat": 37.3861,
+    "lng": -122.0839
+   },
+   "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/bf78/live/23adfa40-f06a-11f1-99a1-253766e7ad8b.jpg",
+   "imageAlt": "Mike Waltz wears a suit and tie and sits on a green-gold sofa.",
+   "imageCredit": "BBC News"
+  },
+  {
+   "id": "nvidia-misses-sec-deadline-quarterly-investigates-jensen",
+   "topic": "tech",
+   "source": "MyNorthwest",
+   "time": "4 Dec",
+   "url": "https://mynorthwest.com/national/nvidia-misses-an-sec-deadline-for-a-quarterly-report-as-it-investigates-jensen-huangs-affairs/4308234",
+   "headline": "Nvidia misses an SEC deadline for a quarterly report as it investigates Jensen Huang’s affairs",
+   "summary": "Nvidia missed a deadline for its quarterly SEC report after discovering weaknesses in its financial reporting controls.",
+   "points": [],
+   "publishedLabel": "4 Dec 2026",
+   "article": [
+    "Nvidia missed a deadline for its quarterly SEC report after discovering weaknesses in its financial reporting controls. Nvidia confirmed it is still examining whether Jensen Huang’s personal conduct breached company policies or U.S. laws.",
+    "Jensen Huang is under internal scrutiny, prompting Nvidia to delay a key SEC filing due to reporting control issues. The company identified 'material weaknesses' in its financial reporting safeguards and advised investors not to trust prior claims about reporting reliability. Nvidia cited failures in conflict disclosure and escalation procedures as reasons for delaying its SEC filing following the Huang-related investigation."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-05T07:53:55+00:00",
+   "articleSources": [
+    {
+     "name": "MyNorthwest",
+     "url": "https://mynorthwest.com/national/nvidia-misses-an-sec-deadline-for-a-quarterly-report-as-it-investigates-jensen-huangs-affairs/4308234"
+    },
+    {
+     "name": "Business Insider",
+     "url": "https://www.businessinsider.com/nvidia-jensen-huang-investigation-sec-filing-delays-material-weaknesses-2026-12"
+    }
+   ],
+   "location": {
+    "label": "San Francisco Bay Area, USA",
+    "shortLabel": "California",
+    "lat": 37.4419,
+    "lng": -122.143
+   },
+   "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/05/d5e4875d-8b3a-4ca1-8b13-993901856b8f/thumbnail/1200x630/94a598f93c056fbe195a91a16cd9a04c/gettyimages-2307472245.jpg",
+   "imageAlt": "Nvidia misses an SEC deadline for a quarterly report as it investigates Jensen Huang’s affairs",
+   "imageCredit": "CBS News"
+  },
+  {
+   "id": "economy-unexpectedly-shed-6-000-jobs-november",
+   "topic": "business",
+   "source": "Fox Business",
+   "time": "4 Dec",
+   "url": "https://www.foxbusiness.com/economy/us-jobs-report-november-2026",
+   "headline": "US economy unexpectedly shed 6,000 jobs in November",
+   "summary": "The November job loss was significantly lower than expected, with the unemployment rate falling to 4%, below the projected 4.1%.",
+   "points": [],
+   "publishedLabel": "4 Dec 2026",
+   "article": [
+    "The November job loss was significantly lower than expected, with the unemployment rate falling to 4%, below the projected 4.1%. September and October employment figures were revised downward, with September now showing a 3,000-job gain from a prior 60,000-job gain, and October revised to 144,000 from 165,000.",
+    "The U.S. lost 6,000 jobs in November, marking the first job decline since July, with the unemployment rate slightly dropping to 4.0%, as labor data revised past months downward. September employment was revised to 3,000 jobs from a prior 60,000-job gain, and October was revised to 144,000 from 165,000."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-05T07:54:52+00:00",
+   "articleSources": [
+    {
+     "name": "Fox Business",
+     "url": "https://www.foxbusiness.com/economy/us-jobs-report-november-2026"
+    },
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/business/2026/dec/04/us-jobs-unemployment-november"
+    }
+   ],
+   "location": {
+    "label": "Washington, D.C., USA",
+    "shortLabel": "Washington, D.C.",
+    "lat": 38.9072,
+    "lng": -77.0369
+   },
+   "image": "https://a57.foxnews.com/static.foxbusiness.com/foxbusiness.com/content/uploads/2026/12/0/0/home-construction-workers-building.jpg?ve=1&tl=1",
+   "imageAlt": "US economy unexpectedly shed 6,000 jobs in November",
+   "imageCredit": "Fox Business"
+  },
+  {
+   "id": "trump-concerned-netflix-tax-fund-bbc",
+   "topic": "uk",
+   "source": "City AM",
+   "time": "4 Dec",
+   "url": "https://www.cityam.com/trump-concerned-over-netflix-tax-to-fund-bbc/",
+   "headline": "Trump ‘concerned’ over Netflix tax to fund BBC",
+   "summary": "The Trump administration has expressed concern over proposals to impose a tax on streaming services to fund the BBC.",
+   "points": [],
+   "publishedLabel": "4 Dec 2026",
+   "article": [
+    "The Trump administration has expressed concern over proposals to impose a tax on streaming services to fund the BBC. The US State Department has criticized the idea, warning it could harm American streaming companies like Apple and Netflix. The US government has stated it is concerned about a proposed licensing fee for streaming users.",
+    "The UK government is preparing to announce its plan for BBC funding over the next decade as more people shift to streaming services and fewer households pay the current licence fee. No final decision has been made, and such a change would require households using streaming services to pay the current £180 annual fee."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-05T07:52:12+00:00",
+   "articleSources": [
+    {
+     "name": "City AM",
+     "url": "https://www.cityam.com/trump-concerned-over-netflix-tax-to-fund-bbc/"
+    },
+    {
+     "name": "The Express Tribune",
+     "url": "https://tribune.com.pk/story/2643911/us-warns-britain-not-to-extend-bbc-tv-licence-to-streaming-users"
+    }
+   ],
+   "location": {
+    "label": "Moscow, Russia",
+    "shortLabel": "Russia",
+    "lat": 55.7558,
+    "lng": 37.6173
+   },
+   "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/4dd7/live/64b2f960-efa1-11f1-b217-e5f31e8aed83.jpg",
+   "imageAlt": "The BBC logo is seen outside its Broadcasting House headquarters, in London",
+   "imageCredit": "BBC News"
+  },
+  {
+   "id": "doordash-hackers-used-ai-break-systems",
+   "topic": "tech",
+   "source": "Android Authority",
+   "time": "4 Dec",
+   "url": "https://www.androidauthority.com/doordash-hack-ai-customer-data-breach-3742837/",
+   "headline": "DoorDash says hackers used AI to break into its systems",
+   "summary": "DoorDash revealed a November security breach where hackers used automated AI tools to access its systems.",
+   "points": [],
+   "publishedLabel": "4 Dec 2026",
+   "article": [
+    "DoorDash revealed a November security breach where hackers used automated AI tools to access its systems. Customer names, emails, phone numbers, and delivery addresses were exposed, though payment and bank details were not accessed. The company discovered the intrusion in November, terminated unauthorized access, and has since fixed the compromised systems.",
+    "A November cyberattack exposed users' addresses and contact details after hackers exploited DoorDash with automated AI tools. DoorDash reported that hackers used 'automated AI tools' to infiltrate systems, and affected users have been directly notified. A limited number of Dashers had their delivery history and assignment data exposed, and full details are available via The Verge."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-05T08:00:49+00:00",
+   "articleSources": [
+    {
+     "name": "Android Authority",
+     "url": "https://www.androidauthority.com/doordash-hack-ai-customer-data-breach-3742837/"
+    },
+    {
+     "name": "The Verge",
+     "url": "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach"
+    }
+   ],
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/23999787/acastro_STK073_01.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+   "imageAlt": "An image showing the DoorDash logo",
+   "imageCredit": "The Verge"
+  },
+  {
+   "id": "openai-makes-revenue-north-star-ahead-planned",
+   "topic": "tech",
+   "source": "Slashdot",
+   "time": "4 Dec",
+   "url": "https://slashdot.org/story/26/12/04/1532212/fears-over-openai-missing-revenue-targets-prompt-tech-sell-off?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+   "headline": "Fears Over OpenAI Missing Revenue Targets Prompt Tech Sell-Off",
+   "summary": "OpenAI is missing its internal revenue targets, adding pressure ahead of a potential stock market flotation and triggering a tech stock sell-off.",
+   "points": [],
+   "publishedLabel": "4 Dec 2026",
+   "article": [
+    "OpenAI is missing its internal revenue targets, adding pressure ahead of a potential stock market flotation and triggering a tech stock sell-off. OpenAI's sales have stagnated since September, with the weak launch of its GPT-6.2 model contributing to a shortfall in Q4 revenue forecasts.",
+    "OpenAI's revenue is lagging behind its internal Q4 target, intensifying pressure to improve finances before a possible public listing. Since the end of the third quarter, OpenAI has seen declining income, as reported by The Wall Street Journal."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-05T08:03:27+00:00",
+   "articleSources": [
+    {
+     "name": "Slashdot",
+     "url": "https://slashdot.org/story/26/12/04/1532212/fears-over-openai-missing-revenue-targets-prompt-tech-sell-off?utm_source=rss1.0mainlinkanon&utm_medium=feed"
+    },
+    {
+     "name": "City AM",
+     "url": "https://www.cityam.com/openai-falls-behind-internal-revenue-target/"
+    }
+   ],
+   "location": {
+    "label": "San Francisco Bay Area, USA",
+    "shortLabel": "California",
+    "lat": 37.4419,
+    "lng": -122.143
+   },
+   "image": "https://i.guim.co.uk/img/media/afa227f056660d072021f84c9ba658f3100733f4/441_141_2662_2131/master/2662.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=5e9955550e9518dbf538117ed78e3bea",
+   "imageAlt": "OpenAI makes revenue its ‘north star’ ahead of its planned IPO",
+   "imageCredit": "The Guardian"
+  },
+  {
+   "id": "china-tests-space-based-kinetic-weapon-capable",
+   "topic": "world",
+   "source": "Military.com",
+   "time": "4 Dec",
+   "url": "https://www.military.com/china-tests-space-based-weapon-as-us-faces-growing-satellite-threats",
+   "headline": "China tests space-based kinetic weapon capable of attacking satellites",
+   "summary": "The Pentagon confirmed on Dec. 1 that China recently tested a space-based weapon, raising concerns about satellite vulnerabilities in U.S. military and civilian operations.",
+   "points": [],
+   "publishedLabel": "4 Dec 2026",
+   "article": [
+    "The Pentagon confirmed on Dec. 1 that China recently tested a space-based weapon, raising concerns about satellite vulnerabilities in U.S. military and civilian operations. A test in low Earth orbit occurred in late October, months after China reportedly deployed the system into space. An anonymous source told Reuters the weapon is part of a kinetic system that can destroy satellites using a missile or physical projectile.",
+    "The trial in low Earth orbit happened in late October, following the system's earlier launch into space. A source familiar with the matter stated the Chinese system can attack satellites using a missile or physical projectile."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-05T08:17:05+00:00",
+   "articleSources": [
+    {
+     "name": "Military.com",
+     "url": "https://www.military.com/china-tests-space-based-weapon-as-us-faces-growing-satellite-threats"
+    },
+    {
+     "name": "Tom's Hardware",
+     "url": "https://www.tomshardware.com/tech-industry/space/china-tested-kinetic-space-weapon-that-can-fire-missiles-or-projectiles-at-other-satellites-report-claims-four-insiders-claim-a-low-earth-orbit-trial-of-satellite-attacking-tech-took-place-last-month"
+    }
+   ],
+   "location": {
+    "label": "Beijing, China",
+    "shortLabel": "Beijing",
+    "lat": 39.9042,
+    "lng": 116.4074
+   },
+   "featured": false,
+   "image": "https://i.dailymail.com/1s/2026/12/05/06/112917137-0-image-m-140_1796453717409.jpg",
+   "imageAlt": "China tests space-based kinetic weapon capable of attacking satellites",
+   "imageCredit": "Daily Mail"
+  },
+  {
+   "id": "wes-streeting-calls-nato-shoot-down-russian",
+   "topic": "uk",
+   "source": "i News",
+   "time": "4 Dec",
+   "url": "https://inews.co.uk/news/politics/wes-streeting-nato-shoot-down-russian-missiles-ukraine-4947111",
+   "headline": "Wes Streeting calls for NATO to shoot down Russian missiles and drones over Ukraine",
+   "summary": "Wes Streeting has supported the idea of NATO intercepting Russian drones and missiles over Ukraine to safeguard neighboring countries.",
+   "points": [],
+   "publishedLabel": "4 Dec 2026",
+   "article": [
+    "Wes Streeting has supported the idea of NATO intercepting Russian drones and missiles over Ukraine to safeguard neighboring countries. The Defence Secretary agreed with Poland's push for stronger protection of Ukrainian airspace within NATO. Poland previously urged NATO to consider intercepting Russian missiles and drones before they enter bordering nations. Such measures could involve RAF pilots in the interception of incoming Russian missiles and drones.",
+    "The Defence Secretary backed Poland's calls after the country urged NATO to consider intercepting threats over Ukraine. Polish Foreign Minister Radek Sikorski urged NATO to proactively neutralize threats rather than react after incidents. His remarks followed three Russian missile strikes on Polish soil last month during ongoing military drills."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-05T08:02:01+00:00",
+   "articleSources": [
+    {
+     "name": "i News",
+     "url": "https://inews.co.uk/news/politics/wes-streeting-nato-shoot-down-russian-missiles-ukraine-4947111"
+    },
+    {
+     "name": "GB News",
+     "url": "https://www.gbnews.com/politics/wes-streeting-nato-russian-missiles-drones-ukraine"
+    }
+   ],
+   "location": {
+    "label": "Warsaw, Poland",
+    "shortLabel": "Poland",
+    "lat": 52.2297,
+    "lng": 21.0122
+   },
+   "image": "https://i.guim.co.uk/img/media/30df2a9d3fb25b4c8425bca5eeff9d350470f55a/500_0_5000_4000/master/5000.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=04a80045da3a50baf6a9a785de42f00a",
+   "imageAlt": "Wes Streeting calls for NATO to shoot down Russian missiles and drones over Ukraine",
+   "imageCredit": "The Guardian"
+  },
+  {
+   "id": "bill-gates-warns-significant-cyberattacks-make-headlines",
+   "topic": "tech",
+   "source": "Axios",
+   "time": "4 Dec",
+   "url": "https://www.axios.com/2026/12/04/ai-risks-bill-gates-microsoft-cyberattacks",
+   "headline": "Bill Gates warns significant cyberattacks could make headlines every week",
+   "summary": "Microsoft co-founder Bill Gates said significant cyberattacks are likely to make headlines weekly in the coming years during a speech at Axios' AI+ Summit in San Francisco.",
+   "points": [],
+   "publishedLabel": "4 Dec 2026",
+   "article": [
+    "Microsoft co-founder Bill Gates said significant cyberattacks are likely to make headlines weekly in the coming years during a speech at Axios' AI+ Summit in San Francisco. Gates expressed alarm over AI's rapid advancement, stating that it is outpacing societal and governmental readiness to manage emerging cyber threats.",
+    "Gates told Axios correspondent Ina Fried that he would be shocked if any week in the next few years didn’t feature a major cyber incident making the news. He highlighted that AI's rapid development is creating security risks faster than governments and societies can respond to. Gates noted that AI will increasingly be used to detect attacks and secure essential systems such as hospitals, electricity grids, and financial networks."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-05T08:06:06+00:00",
+   "articleSources": [
+    {
+     "name": "Axios",
+     "url": "https://www.axios.com/2026/12/04/ai-risks-bill-gates-microsoft-cyberattacks"
+    },
+    {
+     "name": "The Express Tribune",
+     "url": "https://tribune.com.pk/story/2643922/bill-gates-warns-significant-cyberattacks-could-make-headlines-every-week"
+    }
+   ],
+   "location": {
+    "label": "Seoul, South Korea",
+    "shortLabel": "Seoul",
+    "lat": 37.5665,
+    "lng": 126.978
+   },
+   "image": "https://static.foxnews.com/foxnews.com/content/uploads/2025/08/bill-gates.jpg",
+   "imageAlt": "Bill Gates' AI warnings: What do you think?",
+   "imageCredit": "Fox News"
+  },
+  {
+   "id": "areas-worst-hit-mutant-flu-strain-cases",
+   "topic": "uk",
+   "source": "i News",
+   "time": "4 Dec",
+   "url": "https://inews.co.uk/news/politics/the-areas-worst-hit-by-mutant-flu-strain-4950736",
+   "headline": "The areas worst hit by ‘mutant’ flu strain – and why cases are so high",
+   "summary": "Low vaccine uptake has contributed to a surge in flu patients, with hospital admissions reaching a record high for this time of year in England.",
+   "points": [],
+   "publishedLabel": "4 Dec 2026",
+   "article": [
+    "Low vaccine uptake has contributed to a surge in flu patients, with hospital admissions reaching a record high for this time of year in England. Birmingham and Manchester NHS trusts have seen the highest number of flu cases, surpassing other regions in England. An early and intense wave of H1N1 flu, a variant of the 2009 swine flu, is spreading across the country more rapidly than usual.",
+    "This level of flu activity has not been seen at this stage of November in any year during the past decade. Similar sharp increases in flu test positivity have been observed in Scotland, Wales, and Northern Ireland across the UK."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-05T08:10:30+00:00",
+   "articleSources": [
+    {
+     "name": "i News",
+     "url": "https://inews.co.uk/news/politics/the-areas-worst-hit-by-mutant-flu-strain-4950736"
+    },
+    {
+     "name": "The Week UK",
+     "url": "https://theweek.com/health/flu-surge-how-bad-will-it-get"
+    }
+   ],
+   "location": {
+    "label": "Belfast, Northern Ireland",
+    "shortLabel": "Belfast",
+    "lat": 54.5973,
+    "lng": -5.9301
+   },
+   "image": "https://i.guim.co.uk/img/media/ffa2f519f81aa55dafd07b19825529bfa37d146e/148_0_5232_4187/master/5232.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=9270e0a914fed333a53e474eff6541bc",
+   "imageAlt": "The areas worst hit by ‘mutant’ flu strain – and why cases are so high",
+   "imageCredit": "The Guardian"
+  },
+  {
+   "id": "google-releases-android-18-beta-1-early",
+   "topic": "tech",
+   "source": "Android Authority",
+   "time": "4 Dec",
+   "url": "https://www.androidauthority.com/android-18-beta-1-3743142/",
+   "headline": "Google releases Android 18 Beta 1 early for Pixel phone testers",
+   "summary": "Google has made its first Android 18 Beta 1 release available for Pixel device testers.",
+   "points": [],
+   "publishedLabel": "4 Dec 2026",
+   "article": [
+    "Google has made its first Android 18 Beta 1 release available for Pixel device testers. Android 18 Beta 1 is now available for Pixel 7 and later models, excluding the Pixel 6a. Google plans biweekly Beta updates, with Platform Stability expected in February, marking an early start despite Android 17's delayed Beta debut. Users can join the Android Beta for Pixel program and download factory images or OTA updates for Pixel 7 and newer devices.",
+    "The release was announced on Google's Developers blog, detailing features and expectations for compatible Pixel phones."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-05T08:08:53+00:00",
+   "articleSources": [
+    {
+     "name": "Android Authority",
+     "url": "https://www.androidauthority.com/android-18-beta-1-3743142/"
+    },
+    {
+     "name": "Android Police",
+     "url": "https://www.androidpolice.com/android-18-beta-1-rolls-out-to-pixel/"
+    }
+   ],
+   "location": {
+    "label": "San Francisco Bay Area, USA",
+    "shortLabel": "California",
+    "lat": 37.4419,
+    "lng": -122.143
+   },
+   "image": "https://static0.makeuseofimages.com/wordpress/wp-content/uploads/wm/2026/12/android-phone-showing-google-app-alternatives-on-home-screen.jpg?w=1600&h=900&fit=crop",
+   "imageAlt": "Google releases Android 18 Beta 1 early for Pixel phone testers",
+   "imageCredit": "MakeUseOf"
+  },
+  {
+   "id": "chancellor-unlocks-1-2bn-miners-pension-pot",
+   "topic": "uk",
+   "source": "The Guardian",
+   "time": "4 Dec",
+   "url": "https://www.theguardian.com/money/2026/dec/04/chancellor-unlocks-12bn-miners-pension-pot-after-decades-of-campaigning",
+   "headline": "Chancellor unlocks £1.2bn miners’ pension pot after decades of campaigning",
+   "summary": "Chancellor John Healey announced the release of £1.2bn from a government-held miner pension fund, fulfilling decades of advocacy.",
+   "points": [],
+   "publishedLabel": "4 Dec 2026",
+   "article": [
+    "Chancellor John Healey announced the release of £1.2bn from a government-held miner pension fund, fulfilling decades of advocacy. The £1.2bn will be transferred to the Mineworkers’ Pension Scheme, directly benefiting more than 100,000 former miners.",
+    "Labour has committed £1.2 billion to former miners after the Chancellor agreed to unlock funds previously held by the Treasury. The funds, locked in a guarantor’s fund, will now be transferred to the Mineworkers’ Pension Scheme following talks between John Healey and the trustees. More than 100,000 former miners and their families will benefit from the payout, which the Chancellor described as correcting a 'decades-long injustice'. The Chancellor stated that miners and their families have made significant contributions to the country, and this move rectifies a long-standing wrong."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-05T08:25:32+00:00",
+   "articleSources": [
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/money/2026/dec/04/chancellor-unlocks-12bn-miners-pension-pot-after-decades-of-campaigning"
+    },
+    {
+     "name": "GB News",
+     "url": "https://www.gbnews.com/money/labour-hands-british-miners-cash-injection"
+    }
+   ],
+   "location": {
+    "label": "Cardiff, Wales, UK",
+    "shortLabel": "Cardiff",
+    "lat": 51.4816,
+    "lng": -3.1791
+   },
+   "featured": false,
+   "image": "https://i.guim.co.uk/img/media/4d4fc4ae77b339aaa60de17732dc6cdfb2abb078/220_0_6881_5504/master/6881.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=2b1a71984c62c85b6e8e48c23163b7fe",
+   "imageAlt": "Chancellor unlocks £1.2bn miners’ pension pot after decades of campaigning",
+   "imageCredit": "The Guardian"
+  },
+  {
+   "id": "talk-represent-canada-eurovision-wants-show-world",
+   "topic": "world",
+   "source": "CityNews Edmonton",
+   "time": "5 Dec",
+   "url": "https://edmonton.citynews.ca/2026/12/04/talk-to-represent-canada-at-eurovision-wants-to-show-the-world-what-were-made-of/",
+   "headline": "Talk to represent Canada at Eurovision, wants to ‘show the world what we’re made of’",
+   "summary": "Ottawa pop-rocker Talk has been chosen to represent Canada at the 2027 Eurovision Song Contest, announced during a concert in his hometown.",
+   "points": [],
+   "publishedLabel": "5 Dec 2026",
+   "article": [
+    "Ottawa pop-rocker Talk has been chosen to represent Canada at the 2027 Eurovision Song Contest, announced during a concert in his hometown. Talk won the selection through a public vote against finalists Rêve, William Cloutier, Josiane, and Tyler Shaw. Talk emphasized the importance of showcasing Canadian identity amid concerns over sovereignty, citing his viral hit 'Run Away to Mars' as a key part of his journey.",
+    "Talk has been selected to represent Canada at the 2027 Eurovision Song Contest, with CBC host Chéli Sauvé-Castonguay announcing the news during a hometown concert. Pyrotechnics and confetti erupted as emotionally charged Talk returned to the stage after the announcement."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-05T08:27:15+00:00",
+   "articleSources": [
+    {
+     "name": "CityNews Edmonton",
+     "url": "https://edmonton.citynews.ca/2026/12/04/talk-to-represent-canada-at-eurovision-wants-to-show-the-world-what-were-made-of/"
+    },
+    {
+     "name": "CityNews Toronto",
+     "url": "https://toronto.citynews.ca/2026/12/04/talk-to-represent-canada-at-eurovision-wants-to-show-the-world-what-were-made-of/"
+    }
+   ],
+   "location": {
+    "label": "Ottawa, Canada",
+    "shortLabel": "Canada",
+    "lat": 45.4215,
+    "lng": -75.6972
+   },
+   "featured": false,
+   "image": "https://winnipeg.citynews.ca/wp-content/blogs.dir/sites/13/2026/12/b3b664636527204aad8ab7ec5eb43e7abf1109d6667ac0f29309bdbe85cea50f.jpg",
+   "imageAlt": "Talk to represent Canada at Eurovision, wants to ‘show the world what we’re made of’",
+   "imageCredit": "CityNews - Winnipeg"
+  },
+  {
+   "id": "climate-plan-based-hope-prayer-former-environment",
+   "topic": "world",
+   "source": "CityNews Toronto",
+   "time": "4 Dec",
+   "url": "https://toronto.citynews.ca/2026/12/04/climate-plan-based-on-hope-and-a-prayer-former-environment-minister-guilbeault/",
+   "headline": "Climate plan based on ‘hope and a prayer’: former environment minister Guilbeault",
+   "summary": "In a forward guidance video, Carney calls past climate policies 'well-intentioned' but argues that banning gas cars and raising household costs won’t achieve net-zero amid global price shocks.",
+   "points": [],
+   "publishedLabel": "4 Dec 2026",
+   "article": [
+    "In a forward guidance video, Carney calls past climate policies 'well-intentioned' but argues that banning gas cars and raising household costs won’t achieve net-zero amid global price shocks.",
+    "Prime Minister Mark Carney announces Canada will not meet its 2030 emissions target under the Paris Agreement, introducing a new approach to net-zero by 2050. Carney describes past climate efforts as 'well-intentioned' but claims vehicle bans and cost hikes would not deliver results amid current global price volatility. The government reaffirms its commitment to climate action, stating it is changing how it fights climate change."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-05T08:28:11+00:00",
+   "articleSources": [
+    {
+     "name": "CityNews Toronto",
+     "url": "https://toronto.citynews.ca/2026/12/04/climate-plan-based-on-hope-and-a-prayer-former-environment-minister-guilbeault/"
+    },
+    {
+     "name": "The Express Tribune",
+     "url": "https://tribune.com.pk/story/2643930/canada-will-not-meet-2030-climate-targets-prime-minister-says"
+    }
+   ],
+   "location": {
+    "label": "Paris, France",
+    "shortLabel": "Paris",
+    "lat": 48.8566,
+    "lng": 2.3522
+   },
+   "featured": false,
+   "image": "https://winnipeg.citynews.ca/wp-content/blogs.dir/sites/13/2026/05/812cd194e680cd1e9bcc0ba53fad537b70540339918409f2c9d67af29cc27745.jpg",
+   "imageAlt": "Climate plan based on ‘hope and a prayer’: former environment minister Guilbeault",
+   "imageCredit": "CityNews - Winnipeg"
+  },
+  {
+   "id": "missouri-man-dies-hours-eating-cheesesteak-revealing",
+   "topic": "science",
+   "source": "Fox News",
+   "time": "4 Dec",
+   "url": "https://www.foxnews.com/health/missouri-man-dies-hours-after-eating-cheesesteak-revealing-rare-hidden-threat",
+   "headline": "Missouri man dies hours after eating a cheesesteak, revealing rare hidden threat",
+   "summary": "A 30-something man from Missouri died hours after eating a cheesesteak, marking the second known fatality linked to alpha-gal syndrome.",
+   "points": [],
+   "publishedLabel": "4 Dec 2026",
+   "article": [
+    "A 30-something man from Missouri died hours after eating a cheesesteak, marking the second known fatality linked to alpha-gal syndrome. He experienced severe abdominal pain and diarrhea about six hours post-meal, as reported in The New England Journal of Medicine. An autopsy revealed signs of a fatal allergic reaction, such as a swollen throat, obstructed lungs filled with thick mucus, and trapped air beneath his skin.",
+    "A man in his mid-30s in central Missouri ate a cheesesteak for dinner one evening. He was otherwise healthy and went to bed without any issues. Around six hours later, he awoke with intense pain and required his wife’s help to reach the bathroom, where he later died. Medical experts remain uncertain about the exact cause of his death, though a tick-related allergy is under investigation."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-05T08:02:46+00:00",
+   "articleSources": [
+    {
+     "name": "Fox News",
+     "url": "https://www.foxnews.com/health/missouri-man-dies-hours-after-eating-cheesesteak-revealing-rare-hidden-threat"
+    },
+    {
+     "name": "Ars Technica",
+     "url": "https://arstechnica.com/health/2026/12/killed-by-a-cheesesteak-man-dies-from-mysterious-tick-linked-allergy/"
+    }
+   ],
+   "location": {
+    "label": "St. Louis, Missouri, USA",
+    "shortLabel": "St. Louis",
+    "lat": 38.627,
+    "lng": -90.1994
+   },
+   "image": "https://static.foxnews.com/foxnews.com/content/uploads/2026/12/person-holding-cheesesteak.jpg",
+   "imageAlt": "Missouri man dies after eating cheesesteak in apparent alpha-gal syndrome death",
+   "imageCredit": "Fox News"
+  },
+  {
+   "id": "best-meteor-shower-coming-heres-see-geminids",
+   "topic": "science",
+   "source": "HuffPost UK",
+   "time": "4 Dec",
+   "url": "https://www.huffingtonpost.co.uk/entry/geminids-meteor-shower-uk-2026_uk_6b12da7be4b0a71739b05a29",
+   "headline": "The 'Best' Meteor Shower Is Coming To The UK – Here’s When To See The Geminids",
+   "summary": "At its peak, the Geminids can produce over 120 vivid, multi-coloured meteors per hour under clear, dark skies.",
+   "points": [],
+   "publishedLabel": "4 Dec 2026",
+   "article": [
+    "At its peak, the Geminids can produce over 120 vivid, multi-coloured meteors per hour under clear, dark skies. What sets the Geminids apart is their vibrant colour spectrum, ranging from white to red, green, and blue. The meteors appear to radiate from near the bright star Castor in the constellation Gemini.",
+    "The Geminid meteor shower has started, with Earth entering the debris trail of asteroid 3200 Phaethon, promising one of the year’s most dazzling displays. Meteors from the Geminids streak across the sky at speeds up to 79,000 mph, glowing brightly as they burn up in Earth’s atmosphere. The peak of the shower occurs overnight on Dec. 13–14, when Earth passes through the densest part of Phaethon’s debris field. Under ideal dark sky conditions, skywatchers could see up to 150 meteors per hour, with the radiant point in Gemini at its highest elevation."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-05T08:08:22+00:00",
+   "articleSources": [
+    {
+     "name": "HuffPost UK",
+     "url": "https://www.huffingtonpost.co.uk/entry/geminids-meteor-shower-uk-2026_uk_6b12da7be4b0a71739b05a29"
+    },
+    {
+     "name": "Space.com",
+     "url": "https://www.space.com/stargazing/meteor-showers/the-geminid-meteor-shower-has-begun-what-to-expect-from-one-of-the-best-shooting-star-displays-of-2026"
+    }
+   ],
+   "location": {
+    "label": "London, UK",
+    "shortLabel": "London",
+    "lat": 51.5072,
+    "lng": -0.1276
+   },
+   "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/ac83/live/1eadda50-eefe-11f1-a5b4-fff2d6983830.jpg",
+   "imageAlt": "A meteor shower can be seen in the night sky over a field with trees in the horizon.",
+   "imageCredit": "BBC News"
+  }
+ ],
+ "OUTLETS": {
+  "ITV News": "LR",
+  "RTÉ News": "C",
+  "Euronews": "LL",
+  "Times Higher Education": "NR",
+  "ScienceDaily": "S",
+  "EconoTimes": "NC",
+  "LHCb paper (arXiv)": "P",
+  "Bloomberg": "LL",
+  "TechCrunch": "LL",
+  "Latin Times": "LL",
+  "The Tech Portal": "NC",
+  "IBTimes UK": "LL",
+  "ONS (official statistics)": "P",
+  "Al Jazeera English": "LL",
+  "CNN": "LL",
+  "CBC News": "LL",
+  "PBS NewsHour": "LL",
+  "Truthout": "L",
+  "Gizmodo": "L",
+  "Archaeology Magazine": "NC",
+  "Sci.News": "NC",
+  "Axios": "LL",
+  "Reuters": "C",
+  "CBS News": "LR",
+  "CNBC": "LL",
+  "The Daily Beast": "L",
+  "Townhall": "R",
+  "City AM": "NR",
+  "Central Banking": "NC",
+  "Bank of England (speech)": "P",
+  "Ukrainska Pravda": "LL",
+  "TVP World": "NR",
+  "Euromaidan Press": "NC",
+  "Popular Science": "S",
+  "New Atlas": "S",
+  "SciTechDaily": "S",
+  "Quartz": "LL",
+  "Daily Voice": "NC",
+  "Portsmouth News": "NC",
+  "BusinessCloud": "NC",
+  "The Irish News": "LL",
+  "BMA (union statement)": "P",
+  "Phys.org": "S",
+  "Sky & Telescope": "S",
+  "IntoMobile": "NC",
+  "Tesla North": "NC",
+  "NewsBytes": "NC",
+  "Express & Star": "NR",
+  "BBC News": "LL",
+  "The Guardian": "LL",
+  "Sky News": "C",
+  "The Telegraph": "R",
+  "Daily Mail": "R",
+  "Financial Times": "C",
+  "The Economist": "C",
+  "France 24": "C",
+  "DW News": "LL",
+  "Politico Europe": "LL",
+  "NPR": "LL",
+  "The New York Times": "LL",
+  "Fox News": "R",
+  "South China Morning Post": "LL",
+  "Times of India": "LR",
+  "MercoPress": "LL",
+  "Nature News": "S",
+  "New Scientist": "S",
+  "The Verge": "LL",
+  "Ars Technica": "C",
+  "Wired": "LL",
+  "MarketWatch": "LR",
+  "ABC News Australia": "LL",
+  "Techmeme": "NR",
+  "End Time Headlines": "LR",
+  "Political Wire": "C",
+  "Hindustan Times": "LL",
+  "Investing.com": "C",
+  "7NEWS": "C",
+  "The Hill": "C",
+  "BleepingComputer": "C",
+  "WGN News": "C",
+  "WANE - Fort Wayne News": "C",
+  "WFLA - Tampa Bay": "C",
+  "NewsNation": "LR",
+  "Greek Reporter": "R",
+  "Breitbart": "R",
+  "Middle East Eye": "LL",
+  "KSTP-TV": "C",
+  "MyNorthwest": "LR",
+  "CityNews Toronto": "C",
+  "CityNews Edmonton": "C",
+  "CityNews Halifax": "C",
+  "CityNews Vancouver": "C",
+  "CityNews - Winnipeg": "C",
+  "CityNews Montreal": "C",
+  "CityNews Kitchener": "C",
+  "CityNews Ottawa": "C",
+  "CityNews Calgary": "C",
+  "Dallas Express": "R",
+  "Daily Caller": "R",
+  "WJW - Cleveland News": "C",
+  "Global News": "LL",
+  "KTLA": "C",
+  "Legal Insurrection": "R",
+  "The West Australian": "LR",
+  "NBC News": "LL",
+  "Citizen Free Press": "R",
+  "The Journal": "LL",
+  "Washington Post": "LL",
+  "RedState": "R",
+  "Washington Examiner": "LR",
+  "The Hindu": "LL",
+  "Hot Air": "R",
+  "ABC News (US)": "LL",
+  "Washington's Top News (WTOP)": "C",
+  "Scientific American": "S",
+  "Tom's Hardware": "NR",
+  "Simon Willison": "NR",
+  "Live Science": "S",
+  "The Wall Street Journal": "LR",
+  "SiliconANGLE": "NR",
+  "Decrypt": "NR",
+  "The Information": "C",
+  "Slashdot": "NR",
+  "Japan Times": "C",
+  "GB News": "R",
+  "The Decoder": "NR",
+  "The Globe and Mail": "LR",
+  "Engadget": "LL",
+  "Nottinghamshire Post": "C",
+  "Wales Online": "LL",
+  "Evening Standard": "LR",
+  "The Straits Times": "LR",
+  "Irish Mirror": "LL",
+  "E! News": "C",
+  "India Today": "LR",
+  "Sydney Morning Herald": "LL",
+  "The Age": "LL",
+  "KTTV - Fox 11 - Los Angeles": "C",
+  "KTVU Fox 2": "C",
+  "The Post Millennial": "R",
+  "KABC - Los Angeles News": "C",
+  "American Wire News": "R",
+  "BizPac Review": "R",
+  "Taipei Times": "LL",
+  "Fast Company": "LL",
+  "The Conversation UK": "C",
+  "HuffPost UK": "NR",
+  "Investors Business Daily": "R",
+  "Inc.com": "C",
+  "Slate": "L",
+  "Digital Trends": "C",
+  "Fox Business": "LR",
+  "The Citizen": "LR",
+  "Armstrong Economics": "R",
+  "Yorkshire Post": "C",
+  "Conservative Review": "R",
+  "WFLD - Fox 32 - Chicago": "C",
+  "Channel 4 News": "NR",
+  "Al-Monitor": "LL",
+  "NDTV": "LR",
+  "Military.com": "C",
+  "Euractiv": "LL",
+  "i News": "LL",
+  "CNA": "C",
+  "SOFREP": "LR",
+  "Defense One": "C",
+  "The Sun": "R",
+  "The US Sun": "R",
+  "The Express Tribune": "C",
+  "Irish Independent": "LR",
+  "Rappler": "LL",
+  "KFGO - 790 AM - Fargo": "LR",
+  "Daily Mirror": "LL",
+  "Off The Press": "R",
+  "Livemint": "C",
+  "MoneyWeek": "NR",
+  "Naked Capitalism": "LL",
+  "Jacobin": "L",
+  "Times of Malta": "C",
+  "The Local France": "LL",
+  "Dawn": "LL",
+  "Android Authority": "NR",
+  "9to5Mac": "NR",
+  "ZDNET": "C",
+  "CNET": "C",
+  "The Hacker News": "NR",
+  "Daily Express": "R",
+  "Belfast Live": "C",
+  "Metro": "LL",
+  "Belfast Telegraph": "NR",
+  "The Sun - Nigeria": "LR",
+  "Guido Fawkes": "R",
+  "The Herald": "LL",
+  "Manchester Evening News": "LL",
+  "Hello Magazine": "C",
+  "Birmingham Mail": "LL",
+  "The Week UK": "L",
+  "9to5Google": "NR",
+  "Mother Jones": "LL",
+  "MacRumors": "NR",
+  "The New American": "R",
+  "Inside Climate News": "LL",
+  "New York Observer": "LR",
+  "Space.com": "S",
+  "Eos": "NR",
+  "How-To Geek": "C",
+  "Oilprice.com": "C",
+  "Medical Xpress": "S",
+  "MarketBeat": "C",
+  "The Next Web": "LL",
+  "The Rio Times": "LR",
+  "CoinDesk": "NR",
+  "The Block": "NR",
+  "Nautilus": "S",
+  "Big Think": "C",
+  "Toledo Blade": "LR",
+  "Mexico News Daily": "LL",
+  "New York Post": "LR",
+  "The Jerusalem Post": "LR",
+  "Mongabay": "LL",
+  "RNZ": "C",
+  "US Top News and Analysis": "LL",
+  "Institute for Government": "P",
+  "Toronto Sun": "R",
+  "This is Money": "LR",
+  "Benzinga": "C",
+  "Kiplinger": "C",
+  "Haaretz": "L",
+  "Derbyshire Live": "C",
+  "DublinLive": "C",
+  "WITI - FOX 6 - Milwaukee": "C",
+  "Bristol Post": "C",
+  "WOFL Fox 35 Orlando": "C",
+  "PlymouthLive": "C",
+  "Latest Science News -- ScienceDaily": "S",
+  "ABC7 New York": "C",
+  "Cointelegraph": "NR",
+  "Forbes": "C",
+  "Freightwaves": "NR",
+  "ONS": "P",
+  "Retail Gazette": "NR",
+  "SecurityWeek": "NR",
+  "ABC7chicago.com": "C",
+  "Indian Express": "LL",
+  "Premium Times": "LL",
+  "UnHerd": "LR",
+  "Powerline": "R",
+  "Mashable": "L",
+  "PCWorld": "NR",
+  "Irish Sun": "R",
+  "Seeking Alpha": "LR",
+  "Money Crashers": "C",
+  "SomersetLive": "C",
+  "Liverpool Echo": "C",
+  "Hull Daily Mail": "C",
+  "North Wales Live": "C",
+  "Gloucestershire Live": "C",
+  "Leicester Mercury": "LR",
+  "Spiked Magazine": "R",
+  "Electrek": "LL",
+  "InsideEVs": "LL",
+  "Motley Fool UK": "NR",
+  "Economic Times": "LR",
+  "Business Insider": "LL",
+  "Resolution Foundation": "NR",
+  "VnExpress International": "NR",
+  "Scroll.in": "LL",
+  "Time": "LL",
+  "Grist": "LL",
+  "Daily Maverick": "C",
+  "Environment + Energy – The Conversation": "C",
+  "The Scotsman": "C",
+  "The Register": "C",
+  "Finextra": "C",
+  "Smithsonian Magazine": "S",
+  "Computer Weekly": "NR",
+  "Tech.eu": "NR",
+  "Page Six": "LR",
+  "WTVT - Fox 13 - Tampa Bay": "C",
+  "Interesting Engineering": "S",
+  "Newstalk ZB": "LR",
+  "Iran International": "NR",
+  "LeedsLive": "C",
+  "Pulse": "NR",
+  "Retail Dive": "C",
+  "WNYW - Fox 5 -New York": "C",
+  "Mental Floss": "C",
+  "WPIX 11": "C",
+  "Winnipeg Free Press": "C",
+  "Las Vegas Review Journal": "LR",
+  "Colorado Springs Gazette": "LR",
+  "Manchester Union leader": "LR",
+  "KUSI-TV": "C",
+  "TechRadar": "NR",
+  "WTTG - Fox 5 - DC": "C",
+  "The Federalist": "R",
+  "Twitchy": "R",
+  "Bearing Arms": "R",
+  "Fortune": "LR",
+  "Newsweek": "LR",
+  "GeekWire": "C",
+  "The Guardian US": "LL",
+  "American Council on Science and Health (ACSH)": "LR",
+  "KSAZ - Fox 10 Phoenix": "C",
+  "Stoke-On-Trent Live": "C",
+  "Universe Today": "S",
+  "Irish Examiner": "LL",
+  "The Bulwark": "LR",
+  "The Conversation": "C",
+  "Hacker News": "C",
+  "MakeUseOf": "C",
+  "Newsbusters": "R",
+  "Organiser": "R",
+  "The Record": "NR",
+  "Glasgow Live": "C",
+  "Villages-News": "LR",
+  "KDFW - Fox 4 - Dallas-Fort Worth": "C",
+  "Williamsport Sun-Gazette": "LR",
+  "Jewish News Syndicate": "LR",
+  "Independent Online": "C",
+  "GOV.UK": "P",
+  "Bangkok Post": "LR",
+  "WAGA - Fox 5 - Atlanta": "C",
+  "We Got This Covered": "C",
+  "Yonhap": "NR",
+  "B92": "R",
+  "Philippine Daily Inquirer": "LL",
+  "Denver Gazette": "LR",
+  "Nation (Kenya)": "LL",
+  "Press Gazette": "C",
+  "Christian Science Monitor": "C",
+  "Politico": "LL",
+  "Politics.co.uk": "LL",
+  "Edinburgh Live": "C",
+  "Marginal Revolution": "LR",
+  "MyLondon": "C",
+  "Carbon Brief": "S",
+  "404 Media": "LL",
+  "Visual Capitalist": "C",
+  "ScienceAlert": "S",
+  "Science News": "S",
+  "New Statesman": "L",
+  "Reason": "LR",
+  "Popular Mechanics": "S",
+  "Foreign Affairs": "C",
+  "STAT": "LL",
+  "Android Police": "NR",
+  "The New Yorker": "L",
+  "The Atlantic": "LL",
+  "WJBK - Fox 2 - Detroit": "C",
+  "The Pour Over": "LR",
+  "Novaya Gazeta Europe": "NR",
+  "ConservativeHome": "LR",
+  "NHS England": "P",
+  "Nursing Times": "NR"
+ },
+ "QUESTIONABLE": [
+  "Breitbart",
+  "Economic Times",
+  "Fox News",
+  "GB News",
+  "Hindustan Times",
+  "NDTV",
+  "The Federalist"
+ ],
+ "COVERAGE": {
+  "trump-concerned-netflix-tax-fund-bbc": [
+   [
+    "HuffPost UK",
+    "3 Dec",
+    "https://www.huffingtonpost.co.uk/entry/no10-bbc-properly-funded-russia_uk_6b116267e4b06d3107a3971f",
+    "No.10 Says BBC Must Be Properly Funded To Help Protect the UK From Russia"
+   ],
+   [
+    "Daily Mirror",
+    "3 Dec",
+    "https://www.mirror.co.uk/news/politics/bbc-licence-fee-putin-russia-37941614",
+    "A weak BBC would be a gift to Putin, No10 warns as licence fee row grows"
+   ],
+   [
+    "Guido Fawkes",
+    "3 Dec",
+    "https://order-order.com/2026/12/03/watch-no10s-ridiculous-spin-over-bbc-licence-fee-farce/",
+    "WATCH: No10’s Ridiculous Spin Over BBC Licence Fee Farce"
+   ],
+   [
+    "The Guardian",
+    "3 Dec",
+    "https://www.theguardian.com/media/2026/dec/03/household-levy-back-on-table-in-bbc-funding-talks",
+    "Burnham revives idea of levy on all households to replace BBC licence fee"
+   ],
+   [
+    "The Express Tribune",
+    "4 Dec",
+    "https://tribune.com.pk/story/2643911/us-warns-britain-not-to-extend-bbc-tv-licence-to-streaming-users",
+    "US warns Britain not to extend BBC TV licence to streaming users"
+   ],
+   [
+    "Sky News",
+    "4 Dec",
+    "https://news.sky.com/story/us-concerned-by-proposals-to-extend-bbc-licence-fee-to-streaming-users-13619827",
+    "US raises 'concerns' over BBC licence fee plans for streaming users"
+   ],
+   [
+    "City AM",
+    "4 Dec",
+    "https://www.cityam.com/trump-concerned-over-netflix-tax-to-fund-bbc/",
+    "Trump ‘concerned’ over Netflix tax to fund BBC"
+   ],
+   [
+    "Financial Times",
+    "4 Dec",
+    "https://www.ft.com/content/633894cf-74a2-4aeb-a7ad-6eb3bd804c58?syn-25a6b1a6=1",
+    "BBC warns that AI companies pose ‘real jeopardy’ for UK media"
+   ],
+   [
+    "ConservativeHome",
+    "4 Dec",
+    "https://conservativehome.com/2026/12/04/rupert-myers-charging-netflix-subscribers-for-the-bbc-is-a-tax-on-choice/",
+    "Rupert Myers: Charging Netflix subscribers for the BBC is a tax on choice"
+   ],
+   [
+    "Evening Standard",
+    "4 Dec",
+    "https://www.standard.co.uk/showbiz/celebrity-news/bbc-matt-brittin-uk-government-donald-trump-amazon-b1307664.html",
+    "US government’s concerns about licence fee change to be expected, says BBC boss"
+   ],
+   [
+    "Daily Mail",
+    "4 Dec",
+    "https://www.dailymail.com/news/article-16344465/Burnham-BBC-Trump-Netflix-tax-US-tariffs-PM-Labour.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+    "More than a third of Brits say BBC should not get ANY public funding - as Burnham faces growing Netflix tax backlash"
+   ],
+   [
+    "Channel 4 News",
+    "4 Dec",
+    "https://www.channel4.com/news/should-the-bbc-licence-fee-include-streaming-services",
+    "Should the BBC licence fee include streaming services?"
+   ],
+   [
+    "The Sun",
+    "4 Dec",
+    "https://www.thesun.co.uk/news/41269615/andy-burnham-faces-poll-tax-moment-bbc-funding/",
+    "Andy Burnham warned he faces ‘poll tax moment’ with his plans for BBC funding after more than 1m Brits sign petition"
+   ],
+   [
+    "BBC News",
+    "4 Dec",
+    "https://www.bbc.co.uk/news/articles/cm5y1526nr29o?at_medium=RSS&at_campaign=rss",
+    "BBC boss warns of 'real jeopardy' for UK media as licence fee decision looms"
+   ],
+   [
+    "Birmingham Mail",
+    "5 Dec",
+    "https://www.birminghammail.co.uk/news/midlands-news/andy-burnham-180-bbc-tv-35013907",
+    "Andy Burnham £180 BBC TV Licence fee for Netflix plan in doubt"
+   ]
+  ],
+  "nvidia-misses-sec-deadline-quarterly-investigates-jensen": [
+   [
+    "The Globe and Mail",
+    "4 Dec",
+    "https://www.theglobeandmail.com/investing/article-nvidia-likely-to-delay-its-quarterly-financial-report-media-report/",
+    "Nvidia delays quarterly filing as board probes Jensen Huang, export-control practices"
+   ],
+   [
+    "Benzinga",
+    "4 Dec",
+    "https://www.benzinga.com/markets/equities/26/12/63884869/stock-market-today-nvidia-10q-filing-delay-health-care-jobs-report",
+    "Nvidia Slides 7.7% on Filing Delay Report, Health Care Rallies: Stock Market Today"
+   ],
+   [
+    "Bloomberg",
+    "4 Dec",
+    "https://www.bloomberg.com/news/articles/2026-12-04/nvidia-to-delay-sec-report-in-wake-of-jensen-huang-scandal",
+    "Nvidia Delays SEC Report, Adding New Dimension to Huang Scandal"
+   ],
+   [
+    "The Wall Street Journal",
+    "4 Dec",
+    "https://www.wsj.com/us-news/nvidia-delays-quarterly-report-whats-news-12-04-2026-f683ee58?mod=rss_markets_main",
+    "Nvidia Misses Key SEC Filing Deadline, Cites “Material Weakness” in Internal Controls"
+   ],
+   [
+    "The Information",
+    "4 Dec",
+    "https://www.theinformation.com/briefings/nvidia-delays-quarterly-filing-citing-material-weaknesses-internal-controls",
+    "Nvidia Delays Quarterly Filing, Citing ‘Material Weaknesses’ in Internal Controls"
+   ],
+   [
+    "The West Australian",
+    "4 Dec",
+    "https://thewest.com.au/business/ipos/nvidia-delays-quarterly-filing-as-board-probes-huang-c-23255893",
+    "Nvidia delays quarterly filing as board probes Huang"
+   ],
+   [
+    "Business Insider",
+    "4 Dec",
+    "https://www.businessinsider.com/nvidia-jensen-huang-investigation-sec-filing-delays-material-weaknesses-2026-12",
+    "Nvidia delays SEC filing after Jensen Huang probe uncovered reporting failures"
+   ],
+   [
+    "MarketWatch",
+    "4 Dec",
+    "https://www.marketwatch.com/story/nvidias-stock-slides-as-report-says-the-company-may-miss-its-10-q-filing-deadline-2075860f?mod=mw_rss_topstories",
+    "Nvidia’s stock falls further as 10-Q filing is delayed due to ‘material weaknesses’ in its protocols"
+   ],
+   [
+    "Financial Times",
+    "4 Dec",
+    "https://www.ft.com/content/5b6c122b-1b13-4d06-8f4e-b43705b68803?syn-25a6b1a6=1",
+    "Nvidia finds ‘material weaknesses’ in controls over financial reporting"
+   ],
+   [
+    "Japan Times",
+    "4 Dec",
+    "https://www.japantimes.co.jp/business/2026/12/05/tech/nvidia-delays-quarterly-filing/",
+    "Nvidia delays quarterly filing as board probes CEO Huang and export-control practices"
+   ],
+   [
+    "MyNorthwest",
+    "4 Dec",
+    "https://mynorthwest.com/national/nvidia-misses-an-sec-deadline-for-a-quarterly-report-as-it-investigates-jensen-huangs-affairs/4308234",
+    "Nvidia misses an SEC deadline for a quarterly report as it investigates Jensen Huang’s affairs"
+   ],
+   [
+    "Gizmodo",
+    "4 Dec",
+    "https://gizmodo.com/nvidia-misses-deadline-to-file-quarterly-report-over-material-weaknesses-in-financial-reporting-2000849397",
+    "Nvidia Misses Deadline to File Quarterly Report Over ‘Material Weaknesses’ in Financial Reporting"
+   ],
+   [
+    "PBS NewsHour",
+    "4 Dec",
+    "https://www.pbs.org/newshour/economy/nvidia-misses-sec-deadline-for-quarterly-report-as-it-investigates-ceo-jensen-huangs-affairs",
+    "Nvidia misses SEC deadline for quarterly report as it investigates CEO Jensen Huang's affairs"
+   ],
+   [
+    "The New York Times",
+    "4 Dec",
+    "https://www.nytimes.com/2026/12/04/technology/nvidia-quarterly-deadline.html",
+    "Nvidia Lays Out Internal Failures in Communications and Controls"
+   ],
+   [
+    "Slashdot",
+    "5 Dec",
+    "https://news.slashdot.org/story/26/12/04/2328221/nvidia-delays-quarterly-earnings-filing-investigates-ex-sales-chief-for-relationship-with-customer?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+    "Nvidia Delays Quarterly Earnings Filing, Investigates Ex-Sales Chief For Relationship With Customer"
+   ],
+   [
+    "Livemint",
+    "5 Dec",
+    "https://www.livemint.com/companies/nvidia-misses-an-sec-deadline-for-a-quarterly-report-as-it-investigates-jensen-huangs-affairs-11796429115578.html",
+    "Nvidia misses an SEC deadline for a quarterly report as it investigates Jensen Huangs affairs"
+   ],
+   [
+    "CNBC",
+    "5 Dec",
+    "https://www.cnbc.com/2026/12/04/nvidia-says-quarterly-earnings-filing-will-be-delayed.html",
+    "Nvidia delays 10-Q report, investigates ex-sales chief for relationship with customer"
+   ],
+   [
+    "Fortune",
+    "5 Dec",
+    "https://fortune.com/2026/12/04/nvidia-investigation-jay-puri-cenly-chen-jensen-alice-super-micro-computer/",
+    "Nvidia is probing its ex-sales chief for his relationship with a Super Micro exec, and delays 10-Q filing due to weaknesses in internal controls"
+   ],
+   [
+    "Hindustan Times",
+    "5 Dec",
+    "https://www.hindustantimes.com/world-news/us-news/nvidia-investigating-jensen-huang-over-conflicts-of-interest-delays-sec-report-101796428222946.html",
+    "Nvidia investigating Jensen Huang over conflicts of interest, delays SEC report"
+   ],
+   [
+    "TechCrunch",
+    "5 Dec",
+    "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
+    "In new SEC filing, Nvidia faults its own bosses as Huang probe continues"
+   ],
+   [
+    "CBS News",
+    "5 Dec",
+    "https://www.cbsnews.com/news/nvidia-delays-sec-quarterly-report-material-weaknesses-internal-controls-jensen-huang/",
+    "Nvidia delays SEC quarterly report as it probes Huang's affairs"
+   ]
+  ],
+  "economy-unexpectedly-shed-6-000-jobs-november": [
+   [
+    "CNBC",
+    "3 Dec",
+    "https://www.cnbc.com/2026/12/03/jobs-report-november-2026-expectation.html",
+    "The big November jobs report will be released Friday. Here's what to expect"
+   ],
+   [
+    "The Globe and Mail",
+    "4 Dec",
+    "https://www.theglobeandmail.com/business/article-slower-pace-of-us-job-growth-expected-in-november-after-octobers-surge/",
+    "U.S. unexpectedly shed jobs in November; unemployment rate falls to 4.0%"
+   ],
+   [
+    "Citizen Free Press",
+    "4 Dec",
+    "https://citizenfreepress.com/breaking/jobs-report-to-be-released-at-830-am/",
+    "Jobs report to be released at 8:30 am."
+   ],
+   [
+    "Bloomberg",
+    "4 Dec",
+    "https://www.bloomberg.com/news/live-blog/2026-12-04/us-employment-report-for-november-live-updates",
+    "US Jobs Report November 2026: Live News on Employment, Payrolls"
+   ],
+   [
+    "CoinDesk",
+    "4 Dec",
+    "https://www.coindesk.com/markets/2026/12/04/u-s-lost-6-000-jobs-in-november-even-as-unemployment-rate-dropped-to-4",
+    "U.S. unexpectedly lost 6,000 jobs in November even as unemployment rate dropped to 4%"
+   ],
+   [
+    "Fox Business",
+    "4 Dec",
+    "https://www.foxbusiness.com/economy/us-jobs-report-november-2026",
+    "US economy unexpectedly shed 6,000 jobs in November"
+   ],
+   [
+    "Breitbart",
+    "4 Dec",
+    "https://www.breitbart.com/economy/2026/12/04/u-s-economy-lost-jobs-in-november/",
+    "U.S. Economy Lost Jobs In November—But Unemployment Fell"
+   ],
+   [
+    "The Hill",
+    "4 Dec",
+    "https://thehill.com/business/6257618-us-november-jobs-data/",
+    "US economy lost 6,000 jobs in November, far short of expectations"
+   ],
+   [
+    "WGN News",
+    "4 Dec",
+    "https://wgntv.com/news/us-economy-lost-6000-jobs-in-november-far-short-of-expectations/",
+    "US economy lost 6,000 jobs in November, far short of expectations"
+   ],
+   [
+    "WFLA - Tampa Bay",
+    "4 Dec",
+    "https://www.wfla.com/news/national/us-economy-lost-6000-jobs-in-november-far-short-of-expectations/",
+    "US economy lost 6,000 jobs in November, far short of expectations"
+   ],
+   [
+    "The Guardian",
+    "4 Dec",
+    "https://www.theguardian.com/business/2026/dec/04/us-jobs-unemployment-november",
+    "US unexpectedly lost 6,000 jobs in November, a stark contrast to economists’ predictions"
+   ],
+   [
+    "Hindustan Times",
+    "4 Dec",
+    "https://www.hindustantimes.com/world-news/us-news/us-labor-market-loses-6-000-jobs-in-november-as-unemployment-rate-falls-to-4-101796392866238.html",
+    "US labor market loses 6,000 Jobs in November as unemployment rate falls to 4%"
+   ],
+   [
+    "BBC News",
+    "4 Dec",
+    "https://www.bbc.co.uk/news/articles/c5y4jgzp8n3mo?at_medium=RSS&at_campaign=rss",
+    "Surprise 6,000 fall in US jobs in November ahead of Fed rate decision"
+   ],
+   [
+    "PBS NewsHour",
+    "4 Dec",
+    "https://www.pbs.org/newshour/economy/u-s-hiring-stalls-as-employers-cut-6000-jobs-in-november-and-wage-growth-was-weak",
+    "U.S. hiring stalls as employers cut 6,000 jobs in November and wage growth was weak"
+   ],
+   [
+    "BizPac Review",
+    "4 Dec",
+    "https://www.bizpacreview.com/2026/12/04/latest-jobs-report-just-dropped-and-it-isnt-great-1669832/",
+    "Latest jobs report just dropped — and it isn’t great"
+   ],
+   [
+    "Daily Caller",
+    "4 Dec",
+    "https://dailycaller.com/2026/12/04/us-labor-market-stalls-as-employers-shed-6000-jobs-in-november",
+    "Latest Jobs Report Just Dropped — And It Isn’t Great"
+   ],
+   [
+    "Washington Post",
+    "4 Dec",
+    "https://www.washingtonpost.com/business/2026/12/04/us-economy-loses-6000-jobs-november-pointing-stagnant-labor-market/",
+    "U.S. unexpectedly loses 6,000 jobs in November, as labor market stalls"
+   ],
+   [
+    "Cointelegraph",
+    "4 Dec",
+    "https://cointelegraph.com/news/us-economy-loses-6000-jobs-november-fed-rate-decision?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "US economy loses 6,000 jobs in November ahead of Fed rate decision"
+   ],
+   [
+    "Fortune",
+    "4 Dec",
+    "https://fortune.com/2026/12/04/jobs-report-new-zero-breakeven-payrolls-unemployment-labor-force/",
+    "‘Welcome to the new zero’: The economy lost 6,000 jobs, and unemployment fell anyway, as the U.S. labor market needs fewer new jobs to stand still"
+   ],
+   [
+    "Financial Times",
+    "4 Dec",
+    "https://www.ft.com/content/6d88cf08-9b7b-419e-b8f9-dab49c6552ba?syn-25a6b1a6=1",
+    "US economy unexpectedly loses 6,000 jobs in November"
+   ],
+   [
+    "CBS News",
+    "4 Dec",
+    "https://www.cbsnews.com/news/november-jobs-report-us-hiring-unemployment-rate/",
+    "U.S. labor market unexpectedly shed 6,000 jobs in November"
+   ],
+   [
+    "The Bulwark",
+    "4 Dec",
+    "https://www.thebulwark.com/p/breaking-us-economy-unexpectedly",
+    "BREAKING: US Economy Unexpectedly Loses Jobs"
+   ],
+   [
+    "Business Insider",
+    "4 Dec",
+    "https://www.businessinsider.com/surprise-job-loss-november-labor-market-industries-affected-2026-12",
+    "The US had a surprise drop in jobs in November — and it was ugly just about everywhere"
+   ],
+   [
+    "Jewish News Syndicate",
+    "4 Dec",
+    "https://www.jns.org/news/u-s-news/pennsylvania-democratic-rep-blames-iran-war-in-part-for-latest-jobs-report",
+    "Pennsylvania Democratic rep blames Iran war in part for latest jobs report"
+   ]
+  ],
+  "trump-appoints-mike-waltz-white-house-press": [
+   [
+    "Washington Examiner",
+    "5 Dec",
+    "https://www.washingtonexaminer.com/news/white-house/4824092/trump-mike-waltz-move-very-good-position/",
+    "Trump reveals Mike Waltz moving to a ‘very good position’"
+   ],
+   [
+    "RedState",
+    "5 Dec",
+    "https://redstate.com/bobhoge/2026/12/04/trump-announces-new-wh-press-secretary-and-for-the-first-time-in-almost-a-decade-its-a-man-n2210146",
+    "Trump Announces New WH Press Secretary, and for the First Time in Almost a Decade, It's a Man"
+   ],
+   [
+    "The Hill",
+    "5 Dec",
+    "https://thehill.com/homenews/administration/6260984-trump-hints-waltz-new-role/",
+    "Trump hints at new administration role for UN Ambassador Mike Waltz"
+   ],
+   [
+    "Hindustan Times",
+    "5 Dec",
+    "https://www.hindustantimes.com/world-news/trump-picks-mike-waltz-as-white-house-press-secretary-calls-him-a-trusted-patriot-101796444363519.html",
+    "Trump picks Mike Waltz as White House press secretary, calls him a ‘trusted patriot’"
+   ],
+   [
+    "KSTP-TV",
+    "5 Dec",
+    "https://kstp.com/ap-top-news/ap-top-news-us-headlines/trump-picks-un-ambassador-mike-waltz-who-added-a-journalist-to-a-signal-chat-as-press-secretary/",
+    "Trump picks UN Ambassador Mike Waltz, who added a journalist to a Signal chat, as press secretary"
+   ],
+   [
+    "MyNorthwest",
+    "5 Dec",
+    "https://mynorthwest.com/national/trump-picks-un-ambassador-mike-waltz-who-added-a-journalist-to-a-signal-chat-as-press-secretary/4308317",
+    "Trump picks UN Ambassador Mike Waltz, who added a journalist to a Signal chat, as press secretary"
+   ],
+   [
+    "Economic Times",
+    "5 Dec",
+    "https://economictimes.indiatimes.com/news/international/world-news/trump-names-michael-waltz-as-white-house-press-secretary-from-january-1/articleshow/136470779.cms",
+    "Trump has a new man to face the White House press"
+   ],
+   [
+    "Indian Express",
+    "5 Dec",
+    "https://indianexpress.com/article/world/donald-trump-names-michael-waltz-as-new-white-house-press-secretary-10992572/",
+    "Trump picks former UN ambassador Mike Waltz for White House Press Secretary post"
+   ],
+   [
+    "Japan Times",
+    "5 Dec",
+    "https://www.japantimes.co.jp/news/2026/12/05/world/politics/trump-mike-waltz-white-house-press-secretary/",
+    "Trump names U.N. Ambassador Mike Waltz as White House press secretary"
+   ],
+   [
+    "KFGO - 790 AM - Fargo",
+    "5 Dec",
+    "https://kfgo.com/2026/12/04/trump-appoints-michael-waltz-as-white-house-press-secretary/",
+    "Trump appoints Michael Waltz as White House press secretary"
+   ],
+   [
+    "Citizen Free Press",
+    "5 Dec",
+    "https://citizenfreepress.com/breaking/breaking-trump-just-named-new-wh-press-secretary/",
+    "Breaking | Trump just named new WH press secretary."
+   ],
+   [
+    "ABC News (US)",
+    "5 Dec",
+    "https://abcnews.com/Politics/trump-naming-mike-waltz-new-white-house-press/story?id=138684343",
+    "Trump says he's naming Mike Waltz as new White House press secretary"
+   ],
+   [
+    "New York Post",
+    "5 Dec",
+    "https://nypost.com/2026/12/04/us-news/trump-names-un-ambassador-mike-waltz-as-white-house-press-secretary-after-teasing-major-shakeup/",
+    "Trump names UN Ambassador Mike Waltz as White House press secretary after teasing major shakeup"
+   ],
+   [
+    "NBC News",
+    "5 Dec",
+    "https://www.nbcnews.com/politics/politics-news/un-ambassador-michael-waltz-press-secretary-rcna612944",
+    "Trump says U.N. ambassador Mike Waltz to be new White House press secretary"
+   ],
+   [
+    "Off The Press",
+    "5 Dec",
+    "https://offthepress.com/r/188654?c=rss",
+    "Trump names UN Ambassador Waltz as next White House press secretary"
+   ],
+   [
+    "The West Australian",
+    "5 Dec",
+    "https://thewest.com.au/politics/trump-picks-un-ambassador-as-press-secretary-c-23256722",
+    "Trump picks UN ambassador as press secretary"
+   ],
+   [
+    "Sydney Morning Herald",
+    "5 Dec",
+    "https://www.smh.com.au/world/north-america/trump-names-mike-waltz-as-new-press-secretary-20261205-p61k2o.html?ref=rss&utm_medium=rss&utm_source=rss_feed",
+    "Trump names Mike Waltz as new press secretary"
+   ],
+   [
+    "The Age",
+    "5 Dec",
+    "https://www.theage.com.au/world/north-america/trump-names-mike-waltz-as-new-press-secretary-20261205-p61k2o.html?ref=rss&utm_medium=rss&utm_source=rss_feed",
+    "Trump names Mike Waltz as new press secretary"
+   ],
+   [
+    "Newsweek",
+    "5 Dec",
+    "https://www.newsweek.com/donald-trump-names-michael-waltz-as-new-press-secretary-12796602",
+    "Donald Trump Names Mike Waltz as New Press Secretary"
+   ],
+   [
+    "The Straits Times",
+    "5 Dec",
+    "https://www.straitstimes.com/world/united-states/trump-picks-un-ambassador-mike-waltz-who-added-a-journalist-to-a-signal-chat-as-press-secretary",
+    "Trump picks UN Ambassador Mike Waltz, who added a journalist to a Signal chat, as press secretary"
+   ],
+   [
+    "Newsbusters",
+    "5 Dec",
+    "https://www.newsbusters.org/blogs/nb/curtis-houck/2026/12/05/breaking-michael-waltz-become-white-house-press-secretary-depart",
+    "BREAKING: Michael Waltz to Become White House Press Secretary, Depart UN Post"
+   ],
+   [
+    "Axios",
+    "5 Dec",
+    "https://www.axios.com/2026/12/05/trump-mike-waltz-white-house-press-secretary",
+    "Trump picks his third White House press secretary this term"
+   ],
+   [
+    "NDTV",
+    "5 Dec",
+    "https://www.ndtv.com/world-news/trump-names-michael-waltz-as-white-house-press-secretary-weeks-after-katie-zacharias-5-day-stint-12420385#publisher=newsstand",
+    "Mike Waltz, Who Added Journalist To Secret Group Chat On US Strikes, Is Trump's New Press Chief"
+   ],
+   [
+    "NewsNation",
+    "5 Dec",
+    "https://www.newsnationnow.com/politics/mike-waltz-new-white-house-press-secretary/",
+    "Trump names Mike Waltz new White House press secretary"
+   ],
+   [
+    "7NEWS",
+    "5 Dec",
+    "https://7news.com.au/politics/donald-trump/donald-trump-names-mike-waltz-as-next-white-house-press-secretary-following-signal-group-chat-scandal-c-23256731",
+    "Donald Trump names Mike Waltz as next White House press secretary following Signal group chat scandal"
+   ],
+   [
+    "Breitbart",
+    "5 Dec",
+    "https://www.breitbart.com/politics/2026/12/04/trump-names-u-n-ambassador-mike-waltz-white-house-press-secretary/",
+    "Trump Names U.N. Ambassador Mike Waltz White House Press Secretary"
+   ],
+   [
+    "The Hindu",
+    "5 Dec",
+    "https://www.thehindu.com/news/international/trump-picks-un-ambassador-mike-waltz-who-added-a-journalist-to-a-signal-chat-as-press-secretary/article71780032.ece",
+    "Trump picks UN Ambassador Mike Waltz, who added a journalist to a Signal chat, as press secretary"
+   ],
+   [
+    "Dawn",
+    "5 Dec",
+    "https://www.dawn.com/news/2049184/trump-names-un-ambassador-mike-waltz-as-white-house-press-secretary",
+    "Trump names UN ambassador Mike Waltz as White House Press Secretary"
+   ],
+   [
+    "BBC News",
+    "5 Dec",
+    "https://www.bbc.co.uk/news/articles/c6894k714nelo?at_medium=RSS&at_campaign=rss",
+    "US Ambassador to UN Mike Waltz named as new White House press secretary"
+   ],
+   [
+    "Investing.com",
+    "5 Dec",
+    "https://www.investing.com/news/economy-news/trump-appoints-un-ambassador-mike-waltz-as-white-house-press-secretary-5068610",
+    "Trump appoints UN ambassador Mike Waltz as White House press secretary"
+   ],
+   [
+    "RTÉ News",
+    "5 Dec",
+    "https://www.rte.ie/news/us/2026/1205/1601782-waltz-press-secretary/",
+    "Trump names Mike Waltz as White House Press Secretary"
+   ],
+   [
+    "ABC7chicago.com",
+    "5 Dec",
+    "https://abc7.com/post/president-donald-trump-says-hes-naming-ambassador-mike-waltz-new-white-house-press-secretary/20120264/",
+    "Trump says he's naming Mike Waltz as new White House press secretary"
+   ],
+   [
+    "India Today",
+    "5 Dec",
+    "https://www.indiatoday.in/world/video/united-states-appoints-un-envoy-as-white-house-press-secretary-from-january-2027-ytvd-3054468-2026-12-05?utm_source=rss",
+    "The US appoints its UN envoy as White House press secretary starting January 2027"
+   ],
+   [
+    "CNA",
+    "5 Dec",
+    "https://www.channelnewsasia.com/world/trump-appoints-mike-waltz-un-ambassador-white-house-press-secretary-6606581",
+    "Trump names UN ambassador Mike Waltz as White House Press Secretary"
+   ],
+   [
+    "France 24",
+    "5 Dec",
+    "https://www.france24.com/en/americas/20261205-trump-appoints-un-ambassador-mike-waltz-as-white-house-press-secretary",
+    "Trump appoints UN Ambassador Mike Waltz as White House press secretary"
+   ],
+   [
+    "Washington's Top News (WTOP)",
+    "5 Dec",
+    "https://wtop.com/national/2026/12/trump-says-u-n-ambassador-mike-waltz-who-once-added-a-journalist-to-a-signal-chat-will-be-his-next-press-secretary/",
+    "Trump picks UN Ambassador Mike Waltz, who added a journalist to a Signal chat, as press secretary"
+   ],
+   [
+    "Daily Mail",
+    "5 Dec",
+    "https://www.dailymail.com/news/article-16346919/Trump-announces-Mike-Waltz-White-House-press-secretary.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+    "Trump announces UN ambassador Mike Waltz to be White House press secretary"
+   ],
+   [
+    "KUSI-TV",
+    "5 Dec",
+    "https://fox5sandiego.com/news/trump-picks-un-ambassador-mike-waltz-who-added-a-journalist-to-a-signal-chat-as-press-secretary/",
+    "Trump picks UN Ambassador Mike Waltz, who added a journalist to a Signal chat, as press secretary"
+   ],
+   [
+    "DW News",
+    "5 Dec",
+    "https://www.dw.com/en/us-trump-appoints-un-ambassador-mike-waltz-as-press-secretary/a-80147589?maca=en-rss-en-world-4025-xml-mrss",
+    "US: Trump appoints UN ambassador Mike Waltz as press secretary"
+   ],
+   [
+    "The Jerusalem Post",
+    "5 Dec",
+    "https://www.jpost.com/american-politics/article-917162",
+    "Trump names US Ambassador to the UN, Mike Waltz, as next White House press secretary"
+   ],
+   [
+    "Independent Online",
+    "5 Dec",
+    "https://iol.co.za/news/world/2026-12-05-trump-names-un-ambassador-mike-waltz-as-white-house-press-secretary/",
+    "Trump names UN ambassador Mike Waltz as White House Press Secretary"
+   ],
+   [
+    "The Guardian",
+    "5 Dec",
+    "https://www.theguardian.com/us-news/2026/dec/05/trump-picks-mike-waltz-as-next-white-house-press-secretary",
+    "Trump picks Mike Waltz as next White House press secretary"
+   ],
+   [
+    "Al Jazeera English",
+    "5 Dec",
+    "https://www.aljazeera.com/news/2026/12/5/trump-names-un-ambassador-mike-waltz-as-white-house-press-secretary?traffic_source=rss",
+    "Trump names UN envoy Mike Waltz as White House press secretary"
+   ],
+   [
+    "The Journal",
+    "5 Dec",
+    "https://www.thejournal.ie/white-house-press-secretaru-new-mike-waltz-7248645-Dec2026/",
+    "Mike Waltz, the US ambassador to the UN, has been named as the new White House press secretary"
+   ]
+  ],
+  "wes-streeting-calls-nato-shoot-down-russian": [
+   [
+    "BizPac Review",
+    "3 Dec",
+    "https://www.bizpacreview.com/2026/12/03/rubio-entertains-deeper-nato-involvement-in-ukraine-war-1669762/",
+    "Rubio entertains deeper nato involvement in Ukraine war"
+   ],
+   [
+    "Oilprice.com",
+    "4 Dec",
+    "https://oilprice.com/Geopolitics/Europe/NATO-Divided-Over-Shooting-Down-Russian-Missiles-Over-Ukraine.html",
+    "NATO Divided Over Shooting Down Russian Missiles Over Ukraine"
+   ],
+   [
+    "France 24",
+    "4 Dec",
+    "https://www.france24.com/en/europe/20261204-shooting-down-russian-drones-and-missiles-poland-threatens-intervention-in-ukrainian-airspace",
+    "Shooting down Russian drones and missiles: Poland threatens intervention in Ukrainian airspace"
+   ],
+   [
+    "i News",
+    "4 Dec",
+    "https://inews.co.uk/news/politics/wes-streeting-nato-shoot-down-russian-missiles-ukraine-4947111",
+    "Wes Streeting: Nato should shoot down Russian missiles over Ukraine"
+   ],
+   [
+    "The Straits Times",
+    "4 Dec",
+    "https://www.straitstimes.com/world/europe/german-military-chief-says-russian-missile-incursion-into-poland-was-a-clear-signal-to-the-west",
+    "German military chief says Russian missile incursion into Poland was ‘clear signal’ to West"
+   ],
+   [
+    "Hindustan Times",
+    "4 Dec",
+    "https://www.hindustantimes.com/world-news/us-news/defense-secretary-pete-hegseth-delaying-delivery-of-60-patriot-missile-interceptors-to-ukraine-despite-nato-payment-report-101796418095785.html",
+    "Defense Secretary Hegseth delaying delivery of critical missile interceptors to Ukraine despite NATO payment: Report"
+   ],
+   [
+    "Evening Standard",
+    "4 Dec",
+    "https://www.standard.co.uk/news/politics/wes-streeting-ukraine-poland-marco-rubio-russian-b1307778.html",
+    "Streeting says Poland is right amid call to shoot down missiles over Ukraine"
+   ],
+   [
+    "Belfast Telegraph",
+    "4 Dec",
+    "https://www.belfasttelegraph.co.uk/news/uk/streeting-says-poland-is-right-amid-call-to-shoot-down-missiles-over-ukraine/a/165588026.html",
+    "Streeting says Poland is right amid call to shoot down missiles over Ukraine"
+   ],
+   [
+    "Daily Mail",
+    "5 Dec",
+    "https://www.dailymail.com/news/article-16346761/Defence-Secretary-Wes-Streeting-Nato-shoot-Russian-missiles-drones-five-killed-blast-nuclear-weapons-research-base.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+    "Defence Secretary Wes Streeting signals support for Nato to shoot down Russian missiles and drones - as five are killed in blast at nuclear weapons research base"
+   ],
+   [
+    "The Guardian",
+    "5 Dec",
+    "https://www.theguardian.com/world/2026/dec/05/ukraine-war-briefing-uk-defence-secretary-backs-calls-for-nato-help-to-protect-ukraine-neighbours",
+    "Ukraine war briefing: UK defence secretary backs calls for Nato help to protect Ukraine neighbours"
+   ],
+   [
+    "GB News",
+    "5 Dec",
+    "https://www.gbnews.com/politics/wes-streeting-nato-russian-missiles-drones-ukraine",
+    "Wes Streeting says it's time for Nato to shoot down Russian missiles and drones over Ukraine"
+   ]
+  ],
+  "missouri-man-dies-hours-eating-cheesesteak-revealing": [
+   [
+    "Ars Technica",
+    "3 Dec",
+    "https://arstechnica.com/health/2026/12/killed-by-a-cheesesteak-man-dies-from-mysterious-tick-linked-allergy/",
+    "Man dies after eating cheesesteak, deepening mystery of tick-linked allergy"
+   ],
+   [
+    "WJW - Cleveland News",
+    "4 Dec",
+    "https://fox8.com/news/missouri-man-dies-of-alpha-gal-syndrome-after-eating-cheesesteak/",
+    "Missouri man dies of alpha-gal syndrome after eating cheesesteak"
+   ],
+   [
+    "WFLA - Tampa Bay",
+    "4 Dec",
+    "https://www.wfla.com/news/national/missouri-man-dies-of-alpha-gal-syndrome-after-eating-cheesesteak/",
+    "Missouri man dies of alpha-gal syndrome after eating cheesesteak"
+   ],
+   [
+    "Fox News",
+    "4 Dec",
+    "https://www.foxnews.com/health/missouri-man-dies-hours-after-eating-cheesesteak-revealing-rare-hidden-threat",
+    "Missouri man dies hours after eating a cheesesteak, revealing rare hidden threat"
+   ]
+  ],
+  "bill-gates-warns-significant-cyberattacks-make-headlines": [
+   [
+    "The Economist",
+    "3 Dec",
+    "https://www.economist.com/business/2026/12/03/what-bill-gates-expects-from-ai",
+    "What Bill Gates expects from AI"
+   ],
+   [
+    "Axios",
+    "4 Dec",
+    "https://www.axios.com/2026/12/04/ai-risks-bill-gates-microsoft-cyberattacks",
+    "Bill Gates warns major cyberattacks could become a weekly reality"
+   ],
+   [
+    "The Express Tribune",
+    "4 Dec",
+    "https://tribune.com.pk/story/2643922/bill-gates-warns-significant-cyberattacks-could-make-headlines-every-week",
+    "Bill Gates warns significant cyberattacks could make headlines every week"
+   ],
+   [
+    "Hindustan Times",
+    "4 Dec",
+    "https://www.hindustantimes.com/world-news/us-news/history-will-be-stunned-bill-gates-raises-red-flag-over-elon-musk-s-growing-ai-influence-calls-for-government-regulation-101796384431198.html",
+    "‘History will be stunned’: Bill Gates raises red flag over Elon Musk’s growing AI influence, calls for government regulation"
+   ],
+   [
+    "Fox News",
+    "4 Dec",
+    "https://www.foxnews.com/tech/sound-off-bill-gates-ai-warnings-spark-big-reaction",
+    "SOUND OFF: Bill Gates' AI warnings spark big reaction"
+   ],
+   [
+    "End Time Headlines",
+    "4 Dec",
+    "https://endtimeheadlines.org/2026/12/bill-gates-warns-that-major-cyberattacks-will-be-a-weekly-event-for-the-next-several-years/",
+    "Bill gates warns that Major cyberattacks will be a weekly event for the next several years"
+   ],
+   [
+    "The Decoder",
+    "4 Dec",
+    "https://the-decoder.com/bill-gates-warns-an-unprecedented-wave-of-ai-cyberattacks-will-hit-banks-and-hospitals-before-ai-code-secures-them/",
+    "Bill Gates warns an unprecedented wave of AI cyberattacks will hit banks and hospitals before AI code secures them"
+   ],
+   [
+    "Business Insider",
+    "4 Dec",
+    "https://www.businessinsider.com/bill-gates-ai-bioterrorism-attack-letter-congress-2026-12",
+    "Bill Gates says buckle up, AI could enable a ‘large-scale bioterrorism attack’"
+   ],
+   [
+    "Yonhap",
+    "5 Dec",
+    "https://en.yna.co.kr/view/AEN20261205001500315",
+    "Gates Foundation opens office in Seoul"
+   ]
+  ],
+  "google-releases-android-18-beta-1-early": [
+   [
+    "Mashable",
+    "3 Dec",
+    "https://mashable.com/tech/google-android-17-december-update-pixel-changes",
+    "Android 17 December update arrives: 3 new features coming soon"
+   ],
+   [
+    "9to5Google",
+    "4 Dec",
+    "https://9to5google.com/2026/12/04/android-18-beta-1-pixel/",
+    "Google rolling out Android 18 Beta 1 for Pixel"
+   ],
+   [
+    "Android Authority",
+    "4 Dec",
+    "https://www.androidauthority.com/android-18-beta-1-3743142/",
+    "Android 18 Beta 1 makes a surprise early debut for Pixel phones, and here’s what’s new"
+   ],
+   [
+    "Android Police",
+    "4 Dec",
+    "https://www.androidpolice.com/android-18-beta-1-rolls-out-to-pixel/",
+    "Android 18 Beta 1 is here early, and Pixel owners can try it now"
+   ],
+   [
+    "Techmeme",
+    "5 Dec",
+    "https://www.techmeme.com/261204/p47#a261204p47",
+    "Google releases the first beta of Android 18, moving to a biweekly update cadence instead of monthly releases; Android 17 Beta 1 was launched in February 2026 (Abner Li/9to5Google)"
+   ],
+   [
+    "MakeUseOf",
+    "5 Dec",
+    "https://www.makeuseof.com/android-18-beta-1-pixel-features-not-live-developers-first/",
+    "Android 18 Beta 1 lands early with memory upgrades, but the lock screen shortcuts are missing"
+   ],
+   [
+    "Digital Trends",
+    "5 Dec",
+    "https://www.digitaltrends.com/phones/android-18-just-dropped-early-and-google-is-finally-going-after-your-phones-lag-problem/",
+    "Android 18 just dropped early with Google finally going after your phone’s lag problem"
+   ]
+  ],
+  "areas-worst-hit-mutant-flu-strain-cases": [
+   [
+    "NHS England",
+    "3 Dec",
+    "https://www.england.nhs.uk/2026/12/early-flu-surge-sees-record-cases-as-nhs-urges-people-to-get-vaccinated/",
+    "Early flu surge sees record cases as NHS urges people to get vaccinated"
+   ],
+   [
+    "Pulse",
+    "3 Dec",
+    "https://www.pulsetoday.co.uk/news/clinical-areas/respiratory/flu-hits-early-and-hard-as-officials-raise-concerns-about-vaccine-uptake/",
+    "Flu hits ‘early and hard’ as officials raise concerns about vaccine uptake"
+   ],
+   [
+    "The Guardian",
+    "3 Dec",
+    "https://www.theguardian.com/society/2026/dec/03/hospital-admissions-flu-england-twice-as-high-compared-with-last-year-nhs",
+    "Record hospital admissions for flu put NHS under strain in England"
+   ],
+   [
+    "Nursing Times",
+    "3 Dec",
+    "https://www.nursingtimes.net/public-health/vaccination-plea-as-hospitals-hit-by-early-flu-wave-03-12-2026/",
+    "Vaccination plea as hospitals hit by early flu wave"
+   ],
+   [
+    "KTVU Fox 2",
+    "3 Dec",
+    "https://www.ktvu.com/news/mutated-strain-h1n1-swine-flu-leads-surge-emergency-room-visits-bay-area-california",
+    "Mutated strain of H1N1, 'swine flu,' leads to surge in ER visits in the Bay Area and California"
+   ],
+   [
+    "i News",
+    "4 Dec",
+    "https://inews.co.uk/news/politics/the-areas-worst-hit-by-mutant-flu-strain-4950736",
+    "The areas worst hit by ‘mutant’ flu strain – and why cases are so high"
+   ],
+   [
+    "The Week UK",
+    "4 Dec",
+    "https://theweek.com/health/flu-surge-how-bad-will-it-get",
+    "Flu surge: how bad will it get?"
+   ],
+   [
+    "KSTP-TV",
+    "4 Dec",
+    "https://kstp.com/health-medical/flu-is-surging-across-the-us-fueled-by-shopping-and-holiday-gatherings/",
+    "Flu is surging across the US, fueled by shopping and holiday gatherings"
+   ],
+   [
+    "PBS NewsHour",
+    "4 Dec",
+    "https://www.pbs.org/newshour/health/flu-cases-surge-across-the-u-s-fueled-by-holiday-gatherings-and-shopping",
+    "Flu cases surge across the U.S., fueled by holiday gatherings and shopping"
+   ]
+  ],
+  "china-tests-space-based-kinetic-weapon-capable": [
+   [
+    "Tom's Hardware",
+    "3 Dec",
+    "https://www.tomshardware.com/tech-industry/space/china-tested-kinetic-space-weapon-that-can-fire-missiles-or-projectiles-at-other-satellites-report-claims-four-insiders-claim-a-low-earth-orbit-trial-of-satellite-attacking-tech-took-place-last-month",
+    "China tested kinetic space weapon that can fire missiles or projectiles at other satellites, report claims"
+   ],
+   [
+    "The Pour Over",
+    "4 Dec",
+    "https://thepourover.org/space-weapons/",
+    "Space Weapons"
+   ],
+   [
+    "End Time Headlines",
+    "4 Dec",
+    "https://endtimeheadlines.org/2026/12/china-attempted-to-shoot-down-missile-launched-from-earth-by-firing-weapon-from-orbiting-satellite/",
+    "China attempted to shoot down missile launched from Earth by firing weapon from orbiting satellite"
+   ],
+   [
+    "Hindustan Times",
+    "4 Dec",
+    "https://www.hindustantimes.com/world-news/china-fired-satellite-weapon-at-earth-launched-missile-in-landmark-space-test-report-101796408903248.html",
+    "China fired satellite weapon at Earth-launched missile in landmark space test: Report"
+   ],
+   [
+    "Military.com",
+    "4 Dec",
+    "https://www.military.com/china-tests-space-based-weapon-as-us-faces-growing-satellite-threats",
+    "China Tests Space-Based Weapon as US Faces Growing Satellite Threats"
+   ],
+   [
+    "Japan Times",
+    "4 Dec",
+    "https://www.japantimes.co.jp/news/2026/12/05/asia-pacific/china-satellite-weapon-missile/",
+    "China fired satellite weapon at missile in unprecedented space test"
+   ],
+   [
+    "Axios",
+    "5 Dec",
+    "https://www.axios.com/2026/12/05/china-reportedly-fired-satellite-weapon-space",
+    "China space weapons test puts spotlight on Trump's Golden Dome"
+   ],
+   [
+    "India Today",
+    "5 Dec",
+    "https://www.indiatoday.in/world/story/china-space-weapon-test-shiyan-33-earth-launched-missile-interception-from-orbit-alarms-us-3054428-2026-12-05?utm_source=rss",
+    "China tests space-based weapon to intercept Earth-launched missile, alarms US"
+   ],
+   [
+    "Irish Independent",
+    "5 Dec",
+    "https://www.independent.ie/world-news/china-raises-stakes-in-space-warfare-race-after-claims-it-fired-satellite-weapon-at-missile-launched-from-earth/a/165583911.html",
+    "China raises stakes in space warfare race after claims it fired satellite weapon at missile launched from Earth"
+   ],
+   [
+    "Daily Mail",
+    "5 Dec",
+    "https://www.dailymail.com/news/article-16346805/China-weapon-space-missile-launch-Earth.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+    "China fires weapon from space to shoot down missile launched from Earth in unprecedented escalation described as 'transformative'"
+   ]
+  ],
+  "chancellor-unlocks-1-2bn-miners-pension-pot": [
+   [
+    "GOV.UK",
+    "4 Dec",
+    "https://www.gov.uk/government/news/chancellor-ends-decades-long-injustice-for-former-miners-with-12bn-pension-scheme-transfer",
+    "Chancellor ends ‘decades-long injustice’ for former miners with £1.2bn pension scheme transfer"
+   ],
+   [
+    "Nottinghamshire Post",
+    "4 Dec",
+    "https://www.nottinghampost.com/news/local-news/nottinghamshire-miners-celebrate-victory-1-11267494",
+    "Nottinghamshire miners celebrate 'victory' as £1 billion pension boost confirmed"
+   ],
+   [
+    "Daily Mirror",
+    "4 Dec",
+    "https://www.mirror.co.uk/news/politics/mineworkers-pensions-john-healey-37946372",
+    "Pensions to rise for miners after major step to end decades-long Tory rip-off"
+   ],
+   [
+    "BBC News",
+    "4 Dec",
+    "https://www.bbc.co.uk/news/articles/cm4gnvnw4890o?at_medium=RSS&at_campaign=rss",
+    "Chancellor confirms £1.2bn miners' pension cash move"
+   ],
+   [
+    "The Guardian",
+    "4 Dec",
+    "https://www.theguardian.com/money/2026/dec/04/chancellor-unlocks-12bn-miners-pension-pot-after-decades-of-campaigning",
+    "Chancellor unlocks £1.2bn miners’ pension pot after decades of campaigning"
+   ],
+   [
+    "GB News",
+    "5 Dec",
+    "https://www.gbnews.com/money/labour-hands-british-miners-cash-injection",
+    "Labour hands British miners £1.2billion cash injection amid 'decades-long injustice'"
+   ]
+  ],
+  "talk-represent-canada-eurovision-wants-show-world": [
+   [
+    "CityNews Toronto",
+    "5 Dec",
+    "https://toronto.citynews.ca/2026/12/04/talk-to-represent-canada-at-eurovision-wants-to-show-the-world-what-were-made-of/",
+    "Talk to represent Canada at Eurovision, wants to ‘show the world what we’re made of’"
+   ],
+   [
+    "CityNews Edmonton",
+    "5 Dec",
+    "https://edmonton.citynews.ca/2026/12/04/talk-to-represent-canada-at-eurovision-wants-to-show-the-world-what-were-made-of/",
+    "Talk to represent Canada at Eurovision, wants to ‘show the world what we’re made of’"
+   ],
+   [
+    "CityNews Vancouver",
+    "5 Dec",
+    "https://vancouver.citynews.ca/2026/12/04/talk-to-represent-canada-at-eurovision-wants-to-show-the-world-what-were-made-of/",
+    "Talk to represent Canada at Eurovision, wants to ‘show the world what we’re made of’"
+   ],
+   [
+    "CityNews - Winnipeg",
+    "5 Dec",
+    "https://winnipeg.citynews.ca/2026/12/04/talk-to-represent-canada-at-eurovision-wants-to-show-the-world-what-were-made-of/",
+    "Talk to represent Canada at Eurovision, wants to ‘show the world what we’re made of’"
+   ],
+   [
+    "CityNews Montreal",
+    "5 Dec",
+    "https://montreal.citynews.ca/2026/12/04/talk-to-represent-canada-at-eurovision-wants-to-show-the-world-what-were-made-of/",
+    "Talk to represent Canada at Eurovision, wants to ‘show the world what we’re made of’"
+   ],
+   [
+    "CityNews Kitchener",
+    "5 Dec",
+    "https://kitchener.citynews.ca/2026/12/04/talk-to-represent-canada-at-eurovision-wants-to-show-the-world-what-were-made-of/",
+    "Talk to represent Canada at Eurovision, wants to ‘show the world what we’re made of’"
+   ],
+   [
+    "CityNews Calgary",
+    "5 Dec",
+    "https://calgary.citynews.ca/2026/12/04/talk-to-represent-canada-at-eurovision-wants-to-show-the-world-what-were-made-of/",
+    "Talk to represent Canada at Eurovision, wants to ‘show the world what we’re made of’"
+   ],
+   [
+    "CityNews Ottawa",
+    "5 Dec",
+    "https://ottawa.citynews.ca/2026/12/04/talk-to-represent-canada-at-eurovision-wants-to-show-the-world-what-were-made-of/",
+    "Ottawa pop-rocker Talk to represent Canada at Eurovision"
+   ]
+  ],
+  "climate-plan-based-hope-prayer-former-environment": [
+   [
+    "The Express Tribune",
+    "4 Dec",
+    "https://tribune.com.pk/story/2643930/canada-will-not-meet-2030-climate-targets-prime-minister-says",
+    "Canada will not meet 2030 climate targets, prime minister says"
+   ],
+   [
+    "CityNews Toronto",
+    "4 Dec",
+    "https://toronto.citynews.ca/2026/12/04/climate-plan-based-on-hope-and-a-prayer-former-environment-minister-guilbeault/",
+    "Climate plan based on ‘hope and a prayer’: former environment minister Guilbeault"
+   ],
+   [
+    "CityNews Edmonton",
+    "4 Dec",
+    "https://edmonton.citynews.ca/2026/12/04/climate-plan-based-on-hope-and-a-prayer-former-environment-minister-guilbeault/",
+    "Climate plan based on ‘hope and a prayer’: former environment minister Guilbeault"
+   ],
+   [
+    "CityNews Vancouver",
+    "4 Dec",
+    "https://vancouver.citynews.ca/2026/12/04/climate-plan-based-on-hope-and-a-prayer-former-environment-minister-guilbeault/",
+    "Climate plan based on ‘hope and a prayer’: former environment minister Guilbeault"
+   ],
+   [
+    "CityNews - Winnipeg",
+    "4 Dec",
+    "https://winnipeg.citynews.ca/2026/12/04/climate-plan-based-on-hope-and-a-prayer-former-environment-minister-guilbeault/",
+    "Climate plan based on ‘hope and a prayer’: former environment minister Guilbeault"
+   ],
+   [
+    "CityNews Montreal",
+    "4 Dec",
+    "https://montreal.citynews.ca/2026/12/04/climate-plan-based-on-hope-and-a-prayer-former-environment-minister-guilbeault/",
+    "Climate plan based on ‘hope and a prayer’: former environment minister Guilbeault"
+   ],
+   [
+    "CityNews Kitchener",
+    "4 Dec",
+    "https://kitchener.citynews.ca/2026/12/04/climate-plan-based-on-hope-and-a-prayer-former-environment-minister-guilbeault/",
+    "Climate plan based on ‘hope and a prayer’: former environment minister Guilbeault"
+   ],
+   [
+    "CityNews Ottawa",
+    "4 Dec",
+    "https://ottawa.citynews.ca/2026/12/04/climate-plan-based-on-hope-and-a-prayer-former-environment-minister-guilbeault/",
+    "Climate plan based on ‘hope and a prayer’: former environment minister Guilbeault"
+   ],
+   [
+    "CityNews Calgary",
+    "4 Dec",
+    "https://calgary.citynews.ca/2026/12/04/climate-plan-based-on-hope-and-a-prayer-former-environment-minister-guilbeault/",
+    "Climate plan based on ‘hope and a prayer’: former environment minister Guilbeault"
+   ]
+  ],
+  "doordash-hackers-used-ai-break-systems": [
+   [
+    "The Post Millennial",
+    "3 Dec",
+    "https://thepostmillennial.com/news/breaking-doordash-hacked-in-ai-powered-cyberattack-customers-personal-data-stolen",
+    "BREAKING: DoorDash hacked in AI-powered cyberattack, customers' personal data stolen"
+   ],
+   [
+    "The Globe and Mail",
+    "3 Dec",
+    "https://www.theglobeandmail.com/business/article-doordash-says-ai-powered-attack-exposed-user-contact-information/",
+    "DoorDash says AI-powered attack exposed user contact information"
+   ],
+   [
+    "BleepingComputer",
+    "4 Dec",
+    "https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/",
+    "DoorDash discloses data breach caused by AI-powered cyberattack"
+   ],
+   [
+    "Android Authority",
+    "4 Dec",
+    "https://www.androidauthority.com/doordash-hack-ai-customer-data-breach-3742837/",
+    "DoorDash says hackers used AI to break into its systems"
+   ],
+   [
+    "End Time Headlines",
+    "4 Dec",
+    "https://endtimeheadlines.org/2026/12/doordash-struck-by-cyberattack-that-used-ai-to-access-names-email-addresses-phone-numbers-and-delivery-addresses/",
+    "DoorDash struck by cyberattack that used AI to access names, email addresses, phone numbers and delivery addresses"
+   ],
+   [
+    "Digital Trends",
+    "4 Dec",
+    "https://www.digitaltrends.com/phones/doordash-is-the-latest-victim-of-an-ai-powered-cyberattack/",
+    "Doordash is the latest victim of an AI-powered cyberattack"
+   ],
+   [
+    "Engadget",
+    "4 Dec",
+    "https://www.engadget.com/2335781/doordash-confirms-user-data-was-lost-in-ai-enabled-data-breach/",
+    "DoorDash confirms user data was lost in AI-enabled data breach"
+   ],
+   [
+    "SecurityWeek",
+    "4 Dec",
+    "https://www.securityweek.com/doordash-user-information-compromised-in-ai-assisted-attack/",
+    "DoorDash User Information Compromised in AI-Assisted Attack"
+   ],
+   [
+    "The Wall Street Journal",
+    "4 Dec",
+    "https://www.wsj.com/tech/cybersecurity/doordash-says-customer-data-exposed-by-ai-enabled-cyberattack-61839607?mod=rss_Technology",
+    "DoorDash Says Customer Data Exposed by AI-Enabled Cyberattack"
+   ],
+   [
+    "Washington Post",
+    "4 Dec",
+    "https://www.washingtonpost.com/business/2026/12/04/doordash-says-hackers-deployed-automated-ai-tools-breach-user-data/",
+    "DoorDash says hackers deployed ‘automated AI tools’ to breach user data"
+   ],
+   [
+    "The Verge",
+    "4 Dec",
+    "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach",
+    "DoorDash systems were hacked using ‘automated AI tools’"
+   ],
+   [
+    "The Register",
+    "4 Dec",
+    "https://www.theregister.com/cyber-crime/2026/12/04/ai-wielding-crooks-help-themselves-to-doordash-user-data/5314694",
+    "AI-wielding crooks help themselves to DoorDash user data"
+   ],
+   [
+    "The Record",
+    "4 Dec",
+    "https://therecord.media/doordash-data-breach-used-ai-tools",
+    "DoorDash says AI tools used to steal user data"
+   ],
+   [
+    "Slashdot",
+    "4 Dec",
+    "https://it.slashdot.org/story/26/12/04/1829229/doordash-says-automated-ai-tools-were-used-to-hack-customers?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+    "DoorDash Says 'Automated AI Tools' Were Used to Hack Customers"
+   ],
+   [
+    "TechRadar",
+    "4 Dec",
+    "https://www.techradar.com/pro/security/doordash-confirms-data-breach-following-ai-powered-cyberattack-customers-and-contractor-information-reportedly-hit",
+    "DoorDash confirms data breach following AI-powered cyberattack — customers and contractor information reportedly hit"
+   ],
+   [
+    "WFLA - Tampa Bay",
+    "4 Dec",
+    "https://www.wfla.com/news/national/doordash-impacted-by-an-ai-cyberattack-what-to-know/",
+    "DoorDash impacted by an AI cyberattack: What to know"
+   ],
+   [
+    "WGN News",
+    "4 Dec",
+    "https://wgntv.com/news/doordash-impacted-by-an-ai-cyberattack-what-to-know/",
+    "DoorDash impacted by an AI cyberattack: What to know"
+   ],
+   [
+    "The Hill",
+    "4 Dec",
+    "https://thehill.com/policy/technology/6260030-doordash-ai-cybersecurity-breach-what-to-know/",
+    "DoorDash impacted by an AI cyberattack: Here’s what to know"
+   ]
+  ],
+  "openai-makes-revenue-north-star-ahead-planned": [
+   [
+    "The Wall Street Journal",
+    "4 Dec",
+    "https://www.wsj.com/tech/ai/anthropic-ipo-openai-funding-a98add56?mod=rss_Technology",
+    "OpenAI Trails Internal Targets in Year-End Push to Increase Revenue"
+   ],
+   [
+    "Investors Business Daily",
+    "4 Dec",
+    "https://www.investors.com/news/technology/openai-revenue-stalling-wsj-report-revives-ai-fears/",
+    "OpenAI Revenue Report Revives Artificial Intelligence Fears; AI Stocks Fall"
+   ],
+   [
+    "City AM",
+    "4 Dec",
+    "https://www.cityam.com/openai-falls-behind-internal-revenue-target/",
+    "OpenAI falls behind internal revenue target"
+   ],
+   [
+    "Citizen Free Press",
+    "4 Dec",
+    "https://citizenfreepress.com/breaking/wsj-open-ai-misses-internal-revenue-targets/",
+    "WSJ | Open AI misses internal revenue targets."
+   ],
+   [
+    "CoinDesk",
+    "4 Dec",
+    "https://www.coindesk.com/markets/2026/12/04/openai-revenue-said-to-fall-short-of-target-sparking-global-ai-selloff",
+    "OpenAI revenue said to fall short of target, sparking global AI selloff"
+   ],
+   [
+    "The Decoder",
+    "4 Dec",
+    "https://the-decoder.com/openai-falls-nearly-20-percent-short-of-its-own-revenue-forecast-ahead-of-potential-ipo-report-says/",
+    "OpenAI falls nearly 20 percent short of its own revenue forecast ahead of potential IPO, report says"
+   ],
+   [
+    "The Guardian",
+    "4 Dec",
+    "https://www.theguardian.com/technology/2026/dec/04/openai-missing-revenue-targets-tech-sell-off",
+    "Fears over OpenAI missing revenue targets prompt tech sell-off"
+   ],
+   [
+    "Benzinga",
+    "4 Dec",
+    "https://www.benzinga.com/trading-ideas/movers/26/12/63870785/why-is-micron-stock-falling-friday-2",
+    "Why Is Micron Stock Falling Friday?"
+   ],
+   [
+    "Slashdot",
+    "4 Dec",
+    "https://slashdot.org/story/26/12/04/1532212/fears-over-openai-missing-revenue-targets-prompt-tech-sell-off?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+    "Fears Over OpenAI Missing Revenue Targets Prompt Tech Sell-Off"
+   ],
+   [
+    "The Next Web",
+    "4 Dec",
+    "https://thenextweb.com/news/openai-brockman-memo-revenue-north-star-ipo",
+    "OpenAI makes revenue its ‘north star’ ahead of its planned IPO"
+   ],
+   [
+    "CNBC",
+    "4 Dec",
+    "https://www.cnbc.com/2026/12/04/openai-revenue-target-wsj.html",
+    "Neoclouds, chip stocks plunge as WSJ reports OpenAI fourth-quarter revenue weakness"
+   ],
+   [
+    "Bloomberg",
+    "4 Dec",
+    "https://www.bloomberg.com/news/videos/2026-12-04/bloomberg-businessweek-daily-12-4-2026-video",
+    "US Stocks Tumble as OpenAI Tells Staff to Target Revenue"
+   ],
+   [
+    "Taipei Times",
+    "5 Dec",
+    "https://www.taipeitimes.com/News/biz/archives/2026/12/05/2003868893",
+    "OpenAI trailing internal revenue goal"
+   ],
+   [
+    "Gizmodo",
+    "5 Dec",
+    "https://gizmodo.com/openai-has-a-new-north-star-and-its-not-more-users-2000849290",
+    "OpenAI Has a New North Star, and It’s Not More Users"
+   ]
+  ],
+  "best-meteor-shower-coming-heres-see-geminids": [
+   [
+    "BBC News",
+    "3 Dec",
+    "https://www.bbc.co.uk/news/articles/ckj051gz1pm7o?at_medium=RSS&at_campaign=rss",
+    "Where to spot Geminid meteor shower in the West"
+   ],
+   [
+    "Wired",
+    "4 Dec",
+    "https://www.wired.com/story/the-geminid-meteor-shower-will-soon-be-at-its-peak-heres-how-to-watch-it/",
+    "The Geminid Meteor Shower Will Soon Be at Its Peak. Here’s How to Watch It"
+   ],
+   [
+    "Space.com",
+    "4 Dec",
+    "https://www.space.com/stargazing/meteor-showers/the-geminid-meteor-shower-has-begun-what-to-expect-from-one-of-the-best-shooting-star-displays-of-2026",
+    "The Geminid meteor shower has begun! What to expect from one of the best shooting star displays of 2026"
+   ],
+   [
+    "Scientific American",
+    "4 Dec",
+    "https://www.scientificamerican.com/article/see-the-geminid-meteor-shower-light-up-the-winter-night-sky/",
+    "See the Geminid meteor shower light up the winter night sky"
+   ],
+   [
+    "HuffPost UK",
+    "4 Dec",
+    "https://www.huffingtonpost.co.uk/entry/geminids-meteor-shower-uk-2026_uk_6b12da7be4b0a71739b05a29",
+    "The 'Best' Meteor Shower Is Coming To The UK – Here’s When To See The Geminids"
+   ]
+  ]
+ },
+ "META": {
+  "editionId": "2026-12-05",
+  "dateLabel": "Saturday 5 December 2026",
+  "range": "3–5 Dec",
+  "rangeLong": "3–5 December 2026",
+  "lastRun": "5 Dec 2026, 08:29",
+  "digest": [
+   "Trump appoints Mike Waltz as White House Press Secretary (Dawn)",
+   "Nvidia misses an SEC deadline for a quarterly report as it investigates Jensen Huang’s affairs (MyNorthwest)",
+   "US economy unexpectedly shed 6,000 jobs in November (Fox Business)",
+   "Trump ‘concerned’ over Netflix tax to fund BBC (City AM)"
+  ],
+  "generated": "automatic",
+  "articlePolicy": "source-based-v1",
+  "writer": "local-qwen"
+ },
+ "LEGACY_IDS": {}
+}
