@@ -883,3 +883,32 @@ body:has(.site-narration-dock) .page-main { padding-bottom: calc(185px + env(saf
 /* Navigation items are real links so each view can be opened in a new tab or copied. */
 a.sidebar-link, a.sidebar-topic, a.sidebar-brand, a.brand { text-decoration: none; cursor: pointer; box-sizing: border-box; }
 a.sidebar-link:focus-visible, a.sidebar-topic:focus-visible, a.sidebar-brand:focus-visible, a.brand:focus-visible { outline: 2px solid var(--blue); outline-offset: 2px; }
+
+/* Shared hamburger: utility panels are inline, never separate floating popovers. */
+.mobile-menu { display: block; position: relative; flex: none; }
+.mobile-menu > summary { display: grid; place-items: center; width: 44px; height: 44px; border: 1px solid var(--rule-soft); border-radius: 9px; background: var(--surface); color: var(--ink); cursor: pointer; list-style: none; }
+.mobile-menu > summary::-webkit-details-marker { display: none; }
+.mobile-menu > summary:focus-visible { outline: 2px solid var(--blue); outline-offset: 2px; }
+.mobile-menu[open] > summary { background: var(--paper-alt); }
+.mobile-menu-panel { position: absolute; z-index: 40; right: 0; top: calc(100% + 8px); width: min(420px, calc(100vw - 32px)); max-height: min(70dvh, 36rem); overflow: auto; overscroll-behavior: contain; padding: 12px; border: 1px solid var(--rule); border-radius: 12px; background: var(--surface); box-shadow: 0 12px 32px #2E2A2426; white-space: normal; }
+.hamburger-utilities { display: grid; gap: 4px; }
+.hamburger-utilities .header-menu { position: static; min-width: 0; }
+.hamburger-utilities .menu-toggle { display: flex; justify-content: space-between; width: 100%; min-height: 44px; padding: 8px 12px; text-align: left; color: var(--ink); background: transparent; font: 600 14px/1.4 var(--sans); }
+.hamburger-utilities .menu-toggle.on { background: var(--paper-alt); color: var(--blue); }
+.hamburger-utilities .menu-toggle.on > span { transform: rotate(180deg); }
+.hamburger-utilities .header-dropdown { position: static; width: 100%; max-height: none; overflow: visible; padding: 12px; gap: 12px; margin: 4px 0; box-shadow: none; box-sizing: border-box; }
+.hamburger-utilities .header-dropdown .digest-list { overflow-wrap: anywhere; }
+.hamburger-utilities .header-dropdown .papers-list { max-height: 15rem; overflow-y: auto; }
+@media (min-width: 961px) {
+  .topicbar { display: none; }
+  .mobile-menu-panel .mobile-menu-nav, .mobile-menu-panel .mobile-menu-topics, .mobile-menu-panel .world-clock-strip { display: none; }
+}
+@media (min-width: 641px) and (max-width: 960px) {
+  .mobile-menu-panel .mobile-menu-nav, .mobile-menu-panel .mobile-menu-topics, .mobile-menu-panel .world-clock-strip { display: none; }
+}
+@media (max-width: 640px) {
+  .topicbar { display: none; }
+  .mobile-menu { position: static; }
+  .mobile-menu-panel { inset-inline: 0; top: 100%; width: auto; }
+  .mobile-menu-nav { margin-top: 10px; padding-top: 10px; border-top: 1px solid var(--rule-soft); }
+}
