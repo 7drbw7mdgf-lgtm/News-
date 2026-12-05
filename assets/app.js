@@ -1000,6 +1000,7 @@
   function renderMobileNavigation(open) {
     return '<details id="mobile-menu" class="mobile-menu"' + (open ? ' open' : '') + '><summary id="mobile-menu-toggle" aria-label="Menu">' +
       navIcon('M4 6h16M4 12h16M4 18h16') + '</summary><div class="mobile-menu-panel">' +
+      '<div class="hamburger-utilities" aria-label="Pheme tools">' + renderHeaderMenu('digest', 'Digest') + renderHeaderMenu('coverage', 'Coverage') + renderHeaderMenu('newspapers', 'Newspapers') + '</div>' +
       renderMainNavigation('mobile-menu-nav') + renderTopicNavigation('mobile-menu-topics') +
       renderWorldClocks() + '</div></details>';
   }
@@ -1063,9 +1064,7 @@
       renderMobileNavigation(mobileMenuOpen) + '</div></header></div>' +
       '<nav class="topicbar" aria-label="Pheme navigation"><div class="wrap topicbar-inner">' +
       '<div class="topic-tabs">' + topicTabs + '</div>' +
-      '<div class="topic-utility">' +
-      renderHeaderMenu('digest', 'Digest') + renderHeaderMenu('coverage', 'Coverage') + renderHeaderMenu('newspapers', 'Newspapers') +
-      '</div></div></nav>' + searchDrawer + '</div>';
+      '</div></nav>' + searchDrawer + '</div>';
   }
 
   /* ---------- Broadsheet Front Page / Topic / Saved ---------- */
@@ -4213,7 +4212,7 @@
     else if (state.view === 'trading') main = renderTrading();
     else main = renderBriefing();
 
-    var mobileMenuOpen = !opts?.closeMobileMenu && app.querySelector('#mobile-menu')?.open;
+    var mobileMenuOpen = !opts?.closeMobileMenu && (opts?.openMobileMenu || app.querySelector('#mobile-menu')?.open);
     app.innerHTML = '<div class="dashboard-shell">' + renderSidebar() + '<div class="dashboard-body">' + renderHeader(mobileMenuOpen) +
       '<main class="wrap page-main" id="main">' + main + '</main></div></div>' +
       '<div id="site-narration-root">' + renderNarrationDock() + '</div>' + renderSettings() + renderMarketDialog();
@@ -4312,7 +4311,7 @@
       return;
     }
     var t = e.target.closest('[data-act]');
-    if (state.utilityOpen && !e.target.closest('.header-menu')) {
+    if (state.utilityOpen && !e.target.closest('#mobile-menu')) {
       state.utilityOpen = null;
       if (!t) { render(); return; }
     }
@@ -4321,7 +4320,7 @@
     var id = t.getAttribute('data-id');
     var mobileNavigation = mobileMenu?.open && e.target.closest('.mobile-menu-panel');
     var navigationOptions = mobileNavigation ? { closeMobileMenu: true, focus: 'mobile-menu-toggle' } : undefined;
-    if (act !== 'headermenu') state.utilityOpen = null;
+    if (act !== 'headermenu' && act !== 'readdigest') state.utilityOpen = null;
     switch (act) {
       case 'wsexpand':
         var expanding = app.querySelector('#' + id);
@@ -4505,8 +4504,9 @@
       case 'retrymarkets':
         loadMarketData(); break;
       case 'headermenu':
+        if (['digest','coverage','newspapers'].indexOf(id) === -1) break;
         state.utilityOpen = state.utilityOpen === id ? null : id;
-        render({ focus: state.utilityOpen ? 'menu-' + id : 'menu-toggle-' + id }); break;
+        render({ openMobileMenu: true, focus: state.utilityOpen ? 'menu-' + id : 'menu-toggle-' + id }); break;
       case 'home':
         if (t.tagName === 'A' && !followInApp(e)) return;
         leavePublisherArticle();
@@ -4617,6 +4617,7 @@
         app.querySelector('#paper-name')?.focus();
         break;
       case 'paper':
+        if (mobileNavigation) mobileMenu.open = false;
         if (state.publisherArticle) leavePublisherArticle();
         if (state.view === 'papers' && !state.reading && !state.publisherArticle) {
           selectPaperInPlace(t.getAttribute('data-name'));
@@ -4755,7 +4756,7 @@
       case 'clearsearch':
         state.query = ''; render({ focus: 'q' }); break;
       case 'settings':
-        state.settingsOpen = true; render({ focus: 'show-clock' }); break;
+        state.settingsOpen = true; render({ closeMobileMenu: !!mobileNavigation, focus: 'show-clock' }); break;
       case 'close':
         state.settingsOpen = false; render({ focus: 'settings-toggle' }); break;
       case 'addsrc':
@@ -4908,8 +4909,14 @@
     if (e.key === 'Escape') {
       var mobileMenu = app.querySelector('#mobile-menu');
       if (mobileMenu?.open) {
-        mobileMenu.open = false;
-        app.querySelector('#mobile-menu-toggle')?.focus();
+        if (state.utilityOpen) {
+          var utility = state.utilityOpen;
+          state.utilityOpen = null;
+          render({ openMobileMenu: true, focus: 'menu-toggle-' + utility });
+        } else {
+          mobileMenu.open = false;
+          app.querySelector('#mobile-menu-toggle')?.focus();
+        }
         return;
       }
       if (closeExpandedMarketWidget()) return;
