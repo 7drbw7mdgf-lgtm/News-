@@ -89,6 +89,31 @@ function boot(width, search = '', files = {}, editEdition, browserApis = {}) {
   };
 }
 
+test('Digest, Coverage and followed Newspapers are inside the shared hamburger only', () => {
+  for (const width of [360, 768, 1440]) {
+    const ui = boot(width);
+    const getMenu = () => ui.html().match(/<details id="mobile-menu"[^>]*>([\s\S]*?)<\/details>/)[1];
+    assert.doesNotMatch(ui.html(), /class="topic-utility"/);
+    for (const id of ['digest','coverage','newspapers']) {
+      assert.match(getMenu(), new RegExp('id="menu-toggle-' + id + '"'));
+      assert.equal((ui.html().match(new RegExp('id="menu-toggle-' + id + '"','g')) || []).length, 1);
+    }
+    ui.click({'data-act':'headermenu','data-id':'digest'});
+    assert.match(ui.html(), /<details id="mobile-menu" class="mobile-menu" open>/);
+    assert.match(getMenu(), /60-second digest/);
+    assert.match(getMenu(), /data-act="readdigest"/);
+    ui.click({'data-act':'headermenu','data-id':'coverage'});
+    assert.match(getMenu(), /How coverage works/);
+    assert.doesNotMatch(getMenu(), /id="menu-title-digest"/);
+    ui.click({'data-act':'headermenu','data-id':'newspapers'});
+    assert.match(getMenu(), /Newspapers you follow/);
+    assert.match(getMenu(), /Browse newspapers/);
+    assert.match(getMenu(), /Manage newspapers/);
+    ui.click({'data-act':'headermenu','data-id':'newspapers'});
+    assert.doesNotMatch(getMenu(), /id="menu-title-newspapers"/);
+  }
+});
+
 test('the phone menu contains main navigation, topics and world clocks', () => {
   const ui = boot(360);
   const main = ui.html().match(/<nav class="sidebar-nav"[^>]*>(.*?)<\/nav>/s)[1];
