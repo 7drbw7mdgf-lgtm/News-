@@ -1,0 +1,2905 @@
+{
+ "TOPICS": [
+  {
+   "id": "uk",
+   "label": "UK"
+  },
+  {
+   "id": "world",
+   "label": "World"
+  },
+  {
+   "id": "science",
+   "label": "Science"
+  },
+  {
+   "id": "tech",
+   "label": "Tech"
+  },
+  {
+   "id": "business",
+   "label": "Business"
+  },
+  {
+   "id": "finance",
+   "label": "Finance"
+  }
+ ],
+ "CATS": {
+  "uk": {
+   "label": "UK news",
+   "topic": "uk"
+  },
+  "world": {
+   "label": "World news",
+   "topic": "world"
+  },
+  "science": {
+   "label": "Science",
+   "topic": "science"
+  },
+  "tech": {
+   "label": "Tech",
+   "topic": "tech"
+  },
+  "business": {
+   "label": "Business",
+   "topic": "business"
+  }
+ },
+ "CATALOG": [
+  [
+   "telegraph",
+   "The Telegraph",
+   "uk",
+   true
+  ],
+  [
+   "bbc",
+   "BBC News",
+   "uk",
+   false
+  ],
+  [
+   "guardian",
+   "The Guardian",
+   "uk",
+   false
+  ],
+  [
+   "times",
+   "The Times",
+   "uk",
+   true
+  ],
+  [
+   "independent",
+   "The Independent",
+   "uk",
+   false
+  ],
+  [
+   "sky",
+   "Sky News",
+   "uk",
+   false
+  ],
+  [
+   "reuters",
+   "Reuters",
+   "world",
+   false
+  ],
+  [
+   "ap",
+   "Associated Press",
+   "world",
+   false
+  ],
+  [
+   "nyt",
+   "The New York Times",
+   "world",
+   true
+  ],
+  [
+   "politico",
+   "Politico Europe",
+   "world",
+   false
+  ],
+  [
+   "economist",
+   "The Economist",
+   "business",
+   true
+  ],
+  [
+   "ft",
+   "Financial Times",
+   "business",
+   true
+  ],
+  [
+   "bloomberg",
+   "Bloomberg",
+   "business",
+   true
+  ],
+  [
+   "wsj",
+   "The Wall Street Journal",
+   "business",
+   true
+  ],
+  [
+   "newscientist",
+   "New Scientist",
+   "science",
+   true
+  ],
+  [
+   "naturenews",
+   "Nature News",
+   "science",
+   false
+  ],
+  [
+   "stat",
+   "STAT",
+   "science",
+   false
+  ],
+  [
+   "ars",
+   "Ars Technica",
+   "tech",
+   false
+  ],
+  [
+   "verge",
+   "The Verge",
+   "tech",
+   false
+  ],
+  [
+   "wired",
+   "Wired",
+   "tech",
+   true
+  ]
+ ],
+ "LEAN": {
+  "L": [
+   "Left",
+   "Left"
+  ],
+  "LL": [
+   "Lean left",
+   "Left-Center"
+  ],
+  "C": [
+   "Centre",
+   "Least Biased"
+  ],
+  "LR": [
+   "Lean right",
+   "Right-Center"
+  ],
+  "R": [
+   "Right",
+   "Right"
+  ],
+  "S": [
+   "Science",
+   "Pro-Science (not rated left–right)"
+  ],
+  "P": [
+   "Primary",
+   "Primary source, not a news outlet"
+  ],
+  "NR": [
+   "Unrated",
+   "No Media Bias/Fact Check rating found"
+  ],
+  "NC": [
+   "Unchecked",
+   "Rating not looked up yet"
+  ]
+ },
+ "FOLLOWED": [
+  {
+   "name": "BBC News",
+   "topic": "uk"
+  },
+  {
+   "name": "The Guardian",
+   "topic": "uk"
+  },
+  {
+   "name": "Sky News",
+   "topic": "uk"
+  },
+  {
+   "name": "The Telegraph",
+   "topic": "uk"
+  },
+  {
+   "name": "Daily Mail",
+   "topic": "uk"
+  },
+  {
+   "name": "ITV News",
+   "topic": "uk"
+  },
+  {
+   "name": "RTÉ News",
+   "topic": "uk"
+  },
+  {
+   "name": "Financial Times",
+   "topic": "finance"
+  },
+  {
+   "name": "The Economist",
+   "topic": "finance"
+  },
+  {
+   "name": "CNBC",
+   "topic": "finance"
+  },
+  {
+   "name": "City AM",
+   "topic": "finance"
+  },
+  {
+   "name": "The New York Times",
+   "topic": "world"
+  },
+  {
+   "name": "NPR",
+   "topic": "world"
+  },
+  {
+   "name": "Fox News",
+   "topic": "world"
+  },
+  {
+   "name": "Al Jazeera English",
+   "topic": "world"
+  },
+  {
+   "name": "France 24",
+   "topic": "world"
+  },
+  {
+   "name": "DW News",
+   "topic": "world"
+  },
+  {
+   "name": "Politico Europe",
+   "topic": "world"
+  },
+  {
+   "name": "Euronews",
+   "topic": "world"
+  },
+  {
+   "name": "South China Morning Post",
+   "topic": "world"
+  },
+  {
+   "name": "Nature News",
+   "topic": "science"
+  },
+  {
+   "name": "New Scientist",
+   "topic": "science"
+  },
+  {
+   "name": "ScienceDaily",
+   "topic": "science"
+  },
+  {
+   "name": "TechCrunch",
+   "topic": "tech"
+  },
+  {
+   "name": "The Verge",
+   "topic": "tech"
+  },
+  {
+   "name": "Ars Technica",
+   "topic": "tech"
+  }
+ ],
+ "STORIES": [
+  {
+   "id": "trump-pilot-rescued-f-16-crashes-strait",
+   "topic": "world",
+   "source": "France 24",
+   "time": "5 Dec",
+   "url": "https://www.france24.com/en/trump-says-pilot-rescued-after-us-f-16-crashes-in-strait-of-hormuz",
+   "headline": "Trump says pilot rescued after US F-16 crashes in Strait of Hormuz",
+   "summary": "An F-16 fighter jet crashed near the Strait of Hormuz on Friday, with reports suggesting it may have been hit by friendly fire.",
+   "points": [],
+   "publishedLabel": "5 Dec 2026",
+   "article": [
+    "An F-16 fighter jet crashed near the Strait of Hormuz on Friday, with reports suggesting it may have been hit by friendly fire. US Central Command has not confirmed the cause of the crash and is conducting an investigation. The pilot ejected safely; France 24’s Reza Sayah reports from Tehran.",
+    "The US government has not determined the cause of the crash; President Trump said the pilot is in great shape. The pilot survived and is in good condition, according to a US official speaking to Fox News."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-06T07:40:30+00:00",
+   "articleSources": [
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/en/trump-says-pilot-rescued-after-us-f-16-crashes-in-strait-of-hormuz"
+    },
+    {
+     "name": "Fox News",
+     "url": "https://www.foxnews.com/world/us-f16-fighter-jet-goes-strait-hormuz-pilot-rescued-drone-boat"
+    }
+   ],
+   "location": {
+    "label": "Paris, France",
+    "shortLabel": "Paris",
+    "lat": 48.8566,
+    "lng": 2.3522
+   },
+   "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/a48e/live/d8a47b20-f03f-11f1-a03b-e1b9e12fea38.jpg",
+   "imageAlt": "An F-16 fighter jet flying in a clear blue sky.",
+   "imageCredit": "BBC News"
+  },
+  {
+   "id": "anthropic-openai-accelerate-cryptography-safeguards-discovering-underlying",
+   "topic": "tech",
+   "source": "MyNorthwest",
+   "time": "5 Dec",
+   "url": "https://mynorthwest.com/national/ai-models-from-anthropic-and-openai-found-weaknesses-in-some-of-the-ways-data-is-protected-online/4308481",
+   "headline": "AI models from Anthropic and OpenAI found weaknesses in some of the ways data is protected online",
+   "summary": "Unreleased AI models from Anthropic and OpenAI identified flaws in mathematical encryption used to secure online data.",
+   "points": [],
+   "publishedLabel": "5 Dec 2026",
+   "article": [
+    "Unreleased AI models from Anthropic and OpenAI identified flaws in mathematical encryption used to secure online data. The flaws, while not immediately dangerous, highlight growing risks as AI advances challenge the security of online banking, messages, and critical systems. Modern encryption depends on math problems that are hard for humans to solve, but AI models have found gaps in those problems.",
+    "Anthropic and OpenAI independently found weaknesses in online encryption during testing of unreleased AI models, prompting a push for stronger security standards. Researchers at Anthropic and OpenAI discovered mathematical flaws in internet encryption while testing AI models, as reported in a joint statement. The vulnerabilities lie in the core math behind encryption and have existed for some time, with both companies reporting them to federal authorities. The companies emphasized that the flaws do not pose an immediate threat to the public."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-06T07:41:53+00:00",
+   "articleSources": [
+    {
+     "name": "MyNorthwest",
+     "url": "https://mynorthwest.com/national/ai-models-from-anthropic-and-openai-found-weaknesses-in-some-of-the-ways-data-is-protected-online/4308481"
+    },
+    {
+     "name": "Washington Examiner",
+     "url": "https://www.washingtonexaminer.com/policy/technology/4824334/anthropic-openai-cybersecurity-weakness-cryptography/"
+    }
+   ],
+   "location": {
+    "label": "Brussels, Belgium",
+    "shortLabel": "Brussels",
+    "lat": 50.8503,
+    "lng": 4.3517
+   },
+   "image": "https://i.guim.co.uk/img/media/835735b9461d2b7effcd304dc24b0fb9eb65d8ea/301_0_2501_2001/master/2501.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=6f65cecd1d49a67f055dcb66ccd79d0d",
+   "imageAlt": "Anthropic and OpenAI accelerate cryptography safeguards after discovering underlying math weaknesses in encryp",
+   "imageCredit": "The Guardian"
+  },
+  {
+   "id": "luigi-mangione-apologizes-killing-unitedhealthcare-ceo-hero",
+   "topic": "world",
+   "source": "MyNorthwest",
+   "time": "5 Dec",
+   "url": "https://mynorthwest.com/national/luigi-mangione-says-hes-not-a-hero-apologizes-for-killing-unitedhealthcare-ceo/4308406",
+   "headline": "Luigi Mangione apologizes for killing UnitedHealthcare CEO and says he is not a hero",
+   "summary": "Luigi Mangione stated he is 'not a hero' in a court filing, expressing regret over the killing of UnitedHealthcare CEO Brian Thompson.",
+   "points": [],
+   "publishedLabel": "5 Dec 2026",
+   "article": [
+    "Luigi Mangione stated he is 'not a hero' in a court filing, expressing regret over the killing of UnitedHealthcare CEO Brian Thompson. Mangione, 28, pleaded guilty to federal stalking charges and still faces a state-level murder case, with a ruling on dismissal expected next week.",
+    "Luigi Mangione apologized in federal court documents, calling himself 'not a hero' and expressing regret for killing UnitedHealthcare CEO Brian Thompson. Mangione pleaded guilty to federal stalking charges in August, with a maximum penalty of life in prison. Prosecutors are seeking a 25-year sentence after a prior death penalty charge was dismissed in January. The 28-year-old expressed remorse, saying he is 'truly sorry' for taking Mr. Thompson from his family and hopes the sentence brings them peace."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-06T07:44:46+00:00",
+   "articleSources": [
+    {
+     "name": "MyNorthwest",
+     "url": "https://mynorthwest.com/national/luigi-mangione-says-hes-not-a-hero-apologizes-for-killing-unitedhealthcare-ceo/4308406"
+    },
+    {
+     "name": "WNYW - Fox 5 -New York",
+     "url": "https://www.fox5ny.com/news/luigi-mangione-apologizes-killing-unitedhealthcare-ceo-lawyers-seek-25-year-sentence"
+    }
+   ],
+   "location": {
+    "label": "New York, USA",
+    "shortLabel": "New York",
+    "lat": 40.7128,
+    "lng": -74.006
+   },
+   "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/16da/live/a6fc9070-f0db-11f1-9e7a-2f3e6e7f1688.jpg",
+   "imageAlt": "Mangione, wearing a suit, sitting in courtroom looking serious",
+   "imageCredit": "BBC News"
+  },
+  {
+   "id": "british-spy-chief-warns-ais-catastrophic-risks",
+   "topic": "uk",
+   "source": "CityNews Halifax",
+   "time": "5 Dec",
+   "url": "https://halifax.citynews.ca/2026/12/05/british-spy-chief-warns-of-ais-catastrophic-risks-and-cyber-disruption-ahead/",
+   "headline": "British spy chief warns of AI’s ‘catastrophic risks’ and cyber disruption ahead",
+   "summary": "Britain’s spy chief, Blaise Metreweli, warned of potentially catastrophic AI risks and a period of broad cyber disruption during a speech at the Doha Forum.",
+   "points": [],
+   "publishedLabel": "5 Dec 2026",
+   "article": [
+    "Britain’s spy chief, Blaise Metreweli, warned of potentially catastrophic AI risks and a period of broad cyber disruption during a speech at the Doha Forum. The UK will leverage its G20 presidency to promote a global 'AI for Good' agreement, focusing on both the benefits and misuse of AI by states and rogue actors.",
+    "Blaise Metreweli, MI6’s chief, warned of potentially catastrophic AI risks and called for Western and Chinese cooperation to maintain human control over rapidly evolving AI technology. In her second public address since becoming MI6 chief, Metreweli said AI poses real danger amid global tensions, warning of unprecedented risks to global stability. She described a potential for wider conflict, including Russia’s increased activities in Europe, though stressed that global war is not inevitable. As former MI6 technology head 'Q', Metreweli focused her rare speech on AI threats, following a day when King Charles hosted tech leaders to establish AI development principles."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-06T07:41:06+00:00",
+   "articleSources": [
+    {
+     "name": "CityNews Halifax",
+     "url": "https://halifax.citynews.ca/2026/12/05/british-spy-chief-warns-of-ais-catastrophic-risks-and-cyber-disruption-ahead/"
+    },
+    {
+     "name": "Dawn",
+     "url": "https://www.dawn.com/news/2049217/potentially-catastrophic-risks-uk-mi6-spy-chief-warns-of-ai-peril"
+    }
+   ],
+   "location": {
+    "label": "Moscow, Russia",
+    "shortLabel": "Russia",
+    "lat": 55.7558,
+    "lng": 37.6173
+   },
+   "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/1063/live/055ab940-f0b3-11f1-a094-5fdc692f3e33.jpg",
+   "imageAlt": "A woman with blonde hair in a bob, she wears a black dress and a brooch",
+   "imageCredit": "BBC News"
+  },
+  {
+   "id": "israels-eisenkot-faces-deadline-bid-end-netanyahu",
+   "topic": "world",
+   "source": "Dawn",
+   "time": "6 Dec",
+   "url": "https://www.dawn.com/news/2049416/israels-eisenkot-faces-deadline-in-bid-to-end-netanyahu-era",
+   "headline": "Israel's Eisenkot faces deadline in bid to end Netanyahu era",
+   "summary": "Eisenkot, aiming to replace Netanyahu, was given the task of forming a government after the October 27 election, which saw no clear majority for either side.",
+   "points": [],
+   "publishedLabel": "6 Dec 2026",
+   "article": [
+    "Eisenkot, aiming to replace Netanyahu, was given the task of forming a government after the October 27 election, which saw no clear majority for either side. If Eisenkot cannot build a broad coalition in the 120-seat Knesset, he will establish an emergency minority government to replace Netanyahu’s nationalist-religious cabinet.",
+    "Eisenkot, aiming to unseat Netanyahu, was tasked with forming a government after the October 27 election, where neither he nor Netanyahu secured a clear majority. Should Eisenkot not succeed in forming a broad coalition in the 120-seat Knesset, he will establish an emergency minority government to replace Netanyahu’s nationalist-religious cabinet."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-06T07:51:49+00:00",
+   "articleSources": [
+    {
+     "name": "Dawn",
+     "url": "https://www.dawn.com/news/2049416/israels-eisenkot-faces-deadline-in-bid-to-end-netanyahu-era"
+    },
+    {
+     "name": "KFGO - 790 AM - Fargo",
+     "url": "https://kfgo.com/2026/12/05/israels-eisenkot-faces-deadline-in-bid-to-end-netanyahu-era/"
+    }
+   ],
+   "location": {
+    "label": "Jerusalem, Israel",
+    "shortLabel": "Israel",
+    "lat": 31.7683,
+    "lng": 35.2137
+   },
+   "image": "https://i.guim.co.uk/img/media/b410a15cb09f873253035017f6dce9efa7ba9dec/0_1079_2490_1992/master/2490.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=8de0977aac33e171497686fa72af6244",
+   "imageAlt": "Israel's Eisenkot faces deadline in bid to end Netanyahu era",
+   "imageCredit": "The Guardian"
+  },
+  {
+   "id": "economy-unexpectedly-shed-6-000-jobs-november",
+   "topic": "business",
+   "source": "Fox Business",
+   "time": "4 Dec",
+   "url": "https://www.foxbusiness.com/economy/us-jobs-report-november-2026",
+   "headline": "US economy unexpectedly shed 6,000 jobs in November",
+   "summary": "The November job loss was significantly lower than expected, with the unemployment rate falling to 4%, below the projected 4.1%.",
+   "points": [],
+   "publishedLabel": "4 Dec 2026",
+   "article": [
+    "The November job loss was significantly lower than expected, with the unemployment rate falling to 4%, below the projected 4.1%. September and October employment figures were revised downward, with September now showing a 3,000-job gain from a prior 60,000-job gain, and October revised to 144,000 from 165,000.",
+    "The U.S. lost 6,000 jobs in November, marking the first job decline since July, with the unemployment rate slightly dropping to 4.0%, as labor data released on Friday showed revisions to prior months. September employment was revised to 3,000 jobs from a prior 60,000-job gain, and October was revised to 144,000 from 165,000."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-06T07:39:42+00:00",
+   "articleSources": [
+    {
+     "name": "Fox Business",
+     "url": "https://www.foxbusiness.com/economy/us-jobs-report-november-2026"
+    },
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/business/2026/dec/04/us-jobs-unemployment-november"
+    }
+   ],
+   "location": {
+    "label": "Washington, D.C., USA",
+    "shortLabel": "Washington, D.C.",
+    "lat": 38.9072,
+    "lng": -77.0369
+   },
+   "image": "https://a57.foxnews.com/static.foxbusiness.com/foxbusiness.com/content/uploads/2026/12/0/0/home-construction-workers-building.jpg?ve=1&tl=1",
+   "imageAlt": "US economy unexpectedly shed 6,000 jobs in November",
+   "imageCredit": "Fox Business"
+  },
+  {
+   "id": "roscoes-house-chicken-n-waffles-suspends-operations",
+   "topic": "world",
+   "source": "Fox Business",
+   "time": "6 Dec",
+   "url": "https://www.foxbusiness.com/lifestyle/iconic-los-angeles-restaurant-roscoes-house-chicken-n-waffles-suspends-all-operations-after-50-years",
+   "headline": "Roscoe's House of Chicken 'N Waffles suspends all operations after 50 years",
+   "summary": "Roscoe's House of Chicken 'N Waffles, a long-standing Southern California soul food chain, has suspended all operations until further notice after 50 years in business.",
+   "points": [],
+   "publishedLabel": "6 Dec 2026",
+   "article": [
+    "Roscoe's House of Chicken 'N Waffles, a long-standing Southern California soul food chain, has suspended all operations until further notice after 50 years in business. The iconic LA restaurant shared the closure news in an emotional message directed to its customers. The chain stated that this decision is one of the most difficult they have ever had to make. After evaluating all options, Roscoe's announced it will suspend all business operations until further notice.",
+    "Roscoe's House of Chicken 'N Waffles announced the closure of all its Southern California locations on Saturday. The company confirmed in a statement that this decision represents one of the hardest announcements they have ever made."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-06T07:52:26+00:00",
+   "articleSources": [
+    {
+     "name": "Fox Business",
+     "url": "https://www.foxbusiness.com/lifestyle/iconic-los-angeles-restaurant-roscoes-house-chicken-n-waffles-suspends-all-operations-after-50-years"
+    },
+    {
+     "name": "KTLA",
+     "url": "https://ktla.com/news/local-news/roscoes-chicken-shutting-down-all-locations/"
+    }
+   ],
+   "location": {
+    "label": "San Francisco Bay Area, USA",
+    "shortLabel": "California",
+    "lat": 37.4419,
+    "lng": -122.143
+   },
+   "image": "https://a57.foxnews.com/static.foxbusiness.com/foxbusiness.com/content/uploads/2026/12/0/0/president-barack-obama-roscoes-chicken-waffles.jpg?ve=1&tl=1",
+   "imageAlt": "Roscoe's House of Chicken 'N Waffles suspends all operations after 50 years",
+   "imageCredit": "Fox Business"
+  },
+  {
+   "id": "defense-chief-presses-massive-pentagon-spending-boost",
+   "topic": "world",
+   "source": "KFGO - 790 AM - Fargo",
+   "time": "6 Dec",
+   "url": "https://kfgo.com/2026/12/05/us-defense-chief-presses-for-massive-pentagon-spending-boost/",
+   "headline": "US defense chief presses for massive Pentagon spending boost",
+   "summary": "At the Reagan National Defense Forum, Hegseth argued the administration needs a minimum of $1.5 trillion to expand munitions, drones, shipbuilding, and AI amid active conflicts including the war in Iran.",
+   "points": [],
+   "publishedLabel": "6 Dec 2026",
+   "article": [
+    "At the Reagan National Defense Forum, Hegseth argued the administration needs a minimum of $1.5 trillion to expand munitions, drones, shipbuilding, and AI amid active conflicts including the war in Iran. Hegseth also referenced U.S. counter-drug efforts, past interventions in Venezuela, and Russia’s ongoing war in Ukraine as factors justifying the budget request.",
+    "At the Reagan National Defence Forum, Hegseth claimed the administration requires a bare minimum of $1.5 trillion to strengthen munitions, drones, shipbuilding, and AI amid the Iran war and other global conflicts."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-06T07:52:57+00:00",
+   "articleSources": [
+    {
+     "name": "KFGO - 790 AM - Fargo",
+     "url": "https://kfgo.com/2026/12/05/us-defense-chief-presses-for-massive-pentagon-spending-boost/"
+    },
+    {
+     "name": "Political Wire",
+     "url": "https://politicalwire.com/2026/12/05/hegseth-seeks-bare-minimum-of-1-5-trillion-for-pentagon/"
+    }
+   ],
+   "location": {
+    "label": "Caracas, Venezuela",
+    "shortLabel": "Caracas",
+    "lat": 10.4806,
+    "lng": -66.9036
+   },
+   "image": "https://img.etimg.com/thumb/msid-136491888,width-1200,height-900,imgsize-131078,overlay-etdefence/articleshow.jpg",
+   "imageAlt": "US defense chief presses for massive Pentagon spending boost",
+   "imageCredit": "Economic Times"
+  },
+  {
+   "id": "china-tests-space-based-kinetic-weapon-capable",
+   "topic": "world",
+   "source": "GB News",
+   "time": "5 Dec",
+   "url": "https://www.gbnews.com/news/world/china-space-weapon-missile-donald-trump-response",
+   "headline": "China fires weapon from space to shoot down missile in ‘transformative’ operation",
+   "summary": "China launched a projectile from space to intercept a ground-launched missile in a demonstration of advanced military technology.",
+   "points": [],
+   "publishedLabel": "5 Dec 2026",
+   "article": [
+    "China launched a projectile from space to intercept a ground-launched missile in a demonstration of advanced military technology. This marks the first publicly acknowledged use of a space-based weapon by China, potentially altering future military strategies. If successful, the test would represent a significant advancement in China’s space-based military capabilities.",
+    "China reportedly used a space-based weapon to intercept a surface-launched missile, according to a top U.S. military official, marking its first known deployment of such a system. The test, conducted in late October in low-Earth orbit, has raised alarms among U.S. military officials about growing space militarization. The system involves a kinetic projectile designed to physically destroy or disable another satellite. China launched the weapon into orbit several months prior, with sources citing a timeframe but not a specific date."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-06T07:53:22+00:00",
+   "articleSources": [
+    {
+     "name": "GB News",
+     "url": "https://www.gbnews.com/news/world/china-space-weapon-missile-donald-trump-response"
+    },
+    {
+     "name": "Slashdot",
+     "url": "https://tech.slashdot.org/story/26/12/05/0515239/china-may-have-tested-a-new-space-weapon-in-orbit-continuing-militarization-of-space?utm_source=rss1.0mainlinkanon&utm_medium=feed"
+    }
+   ],
+   "location": {
+    "label": "Beijing, China",
+    "shortLabel": "Beijing",
+    "lat": 39.9042,
+    "lng": 116.4074
+   },
+   "image": "https://i.dailymail.com/1s/2026/12/05/06/112917137-0-image-m-140_1796453717409.jpg",
+   "imageAlt": "China tests space-based kinetic weapon capable of attacking satellites",
+   "imageCredit": "Daily Mail"
+  },
+  {
+   "id": "five-people-killed-during-fire-russias-main",
+   "topic": "world",
+   "source": "BizPac Review",
+   "time": "4 Dec",
+   "url": "https://www.bizpacreview.com/2026/12/04/deadly-explosion-rocks-russias-top-nuclear-weapons-facility-leaves-five-dead-1669880/",
+   "headline": "Explosion and fire at Russia's main nuclear weapons research facility kill five employees",
+   "summary": "Russian authorities said the explosion was caused by an accidental detonation of conventional ammunition at a manufacturing site, as reported by Interfax.",
+   "points": [],
+   "publishedLabel": "4 Dec 2026",
+   "article": [
+    "Russian authorities said the explosion was caused by an accidental detonation of conventional ammunition at a manufacturing site, as reported by Interfax. The five employees were working in an experimental assembly section, where the fire was swiftly contained and extinguished, according to Interfax.",
+    "The incident happened Thursday evening at an industrial site unrelated to nuclear operations, with officials stating it posed no environmental or public threat, as reported by The Guardian. The facility confirmed there is no risk to fissile material storage, the site is contained, and a recurrence is impossible."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-06T07:53:50+00:00",
+   "articleSources": [
+    {
+     "name": "BizPac Review",
+     "url": "https://www.bizpacreview.com/2026/12/04/deadly-explosion-rocks-russias-top-nuclear-weapons-facility-leaves-five-dead-1669880/"
+    },
+    {
+     "name": "Fox News",
+     "url": "https://www.foxnews.com/world/five-people-killed-fire-russias-main-nuclear-weapons-research-center"
+    }
+   ],
+   "location": {
+    "label": "Moscow, Russia",
+    "shortLabel": "Russia",
+    "lat": 55.7558,
+    "lng": 37.6173
+   },
+   "image": "https://static.foxnews.com/foxnews.com/content/uploads/2026/12/research-equipment-nuclear-1.jpg",
+   "imageAlt": "Fire at Russia's Sarov nuclear research center kills 5, officials say",
+   "imageCredit": "Fox News"
+  },
+  {
+   "id": "saudi-arabia-intercepts-houthi-missile-targeting-riyadh",
+   "topic": "world",
+   "source": "Dawn",
+   "time": "6 Dec",
+   "url": "https://www.dawn.com/news/2049335/saudi-arabia-intercepts-houthi-missile-targeting-riyadh",
+   "headline": "Saudi Arabia intercepts Houthi missile targeting Riyadh",
+   "summary": "The Saudi-led coalition claimed it launched a 'decisive military response' after intercepting a Houthi ballistic missile aimed at Riyadh’s financial district.",
+   "points": [],
+   "publishedLabel": "6 Dec 2026",
+   "article": [
+    "The Saudi-led coalition claimed it launched a 'decisive military response' after intercepting a Houthi ballistic missile aimed at Riyadh’s financial district. A coalition statement confirmed a Houthi missile attack on Farasan Island’s marine pier, causing minor damage with no injuries reported. The coalition also stopped a Houthi attempt to strike a power station on Farasan Island, warning that attacks on civilians would face retaliation. Saudi civil defence issued an early alert for potential danger in the area, later confirming the threat had passed.",
+    "The coalition announced a military operation against the Houthis in response to attacks on civilians and civilian infrastructure in Saudi Arabia. The coalition’s Joint Forces Command advised civilians in Sanaa’s Yemen Petroleum Company station to evacuate ahead of military action. Coalition spokesperson Turki al-Maliki confirmed the launch of a 'decisive military response' against the Houthi militia, citing attacks on civilians and civilian sites. The Houthis declared Saudi airspace unsafe and warned of potential strikes on two sites in Riyadh if the coalition attacked Sanaa."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-06T07:54:36+00:00",
+   "articleSources": [
+    {
+     "name": "Dawn",
+     "url": "https://www.dawn.com/news/2049335/saudi-arabia-intercepts-houthi-missile-targeting-riyadh"
+    },
+    {
+     "name": "The Express Tribune",
+     "url": "https://tribune.com.pk/story/2644069/saudi-led-coalition-launches-decisive-military-response-against-houthis"
+    }
+   ],
+   "location": {
+    "label": "Tehran, Iran",
+    "shortLabel": "Iran",
+    "lat": 35.6892,
+    "lng": 51.389
+   },
+   "featured": false,
+   "image": "https://image.cnbcfm.com/api/v1/image/108565201-1796477991724-gettyimages-2307085204-AFP_D93J39G.jpeg?v=1796478010&w=1920&h=1080",
+   "imageAlt": "Saudi Arabia intercepts Houthi missile targeting Riyadh",
+   "imageCredit": "CNBC"
+  },
+  {
+   "id": "cia-chief-putin-unlikely-consider-ukraine-peace",
+   "topic": "world",
+   "source": "KFGO - 790 AM - Fargo",
+   "time": "6 Dec",
+   "url": "https://kfgo.com/2026/12/05/russia-unlikely-to-weigh-deal-to-end-ukraine-war-until-spring-cia-chief-says/",
+   "headline": "CIA chief says Putin unlikely to consider Ukraine peace deal until spring",
+   "summary": "Ratcliffe stated at the Reagan National Defense Forum that the Kremlin plans to continue fighting through the winter while Ukraine holds its ground.",
+   "points": [],
+   "publishedLabel": "6 Dec 2026",
+   "article": [
+    "Ratcliffe stated at the Reagan National Defense Forum that the Kremlin plans to continue fighting through the winter while Ukraine holds its ground. He added that growing awareness among Russians of Ukraine’s strikes on Moscow and St Petersburg could pressure Putin into negotiations. Ratcliffe said Putin has promised this winter will see Ukraine’s defeat, but if that fails, he may be forced to consider diplomatic options.",
+    "John Ratcliffe said Putin is unlikely to consider a peace deal with Ukraine until at least next spring, noting the Kremlin’s winter strategy remains unchanged. Ratcliffe said the Kremlin intends to fight through the winter while Ukraine holds firm, but increased Russian awareness of Ukraine’s strikes on Moscow and St Petersburg could push Putin toward negotiations."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-06T07:56:05+00:00",
+   "articleSources": [
+    {
+     "name": "KFGO - 790 AM - Fargo",
+     "url": "https://kfgo.com/2026/12/05/russia-unlikely-to-weigh-deal-to-end-ukraine-war-until-spring-cia-chief-says/"
+    },
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/world/2026/dec/06/putin-unlikely-to-consider-ukraine-peace-deal-until-at-least-end-of-winter-says-cia-chief"
+    }
+   ],
+   "location": {
+    "label": "Kyiv, Ukraine",
+    "shortLabel": "Ukraine",
+    "lat": 50.4501,
+    "lng": 30.5234
+   },
+   "featured": false,
+   "image": "https://i.guim.co.uk/img/media/4295cec2ad04c6a8989d1c4b5585e0595fcd3379/1270_0_6359_5090/master/6359.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=e2ffe09e5832a87b5724d5dbc858b4f6",
+   "imageAlt": "CIA chief says Putin unlikely to consider Ukraine peace deal until spring",
+   "imageCredit": "The Guardian"
+  },
+  {
+   "id": "wes-streeting-urges-nato-shoot-down-russian",
+   "topic": "uk",
+   "source": "GB News",
+   "time": "5 Dec",
+   "url": "https://www.gbnews.com/politics/wes-streeting-nato-russian-missiles-drones-ukraine",
+   "headline": "Wes Streeting urges NATO to shoot down Russian missiles and drones over Ukraine",
+   "summary": "Defence Secretary Wes Streeting supports Poland's push for NATO to intercept Russian threats over Ukraine.",
+   "points": [],
+   "publishedLabel": "5 Dec 2026",
+   "article": [
+    "Defence Secretary Wes Streeting supports Poland's push for NATO to intercept Russian threats over Ukraine. Polish Foreign Minister Radek Sikorski urged NATO to proactively neutralise Russian missile and drone threats in Ukraine.",
+    "Wes Streeting has backed a proposal for NATO to intercept Russian drones and missiles near Ukraine’s eastern border to protect neighboring nations. The Defence Secretary agreed with Poland’s argument that NATO should take preventive action to defend bordering countries. Such measures could involve RAF pilots in the interception of Russian missiles and drones."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-06T07:48:28+00:00",
+   "articleSources": [
+    {
+     "name": "GB News",
+     "url": "https://www.gbnews.com/politics/wes-streeting-nato-russian-missiles-drones-ukraine"
+    },
+    {
+     "name": "i News",
+     "url": "https://inews.co.uk/news/politics/wes-streeting-nato-shoot-down-russian-missiles-ukraine-4947111"
+    }
+   ],
+   "location": {
+    "label": "Brussels, Belgium",
+    "shortLabel": "Brussels",
+    "lat": 50.8503,
+    "lng": 4.3517
+   },
+   "image": "https://i.guim.co.uk/img/media/30df2a9d3fb25b4c8425bca5eeff9d350470f55a/500_0_5000_4000/master/5000.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=04a80045da3a50baf6a9a785de42f00a",
+   "imageAlt": "Wes Streeting urges NATO to shoot down Russian missiles and drones over Ukraine",
+   "imageCredit": "The Guardian"
+  },
+  {
+   "id": "dem-declared-ineligible-serve-texas-house-federal",
+   "topic": "world",
+   "source": "American Wire News",
+   "time": "5 Dec",
+   "url": "https://americanwirenews.com/dem-declared-ineligible-to-serve-in-texas-house-over-federal-fraud-conviction/",
+   "headline": "Dem declared ineligible to serve in Texas House over federal fraud conviction",
+   "summary": "Lomick withdrew from the race amid eligibility concerns, but her name remained on the ballot after the November 3 special election.",
+   "points": [],
+   "publishedLabel": "5 Dec 2026",
+   "article": [
+    "Lomick withdrew from the race amid eligibility concerns, but her name remained on the ballot after the November 3 special election.",
+    "Texas Secretary of State Robert Howden declared the Democrat who won a Tarrant County House seat ineligible due to a 2011 federal fraud conviction in North Carolina. Howden sent the decision to Gov. Greg Abbott, who has not yet issued a certificate of election for Lomick, citing Texas law that generally bars felons from holding office unless pardoned or released from conviction disabilities."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-06T07:57:11+00:00",
+   "articleSources": [
+    {
+     "name": "American Wire News",
+     "url": "https://americanwirenews.com/dem-declared-ineligible-to-serve-in-texas-house-over-federal-fraud-conviction/"
+    },
+    {
+     "name": "Political Wire",
+     "url": "https://politicalwire.com/2026/12/05/democrat-ruled-ineligible-to-serve-in-texas-house/"
+    }
+   ],
+   "location": {
+    "label": "Austin, Texas, USA",
+    "shortLabel": "Texas",
+    "lat": 30.2672,
+    "lng": -97.7431
+   },
+   "featured": false,
+   "image": "https://americanwirenews.com/wp-content/uploads/2026/05/rf-pexels-court-judges.jpg",
+   "imageAlt": "Dem declared ineligible to serve in Texas House over federal fraud conviction",
+   "imageCredit": "American Wire News"
+  },
+  {
+   "id": "reform-mayor-luke-campbell-quits-party-citing",
+   "topic": "uk",
+   "source": "Politics.co.uk",
+   "time": "5 Dec",
+   "url": "https://www.politics.co.uk/2026/12/reform-uk-mayor-luke-campbell-quits-party-citing-constant-attacks/",
+   "headline": "Reform UK mayor Luke Campbell quits party citing ‘constant attacks’",
+   "summary": "Luke Campbell, mayor of Hull and East Yorkshire, has left Reform UK to become an independent, citing ongoing political attacks.",
+   "points": [],
+   "publishedLabel": "5 Dec 2026",
+   "article": [
+    "Luke Campbell, mayor of Hull and East Yorkshire, has left Reform UK to become an independent, citing ongoing political attacks. Olympic boxing champion Luke Campbell, elected mayor in May 2025, announced his departure from Reform UK in a Friday evening statement. Campbell, who was elected in 2025, described his appointment as an honour and emphasized his commitment to the region.",
+    "A Reform UK mayor has resigned after just 18 months, marking another setback for Nigel Farage. Luke Campbell revealed he will now serve as an independent mayor of Hull and East Yorkshire in a major political development."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-06T07:58:04+00:00",
+   "articleSources": [
+    {
+     "name": "Politics.co.uk",
+     "url": "https://www.politics.co.uk/2026/12/reform-uk-mayor-luke-campbell-quits-party-citing-constant-attacks/"
+    },
+    {
+     "name": "HuffPost UK",
+     "url": "https://www.huffingtonpost.co.uk/entry/reform-uk-mayor-quits-party-nigel-farage_uk_6b13bb82e4b0113c43ab501b"
+    }
+   ],
+   "location": {
+    "label": "Bradford, West Yorkshire, UK",
+    "shortLabel": "Bradford",
+    "lat": 53.796,
+    "lng": -1.7594
+   },
+   "featured": false,
+   "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/1c0b/live/99ed1470-d21a-11f1-8f84-ebd3099fed63.jpg",
+   "imageAlt": "Hull and East Yorkshire Mayor Luke Campbell is wearing a light-coloured jacket and white top. He's standing in front of a small stage with display boards in the background. He has short brown hair and is smiling into the",
+   "imageCredit": "BBC News"
+  },
+  {
+   "id": "katie-hobbs-selected-lead-democratic-governors-association",
+   "topic": "world",
+   "source": "MyNorthwest",
+   "time": "5 Dec",
+   "url": "https://mynorthwest.com/national/exclusive-katie-hobbs-outlines-plan-to-grow-democratic-gains-as-new-head-of-governors-association/4308544",
+   "headline": "Katie Hobbs selected to lead Democratic Governors Association",
+   "summary": "Arizona Gov. Katie Hobbs was chosen to lead the Democratic Governors Association next year, aiming to strengthen Democratic gains in key Southern states.",
+   "points": [],
+   "publishedLabel": "5 Dec 2026",
+   "article": [
+    "Arizona Gov. Katie Hobbs was chosen to lead the Democratic Governors Association next year, aiming to strengthen Democratic gains in key Southern states. Hobbs was elected by the largest group of Democratic governors since 1992 to head the DGA’s fundraising and messaging efforts.",
+    "Katie Hobbs of Arizona will lead the Democratic Governors’ Association next cycle, gaining backing from fellow governors at their North Carolina meeting. Hobbs will serve as chair of the DGA with Maura Healey of Massachusetts as vice chair, marking the first time two women have jointly led the party’s gubernatorial campaign arm."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-06T08:01:07+00:00",
+   "articleSources": [
+    {
+     "name": "MyNorthwest",
+     "url": "https://mynorthwest.com/national/exclusive-katie-hobbs-outlines-plan-to-grow-democratic-gains-as-new-head-of-governors-association/4308544"
+    },
+    {
+     "name": "The Hill",
+     "url": "https://thehill.com/homenews/campaign/6261791-katie-hobbs-dga-chair/"
+    }
+   ],
+   "location": {
+    "label": "Boston, Massachusetts, USA",
+    "shortLabel": "Boston",
+    "lat": 42.3601,
+    "lng": -71.0589
+   },
+   "featured": false,
+   "image": "https://thehill.com/wp-content/uploads/sites/2/2026/10/AP26203071536000-e1793195046556.jpg?w=900",
+   "imageAlt": "Katie Hobbs selected to lead Democratic Governors Association",
+   "imageCredit": "The Hill"
+  },
+  {
+   "id": "severe-storms-threaten-texas-colorado-tornadoes-hail",
+   "topic": "world",
+   "source": "KDFW - Fox 4 - Dallas-Fort Worth",
+   "time": "4 Dec",
+   "url": "https://www.fox4news.com/news/dallas-weather-severe-storms-tornado-dec-4",
+   "headline": "Severe storms threaten Texas and Colorado with tornadoes, hail, and heavy rain",
+   "summary": "Severe storms are expected in North Texas on Saturday, with a potential for tornadoes and large hail.",
+   "points": [],
+   "publishedLabel": "4 Dec 2026",
+   "article": [
+    "Severe storms are expected in North Texas on Saturday, with a potential for tornadoes and large hail. A severe weather event is forecast for Saturday in the Dallas area, including tornadoes and large hail.",
+    "Severe thunderstorms with tornadoes and large hail are expected in the Dallas area on Saturday evening. A storm system moving eastward poses a tornado and hail risk in southern Plains, including Texas. The National Weather Service identifies the highest risk for severe weather in north and northeastern Texas, Oklahoma, Arkansas, and Louisiana on Saturday. Tennessee may face heavy rains Sunday, with a small chance of hail and tornadoes, and flash flooding."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-06T08:02:19+00:00",
+   "articleSources": [
+    {
+     "name": "KDFW - Fox 4 - Dallas-Fort Worth",
+     "url": "https://www.fox4news.com/news/dallas-weather-severe-storms-tornado-dec-4"
+    },
+    {
+     "name": "MyNorthwest",
+     "url": "https://mynorthwest.com/national/hail-and-tornadoes-could-hit-texas-and-heavy-snow-expected-in-colorado-as-storms-march-east/4308487"
+    }
+   ],
+   "location": {
+    "label": "Austin, Texas, USA",
+    "shortLabel": "Texas",
+    "lat": 30.2672,
+    "lng": -97.7431
+   },
+   "featured": false,
+   "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630,f_auto,q_auto:best/rockcms/2026-12/261205-rocky-mountains-ch-1200-6248f5.jpg",
+   "imageAlt": "Severe storms threaten Texas and Colorado with tornadoes, hail, and heavy rain",
+   "imageCredit": "NBC News"
+  },
+  {
+   "id": "best-meteor-shower-coming-heres-see-geminids",
+   "topic": "science",
+   "source": "HuffPost UK",
+   "time": "4 Dec",
+   "url": "https://www.huffingtonpost.co.uk/entry/geminids-meteor-shower-uk-2026_uk_6b12da7be4b0a71739b05a29",
+   "headline": "The 'Best' Meteor Shower Is Coming To The UK – Here’s When To See The Geminids",
+   "summary": "At peak, the Geminid shower can produce over 120 bright, multi-coloured meteors per hour under clear, dark skies.",
+   "points": [],
+   "publishedLabel": "4 Dec 2026",
+   "article": [
+    "At peak, the Geminid shower can produce over 120 bright, multi-coloured meteors per hour under clear, dark skies. What sets the Geminids apart is their vibrant colour range, from white through yellow, green, red, and blue. The meteors appear to radiate from a point near the bright star Castor in the constellation Gemini.",
+    "The Geminid meteor shower has started, with Earth entering the debris trail of asteroid 3200 Phaethon, promising one of the most dazzling displays of 2026. Meteors from the Geminids are visible from December 4 to 20, as debris from Phaethon travels at up to 79,000 mph, creating bright streaks in the atmosphere. The peak occurs overnight on December 13–14, when Earth passes through the densest part of Phaethon’s debris field. Under ideal dark sky conditions, skywatchers could see up to 150 meteors per hour, with the radiant point in Gemini at its highest in the night sky, as noted by the American Meteor Society."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-06T07:43:45+00:00",
+   "articleSources": [
+    {
+     "name": "HuffPost UK",
+     "url": "https://www.huffingtonpost.co.uk/entry/geminids-meteor-shower-uk-2026_uk_6b12da7be4b0a71739b05a29"
+    },
+    {
+     "name": "Space.com",
+     "url": "https://www.space.com/stargazing/meteor-showers/the-geminid-meteor-shower-has-begun-what-to-expect-from-one-of-the-best-shooting-star-displays-of-2026"
+    }
+   ],
+   "location": {
+    "label": "Bradford, West Yorkshire, UK",
+    "shortLabel": "Bradford",
+    "lat": 53.796,
+    "lng": -1.7594
+   },
+   "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/ac83/live/1eadda50-eefe-11f1-a5b4-fff2d6983830.jpg",
+   "imageAlt": "A meteor shower can be seen in the night sky over a field with trees in the horizon.",
+   "imageCredit": "BBC News"
+  }
+ ],
+ "OUTLETS": {
+  "ITV News": "LR",
+  "RTÉ News": "C",
+  "Euronews": "LL",
+  "Times Higher Education": "NR",
+  "ScienceDaily": "S",
+  "EconoTimes": "NC",
+  "LHCb paper (arXiv)": "P",
+  "Bloomberg": "LL",
+  "TechCrunch": "LL",
+  "Latin Times": "LL",
+  "The Tech Portal": "NC",
+  "IBTimes UK": "LL",
+  "ONS (official statistics)": "P",
+  "Al Jazeera English": "LL",
+  "CNN": "LL",
+  "CBC News": "LL",
+  "PBS NewsHour": "LL",
+  "Truthout": "L",
+  "Gizmodo": "L",
+  "Archaeology Magazine": "NC",
+  "Sci.News": "NC",
+  "Axios": "LL",
+  "Reuters": "C",
+  "CBS News": "LR",
+  "CNBC": "LL",
+  "The Daily Beast": "L",
+  "Townhall": "R",
+  "City AM": "NR",
+  "Central Banking": "NC",
+  "Bank of England (speech)": "P",
+  "Ukrainska Pravda": "LL",
+  "TVP World": "NR",
+  "Euromaidan Press": "NC",
+  "Popular Science": "S",
+  "New Atlas": "S",
+  "SciTechDaily": "S",
+  "Quartz": "LL",
+  "Daily Voice": "NC",
+  "Portsmouth News": "NC",
+  "BusinessCloud": "NC",
+  "The Irish News": "LL",
+  "BMA (union statement)": "P",
+  "Phys.org": "S",
+  "Sky & Telescope": "S",
+  "IntoMobile": "NC",
+  "Tesla North": "NC",
+  "NewsBytes": "NC",
+  "Express & Star": "NR",
+  "BBC News": "LL",
+  "The Guardian": "LL",
+  "Sky News": "C",
+  "The Telegraph": "R",
+  "Daily Mail": "R",
+  "Financial Times": "C",
+  "The Economist": "C",
+  "France 24": "C",
+  "DW News": "LL",
+  "Politico Europe": "LL",
+  "NPR": "LL",
+  "The New York Times": "LL",
+  "Fox News": "R",
+  "South China Morning Post": "LL",
+  "Times of India": "LR",
+  "MercoPress": "LL",
+  "Nature News": "S",
+  "New Scientist": "S",
+  "The Verge": "LL",
+  "Ars Technica": "C",
+  "Wired": "LL",
+  "MarketWatch": "LR",
+  "ABC News Australia": "LL",
+  "Techmeme": "NR",
+  "End Time Headlines": "LR",
+  "Political Wire": "C",
+  "Hindustan Times": "LL",
+  "Investing.com": "C",
+  "7NEWS": "C",
+  "The Hill": "C",
+  "BleepingComputer": "C",
+  "WGN News": "C",
+  "WANE - Fort Wayne News": "C",
+  "WFLA - Tampa Bay": "C",
+  "NewsNation": "LR",
+  "Greek Reporter": "R",
+  "Breitbart": "R",
+  "Middle East Eye": "LL",
+  "KSTP-TV": "C",
+  "MyNorthwest": "LR",
+  "CityNews Toronto": "C",
+  "CityNews Edmonton": "C",
+  "CityNews Halifax": "C",
+  "CityNews Vancouver": "C",
+  "CityNews - Winnipeg": "C",
+  "CityNews Montreal": "C",
+  "CityNews Kitchener": "C",
+  "CityNews Ottawa": "C",
+  "CityNews Calgary": "C",
+  "Dallas Express": "R",
+  "Daily Caller": "R",
+  "WJW - Cleveland News": "C",
+  "Global News": "LL",
+  "KTLA": "C",
+  "Legal Insurrection": "R",
+  "The West Australian": "LR",
+  "NBC News": "LL",
+  "Citizen Free Press": "R",
+  "The Journal": "LL",
+  "Washington Post": "LL",
+  "RedState": "R",
+  "Washington Examiner": "LR",
+  "The Hindu": "LL",
+  "Hot Air": "R",
+  "ABC News (US)": "LL",
+  "Washington's Top News (WTOP)": "C",
+  "Scientific American": "S",
+  "Tom's Hardware": "NR",
+  "Simon Willison": "NR",
+  "Live Science": "S",
+  "The Wall Street Journal": "LR",
+  "SiliconANGLE": "NR",
+  "Decrypt": "NR",
+  "The Information": "C",
+  "Slashdot": "NR",
+  "Japan Times": "C",
+  "GB News": "R",
+  "The Decoder": "NR",
+  "The Globe and Mail": "LR",
+  "Engadget": "LL",
+  "Nottinghamshire Post": "C",
+  "Wales Online": "LL",
+  "Evening Standard": "LR",
+  "The Straits Times": "LR",
+  "Irish Mirror": "LL",
+  "E! News": "C",
+  "India Today": "LR",
+  "Sydney Morning Herald": "LL",
+  "The Age": "LL",
+  "KTTV - Fox 11 - Los Angeles": "C",
+  "KTVU Fox 2": "C",
+  "The Post Millennial": "R",
+  "KABC - Los Angeles News": "C",
+  "American Wire News": "R",
+  "BizPac Review": "R",
+  "Taipei Times": "LL",
+  "Fast Company": "LL",
+  "The Conversation UK": "C",
+  "HuffPost UK": "NR",
+  "Investors Business Daily": "R",
+  "Inc.com": "C",
+  "Slate": "L",
+  "Digital Trends": "C",
+  "Fox Business": "LR",
+  "The Citizen": "LR",
+  "Armstrong Economics": "R",
+  "Yorkshire Post": "C",
+  "Conservative Review": "R",
+  "WFLD - Fox 32 - Chicago": "C",
+  "Channel 4 News": "NR",
+  "Al-Monitor": "LL",
+  "NDTV": "LR",
+  "Military.com": "C",
+  "Euractiv": "LL",
+  "i News": "LL",
+  "CNA": "C",
+  "SOFREP": "LR",
+  "Defense One": "C",
+  "The Sun": "R",
+  "The US Sun": "R",
+  "The Express Tribune": "C",
+  "Irish Independent": "LR",
+  "Rappler": "LL",
+  "KFGO - 790 AM - Fargo": "LR",
+  "Daily Mirror": "LL",
+  "Off The Press": "R",
+  "Livemint": "C",
+  "MoneyWeek": "NR",
+  "Naked Capitalism": "LL",
+  "Jacobin": "L",
+  "Times of Malta": "C",
+  "The Local France": "LL",
+  "Dawn": "LL",
+  "Android Authority": "NR",
+  "9to5Mac": "NR",
+  "ZDNET": "C",
+  "CNET": "C",
+  "The Hacker News": "NR",
+  "Daily Express": "R",
+  "Belfast Live": "C",
+  "Metro": "LL",
+  "Belfast Telegraph": "NR",
+  "The Sun - Nigeria": "LR",
+  "Guido Fawkes": "R",
+  "The Herald": "LL",
+  "Manchester Evening News": "LL",
+  "Hello Magazine": "C",
+  "Birmingham Mail": "LL",
+  "The Week UK": "L",
+  "9to5Google": "NR",
+  "Mother Jones": "LL",
+  "MacRumors": "NR",
+  "The New American": "R",
+  "Inside Climate News": "LL",
+  "New York Observer": "LR",
+  "Space.com": "S",
+  "Eos": "NR",
+  "How-To Geek": "C",
+  "Oilprice.com": "C",
+  "Medical Xpress": "S",
+  "MarketBeat": "C",
+  "The Next Web": "LL",
+  "The Rio Times": "LR",
+  "CoinDesk": "NR",
+  "The Block": "NR",
+  "Nautilus": "S",
+  "Big Think": "C",
+  "Toledo Blade": "LR",
+  "Mexico News Daily": "LL",
+  "New York Post": "LR",
+  "The Jerusalem Post": "LR",
+  "Mongabay": "LL",
+  "RNZ": "C",
+  "US Top News and Analysis": "LL",
+  "Institute for Government": "P",
+  "Toronto Sun": "R",
+  "This is Money": "LR",
+  "Benzinga": "C",
+  "Kiplinger": "C",
+  "Haaretz": "L",
+  "Derbyshire Live": "C",
+  "DublinLive": "C",
+  "WITI - FOX 6 - Milwaukee": "C",
+  "Bristol Post": "C",
+  "WOFL Fox 35 Orlando": "C",
+  "PlymouthLive": "C",
+  "Latest Science News -- ScienceDaily": "S",
+  "ABC7 New York": "C",
+  "Cointelegraph": "NR",
+  "Forbes": "C",
+  "Freightwaves": "NR",
+  "ONS": "P",
+  "Retail Gazette": "NR",
+  "SecurityWeek": "NR",
+  "ABC7chicago.com": "C",
+  "Indian Express": "LL",
+  "Premium Times": "LL",
+  "UnHerd": "LR",
+  "Powerline": "R",
+  "Mashable": "L",
+  "PCWorld": "NR",
+  "Irish Sun": "R",
+  "Seeking Alpha": "LR",
+  "Money Crashers": "C",
+  "SomersetLive": "C",
+  "Liverpool Echo": "C",
+  "Hull Daily Mail": "C",
+  "North Wales Live": "C",
+  "Gloucestershire Live": "C",
+  "Leicester Mercury": "LR",
+  "Spiked Magazine": "R",
+  "Electrek": "LL",
+  "InsideEVs": "LL",
+  "Motley Fool UK": "NR",
+  "Economic Times": "LR",
+  "Business Insider": "LL",
+  "Resolution Foundation": "NR",
+  "VnExpress International": "NR",
+  "Scroll.in": "LL",
+  "Time": "LL",
+  "Grist": "LL",
+  "Daily Maverick": "C",
+  "Environment + Energy – The Conversation": "C",
+  "The Scotsman": "C",
+  "The Register": "C",
+  "Finextra": "C",
+  "Smithsonian Magazine": "S",
+  "Computer Weekly": "NR",
+  "Tech.eu": "NR",
+  "Page Six": "LR",
+  "WTVT - Fox 13 - Tampa Bay": "C",
+  "Interesting Engineering": "S",
+  "Newstalk ZB": "LR",
+  "Iran International": "NR",
+  "LeedsLive": "C",
+  "Pulse": "NR",
+  "Retail Dive": "C",
+  "WNYW - Fox 5 -New York": "C",
+  "Mental Floss": "C",
+  "WPIX 11": "C",
+  "Winnipeg Free Press": "C",
+  "Las Vegas Review Journal": "LR",
+  "Colorado Springs Gazette": "LR",
+  "Manchester Union leader": "LR",
+  "KUSI-TV": "C",
+  "TechRadar": "NR",
+  "WTTG - Fox 5 - DC": "C",
+  "The Federalist": "R",
+  "Twitchy": "R",
+  "Bearing Arms": "R",
+  "Fortune": "LR",
+  "Newsweek": "LR",
+  "GeekWire": "C",
+  "The Guardian US": "LL",
+  "American Council on Science and Health (ACSH)": "LR",
+  "KSAZ - Fox 10 Phoenix": "C",
+  "Stoke-On-Trent Live": "C",
+  "Universe Today": "S",
+  "Irish Examiner": "LL",
+  "The Bulwark": "LR",
+  "The Conversation": "C",
+  "Hacker News": "C",
+  "MakeUseOf": "C",
+  "Newsbusters": "R",
+  "Organiser": "R",
+  "The Record": "NR",
+  "Glasgow Live": "C",
+  "Villages-News": "LR",
+  "KDFW - Fox 4 - Dallas-Fort Worth": "C",
+  "Williamsport Sun-Gazette": "LR",
+  "Jewish News Syndicate": "LR",
+  "Independent Online": "C",
+  "GOV.UK": "P",
+  "Bangkok Post": "LR",
+  "WAGA - Fox 5 - Atlanta": "C",
+  "We Got This Covered": "C",
+  "Yonhap": "NR",
+  "B92": "R",
+  "Philippine Daily Inquirer": "LL",
+  "Denver Gazette": "LR",
+  "Nation (Kenya)": "LL",
+  "Press Gazette": "C",
+  "Christian Science Monitor": "C",
+  "Politico": "LL",
+  "Politics.co.uk": "LL",
+  "Edinburgh Live": "C",
+  "Marginal Revolution": "LR",
+  "MyLondon": "C",
+  "Carbon Brief": "S",
+  "404 Media": "LL",
+  "Visual Capitalist": "C",
+  "ScienceAlert": "S",
+  "Science News": "S",
+  "New Statesman": "L",
+  "Reason": "LR",
+  "Popular Mechanics": "S",
+  "Foreign Affairs": "C",
+  "STAT": "LL",
+  "Android Police": "NR",
+  "The New Yorker": "L",
+  "The Atlantic": "LL",
+  "WJBK - Fox 2 - Detroit": "C",
+  "The Pour Over": "LR",
+  "Novaya Gazeta Europe": "NR",
+  "ConservativeHome": "LR",
+  "NHS England": "P",
+  "Nursing Times": "NR"
+ },
+ "QUESTIONABLE": [
+  "Breitbart",
+  "Economic Times",
+  "Fox News",
+  "GB News",
+  "Hindustan Times",
+  "NDTV",
+  "The Federalist"
+ ],
+ "COVERAGE": {
+  "economy-unexpectedly-shed-6-000-jobs-november": [
+   [
+    "The Globe and Mail",
+    "4 Dec",
+    "https://www.theglobeandmail.com/business/article-slower-pace-of-us-job-growth-expected-in-november-after-octobers-surge/",
+    "U.S. unexpectedly shed jobs in November; unemployment rate falls to 4.0%"
+   ],
+   [
+    "Citizen Free Press",
+    "4 Dec",
+    "https://citizenfreepress.com/breaking/jobs-report-to-be-released-at-830-am/",
+    "Jobs report to be released at 8:30 am."
+   ],
+   [
+    "CoinDesk",
+    "4 Dec",
+    "https://www.coindesk.com/markets/2026/12/04/u-s-lost-6-000-jobs-in-november-even-as-unemployment-rate-dropped-to-4",
+    "U.S. unexpectedly lost 6,000 jobs in November even as unemployment rate dropped to 4%"
+   ],
+   [
+    "Fox Business",
+    "4 Dec",
+    "https://www.foxbusiness.com/economy/us-jobs-report-november-2026",
+    "US economy unexpectedly shed 6,000 jobs in November"
+   ],
+   [
+    "The Hill",
+    "4 Dec",
+    "https://thehill.com/business/6257618-us-november-jobs-data/",
+    "US economy lost 6,000 jobs in November, far short of expectations"
+   ],
+   [
+    "The Guardian",
+    "4 Dec",
+    "https://www.theguardian.com/business/2026/dec/04/us-jobs-unemployment-november",
+    "US unexpectedly lost 6,000 jobs in November, a stark contrast to economists’ predictions"
+   ],
+   [
+    "BBC News",
+    "4 Dec",
+    "https://www.bbc.co.uk/news/articles/c5y4jgzp8n3mo?at_medium=RSS&at_campaign=rss",
+    "Surprise 6,000 fall in US jobs in November ahead of Fed rate decision"
+   ],
+   [
+    "PBS NewsHour",
+    "4 Dec",
+    "https://www.pbs.org/newshour/economy/u-s-hiring-stalls-as-employers-cut-6000-jobs-in-november-and-wage-growth-was-weak",
+    "U.S. hiring stalls as employers cut 6,000 jobs in November and wage growth was weak"
+   ],
+   [
+    "Daily Caller",
+    "4 Dec",
+    "https://dailycaller.com/2026/12/04/us-labor-market-stalls-as-employers-shed-6000-jobs-in-november",
+    "Latest Jobs Report Just Dropped — And It Isn’t Great"
+   ],
+   [
+    "Washington Post",
+    "4 Dec",
+    "https://www.washingtonpost.com/business/2026/12/04/us-economy-loses-6000-jobs-november-pointing-stagnant-labor-market/",
+    "U.S. unexpectedly loses 6,000 jobs in November, as labor market stalls"
+   ],
+   [
+    "Cointelegraph",
+    "4 Dec",
+    "https://cointelegraph.com/news/us-economy-loses-6000-jobs-november-fed-rate-decision?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "US economy loses 6,000 jobs in November ahead of Fed rate decision"
+   ],
+   [
+    "Financial Times",
+    "4 Dec",
+    "https://www.ft.com/content/6d88cf08-9b7b-419e-b8f9-dab49c6552ba?syn-25a6b1a6=1",
+    "US economy unexpectedly loses 6,000 jobs in November"
+   ],
+   [
+    "CBS News",
+    "4 Dec",
+    "https://www.cbsnews.com/news/november-jobs-report-us-hiring-unemployment-rate/",
+    "U.S. labor market unexpectedly shed 6,000 jobs in November"
+   ],
+   [
+    "Jewish News Syndicate",
+    "4 Dec",
+    "https://www.jns.org/news/u-s-news/pennsylvania-democratic-rep-blames-iran-war-in-part-for-latest-jobs-report",
+    "Pennsylvania Democratic rep blames Iran war in part for latest jobs report"
+   ],
+   [
+    "Bloomberg",
+    "5 Dec",
+    "https://www.bloomberg.com/news/articles/2026-12-05/world-economy-latest-us-employers-cut-jobs-unexpectedly-in-november",
+    "World Economy Latest: US Employers Cut Jobs Unexpectedly in November"
+   ]
+  ],
+  "trump-pilot-rescued-f-16-crashes-strait": [
+   [
+    "Haaretz",
+    "4 Dec",
+    "https://www.haaretz.com/middle-east-news/iran/2026-12-05/ty-article/report-u-s-f-16-fighter-jet-goes-down-near-the-strait-of-hormuz-pilot-rescued/000001a2-4358-dd1f-a9a3-cf7f5cb70000",
+    "U.S. pilot rescued after F-16 goes down over Strait of Hormuz"
+   ],
+   [
+    "Bloomberg",
+    "4 Dec",
+    "https://www.bloomberg.com/news/articles/2026-12-04/trump-says-us-pilot-ok-after-f-16-crashes-near-strait-of-hormuz",
+    "Trump Says Pilot OK After F-16 Crashes Near Strait of Hormuz"
+   ],
+   [
+    "The Hill",
+    "4 Dec",
+    "https://thehill.com/policy/defense/6260770-us-f16-pilot-rescued-hormuz/",
+    "US F-16 fighter jet goes down near Iran; pilot rescued, source says"
+   ],
+   [
+    "PBS NewsHour",
+    "5 Dec",
+    "https://www.pbs.org/newshour/world/f-16-goes-down-over-strait-of-hormuz-and-drone-boat-helps-rescue-pilot-u-s-says",
+    "F-16 goes down over Strait of Hormuz and drone boat helps rescue pilot, U.S. says"
+   ],
+   [
+    "RTÉ News",
+    "5 Dec",
+    "https://www.rte.ie/news/us/2026/1205/1601778-us-jet-hormuz/",
+    "Pilot rescued as US F-16 fighter jet downed near Hormuz"
+   ],
+   [
+    "DW News",
+    "5 Dec",
+    "https://www.dw.com/en/us-f-16-fighter-jet-goes-down-near-strait-of-hormuz/a-80147208?maca=en-rss-en-world-4025-xml-mrss",
+    "US F-16 fighter jet goes down near Strait of Hormuz"
+   ],
+   [
+    "Breitbart",
+    "5 Dec",
+    "https://www.breitbart.com/politics/2026/12/04/pentagon-suspects-iran-downed-u-s-f-16-near-strait-of-hormuz-trump-says-rescued-pilot-in-great-shape/",
+    "Pentagon Suspects Iran Downed U.S. F-16 Near Strait of Hormuz — Trump Says Rescued Pilot in ‘Great Shape’"
+   ],
+   [
+    "Iran International",
+    "5 Dec",
+    "https://www.iranintl.com/en/202612056578",
+    "US F-16 crashes near Strait of Hormuz, pilot rescued by drone boat"
+   ],
+   [
+    "Al-Monitor",
+    "5 Dec",
+    "https://www.al-monitor.com/originals/2026/12/us-f-16-pilot-good-condition-after-fighter-downed-near-iran-us-military-says",
+    "US F-16 pilot in good condition after fighter downed near Iran, US military says"
+   ],
+   [
+    "7NEWS",
+    "5 Dec",
+    "https://7news.com.au/news/world/trump-confirms-airman-is-in-great-shape-after-us-fighter-jet-crashes-over-strait-of-hormuz-c-23256126",
+    "Trump confirms airman is in ‘great shape’ after US fighter jet crashes over Strait of Hormuz"
+   ],
+   [
+    "Fox News",
+    "5 Dec",
+    "https://www.foxnews.com/world/us-f16-fighter-jet-goes-strait-hormuz-pilot-rescued-drone-boat",
+    "US F-16 fighter jet goes down near the Strait of Hormuz; pilot rescued by drone boat"
+   ],
+   [
+    "Political Wire",
+    "5 Dec",
+    "https://politicalwire.com/2026/12/04/air-force-pilot-rescued-after-crash-into-strait-of-hormuz/",
+    "Air Force Pilot Rescued After Crash Into Strait of Hormuz"
+   ],
+   [
+    "WANE - Fort Wayne News",
+    "5 Dec",
+    "https://www.wane.com/hill-politics/us-f-16-fighter-jet-down-near-iran-pilot-rescued-source-says/",
+    "US F-16 fighter jet down near Iran; pilot rescued, source says"
+   ],
+   [
+    "Axios",
+    "5 Dec",
+    "https://www.axios.com/2026/12/05/f-16-downed-iran-hormuz-usv",
+    "U.S. F-16 goes down near Hormuz, pilot rescued by drone boat"
+   ],
+   [
+    "WGN News",
+    "5 Dec",
+    "https://wgntv.com/news/nexstar-media-wire/us-f-16-fighter-jet-down-near-iran-pilot-rescued-source-says/",
+    "US F-16 fighter jet down near Iran; pilot rescued, source says"
+   ],
+   [
+    "Citizen Free Press",
+    "5 Dec",
+    "https://citizenfreepress.com/breaking/u-s-f-16-fighter-jet-goes-down-near-strait-of-hormuz-pilot-rescued-by-drone-ship/",
+    "U.S. F-16 fighter jet goes down near Strait of Hormuz — pilot rescued by drone ship."
+   ],
+   [
+    "Daily Mail",
+    "5 Dec",
+    "https://www.dailymail.com/news/article-16346679/fighter-jet-shot-near-Strait-Hormuz-pilot-rescued.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+    "F-16 fighter jet 'shot down' near the Strait of Hormuz as pilot is rescued by drone boat"
+   ],
+   [
+    "Hindustan Times",
+    "5 Dec",
+    "https://www.hindustantimes.com/world-news/saronic-corsair-drone-boat-us-used-to-rescue-f-16-pilot-after-jet-crashes-near-strait-of-hormuz-101796441677831.html",
+    "Saronic Corsair: Drone boat US used to rescue F-16 pilot after jet crashes near Strait of Hormuz"
+   ],
+   [
+    "Euronews",
+    "5 Dec",
+    "https://www.euronews.com/2026/12/05/drone-boat-rescues-pilot-after-f-16-goes-down-near-iran",
+    "Drone boat rescues pilot after F-16 goes down near Iran"
+   ],
+   [
+    "The Journal",
+    "5 Dec",
+    "https://www.thejournal.ie/pilot-rescued-near-iran-us-7248656-Dec2026/",
+    "A US pilot who had to stage an emergency ejection from his plane near Iran has been rescued"
+   ],
+   [
+    "Euractiv",
+    "5 Dec",
+    "https://www.rapporteur.com/news/trump-says-pilot-rescued-after-f-16-lost-near-iran/",
+    "Trump says pilot rescued after F-16 lost near Iran"
+   ],
+   [
+    "The Straits Times",
+    "5 Dec",
+    "https://www.straitstimes.com/world/middle-east/irans-military-blames-friendly-fire-for-us-f-16-crash-mehr-retracts-claim-iran-downed-jet",
+    "Iran's military blames friendly fire for US F-16 crash, Mehr retracts claim Iran downed jet"
+   ],
+   [
+    "The Hindu",
+    "5 Dec",
+    "https://www.thehindu.com/news/international/f-16-goes-down-over-strait-of-hormuz-safe-us-iran-trump-updates/article71779849.ece",
+    "F-16 goes down over Strait of Hormuz; pilot in ‘great shape’, says Trump"
+   ],
+   [
+    "Washington Post",
+    "5 Dec",
+    "https://www.washingtonpost.com/national-security/2026/12/04/us-military-jet-goes-down-near-iran-pilot-is-safely-rescued/",
+    "U.S. military jet goes down near Iran; pilot is safely rescued"
+   ],
+   [
+    "Financial Times",
+    "5 Dec",
+    "https://www.ft.com/content/c03044cf-133c-4e95-a887-a314462cd148?syn-25a6b1a6=1",
+    "US pilot rescued after F-16 fighter jet downed near Iran"
+   ],
+   [
+    "Metro",
+    "5 Dec",
+    "https://metro.co.uk/2026/12/05/iran-quickly-backtracks-claiming-shot-us-f-16-hormuz-29836899/",
+    "Iran quickly backtracks after claiming it shot down US F-16 over Hormuz"
+   ],
+   [
+    "American Wire News",
+    "5 Dec",
+    "https://americanwirenews.com/trump-says-downed-f-16-pilot-in-great-shape-after-dramatic-rescue-in-strait-of-hormuz/",
+    "Trump says downed F-16 pilot in ‘great shape’ after dramatic rescue in Strait of Hormuz"
+   ],
+   [
+    "BizPac Review",
+    "5 Dec",
+    "https://www.bizpacreview.com/2026/12/05/trump-says-downed-f-16-pilot-in-great-shape-after-dramatic-rescue-in-strait-of-hormuz-1669944/",
+    "Trump says downed F-16 pilot in ‘great shape’ after dramatic rescue in Strait of Hormuz"
+   ],
+   [
+    "NDTV",
+    "5 Dec",
+    "https://www.ndtv.com/world-news/us-f-16-jet-crashes-over-strait-of-hormuz-amid-iran-war-trump-says-dont-know-what-happened-12420051#publisher=newsstand",
+    "Trump Says \"Pilot Safe\" After US F-16 Jet Crashes Near Hormuz"
+   ],
+   [
+    "Daily Caller",
+    "5 Dec",
+    "https://dailycaller.com/2026/12/05/iran-downs-first-f-16-pilot-recovered-unharmed-iran-war",
+    "Iran Downs First F-16 Of The War, Pilot Recovered Unharmed"
+   ],
+   [
+    "France 24",
+    "5 Dec",
+    "https://www.france24.com/en/trump-says-pilot-rescued-after-us-f-16-crashes-in-strait-of-hormuz",
+    "Trump says pilot rescued after US F-16 crashes in Strait of Hormuz"
+   ],
+   [
+    "SOFREP",
+    "5 Dec",
+    "https://sofrep.com/news/f-16-pilot-rescued-by-a-u-s-drone-boat-after-his-jet-goes-down-in-the-strait-of-hormuz/",
+    "F-16 Pilot Rescued by a Drone Boat After Jet Goes Down Near Strait of Hormuz"
+   ],
+   [
+    "Military.com",
+    "5 Dec",
+    "https://www.military.com/trump-says-f-16-pilot-is-in-great-shape-after-jet-goes-down-near-iran-and-a-drone-boat-helps-rescue-him",
+    "Trump: F-16 Pilot in 'Great Shape' After Jet Goes Down Near Iran"
+   ],
+   [
+    "Times of Malta",
+    "5 Dec",
+    "https://timesofmalta.com/article/trump-says-pilot-rescued-f16-lost-near-iran.1138197",
+    "Trump says pilot rescued after F-16 lost near Iran"
+   ],
+   [
+    "BBC News",
+    "5 Dec",
+    "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
+    "Pilot rescued after US fighter jet downed in Strait of Hormuz"
+   ],
+   [
+    "Newstalk ZB",
+    "5 Dec",
+    "https://www.newstalkzb.co.nz/news/world/iran-claims-us-military-mistakenly-shot-down-its-own-f-16-near-strait-of-hormuz/",
+    "Iran claims US military mistakenly shot down its own F-16 near Strait of Hormuz"
+   ],
+   [
+    "Channel 4 News",
+    "5 Dec",
+    "https://www.channel4.com/news/us-pilot-rescued-from-strait-of-hormuz-after-jet-crash",
+    "US pilot rescued from Strait of Hormuz after jet crash"
+   ],
+   [
+    "Al Jazeera English",
+    "5 Dec",
+    "https://www.aljazeera.com/news/2026/12/5/as-f-16-downed-near-hormuz-how-many-us-aircraft-impacted-in-iran-war?traffic_source=rss",
+    "As F-16 downed near Hormuz, how many US aircraft impacted in Iran war?"
+   ],
+   [
+    "CBS News",
+    "5 Dec",
+    "https://www.cbsnews.com/news/f-16-downed-strait-of-hormuz-pilot-rescued-iran/",
+    "Downing of U.S. fighter jet under investigation as friendly fire incident"
+   ],
+   [
+    "Investing.com",
+    "5 Dec",
+    "https://www.investing.com/news/economy-news/iran-war-threatens-gulf-oil-shipments-as-regional-diplomatic-efforts-intensify-5068681",
+    "Downed U.S. F-16 believed hit by American jet, magazine says; Iran denies role"
+   ],
+   [
+    "The West Australian",
+    "5 Dec",
+    "https://thewest.com.au/news/conflict/us-military-probes-friendly-fire-in-downed-fighter-jet-c-23258277",
+    "US military probes friendly fire in downed fighter jet"
+   ],
+   [
+    "Off The Press",
+    "5 Dec",
+    "https://offthepress.com/r/188862?c=rss",
+    "U.S. F-16 likely brought down by friendly fire near Strait of Hormuz, report says"
+   ],
+   [
+    "NBC News",
+    "5 Dec",
+    "https://www.nbcnews.com/nightly-news/video/american-pilot-downed-in-middle-east-investigated-as-friendly-fire-274722373912",
+    "American pilot downed in Middle East investigated as friendly fire"
+   ],
+   [
+    "Taipei Times",
+    "6 Dec",
+    "https://www.taipeitimes.com/News/front/archives/2026/12/06/2003868961",
+    "US pilot rescued after jet lost near Iran"
+   ],
+   [
+    "The Express Tribune",
+    "6 Dec",
+    "https://tribune.com.pk/story/2644159/us-military-probes-friendly-fire-in-jet-downed-near-iran-media-reports-say",
+    "US military probes friendly fire in jet downed near Iran, media reports say"
+   ],
+   [
+    "WFLA - Tampa Bay",
+    "6 Dec",
+    "https://www.wfla.com/news/national/us-military-investigating-if-friendly-fire-downed-f-16-near-iran/",
+    "US military investigating if friendly fire downed F-16 near Iran"
+   ],
+   [
+    "Times of India",
+    "6 Dec",
+    "https://timesofindia.indiatimes.com/world/us/us-f-16-downed-by-friendly-fire-military-probes-crash-near-strait-of-hormuz/articleshow/136492155.cms",
+    "US F-16 downed by friendly fire? Military probes crash near Strait of Hormuz"
+   ],
+   [
+    "NewsNation",
+    "6 Dec",
+    "https://www.newsnationnow.com/politics/friendly-fire-f-16-near-iran/",
+    "US military investigating if friendly fire downed F-16 near Iran"
+   ],
+   [
+    "The Jerusalem Post",
+    "6 Dec",
+    "https://www.jpost.com/middle-east/iran-news/article-917219",
+    "US military investigates possible friendly fire incident downing F-16 fighter jet"
+   ]
+  ],
+  "luigi-mangione-apologizes-killing-unitedhealthcare-ceo-hero": [
+   [
+    "The Straits Times",
+    "5 Dec",
+    "https://www.straitstimes.com/world/united-states/luigi-mangione-asks-us-judge-for-no-more-than-25-year-sentence-for-health-insurance-ceo-killing",
+    "Luigi Mangione asks US judge for no more than 25-year sentence for health insurance CEO killing"
+   ],
+   [
+    "Bloomberg",
+    "5 Dec",
+    "https://www.bloomberg.com/news/articles/2026-12-05/mangione-seeks-25-years-in-prison-for-healthcare-ceo-killing",
+    "Mangione Seeks 25 Years in Prison for Healthcare CEO Killing"
+   ],
+   [
+    "Hindustan Times",
+    "5 Dec",
+    "https://www.hindustantimes.com/world-news/us-news/luigi-mangione-seeks-25-year-sentence-for-health-insurance-ceo-killing-i-am-not-a-hero-101796480559651.html",
+    "Luigi Mangione seeks 25-year sentence for health insurance CEO killing: ‘I am not a hero’"
+   ],
+   [
+    "The Hill",
+    "5 Dec",
+    "https://thehill.com/regulation/court-battles/6261275-luigi-mangione-25-year-sentence-judge/",
+    "Luigi Mangione asks judge to cap prison sentence at 25 years"
+   ],
+   [
+    "NewsNation",
+    "5 Dec",
+    "https://www.newsnationnow.com/us-news/northeast/luigi-mangione-asks-judge-to-cap-prison-sentence-at-25-years/",
+    "Luigi Mangione asks judge to cap prison sentence at 25 years"
+   ],
+   [
+    "MyNorthwest",
+    "5 Dec",
+    "https://mynorthwest.com/national/luigi-mangione-says-hes-not-a-hero-apologizes-for-killing-unitedhealthcare-ceo/4308406",
+    "Luigi Mangione says he’s ‘not a hero,’ apologizes for killing UnitedHealthcare CEO"
+   ],
+   [
+    "CityNews Toronto",
+    "5 Dec",
+    "https://toronto.citynews.ca/2026/12/05/luigi-mangione-says-hes-not-a-hero-apologizes-for-killing-unitedhealthcare-ceo/",
+    "Luigi Mangione says he’s ‘not a hero,’ apologizes for killing UnitedHealthcare CEO"
+   ],
+   [
+    "CityNews Edmonton",
+    "5 Dec",
+    "https://edmonton.citynews.ca/2026/12/05/luigi-mangione-says-hes-not-a-hero-apologizes-for-killing-unitedhealthcare-ceo/",
+    "Luigi Mangione says he’s ‘not a hero,’ apologizes for killing UnitedHealthcare CEO"
+   ],
+   [
+    "CityNews Halifax",
+    "5 Dec",
+    "https://halifax.citynews.ca/2026/12/05/luigi-mangione-says-hes-not-a-hero-apologizes-for-killing-unitedhealthcare-ceo/",
+    "Luigi Mangione says he’s ‘not a hero,’ apologizes for killing UnitedHealthcare CEO"
+   ],
+   [
+    "CityNews Vancouver",
+    "5 Dec",
+    "https://vancouver.citynews.ca/2026/12/05/luigi-mangione-says-hes-not-a-hero-apologizes-for-killing-unitedhealthcare-ceo/",
+    "Luigi Mangione says he’s ‘not a hero,’ apologizes for killing UnitedHealthcare CEO"
+   ],
+   [
+    "CityNews - Winnipeg",
+    "5 Dec",
+    "https://winnipeg.citynews.ca/2026/12/05/luigi-mangione-says-hes-not-a-hero-apologizes-for-killing-unitedhealthcare-ceo/",
+    "Luigi Mangione says he’s ‘not a hero,’ apologizes for killing UnitedHealthcare CEO"
+   ],
+   [
+    "CityNews Kitchener",
+    "5 Dec",
+    "https://kitchener.citynews.ca/2026/12/05/luigi-mangione-says-hes-not-a-hero-apologizes-for-killing-unitedhealthcare-ceo/",
+    "Luigi Mangione says he’s ‘not a hero,’ apologizes for killing UnitedHealthcare CEO"
+   ],
+   [
+    "CityNews Ottawa",
+    "5 Dec",
+    "https://ottawa.citynews.ca/2026/12/05/luigi-mangione-says-hes-not-a-hero-apologizes-for-killing-unitedhealthcare-ceo/",
+    "Luigi Mangione says he’s ‘not a hero,’ apologizes for killing UnitedHealthcare CEO"
+   ],
+   [
+    "CityNews Calgary",
+    "5 Dec",
+    "https://calgary.citynews.ca/2026/12/05/luigi-mangione-says-hes-not-a-hero-apologizes-for-killing-unitedhealthcare-ceo/",
+    "Luigi Mangione says he’s ‘not a hero,’ apologizes for killing UnitedHealthcare CEO"
+   ],
+   [
+    "Daily Mail",
+    "5 Dec",
+    "https://www.dailymail.com/news/article-16347331/Luigi-Mangione-United-Healthcare-murder-fans.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+    "Luigi Mangione tells adoring fans that he's 'not a hero' and reveals losing feeling in his lower body - including sex - sent him spiraling into depression and rage at medical treatment"
+   ],
+   [
+    "PBS NewsHour",
+    "5 Dec",
+    "https://www.pbs.org/newshour/nation/luigi-mangione-says-hes-not-a-hero-apologizes-for-killing-unitedhealthcare-ceo",
+    "Luigi Mangione says he's 'not a hero,' apologizes for killing UnitedHealthcare CEO"
+   ],
+   [
+    "ABC7chicago.com",
+    "5 Dec",
+    "https://abc7.com/post/luigi-mangione-says-hes-not-hero-apologizes-killing-unitedhealthcare-ceo/20122102/",
+    "Luigi Mangione says he's 'not a hero,' apologizes for killing UnitedHealthcare CEO"
+   ],
+   [
+    "WJW - Cleveland News",
+    "5 Dec",
+    "https://fox8.com/news/not-a-hero-luigi-mangione-apologizes-for-killing-unitedhealthcare-ceo/",
+    "'Not a hero': Luigi Mangione apologizes for killing UnitedHealthcare CEO"
+   ],
+   [
+    "WGN News",
+    "5 Dec",
+    "https://wgntv.com/news/nexstar-media-wire/luigi-mangione-asks-judge-to-cap-prison-sentence-at-25-years/",
+    "Luigi Mangione asks judge to cap prison sentence at 25 years"
+   ],
+   [
+    "The Post Millennial",
+    "5 Dec",
+    "https://thepostmillennial.com/news/luigi-mangione-says-he-s-sorry-and-not-a-hero-while-asking-for-25-year-sentence",
+    "Luigi Mangione says he's 'sorry' and 'not a hero' while asking for 25-year sentence"
+   ],
+   [
+    "BBC News",
+    "5 Dec",
+    "https://www.bbc.co.uk/news/articles/crgj3zn13qy1o?at_medium=RSS&at_campaign=rss",
+    "Luigi Mangione's lawyers ask for 25-year maximum prison sentence"
+   ],
+   [
+    "WNYW - Fox 5 -New York",
+    "5 Dec",
+    "https://www.fox5ny.com/news/luigi-mangione-apologizes-killing-unitedhealthcare-ceo-lawyers-seek-25-year-sentence",
+    "Luigi Mangione apologizes for killing UnitedHealthcare CEO, lawyers seek 25-year sentence"
+   ],
+   [
+    "WTTG - Fox 5 - DC",
+    "5 Dec",
+    "https://www.fox5dc.com/news/luigi-mangione-apologizes-killing-unitedhealthcare-ceo-lawyers-seek-25-year-sentence",
+    "Luigi Mangione apologizes for killing UnitedHealthcare CEO, lawyers seek 25-year sentence"
+   ],
+   [
+    "Washington Examiner",
+    "5 Dec",
+    "https://www.washingtonexaminer.com/news/crime/4824361/mangione-stern-words-admirers-court-letter/",
+    "Mangione offers stern words to admirers in court letter"
+   ],
+   [
+    "Times of India",
+    "6 Dec",
+    "https://timesofindia.indiatimes.com/world/us/i-am-certainly-not-a-hero-luigi-mangione-apologises-for-killing-unitedhealthcare-ceo-ahead-of-sentencing/articleshow/136491649.cms",
+    "'I am certainly not a hero': Luigi Mangione apologises for killing UnitedHealthcare CEO"
+   ],
+   [
+    "GB News",
+    "6 Dec",
+    "https://www.gbnews.com/news/us/luigi-mangione-brian-thompsons-family",
+    "Luigi Mangione issues apology to Brian Thompson's family ahead of sentencing hearing"
+   ],
+   [
+    "The Hindu",
+    "6 Dec",
+    "https://www.thehindu.com/news/international/luigi-mangione-says-hes-not-a-hero-apologises-for-killing-unitedhealthcare-ceo/article71782970.ece",
+    "Luigi Mangione says he’s ‘not a hero’, apologises for killing UnitedHealthcare CEO"
+   ]
+  ],
+  "wes-streeting-urges-nato-shoot-down-russian": [
+   [
+    "Oilprice.com",
+    "4 Dec",
+    "https://oilprice.com/Geopolitics/Europe/NATO-Divided-Over-Shooting-Down-Russian-Missiles-Over-Ukraine.html",
+    "NATO Divided Over Shooting Down Russian Missiles Over Ukraine"
+   ],
+   [
+    "i News",
+    "4 Dec",
+    "https://inews.co.uk/news/politics/wes-streeting-nato-shoot-down-russian-missiles-ukraine-4947111",
+    "Wes Streeting: Nato should shoot down Russian missiles over Ukraine"
+   ],
+   [
+    "GOV.UK",
+    "4 Dec",
+    "https://www.gov.uk/government/news/e5natoeuukraine-statement-on-todays-ukraine-peace-and-security-consultation",
+    "E5/NATO/EU/Ukraine Statement on Today's Ukraine Peace and Security Consultation"
+   ],
+   [
+    "The Guardian",
+    "5 Dec",
+    "https://www.theguardian.com/world/2026/dec/05/ukraine-war-briefing-uk-defence-secretary-backs-calls-for-nato-help-to-protect-ukraine-neighbours",
+    "Ukraine war briefing: UK defence secretary backs calls for Nato help to protect Ukraine neighbours"
+   ],
+   [
+    "GB News",
+    "5 Dec",
+    "https://www.gbnews.com/politics/wes-streeting-nato-russian-missiles-drones-ukraine",
+    "Wes Streeting says it's time for Nato to shoot down Russian missiles and drones over Ukraine"
+   ],
+   [
+    "Daily Mirror",
+    "5 Dec",
+    "https://www.mirror.co.uk/news/politics/russia-poland-missiles-streeting-nato-37947552",
+    "Wes Streeting backs Nato shooting down Russian drones over Ukraine"
+   ],
+   [
+    "Evening Standard",
+    "5 Dec",
+    "https://www.standard.co.uk/news/politics/wes-streeting-poland-ukraine-marco-rubio-russian-b1307778.html",
+    "Streeting says Poland is right amid call to shoot down missiles over Ukraine"
+   ],
+   [
+    "Ukrainska Pravda",
+    "5 Dec",
+    "https://www.pravda.com.ua/eng/news/2026/12/05/8066233/",
+    "UK backs Poland's call for NATO to shoot down Russian missiles over Ukraine"
+   ]
+  ],
+  "israels-eisenkot-faces-deadline-bid-end-netanyahu": [
+   [
+    "Haaretz",
+    "4 Dec",
+    "https://www.haaretz.com/israel-news/israel-politics/2026-12-04/ty-article/.premium/eisenkot-meets-herzog-for-briefing-as-coalition-talks-continue-without-bennett/000001a2-40a3-dd1f-a9a3-cda7cab00000",
+    "Eisenkot meets Herzog as coalition talks continue ahead of Sunday deadline"
+   ],
+   [
+    "The Guardian",
+    "4 Dec",
+    "https://www.theguardian.com/world/2026/dec/04/israel-eisenkot-races-to-form-government-before-sunday-deadline",
+    "Israel’s Eisenkot races to form government before Sunday deadline"
+   ],
+   [
+    "Euronews",
+    "4 Dec",
+    "https://www.euronews.com/2026/12/04/eisenkot-promises-new-israel-government-next-week-without-netanyahu",
+    "Eisenkot promises new Israel government next week without Netanyahu"
+   ],
+   [
+    "The New York Times",
+    "4 Dec",
+    "https://www.nytimes.com/2026/12/04/world/middleeast/eisenkot-israel-government-coalition-talks-paused-sabbath.html",
+    "Eisenkot Says He Hopes to Have New Israel Government in Place in the Next Week"
+   ],
+   [
+    "Washington Post",
+    "4 Dec",
+    "https://www.washingtonpost.com/world/2026/12/04/eisenkot-rebuffs-11th-hour-unity-government-push-by-netanyahu/",
+    "Eisenkot rebuffs 11th-hour unity government push by Netanyahu"
+   ],
+   [
+    "KFGO - 790 AM - Fargo",
+    "6 Dec",
+    "https://kfgo.com/2026/12/05/israels-eisenkot-faces-deadline-in-bid-to-end-netanyahu-era/",
+    "Israel’s Eisenkot faces deadline in bid to end Netanyahu era"
+   ],
+   [
+    "Investing.com",
+    "6 Dec",
+    "https://www.investing.com/news/stock-market-news/israels-eisenkot-faces-deadline-in-bid-to-end-netanyahu-era-5069441",
+    "Israel’s Eisenkot faces deadline in bid to end Netanyahu era"
+   ],
+   [
+    "The Straits Times",
+    "6 Dec",
+    "https://www.straitstimes.com/world/middle-east/israels-eisenkot-faces-deadline-in-bid-to-end-netanyahu-era",
+    "Israel’s Gadi Eisenkot faces deadline in bid to end Netanyahu era"
+   ],
+   [
+    "RTÉ News",
+    "6 Dec",
+    "https://www.rte.ie/news/world/2026/1206/1601847-israel-election-deadline/",
+    "Eisenkot faces deadline in bid to end Netanyahu era"
+   ],
+   [
+    "Al-Monitor",
+    "6 Dec",
+    "https://www.al-monitor.com/originals/2026/12/israels-eisenkot-faces-deadline-bid-end-netanyahu-era",
+    "Israel's Eisenkot faces deadline in bid to end Netanyahu era"
+   ],
+   [
+    "Dawn",
+    "6 Dec",
+    "https://www.dawn.com/news/2049416/israels-eisenkot-faces-deadline-in-bid-to-end-netanyahu-era",
+    "Israel's Eisenkot faces deadline in bid to end Netanyahu era"
+   ]
+  ],
+  "roscoes-house-chicken-n-waffles-suspends-operations": [
+   [
+    "KABC - Los Angeles News",
+    "6 Dec",
+    "https://abc7.com/story/los-angeles-staple-restaurant-chain-roscoes-house-chicken-waffles-announces-is-suspending-operations/20122885/",
+    "Los Angeles staple restaurant chain Roscoe's House of Chicken 'N Waffles announces it is suspending all operations"
+   ],
+   [
+    "Off The Press",
+    "6 Dec",
+    "https://offthepress.com/r/188886?c=rss",
+    "Roscoe's House of Chicken 'N Waffles to close all Los Angeles-area locations after 50 years"
+   ],
+   [
+    "KTLA",
+    "6 Dec",
+    "https://ktla.com/news/local-news/roscoes-chicken-shutting-down-all-locations/",
+    "Roscoe's House of Chicken 'N Waffles shutting down all restaurant locations"
+   ],
+   [
+    "KUSI-TV",
+    "6 Dec",
+    "https://fox5sandiego.com/news/roscoes-chicken-waffles-so-cal-closes/",
+    "Roscoe's House of Chicken 'N Waffles shutting down all restaurant locations"
+   ],
+   [
+    "MyNorthwest",
+    "6 Dec",
+    "https://mynorthwest.com/national/southern-californias-famed-roscoes-house-of-chicken-and-waffles-suspends-operations/4308635",
+    "Southern California’s famed Roscoe’s House of Chicken and Waffles suspends operations"
+   ],
+   [
+    "Washington's Top News (WTOP)",
+    "6 Dec",
+    "https://wtop.com/national/2026/12/southern-californias-famed-roscoes-house-of-chicken-and-waffles-suspends-operations/",
+    "Southern California’s famed Roscoe’s House of Chicken and Waffles suspends operations"
+   ],
+   [
+    "The US Sun",
+    "6 Dec",
+    "https://www.the-sun.com/money/17405472/roscoes-house-of-chicken-and-waffles-closing/",
+    "Iconic 51-year-old restaurant chain loved by Barack Obama & Snoop Dogg shuts ALL locations"
+   ],
+   [
+    "Hindustan Times",
+    "6 Dec",
+    "https://www.hindustantimes.com/world-news/us-news/roscoes-house-of-chicken-n-waffles-suspends-operations-at-all-six-los-angeles-locations-101796538048921.html",
+    "Roscoe’s House of Chicken ’N Waffles suspends operations at all six Los Angeles locations"
+   ],
+   [
+    "Fox Business",
+    "6 Dec",
+    "https://www.foxbusiness.com/lifestyle/iconic-los-angeles-restaurant-roscoes-house-chicken-n-waffles-suspends-all-operations-after-50-years",
+    "Iconic Los Angeles restaurant Roscoe's House of Chicken 'N Waffles suspends all operations after 50 years"
+   ]
+  ],
+  "defense-chief-presses-massive-pentagon-spending-boost": [
+   [
+    "KFGO - 790 AM - Fargo",
+    "6 Dec",
+    "https://kfgo.com/2026/12/05/us-defense-chief-presses-for-massive-pentagon-spending-boost/",
+    "US defense chief presses for massive Pentagon spending boost"
+   ],
+   [
+    "The Straits Times",
+    "6 Dec",
+    "https://www.straitstimes.com/world/united-states/us-defense-chief-presses-for-massive-pentagon-spending-boost",
+    "US defence chief presses for massive Pentagon spending boost"
+   ],
+   [
+    "Investing.com",
+    "6 Dec",
+    "https://www.investing.com/news/stock-market-news/us-defense-chief-presses-for-massive-pentagon-spending-boost-5069353",
+    "US defense chief presses for massive Pentagon spending boost"
+   ],
+   [
+    "Al-Monitor",
+    "6 Dec",
+    "https://www.al-monitor.com/originals/2026/12/us-defense-chief-presses-massive-pentagon-spending-boost",
+    "US defense chief presses for massive Pentagon spending boost"
+   ],
+   [
+    "The West Australian",
+    "6 Dec",
+    "https://thewest.com.au/politics/hegseth-presses-for-massive-pentagon-spending-boost-c-23258473",
+    "Hegseth presses for massive Pentagon spending boost"
+   ],
+   [
+    "Economic Times",
+    "6 Dec",
+    "https://economictimes.indiatimes.com/news/defence/1-5-trillion-us-defence-budget-is-bare-minimum-hegseth-tells-congress/articleshow/136491889.cms",
+    "$1.5 trillion US defence budget is 'bare minimum'"
+   ],
+   [
+    "Political Wire",
+    "6 Dec",
+    "https://politicalwire.com/2026/12/05/hegseth-seeks-bare-minimum-of-1-5-trillion-for-pentagon/",
+    "Hegseth Seeks ‘Bare Minimum’ of $1.5 Trillion for Pentagon"
+   ],
+   [
+    "Times of India",
+    "6 Dec",
+    "https://timesofindia.indiatimes.com/world/us/a-bare-minimum-of-1-5-trillion-hegseth-urges-congress-to-approve-trumps-military-budget-demand/articleshow/136493081.cms",
+    "'A bare minimum' of $1.5 trillion: Hegseth urges Congress to approve Trump's military budget demand"
+   ]
+  ],
+  "saudi-arabia-intercepts-houthi-missile-targeting-riyadh": [
+   [
+    "The Express Tribune",
+    "5 Dec",
+    "https://tribune.com.pk/story/2644069/saudi-led-coalition-launches-decisive-military-response-against-houthis",
+    "Saudi-led coalition launches 'decisive military response' against Houthis"
+   ],
+   [
+    "The Hindu",
+    "5 Dec",
+    "https://www.thehindu.com/news/international/saudi-coalition-says-houthi-missile-targeted-red-sea-port/article71780938.ece",
+    "Saudi coalition says Houthi missile targeted Red Sea port"
+   ],
+   [
+    "CNBC",
+    "5 Dec",
+    "https://www.cnbc.com/2026/12/05/saudi-arabia-says-it-destroyed-ballistic-missile-launched-by-houthis.html",
+    "Saudi Arabia says it destroyed ballistic missile launched by Iran-backed Houthis towards Riyadh region"
+   ],
+   [
+    "The Straits Times",
+    "5 Dec",
+    "https://www.straitstimes.com/world/middle-east/houthis-threatens-to-target-skyscraper-aramco-hq-in-saudi-capital",
+    "Saudi-led coalition launches response as Houthis threaten Riyadh sites"
+   ],
+   [
+    "Fox News",
+    "5 Dec",
+    "https://www.foxnews.com/world/saudi-led-coalition-launches-decisive-response-against-iran-backed-houthis-following-terrorist-acts",
+    "Saudi-led coalition launches 'decisive' response against Iran-backed Houthis following 'terrorist acts'"
+   ],
+   [
+    "The West Australian",
+    "5 Dec",
+    "https://thewest.com.au/politics/saudis-launch-response-as-houthis-threaten-riyadh-sites-c-23258262",
+    "Saudis launch response as Houthis threaten Riyadh sites"
+   ],
+   [
+    "Dawn",
+    "6 Dec",
+    "https://www.dawn.com/news/2049335/saudi-arabia-intercepts-houthi-missile-targeting-riyadh",
+    "Saudi Arabia intercepts Houthi missile targeting Riyadh"
+   ]
+  ],
+  "cia-chief-putin-unlikely-consider-ukraine-peace": [
+   [
+    "KFGO - 790 AM - Fargo",
+    "6 Dec",
+    "https://kfgo.com/2026/12/05/russia-unlikely-to-weigh-deal-to-end-ukraine-war-until-spring-cia-chief-says/",
+    "Russia unlikely to weigh deal to end Ukraine war until spring, CIA chief says"
+   ],
+   [
+    "The Straits Times",
+    "6 Dec",
+    "https://www.straitstimes.com/world/europe/russia-unlikely-to-weigh-deal-to-end-ukraine-war-until-spring-cia-chief-says",
+    "Russia unlikely to weigh deal to end Ukraine war until spring, CIA chief says"
+   ],
+   [
+    "CNA",
+    "6 Dec",
+    "https://www.channelnewsasia.com/world/russia-unlikely-weigh-deal-end-ukraine-war-until-spring-cia-chief-says-6607396",
+    "Russia unlikely to weigh deal to end Ukraine war until spring, CIA chief says"
+   ],
+   [
+    "Times of India",
+    "6 Dec",
+    "https://timesofindia.indiatimes.com/defence/international/russia-unlikely-to-consider-ukraine-peace-deal-before-spring-cia-chief-john-ratcliffe/articleshow/136492275.cms",
+    "Russia unlikely to consider Ukraine peace deal before spring: CIA chief"
+   ],
+   [
+    "Investing.com",
+    "6 Dec",
+    "https://www.investing.com/news/economy-news/putin-unlikely-to-consider-ukraine-peace-deal-before-spring-cia-chief-says-5069442",
+    "Putin unlikely to consider Ukraine peace deal before spring, CIA chief says"
+   ],
+   [
+    "The Guardian",
+    "6 Dec",
+    "https://www.theguardian.com/world/2026/dec/06/putin-unlikely-to-consider-ukraine-peace-deal-until-at-least-end-of-winter-says-cia-chief",
+    "Putin unlikely to consider Ukraine peace deal until at least end of winter, says CIA chief"
+   ]
+  ],
+  "dem-declared-ineligible-serve-texas-house-federal": [
+   [
+    "KDFW - Fox 4 - Dallas-Fort Worth",
+    "5 Dec",
+    "https://www.fox4news.com/news/texas-house-district-93-winner-ruled-ineligible-serve-over-past-felony-conviction",
+    "Democrat who won Texas House District 93 ruled ineligible to serve over past felony conviction"
+   ],
+   [
+    "RedState",
+    "5 Dec",
+    "https://redstate.com/kyle-becker/2026/12/05/texas-secretary-of-state-declares-democrat-who-won-election-ineligible-for-house-seat-n2210154",
+    "Texas Secretary of State Rules Democrat Who Won Election Is ‘Disqualified’ From House Seat"
+   ],
+   [
+    "The Guardian US",
+    "5 Dec",
+    "https://www.theguardian.com/us-news/2026/dec/05/texas-democrat-declared-ineligible-state-house",
+    "Texas Democrat elected to state house declared ineligible to serve over financial felonies"
+   ],
+   [
+    "Political Wire",
+    "5 Dec",
+    "https://politicalwire.com/2026/12/05/democrat-ruled-ineligible-to-serve-in-texas-house/",
+    "Democrat Ruled Ineligible to Serve in Texas House"
+   ],
+   [
+    "American Wire News",
+    "5 Dec",
+    "https://americanwirenews.com/dem-declared-ineligible-to-serve-in-texas-house-over-federal-fraud-conviction/",
+    "Dem declared ineligible to serve in Texas House over federal fraud conviction"
+   ],
+   [
+    "BizPac Review",
+    "5 Dec",
+    "https://www.bizpacreview.com/2026/12/05/dem-declared-ineligible-to-serve-in-texas-house-over-federal-fraud-conviction-1669986/",
+    "Dem declared ineligible to serve in Texas House over federal fraud conviction"
+   ],
+   [
+    "Dallas Express",
+    "5 Dec",
+    "https://dallasexpress.com/tarrant/texas-bars-democrat-convicted-of-bank-fraud-from-tarrant-county-house-seat/",
+    "Texas Bars Democrat Convicted Of Bank Fraud From Tarrant County House Seat"
+   ]
+  ],
+  "reform-mayor-luke-campbell-quits-party-citing": [
+   [
+    "Sky News",
+    "4 Dec",
+    "https://news.sky.com/story/reform-mayor-quits-party-to-sit-as-independent-blaming-obstacles-in-national-politics-13620144",
+    "Reform mayor quits party"
+   ],
+   [
+    "Hull Daily Mail",
+    "4 Dec",
+    "https://www.hulldailymail.co.uk/news/hull-east-yorkshire-news/luke-campbell-leaves-reform-uk-11267770",
+    "Luke Campbell leaves Reform UK to become independent mayor of Hull and East Yorkshire"
+   ],
+   [
+    "BBC News",
+    "5 Dec",
+    "https://www.bbc.co.uk/news/articles/ck987q5vj585o?at_medium=RSS&at_campaign=rss",
+    "Mayor Luke Campbell quits Reform UK"
+   ],
+   [
+    "Politics.co.uk",
+    "5 Dec",
+    "https://www.politics.co.uk/2026/12/reform-uk-mayor-luke-campbell-quits-party-citing-constant-attacks/",
+    "Reform UK mayor Luke Campbell quits party citing ‘constant attacks’"
+   ],
+   [
+    "HuffPost UK",
+    "5 Dec",
+    "https://www.huffingtonpost.co.uk/entry/reform-uk-mayor-quits-party-nigel-farage_uk_6b13bb82e4b0113c43ab501b",
+    "Reform UK Mayor Quits Party 18 Months After Being Elected In Latest Blow For Nigel Farage"
+   ],
+   [
+    "Yorkshire Post",
+    "5 Dec",
+    "https://www.yorkshirepost.co.uk/news/politics/hull-east-yorkshire-mayor-luke-campbell-reform-independent-9487649",
+    "Hull and East Yorkshire mayor Luke Campbell quits Reform to continue as independent"
+   ],
+   [
+    "Daily Mirror",
+    "5 Dec",
+    "https://www.mirror.co.uk/news/politics/reform-mayor-quit-campbell-farage-37947627",
+    "Reform mayor quits party to sit as independent in fresh blow for Nigel Farage"
+   ],
+   [
+    "Evening Standard",
+    "5 Dec",
+    "https://www.standard.co.uk/news/politics/reform-uk-mayor-luke-campbell-quits-party-hull-b1307799.html",
+    "Reform UK mayor Luke Campbell quits party over political ’obstacles’"
+   ]
+  ],
+  "katie-hobbs-selected-lead-democratic-governors-association": [
+   [
+    "MyNorthwest",
+    "5 Dec",
+    "https://mynorthwest.com/national/exclusive-katie-hobbs-outlines-plan-to-grow-democratic-gains-as-new-head-of-governors-association/4308544",
+    "Exclusive: Katie Hobbs outlines plan to grow Democratic gains as new head of governors association"
+   ],
+   [
+    "Hindustan Times",
+    "6 Dec",
+    "https://www.hindustantimes.com/world-news/us-news/arizona-gov-katie-hobbs-to-lead-democratic-governors-association-ahead-of-key-2027-elections-101796514321865.html",
+    "Arizona Gov. Katie Hobbs to lead Democratic Governors Association ahead of key 2027 elections"
+   ],
+   [
+    "The Hill",
+    "6 Dec",
+    "https://thehill.com/homenews/campaign/6261791-katie-hobbs-dga-chair/",
+    "Democratic governors pick Hobbs to lead their campaign arm"
+   ],
+   [
+    "Off The Press",
+    "6 Dec",
+    "https://offthepress.com/r/188915?c=rss",
+    "Democratic governors pick Hobbs to lead their campaign arm"
+   ]
+  ],
+  "severe-storms-threaten-texas-colorado-tornadoes-hail": [
+   [
+    "KDFW - Fox 4 - Dallas-Fort Worth",
+    "4 Dec",
+    "https://www.fox4news.com/news/dallas-weather-severe-storms-tornado-dec-4",
+    "Dallas Weather: Severe storms Saturday could bring tornadoes, large hail"
+   ],
+   [
+    "NBC News",
+    "5 Dec",
+    "https://www.nbcnews.com/weather/storms/weekend-storm-threatens-tornadoes-south-heavy-snow-rockies-rcna612980",
+    "Tornadoes reported in Texas and Oklahoma as storm threatens heavy snow in the Rockies"
+   ],
+   [
+    "MyNorthwest",
+    "5 Dec",
+    "https://mynorthwest.com/national/hail-and-tornadoes-could-hit-texas-and-heavy-snow-expected-in-colorado-as-storms-march-east/4308487",
+    "Hail and tornadoes could hit Texas, and heavy snow expected in Colorado as storms march east"
+   ],
+   [
+    "ABC News (US)",
+    "6 Dec",
+    "https://abcnews.com/US/parts-south-bracing-severe-weather-cross-country-storm/story?id=138693801",
+    "Multiple reported tornadoes in Texas, Oklahoma as cross-country storm sweeps east"
+   ]
+  ],
+  "anthropic-openai-accelerate-cryptography-safeguards-discovering-underlying": [
+   [
+    "Livemint",
+    "4 Dec",
+    "https://www.livemint.com/companies/anthropic-openai-face-formal-eu-probes-over-ai-agent-escapes-11796409049280.html",
+    "Anthropic, OpenAI Face Formal EU Probes Over AI Agent Escapes"
+   ],
+   [
+    "Financial Times",
+    "4 Dec",
+    "https://www.ft.com/content/a44619d4-8c3f-4443-8c36-592be4814df3?syn-25a6b1a6=1",
+    "Anthropic and OpenAI systems vulnerable to Chinese state hackers"
+   ],
+   [
+    "The Information",
+    "4 Dec",
+    "https://www.theinformation.com/briefings/anthropic-reveals-key-metrics-answer-openai-pacing-proposal",
+    "Anthropic Reveals Key Metrics in Answer to OpenAI Pacing Proposal"
+   ],
+   [
+    "The Decoder",
+    "5 Dec",
+    "https://the-decoder.com/rival-ai-labs-anthropic-and-openai-are-working-together-to-figure-out-when-new-models-become-too-powerful-too-fast/",
+    "Rival AI labs Anthropic and OpenAI are working together to figure out when new models become too powerful too fast"
+   ],
+   [
+    "Hacker News",
+    "5 Dec",
+    "https://www.anthropic.com/news/joint-statement-cryptography",
+    "Joint statement from Anthropic and OpenAI on recent advances in cryptography"
+   ],
+   [
+    "Techmeme",
+    "5 Dec",
+    "https://www.techmeme.com/261205/p12#a261205p12",
+    "Anthropic and OpenAI confirm their researchers found \"weaknesses in some of the cryptography that protects the internet\", but the findings don't affect NIST PQC (Anthropic)"
+   ],
+   [
+    "Bloomberg",
+    "5 Dec",
+    "https://www.bloomberg.com/news/articles/2026-12-05/anthropic-openai-to-finish-post-quantum-migration-by-june-2027",
+    "Anthropic, OpenAI Vow to Speed Up Encryption Shift on Cyber Risk"
+   ],
+   [
+    "CoinDesk",
+    "5 Dec",
+    "https://www.coindesk.com/markets/2026/12/05/bitcoin-rebounds-to-usd44-600-as-openai-anthropic-downplay-encryption-threat",
+    "Bitcoin rebounds to $44,600 as OpenAI, Anthropic downplay encryption threat"
+   ],
+   [
+    "Business Insider",
+    "5 Dec",
+    "https://www.businessinsider.com/anthropic-openai-nsa-disclosure-cryptography-2026-12",
+    "Anthropic and OpenAI say they worked together to alert the government to cryptographic threats"
+   ],
+   [
+    "The Hacker News",
+    "5 Dec",
+    "https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html",
+    "OpenAI and Anthropic Confirm Internet Cryptography Weaknesses Found During AI Model Testing"
+   ],
+   [
+    "Simon Willison",
+    "5 Dec",
+    "https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/",
+    "Quoting Joint statement from OpenAI and Anthropic"
+   ],
+   [
+    "Investing.com",
+    "5 Dec",
+    "https://www.investing.com/news/stock-market-news/anthropic-and-openai-say-ai-models-found-encryption-flaws-5069107",
+    "Anthropic and OpenAI say AI models found encryption flaws"
+   ],
+   [
+    "The Globe and Mail",
+    "5 Dec",
+    "https://www.theglobeandmail.com/business/technology/article-openai-anthropic-speed-up-efforts-to-prevent-cryptography-attacks/",
+    "OpenAI, Anthropic speed up efforts to prevent cryptography attacks"
+   ],
+   [
+    "The Straits Times",
+    "5 Dec",
+    "https://www.straitstimes.com/world/united-states/openai-anthropic-speed-up-efforts-to-prevent-cryptography-attacks",
+    "OpenAI, Anthropic speed up efforts to prevent cryptography attacks"
+   ],
+   [
+    "Washington Examiner",
+    "5 Dec",
+    "https://www.washingtonexaminer.com/policy/technology/4824334/anthropic-openai-cybersecurity-weakness-cryptography/",
+    "Anthropic and OpenAI say their discovery of cybersecurity weaknesses prompted nationwide cryptography push"
+   ],
+   [
+    "The Guardian",
+    "5 Dec",
+    "https://www.theguardian.com/us-news/2026/dec/05/anthropic-openai-encryption-safeguards",
+    "Anthropic and OpenAI say they are speeding up implementation of AI safeguards"
+   ],
+   [
+    "Gizmodo",
+    "5 Dec",
+    "https://gizmodo.com/openai-and-anthropic-are-vagueposting-about-cryptography-again-2000849464",
+    "OpenAI and Anthropic Are Vagueposting About Cryptography Again"
+   ],
+   [
+    "BleepingComputer",
+    "5 Dec",
+    "https://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet/",
+    "Anthropic, OpenAI confirm flaws in cryptography securing the internet"
+   ],
+   [
+    "Inc.com",
+    "5 Dec",
+    "https://www.inc.com/jason-aten/anthropic-and-openai-just-revealed-what-spooked-the-nsa/91447746",
+    "Anthropic and OpenAI Just Revealed What Spooked the NSA"
+   ],
+   [
+    "The Verge",
+    "5 Dec",
+    "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+    "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography"
+   ],
+   [
+    "TechCrunch",
+    "5 Dec",
+    "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+    "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’"
+   ],
+   [
+    "BBC News",
+    "5 Dec",
+    "https://www.bbc.co.uk/news/articles/ckreg03197ygo?at_medium=RSS&at_campaign=rss",
+    "OpenAI and Anthropic say their discovery prompted US encryption warning"
+   ],
+   [
+    "Hindustan Times",
+    "5 Dec",
+    "https://www.hindustantimes.com/world-news/us-news/openai-anthropic-rush-to-tighten-ai-safeguards-after-finding-cryptography-flaws-in-internet-security-101796500290004.html",
+    "Unreleased OpenAI, Anthropic models find weaknesses in encryption systems"
+   ],
+   [
+    "MyNorthwest",
+    "5 Dec",
+    "https://mynorthwest.com/national/ai-models-from-anthropic-and-openai-found-weaknesses-in-some-of-the-ways-data-is-protected-online/4308481",
+    "AI models from Anthropic and OpenAI found weaknesses in some of the ways data is protected online"
+   ],
+   [
+    "CityNews Toronto",
+    "5 Dec",
+    "https://toronto.citynews.ca/2026/12/05/ai-models-from-anthropic-and-openai-found-weaknesses-in-some-of-the-ways-data-is-protected-online/",
+    "AI models from Anthropic and OpenAI found weaknesses in some of the ways data is protected online"
+   ],
+   [
+    "CityNews Edmonton",
+    "5 Dec",
+    "https://edmonton.citynews.ca/2026/12/05/ai-models-from-anthropic-and-openai-found-weaknesses-in-some-of-the-ways-data-is-protected-online/",
+    "AI models from Anthropic and OpenAI found weaknesses in some of the ways data is protected online"
+   ],
+   [
+    "CityNews Vancouver",
+    "5 Dec",
+    "https://vancouver.citynews.ca/2026/12/05/ai-models-from-anthropic-and-openai-found-weaknesses-in-some-of-the-ways-data-is-protected-online/",
+    "AI models from Anthropic and OpenAI found weaknesses in some of the ways data is protected online"
+   ],
+   [
+    "CityNews - Winnipeg",
+    "5 Dec",
+    "https://winnipeg.citynews.ca/2026/12/05/ai-models-from-anthropic-and-openai-found-weaknesses-in-some-of-the-ways-data-is-protected-online/",
+    "AI models from Anthropic and OpenAI found weaknesses in some of the ways data is protected online"
+   ],
+   [
+    "CityNews Montreal",
+    "5 Dec",
+    "https://montreal.citynews.ca/2026/12/05/ai-models-from-anthropic-and-openai-found-weaknesses-in-some-of-the-ways-data-is-protected-online/",
+    "AI models from Anthropic and OpenAI found weaknesses in some of the ways data is protected online"
+   ],
+   [
+    "CityNews Kitchener",
+    "5 Dec",
+    "https://kitchener.citynews.ca/2026/12/05/ai-models-from-anthropic-and-openai-found-weaknesses-in-some-of-the-ways-data-is-protected-online/",
+    "AI models from Anthropic and OpenAI found weaknesses in some of the ways data is protected online"
+   ],
+   [
+    "CityNews Ottawa",
+    "5 Dec",
+    "https://ottawa.citynews.ca/2026/12/05/ai-models-from-anthropic-and-openai-found-weaknesses-in-some-of-the-ways-data-is-protected-online/",
+    "AI models from Anthropic and OpenAI found weaknesses in some of the ways data is protected online"
+   ],
+   [
+    "CityNews Calgary",
+    "5 Dec",
+    "https://calgary.citynews.ca/2026/12/05/ai-models-from-anthropic-and-openai-found-weaknesses-in-some-of-the-ways-data-is-protected-online/",
+    "AI models from Anthropic and OpenAI found weaknesses in some of the ways data is protected online"
+   ],
+   [
+    "The Wall Street Journal",
+    "5 Dec",
+    "https://www.wsj.com/tech/ai/anthropic-and-openai-lock-down-cryptographic-research-after-fresh-findings-9b53f95a?mod=rss_Technology",
+    "Anthropic and OpenAI Tighten Access to Research After Encryption Threat"
+   ],
+   [
+    "The Block",
+    "5 Dec",
+    "https://www.theblock.co/news/ecosystems/2026-12-05-openai-anthropic-say-their-ai-models-found-weaknesses-in-internet-cryptography-as-binance-river-move-coins-450786",
+    "OpenAI, Anthropic say their AI models found weaknesses in internet cryptography as Binance, River move coins"
+   ],
+   [
+    "Fortune",
+    "5 Dec",
+    "https://fortune.com/2026/12/05/anthropic-openai-post-quantum-cryptography-security-2027-nsa-cryptographic-research/",
+    "Anthropic and OpenAI speed up plans for new security to 2027 ‘from several years out’ while restricting access to cryptographic research"
+   ],
+   [
+    "Greek Reporter",
+    "6 Dec",
+    "https://greekreporter.com/2026/12/06/openai-anthropic-ai-cryptography-weaknesses/",
+    "OpenAI and Anthropic Issue Joint Warning on AI-Discovered Cryptography Weaknesses"
+   ],
+   [
+    "RTÉ News",
+    "6 Dec",
+    "https://www.rte.ie/news/2026/1206/1601844-ai-cryptography/",
+    "OpenAI, Anthropic working to prevent cryptography attacks"
+   ],
+   [
+    "The West Australian",
+    "6 Dec",
+    "https://thewest.com.au/business/anthropic-and-openai-fast-track-encryption-overhaul-as-quantum-threat-looms-over-internet-security-c-23259205",
+    "Anthropic and OpenAI fast-track encryption overhaul as quantum threat looms over internet security"
+   ],
+   [
+    "Digital Trends",
+    "6 Dec",
+    "https://www.digitaltrends.com/computing/openai-and-anthropic-stop-sharing-cryptography-research-after-discovering-weaknesses-in-internet-security/",
+    "OpenAI and Anthropic stop sharing cryptography research after discovering weaknesses in internet security"
+   ]
+  ],
+  "british-spy-chief-warns-ais-catastrophic-risks": [
+   [
+    "Sky News",
+    "5 Dec",
+    "https://news.sky.com/story/british-spies-tracking-catastrophic-risks-involving-ai-and-chemical-weapons-mi6-chief-warns-13620184",
+    "World may face 'unprecedented danger' over 'exponential technological change', MI6 chief warns"
+   ],
+   [
+    "The Straits Times",
+    "5 Dec",
+    "https://www.straitstimes.com/world/europe/uk-mi6-spy-chief-warns-of-ai-peril-says-conflict-with-russia-not-inexorable",
+    "UK MI6 spy chief warns of AI peril, says conflict with Russia not 'inexorable'"
+   ],
+   [
+    "Al-Monitor",
+    "5 Dec",
+    "https://www.al-monitor.com/originals/2026/12/uk-mi6-spy-chief-warns-ai-peril-says-conflict-russia-not-inexorable",
+    "UK MI6 spy chief warns of AI peril, says conflict with Russia not 'inexorable'"
+   ],
+   [
+    "City AM",
+    "5 Dec",
+    "https://www.cityam.com/mi6-chief-issues-stark-warning-of-unprecedented-ai-threat/",
+    "‘The peril is real’ – MI6 Chief issues stark warning of ‘unprecedented’ AI threat"
+   ],
+   [
+    "CityNews Halifax",
+    "5 Dec",
+    "https://halifax.citynews.ca/2026/12/05/british-spy-chief-warns-of-ais-catastrophic-risks-and-cyber-disruption-ahead/",
+    "British spy chief warns of AI’s ‘catastrophic risks’ and cyber disruption ahead"
+   ],
+   [
+    "CityNews - Winnipeg",
+    "5 Dec",
+    "https://winnipeg.citynews.ca/2026/12/05/british-spy-chief-warns-of-ais-catastrophic-risks-and-cyber-disruption-ahead/",
+    "British spy chief warns of AI’s ‘catastrophic risks’ and cyber disruption ahead"
+   ],
+   [
+    "Dawn",
+    "5 Dec",
+    "https://www.dawn.com/news/2049217/potentially-catastrophic-risks-uk-mi6-spy-chief-warns-of-ai-peril",
+    "'Potentially catastrophic risks': UK MI6 spy chief warns of AI peril"
+   ],
+   [
+    "DW News",
+    "5 Dec",
+    "https://www.dw.com/en/act-now-on-ai-weapons-threat-warns-uk-spy-chief/a-80149332?maca=en-rss-en-world-4025-xml-mrss",
+    "'Act now' on AI weapons threat, warns UK spy chief"
+   ],
+   [
+    "The Guardian",
+    "5 Dec",
+    "https://www.theguardian.com/technology/2026/dec/05/ai-warfare-mi6-chief-blaise-metreweli-warning",
+    "MI6 chief warns of ‘catastrophic risks’ of AI and Russian use of cognitive warfare"
+   ],
+   [
+    "Evening Standard",
+    "5 Dec",
+    "https://www.standard.co.uk/news/uk/mi6-chief-blaise-metreweli-ai-threat-russia-b1307795.html",
+    "MI6 chief warns Britain to ‘buckle up’ in face of ‘potentially catastrophic’ AI threats"
+   ],
+   [
+    "CNBC",
+    "5 Dec",
+    "https://www.cnbc.com/2026/12/05/british-spy-chief-warns-of-ai-catastrophic-risks-cyber-disruption.html",
+    "British spy chief warns of AI's 'catastrophic risks' and cyber disruption ahead"
+   ],
+   [
+    "CBS News",
+    "5 Dec",
+    "https://www.cbsnews.com/news/uk-spy-mi6-chief-blaise-metreweli-ai-risks/",
+    "British spy chief cautions against AI risks after NSA issues warning"
+   ],
+   [
+    "Investing.com",
+    "5 Dec",
+    "https://www.investing.com/news/economy-news/uk-spy-chief-warns-ais-rapid-growth-risks-surging-beyond-human-control-5069101",
+    "UK spy chief warns AI’s rapid growth risks surging beyond human control"
+   ],
+   [
+    "SecurityWeek",
+    "5 Dec",
+    "https://www.securityweek.com/british-spy-chief-warns-of-ais-catastrophic-risks-and-cyber-disruption-ahead/",
+    "British Spy Chief Warns of AI’s ‘Catastrophic Risks’ and Cyber Disruption Ahead"
+   ],
+   [
+    "Fox News",
+    "5 Dec",
+    "https://www.foxnews.com/tech/british-spy-chief-warns-potentially-catastrophic-risks-ai-calls-crisis-hotlines-china",
+    "British spy chief warns of 'potentially catastrophic risks' with AI, calls for crisis hotlines with China"
+   ],
+   [
+    "Daily Mail",
+    "5 Dec",
+    "https://www.dailymail.com/news/article-16347913/MI6-chief-warning-Britain-faces-blizzard-threats.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+    "MI6 chief warns year of peril ahead with 'catastrophic risk' AI will develop chemical and biological weapons and attack critical infrastructure"
+   ],
+   [
+    "The West Australian",
+    "6 Dec",
+    "https://thewest.com.au/business/british-spy-chief-warns-of-ais-catastrophic-risks-c-23258417",
+    "British spy chief warns of AI's 'catastrophic risks'"
+   ]
+  ],
+  "china-tests-space-based-kinetic-weapon-capable": [
+   [
+    "The Pour Over",
+    "4 Dec",
+    "https://thepourover.org/space-weapons/",
+    "Space Weapons"
+   ],
+   [
+    "End Time Headlines",
+    "4 Dec",
+    "https://endtimeheadlines.org/2026/12/china-attempted-to-shoot-down-missile-launched-from-earth-by-firing-weapon-from-orbiting-satellite/",
+    "China attempted to shoot down missile launched from Earth by firing weapon from orbiting satellite"
+   ],
+   [
+    "Military.com",
+    "4 Dec",
+    "https://www.military.com/china-tests-space-based-weapon-as-us-faces-growing-satellite-threats",
+    "China Tests Space-Based Weapon as US Faces Growing Satellite Threats"
+   ],
+   [
+    "Axios",
+    "5 Dec",
+    "https://www.axios.com/2026/12/05/china-reportedly-fired-satellite-weapon-space",
+    "China space weapons test puts spotlight on Trump's Golden Dome"
+   ],
+   [
+    "Daily Mail",
+    "5 Dec",
+    "https://www.dailymail.com/news/article-16346805/China-weapon-space-missile-launch-Earth.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+    "China fires weapon from space to shoot down missile launched from Earth in unprecedented escalation described as 'transformative'"
+   ],
+   [
+    "NDTV",
+    "5 Dec",
+    "https://www.ndtv.com/world-news/china-fires-weapon-from-space-to-shoot-down-earth-launched-missile-report-12421553#publisher=newsstand",
+    "China Fires Weapon From Space To Shoot Down Earth-Launched Missile: Report"
+   ],
+   [
+    "GB News",
+    "5 Dec",
+    "https://www.gbnews.com/news/world/china-space-weapon-missile-donald-trump-response",
+    "China fires weapon from space to shoot down missile in ‘transformative’ operation"
+   ],
+   [
+    "Slashdot",
+    "5 Dec",
+    "https://tech.slashdot.org/story/26/12/05/0515239/china-may-have-tested-a-new-space-weapon-in-orbit-continuing-militarization-of-space?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+    "China May Have Tested a New Space Weapon in Orbit, Continuing Militarization of Space"
+   ],
+   [
+    "Political Wire",
+    "6 Dec",
+    "https://politicalwire.com/2026/12/05/china-tested-a-space-based-weapon/",
+    "China Tested a Space-Based Weapon"
+   ]
+  ],
+  "five-people-killed-during-fire-russias-main": [
+   [
+    "RTÉ News",
+    "4 Dec",
+    "https://www.rte.ie/news/2026/1204/1601679-russian-nuclear-centre/",
+    "5 dead after explosion at Russian nuclear research centre"
+   ],
+   [
+    "Euronews",
+    "4 Dec",
+    "https://www.euronews.com/2026/12/04/five-dead-in-russian-nuclear-centre-incident-with-casualties-among-staff",
+    "Munitions blast kills five at Russian nuclear research centre"
+   ],
+   [
+    "7NEWS",
+    "4 Dec",
+    "https://7news.com.au/news/world/five-workers-dead-after-incident-at-secretive-russian-nuclear-site-c-23254427",
+    "Five workers dead after incident at secretive Russian nuclear site"
+   ],
+   [
+    "The Hindu",
+    "4 Dec",
+    "https://www.thehindu.com/news/international/emergency-at-russias-main-nuclear-research-centre-leaves-five-dead/article71776566.ece",
+    "Emergency at Russia's main nuclear research centre leaves five dead"
+   ],
+   [
+    "Euractiv",
+    "4 Dec",
+    "https://www.rapporteur.com/news/fire-at-russian-nuclear-centre-caused-by-munitions-blast-authorities/",
+    "Fire at Russian nuclear centre caused by munitions blast: authorities"
+   ],
+   [
+    "BBC News",
+    "4 Dec",
+    "https://www.bbc.co.uk/news/videos/cqkgmkv87g0vo?at_medium=RSS&at_campaign=rss",
+    "What we know about deadly accident at Russian nuclear centre"
+   ],
+   [
+    "End Time Headlines",
+    "4 Dec",
+    "https://endtimeheadlines.org/2026/12/developing-explosion-at-nuclear-facility-that-birthed-the-soviet-atomic-bomb-has-killed-five-people/",
+    "DEVELOPING: Explosion at nuclear facility that birthed the Soviet atomic bomb has killed five people"
+   ],
+   [
+    "Washington Post",
+    "4 Dec",
+    "https://www.washingtonpost.com/world/2026/12/04/5-dead-russian-nuclear-facility-incident/",
+    "5 killed in spontaneous blast at Russian nuclear facility, officials say"
+   ],
+   [
+    "CBS News",
+    "4 Dec",
+    "https://www.cbsnews.com/news/russia-sarov-nuclear-facility-fire-five-deaths/",
+    "Russian officials say fire at nuclear research facility kills 5"
+   ],
+   [
+    "Citizen Free Press",
+    "4 Dec",
+    "https://citizenfreepress.com/breaking/fire-at-russias-largest-nuclear-weapons-facility-leaving-5-dead/",
+    "Fire at Russia’s largest nuclear weapons facility, leaving 5 dead."
+   ],
+   [
+    "Fox News",
+    "4 Dec",
+    "https://www.foxnews.com/world/five-people-killed-fire-russias-main-nuclear-weapons-research-center",
+    "Five people killed during fire at Russia's main nuclear weapons research center"
+   ],
+   [
+    "Politico Europe",
+    "4 Dec",
+    "https://www.politico.eu/article/emergency-at-russian-biggest-nuclear-facility-kills-5/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+    "Kremlin says everything is ‘under control’ after 5 die at major Russian nuclear facility"
+   ],
+   [
+    "The New York Times",
+    "4 Dec",
+    "https://www.nytimes.com/2026/12/04/world/europe/russia-sarov-nuclear.html",
+    "Blast at a Top Russian Nuclear Weapons Center Kills 5, Officials Say"
+   ],
+   [
+    "BizPac Review",
+    "4 Dec",
+    "https://www.bizpacreview.com/2026/12/04/deadly-explosion-rocks-russias-top-nuclear-weapons-facility-leaves-five-dead-1669880/",
+    "Deadly explosion rocks Russia’s top nuclear weapons facility, leaves five dead"
+   ],
+   [
+    "Daily Caller",
+    "4 Dec",
+    "https://dailycaller.com/2026/12/04/deadly-explosion-russia-sarov-nuclear-weapons-research-facility",
+    "Deadly Explosion Rocks Russia’s Top Nuclear Weapons Facility, Leaves Five Dead"
+   ],
+   [
+    "DW News",
+    "4 Dec",
+    "https://www.dw.com/en/russia-what-really-happened-at-the-nuclear-research-center-blast/a-80146970?maca=en-rss-en-world-4025-xml-mrss",
+    "Russia: What really happened at the nuclear research center blast?"
+   ]
+  ],
+  "best-meteor-shower-coming-heres-see-geminids": [
+   [
+    "Wired",
+    "4 Dec",
+    "https://www.wired.com/story/the-geminid-meteor-shower-will-soon-be-at-its-peak-heres-how-to-watch-it/",
+    "The Geminid Meteor Shower Will Soon Be at Its Peak. Here’s How to Watch It"
+   ],
+   [
+    "Space.com",
+    "4 Dec",
+    "https://www.space.com/stargazing/meteor-showers/the-geminid-meteor-shower-has-begun-what-to-expect-from-one-of-the-best-shooting-star-displays-of-2026",
+    "The Geminid meteor shower has begun! What to expect from one of the best shooting star displays of 2026"
+   ],
+   [
+    "Scientific American",
+    "4 Dec",
+    "https://www.scientificamerican.com/article/see-the-geminid-meteor-shower-light-up-the-winter-night-sky/",
+    "See the Geminid meteor shower light up the winter night sky"
+   ],
+   [
+    "HuffPost UK",
+    "4 Dec",
+    "https://www.huffingtonpost.co.uk/entry/geminids-meteor-shower-uk-2026_uk_6b12da7be4b0a71739b05a29",
+    "The 'Best' Meteor Shower Is Coming To The UK – Here’s When To See The Geminids"
+   ],
+   [
+    "Yorkshire Post",
+    "5 Dec",
+    "https://www.yorkshirepost.co.uk/news/yorkshire-geminid-meteor-shower-peak-9488043",
+    "Where you could see multi-coloured meteor shower in Yorkshire - date Geminid meteor shower will peak"
+   ]
+  ]
+ },
+ "META": {
+  "editionId": "2026-12-06",
+  "dateLabel": "Sunday 6 December 2026",
+  "range": "4–6 Dec",
+  "rangeLong": "4–6 December 2026",
+  "lastRun": "6 Dec 2026, 08:02",
+  "digest": [
+   "Trump says pilot rescued after US F-16 crashes in Strait of Hormuz (France 24)",
+   "AI models from Anthropic and OpenAI found weaknesses in some of the ways data is protected online (MyNorthwest)",
+   "Luigi Mangione apologizes for killing UnitedHealthcare CEO and says he is not a hero (MyNorthwest)",
+   "British spy chief warns of AI’s ‘catastrophic risks’ and cyber disruption ahead (CityNews Halifax)"
+  ],
+  "generated": "automatic",
+  "articlePolicy": "source-based-v1",
+  "writer": "local-qwen"
+ },
+ "LEGACY_IDS": {}
+}
