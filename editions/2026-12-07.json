@@ -1,0 +1,3055 @@
+{
+ "TOPICS": [
+  {
+   "id": "uk",
+   "label": "UK"
+  },
+  {
+   "id": "world",
+   "label": "World"
+  },
+  {
+   "id": "science",
+   "label": "Science"
+  },
+  {
+   "id": "tech",
+   "label": "Tech"
+  },
+  {
+   "id": "business",
+   "label": "Business"
+  },
+  {
+   "id": "finance",
+   "label": "Finance"
+  }
+ ],
+ "CATS": {
+  "uk": {
+   "label": "UK news",
+   "topic": "uk"
+  },
+  "world": {
+   "label": "World news",
+   "topic": "world"
+  },
+  "science": {
+   "label": "Science",
+   "topic": "science"
+  },
+  "tech": {
+   "label": "Tech",
+   "topic": "tech"
+  },
+  "business": {
+   "label": "Business",
+   "topic": "business"
+  }
+ },
+ "CATALOG": [
+  [
+   "telegraph",
+   "The Telegraph",
+   "uk",
+   true
+  ],
+  [
+   "bbc",
+   "BBC News",
+   "uk",
+   false
+  ],
+  [
+   "guardian",
+   "The Guardian",
+   "uk",
+   false
+  ],
+  [
+   "times",
+   "The Times",
+   "uk",
+   true
+  ],
+  [
+   "independent",
+   "The Independent",
+   "uk",
+   false
+  ],
+  [
+   "sky",
+   "Sky News",
+   "uk",
+   false
+  ],
+  [
+   "reuters",
+   "Reuters",
+   "world",
+   false
+  ],
+  [
+   "ap",
+   "Associated Press",
+   "world",
+   false
+  ],
+  [
+   "nyt",
+   "The New York Times",
+   "world",
+   true
+  ],
+  [
+   "politico",
+   "Politico Europe",
+   "world",
+   false
+  ],
+  [
+   "economist",
+   "The Economist",
+   "business",
+   true
+  ],
+  [
+   "ft",
+   "Financial Times",
+   "business",
+   true
+  ],
+  [
+   "bloomberg",
+   "Bloomberg",
+   "business",
+   true
+  ],
+  [
+   "wsj",
+   "The Wall Street Journal",
+   "business",
+   true
+  ],
+  [
+   "newscientist",
+   "New Scientist",
+   "science",
+   true
+  ],
+  [
+   "naturenews",
+   "Nature News",
+   "science",
+   false
+  ],
+  [
+   "stat",
+   "STAT",
+   "science",
+   false
+  ],
+  [
+   "ars",
+   "Ars Technica",
+   "tech",
+   false
+  ],
+  [
+   "verge",
+   "The Verge",
+   "tech",
+   false
+  ],
+  [
+   "wired",
+   "Wired",
+   "tech",
+   true
+  ]
+ ],
+ "LEAN": {
+  "L": [
+   "Left",
+   "Left"
+  ],
+  "LL": [
+   "Lean left",
+   "Left-Center"
+  ],
+  "C": [
+   "Centre",
+   "Least Biased"
+  ],
+  "LR": [
+   "Lean right",
+   "Right-Center"
+  ],
+  "R": [
+   "Right",
+   "Right"
+  ],
+  "S": [
+   "Science",
+   "Pro-Science (not rated left–right)"
+  ],
+  "P": [
+   "Primary",
+   "Primary source, not a news outlet"
+  ],
+  "NR": [
+   "Unrated",
+   "No Media Bias/Fact Check rating found"
+  ],
+  "NC": [
+   "Unchecked",
+   "Rating not looked up yet"
+  ]
+ },
+ "FOLLOWED": [
+  {
+   "name": "BBC News",
+   "topic": "uk"
+  },
+  {
+   "name": "The Guardian",
+   "topic": "uk"
+  },
+  {
+   "name": "Sky News",
+   "topic": "uk"
+  },
+  {
+   "name": "The Telegraph",
+   "topic": "uk"
+  },
+  {
+   "name": "Daily Mail",
+   "topic": "uk"
+  },
+  {
+   "name": "ITV News",
+   "topic": "uk"
+  },
+  {
+   "name": "RTÉ News",
+   "topic": "uk"
+  },
+  {
+   "name": "Financial Times",
+   "topic": "finance"
+  },
+  {
+   "name": "The Economist",
+   "topic": "finance"
+  },
+  {
+   "name": "CNBC",
+   "topic": "finance"
+  },
+  {
+   "name": "City AM",
+   "topic": "finance"
+  },
+  {
+   "name": "The New York Times",
+   "topic": "world"
+  },
+  {
+   "name": "NPR",
+   "topic": "world"
+  },
+  {
+   "name": "Fox News",
+   "topic": "world"
+  },
+  {
+   "name": "Al Jazeera English",
+   "topic": "world"
+  },
+  {
+   "name": "France 24",
+   "topic": "world"
+  },
+  {
+   "name": "DW News",
+   "topic": "world"
+  },
+  {
+   "name": "Politico Europe",
+   "topic": "world"
+  },
+  {
+   "name": "Euronews",
+   "topic": "world"
+  },
+  {
+   "name": "South China Morning Post",
+   "topic": "world"
+  },
+  {
+   "name": "Nature News",
+   "topic": "science"
+  },
+  {
+   "name": "New Scientist",
+   "topic": "science"
+  },
+  {
+   "name": "ScienceDaily",
+   "topic": "science"
+  },
+  {
+   "name": "TechCrunch",
+   "topic": "tech"
+  },
+  {
+   "name": "The Verge",
+   "topic": "tech"
+  },
+  {
+   "name": "Ars Technica",
+   "topic": "tech"
+  }
+ ],
+ "STORIES": [
+  {
+   "id": "gadi-eisenkot-aims-form-israeli-government-unseat",
+   "topic": "world",
+   "source": "The Express Tribune",
+   "time": "7 Dec",
+   "url": "https://tribune.com.pk/story/2644334/israels-eisenkot-announces-new-government-set-to-unseat-netanyahu",
+   "headline": "Gadi Eisenkot aims to form new Israeli government to unseat Benjamin Netanyahu",
+   "summary": "A parliamentary confidence vote must occur within a week to determine if Eisenkot’s coalition will replace Netanyahu.",
+   "points": [],
+   "publishedLabel": "7 Dec 2026",
+   "article": [
+    "A parliamentary confidence vote must occur within a week to determine if Eisenkot’s coalition will replace Netanyahu. A successful government formation could shift Israeli policy toward Palestinians and the region. Eisenkot has committed to curbing settler violence in the West Bank and aligning with Trump’s postwar Gaza plan.",
+    "If successful, Eisenkot would end Netanyahu’s long tenure as prime minister. After the Oct. 27 elections, Eisenkot has negotiated with various Knesset parties for the past month. By midday Sunday, he still lacked the 61 seats needed to form a government."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-07T08:18:20+00:00",
+   "articleSources": [
+    {
+     "name": "The Express Tribune",
+     "url": "https://tribune.com.pk/story/2644334/israels-eisenkot-announces-new-government-set-to-unseat-netanyahu"
+    },
+    {
+     "name": "MyNorthwest",
+     "url": "https://mynorthwest.com/world/eisenkot-has-until-midnight-to-form-a-new-israeli-government-and-unseat-netanyahu/4308690"
+    }
+   ],
+   "location": {
+    "label": "Jerusalem, Israel",
+    "shortLabel": "Israel",
+    "lat": 31.7683,
+    "lng": 35.2137
+   },
+   "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/7db6/live/b28a6dc0-f209-11f1-a094-5fdc692f3e33.png",
+   "imageAlt": "A composite image of Jon Donnison and Gadi Eisenkot",
+   "imageCredit": "BBC News"
+  },
+  {
+   "id": "f-16-fighter-jet-went-down-incorrect",
+   "topic": "world",
+   "source": "The Guardian",
+   "time": "6 Dec",
+   "url": "https://www.theguardian.com/us-news/2026/dec/06/f-16-downing-incorrect-targeting",
+   "headline": "F-16 fighter jet went down after ‘incorrect targeting’ by US aircraft, military says",
+   "summary": "A U.S. F-16 fighter jet crashed near the Strait of Hormuz last week after being mistakenly targeted by another American aircraft, according to a U.S. military statement.",
+   "points": [],
+   "publishedLabel": "6 Dec 2026",
+   "article": [
+    "A U.S. F-16 fighter jet crashed near the Strait of Hormuz last week after being mistakenly targeted by another American aircraft, according to a U.S. military statement. U.S. Central Command reported on Sunday that the F-16 downing on Friday followed multiple drone and missile attacks by Iran’s Revolutionary Guard on commercial shipping and U.S. forces in the strait. The pilot survived the incident after making an emergency ejection, and a full investigation is still ongoing.",
+    "U.S. Central Command stated on social media that the crash occurred amid heightened threats from Iran’s Revolutionary Guard, which launched aerial drones and missiles targeting shipping and U.S. forces in the Strait of Hormuz."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-07T08:20:20+00:00",
+   "articleSources": [
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/us-news/2026/dec/06/f-16-downing-incorrect-targeting"
+    },
+    {
+     "name": "CityNews Edmonton",
+     "url": "https://edmonton.citynews.ca/2026/12/06/us-military-says-f-16-went-down-in-the-mideast-after-incorrect-targeting-by-another-us-aircraft/"
+    }
+   ],
+   "location": {
+    "label": "Tehran, Iran",
+    "shortLabel": "Iran",
+    "lat": 35.6892,
+    "lng": 51.389
+   },
+   "image": "https://i.guim.co.uk/img/media/4305777e2a9e34c2cc8dccfc5781b2f38369618d/41_0_2412_1931/master/2412.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=626b8960bbd64e4c1769516fcdbf910a",
+   "imageAlt": "F-16 fighter jet went down after ‘incorrect targeting’ by US aircraft, military says",
+   "imageCredit": "The Guardian"
+  },
+  {
+   "id": "chuck-schumer-wont-seek-reelection-2028-50",
+   "topic": "world",
+   "source": "WNYW - Fox 5 -New York",
+   "time": "6 Dec",
+   "url": "https://www.fox5ny.com/news/chuck-schumer-wont-seek-reelection-2028-after-more-than-50-years-office",
+   "headline": "Chuck Schumer won't seek reelection in 2028 after more than 50 years in office",
+   "summary": "Senate Democratic Leader Chuck Schumer plans to announce he will not seek reelection in 2028.",
+   "points": [],
+   "publishedLabel": "6 Dec 2026",
+   "article": [
+    "Senate Democratic Leader Chuck Schumer plans to announce he will not seek reelection in 2028. Senate Democrats recently elected Schumer as majority leader, rejecting a challenge from Van Hollen over calls for change after November’s election wins.",
+    "Senator Chuck Schumer, who defended his leadership against a challenge, will not seek reelection in 2028. Schumer said in a New York Times interview that it’s time to pass the torch. The senator, currently leading Senate Democrats, has faced pressure to step down at the end of his term in 2028. Schumer has seen declining poll numbers in recent years, with a sharp drop in favorability since Donald Trump’s second term began."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-07T08:21:35+00:00",
+   "articleSources": [
+    {
+     "name": "WNYW - Fox 5 -New York",
+     "url": "https://www.fox5ny.com/news/chuck-schumer-wont-seek-reelection-2028-after-more-than-50-years-office"
+    },
+    {
+     "name": "Mother Jones",
+     "url": "https://www.motherjones.com/politics/2026/12/chuck-schumer-will-retire-senate-in-2028/"
+    }
+   ],
+   "location": {
+    "label": "New York, USA",
+    "shortLabel": "New York",
+    "lat": 40.7128,
+    "lng": -74.006
+   },
+   "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/9d75/live/ac9cdcb0-f1b2-11f1-99a1-253766e7ad8b.jpg",
+   "imageAlt": "Schumer, wearing a bright blue suit and tie with a US flag lapel pin, and dark rimmed glasses, walks down a hallway with white walls and a beige tilled floor.. A handful of people are in the background",
+   "imageCredit": "BBC News"
+  },
+  {
+   "id": "skyscraper-saudi-arabias-capital-hit-iran-backed",
+   "topic": "world",
+   "source": "Al-Monitor",
+   "time": "6 Dec",
+   "url": "https://www.al-monitor.com/originals/2026/12/riyadhs-iconic-faisaliah-tower-struck-drone-houthi-attack",
+   "headline": "Riyadh's iconic Faisaliah Tower struck by drone in Houthi attack",
+   "summary": "A drone struck Saudi Arabia's iconic Al Faisaliah Tower in Riyadh on Sunday, causing limited damage and no injuries, according to civil defense officials.",
+   "points": [],
+   "publishedLabel": "6 Dec 2026",
+   "article": [
+    "A drone struck Saudi Arabia's iconic Al Faisaliah Tower in Riyadh on Sunday, causing limited damage and no injuries, according to civil defense officials. The Houthi group claimed responsibility for the drone attack on the Al Faisaliah Tower, following threats to target the 250-metre skyscraper after a Saudi-led coalition strike on a Yemeni oil facility.",
+    "On December 7, Houthis attacked the Al Faisaliah Tower in Riyadh and a Red Sea power plant, escalating tensions in the region. A drone hit the Al Faisaliah Tower, one of Riyadh’s most recognizable buildings, resulting in an explosion and minor damage without any casualties. This marks the fifth Houthi strike on a Riyadh office tower since November, underscoring increasing threats to Saudi commercial infrastructure."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-07T08:27:05+00:00",
+   "articleSources": [
+    {
+     "name": "Al-Monitor",
+     "url": "https://www.al-monitor.com/originals/2026/12/riyadhs-iconic-faisaliah-tower-struck-drone-houthi-attack"
+    },
+    {
+     "name": "Organiser",
+     "url": "https://organiser.org/2026/12/07/431137/international/houthis-strike-al-faisaliah-tower-in-riyadh-targets-energy-economic-lifeline-of-saudi-arabia/"
+    }
+   ],
+   "location": {
+    "label": "London, UK",
+    "shortLabel": "London",
+    "lat": 51.5072,
+    "lng": -0.1276
+   },
+   "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/2500x1406+0+118/resize/1400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F97%2F55%2F0e1f00e24e7d958922104540c7bb%2Fap26340598133361.jpg",
+   "imageAlt": "A skyscraper in Saudi Arabia’s capital is hit by Iran-backed Houthis as regional tensions rise",
+   "imageCredit": "NPR"
+  },
+  {
+   "id": "todd-blanche-doj-evidence-crime-nvidia-jensen",
+   "topic": "world",
+   "source": "The Next Web",
+   "time": "6 Dec",
+   "url": "https://thenextweb.com/news/blanche-nvidia-huang-no-evidence-crime-abc-this-week",
+   "headline": "Todd Blanche says DOJ has no evidence of a crime by Nvidia or Jensen Huang",
+   "summary": "Blanche confirmed the DOJ is investigating Nvidia but emphasized no criminal evidence has been found.",
+   "points": [],
+   "publishedLabel": "6 Dec 2026",
+   "article": [
+    "Blanche confirmed the DOJ is investigating Nvidia but emphasized no criminal evidence has been found.",
+    "Blanche described Nvidia as a cooperative partner and a good corporate citizen, noting this status holds as of today. Blanche reiterated that while no criminal activity has been proven, the DOJ is probing Megaspeed International and others over concerns about chip exports to China. Blanche said the investigation focuses on how brokers, some already charged, are allegedly falsifying records to ship restricted chips to China."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-07T08:27:47+00:00",
+   "articleSources": [
+    {
+     "name": "The Next Web",
+     "url": "https://thenextweb.com/news/blanche-nvidia-huang-no-evidence-crime-abc-this-week"
+    },
+    {
+     "name": "Manchester Union leader",
+     "url": "https://www.unionleader.com/news/nation-world/dojs-blanche-says-no-evidence-huang-nvidia-committed-crime-44f5579c"
+    }
+   ],
+   "location": {
+    "label": "Beijing, China",
+    "shortLabel": "Beijing",
+    "lat": 39.9042,
+    "lng": 116.4074
+   },
+   "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630,f_auto,q_auto:best/mpx/2704722219/2026_12/1796568165408_mtp_full_blanche_261206_S3_1920x1080-7d2kwz.jpg",
+   "imageAlt": "Todd Blanche says DOJ has no evidence of a crime by Nvidia or Jensen Huang",
+   "imageCredit": "NBC News"
+  },
+  {
+   "id": "nsa-weighing-restrictions-ai-powered-cryptography-work",
+   "topic": "world",
+   "source": "Rappler",
+   "time": "7 Dec",
+   "url": "https://www.rappler.com/technology/national-security-agency-weighing-restrictions-ai-powered-cryptography-work/",
+   "headline": "US NSA weighing restrictions on AI-powered cryptography work",
+   "summary": "AI industry professionals involved in sensitive cryptography may need US security clearances, and commercial AI tools could be limited from detecting algorithmic flaws, according to sources.",
+   "points": [],
+   "publishedLabel": "7 Dec 2026",
+   "article": [
+    "AI industry professionals involved in sensitive cryptography may need US security clearances, and commercial AI tools could be limited from detecting algorithmic flaws, according to sources. Google, OpenAI, and Anthropic have temporarily halted AI cryptography research at the NSA’s request.",
+    "The NSA is reportedly considering wide-ranging restrictions on AI companies’ cryptography research, as reported by Reuters citing internal sources. Individuals in the AI sector conducting sensitive cryptography work may be required to obtain US government security clearances under proposed rules."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-07T08:28:40+00:00",
+   "articleSources": [
+    {
+     "name": "Rappler",
+     "url": "https://www.rappler.com/technology/national-security-agency-weighing-restrictions-ai-powered-cryptography-work/"
+    },
+    {
+     "name": "The Information",
+     "url": "https://www.theinformation.com/briefings/nsa-said-consider-restrictions-ai-powered-cryptography-work"
+    }
+   ],
+   "location": {
+    "label": "San Francisco Bay Area, USA",
+    "shortLabel": "California",
+    "lat": 37.4419,
+    "lng": -122.143
+   },
+   "image": "https://www.rte.ie/images/0024a5a5-1600.jpg",
+   "imageAlt": "US NSA weighing restrictions on AI-powered cryptography work",
+   "imageCredit": "RTÉ News"
+  },
+  {
+   "id": "22-old-surfer-killed-suspected-shark-attack",
+   "topic": "world",
+   "source": "The Guardian",
+   "time": "7 Dec",
+   "url": "https://www.theguardian.com/australia-news/2026/dec/07/fatal-shark-bite-on-nsw-south-coast-believed-to-be-from-juvenile-great-white",
+   "headline": "22-year-old surfer killed in suspected shark attack at Australian beach",
+   "summary": "Bite marks on a surfboard identified the shark responsible for fatally attacking a 22-year-old surfer at Handkerchief Beach near Narooma, NSW, marking the sixth fatal shark incident this year.",
+   "points": [],
+   "publishedLabel": "7 Dec 2026",
+   "article": [
+    "Bite marks on a surfboard identified the shark responsible for fatally attacking a 22-year-old surfer at Handkerchief Beach near Narooma, NSW, marking the sixth fatal shark incident this year.",
+    "Emergency crews responded to a shark attack report at Handkerchief Beach, Narooma, NSW, around 7:40 a.m. on Sunday, according to NSW Police. Police launched a joint land-and-water search with marine and surf life saving teams after reports of a shark attack at Handkerchief Beach. During the search, authorities found human remains and a fragment of a surfboard believed linked to the missing surfer."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-07T08:29:56+00:00",
+   "articleSources": [
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/australia-news/2026/dec/07/fatal-shark-bite-on-nsw-south-coast-believed-to-be-from-juvenile-great-white"
+    },
+    {
+     "name": "Fox News",
+     "url": "https://www.foxnews.com/world/22-year-old-surfer-killed-suspected-shark-attack-australian-beach-searchers-find-broken-board"
+    }
+   ],
+   "location": {
+    "label": "Cardiff, Wales, UK",
+    "shortLabel": "Cardiff",
+    "lat": 51.4816,
+    "lng": -3.1791
+   },
+   "image": "https://i.guim.co.uk/img/media/f6afe74c42550c1a35c279f17f124b43c47c6d5b/0_23_1030_823/master/1030.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=3586f0d9592ff937a0424dbacbf08230",
+   "imageAlt": "22-year-old surfer killed in suspected shark attack at Australian beach",
+   "imageCredit": "The Guardian"
+  },
+  {
+   "id": "luigi-mangione-apologizes-killing-unitedhealthcare-ceo-hero",
+   "topic": "world",
+   "source": "CityNews Halifax",
+   "time": "5 Dec",
+   "url": "https://halifax.citynews.ca/2026/12/05/luigi-mangione-says-hes-not-a-hero-apologizes-for-killing-unitedhealthcare-ceo/",
+   "headline": "Luigi Mangione apologizes for killing UnitedHealthcare CEO and says he is not a hero",
+   "summary": "Luigi Mangione stated he is 'not a hero' in a court filing, expressing regret over the killing of UnitedHealthcare CEO Brian Thompson.",
+   "points": [],
+   "publishedLabel": "5 Dec 2026",
+   "article": [
+    "Luigi Mangione stated he is 'not a hero' in a court filing, expressing regret over the killing of UnitedHealthcare CEO Brian Thompson. Mangione, 28, pleaded guilty to federal stalking charges and still faces a state-level murder case, with a ruling on dismissal expected next week.",
+    "Luigi Mangione apologized in federal court documents, calling himself 'not a hero' and expressing regret for killing UnitedHealthcare CEO Brian Thompson. Mangione pleaded guilty to federal stalking charges in August, with a maximum penalty of life in prison. Prosecutors are seeking a 25-year sentence after a prior death penalty charge was dismissed in January. The 28-year-old expressed remorse, saying he is 'truly sorry' for taking Mr. Thompson from his family and hopes the sentence brings them peace."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-07T08:32:08+00:00",
+   "articleSources": [
+    {
+     "name": "CityNews Halifax",
+     "url": "https://halifax.citynews.ca/2026/12/05/luigi-mangione-says-hes-not-a-hero-apologizes-for-killing-unitedhealthcare-ceo/"
+    },
+    {
+     "name": "WNYW - Fox 5 -New York",
+     "url": "https://www.fox5ny.com/news/luigi-mangione-apologizes-killing-unitedhealthcare-ceo-lawyers-seek-25-year-sentence"
+    }
+   ],
+   "location": {
+    "label": "New York, USA",
+    "shortLabel": "New York",
+    "lat": 40.7128,
+    "lng": -74.006
+   },
+   "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/16da/live/a6fc9070-f0db-11f1-9e7a-2f3e6e7f1688.jpg",
+   "imageAlt": "Mangione, wearing a suit, sitting in courtroom looking serious",
+   "imageCredit": "BBC News"
+  },
+  {
+   "id": "burnhams-deadline-nhs-end-corridor-care",
+   "topic": "uk",
+   "source": "i News",
+   "time": "6 Dec",
+   "url": "https://inews.co.uk/news/politics/uk-politics-live-latest-updates-38-4957295",
+   "headline": "Burnham’s deadline for the NHS: End corridor care in two years",
+   "summary": "Hospitals will be publicly named and shamed for corridor care as ministers set a two-year deadline to end the practice.",
+   "points": [],
+   "publishedLabel": "6 Dec 2026",
+   "article": [
+    "Hospitals will be publicly named and shamed for corridor care as ministers set a two-year deadline to end the practice. NHS data from October shows an average of 3,558 patients daily were being treated in corridors across England.",
+    "A Guardian investigation reveals over 100,000 patients are left in overflow areas monthly, with hospitals facing public naming and shaming and potential staff dismissals. Corridor care will be a new key performance metric in England for the first time, alongside A&E and cancer wait times, as part of a government-led effort to address the crisis."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-07T08:22:51+00:00",
+   "articleSources": [
+    {
+     "name": "i News",
+     "url": "https://inews.co.uk/news/politics/uk-politics-live-latest-updates-38-4957295"
+    },
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/society/2026/dec/06/nhss-worst-corridor-care-offenders-to-be-named-and-shamed-in-effort-to-tackle-crisis"
+    }
+   ],
+   "location": {
+    "label": "London, UK",
+    "shortLabel": "London",
+    "lat": 51.5072,
+    "lng": -0.1276
+   },
+   "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/da4f/live/ffc6d670-f207-11f1-99b6-a35a62fa4264.jpg",
+   "imageAlt": "Patient in corridor in hospital",
+   "imageCredit": "BBC News"
+  },
+  {
+   "id": "zelenskyy-challenges-trump-putin-g20-invitation-snub",
+   "topic": "world",
+   "source": "Fox News",
+   "time": "7 Dec",
+   "url": "https://www.foxnews.com/world/who-boss-trump-putin-zelenskyy-dares-russian-leader-meet-him-after-g20-snub",
+   "headline": "Zelenskyy challenges Trump and Putin over G20 invitation snub",
+   "summary": "Zelenskyy challenged Putin to attend the G20 summit in Florida, questioning why Trump invited him while excluding Ukraine.",
+   "points": [],
+   "publishedLabel": "7 Dec 2026",
+   "article": [
+    "Zelenskyy challenged Putin to attend the G20 summit in Florida, questioning why Trump invited him while excluding Ukraine. Zelenskyy’s remarks followed Trump’s private meeting with Putin in Shenzhen, China, during the APEC summit. Zelenskry said on X that the U.S. is the host and strongest nation at the G20, asking who is truly in charge—Trump or Putin. A joint statement from Trump, Putin, and Xi was issued after their historic meeting in China, asserting Trump’s role as America’s representative at the G20.",
+    "Zelenskyy criticized Trump for not inviting Ukraine to the G20 while including Putin, calling it a major oversight. Trump will host the 2026 G20 summit in Florida, marking a key international event later this year. Putin has remained absent from global forums since the 2022 invasion of Ukraine, with only online participation during 2020 and 2021."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-07T08:33:45+00:00",
+   "articleSources": [
+    {
+     "name": "Fox News",
+     "url": "https://www.foxnews.com/world/who-boss-trump-putin-zelenskyy-dares-russian-leader-meet-him-after-g20-snub"
+    },
+    {
+     "name": "HuffPost UK",
+     "url": "https://www.huffingtonpost.co.uk/entry/putin-soldiers-ukraine-cia-trump_uk_6b15603be4b0a71739b23f97"
+    }
+   ],
+   "location": {
+    "label": "Kyiv, Ukraine",
+    "shortLabel": "Ukraine",
+    "lat": 50.4501,
+    "lng": 30.5234
+   },
+   "image": "https://static.foxnews.com/foxnews.com/content/uploads/2026/02/zelenskyy-putin-ukraine-russia.jpg",
+   "imageAlt": "Zelenskyy challenges Putin to face-to-face meeting after G20 snub",
+   "imageCredit": "Fox News"
+  },
+  {
+   "id": "trump-administration-reportedly-used-tiktok-settlement-funds",
+   "topic": "world",
+   "source": "The Verge",
+   "time": "7 Dec",
+   "url": "https://www.theverge.com/policy/1051105/trump-tiktok-settlement-fund-dc-makeover",
+   "headline": "Trump administration reportedly used TikTok settlement funds to finance D.C. construction projects",
+   "summary": "The New York Times reports that over $300 million from the TikTok settlement was diverted by the Trump administration to fund DC projects like the arch and White House ballroom.",
+   "points": [],
+   "publishedLabel": "7 Dec 2026",
+   "article": [
+    "The New York Times reports that over $300 million from the TikTok settlement was diverted by the Trump administration to fund DC projects like the arch and White House ballroom. The Times notes that typical settlement funds are either held in the U.S. Treasury or paid to harmed parties, not redirected to political projects. The full story is available at The Verge, which highlights the lack of public acknowledgment of the 2024 settlement's use.",
+    "The New York Times reports that the Trump administration secretly used over $300 million from TikTok and other lawsuit settlements to fund its Washington D.C. makeover. These funds originated from defendants sued by the Justice Department and agreed to pay as part of legal settlements."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-07T08:35:06+00:00",
+   "articleSources": [
+    {
+     "name": "The Verge",
+     "url": "https://www.theverge.com/policy/1051105/trump-tiktok-settlement-fund-dc-makeover"
+    },
+    {
+     "name": "Political Wire",
+     "url": "https://politicalwire.com/2026/12/06/trump-used-tiktok-settlement-to-fund-d-c-makeover/"
+    }
+   ],
+   "location": {
+    "label": "New York, USA",
+    "shortLabel": "New York",
+    "lat": 40.7128,
+    "lng": -74.006
+   },
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/10/gettyimages-2242326163.jpg?quality=90&strip=all&crop=0%2C10.737892056687%2C100%2C78.524215886627&w=1200",
+   "imageAlt": "President Trump Hosts NATO Secretary Rutte At White House",
+   "imageCredit": "The Verge"
+  },
+  {
+   "id": "ontario-pilot-dropped-leaflets-cuba-now-missing",
+   "topic": "world",
+   "source": "Toronto Sun",
+   "time": "5 Dec",
+   "url": "https://torontosun.com/news/world/ontario-pilot-dog-fly-over-havana-cuba-dropping-pro-democracy-leaflets",
+   "headline": "Ontario pilot who dropped leaflets over Cuba now missing in Everglades: Report",
+   "summary": "Steven Mylrea, 37, reportedly lost fuel during his flight over Havana and landed in water, prompting initial reports of a crash in the Everglades.",
+   "points": [],
+   "publishedLabel": "5 Dec 2026",
+   "article": [
+    "Steven Mylrea, 37, reportedly lost fuel during his flight over Havana and landed in water, prompting initial reports of a crash in the Everglades. Mylrea’s flight went undetected by authorities, making the exact crash location in the Everglades unclear.",
+    "Cuban President Miguel Díaz-Canel condemned the leaflet drop, which allegedly called for free speech and free elections in Cuba. Cuban police seized leaflets and other materials, but Mylrea reportedly continued his mission after the initial drop. The pilot, flying with his dog, also dropped packages containing cellphones, clothes, and tomato paste during his flight over Cuba."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-07T08:35:39+00:00",
+   "articleSources": [
+    {
+     "name": "Toronto Sun",
+     "url": "https://torontosun.com/news/world/ontario-pilot-dog-fly-over-havana-cuba-dropping-pro-democracy-leaflets"
+    },
+    {
+     "name": "American Wire News",
+     "url": "https://americanwirenews.com/canuck-pilot-flying-with-dog-drops-independence-leaflets-over-havana/"
+    }
+   ],
+   "location": {
+    "label": "San Francisco Bay Area, USA",
+    "shortLabel": "California",
+    "lat": 37.4419,
+    "lng": -122.143
+   },
+   "featured": false,
+   "image": "https://www.rte.ie/images/0025770f-1600.jpg",
+   "imageAlt": "Ontario pilot who dropped leaflets over Cuba now missing in Everglades: Report",
+   "imageCredit": "RTÉ News"
+  },
+  {
+   "id": "duffy-orders-faa-lock-john-wayne-federal",
+   "topic": "world",
+   "source": "American Wire News",
+   "time": "5 Dec",
+   "url": "https://americanwirenews.com/duffy-orders-faa-to-lock-in-john-wayne-on-federal-aviation-charts-adds-duke-waypoints/",
+   "headline": "Duffy orders FAA to ‘LOCK IN’ John Wayne on federal aviation charts – adds ‘Duke’ waypoints",
+   "summary": "The Trump administration responded to Orange County officials' decision to remove John Wayne's name from the airport, calling for the FAA to 'LOCK IN' the name and add 'Duke' waypoints.",
+   "points": [],
+   "publishedLabel": "5 Dec 2026",
+   "article": [
+    "The Trump administration responded to Orange County officials' decision to remove John Wayne's name from the airport, calling for the FAA to 'LOCK IN' the name and add 'Duke' waypoints. CBS LA’s Michele Gile captured the scene, with over 16,000 people signing a petition urging Orange County supervisors to reverse the removal of the actor’s name, citing concerns over his legacy and 'racist' remarks from a 1971 Playboy interview.",
+    "The media’s coverage of the airport name change has drawn questions about potential double standards, especially given the favorable attention it has received."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-07T08:37:38+00:00",
+   "articleSources": [
+    {
+     "name": "American Wire News",
+     "url": "https://americanwirenews.com/duffy-orders-faa-to-lock-in-john-wayne-on-federal-aviation-charts-adds-duke-waypoints/"
+    },
+    {
+     "name": "Newsbusters",
+     "url": "https://www.newsbusters.org/blogs/nb/jeffrey-lord/2026/12/05/media-and-john-wayne-airport-fuss"
+    }
+   ],
+   "location": {
+    "label": "San Francisco Bay Area, USA",
+    "shortLabel": "California",
+    "lat": 37.4419,
+    "lng": -122.143
+   },
+   "featured": false,
+   "image": "https://americanwirenews.com/wp-content/uploads/2026/12/sg-duke-duffy-split-1200-x-628.jpg",
+   "imageAlt": "Duffy orders FAA to ‘LOCK IN’ John Wayne on federal aviation charts – adds ‘Duke’ waypoints",
+   "imageCredit": "American Wire News"
+  },
+  {
+   "id": "u-military-kills-strike-alleged-drug-boat",
+   "topic": "world",
+   "source": "MyNorthwest",
+   "time": "6 Dec",
+   "url": "https://mynorthwest.com/national/us-military-kills-2-in-strike-on-alleged-drug-boat-in-caribbean/4308831",
+   "headline": "U.S. military kills two in strike on alleged drug boat in Caribbean Sea",
+   "summary": "The U.S. military reported on Sunday that it destroyed a vessel suspected of drug smuggling in the Caribbean, killing two people as part of the Trump administration's campaign against narcoterrorists in Latin America.",
+   "points": [],
+   "publishedLabel": "6 Dec 2026",
+   "article": [
+    "The U.S. military reported on Sunday that it destroyed a vessel suspected of drug smuggling in the Caribbean, killing two people as part of the Trump administration's campaign against narcoterrorists in Latin America. U.S. Southern Command stated it targeted the vessel along known smuggling routes, citing confirmed intelligence of its active role in narco-trafficking.",
+    "The most recent attack on Saturday has increased the total number of fatalities in these strikes to at least 248 since September 2025, as the U.S. military targeted a suspected drug-smuggling boat in the Caribbean."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-07T08:39:01+00:00",
+   "articleSources": [
+    {
+     "name": "MyNorthwest",
+     "url": "https://mynorthwest.com/national/us-military-kills-2-in-strike-on-alleged-drug-boat-in-caribbean/4308831"
+    },
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/us-news/2026/dec/06/military-strike-boat-caribbean"
+    }
+   ],
+   "location": {
+    "label": "Washington, D.C., USA",
+    "shortLabel": "Washington, D.C.",
+    "lat": 38.9072,
+    "lng": -77.0369
+   },
+   "featured": false,
+   "image": "https://i.guim.co.uk/img/media/b78bd09c92d89960e79cab8a33338868663794eb/171_0_1706_1365/master/1706.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=0540f9b74f59c65d1f65a63e5e9ef2f6",
+   "imageAlt": "U.S. military kills two in strike on alleged drug boat in Caribbean Sea",
+   "imageCredit": "The Guardian"
+  },
+  {
+   "id": "body-pulled-water-hunt-missing-four-old",
+   "topic": "uk",
+   "source": "Metro",
+   "time": "7 Dec",
+   "url": "https://metro.co.uk/2026/12/07/body-missing-boy-4-found-pond-urgent-search-29838074/",
+   "headline": "Body of missing boy, 4, found in pond after urgent search",
+   "summary": "The body of a missing four-year-old boy was found in Bellfields Pond near Guildford in Surrey.",
+   "points": [],
+   "publishedLabel": "7 Dec 2026",
+   "article": [
+    "The body of a missing four-year-old boy was found in Bellfields Pond near Guildford in Surrey. A body believed to be that of a missing four-year-old was found in a park pond about 1.5 miles north of Guildford station. The cause of death remains unknown, with no signs of suspicious activity or third-party involvement.",
+    "A body was found during the search for a missing four-year-old in Surrey who vanished in the early hours. Police are still investigating, treating the death as unexplained, with no evidence of foul play."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-07T08:40:50+00:00",
+   "articleSources": [
+    {
+     "name": "Metro",
+     "url": "https://metro.co.uk/2026/12/07/body-missing-boy-4-found-pond-urgent-search-29838074/"
+    },
+    {
+     "name": "GB News",
+     "url": "https://www.gbnews.com/news/surrey-body-pulled-water-missing-child-vanished-guildford"
+    }
+   ],
+   "featured": false,
+   "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/e389/live/f139f140-f19a-11f1-83d1-754153def42c.jpg",
+   "imageAlt": "A stock image of a police officer, with their back facing the camera.",
+   "imageCredit": "BBC News"
+  },
+  {
+   "id": "transmission-lines-big-winner-permitting-reform-bill",
+   "topic": "world",
+   "source": "Grist",
+   "time": "5 Dec",
+   "url": "https://grist.org/energy/transmission-lines-are-the-big-winner-of-new-permitting-reform-bill/",
+   "headline": "Transmission lines are the big winner of new permitting reform bill",
+   "summary": "Congress passed a major energy permitting reform bill on Tuesday, sparking division between environmental and clean energy groups.",
+   "points": [],
+   "publishedLabel": "5 Dec 2026",
+   "article": [
+    "Congress passed a major energy permitting reform bill on Tuesday, sparking division between environmental and clean energy groups. The Bipartisan American Affordability and Jobs Act (BAAJA), set to be signed by President Donald Trump this week, aims to accelerate high-voltage power line development across the U.S. Nathaniel Keohane of the Center for Climate and Energy Solutions said the bill will improve clean energy access by simplifying grid connections.",
+    "Supporters argue that the reform will not only revive energy infrastructure but also enable more sustainable AI development by ensuring reliable power supply."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-07T08:42:27+00:00",
+   "articleSources": [
+    {
+     "name": "Grist",
+     "url": "https://grist.org/energy/transmission-lines-are-the-big-winner-of-new-permitting-reform-bill/"
+    },
+    {
+     "name": "The Information",
+     "url": "https://www.theinformation.com/articles/permitting-reform-helps-ai-buildout-tech-playing-villain"
+    }
+   ],
+   "location": {
+    "label": "Washington, D.C., USA",
+    "shortLabel": "Washington, D.C.",
+    "lat": 38.9072,
+    "lng": -77.0369
+   },
+   "featured": false,
+   "image": "https://image.cnbcfm.com/api/v1/image/108564970-1796416248594-gettyimages-2308125660-1r1_4332_npawjxit.jpeg?v=1796416295&w=1920&h=1080",
+   "imageAlt": "Transmission lines are the big winner of new permitting reform bill",
+   "imageCredit": "CNBC"
+  },
+  {
+   "id": "canadian-fm-conveys-condolences-reko-diq-attack",
+   "topic": "world",
+   "source": "The Express Tribune",
+   "time": "7 Dec",
+   "url": "https://tribune.com.pk/story/2644335/canadian-fm-conveys-condolences-over-reko-diq-attack-in-call-with-dpm-dar",
+   "headline": "Canadian FM conveys condolences over Reko Diq attack in call with DPM Dar",
+   "summary": "Canadian Foreign Minister Anita Anand expressed condolences over the Reko Diq attack during a phone call with Pakistan’s Deputy Prime Minister and Foreign Minister Ishaq Dar.",
+   "points": [],
+   "publishedLabel": "7 Dec 2026",
+   "article": [
+    "Canadian Foreign Minister Anita Anand expressed condolences over the Reko Diq attack during a phone call with Pakistan’s Deputy Prime Minister and Foreign Minister Ishaq Dar. The Canadian Foreign Office stated that Anita strongly condemned terrorism in all forms during the conversation.",
+    "Pakistan’s Foreign Secretary Asim Iftikhar Ahmad conveyed 'deepest condolences' to Australian and South African diplomats over the deaths of their nationals in the Reko Diq attack. Over 1,000 people were rescued during a day-long operation, all seven attackers were killed, and one soldier died in the action. The victims included five Pakistanis, one Australian, and two South Africans."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-07T08:44:40+00:00",
+   "articleSources": [
+    {
+     "name": "The Express Tribune",
+     "url": "https://tribune.com.pk/story/2644335/canadian-fm-conveys-condolences-over-reko-diq-attack-in-call-with-dpm-dar"
+    },
+    {
+     "name": "Dawn",
+     "url": "https://www.dawn.com/news/2049413/pakistan-conveys-deepest-condolences-over-deaths-of-3-foreigners-in-reko-diq-camp-attack"
+    }
+   ],
+   "location": {
+    "label": "Sydney, Australia",
+    "shortLabel": "Australia",
+    "lat": -33.8688,
+    "lng": 151.2093
+   },
+   "featured": false,
+   "image": "https://i.dawn.com/large/2026/12/061100489cd60e3.webp",
+   "imageAlt": "Canadian FM conveys condolences over Reko Diq attack in call with DPM Dar",
+   "imageCredit": "Dawn"
+  },
+  {
+   "id": "100-experts-wargamed-collapse-vital-atlantic-current",
+   "topic": "science",
+   "source": "Grist",
+   "time": "6 Dec",
+   "url": "https://grist.org/science/100-experts-wargamed-the-collapse-of-a-vital-atlantic-current-this-is-what-happened/",
+   "headline": "100 experts wargamed the collapse of a vital Atlantic current. This is what happened.",
+   "summary": "In September and October, simulations in four European cities and Washington, D.C. examined institutional responses to a severe cold snap in 2030–2031 that would disrupt transport, reduce harvests, and spike deaths.",
+   "points": [],
+   "publishedLabel": "6 Dec 2026",
+   "article": [
+    "In September and October, simulations in four European cities and Washington, D.C. examined institutional responses to a severe cold snap in 2030–2031 that would disrupt transport, reduce harvests, and spike deaths. Participants were tasked with preparing for a 30 percent decline in the Atlantic Meridional Overturning Circulation by 2050, a critical ocean current already showing signs of weakening. The Atlantic current, which delivers warm tropical water to Europe, has weakened from climate change and may reach a tipping point within decades, leading to irreversible collapse.",
+    "European officials, defense experts, and aid workers simulated a near-term collapse of a vital Atlantic current amid growing fossil fuel pollution and fears of crossing climate tipping points."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-07T08:22:11+00:00",
+   "articleSources": [
+    {
+     "name": "Grist",
+     "url": "https://grist.org/science/100-experts-wargamed-the-collapse-of-a-vital-atlantic-current-this-is-what-happened/"
+    },
+    {
+     "name": "Mother Jones",
+     "url": "https://www.motherjones.com/environment/2026/12/war-gaming-role-playing-simulation-scenario-climate-experts-amoc-current-collapse-effects/"
+    }
+   ],
+   "location": {
+    "label": "Washington, D.C., USA",
+    "shortLabel": "Washington, D.C.",
+    "lat": 38.9072,
+    "lng": -77.0369
+   },
+   "image": "https://www.rte.ie/images/0021e3aa-1600.jpg",
+   "imageAlt": "100 experts wargamed the collapse of a vital Atlantic current. This is what happened.",
+   "imageCredit": "RTÉ News"
+  }
+ ],
+ "OUTLETS": {
+  "ITV News": "LR",
+  "RTÉ News": "C",
+  "Euronews": "LL",
+  "Times Higher Education": "NR",
+  "ScienceDaily": "S",
+  "EconoTimes": "NC",
+  "LHCb paper (arXiv)": "P",
+  "Bloomberg": "LL",
+  "TechCrunch": "LL",
+  "Latin Times": "LL",
+  "The Tech Portal": "NC",
+  "IBTimes UK": "LL",
+  "ONS (official statistics)": "P",
+  "Al Jazeera English": "LL",
+  "CNN": "LL",
+  "CBC News": "LL",
+  "PBS NewsHour": "LL",
+  "Truthout": "L",
+  "Gizmodo": "L",
+  "Archaeology Magazine": "NC",
+  "Sci.News": "NC",
+  "Axios": "LL",
+  "Reuters": "C",
+  "CBS News": "LR",
+  "CNBC": "LL",
+  "The Daily Beast": "L",
+  "Townhall": "R",
+  "City AM": "NR",
+  "Central Banking": "NC",
+  "Bank of England (speech)": "P",
+  "Ukrainska Pravda": "LL",
+  "TVP World": "NR",
+  "Euromaidan Press": "NC",
+  "Popular Science": "S",
+  "New Atlas": "S",
+  "SciTechDaily": "S",
+  "Quartz": "LL",
+  "Daily Voice": "NC",
+  "Portsmouth News": "NC",
+  "BusinessCloud": "NC",
+  "The Irish News": "LL",
+  "BMA (union statement)": "P",
+  "Phys.org": "S",
+  "Sky & Telescope": "S",
+  "IntoMobile": "NC",
+  "Tesla North": "NC",
+  "NewsBytes": "NC",
+  "Express & Star": "NR",
+  "BBC News": "LL",
+  "The Guardian": "LL",
+  "Sky News": "C",
+  "The Telegraph": "R",
+  "Daily Mail": "R",
+  "Financial Times": "C",
+  "The Economist": "C",
+  "France 24": "C",
+  "DW News": "LL",
+  "Politico Europe": "LL",
+  "NPR": "LL",
+  "The New York Times": "LL",
+  "Fox News": "R",
+  "South China Morning Post": "LL",
+  "Times of India": "LR",
+  "MercoPress": "LL",
+  "Nature News": "S",
+  "New Scientist": "S",
+  "The Verge": "LL",
+  "Ars Technica": "C",
+  "Wired": "LL",
+  "MarketWatch": "LR",
+  "ABC News Australia": "LL",
+  "Techmeme": "NR",
+  "End Time Headlines": "LR",
+  "Political Wire": "C",
+  "Hindustan Times": "LL",
+  "Investing.com": "C",
+  "7NEWS": "C",
+  "The Hill": "C",
+  "BleepingComputer": "C",
+  "WGN News": "C",
+  "WANE - Fort Wayne News": "C",
+  "WFLA - Tampa Bay": "C",
+  "NewsNation": "LR",
+  "Greek Reporter": "R",
+  "Breitbart": "R",
+  "Middle East Eye": "LL",
+  "KSTP-TV": "C",
+  "MyNorthwest": "LR",
+  "CityNews Toronto": "C",
+  "CityNews Edmonton": "C",
+  "CityNews Halifax": "C",
+  "CityNews Vancouver": "C",
+  "CityNews - Winnipeg": "C",
+  "CityNews Montreal": "C",
+  "CityNews Kitchener": "C",
+  "CityNews Ottawa": "C",
+  "CityNews Calgary": "C",
+  "Dallas Express": "R",
+  "Daily Caller": "R",
+  "WJW - Cleveland News": "C",
+  "Global News": "LL",
+  "KTLA": "C",
+  "Legal Insurrection": "R",
+  "The West Australian": "LR",
+  "NBC News": "LL",
+  "Citizen Free Press": "R",
+  "The Journal": "LL",
+  "Washington Post": "LL",
+  "RedState": "R",
+  "Washington Examiner": "LR",
+  "The Hindu": "LL",
+  "Hot Air": "R",
+  "ABC News (US)": "LL",
+  "Washington's Top News (WTOP)": "C",
+  "Scientific American": "S",
+  "Tom's Hardware": "NR",
+  "Simon Willison": "NR",
+  "Live Science": "S",
+  "The Wall Street Journal": "LR",
+  "SiliconANGLE": "NR",
+  "Decrypt": "NR",
+  "The Information": "C",
+  "Slashdot": "NR",
+  "Japan Times": "C",
+  "GB News": "R",
+  "The Decoder": "NR",
+  "The Globe and Mail": "LR",
+  "Engadget": "LL",
+  "Nottinghamshire Post": "C",
+  "Wales Online": "LL",
+  "Evening Standard": "LR",
+  "The Straits Times": "LR",
+  "Irish Mirror": "LL",
+  "E! News": "C",
+  "India Today": "LR",
+  "Sydney Morning Herald": "LL",
+  "The Age": "LL",
+  "KTTV - Fox 11 - Los Angeles": "C",
+  "KTVU Fox 2": "C",
+  "The Post Millennial": "R",
+  "KABC - Los Angeles News": "C",
+  "American Wire News": "R",
+  "BizPac Review": "R",
+  "Taipei Times": "LL",
+  "Fast Company": "LL",
+  "The Conversation UK": "C",
+  "HuffPost UK": "NR",
+  "Investors Business Daily": "R",
+  "Inc.com": "C",
+  "Slate": "L",
+  "Digital Trends": "C",
+  "Fox Business": "LR",
+  "The Citizen": "LR",
+  "Armstrong Economics": "R",
+  "Yorkshire Post": "C",
+  "Conservative Review": "R",
+  "WFLD - Fox 32 - Chicago": "C",
+  "Channel 4 News": "NR",
+  "Al-Monitor": "LL",
+  "NDTV": "LR",
+  "Military.com": "C",
+  "Euractiv": "LL",
+  "i News": "LL",
+  "CNA": "C",
+  "SOFREP": "LR",
+  "Defense One": "C",
+  "The Sun": "R",
+  "The US Sun": "R",
+  "The Express Tribune": "C",
+  "Irish Independent": "LR",
+  "Rappler": "LL",
+  "KFGO - 790 AM - Fargo": "LR",
+  "Daily Mirror": "LL",
+  "Off The Press": "R",
+  "Livemint": "C",
+  "MoneyWeek": "NR",
+  "Naked Capitalism": "LL",
+  "Jacobin": "L",
+  "Times of Malta": "C",
+  "The Local France": "LL",
+  "Dawn": "LL",
+  "Android Authority": "NR",
+  "9to5Mac": "NR",
+  "ZDNET": "C",
+  "CNET": "C",
+  "The Hacker News": "NR",
+  "Daily Express": "R",
+  "Belfast Live": "C",
+  "Metro": "LL",
+  "Belfast Telegraph": "NR",
+  "The Sun - Nigeria": "LR",
+  "Guido Fawkes": "R",
+  "The Herald": "LL",
+  "Manchester Evening News": "LL",
+  "Hello Magazine": "C",
+  "Birmingham Mail": "LL",
+  "The Week UK": "L",
+  "9to5Google": "NR",
+  "Mother Jones": "LL",
+  "MacRumors": "NR",
+  "The New American": "R",
+  "Inside Climate News": "LL",
+  "New York Observer": "LR",
+  "Space.com": "S",
+  "Eos": "NR",
+  "How-To Geek": "C",
+  "Oilprice.com": "C",
+  "Medical Xpress": "S",
+  "MarketBeat": "C",
+  "The Next Web": "LL",
+  "The Rio Times": "LR",
+  "CoinDesk": "NR",
+  "The Block": "NR",
+  "Nautilus": "S",
+  "Big Think": "C",
+  "Toledo Blade": "LR",
+  "Mexico News Daily": "LL",
+  "New York Post": "LR",
+  "The Jerusalem Post": "LR",
+  "Mongabay": "LL",
+  "RNZ": "C",
+  "US Top News and Analysis": "LL",
+  "Institute for Government": "P",
+  "Toronto Sun": "R",
+  "This is Money": "LR",
+  "Benzinga": "C",
+  "Kiplinger": "C",
+  "Haaretz": "L",
+  "Derbyshire Live": "C",
+  "DublinLive": "C",
+  "WITI - FOX 6 - Milwaukee": "C",
+  "Bristol Post": "C",
+  "WOFL Fox 35 Orlando": "C",
+  "PlymouthLive": "C",
+  "Latest Science News -- ScienceDaily": "S",
+  "ABC7 New York": "C",
+  "Cointelegraph": "NR",
+  "Forbes": "C",
+  "Freightwaves": "NR",
+  "ONS": "P",
+  "Retail Gazette": "NR",
+  "SecurityWeek": "NR",
+  "ABC7chicago.com": "C",
+  "Indian Express": "LL",
+  "Premium Times": "LL",
+  "UnHerd": "LR",
+  "Powerline": "R",
+  "Mashable": "L",
+  "PCWorld": "NR",
+  "Irish Sun": "R",
+  "Seeking Alpha": "LR",
+  "Money Crashers": "C",
+  "SomersetLive": "C",
+  "Liverpool Echo": "C",
+  "Hull Daily Mail": "C",
+  "North Wales Live": "C",
+  "Gloucestershire Live": "C",
+  "Leicester Mercury": "LR",
+  "Spiked Magazine": "R",
+  "Electrek": "LL",
+  "InsideEVs": "LL",
+  "Motley Fool UK": "NR",
+  "Economic Times": "LR",
+  "Business Insider": "LL",
+  "Resolution Foundation": "NR",
+  "VnExpress International": "NR",
+  "Scroll.in": "LL",
+  "Time": "LL",
+  "Grist": "LL",
+  "Daily Maverick": "C",
+  "Environment + Energy – The Conversation": "C",
+  "The Scotsman": "C",
+  "The Register": "C",
+  "Finextra": "C",
+  "Smithsonian Magazine": "S",
+  "Computer Weekly": "NR",
+  "Tech.eu": "NR",
+  "Page Six": "LR",
+  "WTVT - Fox 13 - Tampa Bay": "C",
+  "Interesting Engineering": "S",
+  "Newstalk ZB": "LR",
+  "Iran International": "NR",
+  "LeedsLive": "C",
+  "Pulse": "NR",
+  "Retail Dive": "C",
+  "WNYW - Fox 5 -New York": "C",
+  "Mental Floss": "C",
+  "WPIX 11": "C",
+  "Winnipeg Free Press": "C",
+  "Las Vegas Review Journal": "LR",
+  "Colorado Springs Gazette": "LR",
+  "Manchester Union leader": "LR",
+  "KUSI-TV": "C",
+  "TechRadar": "NR",
+  "WTTG - Fox 5 - DC": "C",
+  "The Federalist": "R",
+  "Twitchy": "R",
+  "Bearing Arms": "R",
+  "Fortune": "LR",
+  "Newsweek": "LR",
+  "GeekWire": "C",
+  "The Guardian US": "LL",
+  "American Council on Science and Health (ACSH)": "LR",
+  "KSAZ - Fox 10 Phoenix": "C",
+  "Stoke-On-Trent Live": "C",
+  "Universe Today": "S",
+  "Irish Examiner": "LL",
+  "The Bulwark": "LR",
+  "The Conversation": "C",
+  "Hacker News": "C",
+  "MakeUseOf": "C",
+  "Newsbusters": "R",
+  "Organiser": "R",
+  "The Record": "NR",
+  "Glasgow Live": "C",
+  "Villages-News": "LR",
+  "KDFW - Fox 4 - Dallas-Fort Worth": "C",
+  "Williamsport Sun-Gazette": "LR",
+  "Jewish News Syndicate": "LR",
+  "Independent Online": "C",
+  "GOV.UK": "P",
+  "Bangkok Post": "LR",
+  "WAGA - Fox 5 - Atlanta": "C",
+  "We Got This Covered": "C",
+  "Yonhap": "NR",
+  "B92": "R",
+  "Philippine Daily Inquirer": "LL",
+  "Denver Gazette": "LR",
+  "Nation (Kenya)": "LL",
+  "Press Gazette": "C",
+  "Christian Science Monitor": "C",
+  "Politico": "LL",
+  "Politics.co.uk": "LL",
+  "Edinburgh Live": "C",
+  "Marginal Revolution": "LR",
+  "MyLondon": "C",
+  "Carbon Brief": "S",
+  "404 Media": "LL",
+  "Visual Capitalist": "C",
+  "ScienceAlert": "S",
+  "Science News": "S",
+  "New Statesman": "L",
+  "Reason": "LR",
+  "Popular Mechanics": "S",
+  "Foreign Affairs": "C",
+  "STAT": "LL",
+  "Android Police": "NR",
+  "The New Yorker": "L",
+  "The Atlantic": "LL",
+  "WJBK - Fox 2 - Detroit": "C",
+  "The Pour Over": "LR",
+  "Novaya Gazeta Europe": "NR",
+  "ConservativeHome": "LR",
+  "NHS England": "P",
+  "Nursing Times": "NR"
+ },
+ "QUESTIONABLE": [
+  "Breitbart",
+  "Economic Times",
+  "Fox News",
+  "GB News",
+  "Hindustan Times",
+  "NDTV",
+  "The Federalist"
+ ],
+ "COVERAGE": {
+  "gadi-eisenkot-aims-form-israeli-government-unseat": [
+   [
+    "Haaretz",
+    "5 Dec",
+    "https://www.haaretz.com/israel-news/israel-politics/2026-12-05/ty-article/.premium/eisenkot-could-declare-government-by-sunday-source-says/000001a2-4779-dbe4-a3bb-677b988c0000",
+    "Eisenkot could declare government by Sunday, sources say"
+   ],
+   [
+    "The Straits Times",
+    "6 Dec",
+    "https://www.straitstimes.com/world/middle-east/israels-eisenkot-faces-deadline-in-bid-to-end-netanyahu-era",
+    "Israel’s Gadi Eisenkot faces deadline in bid to end Netanyahu era"
+   ],
+   [
+    "RTÉ News",
+    "6 Dec",
+    "https://www.rte.ie/news/world/2026/1206/1601847-israel-election-deadline/",
+    "Israel's Eisenkot 'ready' for emergency government"
+   ],
+   [
+    "Al-Monitor",
+    "6 Dec",
+    "https://www.al-monitor.com/originals/2026/12/israels-eisenkot-announces-new-government-set-unseat-netanyahu",
+    "Israel's Eisenkot announces new government, set to unseat Netanyahu"
+   ],
+   [
+    "The Jerusalem Post",
+    "6 Dec",
+    "https://www.jpost.com/israel-news/politics-and-diplomacy/article-917230",
+    "Eisenkot declares he secured majority to form new government, oust Netanyahu as PM"
+   ],
+   [
+    "MyNorthwest",
+    "6 Dec",
+    "https://mynorthwest.com/world/eisenkot-has-until-midnight-to-form-a-new-israeli-government-and-unseat-netanyahu/4308690",
+    "Eisenkot has until midnight to form a new Israeli government and unseat Netanyahu"
+   ],
+   [
+    "Hindustan Times",
+    "6 Dec",
+    "https://www.hindustantimes.com/world-news/israels-gadi-eisenkot-has-until-midnight-to-form-new-government-unseat-benjamin-netanyahu-101796554372325.html",
+    "Israel’s Gadi Eisenkot has until midnight to form new government, unseat Benjamin Netanyahu"
+   ],
+   [
+    "Fox News",
+    "6 Dec",
+    "https://www.foxnews.com/world/netanyahu-rival-looks-secure-leadership-final-hours-before-deadline",
+    "Netanyahu rival looks to secure leadership in final hours before deadline"
+   ],
+   [
+    "The Hindu",
+    "6 Dec",
+    "https://www.thehindu.com/news/international/eisenkot-has-until-midnight-to-form-new-israeli-government-unseat-netanyahu/article71783664.ece",
+    "Eisenkot has until December 6 to form new Israeli government, unseat Netanyahu"
+   ],
+   [
+    "France 24",
+    "6 Dec",
+    "https://www.france24.com/en/eisenkot-faces-deadline-to-form-a-new-israeli-government-and-unseat-netanyahu",
+    "Eisenkot faces deadline to form a new Israeli government and unseat Netanyahu"
+   ],
+   [
+    "Military.com",
+    "6 Dec",
+    "https://www.military.com/eisenkot-has-until-midnight-to-form-a-new-israeli-government-and-unseat-netanyahu",
+    "Eisenkot Has Until Midnight to Form a New Israeli Government and Unseat Netanyahu"
+   ],
+   [
+    "The New York Times",
+    "6 Dec",
+    "https://www.nytimes.com/2026/12/06/world/middleeast/israel-eisenkot-netanyahu-government.html",
+    "Israel’s Eisenkot Pushes to Form a Government as Deadline Looms"
+   ],
+   [
+    "Channel 4 News",
+    "6 Dec",
+    "https://www.channel4.com/news/israel-can-eisenkot-form-a-government-before-deadline",
+    "Israel: Can Eisenkot form a government before deadline?"
+   ],
+   [
+    "Jewish News Syndicate",
+    "6 Dec",
+    "https://www.jns.org/news/israel-news/eisenkot-announces-he-has-formed-government",
+    "Eisenkot announces he has formed government"
+   ],
+   [
+    "Times of Malta",
+    "6 Dec",
+    "https://timesofmalta.com/article/gadi-eisenkot-tells-israeli-president-form-government.1138222",
+    "Israel's Eisenkot says he can unseat Netanyahu after down-to-wire talks"
+   ],
+   [
+    "Las Vegas Review Journal",
+    "6 Dec",
+    "https://www.reviewjournal.com/news/nation-and-world/israeli-opposition-leader-races-to-meet-deadline-to-replace-netanyahu-and-other-mideast-news-3923501/",
+    "Israeli opposition leader races to meet deadline to replace Netanyahu, and other Mideast news"
+   ],
+   [
+    "NBC News",
+    "6 Dec",
+    "https://www.nbcnews.com/world/middle-east/eisenkot-israel-new-prime-minister-netanyahu-coalition-knesset-rcna612158",
+    "Israel’s Gadi Eisenkot says he has formed a government that could oust Netanyahu"
+   ],
+   [
+    "The Sun",
+    "6 Dec",
+    "https://www.thesun.co.uk/news/41289264/netanyahu-ousted-eisenkot-israel-prime-minister/",
+    "Netanyahu set to be ousted as rival Eisenkot says he has reached deal to become Israel’s next PM"
+   ],
+   [
+    "7NEWS",
+    "6 Dec",
+    "https://7news.com.au/politics/world-politics/israeli-opposition-leader-gadi-eisenkot-poised-to-take-government-from-benjamin-netanyahu-c-23260698",
+    "Israeli opposition leader Gadi Eisenkot poised to take government from Benjamin Netanyahu"
+   ],
+   [
+    "Axios",
+    "6 Dec",
+    "https://www.axios.com/2026/12/06/israel-eisenkot-new-government-netanyahu",
+    "Israel's Eisenkot says he's formed a government, vote expected this week"
+   ],
+   [
+    "Euronews",
+    "6 Dec",
+    "https://www.euronews.com/2026/12/06/israeli-opposition-leader-gadi-eisenkot-says-he-has-formed-a-minority-government",
+    "Israel's Gadi Eisenkot says he has formed a government as he looks to replace Netanyahu as PM"
+   ],
+   [
+    "The Journal",
+    "6 Dec",
+    "https://www.thejournal.ie/gadi-eisenkot-coalition-talks-7249424-Dec2026/",
+    "Israel's Gadi Eisenkot says he has formed a new government without Netanyahu"
+   ],
+   [
+    "Political Wire",
+    "6 Dec",
+    "https://politicalwire.com/2026/12/06/eisenkot-secures-coalition-to-form-israeli-government/",
+    "Eisenkot Secures Coalition to Form Israeli Government"
+   ],
+   [
+    "PBS NewsHour",
+    "6 Dec",
+    "https://www.pbs.org/newshour/world/israeli-opposition-leader-eisenkot-says-he-has-formed-a-new-government-for-parliament-approval",
+    "Israeli opposition leader Eisenkot says he has formed a new government for parliament approval"
+   ],
+   [
+    "Belfast Telegraph",
+    "6 Dec",
+    "https://www.belfasttelegraph.co.uk/news/world-news/gadi-eisenkot-forms-new-israeli-government-for-parliament-approval/a/165636559.html",
+    "Gadi Eisenkot forms new Israeli government for parliament approval"
+   ],
+   [
+    "The Guardian",
+    "6 Dec",
+    "https://www.theguardian.com/world/2026/dec/06/gadi-eisenkot-uphill-battle-reset-israel-relationship-us",
+    "Gadi Eisenkot faces uphill battle to reset Israel’s damaged relationship with US"
+   ],
+   [
+    "Washington Examiner",
+    "6 Dec",
+    "https://www.washingtonexaminer.com/news/world/4824532/israel-gadi-eisenkot-new-government-knesset/",
+    "Israeli opposition leader Gadi Eisenkot says he has formed a new government for parliament approval"
+   ],
+   [
+    "Global News",
+    "6 Dec",
+    "https://globalnews.ca/news/12181258/israel-eisenkot-government-parliament-approval/",
+    "Israel’s Eisenkot says he’s formed government for parliamentary approval"
+   ],
+   [
+    "Time",
+    "6 Dec",
+    "https://time.com/article/2026/12/06/gadi-eisenkot-israel-minority-government-netanyahu/",
+    "Eisenkot Says He Has Formed a Government, Setting Up Vote to Oust Netanyahu"
+   ],
+   [
+    "NPR",
+    "6 Dec",
+    "https://www.npr.org/2026/12/06/nx-s1-6064107/israel-new-prime-minister-eisenkot",
+    "Gadi Eisenkot set to become Israel's next prime minister: Here's what to know"
+   ],
+   [
+    "CNBC",
+    "6 Dec",
+    "https://www.cnbc.com/2026/12/06/israels-eisenkot-says-he-has-formed-a-new-government-for-parliament-approval.html",
+    "Israel's Eisenkot says he has formed a new government for parliament approval"
+   ],
+   [
+    "Euractiv",
+    "6 Dec",
+    "https://www.rapporteur.com/news/eisenkot-ready-to-unseat-netanyahu/",
+    "Eisenkot ready to unseat Netanyahu"
+   ],
+   [
+    "Financial Times",
+    "6 Dec",
+    "https://www.ft.com/content/eac8f57d-7651-45ce-8bb8-2742109e5ed6?syn-25a6b1a6=1",
+    "Israel’s Eisenkot says he can form government"
+   ],
+   [
+    "Breitbart",
+    "6 Dec",
+    "https://www.breitbart.com/politics/2026/12/06/eisenkot-announces-he-has-formed-a-government-paving-way-to-oust-netanyahu-as-prime-minister/",
+    "Eisenkot Announces He Has Formed a Government, Paving Way to Oust Netanyahu as Prime Minister"
+   ],
+   [
+    "BBC News",
+    "6 Dec",
+    "https://www.bbc.co.uk/news/videos/cmx2rveez66ko?at_medium=RSS&at_campaign=rss",
+    "What hurdles remain for Eisenkot to become Israel's next PM?"
+   ],
+   [
+    "The Conversation",
+    "6 Dec",
+    "https://theconversation.com/israel-looks-set-for-a-new-prime-minister-but-the-big-election-story-is-still-the-sidelining-of-arabs-298099",
+    "Israel looks set for a new prime minister — but the big election story is still the sidelining of Arabs"
+   ],
+   [
+    "Christian Science Monitor",
+    "6 Dec",
+    "https://www.csmonitor.com/World/Middle-East/2026/1206/eisenkot-israel-netanyahu-coalition-elections-arab-parties?icid=rss",
+    "Israel’s Eisenkot announces ‘emergency government’ to oust Netanyahu"
+   ],
+   [
+    "Washington Post",
+    "6 Dec",
+    "https://www.washingtonpost.com/world/2026/12/06/israels-gadi-eisenkot-announces-new-government-that-would-oust-netanyahu/",
+    "Israel’s Eisenkot says he has votes to oust Netanyahu and form government"
+   ],
+   [
+    "ABC News (US)",
+    "6 Dec",
+    "https://abcnews.com/International/israels-centrist-opposition-leader-seeking-oust-netanyahu-formed/story?id=138707745",
+    "Israel's opposition leader seeking to oust Netanyahu says he formed new government"
+   ],
+   [
+    "Legal Insurrection",
+    "7 Dec",
+    "https://legalinsurrection.com/2026/12/israels-eisenkot-announces-formation-of-minority-government/?utm_source=rss&utm_medium=rss&utm_campaign=israels-eisenkot-announces-formation-of-minority-government",
+    "Israel’s Eisenkot Announces Formation of Minority Government"
+   ],
+   [
+    "Sky News",
+    "7 Dec",
+    "https://news.sky.com/story/netanyahus-rival-gadi-eisenkot-says-hes-ready-to-form-emergency-government-in-israel-13621025",
+    "Eisenkot says he has reached deal to become Israel's next prime minister"
+   ],
+   [
+    "NewsNation",
+    "7 Dec",
+    "https://www.newsnationnow.com/world/ap-eisenkot-has-until-midnight-to-form-a-new-israeli-government-and-unseat-netanyahu/",
+    "Israel's Eisenkot says he has formed a new government for parliament approval"
+   ],
+   [
+    "Daily Mail",
+    "7 Dec",
+    "https://www.dailymail.com/news/article-16349427/Netanyahu-rival-Eisenkot-Israeli-President-government.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+    "Countdown to confidence vote that could remove Netanyahu as Israeli PM and replace him with rival Eisenkot"
+   ],
+   [
+    "Al Jazeera English",
+    "7 Dec",
+    "https://www.aljazeera.com/news/2026/12/7/israeli-opposition-leader-eisenkot-forms-a-government-whats-next?traffic_source=rss",
+    "Ex-general Eisenkot forms Israeli government. What’s next?"
+   ],
+   [
+    "The Express Tribune",
+    "7 Dec",
+    "https://tribune.com.pk/story/2644334/israels-eisenkot-announces-new-government-set-to-unseat-netanyahu",
+    "Israel's Eisenkot announces new government, set to unseat Netanyahu"
+   ],
+   [
+    "NDTV",
+    "7 Dec",
+    "https://www.ndtv.com/world-news/israels-gadi-eisenkot-ready-to-form-government-oust-benjamin-netanyahu-12426974#publisher=newsstand",
+    "Israel's Gadi Eisenkot Ready To Form Government, Oust Benjamin Netanyahu"
+   ],
+   [
+    "GB News",
+    "7 Dec",
+    "https://www.gbnews.com/news/world/gadi-eisenkot-new-israeli-government-benjamin-netanyahu",
+    "Gadi Eisenkot announces new Israeli government paving the way for Benjamin Netanyahu to be ousted as PM"
+   ],
+   [
+    "Dawn",
+    "7 Dec",
+    "https://www.dawn.com/news/2049521/eisenkot-announces-new-israeli-govt-set-to-unseat-netanyahu",
+    "Eisenkot announces new Israeli govt, set to unseat Netanyahu"
+   ],
+   [
+    "CBS News",
+    "7 Dec",
+    "https://www.cbsnews.com/news/israel-gadi-eisenkot-new-government-netanyahu/",
+    "Israeli opposition leader says he has formed a new government"
+   ],
+   [
+    "Daily Maverick",
+    "7 Dec",
+    "https://www.dailymaverick.co.za/article/2026-12-07-israels-eisenkot-announces-new-government-set-to-unseat-netanyahu/",
+    "Israel’s Eisenkot announces new government, set to unseat Netanyahu"
+   ],
+   [
+    "Irish Independent",
+    "7 Dec",
+    "https://www.independent.ie/world-news/israels-gadi-eisenkot-announces-minority-government-with-parliament-vote-set-to-unseat-benjamin-netanyahu/a/165638094.html",
+    "Israel’s Gadi Eisenkot announces minority government with parliament vote set to unseat Benjamin Netanyahu"
+   ],
+   [
+    "Irish Examiner",
+    "7 Dec",
+    "https://www.irishexaminer.com/world/arid-41947192.html",
+    "Israel’s Gadi Eisenkot announces he can form government and oust Netanyahu"
+   ],
+   [
+    "Bloomberg",
+    "7 Dec",
+    "https://www.bloomberg.com/news/audio/2026-12-07/israel-s-eisenkot-says-deal-reached-lg-energy-cyberattack-more",
+    "Israel's Eisenkot Says Deal Reached, LG Energy Cyberattack, More"
+   ],
+   [
+    "Seeking Alpha",
+    "7 Dec",
+    "https://seekingalpha.com/news/4679832-israelis-eisenkot-forms-new-government-to-challenge-netanyahu?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+    "Israel's Eisenkot forms new government to challenge Netanyahu"
+   ]
+  ],
+  "f-16-fighter-jet-went-down-incorrect": [
+   [
+    "Euractiv",
+    "5 Dec",
+    "https://www.rapporteur.com/news/trump-says-pilot-rescued-after-f-16-lost-near-iran/",
+    "Trump says pilot rescued after F-16 lost near Iran"
+   ],
+   [
+    "Iran International",
+    "5 Dec",
+    "https://www.iranintl.com/en/202612051432",
+    "US F-16 likely downed by friendly fire as Tehran issues conflicting accounts"
+   ],
+   [
+    "Washington Post",
+    "5 Dec",
+    "https://www.washingtonpost.com/national-security/2026/12/04/us-military-jet-goes-down-near-iran-pilot-is-safely-rescued/",
+    "U.S. military jet goes down near Iran; pilot is safely rescued"
+   ],
+   [
+    "American Wire News",
+    "5 Dec",
+    "https://americanwirenews.com/trump-says-downed-f-16-pilot-in-great-shape-after-dramatic-rescue-in-strait-of-hormuz/",
+    "Trump says downed F-16 pilot in ‘great shape’ after dramatic rescue in Strait of Hormuz"
+   ],
+   [
+    "BizPac Review",
+    "5 Dec",
+    "https://www.bizpacreview.com/2026/12/05/trump-says-downed-f-16-pilot-in-great-shape-after-dramatic-rescue-in-strait-of-hormuz-1669944/",
+    "Trump says downed F-16 pilot in ‘great shape’ after dramatic rescue in Strait of Hormuz"
+   ],
+   [
+    "SOFREP",
+    "5 Dec",
+    "https://sofrep.com/news/f-16-pilot-rescued-by-a-u-s-drone-boat-after-his-jet-goes-down-in-the-strait-of-hormuz/",
+    "F-16 Pilot Rescued by a Drone Boat After Jet Goes Down Near Strait of Hormuz"
+   ],
+   [
+    "BBC News",
+    "5 Dec",
+    "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
+    "Pilot rescued after US fighter jet downed in Strait of Hormuz"
+   ],
+   [
+    "Channel 4 News",
+    "5 Dec",
+    "https://www.channel4.com/news/us-pilot-rescued-from-strait-of-hormuz-after-jet-crash",
+    "US pilot rescued from Strait of Hormuz after jet crash"
+   ],
+   [
+    "CBS News",
+    "5 Dec",
+    "https://www.cbsnews.com/news/f-16-downed-strait-of-hormuz-pilot-rescued-iran/",
+    "Downing of U.S. fighter jet under investigation as friendly fire incident"
+   ],
+   [
+    "Political Wire",
+    "6 Dec",
+    "https://politicalwire.com/2026/12/05/u-s-military-is-investigating-friendly-fire-in-f-16-downing/",
+    "U.S. Military Is Investigating Friendly Fire in F-16 Downing"
+   ],
+   [
+    "The Hill",
+    "6 Dec",
+    "https://thehill.com/policy/defense/6261729-us-f16-downed-friendly-fire/",
+    "US military investigating if friendly fire downed F-16 near Iran"
+   ],
+   [
+    "WGN News",
+    "6 Dec",
+    "https://wgntv.com/news/nexstar-media-wire/us-military-investigating-if-friendly-fire-downed-f-16-near-iran/",
+    "US military investigating if friendly fire downed F-16 near Iran"
+   ],
+   [
+    "WFLA - Tampa Bay",
+    "6 Dec",
+    "https://www.wfla.com/news/national/us-military-investigating-if-friendly-fire-downed-f-16-near-iran/",
+    "US military investigating if friendly fire downed F-16 near Iran"
+   ],
+   [
+    "WANE - Fort Wayne News",
+    "6 Dec",
+    "https://www.wane.com/hill-politics/us-military-investigating-if-friendly-fire-downed-f-16-near-iran/",
+    "US military investigating if friendly fire downed F-16 near Iran"
+   ],
+   [
+    "The Hindu",
+    "6 Dec",
+    "https://www.thehindu.com/news/international/us-military-probes-friendly-fire-in-jet-downed-near-iran-media-reports-say/article71784692.ece",
+    "U.S. military probes friendly fire in jet downed near Iran, media reports say"
+   ],
+   [
+    "Bloomberg",
+    "6 Dec",
+    "https://www.bloomberg.com/news/articles/2026-12-06/us-says-f-16-fighter-downed-near-iran-was-due-to-friendly-fire",
+    "US Says F-16 Fighter Downed Near Iran Due to Friendly Fire"
+   ],
+   [
+    "MyNorthwest",
+    "6 Dec",
+    "https://mynorthwest.com/national/us-military-says-f-16-went-down-in-the-mideast-after-incorrect-targeting-by-another-us-aircraft/4308790",
+    "US military says F-16 went down in the Mideast after ‘incorrect targeting’ by another US aircraft"
+   ],
+   [
+    "Sky News",
+    "6 Dec",
+    "https://news.sky.com/story/f-16-went-down-near-strait-of-hormuz-after-incorrect-targeting-by-another-us-aircraft-13620992",
+    "F-16 went down after 'incorrect targeting' by another US aircraft"
+   ],
+   [
+    "Hindustan Times",
+    "6 Dec",
+    "https://www.hindustantimes.com/world-news/us-news/us-f-16-pilot-ejected-near-strait-of-hormuz-after-incorrect-targeting-by-another-us-aircraft-centcom-says-101796589668367.html",
+    "F-16 went down near Strait of Hormuz after 'incorrect targeting' by another US aircraft: CENTCOM"
+   ],
+   [
+    "CityNews Toronto",
+    "6 Dec",
+    "https://toronto.citynews.ca/2026/12/06/us-military-says-f-16-went-down-in-the-mideast-after-incorrect-targeting-by-another-us-aircraft/",
+    "F-16 crashed in the Mideast after ‘incorrect targeting’ by another US aircraft, military says"
+   ],
+   [
+    "CityNews Edmonton",
+    "6 Dec",
+    "https://edmonton.citynews.ca/2026/12/06/us-military-says-f-16-went-down-in-the-mideast-after-incorrect-targeting-by-another-us-aircraft/",
+    "US military says F-16 went down in the Mideast after ‘incorrect targeting’ by another US aircraft"
+   ],
+   [
+    "CityNews Vancouver",
+    "6 Dec",
+    "https://vancouver.citynews.ca/2026/12/06/us-military-says-f-16-went-down-in-the-mideast-after-incorrect-targeting-by-another-us-aircraft/",
+    "US military says F-16 went down in the Mideast after ‘incorrect targeting’ by another US aircraft"
+   ],
+   [
+    "CityNews - Winnipeg",
+    "6 Dec",
+    "https://winnipeg.citynews.ca/2026/12/06/us-military-says-f-16-went-down-in-the-mideast-after-incorrect-targeting-by-another-us-aircraft/",
+    "US military says F-16 went down in the Mideast after ‘incorrect targeting’ by another US aircraft"
+   ],
+   [
+    "CityNews Montreal",
+    "6 Dec",
+    "https://montreal.citynews.ca/2026/12/06/us-military-says-f-16-went-down-in-the-mideast-after-incorrect-targeting-by-another-us-aircraft/",
+    "US military says F-16 went down in the Mideast after ‘incorrect targeting’ by another US aircraft"
+   ],
+   [
+    "CityNews Kitchener",
+    "6 Dec",
+    "https://kitchener.citynews.ca/2026/12/06/us-military-says-f-16-went-down-in-the-mideast-after-incorrect-targeting-by-another-us-aircraft/",
+    "US military says F-16 went down in the Mideast after ‘incorrect targeting’ by another US aircraft"
+   ],
+   [
+    "CityNews Ottawa",
+    "6 Dec",
+    "https://ottawa.citynews.ca/2026/12/06/us-military-says-f-16-went-down-in-the-mideast-after-incorrect-targeting-by-another-us-aircraft/",
+    "US military says F-16 went down in the Mideast after ‘incorrect targeting’ by another US aircraft"
+   ],
+   [
+    "CityNews Calgary",
+    "6 Dec",
+    "https://calgary.citynews.ca/2026/12/06/us-military-says-f-16-went-down-in-the-mideast-after-incorrect-targeting-by-another-us-aircraft/",
+    "US military says F-16 went down in the Mideast after ‘incorrect targeting’ by another US aircraft"
+   ],
+   [
+    "CNBC",
+    "6 Dec",
+    "https://www.cnbc.com/2026/12/06/us-military-f-16-middle-east-friendly-fire.html",
+    "U.S. F-16 went down in the Middle East after ‘incorrect targeting’ by another American aircraft, military says"
+   ],
+   [
+    "Washington Examiner",
+    "6 Dec",
+    "https://www.washingtonexaminer.com/policy/defense/4824546/f-16-downed-incorrect-targeting-us-aircraft/",
+    "F-16 downed by ‘incorrect targeting’ from another US aircraft"
+   ],
+   [
+    "The Straits Times",
+    "6 Dec",
+    "https://www.straitstimes.com/world/united-states/us-military-says-f-16-went-down-in-the-mid-east-after-incorrect-targeting-by-another-us-aircraft",
+    "F-16 crashed in the Mid-East after ‘incorrect targeting’ by another US aircraft, military says"
+   ],
+   [
+    "Al-Monitor",
+    "6 Dec",
+    "https://www.al-monitor.com/originals/2026/12/another-american-aircraft-brought-down-us-f-16-jet-near-strait-hormuz-us-military",
+    "Another American aircraft brought down US F-16 jet near Strait of Hormuz, US military says"
+   ],
+   [
+    "PBS NewsHour",
+    "6 Dec",
+    "https://www.pbs.org/newshour/world/f-16-crashed-near-strait-of-hormuz-after-incorrect-targeting-by-another-u-s-aircraft-military-says",
+    "F-16 crashed near Strait of Hormuz after 'incorrect targeting' by another U.S. aircraft, military says"
+   ],
+   [
+    "Daily Mail",
+    "6 Dec",
+    "https://www.dailymail.com/news/article-16349565/F-16-fighter-jet-crashed-Strait-Hormuz-friendly-fire.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+    "F-16 fighter jet that crashed in Strait of Hormuz WAS hit by friendly fire, Department of War confirms... as Trump orders term is banned and replaced with more 'accurate' phrase"
+   ],
+   [
+    "ABC7chicago.com",
+    "6 Dec",
+    "https://abc7.com/post/us-military-says-f16-went-down-mideast-incorrect-targeting-by-another-american-aircraft/20125750/",
+    "US military says F-16 went down in the Mideast after 'incorrect targeting' by another US aircraft"
+   ],
+   [
+    "Las Vegas Review Journal",
+    "6 Dec",
+    "https://www.reviewjournal.com/news/nation-and-world/f-16-crashed-in-the-mideast-after-incorrect-targeting-by-another-us-aircraft-military-says-3923534/",
+    "F-16 crashed in the Mideast after ‘incorrect targeting’ by another US aircraft, military says"
+   ],
+   [
+    "The Jerusalem Post",
+    "6 Dec",
+    "https://www.jpost.com/middle-east/iran-news/article-917332",
+    "US military aircraft mistakenly targeted American F-16 near Hormuz, CENTCOM says"
+   ],
+   [
+    "Global News",
+    "6 Dec",
+    "https://globalnews.ca/news/12181337/f16-crash-us-military-friendly-fire-incorrect-targeting/",
+    "F-16 crash in Mideast due to ‘incorrect targeting’ by U.S. aircraft: military"
+   ],
+   [
+    "Citizen Free Press",
+    "6 Dec",
+    "https://citizenfreepress.com/breaking/update-centcom-admits-u-s-f-16-went-down-in-iran-after-friendly-fire-incident/",
+    "UPDATE | Centcom admits U.S. F-16 went down in Iran after ‘friendly fire’ incident."
+   ],
+   [
+    "The Guardian",
+    "6 Dec",
+    "https://www.theguardian.com/us-news/2026/dec/06/f-16-downing-incorrect-targeting",
+    "F-16 fighter jet went down after ‘incorrect targeting’ by US aircraft, military says"
+   ],
+   [
+    "NewsNation",
+    "6 Dec",
+    "https://www.newsnationnow.com/us-news/military/f-16-downed-incorrect-targeting-near-strait-of-hormuz/",
+    "Military confirms F-16 downed by 'incorrect targeting' near Strait of Hormuz"
+   ],
+   [
+    "Daily Caller",
+    "7 Dec",
+    "https://dailycaller.com/2026/12/06/incorrect-targeting-not-friendly-fire-f-16-downing-near-strait-of-hormuz-iran-sean-parnell-centcom-pentagon",
+    "Pentagon Draws Fire Over Move To Shelve ‘Friendly Fire’ After Probe Links Term To Downed US F-16"
+   ],
+   [
+    "NDTV",
+    "7 Dec",
+    "https://www.ndtv.com/world-news/us-downs-own-f-16-fighter-jet-near-hormuz-in-mistargeting-incident-12427042#publisher=newsstand",
+    "US Downs Own F-16 Fighter Jet Near Hormuz In 'Mistargeting' Incident"
+   ],
+   [
+    "Breitbart",
+    "7 Dec",
+    "https://www.breitbart.com/politics/2026/12/06/centcom-f-16-went-down-incorrect-targeting-u-s-aircraft-pentagon-retires-friendly-fire/",
+    "CENTCOM Says F-16 Went Down After ‘Incorrect Targeting’ by U.S. Aircraft — Pentagon Retires Term ‘Friendly Fire’"
+   ],
+   [
+    "Military.com",
+    "7 Dec",
+    "https://www.military.com/trump-says-f-16-pilot-is-in-great-shape-after-jet-goes-down-near-iran-and-a-drone-boat-helps-rescue-him",
+    "F-16 Goes Down Near Iran in ‘Incorrect Targeting.’ Trump: Pilot Is in 'Great Shape'"
+   ],
+   [
+    "Al Jazeera English",
+    "7 Dec",
+    "https://www.aljazeera.com/video/newsfeed/2026/12/7/us-admits-f-16-shot-down-by-friendly-2?traffic_source=rss",
+    "US admits F-16 shot down by ‘friendly fire’"
+   ],
+   [
+    "Euronews",
+    "7 Dec",
+    "https://www.euronews.com/2026/12/07/fighter-jet-downed-near-hormuz-was-incorrectly-targeted-by-own-side-us-military-says",
+    "Fighter jet downed near Hormuz was 'incorrectly targeted' by own side, US military says"
+   ],
+   [
+    "Interesting Engineering",
+    "7 Dec",
+    "https://interestingengineering.com/military/f-16-downed-in-incorrect-targeting",
+    "US confirms friendly fire brought down F-16 fighter jet near Strait of Hormuz"
+   ]
+  ],
+  "chuck-schumer-wont-seek-reelection-2028-50": [
+   [
+    "Haaretz",
+    "6 Dec",
+    "https://www.haaretz.com/us-news/2026-12-06/ty-article/senator-chuck-schumer-to-retire-in-2028/000001a2-4ae5-df29-afbb-7fedb9830000",
+    "Chuck Schumer, highest-ranking Jewish elected official in U.S. history, to retire in 2028"
+   ],
+   [
+    "KSTP-TV",
+    "6 Dec",
+    "https://kstp.com/kstp-news/top-news/senate-democratic-leader-chuck-schumer-wont-run-in-2028-ending-a-career-thats-shaped-his-party/",
+    "Senate Democratic leader Chuck Schumer won’t run in 2028, ending a career that’s shaped his party"
+   ],
+   [
+    "MyNorthwest",
+    "6 Dec",
+    "https://mynorthwest.com/national/chuck-schumer-will-not-seek-reelection-in-2028-after-bid-to-oust-him-as-senate-democratic-leader/4308694",
+    "Chuck Schumer will not seek reelection in 2028 after bid to oust him as Senate Democratic leader"
+   ],
+   [
+    "Political Wire",
+    "6 Dec",
+    "https://politicalwire.com/2026/12/06/schumer-will-retire-in-2028/",
+    "Chuck Schumer Will Retire in 2028"
+   ],
+   [
+    "Hindustan Times",
+    "6 Dec",
+    "https://www.hindustantimes.com/world-news/us-senate-democratic-leader-chuck-schumer-to-retire-in-2028-report-101796555702210.html",
+    "US Senate Democratic leader Chuck Schumer to retire in 2028: Report"
+   ],
+   [
+    "WFLA - Tampa Bay",
+    "6 Dec",
+    "https://www.wfla.com/news/national/ap-sen-chuck-schumer-will-not-seek-reelection-in-2028-after-fending-off-a-bid-to-oust-him-as-the-senate-democratic-leader/",
+    "Chuck Schumer announces he will not seek reelection in 2028"
+   ],
+   [
+    "The Straits Times",
+    "6 Dec",
+    "https://www.straitstimes.com/world/united-states/us-senate-democratic-leader-chuck-schumer-to-retire-in-2028-after-surviving-leadership-challenge",
+    "US Senate Democratic leader Chuck Schumer to retire in 2028 after surviving leadership challenge"
+   ],
+   [
+    "Breitbart",
+    "6 Dec",
+    "https://www.breitbart.com/politics/2026/12/06/chuck-schumer-will-not-stand-for-reelection-in-2028/",
+    "Report: Chuck Schumer Will Not Stand for Reelection in 2028"
+   ],
+   [
+    "The Hill",
+    "6 Dec",
+    "https://thehill.com/homenews/senate/6261878-chuck-schumer-announces-retirement/",
+    "Schumer to retire in 2028: ‘It’s time to pass the torch’"
+   ],
+   [
+    "WJW - Cleveland News",
+    "6 Dec",
+    "https://fox8.com/news/chuck-schumer-will-not-seek-reelection-in-2028-after-bid-to-oust-him-as-senate-democratic-leader/",
+    "Chuck Schumer will not seek reelection in 2028 after bid to oust him as Senate Democratic leader"
+   ],
+   [
+    "NewsNation",
+    "6 Dec",
+    "https://www.newsnationnow.com/politics/sen-chuck-schumer-to-announce-retirement/",
+    "New York Sen. Chuck Schumer announces retirement"
+   ],
+   [
+    "WNYW - Fox 5 -New York",
+    "6 Dec",
+    "https://www.fox5ny.com/news/chuck-schumer-wont-seek-reelection-2028-after-more-than-50-years-office",
+    "Chuck Schumer won't seek reelection in 2028 after more than 50 years in office"
+   ],
+   [
+    "RedState",
+    "6 Dec",
+    "https://redstate.com/nick-arama/2026/12/06/schumer-drops-big-news-about-his-plans-for-2028-n2210180",
+    "Chuck Schumer Makes Major 2028 Announcement As AOC Looms Large"
+   ],
+   [
+    "WGN News",
+    "6 Dec",
+    "https://wgntv.com/politics-3/senator-chuck-schumer-to-retire-in-2028/",
+    "Senator Chuck Schumer to retire in 2028"
+   ],
+   [
+    "KABC - Los Angeles News",
+    "6 Dec",
+    "https://abc7.com/post/senate-democratic-leader-chuck-schumer-run-2028-ending-career-shaped-party/20124714/",
+    "Senate Democratic leader Chuck Schumer won't run in 2028, ending a career that's shaped his party"
+   ],
+   [
+    "Time",
+    "6 Dec",
+    "https://time.com/article/2026/12/06/chuck-schumer-to-retire-in-2028-after-nearly-five-decades-in-congress/",
+    "Chuck Schumer to Retire in 2028 After Nearly Five Decades in Congress"
+   ],
+   [
+    "Legal Insurrection",
+    "6 Dec",
+    "https://legalinsurrection.com/2026/12/chuck-schumer-to-retire-in-2028-opening-door-for-aoc/?utm_source=rss&utm_medium=rss&utm_campaign=chuck-schumer-to-retire-in-2028-opening-door-for-aoc",
+    "Chuck Schumer to Retire in 2028, Opening Door for AOC"
+   ],
+   [
+    "PBS NewsHour",
+    "6 Dec",
+    "https://www.pbs.org/newshour/politics/senate-democratic-leader-chuck-schumer-wont-seek-reelection-in-2028",
+    "WATCH: Senate Democratic leader Chuck Schumer says he won't seek reelection in 2028"
+   ],
+   [
+    "Daily Caller",
+    "6 Dec",
+    "https://dailycaller.com/2026/12/06/chuck-schumer-announces-retiring-2028-senate-majority-leader-new-york-times",
+    "Sen Chuck Schumer Announces Intent To Retire After 2028"
+   ],
+   [
+    "The Guardian",
+    "6 Dec",
+    "https://www.theguardian.com/us-news/2026/dec/06/chuck-schumer-to-step-aside-in-2028-after-bid-to-oust-him-senate-democratic-leader",
+    "Chuck Schumer to retire in 2028 after bid to oust him as Senate Democratic leader"
+   ],
+   [
+    "KTLA",
+    "6 Dec",
+    "https://ktla.com/news/nationworld/senator-chuck-schumer-to-retire-in-2028/",
+    "Senator Chuck Schumer to retire in 2028"
+   ],
+   [
+    "Citizen Free Press",
+    "6 Dec",
+    "https://citizenfreepress.com/breaking/chuck-schumer-announces-retirement-in-2028/",
+    "CHUCK SCHUMER ANNOUNCES RETIREMENT IN 2028."
+   ],
+   [
+    "WPIX 11",
+    "6 Dec",
+    "https://pix11.com/news/schumer-confirms-he-wont-run-for-reelection-to-senate-in-2028/",
+    "Schumer confirms he won't run for reelection to Senate in 2028"
+   ],
+   [
+    "We Got This Covered",
+    "6 Dec",
+    "https://wegotthiscovered.com/news/chuck-schumer-has-just-become-the-new-senate-majority-leader-now-he-reveals-his-retirement-plans-time-to-pass-the-torch/",
+    "Chuck Schumer has just become the new Senate majority leader. Now he reveals his retirement plans: ‘Time to pass the torch’"
+   ],
+   [
+    "The Wall Street Journal",
+    "6 Dec",
+    "https://www.wsj.com/tech/personal-tech/senate-democratic-leader-chuck-schumer-wont-run-in-2028-05376cf9?mod=rss_Technology",
+    "Senate Democratic Leader Chuck Schumer Won’t Run in 2028"
+   ],
+   [
+    "The Post Millennial",
+    "6 Dec",
+    "https://thepostmillennial.com/news/schumer-set-to-retire-from-senate-in-2028-as-polls-show-he-d-lose-to-aoc",
+    "Schumer set to retire from Senate in 2028 as polls show he’d lose to AOC"
+   ],
+   [
+    "CNBC",
+    "6 Dec",
+    "https://www.cnbc.com/2026/12/06/schumer-2028-senate-ocasio-cortez-congress.html",
+    "Senate Democratic leader Chuck Schumer won't seek reelection in 2028, ending long run on his own terms"
+   ],
+   [
+    "Times of Malta",
+    "6 Dec",
+    "https://timesofmalta.com/article/us-senate-democrat-leader-schumer-retire-end-term.1138220",
+    "US Senate Democrat leader Schumer to retire at end of term"
+   ],
+   [
+    "Mother Jones",
+    "6 Dec",
+    "https://www.motherjones.com/politics/2026/12/chuck-schumer-will-retire-senate-in-2028/",
+    "Chuck Schumer Will Retire In 2028"
+   ],
+   [
+    "ABC7 New York",
+    "6 Dec",
+    "https://abc7ny.com/post/reactions-chuck-schumers-retirement-what-political-leaders-are-saying/20125322/",
+    "Reactions pour in after Sen. Chuck Schumer retirement announcement"
+   ],
+   [
+    "BBC News",
+    "6 Dec",
+    "https://www.bbc.co.uk/news/articles/c804w3w6el56o?at_medium=RSS&at_campaign=rss",
+    "Democratic Senate leader Chuck Schumer will not seek re-election in 2028"
+   ],
+   [
+    "Axios",
+    "6 Dec",
+    "https://www.axios.com/2026/12/06/chuck-schumer-retire-2028",
+    "Chuck Schumer won't seek reelection in 2028"
+   ],
+   [
+    "Jewish News Syndicate",
+    "6 Dec",
+    "https://www.jns.org/news/u-s-news/schumer-says-he-wont-run-again-journey-of-a-lifetime-will-end-in-2028",
+    "Schumer says he won’t run again, ‘journey of a lifetime’ will end in 2028"
+   ],
+   [
+    "Bloomberg",
+    "6 Dec",
+    "https://www.bloomberg.com/news/videos/2026-12-06/schumer-vows-to-fight-trump-before-2028-exit-video",
+    "Schumer Vows to Fight Trump in Final Years Before 2028 Exit"
+   ],
+   [
+    "Mashable",
+    "6 Dec",
+    "https://mashable.com/tech/chuck-schumer-retirement-announcement-social-media-reactions",
+    "Politicians react to Chuck Schumers retirement announcement"
+   ],
+   [
+    "Daily Mail",
+    "6 Dec",
+    "https://www.dailymail.com/news/article-16348861/Chuck-Schumer-retire-end-current-term.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+    "Chuck Schumer fights back tears as he announces his retirement from politics... and fires parting shot at President Trump and MAGA"
+   ],
+   [
+    "The Bulwark",
+    "6 Dec",
+    "https://www.thebulwark.com/p/breaking-chuck-schumer-wont-seek",
+    "BREAKING: Chuck Schumer Won’t Seek Reelection in 2028"
+   ],
+   [
+    "CBS News",
+    "6 Dec",
+    "https://www.cbsnews.com/video/120626-cbs-weekend-news/",
+    "12/6: CBS Weekend News"
+   ],
+   [
+    "The Hindu",
+    "7 Dec",
+    "https://www.thehindu.com/news/international/us-senate-democratic-leader-chuck-schumer-to-retire-in-2028/article71785687.ece",
+    "U.S. Senate Democratic leader Chuck Schumer to retire in 2028"
+   ],
+   [
+    "ABC7chicago.com",
+    "7 Dec",
+    "https://abc7chicago.com/story/sen-chuck-schumer-stand-reelection-2028-office-says/20125102/",
+    "Sen. Chuck Schumer won't stand for reelection in 2028, his office says"
+   ]
+  ],
+  "burnhams-deadline-nhs-end-corridor-care": [
+   [
+    "i News",
+    "6 Dec",
+    "https://inews.co.uk/news/politics/uk-politics-live-latest-updates-38-4957295",
+    "Burnham’s deadline for the NHS: End corridor care in two years"
+   ],
+   [
+    "Daily Mirror",
+    "6 Dec",
+    "https://www.mirror.co.uk/news/health/nhs-corridor-care-accident-emergency-37942845",
+    "'A&E felt like there had been a war' - families lift lid on NHS corridor care"
+   ],
+   [
+    "Manchester Evening News",
+    "6 Dec",
+    "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/hospitals-due-to-be-named-35019722",
+    "Hospitals due to be named and shamed in new drive to end 'stain on our NHS'"
+   ],
+   [
+    "The Guardian",
+    "6 Dec",
+    "https://www.theguardian.com/society/2026/dec/06/nhss-worst-corridor-care-offenders-to-be-named-and-shamed-in-effort-to-tackle-crisis",
+    "NHS’s worst corridor care offenders to be named and shamed in effort to tackle crisis"
+   ],
+   [
+    "GOV.UK",
+    "6 Dec",
+    "https://www.gov.uk/government/news/health-secretary-sets-plan-for-nhs-to-eradicate-corridor-care",
+    "Health Secretary sets plan for NHS to eradicate corridor care"
+   ],
+   [
+    "Daily Mail",
+    "7 Dec",
+    "https://www.dailymail.com/news/article-16349713/Stealth-Secretary-Cooper-orders-hospitals-end-NHS-corridor-care.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+    "'Stealth Secretary' Cooper orders hospitals to end NHS corridor care"
+   ],
+   [
+    "Sky News",
+    "7 Dec",
+    "https://news.sky.com/story/hospitals-to-be-named-and-shamed-for-high-rates-of-corridor-care-as-government-pushes-to-end-practice-13621034",
+    "Hospitals to be 'named and shamed' for high rates of corridor care"
+   ],
+   [
+    "BBC News",
+    "7 Dec",
+    "https://www.bbc.co.uk/news/articles/c6808m5exr8eo?at_medium=RSS&at_campaign=rss",
+    "Hospital bosses given one month to draw up plans to end corridor care"
+   ]
+  ],
+  "nsa-weighing-restrictions-ai-powered-cryptography-work": [
+   [
+    "Hindustan Times",
+    "6 Dec",
+    "https://www.hindustantimes.com/world-news/us-news/us-nsa-weighing-restrictions-on-ai-powered-cryptography-work-101796586858329.html",
+    "US NSA weighing restrictions on AI-powered cryptography work"
+   ],
+   [
+    "The Information",
+    "6 Dec",
+    "https://www.theinformation.com/briefings/nsa-said-consider-restrictions-ai-powered-cryptography-work",
+    "NSA Said to Consider Restrictions on AI-Powered Cryptography Work"
+   ],
+   [
+    "The Block",
+    "6 Dec",
+    "https://www.theblock.co/news/regulation/2026-12-06-nsa-weighs-restrictions-on-ai-powered-cryptography-research-as-google-openai-and-anthropic-pause-work-reuters-450823",
+    "NSA weighs restrictions on AI-powered cryptography research as Google, OpenAI and Anthropic pause work: Reuters"
+   ],
+   [
+    "Marginal Revolution",
+    "6 Dec",
+    "https://marginalrevolution.com/marginalrevolution/2026/12/the-show-so-far-2.html?utm_source=rss&utm_medium=rss&utm_campaign=the-show-so-far-2",
+    "The show so far"
+   ],
+   [
+    "CNBC",
+    "6 Dec",
+    "https://www.cnbc.com/2026/12/06/nsa-ai-restrictions-cryptography.html",
+    "NSA is weighing restrictions on AI-powered cryptography work"
+   ],
+   [
+    "Cointelegraph",
+    "7 Dec",
+    "https://cointelegraph.com/news/nsa-mulls-restrictions-on-ai-powered-cryptography-research-reuters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "NSA mulls restrictions on AI-powered cryptography research: Reuters"
+   ],
+   [
+    "Citizen Free Press",
+    "7 Dec",
+    "https://citizenfreepress.com/breaking/report-nsa-may-take-control-of-ai-cryptography-research-at-u-s-companies/",
+    "REPORT | NSA may take control of AI cryptography research at U.S. companies."
+   ],
+   [
+    "The Straits Times",
+    "7 Dec",
+    "https://www.straitstimes.com/world/united-states/us-intelligence-agency-weighing-restrictions-on-ai-powered-cryptography-work",
+    "US intelligence agency weighing restrictions on AI-powered cryptography work"
+   ],
+   [
+    "Slashdot",
+    "7 Dec",
+    "https://it.slashdot.org/story/26/12/07/0221239/americas-nsa-considers-requiring-security-clearances-for-ai-powered-cryptography-work?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+    "America's NSA Considers Requiring Security Clearances For AI-powered Cryptography Work"
+   ],
+   [
+    "Rappler",
+    "7 Dec",
+    "https://www.rappler.com/technology/national-security-agency-weighing-restrictions-ai-powered-cryptography-work/",
+    "US NSA weighing restrictions on AI-powered cryptography work"
+   ],
+   [
+    "RTÉ News",
+    "7 Dec",
+    "https://www.rte.ie/news/2026/1207/1601906-ai-cryptography-restrictions/",
+    "US security agency mulls curbs on AI cryptography work"
+   ],
+   [
+    "Japan Times",
+    "7 Dec",
+    "https://www.japantimes.co.jp/business/2026/12/07/tech/us-nsa-restrictions-ai-cryptography/",
+    "NSA weighing restrictions on AI-powered cryptography work"
+   ],
+   [
+    "New York Post",
+    "7 Dec",
+    "https://nypost.com/2026/12/06/tech/anthropic-openai-google-pause-ai-powered-cryptography-research-at-trump-admins-request-report/",
+    "Anthropic, OpenAI, Google pause AI-powered cryptography research at Trump admin’s request: report"
+   ],
+   [
+    "Off The Press",
+    "7 Dec",
+    "https://offthepress.com/r/189176?c=rss",
+    "NSA weighs restrictions on AI-powered cryptography research by AI companies"
+   ],
+   [
+    "The Jerusalem Post",
+    "7 Dec",
+    "https://www.jpost.com/international/article-917347",
+    "US NSA weighing restrictions on AI-powered cryptography work"
+   ]
+  ],
+  "22-old-surfer-killed-suspected-shark-attack": [
+   [
+    "Popular Science",
+    "5 Dec",
+    "https://www.popsci.com/environment/shark-photographer-of-the-year-2026/",
+    "10 marvelous images from the 2026 Shark Photographer of the Year awards"
+   ],
+   [
+    "7NEWS",
+    "5 Dec",
+    "https://7news.com.au/news/shark-attack/suspected-shark-attack-triggers-major-search-operation-on-south-coast-of-nsw-at-narooma-c-23258145",
+    "Young surfer’s remains found after shark attack on NSW south coast at Narooma"
+   ],
+   [
+    "Sky News",
+    "6 Dec",
+    "https://news.sky.com/story/human-remains-found-after-shark-attack-on-surfer-in-australia-13620642",
+    "Human remains found after shark attacks surfer in Australia"
+   ],
+   [
+    "BBC News",
+    "6 Dec",
+    "https://www.bbc.co.uk/news/articles/cqg7le3xp31eo?at_medium=RSS&at_campaign=rss",
+    "Surfer dies in shark attack in eastern Australia"
+   ],
+   [
+    "CBS News",
+    "6 Dec",
+    "https://www.cbsnews.com/news/surfer-dies-suspected-shark-attack-southeastern-australia-officials/",
+    "Surfer dies in suspected shark attack in southeastern Australia, officials say"
+   ],
+   [
+    "GB News",
+    "6 Dec",
+    "https://www.gbnews.com/news/world/new-south-wales-shark-attack-surfer-killed-emergency-alert",
+    "Shark attack horror as surfer, 22, killed after scientists issue emergency alert"
+   ],
+   [
+    "Belfast Live",
+    "6 Dec",
+    "https://www.belfastlive.co.uk/news/shark-attack-horror-surfer-killed-35019608",
+    "Shark attack horror as surfer killed - human remains and part of surfboard found near beach"
+   ],
+   [
+    "Fox News",
+    "6 Dec",
+    "https://www.foxnews.com/world/22-year-old-surfer-killed-suspected-shark-attack-australian-beach-searchers-find-broken-board",
+    "22-year-old surfer killed in suspected shark attack at Australian beach as searchers find broken board"
+   ],
+   [
+    "Daily Mail",
+    "6 Dec",
+    "https://www.dailymail.com/news/article-16348869/surfer-shark-attack-Narooma-Handkerchief-Beach.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+    "Surfer killed in suspected great white shark attack at Narooma is identified"
+   ],
+   [
+    "Taipei Times",
+    "7 Dec",
+    "https://www.taipeitimes.com/News/world/archives/2026/12/07/2003869033",
+    "Shark attacks surfer in eastern Australia, remains found"
+   ],
+   [
+    "The West Australian",
+    "7 Dec",
+    "https://thewest.com.au/news/disaster-and-emergency/bite-marks-on-board-confirm-great-white-killed-surfer-c-23262801",
+    "Bite marks on board confirm great white killed surfer"
+   ],
+   [
+    "The Guardian",
+    "7 Dec",
+    "https://www.theguardian.com/australia-news/2026/dec/07/fatal-shark-bite-on-nsw-south-coast-believed-to-be-from-juvenile-great-white",
+    "Shark bite that killed surfer on NSW coast believed to be from juvenile great white"
+   ],
+   [
+    "ABC7chicago.com",
+    "7 Dec",
+    "https://abc7.com/post/surfer-dies-suspected-shark-attack-southeastern-australia/20126874/",
+    "Surfer dies in suspected shark attack in southeastern Australia"
+   ]
+  ],
+  "zelenskyy-challenges-trump-putin-g20-invitation-snub": [
+   [
+    "Daily Mirror",
+    "5 Dec",
+    "https://www.mirror.co.uk/news/politics/donald-trump-doesnt-think-vladimir-37948083",
+    "Donald Trump doesn't think Vladimir Putin will fly to Miami for G20 summit after all"
+   ],
+   [
+    "HuffPost UK",
+    "6 Dec",
+    "https://www.huffingtonpost.co.uk/entry/putin-soldiers-ukraine-cia-trump_uk_6b15603be4b0a71739b23f97",
+    "'Who Is The Boss, Trump Or Putin?' Zelenskyy Lays Into US Over G20 Snub"
+   ],
+   [
+    "The Straits Times",
+    "6 Dec",
+    "https://www.straitstimes.com/world/europe/who-is-boss-zelensky-questions-trumps-resolve-on-putin",
+    "‘Who is boss?’: Zelensky questions Trump’s resolve on Putin"
+   ],
+   [
+    "The Hill",
+    "6 Dec",
+    "https://thehill.com/policy/international/6262291-zelensky-questions-g20-exclusion/",
+    "Zelensky questions G20 exclusion: ‘Who is the boss, Trump or Putin?’"
+   ],
+   [
+    "Ukrainska Pravda",
+    "7 Dec",
+    "https://www.pravda.com.ua/eng/news/2026/12/07/8066362/",
+    "Zelenskyy says he is ready to meet Putin at G20 summit – The Telegraph"
+   ],
+   [
+    "Fox News",
+    "7 Dec",
+    "https://www.foxnews.com/world/who-boss-trump-putin-zelenskyy-dares-russian-leader-meet-him-after-g20-snub",
+    "'Who is the boss, Trump or Putin?' Zelenskyy dares Russian leader to meet him after G20 snub"
+   ],
+   [
+    "The Hindu",
+    "7 Dec",
+    "https://www.thehindu.com/news/international/who-is-boss-zelenskyy-questions-trumps-resolve-on-putin/article71785630.ece",
+    "‘Who is boss?’ Zelenskyy questions Trump's resolve on Putin"
+   ],
+   [
+    "New York Post",
+    "7 Dec",
+    "https://nypost.com/2026/12/07/world-news/volodymyr-zelensky-dares-russian-leader-vladimir-putin-to-meet-him-after-g20-snub/",
+    "‘Who is the boss, Trump or Putin?’ Zelensky dares Russian leader to meet him after G20 snub"
+   ]
+  ],
+  "trump-administration-reportedly-used-tiktok-settlement-funds": [
+   [
+    "Political Wire",
+    "7 Dec",
+    "https://politicalwire.com/2026/12/06/trump-used-tiktok-settlement-to-fund-d-c-makeover/",
+    "Trump Used TikTok Settlement to Fund D.C. Makeover"
+   ],
+   [
+    "The Verge",
+    "7 Dec",
+    "https://www.theverge.com/policy/1051105/trump-tiktok-settlement-fund-dc-makeover",
+    "Trump reportedly used TikTok settlement to fund DC arch and ballroom projects"
+   ],
+   [
+    "The Straits Times",
+    "7 Dec",
+    "https://www.straitstimes.com/world/united-states/trump-administration-used-us300-million-tiktok-settlement-to-fund-washington-makeover",
+    "Trump administration used US$300 million TikTok settlement to fund Washington makeover"
+   ],
+   [
+    "The Hill",
+    "7 Dec",
+    "https://thehill.com/homenews/administration/6262717-trump-tiktok-settlement-funds-arch-dc-projects/",
+    "Trump administration using $300M TikTok settlement to fund arch: Report"
+   ],
+   [
+    "Off The Press",
+    "7 Dec",
+    "https://offthepress.com/r/189171?c=rss",
+    "Trump administration plans to use $300M TikTok settlement to fund triumphal arch"
+   ],
+   [
+    "Hindustan Times",
+    "7 Dec",
+    "https://www.hindustantimes.com/world-news/us-news/trump-administration-plans-to-use-300-million-tiktok-settlement-for-proposed-washington-arch-report-101796614360934.html",
+    "Trump administration plans to use $300 million TikTok settlement for proposed Washington arch: Report"
+   ],
+   [
+    "Newsweek",
+    "7 Dec",
+    "https://www.newsweek.com/doj-defends-300m-tiktok-funds-for-trumps-arch-while-withholding-memo-12799124",
+    "DOJ Defends $300M TikTok Funds for Trump's Arch While Withholding Memo"
+   ]
+  ],
+  "ontario-pilot-dropped-leaflets-cuba-now-missing": [
+   [
+    "Toronto Sun",
+    "5 Dec",
+    "https://torontosun.com/news/world/ontario-pilot-dog-fly-over-havana-cuba-dropping-pro-democracy-leaflets",
+    "Ontario pilot who dropped leaflets over Cuba now missing in Everglades: Report"
+   ],
+   [
+    "American Wire News",
+    "5 Dec",
+    "https://americanwirenews.com/canuck-pilot-flying-with-dog-drops-independence-leaflets-over-havana/",
+    "Canuck pilot flying with dog drops independence leaflets over Havana"
+   ],
+   [
+    "BizPac Review",
+    "5 Dec",
+    "https://www.bizpacreview.com/2026/12/05/canuck-pilot-flying-with-dog-drops-independence-leaflets-over-havana-1670018/",
+    "Canuck pilot flying with dog drops independence leaflets over Havana"
+   ],
+   [
+    "Citizen Free Press",
+    "6 Dec",
+    "https://citizenfreepress.com/breaking/pilot-who-dropped-leaflets-over-cuba-crashes-plane-in-florida/",
+    "Pilot who dropped leaflets over Cuba crashes plane in Florida."
+   ],
+   [
+    "MercoPress",
+    "7 Dec",
+    "https://en.mercopress.com/2026/12/07/canadian-pilot-who-dropped-leaflets-over-havana-missing-after-crash-in-the-everglades?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+    "Canadian pilot who dropped leaflets over Havana missing after crash in the Everglades"
+   ],
+   [
+    "Hindustan Times",
+    "7 Dec",
+    "https://www.hindustantimes.com/world-news/steven-mylrea-pilot-who-dropped-anti-government-pamphlets-over-cuba-missing-after-crashing-his-plane-in-everglades-101796606811656.html",
+    "Steven Mylrea, Canadian pilot who dropped anti-government pamphlets over Cuba, missing after crashing his plane in Everglades"
+   ],
+   [
+    "RTÉ News",
+    "7 Dec",
+    "https://www.rte.ie/news/world/2026/1207/1601907-cuba-pilot/",
+    "Pilot who dropped leaflets over Cuba missing after crash"
+   ]
+  ],
+  "u-military-kills-strike-alleged-drug-boat": [
+   [
+    "WFLA - Tampa Bay",
+    "5 Dec",
+    "https://www.wfla.com/news/national/do-not-travel-us-issues-warning-about-caribbean-country/",
+    "'Do not travel': US issues warning about Caribbean country"
+   ],
+   [
+    "MyNorthwest",
+    "6 Dec",
+    "https://mynorthwest.com/national/us-military-kills-2-in-strike-on-alleged-drug-boat-in-caribbean/4308831",
+    "US military kills 2 in strike on alleged drug boat in Caribbean"
+   ],
+   [
+    "The Guardian",
+    "6 Dec",
+    "https://www.theguardian.com/us-news/2026/dec/06/military-strike-boat-caribbean",
+    "US military kills 2 in strike on alleged drug boat in Caribbean"
+   ],
+   [
+    "The Hill",
+    "6 Dec",
+    "https://thehill.com/policy/defense/6262542-us-military-latest-strike-suspected-drug-boat-caribbean/",
+    "US military kills 2 in latest strike on suspected drug boat in Caribbean"
+   ],
+   [
+    "Off The Press",
+    "6 Dec",
+    "https://offthepress.com/r/189142?c=rss",
+    "US military kills 2 in latest strike on suspected drug boat in Caribbean"
+   ],
+   [
+    "Al Jazeera English",
+    "7 Dec",
+    "https://www.aljazeera.com/news/2026/12/7/us-military-launches-another-boat-strike-in-caribbean-sea-killing-two?traffic_source=rss",
+    "US military launches another boat strike in Caribbean Sea, killing two"
+   ]
+  ],
+  "transmission-lines-big-winner-permitting-reform-bill": [
+   [
+    "Grist",
+    "5 Dec",
+    "https://grist.org/energy/transmission-lines-are-the-big-winner-of-new-permitting-reform-bill/",
+    "Transmission lines are the big winner of new permitting reform bill"
+   ],
+   [
+    "CNBC",
+    "5 Dec",
+    "https://www.cnbc.com/2026/12/05/baaja-permitting-law-energy-data-centers.html",
+    "Trump just signed a law to speed up energy projects. What it means for consumers and businesses"
+   ],
+   [
+    "The Hill",
+    "6 Dec",
+    "https://thehill.com/policy/energy-environment/6260703-bipartisan-permitting-reform-baaja-power-bills-environment/",
+    "‘Potentially revolutionary’: New permitting reform law could reshape US energy landscape"
+   ],
+   [
+    "NewsNation",
+    "6 Dec",
+    "https://www.newsnationnow.com/us-news/potentially-revolutionary-new-permitting-reform-law-could-reshape-us-energy-landscape/",
+    "'Potentially revolutionary': New permitting reform law could reshape US energy landscape"
+   ],
+   [
+    "The Information",
+    "7 Dec",
+    "https://www.theinformation.com/articles/permitting-reform-helps-ai-buildout-tech-playing-villain",
+    "Permitting Reform Helps AI Buildout, Even With Tech Playing the Villain"
+   ]
+  ],
+  "canadian-fm-conveys-condolences-reko-diq-attack": [
+   [
+    "Hindustan Times",
+    "6 Dec",
+    "https://www.hindustantimes.com/world-news/propaganda-videos-hostage-killings-and-rescue-op-what-we-know-about-pakistans-reko-diq-mine-attack-101796526870862.html",
+    "'Propaganda videos', hostage killings and rescue op: What we know about Pakistan's Reko Diq mine attack"
+   ],
+   [
+    "Dawn",
+    "6 Dec",
+    "https://www.dawn.com/news/2049413/pakistan-conveys-deepest-condolences-over-deaths-of-3-foreigners-in-reko-diq-camp-attack",
+    "Pakistan conveys 'deepest condolences' over deaths of 3 foreigners in Reko Diq camp attack"
+   ],
+   [
+    "The Express Tribune",
+    "7 Dec",
+    "https://tribune.com.pk/story/2644335/canadian-fm-conveys-condolences-over-reko-diq-attack-in-call-with-dpm-dar",
+    "Canadian FM conveys condolences over Reko Diq attack in call with DPM Dar"
+   ],
+   [
+    "Times of India",
+    "7 Dec",
+    "https://timesofindia.indiatimes.com/world/pakistan/massive-2000kg-car-bomb-behind-pakistans-reko-diq-mine-attack-that-put-1700-people-at-risk/articleshow/136516068.cms",
+    "Massive 2,000kg car bomb behind Pak Reko Diq mine attack that put 1,700 people at risk"
+   ]
+  ],
+  "skyscraper-saudi-arabias-capital-hit-iran-backed": [
+   [
+    "The Hindu",
+    "5 Dec",
+    "https://www.thehindu.com/news/international/saudi-coalition-says-houthi-missile-targeted-red-sea-port/article71780938.ece",
+    "Saudi coalition says Houthi missile targeted Red Sea port"
+   ],
+   [
+    "The Straits Times",
+    "6 Dec",
+    "https://www.straitstimes.com/world/middle-east/drone-strikes-riyadhs-landmark-faisaliah-tower",
+    "Houthis strike Riyadh’s landmark Al Faisaliah tower"
+   ],
+   [
+    "France 24",
+    "6 Dec",
+    "https://www.france24.com/en/live/20261206-middle-east-live-israel-says-it-killed-hamas-military-chief-in-gaza-strike",
+    "🔴 Middle East live: Riyadh landmark Faisaliah Tower struck by drone"
+   ],
+   [
+    "Hindustan Times",
+    "6 Dec",
+    "https://www.hindustantimes.com/world-news/houthis-target-landmark-faisaliah-tower-in-saudi-arabia-s-capital-riyadh-101796573507803.html",
+    "Houthis target landmark Faisaliah tower in Saudi Arabia’s capital Riyadh"
+   ],
+   [
+    "GB News",
+    "6 Dec",
+    "https://www.gbnews.com/news/world/saudi-arabia-skyscraper-architect",
+    "Saudi Arabia's first skyscraper designed by British architect struck by drone"
+   ],
+   [
+    "NPR",
+    "6 Dec",
+    "https://www.npr.org/2026/12/06/g-s1-157736/skyscraper-saudi-arabia-capital-iran-backed-houthis",
+    "A skyscraper in Saudi Arabia's capital is hit in attack claimed by Iran-backed Houthis"
+   ],
+   [
+    "NBC News",
+    "6 Dec",
+    "https://www.nbcnews.com/world/iran/skyscraper-saudi-arabias-capital-hit-rcna613098",
+    "A skyscraper in Saudi Arabia’s capital is hit in attack claimed by Iran-backed Houthis"
+   ],
+   [
+    "Haaretz",
+    "6 Dec",
+    "https://www.haaretz.com/middle-east-news/2026-12-06/ty-article/houthis-hit-riyadh-skyscraper-a-day-after-threatening-to-strike-it/000001a2-4c17-dee8-a5be-ecbf33430000",
+    "A skyscraper in Saudi Arabia's capital hit by Yemen's Houthi rebels"
+   ],
+   [
+    "Jewish News Syndicate",
+    "6 Dec",
+    "https://www.jns.org/news/world/projectile-hits-office-tower-in-riyadh-saudi-defense-spokesman-says",
+    "Projectile hits office tower in Riyadh, Saudi defense spokesman says"
+   ],
+   [
+    "PBS NewsHour",
+    "6 Dec",
+    "https://www.pbs.org/newshour/world/skyscraper-in-saudi-arabias-capital-is-hit-in-attack-claimed-by-iran-backed-houthis",
+    "Skyscraper in Saudi Arabia's capital is hit in attack claimed by Iran-backed Houthis"
+   ],
+   [
+    "Al-Monitor",
+    "6 Dec",
+    "https://www.al-monitor.com/originals/2026/12/riyadhs-iconic-faisaliah-tower-struck-drone-houthi-attack",
+    "Riyadh's iconic Faisaliah Tower struck by drone in Houthi attack"
+   ],
+   [
+    "End Time Headlines",
+    "6 Dec",
+    "https://endtimeheadlines.org/2026/12/saudi-arabias-landmark-faisaliah-tower-struck-in-drone-attack-by-iran-backed-houthis/",
+    "Saudi Arabia’s landmark Faisaliah tower struck in drone attack by Iran-backed Houthis"
+   ],
+   [
+    "The New York Times",
+    "6 Dec",
+    "https://www.nytimes.com/2026/12/06/world/middleeast/houthi-riyadh-tower-strike.html",
+    "Yemen’s Houthis Hit Saudi Skyscraper in Riyadh"
+   ],
+   [
+    "The Guardian",
+    "7 Dec",
+    "https://www.theguardian.com/world/2026/dec/07/houthis-drone-strike-al-faisaliah-tower-riyadh-farasan-island-power-plant-saudi-arabia",
+    "Houthis strike Riyadh’s Al Faisaliah Tower and power plant on Saudi resort island"
+   ],
+   [
+    "NDTV",
+    "7 Dec",
+    "https://www.ndtv.com/world-news/iconic-riyadh-skyscraper-hit-by-projectile-a-day-after-houthi-threat-12426145#publisher=newsstand",
+    "Iconic Riyadh Skyscraper Hit By Projectile A Day After Houthi Threat"
+   ],
+   [
+    "Daily Mirror",
+    "7 Dec",
+    "https://www.mirror.co.uk/news/world-news/saudi-arabia-drone-strike-riyadh-37951043",
+    "Saudi Arabia skyscraper burns after Iran-backed Houthi rebels launch horror drone attack"
+   ],
+   [
+    "Organiser",
+    "7 Dec",
+    "https://organiser.org/2026/12/07/431137/international/houthis-strike-al-faisaliah-tower-in-riyadh-targets-energy-economic-lifeline-of-saudi-arabia/",
+    "Houthis strike Al Faisaliah Tower in Riyadh & Red Sea power plant; Targets energy & economic lifeline of Saudi Arabia"
+   ]
+  ],
+  "todd-blanche-doj-evidence-crime-nvidia-jensen": [
+   [
+    "NBC News",
+    "6 Dec",
+    "https://www.nbcnews.com/politics/justice-department/attorney-general-todd-blanche-evidence-nvidia-ceo-jensen-huang-crimes-rcna613080",
+    "Todd Blanche says he doesn’t believe Jensen Huang broke any laws"
+   ],
+   [
+    "Hindustan Times",
+    "6 Dec",
+    "https://www.hindustantimes.com/world-news/us-news/doj-finds-no-evidence-nvidia-jensen-huang-committed-crimes-over-china-chip-smuggling-allegations-101796571299398.html",
+    "DOJ finds no evidence Nvidia, Jensen Huang committed crimes over China chip smuggling allegations"
+   ],
+   [
+    "The Next Web",
+    "6 Dec",
+    "https://thenextweb.com/news/blanche-nvidia-huang-no-evidence-crime-abc-this-week",
+    "Todd Blanche says DOJ has no evidence of a crime by Nvidia or Jensen Huang"
+   ],
+   [
+    "Mashable",
+    "6 Dec",
+    "https://mashable.com/tech/attorney-general-todd-blance-hasnt-seen-evidence-jensen-huang-nvidia-crime",
+    "Attorney general says he doesnt believe Huang, Nvidia committed crimes"
+   ],
+   [
+    "Breitbart",
+    "6 Dec",
+    "https://www.breitbart.com/clips/2026/12/06/ag-blanche-we-dont-have-evidence-that-nvidia-is-violating-our-criminal-laws/",
+    "AG Blanche: 'We Don’t Have Evidence That Nvidia Is Violating Our Criminal Laws'"
+   ],
+   [
+    "Fortune",
+    "6 Dec",
+    "https://fortune.com/2026/12/06/attorney-general-todd-blanche-nvidia-jensen-huang-china-spy-scandal-charges-criminal-evidence/",
+    "Trump claimed Nvidia’s Jensen Huang was ‘exonerated’ but AG Blanche leaves open the possibility of charges if criminal evidence comes out later"
+   ],
+   [
+    "Business Insider",
+    "6 Dec",
+    "https://www.businessinsider.com/todd-blanche-doj-evidence-nvidia-jensen-huang-criminal-law-2026-12",
+    "AG Todd Blanche says he doesn't believe Nvidia or Jensen Huang broke the law"
+   ],
+   [
+    "The Hill",
+    "6 Dec",
+    "https://thehill.com/homenews/administration/6262198-todd-blanche-no-evidence-nvidia-breaking-law/",
+    "Blanche: DOJ doesn’t have evidence of Nvidia breaking laws"
+   ],
+   [
+    "CNBC",
+    "6 Dec",
+    "https://www.cnbc.com/2026/12/06/no-evidence-huang-nvidia-committed-crime-but-probe-continues-blanche.html",
+    "No evidence Huang, Nvidia committed a crime but investigation continues, Attorney General Todd Blanche says"
+   ],
+   [
+    "TechCrunch",
+    "6 Dec",
+    "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/",
+    "Attorney General Todd Blanche doesn’t think Nvidia committed any crimes"
+   ],
+   [
+    "Political Wire",
+    "6 Dec",
+    "https://politicalwire.com/2026/12/06/blanche-says-no-evidence-nvidia-ceo-was-security-risk/",
+    "Blanche Says No Evidence Nvidia CEO Was Security Risk"
+   ],
+   [
+    "Citizen Free Press",
+    "6 Dec",
+    "https://citizenfreepress.com/breaking/todd-blanche-no-evidence-nvidia-or-jensen-committed-any-crime/",
+    "Todd Blanche | No evidence Nvidia or Jensen Huang committed any crime."
+   ],
+   [
+    "Manchester Union leader",
+    "6 Dec",
+    "https://www.unionleader.com/news/nation-world/dojs-blanche-says-no-evidence-huang-nvidia-committed-crime-44f5579c",
+    "DOJ’s Blanche says no evidence Huang, Nvidia committed crime"
+   ],
+   [
+    "NewsNation",
+    "7 Dec",
+    "https://www.newsnationnow.com/politics/blanche-doj-doesnt-have-evidence-nvidia-breaking-laws/",
+    "Blanche says DOJ doesn't have evidence of Nvidia breaking laws"
+   ],
+   [
+    "Bloomberg",
+    "7 Dec",
+    "https://www.bloomberg.com/news/videos/2026-12-07/doj-says-no-evidence-huang-nvidia-committed-crime-video",
+    "DOJ Says No Evidence Huang, Nvidia Committed Crime"
+   ],
+   [
+    "HuffPost UK",
+    "7 Dec",
+    "https://www.huffingtonpost.co.uk/entry/jensen-huang-elizabeth-warren-nvidia_uk_6b1661d6e4b0a5ac15fa7a7f",
+    "Jensen Huang Is Clearly 'Lying To The American People,’ Senate Democrat Says"
+   ]
+  ],
+  "luigi-mangione-apologizes-killing-unitedhealthcare-ceo-hero": [
+   [
+    "The Hill",
+    "5 Dec",
+    "https://thehill.com/regulation/court-battles/6261275-luigi-mangione-25-year-sentence-judge/",
+    "Luigi Mangione asks judge to cap prison sentence at 25 years"
+   ],
+   [
+    "KSTP-TV",
+    "5 Dec",
+    "https://kstp.com/ap-top-news/ap-top-news-us-headlines/luigi-mangione-says-hes-not-a-hero-apologizes-for-killing-unitedhealthcare-ceo/",
+    "Luigi Mangione says he’s ‘not a hero,’ apologizes for killing UnitedHealthcare CEO"
+   ],
+   [
+    "CityNews Halifax",
+    "5 Dec",
+    "https://halifax.citynews.ca/2026/12/05/luigi-mangione-says-hes-not-a-hero-apologizes-for-killing-unitedhealthcare-ceo/",
+    "Luigi Mangione says he’s ‘not a hero,’ apologizes for killing UnitedHealthcare CEO"
+   ],
+   [
+    "PBS NewsHour",
+    "5 Dec",
+    "https://www.pbs.org/newshour/nation/luigi-mangione-says-hes-not-a-hero-apologizes-for-killing-unitedhealthcare-ceo",
+    "Luigi Mangione says he's 'not a hero,' apologizes for killing UnitedHealthcare CEO"
+   ],
+   [
+    "WGN News",
+    "5 Dec",
+    "https://wgntv.com/news/nexstar-media-wire/luigi-mangione-asks-judge-to-cap-prison-sentence-at-25-years/",
+    "Luigi Mangione asks judge to cap prison sentence at 25 years"
+   ],
+   [
+    "The Post Millennial",
+    "5 Dec",
+    "https://thepostmillennial.com/news/luigi-mangione-says-he-s-sorry-and-not-a-hero-while-asking-for-25-year-sentence",
+    "Luigi Mangione says he's 'sorry' and 'not a hero' while asking for 25-year sentence"
+   ],
+   [
+    "BBC News",
+    "5 Dec",
+    "https://www.bbc.co.uk/news/articles/crgj3zn13qy1o?at_medium=RSS&at_campaign=rss",
+    "Luigi Mangione's lawyers ask for 25-year maximum prison sentence"
+   ],
+   [
+    "WNYW - Fox 5 -New York",
+    "5 Dec",
+    "https://www.fox5ny.com/news/luigi-mangione-apologizes-killing-unitedhealthcare-ceo-lawyers-seek-25-year-sentence",
+    "Luigi Mangione apologizes for killing UnitedHealthcare CEO, lawyers seek 25-year sentence"
+   ],
+   [
+    "WTTG - Fox 5 - DC",
+    "5 Dec",
+    "https://www.fox5dc.com/news/luigi-mangione-apologizes-killing-unitedhealthcare-ceo-lawyers-seek-25-year-sentence",
+    "Luigi Mangione apologizes for killing UnitedHealthcare CEO, lawyers seek 25-year sentence"
+   ],
+   [
+    "The Hindu",
+    "6 Dec",
+    "https://www.thehindu.com/news/international/luigi-mangione-says-hes-not-a-hero-apologises-for-killing-unitedhealthcare-ceo/article71782970.ece",
+    "Luigi Mangione says he’s ‘not a hero’, apologises for killing UnitedHealthcare CEO"
+   ],
+   [
+    "STAT",
+    "6 Dec",
+    "https://www.statnews.com/2026/12/06/luigi-mangione-apologizes-for-killing-unitedhealthcare-ceo/?utm_campaign=rss",
+    "Luigi Mangione says he’s ‘not a hero,’ apologizes for killing UnitedHealthcare CEO"
+   ],
+   [
+    "Citizen Free Press",
+    "6 Dec",
+    "https://citizenfreepress.com/breaking/luigi-mangione-begs-court-for-mercy-in-personal-letter/",
+    "Luigi Mangione begs court for mercy in personal letter."
+   ]
+  ],
+  "duffy-orders-faa-lock-john-wayne-federal": [
+   [
+    "The Guardian US",
+    "5 Dec",
+    "https://www.theguardian.com/us-news/video/2026/dec/05/trump-signs-order-renaming-california-forest-and-peak-after-john-wayne-video",
+    "Trump signs order renaming California forest and peak after John Wayne – video"
+   ],
+   [
+    "Conservative Review",
+    "5 Dec",
+    "https://www.conservativereview.com/what-orange-county-loses-without-john-wayne-2678631321.html",
+    "What Orange County loses without John Wayne"
+   ],
+   [
+    "American Wire News",
+    "5 Dec",
+    "https://americanwirenews.com/duffy-orders-faa-to-lock-in-john-wayne-on-federal-aviation-charts-adds-duke-waypoints/",
+    "Duffy orders FAA to ‘LOCK IN’ John Wayne on federal aviation charts – adds ‘Duke’ waypoints"
+   ],
+   [
+    "BizPac Review",
+    "5 Dec",
+    "https://www.bizpacreview.com/2026/12/05/duffy-orders-faa-to-lock-in-john-wayne-on-federal-aviation-charts-adds-duke-waypoints-1669952/",
+    "Duffy orders FAA to ‘LOCK IN’ John Wayne on federal aviation charts – adds ‘Duke’ waypoints"
+   ],
+   [
+    "Legal Insurrection",
+    "5 Dec",
+    "https://legalinsurrection.com/2026/12/faa-to-keep-john-wayne-airport-on-federal-maps-rename-navigation-fixes-for-the-duke/?utm_source=rss&utm_medium=rss&utm_campaign=faa-to-keep-john-wayne-airport-on-federal-maps-rename-navigation-fixes-for-the-duke",
+    "FAA to Keep “John Wayne Airport” on Federal Maps, Rename Navigation Fixes for the Duke"
+   ],
+   [
+    "PBS NewsHour",
+    "5 Dec",
+    "https://www.pbs.org/newshour/nation/trump-renames-california-national-forest-after-john-wayne-days-after-airport-removal",
+    "Trump renames California national forest after John Wayne days after airport removal"
+   ],
+   [
+    "Newsbusters",
+    "5 Dec",
+    "https://www.newsbusters.org/blogs/nb/jeffrey-lord/2026/12/05/media-and-john-wayne-airport-fuss",
+    "The Media and the John Wayne Airport Fuss"
+   ],
+   [
+    "KABC - Los Angeles News",
+    "6 Dec",
+    "https://abc7.com/story/orange-county-begins-removing-john-wayne-signage-federal-officials-reject-airport-name-change/20119482/",
+    "Orange County begins removing John Wayne signage as federal officials reject airport name change"
+   ]
+  ],
+  "body-pulled-water-hunt-missing-four-old": [
+   [
+    "GB News",
+    "6 Dec",
+    "https://www.gbnews.com/news/surrey-body-pulled-water-missing-child-vanished-guildford",
+    "Body pulled from water in hunt for missing four-year-old child who vanished in early hours"
+   ],
+   [
+    "Birmingham Mail",
+    "6 Dec",
+    "https://www.birminghammail.co.uk/news/uk-news/body-missing-boy-found-pond-35019545",
+    "Body of 'missing boy found in pond' in Surrey"
+   ],
+   [
+    "BBC News",
+    "6 Dec",
+    "https://www.bbc.co.uk/news/articles/c98r74lknvmgo?at_medium=RSS&at_campaign=rss",
+    "Body of missing child found in pond, say police"
+   ],
+   [
+    "Daily Mail",
+    "7 Dec",
+    "https://www.dailymail.com/news/article-16349259/Body-missing-water-Guildford-Death-unexplained.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+    "Body of missing four-year-old is pulled from water in Guildford: Death being treated as 'unexplained'"
+   ],
+   [
+    "Metro",
+    "7 Dec",
+    "https://metro.co.uk/2026/12/07/body-missing-boy-4-found-pond-urgent-search-29838074/",
+    "Body of missing boy, 4, found in pond after urgent search"
+   ]
+  ],
+  "100-experts-wargamed-collapse-vital-atlantic-current": [
+   [
+    "Mother Jones",
+    "6 Dec",
+    "https://www.motherjones.com/environment/2026/12/war-gaming-role-playing-simulation-scenario-climate-experts-amoc-current-collapse-effects/",
+    "Experts War-Gamed the Collapse of a Key Atlantic Current. We Are Not Ready."
+   ],
+   [
+    "Grist",
+    "6 Dec",
+    "https://grist.org/science/100-experts-wargamed-the-collapse-of-a-vital-atlantic-current-this-is-what-happened/",
+    "100 experts wargamed the collapse of a vital Atlantic current. This is what happened."
+   ],
+   [
+    "RTÉ News",
+    "6 Dec",
+    "https://www.rte.ie/news/ireland/2026/1206/1601879-current-collapse-test/",
+    "Scientists test response to Atlantic current collapse"
+   ]
+  ]
+ },
+ "META": {
+  "editionId": "2026-12-07",
+  "dateLabel": "Monday 7 December 2026",
+  "range": "5–7 Dec",
+  "rangeLong": "5–7 December 2026",
+  "lastRun": "7 Dec 2026, 08:44",
+  "digest": [
+   "Gadi Eisenkot aims to form new Israeli government to unseat Benjamin Netanyahu (The Express Tribune)",
+   "F-16 fighter jet went down after ‘incorrect targeting’ by US aircraft, military says (The Guardian)",
+   "Chuck Schumer won't seek reelection in 2028 after more than 50 years in office (WNYW - Fox 5 -New York)",
+   "Riyadh's iconic Faisaliah Tower struck by drone in Houthi attack (Al-Monitor)"
+  ],
+  "generated": "automatic",
+  "articlePolicy": "source-based-v1",
+  "writer": "local-qwen"
+ },
+ "LEGACY_IDS": {}
+}
