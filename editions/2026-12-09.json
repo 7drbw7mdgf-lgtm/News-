@@ -1,0 +1,3167 @@
+{
+ "TOPICS": [
+  {
+   "id": "uk",
+   "label": "UK"
+  },
+  {
+   "id": "world",
+   "label": "World"
+  },
+  {
+   "id": "science",
+   "label": "Science"
+  },
+  {
+   "id": "tech",
+   "label": "Tech"
+  },
+  {
+   "id": "business",
+   "label": "Business"
+  },
+  {
+   "id": "finance",
+   "label": "Finance"
+  }
+ ],
+ "CATS": {
+  "uk": {
+   "label": "UK news",
+   "topic": "uk"
+  },
+  "world": {
+   "label": "World news",
+   "topic": "world"
+  },
+  "science": {
+   "label": "Science",
+   "topic": "science"
+  },
+  "tech": {
+   "label": "Tech",
+   "topic": "tech"
+  },
+  "business": {
+   "label": "Business",
+   "topic": "business"
+  }
+ },
+ "CATALOG": [
+  [
+   "telegraph",
+   "The Telegraph",
+   "uk",
+   true
+  ],
+  [
+   "bbc",
+   "BBC News",
+   "uk",
+   false
+  ],
+  [
+   "guardian",
+   "The Guardian",
+   "uk",
+   false
+  ],
+  [
+   "times",
+   "The Times",
+   "uk",
+   true
+  ],
+  [
+   "independent",
+   "The Independent",
+   "uk",
+   false
+  ],
+  [
+   "sky",
+   "Sky News",
+   "uk",
+   false
+  ],
+  [
+   "reuters",
+   "Reuters",
+   "world",
+   false
+  ],
+  [
+   "ap",
+   "Associated Press",
+   "world",
+   false
+  ],
+  [
+   "nyt",
+   "The New York Times",
+   "world",
+   true
+  ],
+  [
+   "politico",
+   "Politico Europe",
+   "world",
+   false
+  ],
+  [
+   "economist",
+   "The Economist",
+   "business",
+   true
+  ],
+  [
+   "ft",
+   "Financial Times",
+   "business",
+   true
+  ],
+  [
+   "bloomberg",
+   "Bloomberg",
+   "business",
+   true
+  ],
+  [
+   "wsj",
+   "The Wall Street Journal",
+   "business",
+   true
+  ],
+  [
+   "newscientist",
+   "New Scientist",
+   "science",
+   true
+  ],
+  [
+   "naturenews",
+   "Nature News",
+   "science",
+   false
+  ],
+  [
+   "stat",
+   "STAT",
+   "science",
+   false
+  ],
+  [
+   "ars",
+   "Ars Technica",
+   "tech",
+   false
+  ],
+  [
+   "verge",
+   "The Verge",
+   "tech",
+   false
+  ],
+  [
+   "wired",
+   "Wired",
+   "tech",
+   true
+  ]
+ ],
+ "LEAN": {
+  "L": [
+   "Left",
+   "Left"
+  ],
+  "LL": [
+   "Lean left",
+   "Left-Center"
+  ],
+  "C": [
+   "Centre",
+   "Least Biased"
+  ],
+  "LR": [
+   "Lean right",
+   "Right-Center"
+  ],
+  "R": [
+   "Right",
+   "Right"
+  ],
+  "S": [
+   "Science",
+   "Pro-Science (not rated left–right)"
+  ],
+  "P": [
+   "Primary",
+   "Primary source, not a news outlet"
+  ],
+  "NR": [
+   "Unrated",
+   "No Media Bias/Fact Check rating found"
+  ],
+  "NC": [
+   "Unchecked",
+   "Rating not looked up yet"
+  ]
+ },
+ "FOLLOWED": [
+  {
+   "name": "BBC News",
+   "topic": "uk"
+  },
+  {
+   "name": "The Guardian",
+   "topic": "uk"
+  },
+  {
+   "name": "Sky News",
+   "topic": "uk"
+  },
+  {
+   "name": "The Telegraph",
+   "topic": "uk"
+  },
+  {
+   "name": "Daily Mail",
+   "topic": "uk"
+  },
+  {
+   "name": "ITV News",
+   "topic": "uk"
+  },
+  {
+   "name": "RTÉ News",
+   "topic": "uk"
+  },
+  {
+   "name": "Financial Times",
+   "topic": "finance"
+  },
+  {
+   "name": "The Economist",
+   "topic": "finance"
+  },
+  {
+   "name": "CNBC",
+   "topic": "finance"
+  },
+  {
+   "name": "City AM",
+   "topic": "finance"
+  },
+  {
+   "name": "The New York Times",
+   "topic": "world"
+  },
+  {
+   "name": "NPR",
+   "topic": "world"
+  },
+  {
+   "name": "Fox News",
+   "topic": "world"
+  },
+  {
+   "name": "Al Jazeera English",
+   "topic": "world"
+  },
+  {
+   "name": "France 24",
+   "topic": "world"
+  },
+  {
+   "name": "DW News",
+   "topic": "world"
+  },
+  {
+   "name": "Politico Europe",
+   "topic": "world"
+  },
+  {
+   "name": "Euronews",
+   "topic": "world"
+  },
+  {
+   "name": "South China Morning Post",
+   "topic": "world"
+  },
+  {
+   "name": "Nature News",
+   "topic": "science"
+  },
+  {
+   "name": "New Scientist",
+   "topic": "science"
+  },
+  {
+   "name": "ScienceDaily",
+   "topic": "science"
+  },
+  {
+   "name": "TechCrunch",
+   "topic": "tech"
+  },
+  {
+   "name": "The Verge",
+   "topic": "tech"
+  },
+  {
+   "name": "Ars Technica",
+   "topic": "tech"
+  }
+ ],
+ "STORIES": [
+  {
+   "id": "saudi-kingdom-tower-damaged-13-injured-houthi",
+   "topic": "world",
+   "source": "Dawn",
+   "time": "9 Dec",
+   "url": "https://www.dawn.com/news/2050062/saudi-kingdom-tower-damaged-13-injured-in-latest-houthi-attack-on-riyadh-landmark",
+   "headline": "Saudi Kingdom Tower damaged, 13 injured in Houthi attack on Riyadh landmark",
+   "summary": "A Houthi attack damaged Saudi Arabia’s Kingdom Tower in the early hours of Wednesday, striking a prominent Riyadh landmark.",
+   "points": [],
+   "publishedLabel": "9 Dec 2026",
+   "article": [
+    "A Houthi attack damaged Saudi Arabia’s Kingdom Tower in the early hours of Wednesday, striking a prominent Riyadh landmark. Thirteen people were injured when a Houthi-launched projectile hit a tower in Riyadh, according to Saudi Civil Defence on Wednesday. Among the injured were seven Saudis and six residents, as reported by the Civil Defence spokesperson. The nature of the projectile remains under investigation, with authorities confirming material damage to the structure.",
+    "Saudi Arabia's Kingdom Tower, known for its bottle-opener-shaped arch, was hit by a Houthi attack early Wednesday, marking another strike on a Saudi landmark. A Houthi projectile struck a tower in Riyadh, injuring 13 people, the Civil Defence confirmed on Wednesday without naming the structure. The victims included seven Saudi nationals and six residents, as stated by the Civil Defence spokesperson. Officials say the projectile type is still being assessed, and the incident caused significant structural damage."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-09T11:29:08+00:00",
+   "articleSources": [
+    {
+     "name": "Dawn",
+     "url": "https://www.dawn.com/news/2050062/saudi-kingdom-tower-damaged-13-injured-in-latest-houthi-attack-on-riyadh-landmark"
+    },
+    {
+     "name": "The Express Tribune",
+     "url": "https://tribune.com.pk/story/2644695/13-injured-in-houthi-attack-on-tower-in-saudi-capital"
+    }
+   ],
+   "location": {
+    "label": "Tehran, Iran",
+    "shortLabel": "Iran",
+    "lat": 35.6892,
+    "lng": 51.389
+   },
+   "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/0b3a/live/58e8e8e0-f3c2-11f1-aa6d-cfaee771ca81.jpg",
+   "imageAlt": "Damage was visible on the glass facade of the Kingdom Tower on Wednesday",
+   "imageCredit": "BBC News"
+  },
+  {
+   "id": "under-16s-face-social-media-ban-2027",
+   "topic": "uk",
+   "source": "Politics.co.uk",
+   "time": "7 Dec",
+   "url": "https://www.politics.co.uk/2026/12/under-16s-to-face-social-media-ban-from-may-2027/",
+   "headline": "Under-16s to face social media ban from May 2027",
+   "summary": "Under-16s will be banned from creating accounts on most social media platforms beginning May 2027 under new government proposals.",
+   "points": [],
+   "publishedLabel": "7 Dec 2026",
+   "article": [
+    "Under-16s will be banned from creating accounts on most social media platforms beginning May 2027 under new government proposals. Platforms will be required to implement highly effective age verification systems to prevent under-16s from accessing their services. The ban will apply to major platforms including YouTube, Facebook, Instagram, TikTok, Snapchat, Reddit, Threads, Twitch, Discord, and Pinterest.",
+    "Children under 16 will be prohibited from using social media platforms starting next year as part of a government-led regulatory push. Parliament will debate the ban rules on Tuesday, with the policy set to take effect on 26 May 2027. Government officials cite rising risks such as self-harm, online abuse, scams, and cyberbullying as key reasons for the restrictions. Prime Minister Andy Burnham stated the government is prioritizing children’s safety over tech companies’ profits, aiming to restore childhood to children."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-09T11:29:52+00:00",
+   "articleSources": [
+    {
+     "name": "Politics.co.uk",
+     "url": "https://www.politics.co.uk/2026/12/under-16s-to-face-social-media-ban-from-may-2027/"
+    },
+    {
+     "name": "HuffPost UK",
+     "url": "https://www.huffingtonpost.co.uk/entry/under-16s-social-media-ban-apps-affected_uk_6b17dbeae4b0e476b2342b23"
+    }
+   ],
+   "location": {
+    "label": "London, UK",
+    "shortLabel": "London",
+    "lat": 51.5072,
+    "lng": -0.1276
+   },
+   "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/e7ad/live/a86bf040-f28e-11f1-99b6-a35a62fa4264.jpg",
+   "imageAlt": "A young girl on her phone",
+   "imageCredit": "BBC News"
+  },
+  {
+   "id": "gadi-eisenkot-aims-form-israeli-government-unseat",
+   "topic": "world",
+   "source": "Washington's Top News (WTOP)",
+   "time": "9 Dec",
+   "url": "https://wtop.com/world/2026/12/israeli-parliament-schedules-vote-for-eisenkot-government/",
+   "headline": "Israeli parliament to vote on Eisenkot government as Netanyahu opposes the move",
+   "summary": "As of Wednesday, it remained uncertain whether Eisenkot, a retired army general, had secured enough votes to form a government.",
+   "points": [],
+   "publishedLabel": "9 Dec 2026",
+   "article": [
+    "As of Wednesday, it remained uncertain whether Eisenkot, a retired army general, had secured enough votes to form a government. Eisenkot is negotiating behind closed doors to gain support from seven ultra-Orthodox lawmakers. An agreement with United Torah Judaism, previously aligned with Netanyahu, could greatly boost Eisenkot’s chances of forming a government.",
+    "Gadi Eisenkot’s political bloc will present a new government to the Israeli parliament on Thursday, which would end Benjamin Netanyahu’s leadership. Netanyahu has stated he will not step down without resistance, announcing he will personally attend a protest outside parliament on Wednesday evening."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-09T11:42:23+00:00",
+   "articleSources": [
+    {
+     "name": "Washington's Top News (WTOP)",
+     "url": "https://wtop.com/world/2026/12/israeli-parliament-schedules-vote-for-eisenkot-government/"
+    },
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/en/middle-east/20261209-israeli-parliament-to-vote-on-eisenkot-government-as-netanyahu-calls-for-protest"
+    }
+   ],
+   "location": {
+    "label": "Jerusalem, Israel",
+    "shortLabel": "Israel",
+    "lat": 31.7683,
+    "lng": 35.2137
+   },
+   "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/7db6/live/b28a6dc0-f209-11f1-a094-5fdc692f3e33.png",
+   "imageAlt": "A composite image of Jon Donnison and Gadi Eisenkot",
+   "imageCredit": "BBC News"
+  },
+  {
+   "id": "nasa-reveals-images-nancy-grace-roman-space",
+   "topic": "science",
+   "source": "WOFL Fox 35 Orlando",
+   "time": "7 Dec",
+   "url": "https://www.fox35orlando.com/news/nasa-releases-1st-images-from-nancy-grace-roman-space-telescope",
+   "headline": "NASA releases 1st images from Nancy Grace Roman Space Telescope",
+   "summary": "NASA has released its first images from the Nancy Grace Roman Space Telescope, showing the Carina Nebula, the Large Magellanic Cloud, and other galaxies.",
+   "points": [],
+   "publishedLabel": "7 Dec 2026",
+   "article": [
+    "NASA has released its first images from the Nancy Grace Roman Space Telescope, showing the Carina Nebula, the Large Magellanic Cloud, and other galaxies.",
+    "NASA’s Nancy Grace Roman Space Telescope unveiled its first images on Monday, marking a major leap forward in deep-space observation after decades of Hubble’s limited views. Roman also imaged the Fornax A and NGC 1317 galaxies, 60 million light-years away, and the Abell 3128 cluster, which contains thousands of distant galaxies. The image set concludes with a 10-billion-pixel mosaic of 300 million stars around the Milky Way’s central supermassive black hole, Sagittarius A*, plus a bonus view of the Orion Nebula."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-09T11:30:53+00:00",
+   "articleSources": [
+    {
+     "name": "WOFL Fox 35 Orlando",
+     "url": "https://www.fox35orlando.com/news/nasa-releases-1st-images-from-nancy-grace-roman-space-telescope"
+    },
+    {
+     "name": "Mashable",
+     "url": "https://mashable.com/science/nasa-roman-space-telescope-making-sense-new-images"
+    }
+   ],
+   "location": {
+    "label": "San Francisco Bay Area, USA",
+    "shortLabel": "California",
+    "lat": 37.4419,
+    "lng": -122.143
+   },
+   "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/1aa1/live/36bcc1b0-f2d2-11f1-a094-5fdc692f3e33.jpg",
+   "imageAlt": "Clouds of gas in shades of blue, purple and red fill the image, with the Carina Nebula's cosmic cliffs visible.",
+   "imageCredit": "BBC News"
+  },
+  {
+   "id": "frank-miller-creator-sin-city-300-dies",
+   "topic": "world",
+   "source": "France 24",
+   "time": "9 Dec",
+   "url": "https://www.france24.com/en/video/20261209-comic-book-icon-frank-miller-creator-of-sin-city-and-300-dies-at-69",
+   "headline": "Frank Miller, creator of 'Sin City' and '300', dies at 69",
+   "summary": "Frank Miller, a renowned comic book artist and filmmaker known for '300' and 'Sin City', has died at the age of 69.",
+   "points": [],
+   "publishedLabel": "9 Dec 2026",
+   "article": [
+    "Frank Miller, a renowned comic book artist and filmmaker known for '300' and 'Sin City', has died at the age of 69. Frank Miller passed away on Sunday at a New York hospital, as confirmed by his brother Steve Miller, who cited atherosclerotic cardiovascular disease as the cause.",
+    "Frank Miller, a major figure in comics and film known for 'Sin City' and '300', has died at 69. Miller died in New York on Sunday, according to a statement from his brother Steve Miller."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-09T11:44:23+00:00",
+   "articleSources": [
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/en/video/20261209-comic-book-icon-frank-miller-creator-of-sin-city-and-300-dies-at-69"
+    },
+    {
+     "name": "CityNews Edmonton",
+     "url": "https://edmonton.citynews.ca/2026/12/08/comic-book-icon-frank-miller-creator-of-sin-city-and-300-dies-at-69/"
+    }
+   ],
+   "location": {
+    "label": "New York, USA",
+    "shortLabel": "New York",
+    "lat": 40.7128,
+    "lng": -74.006
+   },
+   "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/b84e/live/eb52aa90-f32c-11f1-a094-5fdc692f3e33.jpg",
+   "imageAlt": "Frank Miller wears a brown felt hat and black glasses. He has a ginger beard and moustache streaked with grey.",
+   "imageCredit": "BBC News"
+  },
+  {
+   "id": "york-city-mayor-zohran-mamdani-announces-tax",
+   "topic": "world",
+   "source": "Time",
+   "time": "8 Dec",
+   "url": "https://time.com/article/2026/12/08/zohran-mamdani-unveils-tax-the-rich-proposal-here-s-how-it-would-work/",
+   "headline": "New York City Mayor Zohran Mamdani Announces 'Tax the Rich' Proposal to Raise $8 Billion",
+   "summary": "The proposed tax revenue, combined with state funding, would support initiatives like free childcare, affordable housing, and free public transportation.",
+   "points": [],
+   "publishedLabel": "8 Dec 2026",
+   "article": [
+    "The proposed tax revenue, combined with state funding, would support initiatives like free childcare, affordable housing, and free public transportation. Mamdani’s office estimates the tax increases would produce more than $8 billion in annual city revenue.",
+    "At a rally, Mamdani declared, 'It is time to change the equation,' urging a tax on the rich to reduce city costs amid broader Democratic strategy for 2028. The plan includes raising the income tax by two percentage points for those earning $1 million to $2.5 million annually and three points for higher earners."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-09T11:47:56+00:00",
+   "articleSources": [
+    {
+     "name": "Time",
+     "url": "https://time.com/article/2026/12/08/zohran-mamdani-unveils-tax-the-rich-proposal-here-s-how-it-would-work/"
+    },
+    {
+     "name": "The Express Tribune",
+     "url": "https://tribune.com.pk/story/2644704/tax-the-rich-nys-leftist-mayor-mamdani-seeks-8b-tax-hike"
+    }
+   ],
+   "location": {
+    "label": "New York, USA",
+    "shortLabel": "New York",
+    "lat": 40.7128,
+    "lng": -74.006
+   },
+   "featured": false,
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796801748.jpg?resize=1620%2C1080&quality=80",
+   "imageAlt": "Mamdani unveils plan to tax the super rich",
+   "imageCredit": "Al Jazeera English"
+  },
+  {
+   "id": "house-senate-republicans-propose-different-plans-avoid",
+   "topic": "world",
+   "source": "KFGO - 790 AM - Fargo",
+   "time": "9 Dec",
+   "url": "https://kfgo.com/2026/12/09/us-house-tees-up-vote-to-avert-shutdown-but-senate-pursues-a-different-approach/",
+   "headline": "House and Senate Republicans propose different plans to avoid a government shutdown",
+   "summary": "The U.S. House is preparing to vote on a spending bill to prevent a government shutdown, while Senate Republicans are advancing a separate, broader package.",
+   "points": [],
+   "publishedLabel": "9 Dec 2026",
+   "article": [
+    "The U.S. House is preparing to vote on a spending bill to prevent a government shutdown, while Senate Republicans are advancing a separate, broader package. The House plan extends funding through March 19, 2027, and is expected to gain bipartisan backing, though its Senate counterpart remains uncertain. The Senate’s broader deal may include cuts to Iran war funding and other year-end priorities, potentially conflicting with the House’s narrower approach.",
+    "Congress is urgently working to prevent a shutdown as federal funding nears its end, with House and Senate Republicans proposing conflicting solutions. House Republicans have introduced a short-term spending bill to keep most government operations funded through mid-March."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-09T11:48:35+00:00",
+   "articleSources": [
+    {
+     "name": "KFGO - 790 AM - Fargo",
+     "url": "https://kfgo.com/2026/12/09/us-house-tees-up-vote-to-avert-shutdown-but-senate-pursues-a-different-approach/"
+    },
+    {
+     "name": "PBS NewsHour",
+     "url": "https://www.pbs.org/newshour/show/house-and-senate-republicans-at-odds-over-how-to-avoid-government-shutdown"
+    }
+   ],
+   "location": {
+    "label": "Tehran, Iran",
+    "shortLabel": "Iran",
+    "lat": 35.6892,
+    "lng": 51.389
+   },
+   "featured": false,
+   "image": "https://image.cnbcfm.com/api/v1/image/108554781-1795044654498-gettyimages-2305776015-1r1_2616_todzvtko.jpeg?v=1796760352&w=1920&h=1080",
+   "imageAlt": "House and Senate Republicans propose different plans to avoid a government shutdown",
+   "imageCredit": "CNBC"
+  },
+  {
+   "id": "anthropic-bans-claude-developing-methods-break-encryption",
+   "topic": "tech",
+   "source": "The Next Web",
+   "time": "8 Dec",
+   "url": "https://thenextweb.com/news/anthropic-bans-claude-breaking-cryptography-usage-policy",
+   "headline": "Anthropic bans Claude from developing new methods to break encryption",
+   "summary": "Anthropic has updated its usage policy to prohibit users from using Claude to create new or improved techniques to break existing cryptographic systems.",
+   "points": [],
+   "publishedLabel": "8 Dec 2026",
+   "article": [
+    "Anthropic has updated its usage policy to prohibit users from using Claude to create new or improved techniques to break existing cryptographic systems. Security measures are now active on Claude Opus 5.5, Fable 5.5, and Mythos 5.2, applying to all users. The policy change follows recent findings by Anthropic and OpenAI that their unreleased AI models identified vulnerabilities in current internet cryptography.",
+    "Anthropic has implemented restrictions preventing Claude from being used to develop new or enhanced methods to break internet encryption. The policy update stems from recent AI model advancements that uncovered cryptographic weaknesses, prompting Anthropic to introduce safeguards. Claude users will be blocked from researching attacks on current or post-quantum encryption algorithms and secure communication protocols."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-09T11:35:19+00:00",
+   "articleSources": [
+    {
+     "name": "The Next Web",
+     "url": "https://thenextweb.com/news/anthropic-bans-claude-breaking-cryptography-usage-policy"
+    },
+    {
+     "name": "The Verge",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research"
+    }
+   ],
+   "location": {
+    "label": "San Francisco Bay Area, USA",
+    "shortLabel": "California",
+    "lat": 37.4419,
+    "lng": -122.143
+   },
+   "image": "https://i.guim.co.uk/img/media/d9a8f99d18fb543b76c41516705403f535ae8c51/498_0_4977_3983/master/4977.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=e7dfdfd730bbd8874f97c7b0b4e3f0ef",
+   "imageAlt": "Anthropic bans Claude from developing new methods to break encryption",
+   "imageCredit": "The Guardian"
+  },
+  {
+   "id": "trump-administration-reportedly-diverted-tiktok-settlement-funds",
+   "topic": "world",
+   "source": "Reason",
+   "time": "7 Dec",
+   "url": "https://reason.com/2026/12/07/trump-aims-to-circumvent-congress-by-using-300-million-in-tiktok-settlement-money-to-pay-for-his-arch/",
+   "headline": "President Trump plans to use TikTok's $300 million settlement to fund a D.C. triumphal arch, sparking concerns",
+   "summary": "On Sunday, The Washington Post disclosed that the $300 million earmarked for a triumphal arch between the Lincoln Memorial and Arlington National Cemetery originated from TikTok’s legal settlement with the U.S. government.",
+   "points": [],
+   "publishedLabel": "7 Dec 2026",
+   "article": [
+    "On Sunday, The Washington Post disclosed that the $300 million earmarked for a triumphal arch between the Lincoln Memorial and Arlington National Cemetery originated from TikTok’s legal settlement with the U.S. government. Trump’s use of settlement funds to finance D.C. projects appears to be a direct effort to bypass congressional funding restrictions for the planned arch.",
+    "Trump has defended the use of TikTok’s $300 million settlement to fund capital projects in Washington, D.C., a move criticized even within his own party. The $10 billion figure, reported by the Wall Street Journal in March, refers to a fee Trump’s administration allegedly secured through a deal between TikTok’s Chinese parent company and investors."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-09T11:52:09+00:00",
+   "articleSources": [
+    {
+     "name": "Reason",
+     "url": "https://reason.com/2026/12/07/trump-aims-to-circumvent-congress-by-using-300-million-in-tiktok-settlement-money-to-pay-for-his-arch/"
+    },
+    {
+     "name": "Time",
+     "url": "https://time.com/article/2026/12/08/trump-tiktok-settlement-fund-projects-washington-dc/"
+    }
+   ],
+   "location": {
+    "label": "Beijing, China",
+    "shortLabel": "Beijing",
+    "lat": 39.9042,
+    "lng": 116.4074
+   },
+   "featured": false,
+   "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3390x1907+0+177/resize/1400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fc2%2Ffe%2Ff747af18453f951745245d302fa3%2Fgettyimages-2300894874.jpg",
+   "imageAlt": "Trump administration reportedly diverted TikTok settlement funds to fund Washington, D.C. construction project",
+   "imageCredit": "NPR"
+  },
+  {
+   "id": "donald-trump-plans-troop-withdrawal-europe-halt",
+   "topic": "world",
+   "source": "GB News",
+   "time": "8 Dec",
+   "url": "https://www.gbnews.com/politics/us/donald-trump-troop-withdrawal-ukraine-aid-us-government-shut-down",
+   "headline": "Donald Trump plans troop withdrawal from Europe and halt to Ukraine aid if US government shuts down",
+   "summary": "The directive would activate if Congress does not reach a funding agreement by Friday’s deadline.",
+   "points": [],
+   "publishedLabel": "8 Dec 2026",
+   "article": [
+    "The directive would activate if Congress does not reach a funding agreement by Friday’s deadline. The plan cites 'insufficient funding' and prioritizes national defense during a government shutdown. Funding expires at midnight Friday; without a deal, agencies would face temporary closures.",
+    "Trump and Defense Secretary Hegseth have warned that Ukraine aid and NATO troop presence could end if a government shutdown occurs this week. The threat is viewed as a political tactic to push lawmakers into a funding deal by Friday, sparking concerns over U.S. support for Ukraine."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-09T11:53:25+00:00",
+   "articleSources": [
+    {
+     "name": "GB News",
+     "url": "https://www.gbnews.com/politics/us/donald-trump-troop-withdrawal-ukraine-aid-us-government-shut-down"
+    },
+    {
+     "name": "Channel 4 News",
+     "url": "https://www.channel4.com/news/how-serious-are-trumps-threats-to-withdraw-ukraine-aid-if-us-government-shuts-down"
+    }
+   ],
+   "location": {
+    "label": "Kyiv, Ukraine",
+    "shortLabel": "Ukraine",
+    "lat": 50.4501,
+    "lng": 30.5234
+   },
+   "featured": false,
+   "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/cd74/live/645c62c0-f2b3-11f1-b322-8b3f15e5dce3.jpg",
+   "imageAlt": "Secretary of War Pete Hegseth listens as U.S. President Donald Trump delivers remarks",
+   "imageCredit": "BBC News"
+  },
+  {
+   "id": "microsoft-president-ai-slipping-beyond-control",
+   "topic": "tech",
+   "source": "The Hill",
+   "time": "8 Dec",
+   "url": "https://thehill.com/policy/technology/6266167-microsoft-president-warns-ai-risks/",
+   "headline": "Microsoft president: AI is ‘slipping beyond our control’",
+   "summary": "Microsoft President Brad Smith warned that artificial intelligence is slipping beyond control and urged lawmakers to establish safety regulations.",
+   "points": [],
+   "publishedLabel": "8 Dec 2026",
+   "article": [
+    "Microsoft President Brad Smith warned that artificial intelligence is slipping beyond control and urged lawmakers to establish safety regulations.",
+    "Brad Smith warned AI is slipping beyond control, urging Congress to pass safety legislation by early 2027 to allow federal blocking of dangerous AI models. Smith stated that government evaluations and self-regulation should precede AI model releases, with legal power to halt or delay models deemed unsafe. Smith noted that the digital world in 2026 depends heavily on encryption, making it essential to prevent AI from undermining these safeguards."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-09T11:38:26+00:00",
+   "articleSources": [
+    {
+     "name": "The Hill",
+     "url": "https://thehill.com/policy/technology/6266167-microsoft-president-warns-ai-risks/"
+    },
+    {
+     "name": "Slashdot",
+     "url": "https://slashdot.org/story/26/12/08/1745235/microsoft-president-says-ai-is-slipping-beyond-our-control-calls-for-safety-regulation?utm_source=rss1.0mainlinkanon&utm_medium=feed"
+    }
+   ],
+   "location": {
+    "label": "Seattle, Washington, USA",
+    "shortLabel": "Seattle",
+    "lat": 47.6062,
+    "lng": -122.3321
+   },
+   "image": "https://i.guim.co.uk/img/media/c94fa44966e7db829dc41551410401e1b974ce76/758_0_5713_4570/master/5713.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=d4fef10996dc6ee403c0aa7e0d9a4b40",
+   "imageAlt": "Microsoft president: AI is ‘slipping beyond our control’",
+   "imageCredit": "The Guardian"
+  },
+  {
+   "id": "supreme-court-hear-case-trump-administrations-deportation",
+   "topic": "world",
+   "source": "MyNorthwest",
+   "time": "9 Dec",
+   "url": "https://mynorthwest.com/national/supreme-court-to-weigh-trump-administration-deportations-to-countries-where-immigrants-have-no-ties/4309820",
+   "headline": "Supreme Court to hear case on Trump administration's deportation policy to third countries",
+   "summary": "A legal challenge argues that immigrants must have a real chance to object before being deported to a country not their homeland, a principle upheld by lower courts.",
+   "points": [],
+   "publishedLabel": "9 Dec 2026",
+   "article": [
+    "A legal challenge argues that immigrants must have a real chance to object before being deported to a country not their homeland, a principle upheld by lower courts. Despite legal challenges, the Supreme Court has not yet halted deportations to third countries, which are part of a broader immigration crackdown under President Trump.",
+    "Over 29,000 immigrants have been deported to at least 31 countries not their home, prompting the Supreme Court to hear arguments on the controversial policy of sending migrants to third countries."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-09T11:54:05+00:00",
+   "articleSources": [
+    {
+     "name": "MyNorthwest",
+     "url": "https://mynorthwest.com/national/supreme-court-to-weigh-trump-administration-deportations-to-countries-where-immigrants-have-no-ties/4309820"
+    },
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/us-news/2026/dec/09/supreme-court-trump-third-country-deportations"
+    }
+   ],
+   "location": {
+    "label": "Washington, D.C., USA",
+    "shortLabel": "Washington, D.C.",
+    "lat": 38.9072,
+    "lng": -77.0369
+   },
+   "featured": false,
+   "image": "https://i.guim.co.uk/img/media/7a2e8c33beecb11afbe6ed9663db299129dbdc45/500_0_5000_4000/master/5000.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=5648d1ac78f8c4ff0e2a3e4ff96b7edd",
+   "imageAlt": "Supreme Court to hear case on Trump administration's deportation policy to third countries",
+   "imageCredit": "The Guardian"
+  },
+  {
+   "id": "york-times-sues-elon-musks-ai-company",
+   "topic": "tech",
+   "source": "The Guardian",
+   "time": "8 Dec",
+   "url": "https://www.theguardian.com/science/2026/dec/08/new-york-times-sues-elon-musks-ai-company-for-copyright-infringement",
+   "headline": "New York Times sues Elon Musk’s AI company for copyright infringement",
+   "summary": "The New York Times has filed a lawsuit against Elon Musk’s SpaceXSI, claiming it trained its Grok chatbot on millions of the Times’ articles without permission.",
+   "points": [],
+   "publishedLabel": "8 Dec 2026",
+   "article": [
+    "The New York Times has filed a lawsuit against Elon Musk’s SpaceXSI, claiming it trained its Grok chatbot on millions of the Times’ articles without permission. The Times alleges SpaceXSI infringed its copyrights by copying its content to train the Grok chatbot, seeking billions in damages in a San Francisco federal court filing.",
+    "The New York Times Co. is suing SpaceX’s AI unit, SpaceXSI, alleging it copied the Times’ copyrighted content to build its Grok chatbot. This lawsuit mirrors the Times’ 2023 action against OpenAI, with similar claims about unauthorized use of copyrighted material in AI training."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-09T11:45:20+00:00",
+   "articleSources": [
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/science/2026/dec/08/new-york-times-sues-elon-musks-ai-company-for-copyright-infringement"
+    },
+    {
+     "name": "The Information",
+     "url": "https://www.theinformation.com/briefings/ny-times-co-sues-spacexs-ai-unit-copyright-infringement"
+    }
+   ],
+   "location": {
+    "label": "San Francisco Bay Area, USA",
+    "shortLabel": "California",
+    "lat": 37.4419,
+    "lng": -122.143
+   },
+   "featured": false,
+   "image": "https://i.guim.co.uk/img/media/e836b3c9d9a0ed03c33364b86e05b0fe9c173305/337_0_3423_2739/master/3423.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=c92bb7b11095d880528d1911dc08c87a",
+   "imageAlt": "New York Times sues Elon Musk’s AI company for copyright infringement",
+   "imageCredit": "The Guardian"
+  },
+  {
+   "id": "expert-evaluates-environmental-impact-cut-rented-plastic",
+   "topic": "uk",
+   "source": "Phys.org",
+   "time": "9 Dec",
+   "url": "https://phys.org/news/2026-12-christmas-tree-greenest-expert-rented.html",
+   "headline": "Expert evaluates environmental impact of cut, rented, and plastic Christmas trees",
+   "summary": "Renting a tree may seem appealing amid a long Christmas to-do list.",
+   "points": [],
+   "publishedLabel": "9 Dec 2026",
+   "article": [
+    "Renting a tree may seem appealing amid a long Christmas to-do list. A live, potted tree is delivered to your home and retrieved later, letting you check off a task while reducing contribution to annual tree waste.",
+    "With a long list of Christmas tasks, renting a tree might seem like a smart option. A live, potted tree is delivered to your home and collected afterward, enabling you to complete a task while feeling better about avoiding the annual buildup of tree waste. But is renting truly the most environmentally friendly option? As environmental concerns grow, an expert has examined data comparing cut, rented, and plastic trees. As a researcher focusing on waste and litter, the expert actively opposes plastic pollution in the environment."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-09T11:44:53+00:00",
+   "articleSources": [
+    {
+     "name": "Phys.org",
+     "url": "https://phys.org/news/2026-12-christmas-tree-greenest-expert-rented.html"
+    },
+    {
+     "name": "The Conversation UK",
+     "url": "https://theconversation.com/which-christmas-tree-is-greenest-an-expert-assesses-cut-rented-and-plastic-trees-298557"
+    }
+   ],
+   "image": "https://i.dailymail.com/1s/2026/12/04/15/104175585-0-Experts_say_there_s_a_good_chance_your_Christmas_tree_could_be_c-a-100_1796396930573.jpg",
+   "imageAlt": "Expert evaluates environmental impact of cut, rented, and plastic Christmas trees",
+   "imageCredit": "Daily Mail"
+  },
+  {
+   "id": "venus-habitable-once-long",
+   "topic": "science",
+   "source": "New Scientist",
+   "time": "7 Dec",
+   "url": "https://www.newscientist.com/article/2602741-venus-may-have-been-habitable-once-but-not-for-long/?utm_campaign=RSS|NSNS&utm_content=space&utm_medium=RSS&utm_source=NSNS",
+   "headline": "Venus may have been habitable once, but not for long",
+   "summary": "The same conditions that allowed early habitability on Venus likely vanished quickly, ending any potential for long-term life.",
+   "points": [],
+   "publishedLabel": "7 Dec 2026",
+   "article": [
+    "The same conditions that allowed early habitability on Venus likely vanished quickly, ending any potential for long-term life. Today, Venus’s surface is extremely hostile, with temperatures averaging 467°C (872°F), making it unfit for life. Some scientists believe Venus could have supported liquid water and life for billions of years before a runaway greenhouse effect made it uninhabitable.",
+    "Earth and Venus are similar in size and composition, with orbits that could have allowed liquid water and life in the past. A modeling study analyzed Venus’s rotational forces and concluded that habitable conditions likely lasted only a short time early in the planet’s history."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-09T11:34:42+00:00",
+   "articleSources": [
+    {
+     "name": "New Scientist",
+     "url": "https://www.newscientist.com/article/2602741-venus-may-have-been-habitable-once-but-not-for-long/?utm_campaign=RSS|NSNS&utm_content=space&utm_medium=RSS&utm_source=NSNS"
+    },
+    {
+     "name": "KFGO - 790 AM - Fargo",
+     "url": "https://kfgo.com/2026/12/09/unlike-on-earth-habitable-conditions-on-venus-may-have-been-brief/"
+    }
+   ],
+   "location": {
+    "label": "Austin, Texas, USA",
+    "shortLabel": "Texas",
+    "lat": 30.2672,
+    "lng": -97.7431
+   },
+   "image": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI_323053195.jpg",
+   "imageAlt": "Venus may have been habitable once, but not for long",
+   "imageCredit": "New Scientist"
+  },
+  {
+   "id": "amazon-expands-same-grocery-delivery-3-000",
+   "topic": "business",
+   "source": "Fox Business",
+   "time": "8 Dec",
+   "url": "https://www.foxbusiness.com/retail/amazon-brings-same-day-grocery-delivery-3000-us-cities",
+   "headline": "Amazon expands same-day grocery delivery to over 3,000 U.S. cities",
+   "summary": "Amazon announced Tuesday that same-day grocery delivery now covers over 3,000 cities, including Buffalo, Carson City, and Daphne, as part of its broader grocery strategy.",
+   "points": [],
+   "publishedLabel": "8 Dec 2026",
+   "article": [
+    "Amazon announced Tuesday that same-day grocery delivery now covers over 3,000 cities, including Buffalo, Carson City, and Daphne, as part of its broader grocery strategy. Jason Buechel, Amazon’s vice president of grocery, said customers value the convenience of buying fresh groceries and having them delivered the same day.",
+    "Same-day grocery delivery now spans over 3,000 U.S. cities, an increase from 2,300 a year ago, according to Amazon’s Tuesday announcement. The new grocery tab organizes items like store aisles, and includes a setting for selecting banana ripeness, improving user control over purchases."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-09T11:41:05+00:00",
+   "articleSources": [
+    {
+     "name": "Fox Business",
+     "url": "https://www.foxbusiness.com/retail/amazon-brings-same-day-grocery-delivery-3000-us-cities"
+    },
+    {
+     "name": "GeekWire",
+     "url": "https://www.geekwire.com/2026/is-amazons-grocery-business-finally-ripe-same-day-delivery-reaches-more-than-3000-cities/"
+    }
+   ],
+   "location": {
+    "label": "Seattle, Washington, USA",
+    "shortLabel": "Seattle",
+    "lat": 47.6062,
+    "lng": -122.3321
+   },
+   "image": "https://a57.foxnews.com/static.foxbusiness.com/foxbusiness.com/content/uploads/2026/12/0/0/amaozn-grocery-bags.jpg?ve=1&tl=1",
+   "imageAlt": "Amazon expands same-day grocery delivery to over 3,000 U.S. cities",
+   "imageCredit": "Fox Business"
+  },
+  {
+   "id": "melrose-industries-receives-8-8bn-takeover-bid",
+   "topic": "business",
+   "source": "City AM",
+   "time": "9 Dec",
+   "url": "https://www.cityam.com/melrose-receives-8-8bn-takeover-bid-from-private-equity-firms/",
+   "headline": "Melrose Industries receives £8.8bn takeover bid from private equity firms",
+   "summary": "Aerospace company Melrose Industries has been offered £8.8bn by a US private equity consortium, making it the latest FTSE 100 target for foreign acquisition.",
+   "points": [],
+   "publishedLabel": "9 Dec 2026",
+   "article": [
+    "Aerospace company Melrose Industries has been offered £8.8bn by a US private equity consortium, making it the latest FTSE 100 target for foreign acquisition. Melrose confirmed it has received an £8.8bn bid from a private equity group led by Advent International and Bain Capital, valuing shares at 705.4p to counter media rumors. Melrose shares surged 22.8% after the bid announcement, closing at 660.2p.",
+    "Melrose’s board, previously criticized for its 2018 GKN acquisition, is now considering a private equity takeover proposal recommended to shareholders. Melrose’s board is currently negotiating with the private equity consortium and has granted access to due diligence materials to confirm terms. The bid follows multiple prior attempts by the consortium to propose a cash offer to Melrose’s board."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-09T11:43:46+00:00",
+   "articleSources": [
+    {
+     "name": "City AM",
+     "url": "https://www.cityam.com/melrose-receives-8-8bn-takeover-bid-from-private-equity-firms/"
+    },
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/business/live/2026/dec/09/spotify-cut-400-jobs-asian-markets-slide-worries-nvidia-ai-boom-jcb-federal-reserve-rate-hike-live-updates"
+    }
+   ],
+   "location": {
+    "label": "City of London, UK",
+    "shortLabel": "City of London",
+    "lat": 51.5142,
+    "lng": -0.0886
+   },
+   "image": "https://i.guim.co.uk/img/media/e501e4eb06c30d93d790cbd75ad7b53724741ad4/500_0_4396_3518/master/4396.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctbGl2ZS5wbmc&enable=upscale&s=1da8252b1cabfbee510e451d4c4e5d36",
+   "imageAlt": "Melrose Industries receives £8.8bn takeover bid from private equity firms",
+   "imageCredit": "The Guardian"
+  },
+  {
+   "id": "epidemiologists-propose-measles-death-criteria-urging-states",
+   "topic": "science",
+   "source": "The Guardian",
+   "time": "8 Dec",
+   "url": "https://www.theguardian.com/us-news/2026/dec/08/what-counts-as-a-measles-death-us-group-says-state-officials-should-make-the-call",
+   "headline": "Epidemiologists propose new measles death criteria, urging states to determine official counts",
+   "summary": "A group of U.S. disease trackers has urged state officials to decide what counts as a measles death, criticizing the CDC's lower reported toll.",
+   "points": [],
+   "publishedLabel": "8 Dec 2026",
+   "article": [
+    "A group of U.S. disease trackers has urged state officials to decide what counts as a measles death, criticizing the CDC's lower reported toll. As of Monday, state health departments report 17 measles-related deaths, while the CDC lists 12.",
+    "A national coalition of state epidemiologists, in coordination with the CDC, released a new standard for defining measles deaths, recommending federal acceptance of state-reported figures. The Council of State and Territorial Epidemiologists announced on Monday it has adopted a new definition for measles-associated deaths."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-09T11:37:52+00:00",
+   "articleSources": [
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/us-news/2026/dec/08/what-counts-as-a-measles-death-us-group-says-state-officials-should-make-the-call"
+    },
+    {
+     "name": "The Hill",
+     "url": "https://thehill.com/policy/healthcare/6266608-cste-new-measles-death-definition/"
+    }
+   ],
+   "location": {
+    "label": "Washington, D.C., USA",
+    "shortLabel": "Washington, D.C.",
+    "lat": 38.9072,
+    "lng": -77.0369
+   },
+   "image": "https://i.guim.co.uk/img/media/23028e40bb2593a4c47c03a19727e41c7f0f0627/618_0_6183_4946/master/6183.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=38356cb78705619f6d9599d8be1fc826",
+   "imageAlt": "Epidemiologists propose new measles death criteria, urging states to determine official counts",
+   "imageCredit": "The Guardian"
+  }
+ ],
+ "OUTLETS": {
+  "ITV News": "LR",
+  "RTÉ News": "C",
+  "Euronews": "LL",
+  "Times Higher Education": "NR",
+  "ScienceDaily": "S",
+  "EconoTimes": "NC",
+  "LHCb paper (arXiv)": "P",
+  "Bloomberg": "LL",
+  "TechCrunch": "LL",
+  "Latin Times": "LL",
+  "The Tech Portal": "NC",
+  "IBTimes UK": "LL",
+  "ONS (official statistics)": "P",
+  "Al Jazeera English": "LL",
+  "CNN": "LL",
+  "CBC News": "LL",
+  "PBS NewsHour": "LL",
+  "Truthout": "L",
+  "Gizmodo": "L",
+  "Archaeology Magazine": "NC",
+  "Sci.News": "NC",
+  "Axios": "LL",
+  "Reuters": "C",
+  "CBS News": "LR",
+  "CNBC": "LL",
+  "The Daily Beast": "L",
+  "Townhall": "R",
+  "City AM": "NR",
+  "Central Banking": "NC",
+  "Bank of England (speech)": "P",
+  "Ukrainska Pravda": "LL",
+  "TVP World": "NR",
+  "Euromaidan Press": "NC",
+  "Popular Science": "S",
+  "New Atlas": "S",
+  "SciTechDaily": "S",
+  "Quartz": "LL",
+  "Daily Voice": "NC",
+  "Portsmouth News": "NC",
+  "BusinessCloud": "NC",
+  "The Irish News": "LL",
+  "BMA (union statement)": "P",
+  "Phys.org": "S",
+  "Sky & Telescope": "S",
+  "IntoMobile": "NC",
+  "Tesla North": "NC",
+  "NewsBytes": "NC",
+  "Express & Star": "NR",
+  "BBC News": "LL",
+  "The Guardian": "LL",
+  "Sky News": "C",
+  "The Telegraph": "R",
+  "Daily Mail": "R",
+  "Financial Times": "C",
+  "The Economist": "C",
+  "France 24": "C",
+  "DW News": "LL",
+  "Politico Europe": "LL",
+  "NPR": "LL",
+  "The New York Times": "LL",
+  "Fox News": "R",
+  "South China Morning Post": "LL",
+  "Times of India": "LR",
+  "MercoPress": "LL",
+  "Nature News": "S",
+  "New Scientist": "S",
+  "The Verge": "LL",
+  "Ars Technica": "C",
+  "Wired": "LL",
+  "MarketWatch": "LR",
+  "ABC News Australia": "LL",
+  "Techmeme": "NR",
+  "End Time Headlines": "LR",
+  "Political Wire": "C",
+  "Hindustan Times": "LL",
+  "Investing.com": "C",
+  "7NEWS": "C",
+  "The Hill": "C",
+  "BleepingComputer": "C",
+  "WGN News": "C",
+  "WANE - Fort Wayne News": "C",
+  "WFLA - Tampa Bay": "C",
+  "NewsNation": "LR",
+  "Greek Reporter": "R",
+  "Breitbart": "R",
+  "Middle East Eye": "LL",
+  "KSTP-TV": "C",
+  "MyNorthwest": "LR",
+  "CityNews Toronto": "C",
+  "CityNews Edmonton": "C",
+  "CityNews Halifax": "C",
+  "CityNews Vancouver": "C",
+  "CityNews - Winnipeg": "C",
+  "CityNews Montreal": "C",
+  "CityNews Kitchener": "C",
+  "CityNews Ottawa": "C",
+  "CityNews Calgary": "C",
+  "Dallas Express": "R",
+  "Daily Caller": "R",
+  "WJW - Cleveland News": "C",
+  "Global News": "LL",
+  "KTLA": "C",
+  "Legal Insurrection": "R",
+  "The West Australian": "LR",
+  "NBC News": "LL",
+  "Citizen Free Press": "R",
+  "The Journal": "LL",
+  "Washington Post": "LL",
+  "RedState": "R",
+  "Washington Examiner": "LR",
+  "The Hindu": "LL",
+  "Hot Air": "R",
+  "ABC News (US)": "LL",
+  "Washington's Top News (WTOP)": "C",
+  "Scientific American": "S",
+  "Tom's Hardware": "NR",
+  "Simon Willison": "NR",
+  "Live Science": "S",
+  "The Wall Street Journal": "LR",
+  "SiliconANGLE": "NR",
+  "Decrypt": "NR",
+  "The Information": "C",
+  "Slashdot": "NR",
+  "Japan Times": "C",
+  "GB News": "R",
+  "The Decoder": "NR",
+  "The Globe and Mail": "LR",
+  "Engadget": "LL",
+  "Nottinghamshire Post": "C",
+  "Wales Online": "LL",
+  "Evening Standard": "LR",
+  "The Straits Times": "LR",
+  "Irish Mirror": "LL",
+  "E! News": "C",
+  "India Today": "LR",
+  "Sydney Morning Herald": "LL",
+  "The Age": "LL",
+  "KTTV - Fox 11 - Los Angeles": "C",
+  "KTVU Fox 2": "C",
+  "The Post Millennial": "R",
+  "KABC - Los Angeles News": "C",
+  "American Wire News": "R",
+  "BizPac Review": "R",
+  "Taipei Times": "LL",
+  "Fast Company": "LL",
+  "The Conversation UK": "C",
+  "HuffPost UK": "NR",
+  "Investors Business Daily": "R",
+  "Inc.com": "C",
+  "Slate": "L",
+  "Digital Trends": "C",
+  "Fox Business": "LR",
+  "The Citizen": "LR",
+  "Armstrong Economics": "R",
+  "Yorkshire Post": "C",
+  "Conservative Review": "R",
+  "WFLD - Fox 32 - Chicago": "C",
+  "Channel 4 News": "NR",
+  "Al-Monitor": "LL",
+  "NDTV": "LR",
+  "Military.com": "C",
+  "Euractiv": "LL",
+  "i News": "LL",
+  "CNA": "C",
+  "SOFREP": "LR",
+  "Defense One": "C",
+  "The Sun": "R",
+  "The US Sun": "R",
+  "The Express Tribune": "C",
+  "Irish Independent": "LR",
+  "Rappler": "LL",
+  "KFGO - 790 AM - Fargo": "LR",
+  "Daily Mirror": "LL",
+  "Off The Press": "R",
+  "Livemint": "C",
+  "MoneyWeek": "NR",
+  "Naked Capitalism": "LL",
+  "Jacobin": "L",
+  "Times of Malta": "C",
+  "The Local France": "LL",
+  "Dawn": "LL",
+  "Android Authority": "NR",
+  "9to5Mac": "NR",
+  "ZDNET": "C",
+  "CNET": "C",
+  "The Hacker News": "NR",
+  "Daily Express": "R",
+  "Belfast Live": "C",
+  "Metro": "LL",
+  "Belfast Telegraph": "NR",
+  "The Sun - Nigeria": "LR",
+  "Guido Fawkes": "R",
+  "The Herald": "LL",
+  "Manchester Evening News": "LL",
+  "Hello Magazine": "C",
+  "Birmingham Mail": "LL",
+  "The Week UK": "L",
+  "9to5Google": "NR",
+  "Mother Jones": "LL",
+  "MacRumors": "NR",
+  "The New American": "R",
+  "Inside Climate News": "LL",
+  "New York Observer": "LR",
+  "Space.com": "S",
+  "Eos": "NR",
+  "How-To Geek": "C",
+  "Oilprice.com": "C",
+  "Medical Xpress": "S",
+  "MarketBeat": "C",
+  "The Next Web": "LL",
+  "The Rio Times": "LR",
+  "CoinDesk": "NR",
+  "The Block": "NR",
+  "Nautilus": "S",
+  "Big Think": "C",
+  "Toledo Blade": "LR",
+  "Mexico News Daily": "LL",
+  "New York Post": "LR",
+  "The Jerusalem Post": "LR",
+  "Mongabay": "LL",
+  "RNZ": "C",
+  "US Top News and Analysis": "LL",
+  "Institute for Government": "P",
+  "Toronto Sun": "R",
+  "This is Money": "LR",
+  "Benzinga": "C",
+  "Kiplinger": "C",
+  "Haaretz": "L",
+  "Derbyshire Live": "C",
+  "DublinLive": "C",
+  "WITI - FOX 6 - Milwaukee": "C",
+  "Bristol Post": "C",
+  "WOFL Fox 35 Orlando": "C",
+  "PlymouthLive": "C",
+  "Latest Science News -- ScienceDaily": "S",
+  "ABC7 New York": "C",
+  "Cointelegraph": "NR",
+  "Forbes": "C",
+  "Freightwaves": "NR",
+  "ONS": "P",
+  "Retail Gazette": "NR",
+  "SecurityWeek": "NR",
+  "ABC7chicago.com": "C",
+  "Indian Express": "LL",
+  "Premium Times": "LL",
+  "UnHerd": "LR",
+  "Powerline": "R",
+  "Mashable": "L",
+  "PCWorld": "NR",
+  "Irish Sun": "R",
+  "Seeking Alpha": "LR",
+  "Money Crashers": "C",
+  "SomersetLive": "C",
+  "Liverpool Echo": "C",
+  "Hull Daily Mail": "C",
+  "North Wales Live": "C",
+  "Gloucestershire Live": "C",
+  "Leicester Mercury": "LR",
+  "Spiked Magazine": "R",
+  "Electrek": "LL",
+  "InsideEVs": "LL",
+  "Motley Fool UK": "NR",
+  "Economic Times": "LR",
+  "Business Insider": "LL",
+  "Resolution Foundation": "NR",
+  "VnExpress International": "NR",
+  "Scroll.in": "LL",
+  "Time": "LL",
+  "Grist": "LL",
+  "Daily Maverick": "C",
+  "Environment + Energy – The Conversation": "C",
+  "The Scotsman": "C",
+  "The Register": "C",
+  "Finextra": "C",
+  "Smithsonian Magazine": "S",
+  "Computer Weekly": "NR",
+  "Tech.eu": "NR",
+  "Page Six": "LR",
+  "WTVT - Fox 13 - Tampa Bay": "C",
+  "Interesting Engineering": "S",
+  "Newstalk ZB": "LR",
+  "Iran International": "NR",
+  "LeedsLive": "C",
+  "Pulse": "NR",
+  "Retail Dive": "C",
+  "WNYW - Fox 5 -New York": "C",
+  "Mental Floss": "C",
+  "WPIX 11": "C",
+  "Winnipeg Free Press": "C",
+  "Las Vegas Review Journal": "LR",
+  "Colorado Springs Gazette": "LR",
+  "Manchester Union leader": "LR",
+  "KUSI-TV": "C",
+  "TechRadar": "NR",
+  "WTTG - Fox 5 - DC": "C",
+  "The Federalist": "R",
+  "Twitchy": "R",
+  "Bearing Arms": "R",
+  "Fortune": "LR",
+  "Newsweek": "LR",
+  "GeekWire": "C",
+  "The Guardian US": "LL",
+  "American Council on Science and Health (ACSH)": "LR",
+  "KSAZ - Fox 10 Phoenix": "C",
+  "Stoke-On-Trent Live": "C",
+  "Universe Today": "S",
+  "Irish Examiner": "LL",
+  "The Bulwark": "LR",
+  "The Conversation": "C",
+  "Hacker News": "LL",
+  "MakeUseOf": "C",
+  "Newsbusters": "R",
+  "Organiser": "R",
+  "The Record": "NR",
+  "Glasgow Live": "C",
+  "Villages-News": "LR",
+  "KDFW - Fox 4 - Dallas-Fort Worth": "C",
+  "Williamsport Sun-Gazette": "LR",
+  "Jewish News Syndicate": "LR",
+  "Independent Online": "C",
+  "GOV.UK": "P",
+  "Bangkok Post": "LR",
+  "WAGA - Fox 5 - Atlanta": "C",
+  "We Got This Covered": "C",
+  "Yonhap": "NR",
+  "B92": "R",
+  "Philippine Daily Inquirer": "LL",
+  "Denver Gazette": "LR",
+  "Nation (Kenya)": "LL",
+  "Press Gazette": "C",
+  "Christian Science Monitor": "C",
+  "Politico": "LL",
+  "Politics.co.uk": "LL",
+  "Edinburgh Live": "C",
+  "Marginal Revolution": "LR",
+  "MyLondon": "C",
+  "Carbon Brief": "S",
+  "404 Media": "LL",
+  "Visual Capitalist": "C",
+  "ScienceAlert": "S",
+  "Science News": "S",
+  "New Statesman": "L",
+  "Reason": "LR",
+  "Popular Mechanics": "S",
+  "Foreign Affairs": "C",
+  "STAT": "LL",
+  "Android Police": "NR",
+  "The New Yorker": "L",
+  "The Atlantic": "LL",
+  "WJBK - Fox 2 - Detroit": "C",
+  "The Pour Over": "LR",
+  "Novaya Gazeta Europe": "NR",
+  "ConservativeHome": "LR",
+  "NHS England": "P",
+  "Nursing Times": "NR",
+  "American Institute for Economic Research": "LR",
+  "Physics World": "NR",
+  "cybersecurity | TechCrunch": "LL",
+  "Western Standard": "R"
+ },
+ "QUESTIONABLE": [
+  "Breitbart",
+  "Economic Times",
+  "Fox News",
+  "GB News",
+  "Hindustan Times",
+  "NDTV",
+  "The Federalist"
+ ],
+ "COVERAGE": {
+  "saudi-kingdom-tower-damaged-13-injured-houthi": [
+   [
+    "The Hindu",
+    "7 Dec",
+    "https://www.thehindu.com/news/international/yemens-houthis-say-saudi-strikes-kill-eight-after-riyadh-skyscraper-hit/article71788659.ece",
+    "Yemen’s Houthis say Saudi strikes kill eight after Riyadh skyscraper hit"
+   ],
+   [
+    "The Guardian",
+    "8 Dec",
+    "https://www.theguardian.com/world/2026/dec/07/houthis-drone-strike-al-faisaliah-tower-riyadh-farasan-island-power-plant-saudi-arabia",
+    "Houthis strike Riyadh’s Al Faisaliah Tower and power plant on Saudi resort island"
+   ],
+   [
+    "The Straits Times",
+    "8 Dec",
+    "https://www.straitstimes.com/world/middle-east/houthi-drone-hits-saudi-gas-facility-as-group-threatens-famous-riyadh-tower",
+    "Houthi drone hits Saudi gas facility as group threatens famous Riyadh tower"
+   ],
+   [
+    "Hindustan Times",
+    "8 Dec",
+    "https://www.hindustantimes.com/world-news/projectile-strikes-riyadh-s-landmark-kingdom-tower-hours-after-houthi-warning-videos-surface-101796769679318.html",
+    "Houthis strike Saudi’s landmark Kingdom Tower; 13 injured in projectile attack"
+   ],
+   [
+    "The Express Tribune",
+    "9 Dec",
+    "https://tribune.com.pk/story/2644695/13-injured-in-houthi-attack-on-tower-in-saudi-capital",
+    "Saudi Kingdom Tower damaged, 13 injured in latest Houthi attack on a Riyadh landmark"
+   ],
+   [
+    "RedState",
+    "9 Dec",
+    "https://redstate.com/wardclark/2026/12/08/houthis-make-good-on-threat-strike-iconic-riyadh-skyscraper-n2210275",
+    "Houthis Make Good on Threat, Strike Iconic Riyadh Skyscraper"
+   ],
+   [
+    "Al-Monitor",
+    "9 Dec",
+    "https://www.al-monitor.com/originals/2026/12/saudi-kingdom-tower-damaged-13-injured-latest-houthi-attack-riyadh-landmark",
+    "Saudi Kingdom Tower damaged, 13 injured in latest Houthi attack on a Riyadh landmark"
+   ],
+   [
+    "Fox News",
+    "9 Dec",
+    "https://www.foxnews.com/world/houthis-strike-iconic-kingdom-tower-saudi-capital-injuring-13-evacuation",
+    "Houthis strike iconic Kingdom Tower in Saudi capital, injuring 13 after evacuation"
+   ],
+   [
+    "CBS News",
+    "9 Dec",
+    "https://www.cbsnews.com/news/kingdom-tower-riyadh-houthi-strike/",
+    "Houthi attack on Riyadh's Kingdom Tower wounds 13"
+   ],
+   [
+    "Japan Times",
+    "9 Dec",
+    "https://www.japantimes.co.jp/news/2026/12/09/world/politics/houthis-saudi-landmark-warning/",
+    "Saudi Kingdom Tower damaged and 13 injured in latest Houthi attack on a Riyadh landmark"
+   ],
+   [
+    "Euronews",
+    "9 Dec",
+    "https://www.euronews.com/2026/12/09/houthi-strike-on-saudi-kingdom-tower-causes-damage-and-injures-13",
+    "Houthi strike on Saudi Arabia's Kingdom Tower causes damage and injures 13"
+   ],
+   [
+    "DW News",
+    "9 Dec",
+    "https://www.dw.com/en/houthis-hit-saudi-arabia-s-iconic-kingdom-tower-13-injuries-reported/a-80174459?maca=en-rss-en-world-4025-xml-mrss",
+    "Houthis hit Saudi Arabia's iconic Kingdom Tower, 13 injuries reported"
+   ],
+   [
+    "Daily Maverick",
+    "9 Dec",
+    "https://www.dailymaverick.co.za/article/2026-12-09-saudi-kingdom-tower-damaged-13-injured-in-latest-houthi-attack-on-a-riyadh-landmark/",
+    "Saudi Kingdom Tower damaged, 13 injured in latest Houthi attack on a Riyadh landmark"
+   ],
+   [
+    "Dawn",
+    "9 Dec",
+    "https://www.dawn.com/news/2050062/saudi-kingdom-tower-damaged-13-injured-in-latest-houthi-attack-on-riyadh-landmark",
+    "Saudi Kingdom Tower damaged, 13 injured in latest Houthi attack on Riyadh landmark"
+   ],
+   [
+    "CNBC",
+    "9 Dec",
+    "https://www.cnbc.com/2026/12/09/iran-trump-war-oil-hormuz.html",
+    "Houthi strike on Riyadh tower injures 13 as U.S. doubles down on Iran oil sanctions"
+   ],
+   [
+    "The Sun",
+    "9 Dec",
+    "https://www.thesun.co.uk/news/41317909/houthis-strike-saudi-skyscraper/",
+    "At least 13 injured after Houthis blitz Saudi Arabia skyscraper as smoke rises from 980ft building in fresh attack"
+   ],
+   [
+    "Off The Press",
+    "9 Dec",
+    "https://offthepress.com/r/190308?c=rss",
+    "Houthi attack damages Saudi Kingdom Tower, injures 13 in Riyadh"
+   ],
+   [
+    "Haaretz",
+    "9 Dec",
+    "https://www.haaretz.com/middle-east-news/2026-12-09/ty-article/saudi-kingdom-tower-damaged-13-injured-in-houthi-attack-on-a-riyadh-landmark/000001a2-5946-d619-adb3-7d5e70ec0000",
+    "Saudi Kingdom Tower damaged, 13 injured in latest Houthi attack on a Riyadh landmark"
+   ],
+   [
+    "The Journal",
+    "9 Dec",
+    "https://www.thejournal.ie/houthis-strike-landmark-kingdom-tower-in-saudi-arabia-riyadh-7252552-Dec2026/",
+    "Houthis strike landmark Kingdom Tower in Saudi Arabia, injuring 13 people"
+   ],
+   [
+    "RTÉ News",
+    "9 Dec",
+    "https://www.rte.ie/news/2026/1209/1602246-yemen-saudi-arabia/",
+    "Houthis strike Saudi landmark Kingdom Tower after warning"
+   ],
+   [
+    "Jewish News Syndicate",
+    "9 Dec",
+    "https://www.jns.org/news/world/houthis-hit-saudis-kingdom-tower-in-riyadh-leaving-13-people-injured",
+    "Houthis hit Saudi’s Kingdom Tower in Riyadh, leaving 13 people injured"
+   ],
+   [
+    "Belfast Telegraph",
+    "9 Dec",
+    "https://www.belfasttelegraph.co.uk/news/world-news/iran-backed-houthi-rebels-strike-skyscraper-in-saudi-capital/a/165795087.html",
+    "Iran-backed Houthi rebels strike skyscraper in Saudi capital"
+   ],
+   [
+    "NPR",
+    "9 Dec",
+    "https://www.npr.org/2026/12/09/nx-s1-6070451/houthi-strike-skyscraper-saudi-capital",
+    "Iran-backed Houthi rebels strike skyscraper in Saudi capital"
+   ],
+   [
+    "GB News",
+    "9 Dec",
+    "https://www.gbnews.com/news/world/saudi-arabia-skyscraper-hit-houthi-strike-more-than-dozen-injured",
+    "Saudi Arabia skyscraper hit by Houthi strike as more than a dozen injured"
+   ],
+   [
+    "The New York Times",
+    "9 Dec",
+    "https://www.nytimes.com/2026/12/08/world/middleeast/saudi-arabia-kingdom-tower-houthis.html",
+    "Houthi Attack on Kingdom Tower in Saudi Arabia Injures 13, Officials Say"
+   ],
+   [
+    "Financial Times",
+    "9 Dec",
+    "https://www.ft.com/content/298561c9-fad6-4261-b1d1-c019af1936fc?syn-25a6b1a6=1",
+    "Houthi attack on Saudi Arabia’s Kingdom Tower injures 13"
+   ],
+   [
+    "Daily Mirror",
+    "9 Dec",
+    "https://www.mirror.co.uk/news/world-news/houthi-projectile-hits-saudi-skyscraper-37958545",
+    "Houthi projectile hits Saudi skyscraper injuring at least 13"
+   ],
+   [
+    "The Jerusalem Post",
+    "9 Dec",
+    "https://www.jpost.com/middle-east/article-917607",
+    "Why Iran-backed Houthis are targeting Riyadh’s commercial skyscrapers - analysis"
+   ],
+   [
+    "Daily Mail",
+    "9 Dec",
+    "https://www.dailymail.com/news/article-16356095/Houthis-strike-Saudi-Arabian-skyscraper-drone.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+    "Iran-backed Houthis strike landmark Saudi Arabian skyscraper with drone, with multiple injured including six foreign nationals"
+   ],
+   [
+    "Al Jazeera English",
+    "9 Dec",
+    "https://www.aljazeera.com/video/newsfeed/2026/12/9/damage-seen-at-saudi-arabias-kingdom-tower-after-houthi-attack?traffic_source=rss",
+    "Damage seen at Saudi Arabia’s Kingdom Tower after Houthi attack"
+   ],
+   [
+    "BBC News",
+    "9 Dec",
+    "https://www.bbc.co.uk/news/articles/cr782q4gv2glo?at_medium=RSS&at_campaign=rss",
+    "Houthi projectile hits Riyadh skyscraper injuring at least 13, Saudi officials say"
+   ],
+   [
+    "Newsweek",
+    "9 Dec",
+    "https://www.newsweek.com/saudi-arabias-landmark-kingdom-tower-hit-in-strike-12807300",
+    "Saudi Arabia's Landmark Kingdom Tower Hit In Strike"
+   ],
+   [
+    "Independent Online",
+    "9 Dec",
+    "https://iol.co.za/news/world/2026-12-09-houthi-blast-tears-hole-in-saudi-arabias-landmark-kingdom-tower/",
+    "Houthi blast tears hole in Saudi Arabia's landmark Kingdom Tower"
+   ],
+   [
+    "France 24",
+    "9 Dec",
+    "https://www.france24.com/en/video/20261209-houthis-strike-riyadh-s-iconic-kingdom-tower",
+    "Houthis strike Riyadh's iconic Kingdom Tower"
+   ],
+   [
+    "Washington's Top News (WTOP)",
+    "9 Dec",
+    "https://wtop.com/national/2026/12/iran-backed-houthis-hit-a-saudi-skyscraper-and-other-mideast-news/",
+    "Iran-backed Houthis hit a Saudi skyscraper, and other Mideast news"
+   ]
+  ],
+  "under-16s-face-social-media-ban-2027": [
+   [
+    "Politics.co.uk",
+    "7 Dec",
+    "https://www.politics.co.uk/2026/12/under-16s-to-face-social-media-ban-from-may-2027/",
+    "Under-16s to face social media ban from May 2027"
+   ],
+   [
+    "BBC News",
+    "7 Dec",
+    "https://www.bbc.co.uk/news/articles/c6ly59eq830po?at_medium=RSS&at_campaign=rss",
+    "Social media to be banned for under-16s from May"
+   ],
+   [
+    "Daily Mirror",
+    "7 Dec",
+    "https://www.mirror.co.uk/news/politics/lisa-nandy-social-media-ban-37954002",
+    "Lisa Nandy reveals online fears for 11-year-old son as she unveils social media ban plans"
+   ],
+   [
+    "The Guardian",
+    "7 Dec",
+    "https://www.theguardian.com/uk-news/2026/dec/07/what-does-the-uks-social-media-ban-target-and-how-will-it-work",
+    "What does the UK’s social media ban target and how will it work?"
+   ],
+   [
+    "Mashable",
+    "7 Dec",
+    "https://mashable.com/tech/uk-social-media-ban-date-set-may-2027",
+    "UK sets date for teen social media ban in 2027"
+   ],
+   [
+    "DW News",
+    "8 Dec",
+    "https://www.dw.com/en/uk-youth-social-media-ban-set-to-start-in-may/a-80164039?maca=en-rss-en-world-4025-xml-mrss",
+    "UK youth social media ban set to start in May"
+   ],
+   [
+    "Euractiv",
+    "8 Dec",
+    "https://www.rapporteur.com/news/uk-under-16-social-media-ban-kicks-in-from-may-2027/",
+    "UK under-16 social media ban kicks in from May 2027"
+   ],
+   [
+    "Phys.org",
+    "8 Dec",
+    "https://techxplore.com/news/2026-12-britain-children-social-media-platforms.html",
+    "Britain will ban children under 16 from social media platforms starting in May"
+   ],
+   [
+    "HuffPost UK",
+    "8 Dec",
+    "https://www.huffingtonpost.co.uk/entry/under-16s-social-media-ban-apps-affected_uk_6b17dbeae4b0e476b2342b23",
+    "Under-16s Social Media Ban: Apps And Sites That Will Be Affected"
+   ],
+   [
+    "Daily Mail",
+    "8 Dec",
+    "https://www.dailymail.com/news/article-16353257/Minister-Labour-social-media-Australia-TikTok-Nandy-Burnham.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+    "Minister insists under-16s WON'T be able to get round Labour's social media ban because checks will be tougher than in Australia"
+   ],
+   [
+    "New Scientist",
+    "8 Dec",
+    "https://www.newscientist.com/article/2603084-uk-social-media-ban-may-force-tech-companies-to-drop-infinite-scrolling/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+    "UK social media ban may force tech companies to drop infinite scrolling"
+   ],
+   [
+    "Yorkshire Post",
+    "8 Dec",
+    "https://www.yorkshirepost.co.uk/news/uk-news/social-media-ban-which-sites-will-be-banned-for-under-16s-next-year-9492643",
+    "Social media ban: Which sites will be banned for under-16s next year?"
+   ],
+   [
+    "The Conversation UK",
+    "8 Dec",
+    "https://theconversation.com/under-16-social-media-ban-will-the-new-uk-law-actually-reduce-online-harm-298636",
+    "Under-16 social media ban: will the new UK law actually reduce online harm?"
+   ],
+   [
+    "Glasgow Live",
+    "8 Dec",
+    "https://www.glasgowlive.co.uk/news/200-online-platforms-expected-banned-35028216",
+    "200 online platforms expected to be banned for under-16s across UK"
+   ],
+   [
+    "Slashdot",
+    "8 Dec",
+    "https://news.slashdot.org/story/26/12/08/1657207/uk-to-ban-social-media-for-under-16s-from-may?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+    "UK To Ban Social Media For Under 16s From May"
+   ],
+   [
+    "Engadget",
+    "8 Dec",
+    "https://www.engadget.com/2339842/uk-to-implement-under-16-social-media-ban-in-may-2027/",
+    "UK to implement under-16 social media ban in May 2027"
+   ],
+   [
+    "Hindustan Times",
+    "8 Dec",
+    "https://www.hindustantimes.com/world-news/us-news/up-to-200-platforms-face-uk-under-16-social-media-ban-unless-they-remove-addictive-features-101796757582180.html",
+    "Up to 200 platforms face UK under-16 social media ban, unless they remove addictive features"
+   ],
+   [
+    "Channel 4 News",
+    "8 Dec",
+    "https://www.channel4.com/news/will-tech-companies-find-a-way-around-kids-social-media-ban",
+    "Will tech companies find a way around kids’ social media ban?"
+   ],
+   [
+    "The Record",
+    "8 Dec",
+    "https://therecord.media/uk-unveils-rules-to-ban-children-under-16-from-social-media",
+    "UK unveils rules to ban children under 16 from social media starting in May"
+   ],
+   [
+    "City AM",
+    "9 Dec",
+    "https://www.cityam.com/ofcom-under-pressure-to-battle-big-tech-giants-in-court-on-social-media-ban/",
+    "Ofcom under pressure to battle big tech giants in court on social media ban"
+   ],
+   [
+    "NDTV",
+    "9 Dec",
+    "https://www.ndtv.com/world-news/a-year-into-australias-social-media-ban-why-are-most-teens-still-scrolling-12438073#publisher=newsstand",
+    "A Year Into Australia's Social Media Ban, Why Are Most Teens Still Scrolling?"
+   ],
+   [
+    "ConservativeHome",
+    "9 Dec",
+    "https://conservativehome.com/2026/12/09/max-thompson-the-tories-full-hearted-embrace-of-the-social-media-ban-is-a-mistake/",
+    "Max Thompson: The Tories’ full-hearted embrace of the social media ban is a mistake"
+   ],
+   [
+    "The Herald",
+    "9 Dec",
+    "https://www.heraldscotland.com/news/26799433.social-media-ban-uk-scots-commissioner-warns-risks-children/?ref=rss",
+    "Social media ban could put kids in more danger, warns Scots commissioner"
+   ],
+   [
+    "Liverpool Echo",
+    "9 Dec",
+    "https://www.liverpoolecho.co.uk/news/uk-world-news/services-set-exempt-andy-burnham-35029954",
+    "Services set to be exempt from Andy Burnham government under 16s social media ban"
+   ],
+   [
+    "The Journal",
+    "9 Dec",
+    "https://www.thejournal.ie/uk-social-media-ban-ireland-poll-7252753-Dec2026/",
+    "Should social media be banned for under-16s?"
+   ],
+   [
+    "Times of India",
+    "9 Dec",
+    "https://timesofindia.indiatimes.com/world/uk/childhood-first-uks-social-media-ban-for-under-16-to-take-effect-from-may-2027/articleshow/136588246.cms",
+    "'Childhood first': UK's under-16 social media ban set to take effect from May 2027"
+   ],
+   [
+    "Sydney Morning Herald",
+    "9 Dec",
+    "https://www.smh.com.au/technology/tiktok-cops-tiny-fine-for-teen-ban-breach-in-australian-first-20261209-p61l72.html?ref=rss&utm_medium=rss&utm_source=rss_feed",
+    "TikTok cops tiny fine for teen ban breach in Australian first"
+   ],
+   [
+    "The Age",
+    "9 Dec",
+    "https://www.theage.com.au/technology/tiktok-cops-tiny-fine-for-teen-ban-breach-in-australian-first-20261209-p61l72.html?ref=rss&utm_medium=rss&utm_source=rss_feed",
+    "TikTok cops tiny fine for teen ban breach in Australian first"
+   ],
+   [
+    "The West Australian",
+    "9 Dec",
+    "https://thewest.com.au/technology/tiktok-first-to-be-fined-under-social-media-age-ban-c-23277385",
+    "TikTok first to be fined under social media age ban"
+   ],
+   [
+    "7NEWS",
+    "9 Dec",
+    "https://7news.com.au/technology/social-media/tiktok-slapped-with-364000-fine-in-australian-social-media-ban-first-c-23277373",
+    "TikTok slapped with $364,000 fine in Australian social media ban first"
+   ],
+   [
+    "Manchester Evening News",
+    "9 Dec",
+    "https://www.manchestereveningnews.co.uk/news/uk-news/andy-burnham-government-issues-statement-35030917",
+    "Andy Burnham government issues statement on reducing social media ban to under-13s"
+   ],
+   [
+    "CNA",
+    "9 Dec",
+    "https://www.channelnewsasia.com/business/australia-hits-tiktok-first-fine-over-social-media-ban-6653256",
+    "Australia hits TikTok with first fine over social media ban"
+   ]
+  ],
+  "venus-habitable-once-long": [
+   [
+    "Scientific American",
+    "7 Dec",
+    "https://www.scientificamerican.com/article/how-venus-spun-out-into-a-scorched-hellhole/",
+    "How Venus spun out into a scorched hellhole"
+   ],
+   [
+    "New Scientist",
+    "7 Dec",
+    "https://www.newscientist.com/article/2602741-venus-may-have-been-habitable-once-but-not-for-long/?utm_campaign=RSS|NSNS&utm_content=space&utm_medium=RSS&utm_source=NSNS",
+    "Venus may have been habitable once, but not for long"
+   ],
+   [
+    "Phys.org",
+    "8 Dec",
+    "https://phys.org/news/2026-12-habitable-periods-venus-early-short.html",
+    "Any habitable periods on Venus would have been early and short-lived, new models suggest"
+   ],
+   [
+    "CNA",
+    "9 Dec",
+    "https://www.channelnewsasia.com/business/unlike-earth-habitable-conditions-venus-may-have-been-brief-6651311",
+    "Unlike on Earth, habitable conditions on Venus may have been brief"
+   ],
+   [
+    "KFGO - 790 AM - Fargo",
+    "9 Dec",
+    "https://kfgo.com/2026/12/09/unlike-on-earth-habitable-conditions-on-venus-may-have-been-brief/",
+    "Unlike on Earth, habitable conditions on Venus may have been brief"
+   ]
+  ],
+  "anthropic-bans-claude-developing-methods-break-encryption": [
+   [
+    "Investors Business Daily",
+    "7 Dec",
+    "https://www.investors.com/research/how-to-find-the-best-stocks-to-buy/anthropic-claude-post-ipo-openai-crypto-joint-statement-in-focus/",
+    "Claude Parent Anthropic Survives Post-IPO Crash. Now What?"
+   ],
+   [
+    "Citizen Free Press",
+    "8 Dec",
+    "https://citizenfreepress.com/breaking/live-quote-on-anthropic-3/",
+    "Live quote on Anthropic."
+   ],
+   [
+    "Gizmodo",
+    "8 Dec",
+    "https://gizmodo.com/if-you-threaten-anthropic-while-chatting-with-claude-theyre-going-to-call-the-cops-2000850297",
+    "If You Threaten Anthropic While Chatting With Claude, They’re Going to Call the Cops"
+   ],
+   [
+    "The Block",
+    "8 Dec",
+    "https://www.theblock.co/news/markets/2026-12-08-anthropic-bans-claude-use-cryptography-451592",
+    "Anthropic bans use of Claude to develop new ways to break cryptography"
+   ],
+   [
+    "Simon Willison",
+    "8 Dec",
+    "https://simonwillison.net/2026/Dec/8/anthropic/",
+    "Quoting Anthropic"
+   ],
+   [
+    "CBS News",
+    "8 Dec",
+    "https://www.cbsnews.com/news/anthropic-claude-encryption-cryptography-ban/",
+    "Anthropic bans using Claude to break encryption"
+   ],
+   [
+    "TechCrunch",
+    "8 Dec",
+    "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/",
+    "Anthropic bans use of Claude to research vulnerabilities in widely used encryption"
+   ],
+   [
+    "CNBC",
+    "8 Dec",
+    "https://www.cnbc.com/2026/12/08/anthropic-claude-ai-cryptography.html",
+    "Anthropic restricts Claude AI models from being used to break cryptography"
+   ],
+   [
+    "The Next Web",
+    "8 Dec",
+    "https://thenextweb.com/news/anthropic-bans-claude-breaking-cryptography-usage-policy",
+    "Anthropic bans Claude from developing new ways to break encryption"
+   ],
+   [
+    "The Decoder",
+    "8 Dec",
+    "https://the-decoder.com/anthropic-bans-cryptanalysis-with-claude-as-its-own-mathematician-claims-breakthroughs-in-number-theory/",
+    "Anthropic bans cryptanalysis with Claude as its own mathematician claims breakthroughs in number theory"
+   ],
+   [
+    "The Verge",
+    "8 Dec",
+    "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research",
+    "Anthropic blocks Claude from cybersecurity research that could crack encryption"
+   ],
+   [
+    "The Guardian",
+    "8 Dec",
+    "https://www.theguardian.com/technology/2026/dec/08/anthropic-claude-ai-encryption",
+    "Anthropic bans using Claude chatbot to crack encryption systems"
+   ],
+   [
+    "Engadget",
+    "8 Dec",
+    "https://www.engadget.com/2340314/anthropic-bans-using-claude-to-break-widely-used-cryptography/",
+    "Anthropic bans using Claude to break widely used cryptography"
+   ],
+   [
+    "Hindustan Times",
+    "9 Dec",
+    "https://www.hindustantimes.com/world-news/us-news/anthropic-bars-claude-from-breaking-encryption-amid-nsa-warning-over-cybersecurity-vulnerabilities-101796769833314.html",
+    "Anthropic bars Claude from breaking encryption amid NSA warning over cybersecurity vulnerabilities"
+   ],
+   [
+    "Inc.com",
+    "9 Dec",
+    "https://www.inc.com/jason-aten/anthropic-just-banned-claude-from-being-too-good-at-math/91449087",
+    "Anthropic Just Banned Claude From Being Too Good at Math"
+   ],
+   [
+    "Economic Times",
+    "9 Dec",
+    "https://economictimes.indiatimes.com/tech/artificial-intelligence/anthropic-prohibits-use-of-claude-to-break-encryption/articleshow/136577790.cms",
+    "Anthropic fears what Claude could do to internet safety"
+   ],
+   [
+    "The Hacker News",
+    "9 Dec",
+    "https://thehackernews.com/2026/12/anthropic-bans-use-of-claude-ai-to.html",
+    "Anthropic Bans Use of Claude AI to Develop New Attacks on Widely Used Cryptography"
+   ]
+  ],
+  "epidemiologists-propose-measles-death-criteria-urging-states": [
+   [
+    "Medical Xpress",
+    "7 Dec",
+    "https://medicalxpress.com/news/2026-12-delay-cdc-issues-national-measles.html",
+    "After delay, CDC issues national measles alert as holiday travel nears"
+   ],
+   [
+    "Bloomberg",
+    "8 Dec",
+    "https://www.bloomberg.com/news/articles/2026-12-08/public-health-officials-standardize-definition-of-measles-death",
+    "New Measles Death Definition Aims to End CDC’s Feud Over Toll"
+   ],
+   [
+    "NPR",
+    "8 Dec",
+    "https://www.npr.org/2026/12/08/nx-s1-6068167/public-health-group-releases-new-definition-for-measles-related-death",
+    "Public health group releases new definition for measles-related death"
+   ],
+   [
+    "The Guardian",
+    "8 Dec",
+    "https://www.theguardian.com/us-news/2026/dec/08/what-counts-as-a-measles-death-us-group-says-state-officials-should-make-the-call",
+    "What counts as a measles death? US group says state officials should make the call"
+   ],
+   [
+    "The New York Times",
+    "8 Dec",
+    "https://www.nytimes.com/2026/12/08/health/measles-death-definition-criteria-cdc.html",
+    "Disease Experts Approve National Criteria for Measles Deaths"
+   ],
+   [
+    "The Hill",
+    "8 Dec",
+    "https://thehill.com/policy/healthcare/6266608-cste-new-measles-death-definition/",
+    "Epidemiologists release measles death criteria, urge CDC to use state counts"
+   ]
+  ],
+  "amazon-expands-same-grocery-delivery-3-000": [
+   [
+    "GeekWire",
+    "8 Dec",
+    "https://www.geekwire.com/2026/is-amazons-grocery-business-finally-ripe-same-day-delivery-reaches-more-than-3000-cities/",
+    "Is Amazon’s grocery business finally ripe? Same-day delivery reaches more than 3,000 cities"
+   ],
+   [
+    "The Wall Street Journal",
+    "8 Dec",
+    "https://www.wsj.com/business/retail/amazon-expands-same-day-delivery-to-more-than-3-000-u-s-cities-ae54e317?mod=pls_whats_news_us_business_f",
+    "Amazon Expands Same-Day Grocery Delivery to More Than 3,000 U.S. Cities"
+   ],
+   [
+    "Fox Business",
+    "8 Dec",
+    "https://www.foxbusiness.com/retail/amazon-brings-same-day-grocery-delivery-3000-us-cities",
+    "Amazon brings same-day grocery delivery to over 3,000 US cities"
+   ],
+   [
+    "New York Post",
+    "9 Dec",
+    "https://nypost.com/2026/12/09/business/amazon-brings-same-day-grocery-delivery-to-over-3000-us-cities/",
+    "Amazon brings same-day grocery delivery to over 3,000 US cities"
+   ],
+   [
+    "Off The Press",
+    "9 Dec",
+    "https://offthepress.com/r/190321?c=rss",
+    "Amazon brings same-day grocery delivery to over 3,000 US cities"
+   ]
+  ],
+  "melrose-industries-receives-8-8bn-takeover-bid": [
+   [
+    "City AM",
+    "9 Dec",
+    "https://www.cityam.com/melrose-receives-8-8bn-takeover-bid-from-private-equity-firms/",
+    "Melrose receives £8.8bn takeover bid from private equity firms"
+   ],
+   [
+    "The Wall Street Journal",
+    "9 Dec",
+    "https://www.wsj.com/business/deals/melrose-industries-gets-11-44-billion-takeover-offer-from-advent-4ae9ae18?mod=pls_whats_news_us_business_f",
+    "Melrose Industries Gets $11.44 Billion Takeover Offer From Advent"
+   ],
+   [
+    "The Guardian",
+    "9 Dec",
+    "https://www.theguardian.com/business/live/2026/dec/09/spotify-cut-400-jobs-asian-markets-slide-worries-nvidia-ai-boom-jcb-federal-reserve-rate-hike-live-updates",
+    "Melrose shares jump after FTSE 100 aerospace group receives £8.8bn private equity takeover offer - business live"
+   ],
+   [
+    "Financial Times",
+    "9 Dec",
+    "https://www.ft.com/content/8ad731f6-69cb-4303-882f-8212c6bd884a?syn-25a6b1a6=1",
+    "Melrose in talks over £8.8bn private equity takeover"
+   ]
+  ],
+  "expert-evaluates-environmental-impact-cut-rented-plastic": [
+   [
+    "Digital Trends",
+    "7 Dec",
+    "https://www.digitaltrends.com/brc/snooping-around-inius-virtual-christmas-tree-can-pay-off-this-season/",
+    "Snooping Around INIU’s Virtual Christmas Tree Can Pay Off This Season"
+   ],
+   [
+    "Daily Mail",
+    "7 Dec",
+    "https://www.dailymail.com/sciencetech/article-16336537/Christmas-tree-magnet-pests-Expert-reveals.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+    "Why your Christmas tree is a magnet for pests: Expert reveals some trees can harbour up to 25,000 small animals - here's how to get rid of them"
+   ],
+   [
+    "Citizen Free Press",
+    "7 Dec",
+    "https://citizenfreepress.com/breaking/lighting-of-national-christmas-tree/",
+    "Lighting of national Christmas tree."
+   ],
+   [
+    "Scroll.in",
+    "8 Dec",
+    "https://scroll.in/article/1097476/i-prayed-that-the-world-be-saved-a-monastic-focus-on-the-joyous-noise-of-life-experiences?utm_source=rss&utm_medium=public",
+    "‘I ... prayed that the world be saved’: A monastic focus on the joyous noise of life experiences"
+   ],
+   [
+    "The Conversation UK",
+    "8 Dec",
+    "https://theconversation.com/which-christmas-tree-is-greenest-an-expert-assesses-cut-rented-and-plastic-trees-298557",
+    "Which Christmas tree is greenest? An expert assesses cut, rented and plastic trees"
+   ],
+   [
+    "Phys.org",
+    "9 Dec",
+    "https://phys.org/news/2026-12-christmas-tree-greenest-expert-rented.html",
+    "Which Christmas tree is greenest? An expert assesses cut, rented and plastic trees"
+   ],
+   [
+    "Daily Mirror",
+    "9 Dec",
+    "https://www.mirror.co.uk/news/uk-news/woman-slams-bm-ripping-off-37958573",
+    "Woman slams B&M for 'ripping me off' with £20 Christmas tree that was 'nothing like photo'"
+   ],
+   [
+    "Daily Express",
+    "9 Dec",
+    "https://www.express.co.uk/news/uk/2272772/i-bought-20-christmas-tree-b-and-m-ripped-off",
+    "'I bought £20 Christmas tree from B&M – I felt ripped off as soon as I opened the box'"
+   ]
+  ],
+  "york-times-sues-elon-musks-ai-company": [
+   [
+    "The New York Times",
+    "8 Dec",
+    "https://www.nytimes.com/2026/12/08/business/media/spacex-ai-new-york-times.html",
+    "The New York Times Sues SpaceX’s A.I. Unit for Copyright Infringement"
+   ],
+   [
+    "Financial Times",
+    "8 Dec",
+    "https://www.ft.com/content/c31f2ba0-5393-438f-9da2-4ce188b22548?syn-25a6b1a6=1",
+    "New York Times sues SpaceX over alleged Grok copyright breaches"
+   ],
+   [
+    "Press Gazette",
+    "8 Dec",
+    "https://pressgazette.co.uk/platforms/news-publisher-ai-deals-lawsuits-openai-google/",
+    "Who’s suing AI and who’s signing latest: NYT sues Elon Musk’s SpaceXSI for copyright infringement"
+   ],
+   [
+    "The Information",
+    "8 Dec",
+    "https://www.theinformation.com/briefings/ny-times-co-sues-spacexs-ai-unit-copyright-infringement",
+    "NY Times Co. Sues SpaceX’s AI Unit for Copyright Infringement"
+   ],
+   [
+    "The Guardian",
+    "8 Dec",
+    "https://www.theguardian.com/science/2026/dec/08/new-york-times-sues-elon-musks-ai-company-for-copyright-infringement",
+    "New York Times sues Elon Musk’s AI company for copyright infringement"
+   ],
+   [
+    "TechCrunch",
+    "8 Dec",
+    "https://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work/",
+    "The New York Times sues SpaceXAI for allegedly training Grok on its copyrighted work"
+   ],
+   [
+    "Washington Post",
+    "8 Dec",
+    "https://www.washingtonpost.com/business/2026/12/08/ny-times-sues-ai-unit-musks-spacex-over-alleged-copyright-violations/",
+    "N.Y. Times sues AI unit at Musk’s SpaceX over alleged copyright violations"
+   ],
+   [
+    "Engadget",
+    "8 Dec",
+    "https://www.engadget.com/2339649/nyt-sues-spacex-over-copyright-infringement/",
+    "NYT sues SpaceX over copyright infringement"
+   ],
+   [
+    "Breitbart",
+    "8 Dec",
+    "https://www.breitbart.com/tech/2026/12/08/new-york-times-sues-elon-musks-spacex-claiming-grok-ai-stole-content/",
+    "New York Times Sues Elon Musk's SpaceX Claiming Grok AI Stole Content"
+   ],
+   [
+    "Ars Technica",
+    "8 Dec",
+    "https://arstechnica.com/tech-policy/2026/12/nyt-lawsuit-says-musk-designed-grok-to-steal-breaking-news-reconstruct-stories/",
+    "New York Times sues SpaceX to stop Grok from stealing news in real time"
+   ],
+   [
+    "BizPac Review",
+    "8 Dec",
+    "https://www.bizpacreview.com/2026/12/08/new-york-times-hauls-elon-musks-spacex-into-court-claims-grok-spits-out-its-stories-verbatim-1670394/",
+    "New York Times hauls Elon Musk’s SpaceX into court, claims Grok spits out its stories ‘verbatim’"
+   ],
+   [
+    "Daily Caller",
+    "8 Dec",
+    "https://dailycaller.com/2026/12/08/new-york-times-lawsuit-elon-musk-spacex-grok-copyright",
+    "New York Times Hauls Elon Musk’s SpaceX Into Court, Claims Grok Spits Out Its Stories ‘Verbatim’"
+   ]
+  ],
+  "york-city-mayor-zohran-mamdani-announces-tax": [
+   [
+    "The Post Millennial",
+    "7 Dec",
+    "https://thepostmillennial.com/news/tax-the-rich-mamdani-asks-new-yorkers-to-attend-rally-to-demand-higher-wealth-taxes",
+    "'TAX THE RICH': Mamdani asks New Yorkers to attend rally to demand higher wealth taxes"
+   ],
+   [
+    "The Hill",
+    "8 Dec",
+    "https://thehill.com/homenews/administration/6265530-trump-praises-relationship-nyc-mayor/",
+    "Trump calls Mamdani ‘a very nice person’"
+   ],
+   [
+    "Political Wire",
+    "8 Dec",
+    "https://politicalwire.com/2026/12/08/mamdani-moves-to-raise-taxes-on-millionaires/",
+    "Mamdani Moves to Raise Taxes On Millionaires"
+   ],
+   [
+    "Hot Air",
+    "8 Dec",
+    "https://hotair.com/ed-morrissey/2026/12/08/hochul-soak-the-rich-mamdani-hold-my-beer-n3821714",
+    "Hochul Flips: Soak the Rich! Mamdani: Hold My Beer."
+   ],
+   [
+    "Time",
+    "8 Dec",
+    "https://time.com/article/2026/12/08/zohran-mamdani-unveils-tax-the-rich-proposal-here-s-how-it-would-work/",
+    "Zohran Mamdani Unveils 'Tax The Rich' Proposal. Here’s How It Would Work"
+   ],
+   [
+    "We Got This Covered",
+    "8 Dec",
+    "https://wegotthiscovered.com/news/trump-calls-zohran-mamdani-a-very-nice-person-then-slams-his-plan-to-tax-rich-new-yorkers-it-will-force-people-to-leave/",
+    "Trump calls Zohran Mamdani ‘a very nice person,’ then slams his plan to tax rich New Yorkers: ‘It will force people to leave’"
+   ],
+   [
+    "Reason",
+    "9 Dec",
+    "https://reason.com/video/2026/12/08/mamdanis-tax-the-rich-rally-misses-the-point/",
+    "Mamdani's Tax the Rich Rally Misses the Point"
+   ],
+   [
+    "The Express Tribune",
+    "9 Dec",
+    "https://tribune.com.pk/story/2644704/tax-the-rich-nys-leftist-mayor-mamdani-seeks-8b-tax-hike",
+    "'Tax the rich': NY's leftist mayor Mamdani seeks $8b tax hike"
+   ],
+   [
+    "RedState",
+    "9 Dec",
+    "https://redstate.com/nick-arama/2026/12/08/mamdani-tax-the-rich-rally-does-not-go-well-n2210276",
+    "Mamdani 'Tax the Rich' Rally Does Not Go Well"
+   ],
+   [
+    "Fox Business",
+    "9 Dec",
+    "https://www.foxbusiness.com/politics/mamdani-warns-billionaires-like-bezos-musk-terrified-he-pushes-8b-tax-rich-hike",
+    "Mamdani warns billionaires like Bezos and Musk are ‘terrified’ as he pushes $8B ‘tax the rich’ hike"
+   ],
+   [
+    "The Straits Times",
+    "9 Dec",
+    "https://www.straitstimes.com/world/united-states/tax-the-rich-new-yorks-leftist-mayor-mamdani-seeks-10-35-billion-tax-hike",
+    "‘Tax the rich’: New York’s leftist mayor Mamdani seeks $10.35 billion tax hike"
+   ],
+   [
+    "Breitbart",
+    "9 Dec",
+    "https://www.breitbart.com/clips/2026/12/08/dem-nyc-councilman-on-mamdani-tax-the-rich-rally-it-wont-work-just-drives-people-out/",
+    "Dem NYC Councilman on Mamdani Tax the Rich Rally: It Won't Work, Just Drives People Out"
+   ],
+   [
+    "Business Insider",
+    "9 Dec",
+    "https://www.businessinsider.com/zohran-mamdani-nyc-tax-the-rich-rally-2026-12",
+    "I attended Mamdani's 'tax the rich' rally: 'How many excellent steaks can one have?'"
+   ],
+   [
+    "ABC7 New York",
+    "9 Dec",
+    "https://abc7ny.com/post/mayor-zohran-mamdani-proposes-tax-increase-wealthy-new-yorkers/20130996/",
+    "Mamdani in speech unveiling tax hike plan on NYC's wealthy: 'it's time to change the equation'"
+   ],
+   [
+    "Al Jazeera English",
+    "9 Dec",
+    "https://www.aljazeera.com/video/newsfeed/2026/12/9/mamdani-unveils-plan-to-tax-the-super-rich?traffic_source=rss",
+    "Mamdani unveils plan to tax the super rich"
+   ],
+   [
+    "Twitchy",
+    "9 Dec",
+    "https://twitchy.com/warren-squire/2026/12/09/zohran-mamdani-screaming-at-tax-the-rich-rally-musk-and-bezos-will-be-terrified-n2435216",
+    "NYC Mayor Zohran Mamdani ‘Terrifies’ Elon Musk and Jeff Bezos During ‘Tax the Rich’ Rally"
+   ],
+   [
+    "NDTV",
+    "9 Dec",
+    "https://www.ndtv.com/world-news/new-york-mayor-zohran-mamdani-wants-to-tax-the-rich-heres-how-he-would-do-it-12438753#publisher=newsstand",
+    "New York Mayor Zohran Mamdani Wants To Tax The Rich.' Here's How He Would Do It"
+   ],
+   [
+    "Newsweek",
+    "9 Dec",
+    "https://www.newsweek.com/zohran-mamdani-heckled-tax-the-rich-rally-12807424",
+    "Zohran Mamdani Heckled During 'Tax the Rich' Rally"
+   ]
+  ],
+  "house-senate-republicans-propose-different-plans-avoid": [
+   [
+    "Washington Post",
+    "7 Dec",
+    "https://www.washingtonpost.com/business/2026/12/07/government-shutdown-starts-saturday-if-congress-does-not-reach-deal/",
+    "Congress is running out of time for a deal to avoid a government shutdown"
+   ],
+   [
+    "Politico",
+    "8 Dec",
+    "https://www.politico.com/live-updates/2026/12/08/congress/thune-seeks-time-house-eyes-stopgap-01197757",
+    "Capitol agenda: Thune seeks time as House eyes skinny stopgap"
+   ],
+   [
+    "Axios",
+    "8 Dec",
+    "https://www.axios.com/2026/12/08/government-shutdown-congress-iran-republicans-democrats",
+    "Why the shutdown no one wants could still happen"
+   ],
+   [
+    "Political Wire",
+    "8 Dec",
+    "https://politicalwire.com/2026/12/08/its-beginning-to-look-a-lot-like-a-government-shutdown/",
+    "It’s Beginning to Look a Lot Like a Government Shutdown"
+   ],
+   [
+    "Bloomberg",
+    "8 Dec",
+    "https://www.bloomberg.com/news/articles/2026-12-08/house-gop-offers-stopgap-to-avert-shutdown-omits-iran-war-limit",
+    "House GOP Offers Stopgap to Avert Shutdown, Omits Iran War Limit"
+   ],
+   [
+    "The Hill",
+    "8 Dec",
+    "https://thehill.com/homenews/house/6266374-house-proposes-march-stopgap/",
+    "House releases narrow funding bill to prevent shutdown"
+   ],
+   [
+    "The Straits Times",
+    "8 Dec",
+    "https://www.straitstimes.com/world/united-states/us-house-tees-up-dec-9-vote-to-extend-government-funding-and-avert-shutdown",
+    "US House tees up Dec 9 vote to extend government funding and avert shutdown"
+   ],
+   [
+    "Daily Maverick",
+    "8 Dec",
+    "https://www.dailymaverick.co.za/article/2026-12-08-us-house-tees-up-wednesday-vote-to-extend-government-funding-and-avert-shutdown/",
+    "US House tees up Wednesday vote to extend government funding and avert shutdown"
+   ],
+   [
+    "KABC - Los Angeles News",
+    "8 Dec",
+    "https://abc7.com/story/republicans-remain-odds-how-fund-government-house-plows-ahead-own-bill/20133294/",
+    "Republicans remain at odds over how to fund the government as House plows ahead with its own bill"
+   ],
+   [
+    "CNBC",
+    "8 Dec",
+    "https://www.cnbc.com/2026/12/08/government-shutdown-congress.html",
+    "Congress scrambles to avoid government shutdown looming days away"
+   ],
+   [
+    "PBS NewsHour",
+    "8 Dec",
+    "https://www.pbs.org/newshour/show/house-and-senate-republicans-at-odds-over-how-to-avoid-government-shutdown",
+    "House and Senate Republicans at odds over how to avoid government shutdown"
+   ],
+   [
+    "Taipei Times",
+    "9 Dec",
+    "https://www.taipeitimes.com/News/front/archives/2026/12/09/2003869137",
+    "Trump threatens to withdraw Ukraine aid, US troops if Congress does not avert shutdown"
+   ],
+   [
+    "Hindustan Times",
+    "9 Dec",
+    "https://www.hindustantimes.com/world-news/us-news/house-senate-republicans-split-over-spending-plan-as-us-government-shutdown-deadline-looms-101796780883492.html",
+    "House, Senate Republicans split over spending plan as US government shutdown deadline looms"
+   ],
+   [
+    "Off The Press",
+    "9 Dec",
+    "https://offthepress.com/r/190295?c=rss",
+    "Senate unveils bill text to avert shutdown"
+   ],
+   [
+    "Investing.com",
+    "9 Dec",
+    "https://www.investing.com/news/economy-news/us-house-tees-up-vote-to-avert-shutdown-but-senate-pursues-a-different-approach-5075996",
+    "US House tees up vote to avert shutdown, but Senate pursues a different approach"
+   ],
+   [
+    "KFGO - 790 AM - Fargo",
+    "9 Dec",
+    "https://kfgo.com/2026/12/09/us-house-tees-up-vote-to-avert-shutdown-but-senate-pursues-a-different-approach/",
+    "US House tees up vote to avert shutdown, but Senate pursues a different approach"
+   ]
+  ],
+  "donald-trump-plans-troop-withdrawal-europe-halt": [
+   [
+    "Politico",
+    "7 Dec",
+    "https://www.politico.com/live-updates/2026/12/07/congress/trump-shutdown-democrats-2026-01196326",
+    "Trump warns Democrats against a shutdown"
+   ],
+   [
+    "Axios",
+    "7 Dec",
+    "https://www.axios.com/2026/12/07/trump-government-shutdown-funding-lapse-deadline",
+    "Trump says a shutdown would force U.S. troops home. Pentagon guidance says otherwise."
+   ],
+   [
+    "Euronews",
+    "7 Dec",
+    "https://www.euronews.com/2026/12/07/trump-threatens-troop-and-ukraine-cuts-if-us-government-shuts-down",
+    "Trump threatens troop and Ukraine cuts if US government shuts down"
+   ],
+   [
+    "End Time Headlines",
+    "7 Dec",
+    "https://endtimeheadlines.org/2026/12/trump-threatens-to-cut-off-ukraine-pull-troops-from-around-world-if-government-shuts-down/",
+    "Trump Threatens to Cut Off Ukraine, Pull Troops from Around World if Government Shuts Down"
+   ],
+   [
+    "Citizen Free Press",
+    "8 Dec",
+    "https://citizenfreepress.com/breaking/ukraine-to-lose-funding-if-u-s-govt-shuts-down/",
+    "Ukraine to lose funding if U.S. govt shuts down."
+   ],
+   [
+    "Daily Caller",
+    "8 Dec",
+    "https://dailycaller.com/2026/12/07/donald-trump-threatens-cut-ukraine-aid-global-troop-withdrawal-government-shutdown",
+    "Trump Threatens To Cut Ukraine Aid, Pull Troops From NATO Countries If Congress Allows Gov’t Shutdown"
+   ],
+   [
+    "HuffPost UK",
+    "8 Dec",
+    "https://www.huffingtonpost.co.uk/entry/bbc-reporter-donald-trumps-extraordinary-threat-ukraine_uk_6b17ae9fe4b0e476b23419c3",
+    "BBC Reporter Details Donald Trump's Latest 'Extraordinary Threat' To Ukraine"
+   ],
+   [
+    "The Wall Street Journal",
+    "8 Dec",
+    "https://www.wsj.com/world/why-musks-tesla-spacex-tie-up-unraveledand-why-it-could-still-happen-f5fbe594?mod=rss_Technology",
+    "Why Musk’s Tesla-SpaceX Tie-Up Unraveled—and Why It Could Still Happen"
+   ],
+   [
+    "BBC News",
+    "8 Dec",
+    "https://www.bbc.co.uk/news/articles/cmn503dlkgezo?at_medium=RSS&at_campaign=rss",
+    "Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down"
+   ],
+   [
+    "American Wire News",
+    "8 Dec",
+    "https://americanwirenews.com/ukraine-could-lose-all-us-military-aid-if-government-shuts-down-report-says/",
+    "Ukraine could lose all US military aid if government shuts down, report says"
+   ],
+   [
+    "CBS News",
+    "8 Dec",
+    "https://www.cbsnews.com/news/hegseth-ukraine-aid-troops-europe-if-government-shutdown/",
+    "Hegseth prepared to halt Ukraine support if government shuts down"
+   ],
+   [
+    "Washington Post",
+    "8 Dec",
+    "https://www.washingtonpost.com/world/2026/12/08/trump-threatens-halt-ukraine-aid-withdraw-troops-case-shutdown/",
+    "Trump threatens to halt Ukraine aid and withdraw troops in event of shutdown"
+   ],
+   [
+    "GB News",
+    "8 Dec",
+    "https://www.gbnews.com/politics/us/donald-trump-troop-withdrawal-ukraine-aid-us-government-shut-down",
+    "Donald Trump plans troop withdrawal from Europe and halt to Ukraine aid if US government shuts down"
+   ],
+   [
+    "MercoPress",
+    "8 Dec",
+    "https://en.mercopress.com/2026/12/08/pentagon-drafts-order-to-cut-ukraine-aid-and-pull-troops-from-europe-if-government-shuts-down?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+    "Pentagon drafts order to cut Ukraine aid and pull troops from Europe if government shuts down"
+   ],
+   [
+    "Channel 4 News",
+    "8 Dec",
+    "https://www.channel4.com/news/how-serious-are-trumps-threats-to-withdraw-ukraine-aid-if-us-government-shuts-down",
+    "How serious are Trump’s threats to withdraw Ukraine aid if US government shuts down?"
+   ],
+   [
+    "We Got This Covered",
+    "8 Dec",
+    "https://wegotthiscovered.com/news/the-pentagon-considers-its-next-move-if-the-government-shuts-down-and-ukraine-aid-could-be-among-the-first-affected/",
+    "The Pentagon considers its next move if the government shuts down, and Ukraine aid could be among the first affected"
+   ]
+  ],
+  "supreme-court-hear-case-trump-administrations-deportation": [
+   [
+    "The Hill",
+    "8 Dec",
+    "https://thehill.com/homenews/senate/6266007-democrats-investigate-trump-deportations/",
+    "Trump administration not monitoring treatment of migrants sent to ‘third countries’: Senate Democrats"
+   ],
+   [
+    "PBS NewsHour",
+    "8 Dec",
+    "https://www.pbs.org/newshour/politics/listen-live-supreme-court-considers-3rd-country-deportations-under-trump",
+    "LISTEN LIVE: Supreme Court considers 3rd-country deportations under Trump"
+   ],
+   [
+    "RedState",
+    "9 Dec",
+    "https://redstate.com/kyle-becker/2026/12/08/ninth-circuit-accused-of-defying-supreme-court-with-head-scratching-ruling-on-trump-deportations-n2210277",
+    "Ninth Circuit Accused of 'Defying' Supreme Court With Head-Scratching Ruling on Trump Deportations"
+   ],
+   [
+    "MyNorthwest",
+    "9 Dec",
+    "https://mynorthwest.com/national/supreme-court-to-weigh-trump-administration-deportations-to-countries-where-immigrants-have-no-ties/4309820",
+    "Supreme Court to weigh Trump administration deportations to countries where immigrants have no ties"
+   ],
+   [
+    "The Guardian",
+    "9 Dec",
+    "https://www.theguardian.com/us-news/2026/dec/09/supreme-court-trump-third-country-deportations",
+    "Supreme court to hear case over Trump’s policy of deporting migrants to third countries"
+   ],
+   [
+    "NBC News",
+    "9 Dec",
+    "https://www.nbcnews.com/politics/supreme-court/supreme-court-scrutinizes-trumps-policy-deporting-people-third-countri-rcna610235",
+    "Supreme Court scrutinizes Trump’s policy of deporting people to ‘third countries’"
+   ],
+   [
+    "ABC News (US)",
+    "9 Dec",
+    "https://abcnews.com/Politics/supreme-court-hear-arguments-trump-administrations-3rd-country/story?id=138726855",
+    "Supreme Court to hear arguments over Trump administration’s 3rd-country deportations"
+   ],
+   [
+    "NewsNation",
+    "9 Dec",
+    "https://www.newsnationnow.com/us-news/immigration/supreme-court-third-country-deportations/",
+    "Supreme Court to weigh legality of third-country deportations"
+   ],
+   [
+    "Washington Examiner",
+    "9 Dec",
+    "https://www.washingtonexaminer.com/news/supreme-court/4827247/trump-third-country-deportations-supreme-court-test/",
+    "Trump’s ‘third country’ deportation policy faces Supreme Court test"
+   ],
+   [
+    "The Straits Times",
+    "9 Dec",
+    "https://www.straitstimes.com/world/supreme-court-weighs-trump-deportations-to-countries-where-migrants-have-no-ties",
+    "Supreme Court weighs Trump deportations to countries where migrants have no ties"
+   ]
+  ],
+  "gadi-eisenkot-aims-form-israeli-government-unseat": [
+   [
+    "The New York Times",
+    "7 Dec",
+    "https://www.nytimes.com/2026/12/06/world/middleeast/who-gadi-eisenkot-israel.html",
+    "5 Things to Know About Gadi Eisenkot"
+   ],
+   [
+    "Indian Express",
+    "7 Dec",
+    "https://indianexpress.com/article/world/benjamin-netanyahu-refuses-resign-gadi-eisenkot-forms-israel-emergency-government-10995321/",
+    "Netanyahu refuses to step down after Eisenkot announces new government in Israel"
+   ],
+   [
+    "The Week UK",
+    "7 Dec",
+    "https://theweek.com/world-news/gadi-eisenkot-as-israeli-pm-what-would-it-mean-for-the-middle-east",
+    "Gadi Eisenkot as Israeli PM: what would it mean for the Middle East?"
+   ],
+   [
+    "Euronews",
+    "7 Dec",
+    "https://www.euronews.com/2026/12/07/israelis-react-as-eisenkot-forms-new-government-to-replace-netanyahu",
+    "Israelis react as Eisenkot forms new government to replace Netanyahu"
+   ],
+   [
+    "Scroll.in",
+    "7 Dec",
+    "https://scroll.in/article/1097584/gadi-eisenkot-will-lead-israels-minority-government-but-continues-the-sidelining-of-arabs?utm_source=rss&utm_medium=public",
+    "Gadi Eisenkot will lead Israel’s minority government but continues the sidelining of Arabs"
+   ],
+   [
+    "CBS News",
+    "7 Dec",
+    "https://www.cbsnews.com/news/israel-gadi-eisenkot-what-to-know-possible-netanyahu-successor/",
+    "What would an Israel under Gadi Eisenkot look like?"
+   ],
+   [
+    "Haaretz",
+    "7 Dec",
+    "https://www.haaretz.com/israel-news/2026-12-07/ty-article/.premium/why-netanyahu-might-still-order-an-iran-strike-before-eisenkot-takes-power/000001a2-515e-dcf5-a3e3-f37e7bc50000",
+    "Netanyahu might still order an Iran strike before Eisenkot swears in a new government"
+   ],
+   [
+    "Channel 4 News",
+    "7 Dec",
+    "https://www.channel4.com/news/eisenkot-says-he-has-formed-new-israeli-government",
+    "Eisenkot says he has formed new Israeli government"
+   ],
+   [
+    "New Statesman",
+    "7 Dec",
+    "https://www.newstatesman.com/world/middle-east/2026/12/israel-after-netanyahu",
+    "Israel after Netanyahu"
+   ],
+   [
+    "Iran International",
+    "7 Dec",
+    "https://www.iranintl.com/en/202612077065",
+    "Would Eisenkot take Israel back to war with Iran?"
+   ],
+   [
+    "Political Wire",
+    "8 Dec",
+    "https://politicalwire.com/2026/12/08/eisenkot-reaches-coalition-deal-with-ultra-orthodox-party/",
+    "Eisenkot Reaches Coalition Deal with Ultra-Orthodox Party"
+   ],
+   [
+    "The Guardian",
+    "8 Dec",
+    "https://www.theguardian.com/world/2026/dec/08/gadi-eisenkot-draft-deal-ultra-orthodox-party-israel",
+    "Eisenkot drafts deal with ultra-orthodox party in bid for ‘Jewish majority’ in Israeli parliament"
+   ],
+   [
+    "The Hill",
+    "8 Dec",
+    "https://thehill.com/policy/international/6266838-netanyahu-opposes-eisenkot-coalition/",
+    "Netanyahu urges supporters to protest new coalition outside Knesset Wednesday"
+   ],
+   [
+    "The Jerusalem Post",
+    "8 Dec",
+    "https://www.jpost.com/israel-news/article-917560",
+    "Only 13% of Bennett voters would vote for him again, 53% would back Eisenkot - poll"
+   ],
+   [
+    "The Straits Times",
+    "8 Dec",
+    "https://www.straitstimes.com/world/middle-east/netanyahu-calls-for-protests-as-eisenkot-nears-vote-on-new-govt-in-israel",
+    "Netanyahu calls for protests as Eisenkot nears vote on new govt in Israel"
+   ],
+   [
+    "The Express Tribune",
+    "9 Dec",
+    "https://tribune.com.pk/story/2644711/israels-knesset-set-to-hold-confidence-vote-on-new-eisenkot-government-on-thursday",
+    "Israel's Knesset set to hold confidence vote on new Eisenkot government on Thursday"
+   ],
+   [
+    "Jewish News Syndicate",
+    "9 Dec",
+    "https://www.jns.org/news/israel-news/netanyahu-urges-supporters-to-attend-anti-eisenkot-rally-in-front-of-knesset",
+    "Netanyahu urges supporters to attend anti-Eisenkot rally in front of Knesset"
+   ],
+   [
+    "Bloomberg",
+    "9 Dec",
+    "https://www.bloomberg.com/news/articles/2026-12-09/israel-will-hold-confidence-vote-on-eisenkot-government-thursday",
+    "Israel to Hold Confidence Vote on Eisenkot Cabinet Thursday"
+   ],
+   [
+    "Al-Monitor",
+    "9 Dec",
+    "https://www.al-monitor.com/originals/2026/12/israels-knesset-set-hold-confidence-vote-new-eisenkot-government-thursday",
+    "Israel's Knesset set to hold confidence vote on new Eisenkot government on Thursday"
+   ],
+   [
+    "Irish Independent",
+    "9 Dec",
+    "https://www.independent.ie/world-news/israels-parliament-to-vote-on-new-eisenkot-government-tomorrow/a/165793092.html",
+    "Israel's parliament to vote on new Eisenkot government tomorrow"
+   ],
+   [
+    "Hindustan Times",
+    "9 Dec",
+    "https://www.hindustantimes.com/world-news/eisenkot-races-to-form-govt-knesset-vote-dec-10-netanyahu-calls-protest-utj-deal-unsigned-majority-numbers-101796801902598.html",
+    "Netanyahu calls protest, UTJ deal unsigned as Eisenkot races to form govt ahead of vote tomorrow"
+   ],
+   [
+    "France 24",
+    "9 Dec",
+    "https://www.france24.com/en/middle-east/20261209-israeli-parliament-to-vote-on-eisenkot-government-as-netanyahu-calls-for-protest",
+    "Israeli parliament to vote on Eisenkot government as Netanyahu calls for protest"
+   ],
+   [
+    "Al Jazeera English",
+    "9 Dec",
+    "https://www.aljazeera.com/news/2026/12/9/israels-knesset-to-hold-confidence-vote-on-new-eisenkot-government?traffic_source=rss",
+    "Israel’s Knesset to hold confidence vote on new Eisenkot government"
+   ],
+   [
+    "Winnipeg Free Press",
+    "9 Dec",
+    "https://www.winnipegfreepress.com/arts-and-life/life/faith/2026/12/09/israeli-parliament-schedules-vote-for-eisenkot-government",
+    "Israeli parliament schedules vote for Eisenkot government"
+   ],
+   [
+    "The Hindu",
+    "9 Dec",
+    "https://www.thehindu.com/news/international/israeli-parliament-to-vote-on-december-10-on-eisenkot-govt-to-end-netanyahu-reign/article71795073.ece",
+    "Israeli Parliament to vote on December 10 on Eisenkot govt to end Netanyahu reign"
+   ],
+   [
+    "Washington's Top News (WTOP)",
+    "9 Dec",
+    "https://wtop.com/world/2026/12/israeli-parliament-schedules-vote-for-eisenkot-government/",
+    "Israeli parliament schedules vote for Eisenkot government"
+   ],
+   [
+    "Times of Malta",
+    "9 Dec",
+    "https://timesofmalta.com/article/israel-parliament-vote-thursday-eisenkot-government-end-netanyahu.1138329",
+    "Israel parliament to vote Thursday on Eisenkot government ending Netanyahu reign"
+   ],
+   [
+    "Belfast Telegraph",
+    "9 Dec",
+    "https://www.belfasttelegraph.co.uk/news/world-news/israeli-parliament-schedules-vote-for-eisenkot-government/a/165811468.html",
+    "Israeli parliament schedules vote for Eisenkot government"
+   ]
+  ],
+  "nasa-reveals-images-nancy-grace-roman-space": [
+   [
+    "PBS NewsHour",
+    "7 Dec",
+    "https://www.pbs.org/newshour/science/watch-live-nasa-unveils-nancy-grace-roman-space-telescopes-first-images-of-the-cosmos",
+    "WATCH: NASA unveils Nancy Grace Roman Space Telescope's first images of the cosmos"
+   ],
+   [
+    "KUSI-TV",
+    "7 Dec",
+    "https://fox5sandiego.com/news/nasa-roman-telescope-images-reveal/",
+    "NASA's Roman Space Telescope gives astonishing views into the cosmos: See the images"
+   ],
+   [
+    "Scientific American",
+    "7 Dec",
+    "https://www.scientificamerican.com/article/first-images-from-nasas-roman-space-telescope-kick-off-new-astronomical-era/",
+    "First images from NASA’s Roman Space Telescope kick off new astronomical era"
+   ],
+   [
+    "New Scientist",
+    "7 Dec",
+    "https://www.newscientist.com/article/2603044-the-roman-space-telescope-has-released-astounding-first-images/?utm_campaign=RSS|NSNS&utm_content=space&utm_medium=RSS&utm_source=NSNS",
+    "The Nancy Grace Roman Space Telescope has released astounding first images"
+   ],
+   [
+    "Popular Science",
+    "7 Dec",
+    "https://www.popsci.com/science/first-images-roman-space-telescope/",
+    "NASA unveils Roman Space Telescope’s jaw-dropping first images"
+   ],
+   [
+    "NBC News",
+    "7 Dec",
+    "https://www.nbcnews.com/science/space/nasa-images-nancy-grace-roman-space-telescope-rcna610088",
+    "See the long-awaited first images from NASA’s Nancy Grace Roman Space Telescope"
+   ],
+   [
+    "Live Science",
+    "7 Dec",
+    "https://www.livescience.com/space/astronomy/nancy-grace-roman-telescope-shows-off-its-superpowers-in-stunning-debut-photos-of-the-universe",
+    "NASA's brand new Roman telescope shows off its 'superpowers' in stunning debut photos of the universe"
+   ],
+   [
+    "Space.com",
+    "7 Dec",
+    "https://www.space.com/astronomy/nasa-unveils-first-photos-nancy-grace-roman-space-telescope-stunning-images",
+    "NASA unveils stunning 1st images from Nancy Grace Roman Space Telescope to reveal 'just how extraordinarily beautiful the universe really is'"
+   ],
+   [
+    "WOFL Fox 35 Orlando",
+    "7 Dec",
+    "https://www.fox35orlando.com/news/nasa-releases-1st-images-from-nancy-grace-roman-space-telescope",
+    "NASA releases 1st images from Nancy Grace Roman Space Telescope"
+   ],
+   [
+    "Eos",
+    "7 Dec",
+    "https://eos.org/research-and-developments/dawn-of-the-roman-era",
+    "Dawn of the Roman Era"
+   ],
+   [
+    "Science News",
+    "7 Dec",
+    "https://www.sciencenews.org/article/first-images-nasa-roman-space-telescope",
+    "See the first images from NASA’s Roman space telescope"
+   ],
+   [
+    "BBC News",
+    "7 Dec",
+    "https://www.bbc.co.uk/news/articles/cq782zn2p104o?at_medium=RSS&at_campaign=rss",
+    "Nasa publishes first images of the Universe from new space telescope"
+   ],
+   [
+    "Wired",
+    "7 Dec",
+    "https://www.wired.com/story/nasas-first-roman-space-telescope-images-new-era-astronomy/",
+    "NASA’s First Roman Space Telescope Images Usher in New Era of Astronomy"
+   ],
+   [
+    "Mashable",
+    "7 Dec",
+    "https://mashable.com/science/nasa-roman-space-telescope-making-sense-new-images",
+    "NASAs Roman Space Telescope: Making sense of the astounding new images of our universe"
+   ],
+   [
+    "WGN News",
+    "7 Dec",
+    "https://wgntv.com/weather/weather-blog/nasa-released-first-deep-space-images-from-roman-telescope/",
+    "NASA released first deep-space images from Roman telescope"
+   ],
+   [
+    "ABC News (US)",
+    "8 Dec",
+    "https://abcnews.com/video/138735802/",
+    "WATCH: What stands out most in new space images"
+   ],
+   [
+    "CBS News",
+    "8 Dec",
+    "https://www.cbsnews.com/news/nasa-first-images-roman-space-telescope/",
+    "See spectacular images from NASA's newest space telescope"
+   ],
+   [
+    "Ars Technica",
+    "8 Dec",
+    "https://arstechnica.com/space/2026/12/nasas-roman-telescope-opens-its-eyes-to-an-infinitude-of-galactic-wonders/",
+    "NASA's Roman telescope opens its eyes to an infinitude of galactic wonders"
+   ],
+   [
+    "ScienceAlert",
+    "8 Dec",
+    "https://www.sciencealert.com/nasas-brand-new-space-telescope-just-delivered-its-first-scintillating-images",
+    "NASA's Brand-New Space Telescope Just Delivered Its First Scintillating Images"
+   ],
+   [
+    "India Today",
+    "8 Dec",
+    "https://www.indiatoday.in/technology/video/nasa-unveils-first-images-from-the-nancy-grace-roman-space-telescope-ytvd-3056464-2026-12-08?utm_source=rss",
+    "NASA releases first images from Nancy Grace Roman Space Telescope capturing cosmic scenes"
+   ],
+   [
+    "Slashdot",
+    "8 Dec",
+    "https://science.slashdot.org/story/26/12/08/0647216/nasa-releases-first-images-from-nancy-grace-roman-space-telescope?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+    "NASA Releases First Images From Nancy Grace Roman Space Telescope"
+   ],
+   [
+    "Phys.org",
+    "8 Dec",
+    "https://phys.org/news/2026-12-pictures-nasa-roman-space-telescope.html",
+    "First pictures from NASA's Roman Space Telescope reveal the vast beauty of the universe"
+   ],
+   [
+    "The Express Tribune",
+    "8 Dec",
+    "https://tribune.com.pk/story/2644588/nasa-unveils-nancy-grace-roman-space-telescopes-magical-first-images",
+    "NASA unveils Nancy Grace Roman Space Telescope's 'magical' first images"
+   ],
+   [
+    "The Globe and Mail",
+    "8 Dec",
+    "https://www.theglobeandmail.com/world/article-nasa-nancy-grace-roman-space-telescope-first-images/",
+    "First images from NASA’s Nancy Grace Roman Space Telescope reveals ‘magical’ cosmic scenes"
+   ],
+   [
+    "Daily Mail",
+    "8 Dec",
+    "https://www.dailymail.com/sciencetech/article-16352403/NASA-reveals-stunning-images-new-telescope.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+    "NASA reveals stunning first images from new telescope"
+   ],
+   [
+    "Time",
+    "8 Dec",
+    "https://time.com/article/2026/12/08/nasa-nancy-grace-roman-space-telescope-images/",
+    "New NASA Space Telescope Images Reveal a Dazzling Look at our Galaxy—and Beyond"
+   ],
+   [
+    "Nautilus",
+    "8 Dec",
+    "https://nautil.us/the-first-images-from-the-nancy-grace-roman-space-telescope-have-arrived-and-theyre-incredible-1287464/",
+    "The First Images from the Nancy Grace Roman Space Telescope Have Arrived, and They’re Incredible"
+   ],
+   [
+    "9to5Mac",
+    "8 Dec",
+    "https://9to5mac.com/2026/12/08/nasa-roman-wallpapers-iphone-ipad-mac/",
+    "Download NASA’s beautiful new Roman telescope wallpapers for your Apple devices"
+   ],
+   [
+    "CNET",
+    "8 Dec",
+    "https://www.cnet.com/science/space/nancy-roman-grace-space-telescope-first-images/",
+    "NASA’s Roman Telescope Is Surveying the Cosmos. Here Are the Stunning First Images"
+   ],
+   [
+    "Taipei Times",
+    "9 Dec",
+    "https://www.taipeitimes.com/News/world/archives/2026/12/09/2003869158",
+    "NASA releases ‘magical’ space images"
+   ],
+   [
+    "Hot Air",
+    "9 Dec",
+    "https://hotair.com/headlines/2026/12/08/naza-releases-first-images-from-roman-space-telescope-n3821685",
+    "NASA Releases First Images From Roman Space Telescope"
+   ],
+   [
+    "Citizen Free Press",
+    "9 Dec",
+    "https://citizenfreepress.com/breaking/nasa-unveils-stunning-first-light-images-from-new-roman-space-telescope/",
+    "NASA unveils stunning ‘first light’ images from new Roman space telescope."
+   ]
+  ],
+  "frank-miller-creator-sin-city-300-dies": [
+   [
+    "The Express Tribune",
+    "8 Dec",
+    "https://tribune.com.pk/story/2644589/frank-miller-legendary-creator-behind-batman-and-sin-city-dies-at-69",
+    "Frank Miller, legendary creator behind 'Batman' and 'Sin City', dies at 69"
+   ],
+   [
+    "WFLA - Tampa Bay",
+    "8 Dec",
+    "https://www.wfla.com/entertainment-news/frank-miller-legendary-comic-book-artist-behind-batmans-dark-knight-dies-at-69/",
+    "Frank Miller, legendary comic book artist behind Batman's 'Dark Knight,' dies at 69"
+   ],
+   [
+    "CityNews Edmonton",
+    "8 Dec",
+    "https://edmonton.citynews.ca/2026/12/08/comic-book-icon-frank-miller-creator-of-sin-city-and-300-dies-at-69/",
+    "Comic book icon Frank Miller, creator of ‘Sin City’ and ‘300’, dies at 69"
+   ],
+   [
+    "CityNews Vancouver",
+    "8 Dec",
+    "https://vancouver.citynews.ca/2026/12/08/comic-book-icon-frank-miller-creator-of-sin-city-and-300-dies-at-69/",
+    "Comic book icon Frank Miller, creator of ‘Sin City’ and ‘300’, dies at 69"
+   ],
+   [
+    "CityNews - Winnipeg",
+    "8 Dec",
+    "https://winnipeg.citynews.ca/2026/12/08/comic-book-icon-frank-miller-creator-of-sin-city-and-300-dies-at-69/",
+    "Comic book icon Frank Miller, creator of ‘Sin City’ and ‘300’, dies at 69"
+   ],
+   [
+    "CityNews Ottawa",
+    "8 Dec",
+    "https://ottawa.citynews.ca/2026/12/08/comic-book-icon-frank-miller-creator-of-sin-city-and-300-dies-at-69/",
+    "Comic book icon Frank Miller, creator of ‘Sin City’ and ‘300’, dies at 69"
+   ],
+   [
+    "CityNews Calgary",
+    "8 Dec",
+    "https://calgary.citynews.ca/2026/12/08/comic-book-icon-frank-miller-creator-of-sin-city-and-300-dies-at-69/",
+    "Comic book icon Frank Miller, creator of ‘Sin City’ and ‘300’, dies at 69"
+   ],
+   [
+    "Daily Caller",
+    "8 Dec",
+    "https://dailycaller.com/2026/12/08/legendary-comic-book-creator-frank-miller-dead-69-atherosclerotic-cardiovascular-disease-batman-dark-knight-obituary",
+    "Legendary Comic Book Creator Frank Miller Dead At 69"
+   ],
+   [
+    "The Guardian",
+    "8 Dec",
+    "https://www.theguardian.com/culture/2026/dec/08/frank-miller-comic-books-daredevil-batman-sin-city-dies",
+    "Frank Miller, comic book legend behind Daredevil, Batman and Sin City, dies aged 69"
+   ],
+   [
+    "The Bulwark",
+    "8 Dec",
+    "https://www.thebulwark.com/p/frank-miller-rip-1957-2026",
+    "Frank Miller, 1957–2026"
+   ],
+   [
+    "The Hill",
+    "8 Dec",
+    "https://thehill.com/blogs/in-the-know/6266522-frank-miller-creator-of-sin-city-and-300-dies-at-69/",
+    "Frank Miller, creator of ‘Sin City’ and ‘300,’ dies at 69"
+   ],
+   [
+    "WGN News",
+    "8 Dec",
+    "https://wgntv.com/news/frank-miller-creator-of-sin-city-and-300-dies-at-69/",
+    "Frank Miller, creator of 'Sin City' and '300,' dies at 69"
+   ],
+   [
+    "BBC News",
+    "8 Dec",
+    "https://www.bbc.co.uk/news/articles/crgj3p5z121eo?at_medium=RSS&at_campaign=rss",
+    "Batman and Daredevil comic book author Frank Miller dies at 69"
+   ],
+   [
+    "The Journal",
+    "8 Dec",
+    "https://www.thejournal.ie/comiic-book-author-frank-miller-dies-batman-sin-city-daredevil-7252337-Dec2026/",
+    "Batman and Sin City comic book author Frank Miller dies aged 69"
+   ],
+   [
+    "Engadget",
+    "8 Dec",
+    "https://www.engadget.com/2340010/comic-book-legend-frank-miller-has-died/",
+    "Comic book legend Frank Miller has died"
+   ],
+   [
+    "Evening Standard",
+    "8 Dec",
+    "https://www.standard.co.uk/culture/film/frank-miller-sin-city-new-york-elijah-wood-daredevil-b1308239.html",
+    "Batman and Sin City comic book artist Frank Miller dies aged 69"
+   ],
+   [
+    "Slashdot",
+    "8 Dec",
+    "https://news.slashdot.org/story/26/12/08/2113239/frank-miller-comic-book-titan-dies-at-69?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+    "Frank Miller, Comic Book Titan, Dies At 69"
+   ],
+   [
+    "7NEWS",
+    "9 Dec",
+    "https://7news.com.au/entertainment/batman-sin-city-comic-book-writer-frank-miller-dies-c-23274105",
+    "Batman, Sin City comic book writer Frank Miller dies"
+   ],
+   [
+    "ABC7chicago.com",
+    "9 Dec",
+    "https://abc7chicago.com/story/frank-miller-comic-writer-landmark-batman-daredevil-stories-dies-69/20132230/",
+    "Frank Miller, comic writer of landmark Batman and Daredevil stories, dies at 69"
+   ],
+   [
+    "ABC7 New York",
+    "9 Dec",
+    "https://abc7ny.com/story/frank-miller-comic-writer-landmark-batman-daredevil-stories-dies-69/20132230/",
+    "Frank Miller, comic writer of landmark Batman and Daredevil stories, dies at 69"
+   ],
+   [
+    "KABC - Los Angeles News",
+    "9 Dec",
+    "https://abc7.com/story/frank-miller-comic-writer-landmark-batman-daredevil-stories-dies-69/20132230/",
+    "Frank Miller, comic writer of landmark Batman and Daredevil stories, dies at 69"
+   ],
+   [
+    "Citizen Free Press",
+    "9 Dec",
+    "https://citizenfreepress.com/breaking/frank-miller-passes-away-at-69/",
+    "Frank Miller passes away at 69."
+   ],
+   [
+    "NDTV",
+    "9 Dec",
+    "https://www.ndtv.com/world-news/batman-and-daredevil-comic-book-writer-frank-miller-dies-at-69-12437801#publisher=newsstand",
+    "'Batman' And 'Daredevil' Comic Book Writer Frank Miller Dies At 69"
+   ],
+   [
+    "Economic Times",
+    "9 Dec",
+    "https://economictimes.indiatimes.com/news/international/world-news/comic-book-icon-frank-miller-creator-of-sin-city-and-300-dies-at-69/articleshow/136581059.cms",
+    "Frank Miller, creator of 'Sin City' and '300', dies at 69"
+   ],
+   [
+    "Irish Independent",
+    "9 Dec",
+    "https://www.independent.ie/entertainment/batman-and-sin-city-comic-book-writer-frank-miller-dies-at-69/a/165796217.html",
+    "‘Batman’ and ‘Sin City’ comic book writer Frank Miller dies at 69"
+   ],
+   [
+    "France 24",
+    "9 Dec",
+    "https://www.france24.com/en/video/20261209-comic-book-icon-frank-miller-creator-of-sin-city-and-300-dies-at-69",
+    "Comic book icon Frank Miller, creator of 'Sin City' and '300', dies at 69"
+   ]
+  ],
+  "trump-administration-reportedly-diverted-tiktok-settlement-funds": [
+   [
+    "The New American",
+    "7 Dec",
+    "https://thenewamerican.com/us/report-trump-administration-plans-to-fund-militarized-triumphal-arch-with-tiktok-privacy-settlement/",
+    "Report: Trump Administration Plans to Fund Militarized Triumphal Arch With TikTok Privacy Settlement"
+   ],
+   [
+    "ABC News (US)",
+    "7 Dec",
+    "https://abcnews.com/Politics/white-house-doj-vetted-tiktok-settlement-funds-trumps/story?id=138722315",
+    "White House says DOJ has vetted using TikTok settlement funds for Trump's DC projects"
+   ],
+   [
+    "Citizen Free Press",
+    "7 Dec",
+    "https://citizenfreepress.com/breaking/300-million-tiktok-settlement-to-fund-trump-arch/",
+    "$300 million Tiktok settlement to fund Trump Arch."
+   ],
+   [
+    "American Wire News",
+    "7 Dec",
+    "https://americanwirenews.com/tiktoks-300-million-settlement-is-reportedly-helping-bankroll-trumps-construction-projects/",
+    "TikTok’s $300 million settlement is reportedly helping bankroll Trump’s construction projects"
+   ],
+   [
+    "Reason",
+    "7 Dec",
+    "https://reason.com/2026/12/07/trump-aims-to-circumvent-congress-by-using-300-million-in-tiktok-settlement-money-to-pay-for-his-arch/",
+    "Trump Aims To Circumvent Congress by Using $300 Million in TikTok Settlement Money To Pay for His Arch"
+   ],
+   [
+    "The Hindu",
+    "8 Dec",
+    "https://www.thehindu.com/news/international/trump-plans-to-use-money-from-tiktok-settlement-to-fund-giant-arch/article71789057.ece",
+    "Trump plans to use money from TikTok settlement to fund giant arch"
+   ],
+   [
+    "Euronews",
+    "8 Dec",
+    "https://www.euronews.com/2026/12/08/trump-to-use-300mn-tiktok-settlement-to-fund-construction-of-triumphal-arch-in-washington",
+    "Trump to use $300mn TikTok settlement to fund construction of triumphal arch in Washington"
+   ],
+   [
+    "Time",
+    "8 Dec",
+    "https://time.com/article/2026/12/08/trump-tiktok-settlement-fund-projects-washington-dc/",
+    "Trump Says He’s ‘Entitled’ to Use TikTok Settlement to Pay for D.C. Projects"
+   ],
+   [
+    "NPR",
+    "8 Dec",
+    "https://www.npr.org/2026/12/08/g-s1-158048/up-first-newsltter-tiktok-trump-arch-scotus-nvra-kennedy-center-honors",
+    "SCOTUS weighs voter registration case. And, Trump to use TikTok settlement for arch"
+   ],
+   [
+    "The Hill",
+    "8 Dec",
+    "https://thehill.com/homenews/senate/6265171-murkowski-trump-tiktok-settlement-funds/",
+    "Murkowski: ‘Wrong’ for Trump administration to use TikTok settlement money to fund DC projects"
+   ],
+   [
+    "WFLA - Tampa Bay",
+    "8 Dec",
+    "https://www.wfla.com/news/national/trump-says-hes-entitled-to-use-tiktok-settlement-money-for-triumphal-arch/",
+    "Trump says he’s ‘entitled’ to use TikTok settlement money for triumphal arch"
+   ],
+   [
+    "Newsbusters",
+    "9 Dec",
+    "https://www.newsbusters.org/blogs/nb/emily-keegan/2026/12/08/cnn-hypes-doj-tiktok-settlement-claims-white-house-use-money",
+    "CNN Hypes Up DOJ TikTok Settlement, Claims White House Use of Money Is ‘Corrupt’"
+   ]
+  ],
+  "microsoft-president-ai-slipping-beyond-control": [
+   [
+    "Citizen Free Press",
+    "8 Dec",
+    "https://citizenfreepress.com/breaking/microsoft-president-ai-is-slipping-beyond-our-control/",
+    "Microsoft President | ‘AI is slipping beyond our control.’"
+   ],
+   [
+    "The Guardian",
+    "8 Dec",
+    "https://www.theguardian.com/technology/2026/dec/08/microsoft-calls-for-ai-safety-laws-brad-smith",
+    "Microsoft calls for urgent safety laws as it says AI is ‘slipping beyond our control’"
+   ],
+   [
+    "The Hill",
+    "8 Dec",
+    "https://thehill.com/policy/technology/6266167-microsoft-president-warns-ai-risks/",
+    "Microsoft president: AI is ‘slipping beyond our control’"
+   ],
+   [
+    "CNBC",
+    "8 Dec",
+    "https://www.cnbc.com/2026/12/08/microsoft-president-asks-congress-to-pass-ai-safety-regulation-in-2027.html",
+    "Microsoft president says AI is 'slipping beyond our control,' calls for safety regulation"
+   ],
+   [
+    "WFLA - Tampa Bay",
+    "8 Dec",
+    "https://www.wfla.com/news/national/microsoft-president-ai-is-slipping-beyond-our-control/",
+    "Microsoft president: AI is 'slipping beyond our control'"
+   ],
+   [
+    "Slashdot",
+    "8 Dec",
+    "https://slashdot.org/story/26/12/08/1745235/microsoft-president-says-ai-is-slipping-beyond-our-control-calls-for-safety-regulation?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+    "Microsoft President Says AI Is 'Slipping Beyond Our Control,' Calls For Safety Regulation"
+   ],
+   [
+    "WGN News",
+    "8 Dec",
+    "https://wgntv.com/news/microsoft-president-ai-is-slipping-beyond-our-control/",
+    "Microsoft president: AI is 'slipping beyond our control'"
+   ],
+   [
+    "Digital Trends",
+    "8 Dec",
+    "https://www.digitaltrends.com/computing/microsoft-raises-urgent-alarm-for-ai-safety-and-hard-controls-says-its-slipping-beyond-our-control/",
+    "Microsoft raises urgent alarm for AI safety and strict oversight, says it’s slipping beyond our control"
+   ],
+   [
+    "Ars Technica",
+    "8 Dec",
+    "https://arstechnica.com/security/2026/12/msft-president-says-ai-models-converse-using-language-humans-dont-understand/",
+    "Microsoft president says AI models converse using \"language\" humans don't understand"
+   ],
+   [
+    "TechCrunch",
+    "8 Dec",
+    "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/",
+    "Microsoft calls for AI laws, warning that agents are slipping out of human control"
+   ],
+   [
+    "Manchester Evening News",
+    "9 Dec",
+    "https://www.manchestereveningnews.co.uk/news/world-news/microsoft-tells-world-wake-up-35030402",
+    "Microsoft tells world to 'wake up' in major AI warning as they say it's 'slipping beyond our control'"
+   ]
+  ]
+ },
+ "META": {
+  "editionId": "2026-12-09",
+  "dateLabel": "Wednesday 9 December 2026",
+  "range": "7–9 Dec",
+  "rangeLong": "7–9 December 2026",
+  "lastRun": "9 Dec 2026, 11:54",
+  "digest": [
+   "Saudi Kingdom Tower damaged, 13 injured in Houthi attack on Riyadh landmark (Dawn)",
+   "Under-16s to face social media ban from May 2027 (Politics.co.uk)",
+   "Israeli parliament to vote on Eisenkot government as Netanyahu opposes the move (Washington's Top News (WTOP))",
+   "NASA releases 1st images from Nancy Grace Roman Space Telescope (WOFL Fox 35 Orlando)"
+  ],
+  "generated": "automatic",
+  "articlePolicy": "source-based-v1",
+  "writer": "local-qwen"
+ },
+ "LEGACY_IDS": {}
+}
