@@ -1,0 +1,3390 @@
+{
+ "TOPICS": [
+  {
+   "id": "uk",
+   "label": "UK"
+  },
+  {
+   "id": "world",
+   "label": "World"
+  },
+  {
+   "id": "science",
+   "label": "Science"
+  },
+  {
+   "id": "tech",
+   "label": "Tech"
+  },
+  {
+   "id": "business",
+   "label": "Business"
+  },
+  {
+   "id": "finance",
+   "label": "Finance"
+  }
+ ],
+ "CATS": {
+  "uk": {
+   "label": "UK news",
+   "topic": "uk"
+  },
+  "world": {
+   "label": "World news",
+   "topic": "world"
+  },
+  "science": {
+   "label": "Science",
+   "topic": "science"
+  },
+  "tech": {
+   "label": "Tech",
+   "topic": "tech"
+  },
+  "business": {
+   "label": "Business",
+   "topic": "business"
+  }
+ },
+ "CATALOG": [
+  [
+   "telegraph",
+   "The Telegraph",
+   "uk",
+   true
+  ],
+  [
+   "bbc",
+   "BBC News",
+   "uk",
+   false
+  ],
+  [
+   "guardian",
+   "The Guardian",
+   "uk",
+   false
+  ],
+  [
+   "times",
+   "The Times",
+   "uk",
+   true
+  ],
+  [
+   "independent",
+   "The Independent",
+   "uk",
+   false
+  ],
+  [
+   "sky",
+   "Sky News",
+   "uk",
+   false
+  ],
+  [
+   "reuters",
+   "Reuters",
+   "world",
+   false
+  ],
+  [
+   "ap",
+   "Associated Press",
+   "world",
+   false
+  ],
+  [
+   "nyt",
+   "The New York Times",
+   "world",
+   true
+  ],
+  [
+   "politico",
+   "Politico Europe",
+   "world",
+   false
+  ],
+  [
+   "economist",
+   "The Economist",
+   "business",
+   true
+  ],
+  [
+   "ft",
+   "Financial Times",
+   "business",
+   true
+  ],
+  [
+   "bloomberg",
+   "Bloomberg",
+   "business",
+   true
+  ],
+  [
+   "wsj",
+   "The Wall Street Journal",
+   "business",
+   true
+  ],
+  [
+   "newscientist",
+   "New Scientist",
+   "science",
+   true
+  ],
+  [
+   "naturenews",
+   "Nature News",
+   "science",
+   false
+  ],
+  [
+   "stat",
+   "STAT",
+   "science",
+   false
+  ],
+  [
+   "ars",
+   "Ars Technica",
+   "tech",
+   false
+  ],
+  [
+   "verge",
+   "The Verge",
+   "tech",
+   false
+  ],
+  [
+   "wired",
+   "Wired",
+   "tech",
+   true
+  ]
+ ],
+ "LEAN": {
+  "L": [
+   "Left",
+   "Left"
+  ],
+  "LL": [
+   "Lean left",
+   "Left-Center"
+  ],
+  "C": [
+   "Centre",
+   "Least Biased"
+  ],
+  "LR": [
+   "Lean right",
+   "Right-Center"
+  ],
+  "R": [
+   "Right",
+   "Right"
+  ],
+  "S": [
+   "Science",
+   "Pro-Science (not rated left–right)"
+  ],
+  "P": [
+   "Primary",
+   "Primary source, not a news outlet"
+  ],
+  "NR": [
+   "Unrated",
+   "No Media Bias/Fact Check rating found"
+  ],
+  "NC": [
+   "Unchecked",
+   "Rating not looked up yet"
+  ]
+ },
+ "FOLLOWED": [
+  {
+   "name": "BBC News",
+   "topic": "uk"
+  },
+  {
+   "name": "The Guardian",
+   "topic": "uk"
+  },
+  {
+   "name": "Sky News",
+   "topic": "uk"
+  },
+  {
+   "name": "The Telegraph",
+   "topic": "uk"
+  },
+  {
+   "name": "Daily Mail",
+   "topic": "uk"
+  },
+  {
+   "name": "ITV News",
+   "topic": "uk"
+  },
+  {
+   "name": "RTÉ News",
+   "topic": "uk"
+  },
+  {
+   "name": "Financial Times",
+   "topic": "finance"
+  },
+  {
+   "name": "The Economist",
+   "topic": "finance"
+  },
+  {
+   "name": "CNBC",
+   "topic": "finance"
+  },
+  {
+   "name": "City AM",
+   "topic": "finance"
+  },
+  {
+   "name": "The New York Times",
+   "topic": "world"
+  },
+  {
+   "name": "NPR",
+   "topic": "world"
+  },
+  {
+   "name": "Fox News",
+   "topic": "world"
+  },
+  {
+   "name": "Al Jazeera English",
+   "topic": "world"
+  },
+  {
+   "name": "France 24",
+   "topic": "world"
+  },
+  {
+   "name": "DW News",
+   "topic": "world"
+  },
+  {
+   "name": "Politico Europe",
+   "topic": "world"
+  },
+  {
+   "name": "Euronews",
+   "topic": "world"
+  },
+  {
+   "name": "South China Morning Post",
+   "topic": "world"
+  },
+  {
+   "name": "Nature News",
+   "topic": "science"
+  },
+  {
+   "name": "New Scientist",
+   "topic": "science"
+  },
+  {
+   "name": "ScienceDaily",
+   "topic": "science"
+  },
+  {
+   "name": "TechCrunch",
+   "topic": "tech"
+  },
+  {
+   "name": "The Verge",
+   "topic": "tech"
+  },
+  {
+   "name": "Ars Technica",
+   "topic": "tech"
+  }
+ ],
+ "STORIES": [
+  {
+   "id": "fed-raises-interest-rates-despite-trump-pressure",
+   "topic": "finance",
+   "source": "Dawn",
+   "time": "10 Dec",
+   "url": "https://www.dawn.com/news/2050230/us-fed-raises-interest-rates-despite-trump-pressure",
+   "headline": "US Fed raises interest rates despite Trump pressure",
+   "summary": "The US Federal Reserve raised interest rates to combat rising inflation, defying strong pressure from President Donald Trump.",
+   "points": [],
+   "publishedLabel": "10 Dec 2026",
+   "article": [
+    "The US Federal Reserve raised interest rates to combat rising inflation, defying strong pressure from President Donald Trump. The Fed’s economic projections show at least two additional rate hikes in 2027, with half of members suggesting three. The committee slightly raised its forecasts for 2027 inflation, growth, and unemployment.",
+    "The Federal Reserve raised rates by a quarter point despite intense lobbying from President Trump to cut rates sharply. NBC News’ Christine Romans examines the potential impact of the rate hike on consumer borrowing costs."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-10T03:09:29+00:00",
+   "articleSources": [
+    {
+     "name": "Dawn",
+     "url": "https://www.dawn.com/news/2050230/us-fed-raises-interest-rates-despite-trump-pressure"
+    },
+    {
+     "name": "NBC News",
+     "url": "https://www.nbcnews.com/nightly-news/video/fed-raises-interest-rates-despite-pressure-from-president-trump-274989125834"
+    }
+   ],
+   "location": {
+    "label": "Sydney, Australia",
+    "shortLabel": "Australia",
+    "lat": -33.8688,
+    "lng": 151.2093
+   },
+   "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/3b0d/live/eaa6b870-f403-11f1-a177-cdd300155b36.jpg",
+   "imageAlt": "Split screen. Left, Samira Hussain. Right, a person counting 100 dollar bills.",
+   "imageCredit": "BBC News"
+  },
+  {
+   "id": "gadi-eisenkot-aims-form-israeli-government-unseat",
+   "topic": "world",
+   "source": "The Express Tribune",
+   "time": "9 Dec",
+   "url": "https://tribune.com.pk/story/2644711/israels-knesset-set-to-hold-confidence-vote-on-new-eisenkot-government-on-thursday",
+   "headline": "Israel's Eisenkot seals coalition deal with Ultra-Orthodox party in major step toward ousting Netanyahu",
+   "summary": "Israel's former military chief Gadi Eisenkot has secured a coalition agreement with United Torah Judaism, advancing his bid to unseat Prime Minister Benjamin Netanyahu.",
+   "points": [],
+   "publishedLabel": "9 Dec 2026",
+   "article": [
+    "Israel's former military chief Gadi Eisenkot has secured a coalition agreement with United Torah Judaism, advancing his bid to unseat Prime Minister Benjamin Netanyahu. Eisenkot has reached a coalition deal with an ultra-orthodox party, positioning him to lead a new government in a parliamentary confidence vote scheduled for Thursday. A critical confidence vote in Israel's Knesset is set for Thursday, with Eisenkot's government facing a narrow margin that could hinge on one parliamentary member.",
+    "Former army chief Gadi Eisenkot is on track to become Israel's prime minister, ending Netanyahu's prolonged leadership after weeks of coalition negotiations. Israel's parliament is set to vote Thursday on Eisenkot's proposed government, which he has already named, with enough support to pass unless last-minute defections occur."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-10T03:07:00+00:00",
+   "articleSources": [
+    {
+     "name": "The Express Tribune",
+     "url": "https://tribune.com.pk/story/2644711/israels-knesset-set-to-hold-confidence-vote-on-new-eisenkot-government-on-thursday"
+    },
+    {
+     "name": "Al-Monitor",
+     "url": "https://www.al-monitor.com/originals/2026/12/eisenkot-course-become-israel-pm-ousting-netanyahu"
+    }
+   ],
+   "location": {
+    "label": "Jerusalem, Israel",
+    "shortLabel": "Israel",
+    "lat": 31.7683,
+    "lng": 35.2137
+   },
+   "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/7db6/live/b28a6dc0-f209-11f1-a094-5fdc692f3e33.png",
+   "imageAlt": "A composite image of Jon Donnison and Gadi Eisenkot",
+   "imageCredit": "BBC News"
+  },
+  {
+   "id": "nvidia-scandal-megaspeed-denies-letting-chinese-businessman",
+   "topic": "world",
+   "source": "South China Morning Post",
+   "time": "9 Dec",
+   "url": "https://www.scmp.com/news/asia/southeast-asia/article/3377486/nvidia-scandal-megaspeed-denies-authorising-chinese-businessman-act-its-behalf",
+   "headline": "Nvidia scandal: Megaspeed denies letting Chinese businessman Shuwei Shao act on its behalf",
+   "summary": "Megaspeed stated on Wednesday it never authorized Shuwei Shao, a Chinese businessman, to act on its behalf, as the US Justice Department alleges he facilitated the diversion of Nvidia technology to China.",
+   "points": [],
+   "publishedLabel": "9 Dec 2026",
+   "article": [
+    "Megaspeed stated on Wednesday it never authorized Shuwei Shao, a Chinese businessman, to act on its behalf, as the US Justice Department alleges he facilitated the diversion of Nvidia technology to China.",
+    "Megaspeed, a Singapore-based cloud firm at the heart of the Nvidia-Jensen Huang controversy, is denying any connection to a Chinese CEO accused of working on its behalf to illegally transfer Nvidia-powered servers to China. US prosecutors claim the Chinese executive worked for Megaspeed to illegally transfer servers with Nvidia chips to China, but Megaspeed denies any authorization or connection. Megaspeed maintains it never authorized the Chinese CEO to act on its behalf, rejecting allegations that he used the company’s name to illegally divert Nvidia technology to China."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-10T03:10:04+00:00",
+   "articleSources": [
+    {
+     "name": "South China Morning Post",
+     "url": "https://www.scmp.com/news/asia/southeast-asia/article/3377486/nvidia-scandal-megaspeed-denies-authorising-chinese-businessman-act-its-behalf"
+    },
+    {
+     "name": "Business Insider",
+     "url": "https://www.businessinsider.com/megaspeed-denies-connection-chinese-ceo-sam-shao-nvidia-chip-scheme-2026-12"
+    }
+   ],
+   "location": {
+    "label": "Beijing, China",
+    "shortLabel": "Beijing",
+    "lat": 39.9042,
+    "lng": 116.4074
+   },
+   "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/4fff/live/02404ab0-f3a4-11f1-b64c-832f19e17473.png",
+   "imageAlt": "Shuwei “Sam” Shao (left) and Yih-Shyan “Wally” Liaw (right) smiling and looking at camera",
+   "imageCredit": "BBC News"
+  },
+  {
+   "id": "princess-dianas-revenge-dress-sells-7-2",
+   "topic": "world",
+   "source": "WPIX 11",
+   "time": "9 Dec",
+   "url": "https://pix11.com/news/princess-dianas-iconic-revenge-dress-sells-for-7-2m-according-to-ap/",
+   "headline": "Princess Diana's 'revenge dress' sells for $7.2 million at auction",
+   "summary": "Princess Diana's iconic 'revenge dress' sold at auction in New York for nearly $7.2 million.",
+   "points": [],
+   "publishedLabel": "9 Dec 2026",
+   "article": [
+    "Princess Diana's iconic 'revenge dress' sold at auction in New York for nearly $7.2 million. The black dress worn by Princess Diana after her husband admitted adultery in 1994 has drawn global attention for nearly three decades.",
+    "The dress, a symbol of the late fashion icon, fetched a $5.8 million bid that rose to $7.2 million including fees at a New York auction. An unnamed institution purchased the dress from Sotheby’s to ensure its preservation and legacy. Simon Shaw, who led the auction, noted it's hard to assign a value to a garment that transcends fashion."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-10T03:12:40+00:00",
+   "articleSources": [
+    {
+     "name": "WPIX 11",
+     "url": "https://pix11.com/news/princess-dianas-iconic-revenge-dress-sells-for-7-2m-according-to-ap/"
+    },
+    {
+     "name": "CityNews Kitchener",
+     "url": "https://kitchener.citynews.ca/2026/12/09/princess-dianas-iconic-black-revenge-dress-sells-at-auction-for-7-2-million/"
+    }
+   ],
+   "location": {
+    "label": "Cardiff, Wales, UK",
+    "shortLabel": "Cardiff",
+    "lat": 51.4816,
+    "lng": -3.1791
+   },
+   "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/806a/live/3eb68750-f3f6-11f1-a11e-7d1d67700488.jpg",
+   "imageAlt": "Auctioneer in front of a blue background standing beside Diana's black dress the moment it is sold at auction in New York",
+   "imageCredit": "BBC News"
+  },
+  {
+   "id": "house-passes-short-term-funding-bill-avoid",
+   "topic": "world",
+   "source": "Political Wire",
+   "time": "9 Dec",
+   "url": "https://politicalwire.com/2026/12/09/house-passes-shutdown-patch/",
+   "headline": "House passes short-term funding bill to avoid government shutdown",
+   "summary": "A bipartisan 344-74 vote in the House approved a narrow funding patch, signaling rejection of Senate efforts to pass a broader year-end spending package.",
+   "points": [],
+   "publishedLabel": "9 Dec 2026",
+   "article": [
+    "A bipartisan 344-74 vote in the House approved a narrow funding patch, signaling rejection of Senate efforts to pass a broader year-end spending package.",
+    "The House passed legislation Wednesday to fund most of the federal government through March, marking a key step in avoiding a potential shutdown. The House and Senate pursued different spending paths, with Senate Democrats blocking a Republican-backed broader bill that included additional legislative priorities. Thune expressed hope for a solution to keep the government open, criticizing Democrats for voting against the expanded spending proposal."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-10T03:15:46+00:00",
+   "articleSources": [
+    {
+     "name": "Political Wire",
+     "url": "https://politicalwire.com/2026/12/09/house-passes-shutdown-patch/"
+    },
+    {
+     "name": "KSTP-TV",
+     "url": "https://kstp.com/politics/the-house-passes-a-short-term-government-funding-bill-to-avoid-a-looming-shutdown/"
+    }
+   ],
+   "location": {
+    "label": "Tehran, Iran",
+    "shortLabel": "Iran",
+    "lat": 35.6892,
+    "lng": 51.389
+   },
+   "image": "https://i.guim.co.uk/img/media/928f0df7308c1d9f158c8dab67109fae92bd5d31/0_54_4517_3613/master/4517.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=0b97b8a10cf816bbf3c88eadbc8c18fc",
+   "imageAlt": "House passes short-term funding bill to avoid government shutdown",
+   "imageCredit": "The Guardian"
+  },
+  {
+   "id": "alexandria-ocasio-cortez-announces-run-chuck-schumers",
+   "topic": "world",
+   "source": "HuffPost UK",
+   "time": "8 Dec",
+   "url": "https://www.huffingtonpost.co.uk/entry/alexandria-ocasio-cortez-chuck-schumer-senate_uk_6b18100ee4b011ad73a554db",
+   "headline": "Alexandria Ocasio-Cortez Announces Run For Chuck Schumer's Senate Seat",
+   "summary": "Rep. Alexandria Ocasio-Cortez announced on Tuesday she will run for the U.S. Senate in 2028, ending speculation about her potential White House bid.",
+   "points": [],
+   "publishedLabel": "8 Dec 2026",
+   "article": [
+    "Rep. Alexandria Ocasio-Cortez announced on Tuesday she will run for the U.S. Senate in 2028, ending speculation about her potential White House bid. Ocasio-Cortez revealed her Senate bid shortly after Senate Minority Leader Chuck Schumer announced he would not seek re-election. Ocasio-Cortez emphasized in her social media post that she does not take any measure of support for granted, signaling a challenge to party leadership.",
+    "Following Chuck Schumer’s announcement that he will not seek re-election, Ocasio-Cortez made her Senate run official on Tuesday via a social media post."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-10T03:22:27+00:00",
+   "articleSources": [
+    {
+     "name": "HuffPost UK",
+     "url": "https://www.huffingtonpost.co.uk/entry/alexandria-ocasio-cortez-chuck-schumer-senate_uk_6b18100ee4b011ad73a554db"
+    },
+    {
+     "name": "WNYW - Fox 5 -New York",
+     "url": "https://www.fox5ny.com/news/new-york-rep-alexandria-ocasio-cortez-launching-2028-us-senate-bid"
+    }
+   ],
+   "location": {
+    "label": "Jerusalem, Israel",
+    "shortLabel": "Israel",
+    "lat": 31.7683,
+    "lng": 35.2137
+   },
+   "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/b452/live/18659d60-f34d-11f1-a094-5fdc692f3e33.jpg",
+   "imageAlt": "Split screen. Left, Alexandria Ocasio-Cortez. Right, Nada Tawfik.",
+   "imageCredit": "BBC News"
+  },
+  {
+   "id": "house-passes-bill-curb-stock-trading-government",
+   "topic": "world",
+   "source": "MyNorthwest",
+   "time": "9 Dec",
+   "url": "https://mynorthwest.com/national/house-passes-bill-to-curb-stock-trading-by-government-officials/4310171",
+   "headline": "House passes bill to curb stock trading by government officials",
+   "summary": "The House passed a bill on Wednesday to restrict stock trading by government officials, aiming to address corruption concerns during the lame-duck session.",
+   "points": [],
+   "publishedLabel": "9 Dec 2026",
+   "article": [
+    "The House passed a bill on Wednesday to restrict stock trading by government officials, aiming to address corruption concerns during the lame-duck session. The bill passed 296-126 with strong bipartisan support, though some Democrats said they would improve it once in power. Efforts to regulate stock trading by lawmakers have long been bipartisan but have repeatedly failed in past sessions.",
+    "A bipartisan bill prohibits officeholders from buying stocks in public companies, while a broader version failed; the House passed the measure on Wednesday to curb trading amid corruption concerns. Long-standing bipartisan attempts to regulate stock trading by Congress have consistently failed in recent sessions. Republicans advanced two bills on the issue, with one sponsored by Bryan Steil, chair of the House administration committee, passing 296-126."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-10T03:25:45+00:00",
+   "articleSources": [
+    {
+     "name": "MyNorthwest",
+     "url": "https://mynorthwest.com/national/house-passes-bill-to-curb-stock-trading-by-government-officials/4310171"
+    },
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/us-news/2026/dec/09/house-stock-trading-restrictions-government-officials"
+    }
+   ],
+   "location": {
+    "label": "Washington, D.C., USA",
+    "shortLabel": "Washington, D.C.",
+    "lat": 38.9072,
+    "lng": -77.0369
+   },
+   "featured": false,
+   "image": "https://i.guim.co.uk/img/media/5104802ae55ba4562fc418cf183ed5af74ff7012/567_0_5572_4458/master/5572.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=b098194cef796618a2c6a0e68a431b15",
+   "imageAlt": "House passes bill to curb stock trading by government officials",
+   "imageCredit": "The Guardian"
+  },
+  {
+   "id": "education-department-revokes-american-bar-associations-authority",
+   "topic": "world",
+   "source": "MyNorthwest",
+   "time": "10 Dec",
+   "url": "https://mynorthwest.com/national/trump-administration-strips-american-bar-associations-authority-to-accredit-law-schools/4310225",
+   "headline": "Education Department revokes American Bar Association’s authority to accredit law schools",
+   "summary": "The U.S. Department of Education terminated the American Bar Association’s accreditation authority for law schools, citing lack of independence and legal non-compliance.",
+   "points": [],
+   "publishedLabel": "10 Dec 2026",
+   "article": [
+    "The U.S. Department of Education terminated the American Bar Association’s accreditation authority for law schools, citing lack of independence and legal non-compliance. A letter from Education Undersecretary Nicholas Kent declared the ABA’s 74-year accreditation status ended immediately, marking a key move in the Trump administration’s higher education reforms. The Department pledged earlier this year to reform accreditation to promote intellectual diversity, interpreted by many as favoring conservative perspectives. The termination, according to Kent, stems from long-standing violations of federal laws and regulations meant to ensure education provides value to students and taxpayers.",
+    "The Education Department announced Wednesday it has revoked the ABA’s ability to accredit law schools, effective immediately."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-10T03:28:40+00:00",
+   "articleSources": [
+    {
+     "name": "MyNorthwest",
+     "url": "https://mynorthwest.com/national/trump-administration-strips-american-bar-associations-authority-to-accredit-law-schools/4310225"
+    },
+    {
+     "name": "The Hill",
+     "url": "https://thehill.com/homenews/education/6270234-education-department-aba-american-bar-association-law-school-accreditation/"
+    }
+   ],
+   "location": {
+    "label": "New York, USA",
+    "shortLabel": "New York",
+    "lat": 40.7128,
+    "lng": -74.006
+   },
+   "featured": false,
+   "image": "https://image.cnbcfm.com/api/v1/image/108089339-17374148712025-01-20t231236z_514409362_up1el1k1sgxsc_rtrmadp_0_usa-trump-inauguration.jpeg?v=1737414919&w=1920&h=1080",
+   "imageAlt": "Education Department revokes American Bar Association’s authority to accredit law schools",
+   "imageCredit": "CNBC"
+  },
+  {
+   "id": "nancy-pelosi-delivers-farewell-address-nearly-40",
+   "topic": "world",
+   "source": "KTVU Fox 2",
+   "time": "8 Dec",
+   "url": "https://www.ktvu.com/news/nancy-pelosi-deliver-farewell-address-after-nearly-40-years-congress",
+   "headline": "Nancy Pelosi delivers farewell address after nearly 40 years in Congress",
+   "summary": "House Speaker Emerita Nancy Pelosi delivered a farewell speech to the nation after nearly 40 years representing San Francisco in Congress.",
+   "points": [],
+   "publishedLabel": "8 Dec 2026",
+   "article": [
+    "House Speaker Emerita Nancy Pelosi delivered a farewell speech to the nation after nearly 40 years representing San Francisco in Congress. She described the House chamber as the 'heart of American democracy' and urged colleagues to use their power to improve government for all Americans. As she stepped to the podium for her final address, she received a standing ovation from her House colleagues.",
+    "She referred to the chamber as the 'heart of American democracy' and highlighted key accomplishments such as expanding healthcare access and defending democratic institutions."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-10T03:29:09+00:00",
+   "articleSources": [
+    {
+     "name": "KTVU Fox 2",
+     "url": "https://www.ktvu.com/news/nancy-pelosi-deliver-farewell-address-after-nearly-40-years-congress"
+    },
+    {
+     "name": "The Guardian US",
+     "url": "https://www.theguardian.com/us-news/video/2026/dec/09/nancy-pelosi-signs-off-with-emotional-speech-on-house-floor-video"
+    }
+   ],
+   "location": {
+    "label": "San Francisco Bay Area, USA",
+    "shortLabel": "California",
+    "lat": 37.4419,
+    "lng": -122.143
+   },
+   "featured": false,
+   "image": "https://www.rte.ie/images/00257b57-1600.jpg",
+   "imageAlt": "Nancy Pelosi delivers farewell address after nearly 40 years in Congress",
+   "imageCredit": "RTÉ News"
+  },
+  {
+   "id": "former-dup-leader-jeffrey-donaldson-injured-prison",
+   "topic": "uk",
+   "source": "GB News",
+   "time": "9 Dec",
+   "url": "https://www.gbnews.com/news/jeffrey-donaldson-attacked-in-prison-ex-dup-leader",
+   "headline": "Former DUP leader Jeffrey Donaldson injured in prison altercation, lawyer claims",
+   "summary": "Ex-DUP leader Jeffrey Donaldson was attacked by another inmate at Maghaberry Prison, according to the lawyer of a convicted paedophile.",
+   "points": [],
+   "publishedLabel": "9 Dec 2026",
+   "article": [
+    "Ex-DUP leader Jeffrey Donaldson was attacked by another inmate at Maghaberry Prison, according to the lawyer of a convicted paedophile. Donaldson suffered facial injuries requiring hospital treatment and stitches, as confirmed by his lawyer. A source told the Belfast Telegraph that the incident was more of a slip than a full attack, with Donaldson banging his face on the ground during a heated exchange.",
+    "Convicted paedophile Jeffrey Donaldson was taken to hospital after a fight with another inmate in prison. Donaldson, previously jailed for child rape and sexual offences spanning from 1985 to 2008, received medical treatment following the incident."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-10T03:13:08+00:00",
+   "articleSources": [
+    {
+     "name": "GB News",
+     "url": "https://www.gbnews.com/news/jeffrey-donaldson-attacked-in-prison-ex-dup-leader"
+    },
+    {
+     "name": "The Sun",
+     "url": "https://www.thesun.co.uk/news/41332554/jeffrey-donaldson-hospitalised-after-prison-fight/"
+    }
+   ],
+   "location": {
+    "label": "Belfast, Northern Ireland",
+    "shortLabel": "Belfast",
+    "lat": 54.5973,
+    "lng": -5.9301
+   },
+   "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/4103/live/88dde6d0-f3ff-11f1-a443-271e54337b63.jpg",
+   "imageAlt": "Jeffrey Donaldson glaring into the distance whilst walking and leaving court. There's a camera behind him. He's wearing a blue suit and glasses.",
+   "imageCredit": "BBC News"
+  },
+  {
+   "id": "prime-minister-mark-carney-attend-indian-pm",
+   "topic": "world",
+   "source": "CityNews Edmonton",
+   "time": "9 Dec",
+   "url": "https://edmonton.citynews.ca/2026/12/09/carney-wont-attend-indian-pm-narendra-modis-rally-in-toronto-pmo-source/",
+   "headline": "Prime Minister Mark Carney will not attend Indian PM Narendra Modi’s rally in Toronto",
+   "summary": "A senior PMO source confirms Prime Minister Mark Carney will not attend the rally for Indian Prime Minister Narendra Modi in Toronto later this week.",
+   "points": [],
+   "publishedLabel": "9 Dec 2026",
+   "article": [
+    "A senior PMO source confirms Prime Minister Mark Carney will not attend the rally for Indian Prime Minister Narendra Modi in Toronto later this week. Indian Prime Minister Narendra Modi is scheduled to visit Canada later this week, with a stop in Toronto on Friday and a flight to Ottawa on Saturday. Carney’s PMO source states he will not participate in the rally at the Rogers Centre but looks forward to welcoming Modi in Ottawa.",
+    "Prime Minister Mark Carney has confirmed he will not attend the Toronto rally for Indian Prime Minister Narendra Modi, though he anticipates a free trade deal with India. Carney stated at a Liberal caucus event in Ottawa that Modi’s visit is aimed at finalizing a Canada-India trade agreement. Modi’s visit to Canada includes a Friday stop in Toronto before traveling to Ottawa on Saturday."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-10T03:30:04+00:00",
+   "articleSources": [
+    {
+     "name": "CityNews Edmonton",
+     "url": "https://edmonton.citynews.ca/2026/12/09/carney-wont-attend-indian-pm-narendra-modis-rally-in-toronto-pmo-source/"
+    },
+    {
+     "name": "CityNews Toronto",
+     "url": "https://toronto.citynews.ca/2026/12/09/carney-wont-attend-indian-pm-narendra-modis-rally-in-toronto-pmo-source/"
+    }
+   ],
+   "location": {
+    "label": "New Delhi, India",
+    "shortLabel": "India",
+    "lat": 28.6139,
+    "lng": 77.209
+   },
+   "featured": false,
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b19d97a-1796856186.jpg?resize=1920%2C1440",
+   "imageAlt": "Canada’s Mark Carney to skip Indian PM Modi’s rally in Toronto",
+   "imageCredit": "Al Jazeera English"
+  },
+  {
+   "id": "supreme-court-considers-trumps-policy-deporting-immigrants",
+   "topic": "world",
+   "source": "WTTG - Fox 5 - DC",
+   "time": "9 Dec",
+   "url": "https://www.fox5dc.com/news/supreme-court-consider-deportations-migrants-third-countries",
+   "headline": "Supreme Court considers Trump's policy of deporting immigrants to third countries",
+   "summary": "The high court has permitted deportation flights to continue, temporarily overriding a lower court decision that found such swift deportations violate immigrants’ due process rights.",
+   "points": [],
+   "publishedLabel": "9 Dec 2026",
+   "article": [
+    "The high court has permitted deportation flights to continue, temporarily overriding a lower court decision that found such swift deportations violate immigrants’ due process rights. The case is part of a broader set of challenges the court is reviewing as President Donald Trump enforces a sweeping immigration crackdown, testing the boundaries of executive power. A final decision is expected in the coming months, with plaintiffs asserting that immigrants should be able to contest deportation if it would expose them to torture or persecution, citing Venezuelan migrants sent to a maximum-security prison in El Salvador last year.",
+    "The Supreme Court heard arguments on one of the Trump administration’s most contentious immigration policies involving deportations to third countries. Nearly 30,000 migrants have been deported to countries where they have no ties. The court has allowed the deportations to proceed temporarily, but now justices are evaluating the policy’s legality and human rights implications, as reported by Geoff Bennett and Jazmine Ulloa."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-10T03:31:20+00:00",
+   "articleSources": [
+    {
+     "name": "WTTG - Fox 5 - DC",
+     "url": "https://www.fox5dc.com/news/supreme-court-consider-deportations-migrants-third-countries"
+    },
+    {
+     "name": "PBS NewsHour",
+     "url": "https://www.pbs.org/newshour/show/supreme-court-weighs-trumps-third-country-deportations"
+    }
+   ],
+   "location": {
+    "label": "Washington, D.C., USA",
+    "shortLabel": "Washington, D.C.",
+    "lat": 38.9072,
+    "lng": -77.0369
+   },
+   "featured": false,
+   "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630,f_auto,q_auto:best/mpx/2704722219/2026_12/1796838327957_now_current_scotus_third_part_legality_261209_S3_1920x1080-0wlcrj.jpg",
+   "imageAlt": "Supreme Court considers Trump's policy of deporting immigrants to third countries",
+   "imageCredit": "NBC News"
+  },
+  {
+   "id": "charges-dual-british-iranian-man-spying-foreign",
+   "topic": "uk",
+   "source": "Jewish News Syndicate",
+   "time": "9 Dec",
+   "url": "https://www.jns.org/news/world/uk-charges-taxi-driver-with-spying-on-foreign-office-staff-for-iran",
+   "headline": "UK charges dual British-Iranian man with spying on Foreign Office staff for Iran",
+   "summary": "Siavash Rastinifard, 45, is accused of conducting surveillance on government staff for Iran between May 2025 and March 2026, directed by someone using an Iranian phone number.",
+   "points": [],
+   "publishedLabel": "9 Dec 2026",
+   "article": [
+    "Siavash Rastinifard, 45, is accused of conducting surveillance on government staff for Iran between May 2025 and March 2026, directed by someone using an Iranian phone number. The UK summoned Tehran's ambassador over the case, with Foreign Secretary Ed Miliband condemning the spying and stating such activity would not be tolerated.",
+    "Britain summoned Iran's ambassador after charging a dual British-Iranian national with spying on Foreign Office staff, marking another security incident involving Tehran. A 45-year-old man has been charged by British police with actions likely to aid a foreign intelligence service from May 2025 to March 2026, with a court appearance scheduled for later that day. He is accused of surveillance activities for Iran, and the investigation is said to be unrelated to other recent security cases, such as the RAF Fairford probe."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-10T03:18:00+00:00",
+   "articleSources": [
+    {
+     "name": "Jewish News Syndicate",
+     "url": "https://www.jns.org/news/world/uk-charges-taxi-driver-with-spying-on-foreign-office-staff-for-iran"
+    },
+    {
+     "name": "The Express Tribune",
+     "url": "https://tribune.com.pk/story/2644731/uk-summons-iranian-ambassador-after-man-charged-with-spying-on-foreign-office-staff"
+    }
+   ],
+   "location": {
+    "label": "London, UK",
+    "shortLabel": "London",
+    "lat": 51.5072,
+    "lng": -0.1276
+   },
+   "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/fd76/live/956b06d0-f3dc-11f1-a11e-7d1d67700488.jpg",
+   "imageAlt": "A court drawing of a man in a light-grey sweatshirt. He has dark hair with a bit of a fringe sticking up, and a dark medium-length beard with a moustache. The background is pale brown.",
+   "imageCredit": "BBC News"
+  },
+  {
+   "id": "rivian-plans-bring-claude-cars-shows-d2",
+   "topic": "tech",
+   "source": "The Next Web",
+   "time": "9 Dec",
+   "url": "https://thenextweb.com/news/rivian-point-to-point-d2-uber-robotaxi-claude-autonomy-day",
+   "headline": "Rivian plans to bring Claude to its cars and shows its D2 Uber robotaxi",
+   "summary": "Rivian revealed its D2 robotaxi, designed for Uber’s ride-hailing service, set to launch in 2028, marking a key milestone in its Uber investment.",
+   "points": [],
+   "publishedLabel": "9 Dec 2026",
+   "article": [
+    "Rivian revealed its D2 robotaxi, designed for Uber’s ride-hailing service, set to launch in 2028, marking a key milestone in its Uber investment.",
+    "Rivian is escalating its competition with Tesla by advancing automated driving features and targeting commercial driverless transportation. The company unveiled D2, a driverless vehicle based on the R2 platform, intended for exclusive use in Uber’s ride-hailing service starting in 2028. These developments follow Rivian’s Autonomy & AI Day in California, where the company expanded its hands-free driving to include residential streets and intersections beyond highways."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-10T03:19:09+00:00",
+   "articleSources": [
+    {
+     "name": "The Next Web",
+     "url": "https://thenextweb.com/news/rivian-point-to-point-d2-uber-robotaxi-claude-autonomy-day"
+    },
+    {
+     "name": "Dallas Express",
+     "url": "https://dallasexpress.com/business-markets/rivian-challenges-tesla-with-hands-free-driving-unveils-uber-robotaxi/"
+    }
+   ],
+   "location": {
+    "label": "San Francisco Bay Area, USA",
+    "shortLabel": "California",
+    "lat": 37.4419,
+    "lng": -122.143
+   },
+   "image": "https://image.cnbcfm.com/api/v1/image/108567465-17968393522026-12-09t175332z_1724354072_rc2x3paq2950_rtrmadp_0_rivian-autonomy.jpeg?v=1796839387&w=1920&h=1080",
+   "imageAlt": "Rivian plans to bring Claude to its cars and shows its D2 Uber robotaxi",
+   "imageCredit": "CNBC"
+  },
+  {
+   "id": "hargreaves-lansdown-suffers-cyber-attack-exposing-customer",
+   "topic": "finance",
+   "source": "The Guardian",
+   "time": "9 Dec",
+   "url": "https://www.theguardian.com/business/2026/dec/09/hackers-hargreaves-lansdown-client-data-cyber-attack",
+   "headline": "Hargreaves Lansdown suffers cyber-attack exposing customer data",
+   "summary": "Hargreaves Lansdown experienced a cyber-attack allowing hackers access to customer balance information and National Insurance numbers.",
+   "points": [],
+   "publishedLabel": "9 Dec 2026",
+   "article": [
+    "Hargreaves Lansdown experienced a cyber-attack allowing hackers access to customer balance information and National Insurance numbers. The company notified customers on Wednesday that an unauthorized third party accessed some client data during a security breach on its online investment platform.",
+    "Hargreaves Lansdown apologized to millions after a major cyberattack resulted in hackers seizing customer information. On Wednesday, Hargreaves Lansdown confirmed that attackers obtained some client data following a system breach, prompting notifications to authorities and customers. The incident, now contained, involved the theft of customer data such as names, dates of birth, and National Insurance numbers. In a customer email, Hargreaves Lansdown stated it confirmed unauthorized access to client data through cybersecurity partners, with no ongoing breaches and new safeguards in place."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-10T03:12:12+00:00",
+   "articleSources": [
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/business/2026/dec/09/hackers-hargreaves-lansdown-client-data-cyber-attack"
+    },
+    {
+     "name": "City AM",
+     "url": "https://www.cityam.com/hargreaves-lansdown-hit-by-cyberattack-affecting-customer-data/"
+    }
+   ],
+   "location": {
+    "label": "London, UK",
+    "shortLabel": "London",
+    "lat": 51.5072,
+    "lng": -0.1276
+   },
+   "image": "https://i.guim.co.uk/img/media/6830d0aecc723285a68d2fd2e0a32140c9b0c1d8/0_0_4083_3267/master/4083.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=e47d03ec93e48bb002374ffc90073fdc",
+   "imageAlt": "Hargreaves Lansdown suffers cyber-attack exposing customer data",
+   "imageCredit": "The Guardian"
+  },
+  {
+   "id": "burnham-mulls-tax-bbc-funding",
+   "topic": "uk",
+   "source": "City AM",
+   "time": "9 Dec",
+   "url": "https://www.cityam.com/burnham-mulls-new-tax-for-bbc-funding/",
+   "headline": "Burnham mulls new tax for BBC funding",
+   "summary": "Andy Burnham has not ruled out introducing new council tax or streaming charges to fund the BBC ahead of a key decision next week.",
+   "points": [],
+   "publishedLabel": "9 Dec 2026",
+   "article": [
+    "Andy Burnham has not ruled out introducing new council tax or streaming charges to fund the BBC ahead of a key decision next week. The government must present its BBC Royal Charter plans by end of next week, including long-discussed new funding mechanisms for the public broadcaster. MPs and media leaders agree the current £180 licence fee is outdated, though political debate intensifies over extending it to streamers and non-TV households.",
+    "Andy Burnham is facing widespread public backlash over proposals that could require millions to pay BBC costs via council tax. Local councils are preparing legal challenges to the controversial plan, with Nigel Farage rallying Reform-aligned authorities to oppose any new levy."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-10T03:20:33+00:00",
+   "articleSources": [
+    {
+     "name": "City AM",
+     "url": "https://www.cityam.com/burnham-mulls-new-tax-for-bbc-funding/"
+    },
+    {
+     "name": "The Sun",
+     "url": "https://www.thesun.co.uk/news/41327326/andy-burnham-council-tax-farage-bbc-town-tories/"
+    }
+   ],
+   "location": {
+    "label": "London, UK",
+    "shortLabel": "London",
+    "lat": 51.5072,
+    "lng": -0.1276
+   },
+   "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/2ee9/live/20605a60-f3e2-11f1-8195-9b194497d3ab.jpg",
+   "imageAlt": "BBC logo in New Broadcasting House",
+   "imageCredit": "BBC News"
+  },
+  {
+   "id": "jcb-faces-grilling-mps-alleged-russia-links",
+   "topic": "uk",
+   "source": "City AM",
+   "time": "9 Dec",
+   "url": "https://www.cityam.com/jcb-to-be-grilled-by-mps-over-alleged-russia-war-links/",
+   "headline": "JCB faces grilling by MPs over alleged Russia links",
+   "summary": "Graeme Macdonald, JCB’s CEO, is set to appear before Parliament to defend the company amid claims its machinery has been used by Russia in its war on Ukraine.",
+   "points": [],
+   "publishedLabel": "9 Dec 2026",
+   "article": [
+    "Graeme Macdonald, JCB’s CEO, is set to appear before Parliament to defend the company amid claims its machinery has been used by Russia in its war on Ukraine. A Channel 4 report claims £200m in JCB equipment has reached Russia since 2022, contradicting UK sanctions that ban construction vehicle exports. Liam Byrne, chair of the select committee, has requested Macdonald’s appearance, citing concerns over a possible loophole allowing equipment to enter Russia.",
+    "An exclusive investigation found that JCB machines have been delivered to Russia via secret routes, aiding the war effort despite UK sanctions. The Prime Minister’s office stated that if wrongdoing is proven, appropriate action will be taken."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-10T03:23:01+00:00",
+   "articleSources": [
+    {
+     "name": "City AM",
+     "url": "https://www.cityam.com/jcb-to-be-grilled-by-mps-over-alleged-russia-war-links/"
+    },
+    {
+     "name": "Channel 4 News",
+     "url": "https://www.channel4.com/news/no-10-serious-questions-for-jcb-as-diggers-reach-russia-despite-sanctions"
+    }
+   ],
+   "location": {
+    "label": "Kyiv, Ukraine",
+    "shortLabel": "Ukraine",
+    "lat": 50.4501,
+    "lng": 30.5234
+   },
+   "featured": false,
+   "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/cef0/live/119dc520-f3f7-11f1-8195-9b194497d3ab.jpg",
+   "imageAlt": "A row of yellow JCB diggers showing the JCB logo",
+   "imageCredit": "BBC News"
+  },
+  {
+   "id": "nasa-reveals-images-nancy-grace-roman-space",
+   "topic": "science",
+   "source": "Popular Science",
+   "time": "8 Dec",
+   "url": "https://www.popsci.com/science/roman-space-telescope-first-images/",
+   "headline": "NASA releases first images from the Nancy Grace Roman Space Telescope",
+   "summary": "NASA’s Nancy Grace Roman Space Telescope has sent back its first images to Earth just over three months after launch.",
+   "points": [],
+   "publishedLabel": "8 Dec 2026",
+   "article": [
+    "NASA’s Nancy Grace Roman Space Telescope has sent back its first images to Earth just over three months after launch. Seven high-resolution stellar images demonstrate the telescope’s powerful capabilities in capturing detailed views of the universe. One of the first images contains over 10 billion pixels, offering a vastly expanded view of the cosmos compared to previous observatories. Nicky Fox, NASA’s Science Mission Directorate associate administrator, said the images reflect humanity’s enduring curiosity about the universe.",
+    "NASA has released seven stunning images from its $4.3 billion Nancy Grace Roman Space Telescope, highlighting its potential for a decade of scientific breakthroughs. The largest image, with 10 gigapixels, previews the telescope’s core surveys on dark energy, dark matter, exoplanets, galaxy mapping, and black holes. Launched on 30 August, the telescope operates from the second Sun–Earth Lagrange point (L2), where it observes the cosmos. With a 2.4-meter primary mirror and two instruments—its wide-field camera and experimental coronagraph—the telescope can capture visible and near-infrared light and detect exoplanets by blocking starlight."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-10T03:08:00+00:00",
+   "articleSources": [
+    {
+     "name": "Popular Science",
+     "url": "https://www.popsci.com/science/roman-space-telescope-first-images/"
+    },
+    {
+     "name": "Physics World",
+     "url": "https://physicsworld.com/a/nasa-releases-dazzling-first-images-from-the-nancy-grace-roman-telescope/"
+    }
+   ],
+   "location": {
+    "label": "San Francisco Bay Area, USA",
+    "shortLabel": "California",
+    "lat": 37.4419,
+    "lng": -122.143
+   },
+   "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/1aa1/live/36bcc1b0-f2d2-11f1-a094-5fdc692f3e33.jpg",
+   "imageAlt": "Clouds of gas in shades of blue, purple and red fill the image, with the Carina Nebula's cosmic cliffs visible.",
+   "imageCredit": "BBC News"
+  }
+ ],
+ "OUTLETS": {
+  "ITV News": "LR",
+  "RTÉ News": "C",
+  "Euronews": "LL",
+  "Times Higher Education": "NR",
+  "ScienceDaily": "S",
+  "EconoTimes": "NC",
+  "LHCb paper (arXiv)": "P",
+  "Bloomberg": "LL",
+  "TechCrunch": "LL",
+  "Latin Times": "LL",
+  "The Tech Portal": "NC",
+  "IBTimes UK": "LL",
+  "ONS (official statistics)": "P",
+  "Al Jazeera English": "LL",
+  "CNN": "LL",
+  "CBC News": "LL",
+  "PBS NewsHour": "LL",
+  "Truthout": "L",
+  "Gizmodo": "L",
+  "Archaeology Magazine": "NC",
+  "Sci.News": "NC",
+  "Axios": "LL",
+  "Reuters": "C",
+  "CBS News": "LR",
+  "CNBC": "LL",
+  "The Daily Beast": "L",
+  "Townhall": "R",
+  "City AM": "NR",
+  "Central Banking": "NC",
+  "Bank of England (speech)": "P",
+  "Ukrainska Pravda": "LL",
+  "TVP World": "NR",
+  "Euromaidan Press": "NC",
+  "Popular Science": "S",
+  "New Atlas": "S",
+  "SciTechDaily": "S",
+  "Quartz": "LL",
+  "Daily Voice": "NC",
+  "Portsmouth News": "NC",
+  "BusinessCloud": "NC",
+  "The Irish News": "LL",
+  "BMA (union statement)": "P",
+  "Phys.org": "S",
+  "Sky & Telescope": "S",
+  "IntoMobile": "NC",
+  "Tesla North": "NC",
+  "NewsBytes": "NC",
+  "Express & Star": "NR",
+  "BBC News": "LL",
+  "The Guardian": "LL",
+  "Sky News": "C",
+  "The Telegraph": "R",
+  "Daily Mail": "R",
+  "Financial Times": "C",
+  "The Economist": "C",
+  "France 24": "C",
+  "DW News": "LL",
+  "Politico Europe": "LL",
+  "NPR": "LL",
+  "The New York Times": "LL",
+  "Fox News": "R",
+  "South China Morning Post": "LL",
+  "Times of India": "LR",
+  "MercoPress": "LL",
+  "Nature News": "S",
+  "New Scientist": "S",
+  "The Verge": "LL",
+  "Ars Technica": "C",
+  "Wired": "LL",
+  "MarketWatch": "LR",
+  "ABC News Australia": "LL",
+  "Techmeme": "NR",
+  "End Time Headlines": "LR",
+  "Political Wire": "C",
+  "Hindustan Times": "LL",
+  "Investing.com": "C",
+  "7NEWS": "C",
+  "The Hill": "C",
+  "BleepingComputer": "C",
+  "WGN News": "C",
+  "WANE - Fort Wayne News": "C",
+  "WFLA - Tampa Bay": "C",
+  "NewsNation": "LR",
+  "Greek Reporter": "R",
+  "Breitbart": "R",
+  "Middle East Eye": "LL",
+  "KSTP-TV": "C",
+  "MyNorthwest": "LR",
+  "CityNews Toronto": "C",
+  "CityNews Edmonton": "C",
+  "CityNews Halifax": "C",
+  "CityNews Vancouver": "C",
+  "CityNews - Winnipeg": "C",
+  "CityNews Montreal": "C",
+  "CityNews Kitchener": "C",
+  "CityNews Ottawa": "C",
+  "CityNews Calgary": "C",
+  "Dallas Express": "R",
+  "Daily Caller": "R",
+  "WJW - Cleveland News": "C",
+  "Global News": "LL",
+  "KTLA": "C",
+  "Legal Insurrection": "R",
+  "The West Australian": "LR",
+  "NBC News": "LL",
+  "Citizen Free Press": "R",
+  "The Journal": "LL",
+  "Washington Post": "LL",
+  "RedState": "R",
+  "Washington Examiner": "LR",
+  "The Hindu": "LL",
+  "Hot Air": "R",
+  "ABC News (US)": "LL",
+  "Washington's Top News (WTOP)": "C",
+  "Scientific American": "S",
+  "Tom's Hardware": "NR",
+  "Simon Willison": "NR",
+  "Live Science": "S",
+  "The Wall Street Journal": "LR",
+  "SiliconANGLE": "NR",
+  "Decrypt": "NR",
+  "The Information": "C",
+  "Slashdot": "NR",
+  "Japan Times": "C",
+  "GB News": "R",
+  "The Decoder": "NR",
+  "The Globe and Mail": "LR",
+  "Engadget": "LL",
+  "Nottinghamshire Post": "C",
+  "Wales Online": "LL",
+  "Evening Standard": "LR",
+  "The Straits Times": "LR",
+  "Irish Mirror": "LL",
+  "E! News": "C",
+  "India Today": "LR",
+  "Sydney Morning Herald": "LL",
+  "The Age": "LL",
+  "KTTV - Fox 11 - Los Angeles": "C",
+  "KTVU Fox 2": "C",
+  "The Post Millennial": "R",
+  "KABC - Los Angeles News": "C",
+  "American Wire News": "R",
+  "BizPac Review": "R",
+  "Taipei Times": "LL",
+  "Fast Company": "LL",
+  "The Conversation UK": "C",
+  "HuffPost UK": "NR",
+  "Investors Business Daily": "R",
+  "Inc.com": "C",
+  "Slate": "L",
+  "Digital Trends": "C",
+  "Fox Business": "LR",
+  "The Citizen": "LR",
+  "Armstrong Economics": "R",
+  "Yorkshire Post": "C",
+  "Conservative Review": "R",
+  "WFLD - Fox 32 - Chicago": "C",
+  "Channel 4 News": "NR",
+  "Al-Monitor": "LL",
+  "NDTV": "LR",
+  "Military.com": "C",
+  "Euractiv": "LL",
+  "i News": "LL",
+  "CNA": "C",
+  "SOFREP": "LR",
+  "Defense One": "C",
+  "The Sun": "R",
+  "The US Sun": "R",
+  "The Express Tribune": "C",
+  "Irish Independent": "LR",
+  "Rappler": "LL",
+  "KFGO - 790 AM - Fargo": "LR",
+  "Daily Mirror": "LL",
+  "Off The Press": "R",
+  "Livemint": "C",
+  "MoneyWeek": "NR",
+  "Naked Capitalism": "LL",
+  "Jacobin": "L",
+  "Times of Malta": "C",
+  "The Local France": "LL",
+  "Dawn": "LL",
+  "Android Authority": "NR",
+  "9to5Mac": "NR",
+  "ZDNET": "C",
+  "CNET": "C",
+  "The Hacker News": "NR",
+  "Daily Express": "R",
+  "Belfast Live": "C",
+  "Metro": "LL",
+  "Belfast Telegraph": "NR",
+  "The Sun - Nigeria": "LR",
+  "Guido Fawkes": "R",
+  "The Herald": "LL",
+  "Manchester Evening News": "LL",
+  "Hello Magazine": "C",
+  "Birmingham Mail": "LL",
+  "The Week UK": "L",
+  "9to5Google": "NR",
+  "Mother Jones": "LL",
+  "MacRumors": "NR",
+  "The New American": "R",
+  "Inside Climate News": "LL",
+  "New York Observer": "LR",
+  "Space.com": "S",
+  "Eos": "NR",
+  "How-To Geek": "C",
+  "Oilprice.com": "C",
+  "Medical Xpress": "S",
+  "MarketBeat": "C",
+  "The Next Web": "LL",
+  "The Rio Times": "LR",
+  "CoinDesk": "NR",
+  "The Block": "NR",
+  "Nautilus": "S",
+  "Big Think": "C",
+  "Toledo Blade": "LR",
+  "Mexico News Daily": "LL",
+  "New York Post": "LR",
+  "The Jerusalem Post": "LR",
+  "Mongabay": "LL",
+  "RNZ": "C",
+  "US Top News and Analysis": "LL",
+  "Institute for Government": "P",
+  "Toronto Sun": "R",
+  "This is Money": "LR",
+  "Benzinga": "C",
+  "Kiplinger": "C",
+  "Haaretz": "L",
+  "Derbyshire Live": "C",
+  "DublinLive": "C",
+  "WITI - FOX 6 - Milwaukee": "C",
+  "Bristol Post": "C",
+  "WOFL Fox 35 Orlando": "C",
+  "PlymouthLive": "C",
+  "Latest Science News -- ScienceDaily": "S",
+  "ABC7 New York": "C",
+  "Cointelegraph": "NR",
+  "Forbes": "C",
+  "Freightwaves": "NR",
+  "ONS": "P",
+  "Retail Gazette": "NR",
+  "SecurityWeek": "NR",
+  "ABC7chicago.com": "C",
+  "Indian Express": "LL",
+  "Premium Times": "LL",
+  "UnHerd": "LR",
+  "Powerline": "R",
+  "Mashable": "L",
+  "PCWorld": "NR",
+  "Irish Sun": "R",
+  "Seeking Alpha": "LR",
+  "Money Crashers": "C",
+  "SomersetLive": "C",
+  "Liverpool Echo": "C",
+  "Hull Daily Mail": "C",
+  "North Wales Live": "C",
+  "Gloucestershire Live": "C",
+  "Leicester Mercury": "LR",
+  "Spiked Magazine": "R",
+  "Electrek": "LL",
+  "InsideEVs": "LL",
+  "Motley Fool UK": "NR",
+  "Economic Times": "LR",
+  "Business Insider": "LL",
+  "Resolution Foundation": "NR",
+  "VnExpress International": "NR",
+  "Scroll.in": "LL",
+  "Time": "LL",
+  "Grist": "LL",
+  "Daily Maverick": "C",
+  "Environment + Energy – The Conversation": "C",
+  "The Scotsman": "C",
+  "The Register": "C",
+  "Finextra": "C",
+  "Smithsonian Magazine": "S",
+  "Computer Weekly": "NR",
+  "Tech.eu": "NR",
+  "Page Six": "LR",
+  "WTVT - Fox 13 - Tampa Bay": "C",
+  "Interesting Engineering": "S",
+  "Newstalk ZB": "LR",
+  "Iran International": "NR",
+  "LeedsLive": "C",
+  "Pulse": "NR",
+  "Retail Dive": "C",
+  "WNYW - Fox 5 -New York": "C",
+  "Mental Floss": "C",
+  "WPIX 11": "C",
+  "Winnipeg Free Press": "C",
+  "Las Vegas Review Journal": "LR",
+  "Colorado Springs Gazette": "LR",
+  "Manchester Union leader": "LR",
+  "KUSI-TV": "C",
+  "TechRadar": "NR",
+  "WTTG - Fox 5 - DC": "C",
+  "The Federalist": "R",
+  "Twitchy": "R",
+  "Bearing Arms": "R",
+  "Fortune": "LR",
+  "Newsweek": "LR",
+  "GeekWire": "C",
+  "The Guardian US": "LL",
+  "American Council on Science and Health (ACSH)": "LR",
+  "KSAZ - Fox 10 Phoenix": "C",
+  "Stoke-On-Trent Live": "C",
+  "Universe Today": "S",
+  "Irish Examiner": "LL",
+  "The Bulwark": "LR",
+  "The Conversation": "C",
+  "Hacker News": "LL",
+  "MakeUseOf": "C",
+  "Newsbusters": "R",
+  "Organiser": "R",
+  "The Record": "NR",
+  "Glasgow Live": "C",
+  "Villages-News": "LR",
+  "KDFW - Fox 4 - Dallas-Fort Worth": "C",
+  "Williamsport Sun-Gazette": "LR",
+  "Jewish News Syndicate": "LR",
+  "Independent Online": "C",
+  "GOV.UK": "P",
+  "Bangkok Post": "LR",
+  "WAGA - Fox 5 - Atlanta": "C",
+  "We Got This Covered": "C",
+  "Yonhap": "NR",
+  "B92": "R",
+  "Philippine Daily Inquirer": "LL",
+  "Denver Gazette": "LR",
+  "Nation (Kenya)": "LL",
+  "Press Gazette": "C",
+  "Christian Science Monitor": "C",
+  "Politico": "LL",
+  "Politics.co.uk": "LL",
+  "Edinburgh Live": "C",
+  "Marginal Revolution": "LR",
+  "MyLondon": "C",
+  "Carbon Brief": "S",
+  "404 Media": "LL",
+  "Visual Capitalist": "C",
+  "ScienceAlert": "S",
+  "Science News": "S",
+  "New Statesman": "L",
+  "Reason": "LR",
+  "Popular Mechanics": "S",
+  "Foreign Affairs": "C",
+  "STAT": "LL",
+  "Android Police": "NR",
+  "The New Yorker": "L",
+  "The Atlantic": "LL",
+  "WJBK - Fox 2 - Detroit": "C",
+  "The Pour Over": "LR",
+  "Novaya Gazeta Europe": "NR",
+  "ConservativeHome": "LR",
+  "NHS England": "P",
+  "Nursing Times": "NR",
+  "American Institute for Economic Research": "LR",
+  "Physics World": "NR",
+  "cybersecurity | TechCrunch": "LL",
+  "Western Standard": "R",
+  "Construction News": "NR"
+ },
+ "QUESTIONABLE": [
+  "Breitbart",
+  "Economic Times",
+  "Fox News",
+  "GB News",
+  "Hindustan Times",
+  "NDTV",
+  "The Federalist"
+ ],
+ "COVERAGE": {
+  "fed-raises-interest-rates-despite-trump-pressure": [
+   [
+    "Fox Business",
+    "8 Dec",
+    "https://www.foxbusiness.com/economy/fed-poised-raise-rates-again-what-comes-next-could-key",
+    "The Fed is poised to raise rates again. What comes next could be key."
+   ],
+   [
+    "Citizen Free Press",
+    "8 Dec",
+    "https://citizenfreepress.com/breaking/australia-decision-on-interest-rates/",
+    "Australia decision on interest rates."
+   ],
+   [
+    "Kiplinger",
+    "8 Dec",
+    "https://www.kiplinger.com/investing/economy/november-cpi-report-what-the-inflation-data-is-expected-to-show",
+    "November CPI Report: What the Inflation Data Is Expected to Show"
+   ],
+   [
+    "MercoPress",
+    "8 Dec",
+    "https://en.mercopress.com/2026/12/08/federal-reserve-set-to-raise-rates-despite-trump-s-pressure-for-cuts?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+    "Federal Reserve set to raise rates despite Trump's pressure for cuts"
+   ],
+   [
+    "Axios",
+    "8 Dec",
+    "https://www.axios.com/2026/12/08/fed-rate-hike-policy-preview",
+    "What to expect from this week's Fed meeting"
+   ],
+   [
+    "Decrypt",
+    "8 Dec",
+    "https://decrypt.co/384837/fed-decide-interest-rates-heres-what-expect",
+    "The Fed Will Decide on Interest Rates Tomorrow: Here’s What to Expect"
+   ],
+   [
+    "PBS NewsHour",
+    "8 Dec",
+    "https://www.pbs.org/newshour/economy/watch-live-fed-chair-warsh-holds-news-conference-after-latest-interest-rate-decision-2",
+    "WATCH: Fed chair Warsh holds news conference after key interest rate hike"
+   ],
+   [
+    "Investors Business Daily",
+    "8 Dec",
+    "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-stocks-bounce-fed-rate-hike-nvidia-10-q/",
+    "Dow Jones Futures Fall; Trump Makes This Demand With Fed Rate Hike Ahead"
+   ],
+   [
+    "Bloomberg",
+    "9 Dec",
+    "https://www.bloomberg.com/news/articles/2026-12-09/trump-scolds-us-federal-reserve-on-eve-of-expected-rate-hike",
+    "Trump Demands Rate Cut in Emailed Appeal to Fed Governors"
+   ],
+   [
+    "CNBC",
+    "9 Dec",
+    "https://www.cnbc.com/2026/12/09/trump-fed-rate-decision-policy.html",
+    "Trump demands lowest rates ‘of any Country’ ahead of Fed policy verdict"
+   ],
+   [
+    "Euronews",
+    "9 Dec",
+    "https://www.euronews.com/2026/12/09/trump-reportedly-urges-fed-governors-to-cut-rates-ahead-of-expected-hike",
+    "Trump reportedly urges Fed governors to cut rates ahead of expected hike"
+   ],
+   [
+    "Time",
+    "9 Dec",
+    "https://time.com/article/2026/12/09/trump-federal-reserve-rate-hike-kevin-warsh-inflation/",
+    "Fed Raises Interest Rates Despite Trump’s Call for a Cut"
+   ],
+   [
+    "The Wall Street Journal",
+    "9 Dec",
+    "https://www.wsj.com/livecoverage/fed-meeting-interest-rates-12-09-2026?mod=rss_markets_main",
+    "Stock Market News Dec. 9, 2026: Warsh Defends Fed Inflation Record After Rate Hike"
+   ],
+   [
+    "France 24",
+    "9 Dec",
+    "https://www.france24.com/en/tv-shows/business/20261209-us-federal-reserve-rate-setting-committee-convenes-under-pressure-from-trump",
+    "US Federal Reserve rate-setting committee convenes under pressure from Trump"
+   ],
+   [
+    "City AM",
+    "9 Dec",
+    "https://www.cityam.com/bank-of-england-predicted-to-follow-federal-reserve-with-interest-rate-hike/",
+    "Bank of England predicted to follow Federal Reserve with interest rate hike"
+   ],
+   [
+    "Toledo Blade",
+    "9 Dec",
+    "https://www.toledoblade.com/business/personal-finance/2026/12/09/trump-reportedly-emails-federal-reserve-governors-directly-to-press-for-lower-interest-rates/stories/20261209090",
+    "Federal Reserve lifts key interest rate, signals more hikes to come, despite Trump's pressure"
+   ],
+   [
+    "The Globe and Mail",
+    "9 Dec",
+    "https://www.theglobeandmail.com/business/article-bank-of-canada-interest-rate-decision-december-9-live-updates/",
+    "Bank of Canada, U.S. Federal Reserve raise benchmark interest rates by quarter point"
+   ],
+   [
+    "Political Wire",
+    "9 Dec",
+    "https://politicalwire.com/2026/12/09/trump-berates-fed-governors-ahead-of-likely-rate-hike/",
+    "Trump Berates Fed Governors Ahead of Likely Rate Hike"
+   ],
+   [
+    "WGN News",
+    "9 Dec",
+    "https://wgntv.com/politics-3/trump-reportedly-emailed-federal-reserve-governors-directly-to-press-for-lower-interest-rates/",
+    "Trump reportedly emailed Federal Reserve governors directly to press for lower interest rates"
+   ],
+   [
+    "WFLA - Tampa Bay",
+    "9 Dec",
+    "https://www.wfla.com/news/national/trump-reportedly-emailed-federal-reserve-governors-directly-to-press-for-lower-interest-rates/",
+    "Trump reportedly emailed Federal Reserve governors directly to press for lower interest rates"
+   ],
+   [
+    "Sky News",
+    "9 Dec",
+    "https://news.sky.com/story/federal-reserve-hikes-interest-rates-in-defiance-of-trump-13621933",
+    "Trump hits out at US Federal Reserve after interest rate rise"
+   ],
+   [
+    "CBS News",
+    "9 Dec",
+    "https://www.cbsnews.com/video/fed-weighs-interest-rate-hike-amid-political-pressures/",
+    "Fed weighs interest rate hike amid political pressures"
+   ],
+   [
+    "ABC News (US)",
+    "9 Dec",
+    "https://abcnews.com/Politics/trump-tells-federal-reserve-cut-interest-rates-email/story?id=138783258",
+    "Trump pressed Fed to cut interest rates in email to Board of Governors, sources say"
+   ],
+   [
+    "Hindustan Times",
+    "9 Dec",
+    "https://www.hindustantimes.com/world-news/us-news/fed-rate-outlook-economists-divided-on-how-many-more-us-interest-rate-hikes-may-come-in-2027-101796834341173.html",
+    "Fed rate outlook: Economists divided on how many more US interest rate hikes may come in 2027"
+   ],
+   [
+    "The New York Times",
+    "9 Dec",
+    "https://www.nytimes.com/2026/12/09/business/fed-meeting-interest-rates.html",
+    "Fed Is Widely Expected to Raise Interest Rates at December Meeting: What to Watch"
+   ],
+   [
+    "BizPac Review",
+    "9 Dec",
+    "https://www.bizpacreview.com/2026/12/09/fed-hikes-interest-rates-despite-trump-imploring-members-not-to-1670521/",
+    "Fed hikes interest rates despite Trump imploring members not to"
+   ],
+   [
+    "Daily Caller",
+    "9 Dec",
+    "https://dailycaller.com/2026/12/09/fed-hikes-interest-rates-despite-trump-imploring-them-not-to",
+    "Fed Hikes Interest Rates Despite Trump Imploring Members Not To"
+   ],
+   [
+    "Yonhap",
+    "9 Dec",
+    "https://en.yna.co.kr/view/AEN20261210000400315",
+    "(URGENT) Fed raises key interest rate by quarter percentage point amid inflation woes"
+   ],
+   [
+    "Breitbart",
+    "9 Dec",
+    "https://www.breitbart.com/economy/2026/12/09/federal-reserve-raises-rates-by-a-quarter-point/",
+    "Federal Reserve Raises Rates By A Quarter Point"
+   ],
+   [
+    "The Hill",
+    "9 Dec",
+    "https://thehill.com/business/6265424-fed-hikes-interest-rates/",
+    "Federal Reserve raises interest rates by quarter point to combat inflation"
+   ],
+   [
+    "NPR",
+    "9 Dec",
+    "https://www.npr.org/2026/12/09/nx-s1-6068232/federal-reserve-trump-interest-rate-inflation",
+    "The Federal Reserve raises key interest rate despite pressure from Trump to cut"
+   ],
+   [
+    "Cointelegraph",
+    "9 Dec",
+    "https://cointelegraph.com/news/fed-raises-interest-rates-25-basis-points-crypto-investors-eye-2027-outlook?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "Fed raises rates by 25 basis points, projects further hikes in 2027"
+   ],
+   [
+    "Benzinga",
+    "9 Dec",
+    "https://www.benzinga.com/markets/economic-data/26/12/64009838/fed-interest-rate-decision",
+    "Fed Raises Rates by a Quarter Point Despite Trump Pressure, Lifting Benchmark to 4%-4.25%"
+   ],
+   [
+    "BBC News",
+    "9 Dec",
+    "https://www.bbc.co.uk/news/videos/c64gn41vw8k9o?at_medium=RSS&at_campaign=rss",
+    "Why the US central bank has raised interest rates despite Trump's call for cuts"
+   ],
+   [
+    "Fortune",
+    "9 Dec",
+    "https://fortune.com/2026/12/09/fed-unanimously-hikes-rates-signals-two-more-next-year-defying-trump/",
+    "Fed unanimously hikes rates to 4%–4.25% and signals two more next year—four days after Trump’s aide emailed governors demanding ‘giant’ cut"
+   ],
+   [
+    "KSTP-TV",
+    "9 Dec",
+    "https://kstp.com/kstp-news/business-news/fed-rate-hike-will-hit-those-with-credit-card-debt-hardest/",
+    "Fed rate hike will hit those with credit card debt hardest"
+   ],
+   [
+    "The West Australian",
+    "9 Dec",
+    "https://thewest.com.au/business/money/us-central-bank-raises-rate-by-quarter-percentage-point-c-23277904",
+    "US central bank raises rate by quarter percentage point"
+   ],
+   [
+    "Las Vegas Review Journal",
+    "9 Dec",
+    "https://www.reviewjournal.com/news/politics-and-government/fed-lifts-key-interest-rate-signals-more-hikes-to-come-despite-trumps-pressure-3924712/",
+    "Fed lifts key interest rate, signals more hikes to come, despite Trump’s pressure"
+   ],
+   [
+    "Financial Times",
+    "9 Dec",
+    "https://www.ft.com/content/45eb604e-c2bd-4056-825e-d7d0903e2a2d",
+    "Hawkish Fed unanimously raises rates and projects further rises in 2027"
+   ],
+   [
+    "RedState",
+    "9 Dec",
+    "https://redstate.com/terichristoph/2026/12/09/fed-delivers-interest-rate-decision-trump-wont-like-n2210306",
+    "The Fed Just Delivered an Interest Rate Decision Trump Is Not Going to Like; POTUS Reacts (Update)"
+   ],
+   [
+    "The Post Millennial",
+    "9 Dec",
+    "https://thepostmillennial.com/news/breaking-fed-chair-warsh-jacks-interest-rates-to-4-25",
+    "BREAKING: Fed Chair Warsh jacks interest rates to 4.25%"
+   ],
+   [
+    "Manchester Union leader",
+    "9 Dec",
+    "https://www.unionleader.com/news/nation-world/wrapup-6-fed-raises-rates-by-quarter-percentage-point-sees-multiple-hikes-next-year-2ed892ca",
+    "Fed raises rates by quarter percentage point, sees multiple hikes next year"
+   ],
+   [
+    "Washington Post",
+    "9 Dec",
+    "https://www.washingtonpost.com/business/2026/12/09/what-fed-rate-hike-means-your-mortgage-car-loan-credit-cards/",
+    "What a Fed rate hike means for your mortgage, car loan and credit cards"
+   ],
+   [
+    "Forbes",
+    "9 Dec",
+    "https://www.forbes.com/sites/conormurray/2026/12/09/fed-dashes-hopes-of-gold-rally-after-signaling-more-interest-rate-hikes/",
+    "Fed Dashes Hopes Of Gold Rally After Signaling More Interest Rate Hikes"
+   ],
+   [
+    "The Block",
+    "9 Dec",
+    "https://www.theblock.co/news/markets/2026-12-09-bitcoin-ether-walk-back-gains-fed-raises-rates-despite-trump-demands-cuts-452807",
+    "Bitcoin, ether walk back gains as Fed raises rates despite Trump demands for cuts"
+   ],
+   [
+    "MarketWatch",
+    "9 Dec",
+    "https://www.marketwatch.com/bulletins/redirect/go?g=b2cacb56-0817-4c9f-846a-5000be36f303&mod=mw_rss_bulletins",
+    "Fed brings a knife to the inflation fight: It sees up to three rate hikes in '27"
+   ],
+   [
+    "NDTV",
+    "9 Dec",
+    "https://www.ndtv.com/world-news/us-federal-reserve-raises-interest-rates-despite-trump-pressure-12441964#publisher=newsstand",
+    "US Federal Reserve Raises Interest Rates Despite Trump Pressure"
+   ],
+   [
+    "Williamsport Sun-Gazette",
+    "9 Dec",
+    "https://www.sungazette.com/news/2026/12/federal-reserve-lifts-key-interest-rate-despite-trumps-pressure/",
+    "Federal Reserve lifts key interest rate, despite Trump’s pressure"
+   ],
+   [
+    "ABC7 New York",
+    "9 Dec",
+    "https://abc7ny.com/story/federal-reserve-expected-raise-interest-rates-ratcheting-inflation-fight/20136517/",
+    "Federal Reserve expected to raise interest rates, ratcheting up inflation fight"
+   ],
+   [
+    "KABC - Los Angeles News",
+    "9 Dec",
+    "https://abc7.com/story/federal-reserve-expected-raise-interest-rates-ratcheting-inflation-fight/20136517/",
+    "Federal Reserve expected to raise interest rates, ratcheting up inflation fight"
+   ],
+   [
+    "The Guardian",
+    "9 Dec",
+    "https://www.theguardian.com/business/2026/dec/09/fed-interest-rates-inflation",
+    "Fed votes to raise interest rates for second time this year in bid to curb inflation"
+   ],
+   [
+    "NBC News",
+    "10 Dec",
+    "https://www.nbcnews.com/nightly-news/video/fed-raises-interest-rates-despite-pressure-from-president-trump-274989125834",
+    "Fed raises interest rates despite pressure from President Trump"
+   ],
+   [
+    "The Hindu",
+    "10 Dec",
+    "https://www.thehindu.com/business/Economy/us-fed-rate-hike-fed-chair-says-not-late-in-raising-rates-to-fight-inflation/article71797209.ece",
+    "U.S. Fed rate hike: Fed chair says not late in raising rates to fight inflation"
+   ],
+   [
+    "Investing.com",
+    "10 Dec",
+    "https://www.investing.com/news/economy-news/fed-raises-rates-by-quarter-percentage-point-sees-multiple-hikes-in-2027-5077188",
+    "Fed raises rates, sees more hikes coming; Warsh says inflation is too high"
+   ],
+   [
+    "Japan Times",
+    "10 Dec",
+    "https://www.japantimes.co.jp/business/2026/12/10/economy/fed-rate-hikes-warsh-inflation/",
+    "Fed raises rates and sees more hikes coming; Warsh says inflation too high"
+   ],
+   [
+    "KFGO - 790 AM - Fargo",
+    "10 Dec",
+    "https://kfgo.com/2026/12/09/asia-markets-stage-relief-rally-as-fed-hikes-nvidia-files-10-q/",
+    "Asia markets stage relief rally as Fed hikes, Nvidia files 10-Q"
+   ],
+   [
+    "Global News",
+    "10 Dec",
+    "https://globalnews.ca/news/12186570/okanagan-real-estate-market-cools-bank-of-canada-raises-key-interest-rate/",
+    "Okanagan real estate market cools as Bank of Canada raises key interest rate"
+   ],
+   [
+    "Dawn",
+    "10 Dec",
+    "https://www.dawn.com/news/2050230/us-fed-raises-interest-rates-despite-trump-pressure",
+    "US Fed raises interest rates despite Trump pressure"
+   ]
+  ],
+  "nvidia-scandal-megaspeed-denies-letting-chinese-businessman": [
+   [
+    "Sky News",
+    "8 Dec",
+    "https://news.sky.com/story/three-people-charged-with-conspiring-to-divert-nvidia-technology-to-china-13621512",
+    "Three charged with conspiring to divert Nvidia technology to China"
+   ],
+   [
+    "Breitbart",
+    "8 Dec",
+    "https://www.breitbart.com/economy/2026/12/08/ap-chinese-executive-accused-of-helping-megaspeed-divert-nvidia-chips-to-china/",
+    "U.S. Charges Chinese Executive with Helping Megaspeed Divert Nvidia Chips to China"
+   ],
+   [
+    "Citizen Free Press",
+    "8 Dec",
+    "https://citizenfreepress.com/breaking/breaking-doj-charges-chinese-executive-with-conspiracy-to-smuggle-nvidia-chips-into-china/",
+    "BREAKING | DOJ charges Chinese executive with conspiracy to smuggle Nvidia chips into China."
+   ],
+   [
+    "The Globe and Mail",
+    "8 Dec",
+    "https://www.theglobeandmail.com/business/article-chinese-executive-indicted-conspiring-divert-nvidia-ai-chips-to-china/",
+    "U.S. prosecutors accuse Chinese executive of working with Megaspeed to divert Nvidia chips to China"
+   ],
+   [
+    "The Post Millennial",
+    "8 Dec",
+    "https://thepostmillennial.com/news/breaking-chinese-executive-working-on-megaspeed-s-behalf-conspired-to-divert-nvidia-chips-to",
+    "BREAKING: Chinese executive working on Megaspeed's behalf conspired to divert Nvidia chips to China: DOJ"
+   ],
+   [
+    "Legal Insurrection",
+    "8 Dec",
+    "https://legalinsurrection.com/2026/12/doj-targets-alleged-nvidia-chip-pipeline-to-china-involving-megaspeed/?utm_source=rss&utm_medium=rss&utm_campaign=doj-targets-alleged-nvidia-chip-pipeline-to-china-involving-megaspeed",
+    "DOJ Targets Alleged NVIDIA Chip Pipeline to China Involving Megaspeed"
+   ],
+   [
+    "Financial Times",
+    "8 Dec",
+    "https://www.ft.com/content/e0ff2f9f-2977-4d36-90fd-362a5db70122?syn-25a6b1a6=1",
+    "US charges link Megaspeed’s alleged Nvidia chip smuggling to Super Micro executive"
+   ],
+   [
+    "BBC News",
+    "8 Dec",
+    "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo?at_medium=RSS&at_campaign=rss",
+    "Executive linked to Megaspeed charged with diverting Nvidia chips worth billions to China"
+   ],
+   [
+    "Kiplinger",
+    "8 Dec",
+    "https://www.kiplinger.com/investing/stocks/stocks-rise-as-fed-prepares-for-rate-hike-stock-market-today",
+    "Stocks Rise as Fed Prepares for Rate Hike: Stock Market Today"
+   ],
+   [
+    "Tom's Hardware",
+    "8 Dec",
+    "https://www.tomshardware.com/tech-industry/big-tech/chinese-electronics-ceo-indicted-over-claims-he-worked-with-megaspeed-to-finance-nvidia-chip-smuggling-unsealed-indictment-the-first-to-directly-allege-megaspeed-involved-in-export-control-dodging",
+    "Chinese electronics CEO indicted over claims he worked with Megaspeed to finance Nvidia chip smuggling"
+   ],
+   [
+    "7NEWS",
+    "8 Dec",
+    "https://7news.com.au/technology/top-executive-among-three-accused-of-selling-nvidias-ai-computer-chips-to-china-c-23272585",
+    "Top executive among three accused of selling Nvidia’s AI computer chips to China"
+   ],
+   [
+    "France 24",
+    "8 Dec",
+    "https://www.france24.com/en/tv-shows/business/20261208-us-indicts-chinese-man-for-diverting-nvidia-chips-to-china-on-behalf-of-megaspeed",
+    "US indicts Chinese man for diverting Nvidia chips to China on behalf of Megaspeed"
+   ],
+   [
+    "The Information",
+    "8 Dec",
+    "https://www.theinformation.com/briefings/doj-files-new-indictment-super-micro-co-founder-megaspeed-executive",
+    "DOJ Files New Indictment Against Super Micro Co-Founder and Megaspeed Executive"
+   ],
+   [
+    "The Wall Street Journal",
+    "8 Dec",
+    "https://www.wsj.com/world/asia/u-s-accuses-chinese-executive-of-helping-megaspeed-divert-nvidia-chips-a3c366c1?mod=rss_Technology",
+    "U.S. Accuses Chinese Executive of Helping Megaspeed Divert Nvidia Chips"
+   ],
+   [
+    "End Time Headlines",
+    "8 Dec",
+    "https://endtimeheadlines.org/2026/12/us-charges-three-men-in-major-chinese-nvidias-ai-powered-computer-chip-smuggling-plot/",
+    "US charges three men in major Chinese Nvidia’s AI-powered computer chip smuggling plot"
+   ],
+   [
+    "CNBC",
+    "9 Dec",
+    "https://www.cnbc.com/2026/12/08/nvidia-china-chips-ceo-doj.html",
+    "Chinese CEO charged with conspiracy to divert Nvidia tech to China"
+   ],
+   [
+    "The Hindu",
+    "9 Dec",
+    "https://www.thehindu.com/news/international/us-indictment-alleges-chinese-ceo-worked-withmegaspeed-to-divert-nvidia-technology-to-china/article71793969.ece",
+    "U.S. indictment alleges Chinese CEO worked with Megaspeed to divert Nvidia technology to China"
+   ],
+   [
+    "The Express Tribune",
+    "9 Dec",
+    "https://tribune.com.pk/story/2644758/megaspeed-says-it-never-authorised-chinese-businessman-shuwei-shao-to-act-on-its-behalf",
+    "Megaspeed says it never authorised Chinese businessman Shuwei Shao to act on its behalf"
+   ],
+   [
+    "NPR",
+    "9 Dec",
+    "https://www.npr.org/2026/12/09/g-s1-158286/up-first-newsletter-megaspeed-nvidia-third-country-removals-fed-rates-alexandria-ocasio-cortez",
+    "SCOTUS to weigh third-country deportation policy. And, CEO accused of helping Megaspeed"
+   ],
+   [
+    "The New York Times",
+    "9 Dec",
+    "https://www.nytimes.com/2026/12/08/us/politics/megaspeed-nvidia-ai-chips-servers-china.html",
+    "U.S. Charges Executive With Helping Megaspeed Divert Nvidia Chips to China"
+   ],
+   [
+    "CBS News",
+    "9 Dec",
+    "https://www.cbsnews.com/news/chinese-executive-indictment-megaspeed-diverting-chips-china/",
+    "Executive charged with diverting Nvidia tech to China"
+   ],
+   [
+    "Hindustan Times",
+    "9 Dec",
+    "https://www.hindustantimes.com/world-news/us-news/megaspeed-says-chinese-businessman-shuwei-shao-was-never-its-employee-vows-cooperation-with-us-probe-101796826200454.html",
+    "Megaspeed says Chinese businessman Shuwei Shao was never its employee, vows cooperation with US probe"
+   ],
+   [
+    "Dawn",
+    "9 Dec",
+    "https://www.dawn.com/news/2050120/megaspeed-says-it-never-authorised-chinese-businessman-shuwei-shao-to-act-on-its-behalf",
+    "Megaspeed says it never authorised Chinese businessman Shuwei Shao to act on its behalf"
+   ],
+   [
+    "Business Insider",
+    "9 Dec",
+    "https://www.businessinsider.com/megaspeed-denies-connection-chinese-ceo-sam-shao-nvidia-chip-scheme-2026-12",
+    "Megaspeed denies connection to Chinese CEO charged in alleged Nvidia chip scheme"
+   ],
+   [
+    "Washington Post",
+    "9 Dec",
+    "https://www.washingtonpost.com/technology/2026/12/09/megaspeed-denies-it-directed-man-smuggle-nvidia-chips-china/",
+    "Megaspeed denies it directed man to smuggle Nvidia chips to China"
+   ],
+   [
+    "South China Morning Post",
+    "9 Dec",
+    "https://www.scmp.com/news/asia/southeast-asia/article/3377486/nvidia-scandal-megaspeed-denies-authorising-chinese-businessman-act-its-behalf",
+    "Nvidia scandal: Megaspeed denies letting Chinese businessman Shuwei Shao act on its behalf"
+   ],
+   [
+    "NDTV",
+    "9 Dec",
+    "https://www.ndtv.com/world-news/megaspeed-denies-link-to-intermediary-in-chinese-nvidia-chip-scam-12441933#publisher=newsstand",
+    "Megaspeed Denies Link To Intermediary In Chinese Nvidia Chip Scam"
+   ],
+   [
+    "CNA",
+    "10 Dec",
+    "https://www.channelnewsasia.com/singapore/megaspeed-says-never-authorised-chinese-businessman-shao-shuwei-act-behalf-6656796",
+    "Megaspeed says it never authorised Chinese businessman Shao Shuwei to act on its behalf"
+   ]
+  ],
+  "hargreaves-lansdown-suffers-cyber-attack-exposing-customer": [
+   [
+    "Sky News",
+    "9 Dec",
+    "https://news.sky.com/story/hargreaves-lansdown-hacking-sees-some-client-data-obtained-13621973",
+    "'Client data obtained' in cyber attack on investment firm"
+   ],
+   [
+    "City AM",
+    "9 Dec",
+    "https://www.cityam.com/hargreaves-lansdown-hit-by-cyberattack-affecting-customer-data/",
+    "Millions of customers at risk after Hargreaves Lansdown hit by cyberattack"
+   ],
+   [
+    "The Guardian",
+    "9 Dec",
+    "https://www.theguardian.com/business/2026/dec/09/hackers-hargreaves-lansdown-client-data-cyber-attack",
+    "Hackers access Hargreaves Lansdown client data after cyber-attack"
+   ],
+   [
+    "The Register",
+    "9 Dec",
+    "https://www.theregister.com/security/2026/12/09/hargreaves-lansdown-breach-exposes-investor-details-and-holdings-balances/5315649",
+    "Hargreaves Lansdown breach exposes investor details and holdings balances"
+   ],
+   [
+    "Finextra",
+    "9 Dec",
+    "https://www.finextra.com/newsarticle/48879/hargreaves-lansdown-customer-data-stolen-in-cyber-attack?utm_medium=rssfinextra&utm_source=finextrafeed",
+    "Hargreaves Lansdown customer data stolen in cyber-attack"
+   ],
+   [
+    "Financial Times",
+    "9 Dec",
+    "https://www.ft.com/content/f92149cb-ffe5-499d-8135-fec8233b65f0?syn-25a6b1a6=1",
+    "Hargreaves Lansdown client data obtained in cyber attack"
+   ],
+   [
+    "Bristol Post",
+    "9 Dec",
+    "https://www.bristolpost.co.uk/news/bristol-news/hargreaves-lansdown-admits-data-breach-11273593",
+    "Hargreaves Lansdown admits data breach in cyber attack"
+   ],
+   [
+    "BBC News",
+    "9 Dec",
+    "https://www.bbc.co.uk/news/articles/c6vg2zw3z7wqo?at_medium=RSS&at_campaign=rss",
+    "NI numbers and account information stolen in Hargreaves Lansdown cyber-attack"
+   ],
+   [
+    "Evening Standard",
+    "9 Dec",
+    "https://www.standard.co.uk/news/tech/hargreaves-lansdown-bristol-money-asos-press-association-b1308402.html",
+    "Investment giant Hargreaves Lansdown hit by cyber attack"
+   ],
+   [
+    "Daily Mail",
+    "9 Dec",
+    "https://www.dailymail.com/money/investing/article-16356661/Hargreaves-Lansdown-hit-suspected-cyber-attack-Millions-customers-details-including-NI-numbers-said-breached.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+    "Hargreaves Lansdown customer data stolen in AI attack: Investment giant managing £172billion for two million clients is targeted in an alarming cyber breach"
+   ],
+   [
+    "This is Money",
+    "9 Dec",
+    "https://www.thisismoney.co.uk/money/investing/article-16356661/Hargreaves-Lansdown-hit-suspected-cyber-attack-Millions-customers-details-including-NI-numbers-said-breached.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+    "Hargreaves Lansdown customer data stolen in AI attack: Investment giant managing £172billion for two million clients is targeted in an alarming cyber breach"
+   ]
+  ],
+  "princess-dianas-revenge-dress-sells-7-2": [
+   [
+    "Sky News",
+    "9 Dec",
+    "https://news.sky.com/story/princess-dianas-revenge-dress-sells-for-58m-13621874",
+    "Princess Diana's 'revenge' dress auctioned for world record price"
+   ],
+   [
+    "The Guardian",
+    "9 Dec",
+    "https://www.theguardian.com/uk-news/2026/dec/09/princess-diana-revenge-dress-auction",
+    "Diana’s ‘revenge dress’ sells at New York City auction for a record $5.8m"
+   ],
+   [
+    "India Today",
+    "9 Dec",
+    "https://www.indiatoday.in/lifestyle/fashion/story/princess-diana-revenge-dress-auction-sold-53-crore-sotheby-auction-3057787-2026-12-09?utm_source=rss",
+    "Princess Diana's iconic 'revenge dress' sells for record Rs 66 crore"
+   ],
+   [
+    "BBC News",
+    "9 Dec",
+    "https://www.bbc.co.uk/news/videos/c6d91p4x35ngo?at_medium=RSS&at_campaign=rss",
+    "Watch the moment Diana's iconic 'revenge dress' sells for $5.8m"
+   ],
+   [
+    "Evening Standard",
+    "9 Dec",
+    "https://www.standard.co.uk/showbiz/princess-diana-revenge-dress-auction-b1308372.html",
+    "Princess Diana’s iconic ‘revenge dress’ sells for staggering $5.8 million at auction"
+   ],
+   [
+    "CityNews Kitchener",
+    "9 Dec",
+    "https://kitchener.citynews.ca/2026/12/09/princess-dianas-iconic-black-revenge-dress-sells-at-auction-for-7-2-million/",
+    "Princess Diana’s iconic black ‘revenge dress’ sells at auction for $7.2 million"
+   ],
+   [
+    "RTÉ News",
+    "9 Dec",
+    "https://www.rte.ie/news/2026/1209/1602364-diana-dress-auction/",
+    "Diana's 'revenge dress' sold at auction for $5.8m"
+   ],
+   [
+    "WPIX 11",
+    "9 Dec",
+    "https://pix11.com/news/princess-dianas-iconic-revenge-dress-sells-for-7-2m-according-to-ap/",
+    "Princess Diana's iconic 'revenge dress' sells for $7.2M, according to AP"
+   ],
+   [
+    "Times of Malta",
+    "9 Dec",
+    "https://timesofmalta.com/article/princess-diana-revenge-dress-sells-58mn-new-york-auction.1138353",
+    "Princess Diana's 'revenge dress' sells for $5.8mn at New York auction"
+   ],
+   [
+    "RNZ",
+    "9 Dec",
+    "https://www.rnz.co.nz/life/lifestyle/style/princess-diana-s-revenge-dress-sold-at-auction-for-a-staggering-usd13-2-million",
+    "Princess Diana’s ‘revenge dress’ sells at auction for staggering $13.2 million"
+   ],
+   [
+    "The Straits Times",
+    "9 Dec",
+    "https://www.straitstimes.com/world/europe/dianas-revenge-dress-sells-for-us5-8-million-at-new-york-auction",
+    "Diana’s ‘revenge dress’ sells for record US$7.2 million at New York auction"
+   ],
+   [
+    "The Hindu",
+    "9 Dec",
+    "https://www.thehindu.com/news/international/princess-dianas-iconic-black-revenge-dress-sells-at-auction-for-72-million/article71797039.ece",
+    "Princess Diana’s iconic black ‘revenge dress’ sells at auction for $7.2 million"
+   ],
+   [
+    "The Scotsman",
+    "9 Dec",
+    "https://www.scotsman.com/health/nhs-lothian-boost-from-ps44m-sale-of-princess-dianas-revenge-dress-9496738",
+    "NHS Lothian boost from £4.4m sale of Princess Diana’s ‘revenge dress’"
+   ],
+   [
+    "WFLA - Tampa Bay",
+    "9 Dec",
+    "https://www.wfla.com/news/princess-dianas-revenge-dress-sells-for-nearly-7-2-million-at-auction/",
+    "Princess Diana’s ‘revenge dress’ sells for nearly $7.2 million at auction"
+   ],
+   [
+    "The West Australian",
+    "9 Dec",
+    "https://thewest.com.au/news/human-interest/dianas-revenge-dress-sells-for-millions-at-auction-c-23277810",
+    "Diana's 'revenge' dress sells for millions at auction"
+   ],
+   [
+    "The Journal",
+    "9 Dec",
+    "https://www.thejournal.ie/princess-diana-revenge-dress-7253578-Dec2026/",
+    "Princess Diana’s ‘revenge dress’ fetches record $5.8m at auction after 'electrifying' bidding war"
+   ],
+   [
+    "CBS News",
+    "9 Dec",
+    "https://www.cbsnews.com/news/princess-diana-revenge-dress-sold-auction-sothebys/",
+    "Princess Diana's iconic \"revenge dress\" sold for nearly $7.2 million"
+   ],
+   [
+    "The Hill",
+    "9 Dec",
+    "https://thehill.com/blogs/in-the-know/6269241-princess-diana-revenge-dress-sothebys-auction/",
+    "Princess Diana’s ‘revenge dress’ sells for nearly $7.2 million at auction"
+   ],
+   [
+    "WGN News",
+    "9 Dec",
+    "https://wgntv.com/news/princess-dianas-revenge-dress-sells-for-nearly-7-2-million-at-auction/",
+    "Princess Diana’s ‘revenge dress’ sells for nearly $7.2 million at auction"
+   ],
+   [
+    "Daily Mail",
+    "9 Dec",
+    "https://www.dailymail.com/news/article-16357345/Princess-Diana-revenge-dress-auction.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+    "Princess Diana's iconic 'revenge dress' sells for $7.2m at NYC auction - far above $300,000 estimate - as world waits to learn whether Kim Kardashian has bought it"
+   ],
+   [
+    "7NEWS",
+    "9 Dec",
+    "https://7news.com.au/entertainment/royal-family/princess-dianas-iconic-revenge-dress-sells-for-record-88-million-at-auction-c-23277891",
+    "Princess Diana’s iconic ‘revenge dress’ sells for record $8.8 million at auction"
+   ],
+   [
+    "KABC - Los Angeles News",
+    "9 Dec",
+    "https://abc7.com/story/princess-dianas-revenge-dress-going-auction-what-know/20136521/",
+    "Princess Diana's 'revenge dress' going up for auction: What to know"
+   ],
+   [
+    "Fortune",
+    "9 Dec",
+    "https://fortune.com/2026/12/09/how-much-did-princess-diana-revenge-dress-sell-for-at-auction-alternative-assets/",
+    "Princess Diana’s ‘revenge dress’ sold for $64,000 in 1997. It just fetched $5.8 million at auction—making it the ultimate alternative asset"
+   ],
+   [
+    "Al Jazeera English",
+    "9 Dec",
+    "https://www.aljazeera.com/video/newsfeed/2026/12/9/princess-dianas-revenge-dress-sells-for-7-2m-setting-a-world-record?traffic_source=rss",
+    "Princess Diana’s ‘revenge dress’ sells for $7.2m, setting a world record"
+   ],
+   [
+    "France 24",
+    "9 Dec",
+    "https://www.france24.com/en/video/20261209-diana-s-revenge-dress-sells-for-record-5-8-mn-at-new-york-auction",
+    "Diana's 'revenge dress' sells for record $5.8 mn at New York auction"
+   ],
+   [
+    "Daily Caller",
+    "10 Dec",
+    "https://dailycaller.com/2026/12/09/princess-diana-revenge-dress-sells-record-breaking-millions-sothebys-auction-prince-charles-affair-carmela",
+    "Princess Diana’s ‘Revenge Dress’ Fetches Record-Breaking $5.8 Million At Auction"
+   ],
+   [
+    "Off The Press",
+    "10 Dec",
+    "https://offthepress.com/r/190845?c=rss",
+    "Princess Diana's 'revenge dress' fetches record-breaking $5.8 million at auction"
+   ],
+   [
+    "Hindustan Times",
+    "10 Dec",
+    "https://www.hindustantimes.com/world-news/the-price-of-princess-diana-s-revenge-101796870468050.html",
+    "The price of Princess Diana’s revenge"
+   ]
+  ],
+  "former-dup-leader-jeffrey-donaldson-injured-prison": [
+   [
+    "Belfast Telegraph",
+    "9 Dec",
+    "https://www.belfasttelegraph.co.uk/news/northern-ireland/probe-launched-as-jeffrey-donaldson-requires-stitches-after-prison-assault-involving-another-inmate/a/165853154.html",
+    "Probe launched as Jeffrey Donaldson requires stitches after prison assault involving another inmate"
+   ],
+   [
+    "Sky News",
+    "9 Dec",
+    "https://news.sky.com/story/paedophile-ex-dup-leader-jeffrey-donaldson-attacked-in-prison-lawyer-says-13622013",
+    "Paedophile ex-DUP leader Jeffrey Donaldson attacked in prison, lawyer says"
+   ],
+   [
+    "Irish Independent",
+    "9 Dec",
+    "https://www.independent.ie/irish-news/crime/jeffrey-donaldson-requires-stitches-after-prison-assault-involving-another-inmate/a/165859545.html",
+    "Jeffrey Donaldson requires stitches after prison assault involving another inmate"
+   ],
+   [
+    "RTÉ News",
+    "9 Dec",
+    "https://www.rte.ie/news/2026/1209/1602372-jeffrey-donaldson/",
+    "Donaldson sustains minor facial injury in prison row"
+   ],
+   [
+    "BBC News",
+    "9 Dec",
+    "https://www.bbc.co.uk/news/articles/cqn4ep9wrxzvo?at_medium=RSS&at_campaign=rss",
+    "Investigation under way as Jeffrey Donaldson treated in hospital following prison assault"
+   ],
+   [
+    "The Sun",
+    "9 Dec",
+    "https://www.thesun.co.uk/news/41332554/jeffrey-donaldson-hospitalised-after-prison-fight/",
+    "Convicted paedophile & former DUP leader Jeffrey Donaldson taken to hospital after being injured in prison row"
+   ],
+   [
+    "Belfast Live",
+    "9 Dec",
+    "https://www.belfastlive.co.uk/news/northern-ireland/jeffrey-donaldson-injured-taken-hospital-35034391",
+    "Jeffrey Donaldson injured and taken to hospital after 'assault' in Maghaberry"
+   ],
+   [
+    "Daily Mirror",
+    "9 Dec",
+    "https://www.mirror.co.uk/news/uk-news/paedophile-ex-dup-leader-jeffrey-37961940",
+    "Paedophile ex-DUP leader Jeffrey Donaldson 'assaulted in prison and rushed to hospital'"
+   ],
+   [
+    "Evening Standard",
+    "9 Dec",
+    "https://www.standard.co.uk/news/uk/dup-press-association-b1308425.html",
+    "Jeffrey Donaldson assaulted in prison, lawyer says"
+   ],
+   [
+    "GB News",
+    "9 Dec",
+    "https://www.gbnews.com/news/jeffrey-donaldson-attacked-in-prison-ex-dup-leader",
+    "Ex-DUP leader Jeffrey Donaldson attacked in prison, paedophile's lawyer says"
+   ],
+   [
+    "The Journal",
+    "9 Dec",
+    "https://www.thejournal.ie/jeffrey-donaldson-stitches-facial-injury-assault-prison-7253808-Dec2026/",
+    "Jeffrey Donaldson receives stitches for facial injury after prison assault"
+   ],
+   [
+    "Daily Mail",
+    "10 Dec",
+    "https://www.dailymail.com/news/article-16358233/Paedophile-politician-Jeffrey-Donaldson-rushed-hospital-attacked-prison.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+    "Paedophile politician Jeffrey Donaldson is rushed to hospital after being attacked in prison"
+   ]
+  ],
+  "house-passes-short-term-funding-bill-avoid": [
+   [
+    "Axios",
+    "8 Dec",
+    "https://www.axios.com/2026/12/08/government-shutdown-congress-iran-republicans-democrats",
+    "Why the shutdown no one wants could still happen"
+   ],
+   [
+    "Politico",
+    "8 Dec",
+    "https://www.politico.com/live-updates/2026/12/08/congress/senate-cr-megadeal-01199496",
+    "Senate races to finalize year-end megadeal amid House pressure"
+   ],
+   [
+    "Hindustan Times",
+    "9 Dec",
+    "https://www.hindustantimes.com/world-news/us-news/house-republicans-unveil-interim-funding-plan-to-avoid-looming-government-shutdown-101796799363237.html",
+    "House Republicans unveil interim funding plan to avoid looming government shutdown"
+   ],
+   [
+    "The Hill",
+    "9 Dec",
+    "https://thehill.com/homenews/house/6268056-watch-live-house-republicans-government-shutdown-deadline/",
+    "Watch: House GOP leaders speak as shutdown fight comes to a head"
+   ],
+   [
+    "WTTG - Fox 5 - DC",
+    "9 Dec",
+    "https://www.fox5dc.com/news/government-shutdown-2026-republicans-pursue-different-paths-avoid-funding-lapse",
+    "Government shutdown 2026: Republicans pursue different paths to avoid a funding lapse"
+   ],
+   [
+    "KSTP-TV",
+    "9 Dec",
+    "https://kstp.com/politics/the-house-passes-a-short-term-government-funding-bill-to-avoid-a-looming-shutdown/",
+    "The House passes a short-term government funding bill to avoid a looming shutdown"
+   ],
+   [
+    "Political Wire",
+    "9 Dec",
+    "https://politicalwire.com/2026/12/09/house-passes-shutdown-patch/",
+    "House Passes Shutdown Patch"
+   ],
+   [
+    "The Globe and Mail",
+    "9 Dec",
+    "https://www.theglobeandmail.com/world/us-politics/article-us-house-funding-bill-government-shutdown/",
+    "U.S. House passes short-term funding bill to avert government shutdown"
+   ],
+   [
+    "RedState",
+    "9 Dec",
+    "https://redstate.com/jenniferoo/2026/12/09/house-passes-short-term-spending-bill-to-avert-government-shutdown-n2210305",
+    "House Passes Short-Term Spending Bill to Avert Government Shutdown"
+   ],
+   [
+    "ABC News (US)",
+    "9 Dec",
+    "https://abcnews.com/Politics/tensions-house-senate-republicans-push-government-shutdown/story?id=138786452",
+    "House passes its funding bill as Republican tensions persist over potential shutdown"
+   ],
+   [
+    "Al Jazeera English",
+    "9 Dec",
+    "https://www.aljazeera.com/news/2026/12/9/us-house-passes-stopgap-funding-bill-as-government-shutdown-looms?traffic_source=rss",
+    "US House passes stopgap funding bill as government shutdown looms"
+   ],
+   [
+    "PBS NewsHour",
+    "9 Dec",
+    "https://www.pbs.org/newshour/politics/watch-live-house-passes-short-term-government-funding-bill-in-bid-to-avoid-shutdown",
+    "WATCH LIVE: House passes short-term government funding bill in bid to avoid shutdown"
+   ],
+   [
+    "Manchester Union leader",
+    "9 Dec",
+    "https://www.unionleader.com/news/nation-world/update-3-us-house-votes-to-avert-shutdown-as-senate-struggles-to-align-on-strategy-9bcb9e7e",
+    "US House votes to avert shutdown as Senate struggles to align on strategy"
+   ],
+   [
+    "The Straits Times",
+    "9 Dec",
+    "https://www.straitstimes.com/world/united-states/us-house-votes-to-avert-shutdown-as-senate-struggles-to-align-on-strategy",
+    "US House votes to avert shutdown as Senate fails to advance its own package"
+   ],
+   [
+    "ABC7 New York",
+    "9 Dec",
+    "https://abc7ny.com/story/tensions-between-house-senate-republicans-could-push-government-shutdown/20138081/",
+    "Tensions between House and Senate Republicans could push government into shutdown"
+   ],
+   [
+    "KABC - Los Angeles News",
+    "9 Dec",
+    "https://abc7.com/story/tensions-between-house-senate-republicans-could-push-government-shutdown/20138081/",
+    "Tensions between House and Senate Republicans could push government into shutdown"
+   ],
+   [
+    "The West Australian",
+    "9 Dec",
+    "https://thewest.com.au/politics/us-house-votes-to-avert-government-shutdown-c-23278441",
+    "US House votes to avert government shutdown"
+   ],
+   [
+    "NBC News",
+    "9 Dec",
+    "https://www.nbcnews.com/politics/congress/house-passes-short-term-bill-avert-shutdown-senate-struggles-deal-rcna613682",
+    "House passes a short-term bill to avert a shutdown as the Senate struggles for a deal"
+   ],
+   [
+    "Investing.com",
+    "10 Dec",
+    "https://www.investing.com/news/economy-news/us-senate-fails-to-advance-its-own-government-funding-bill-to-avert-a-shutdown-5077871",
+    "US Senate fails to advance its own government funding bill to avert a shutdown"
+   ],
+   [
+    "CNBC",
+    "10 Dec",
+    "https://www.cnbc.com/2026/12/09/house-senate-government-shutdown.html",
+    "Senate stumbles on funding proposal, as shutdown looms"
+   ],
+   [
+    "The Guardian",
+    "10 Dec",
+    "https://www.theguardian.com/us-news/2026/dec/09/house-government-funding-bill",
+    "US House approves stopgap funding measure to avert government shutdown"
+   ],
+   [
+    "Al-Monitor",
+    "10 Dec",
+    "https://www.al-monitor.com/originals/2026/12/us-house-votes-avert-shutdown-senate-fails-advance-its-own-package",
+    "US House votes to avert shutdown as Senate fails to advance its own package"
+   ],
+   [
+    "Financial Times",
+    "10 Dec",
+    "https://www.ft.com/content/f16b0234-29bb-4843-ba09-9f56c5de5822?syn-25a6b1a6=1",
+    "US government shutdown looms as Senate holds out for sweeping funding deal"
+   ],
+   [
+    "Washington Post",
+    "10 Dec",
+    "https://www.washingtonpost.com/business/2026/12/09/house-votes-avert-shutdown-senate-still-pursuing-separate-plan/",
+    "Shutdown looms as Senate plan stalls, even as House passes funding package"
+   ],
+   [
+    "Washington's Top News (WTOP)",
+    "10 Dec",
+    "https://wtop.com/national/2026/12/the-house-tees-up-a-short-term-government-funding-bill-to-avoid-a-looming-shutdown/",
+    "The House passes a short-term government funding bill to avoid a looming shutdown"
+   ]
+  ],
+  "charges-dual-british-iranian-man-spying-foreign": [
+   [
+    "The Express Tribune",
+    "9 Dec",
+    "https://tribune.com.pk/story/2644731/uk-summons-iranian-ambassador-after-man-charged-with-spying-on-foreign-office-staff",
+    "UK summons Iranian ambassador after man charged with spying on foreign office staff"
+   ],
+   [
+    "Sky News",
+    "9 Dec",
+    "https://news.sky.com/story/man-accused-of-spying-for-iran-by-watching-foreign-office-staff-pleads-not-guilty-13621802",
+    "Man accused of spying for Iran by watching Foreign Office staff"
+   ],
+   [
+    "Hindustan Times",
+    "9 Dec",
+    "https://www.hindustantimes.com/world-news/uk-charges-man-accused-of-spying-on-foreign-office-staff-for-iran-summons-tehran-envoy-101796803159418.html",
+    "UK charges man accused of spying on foreign office staff for Iran, summons Tehran envoy"
+   ],
+   [
+    "RTÉ News",
+    "9 Dec",
+    "https://www.rte.ie/news/uk/2026/1209/1602252-uk-iran-court/",
+    "Taxi driver accused of spying on UK for Iran, court hears"
+   ],
+   [
+    "Guido Fawkes",
+    "9 Dec",
+    "https://order-order.com/2026/12/09/british-iranian-national-charged-with-spying-for-iran/",
+    "British/Iranian National Charged With Spying for Iran"
+   ],
+   [
+    "Gloucestershire Live",
+    "9 Dec",
+    "https://www.gloucestershirelive.co.uk/news/uk-world-news/british-iranian-man-charged-spying-11272413",
+    "British-Iranian man charged with spying on UK Foreign Office staff for Iran"
+   ],
+   [
+    "Times of Malta",
+    "9 Dec",
+    "https://timesofmalta.com/article/ukiranian-man-charged-spying-british-ministry-staff.1138335",
+    "UK-Iranian man charged with spying on British ministry staff"
+   ],
+   [
+    "CBS News",
+    "9 Dec",
+    "https://www.cbsnews.com/news/uk-iran-war-spying-man-charged-foreign-office/",
+    "Man charged with spying on U.K. government staff for Iran"
+   ],
+   [
+    "BBC News",
+    "9 Dec",
+    "https://www.bbc.co.uk/news/articles/cq5y1e6x3dzxo?at_medium=RSS&at_campaign=rss",
+    "Iranian man denies spying on UK Foreign Office staff"
+   ],
+   [
+    "Jewish News Syndicate",
+    "9 Dec",
+    "https://www.jns.org/news/world/uk-charges-taxi-driver-with-spying-on-foreign-office-staff-for-iran",
+    "UK charges taxi driver with spying on Foreign Office staff for Iran"
+   ],
+   [
+    "Evening Standard",
+    "9 Dec",
+    "https://www.standard.co.uk/news/crime/iran-foreign-office-borehamwood-ed-miliband-met-b1308349.html",
+    "Taxi driver spied on Foreign Office staff for Iran, court told"
+   ],
+   [
+    "Euronews",
+    "9 Dec",
+    "https://www.euronews.com/2026/12/09/british-iranian-man-charged-with-spying-on-uk-ministry-staff",
+    "British-Iranian man charged with spying on UK ministry staff"
+   ],
+   [
+    "Iran International",
+    "9 Dec",
+    "https://www.iranintl.com/en/202612097194",
+    "British-Iranian taxi driver accused of spying for Tehran appears in court"
+   ]
+  ],
+  "rivian-plans-bring-claude-cars-shows-d2": [
+   [
+    "Engadget",
+    "9 Dec",
+    "https://www.engadget.com/2340213/rivian-ai-autonomous-driving-live-blog-point-to-point-news/",
+    "Rivian AI and Autonomy Day 2026: Live updates on the Uber D2 robotaxi, new interface and Point to Point"
+   ],
+   [
+    "InsideEVs",
+    "9 Dec",
+    "https://insideevs.com/news/818161/rivian-d2-r2-autonomous-uber-rides/",
+    "Rivian Reveals D2, An R2 Purpose-Built For Driverless Uber Rides"
+   ],
+   [
+    "CBS News",
+    "9 Dec",
+    "https://www.cbsnews.com/video/rivian-ceo-makes-case-for-ai-self-driving-cars/",
+    "Rivian CEO makes case for AI self-driving cars"
+   ],
+   [
+    "Citizen Free Press",
+    "9 Dec",
+    "https://citizenfreepress.com/breaking/rivian-to-allow-ai-to-drive-cars/",
+    "Rivian to allow AI to drive cars."
+   ],
+   [
+    "Electrek",
+    "9 Dec",
+    "https://electrek.co/2026/12/09/rivian-unveils-d2-its-lidar-equipped-uber-set-to-debut-in-2028/",
+    "Rivian unveils D2, its lidar-equipped Uber set to debut in 2028"
+   ],
+   [
+    "The Next Web",
+    "9 Dec",
+    "https://thenextweb.com/news/rivian-point-to-point-d2-uber-robotaxi-claude-autonomy-day",
+    "Rivian plans to bring Claude to its cars and shows its D2 Uber robotaxi"
+   ],
+   [
+    "Slashdot",
+    "9 Dec",
+    "https://tech.slashdot.org/story/26/12/09/1946250/rivian-unveils-hands-free-driving-system-and-purpose-built-d2-robotaxi?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+    "Rivian Unveils Hands-Free Driving System and Purpose-Built D2 Robotaxi"
+   ],
+   [
+    "Dallas Express",
+    "9 Dec",
+    "https://dallasexpress.com/business-markets/rivian-challenges-tesla-with-hands-free-driving-unveils-uber-robotaxi/",
+    "Rivian Challenges Tesla With Hands-Free Driving, Unveils Uber Robotaxi"
+   ],
+   [
+    "CNET",
+    "9 Dec",
+    "https://www.cnet.com/tech/rivian-robotaxi-driverless-suv-uber-2028/",
+    "R2, D2: Rivian Robotaxi Revealed, Driverless SUV Will Launch on Uber in 2028"
+   ],
+   [
+    "Inc.com",
+    "9 Dec",
+    "https://www.inc.com/rob-verger/rivian-just-showed-off-its-driverless-uber-the-most-useful-new-feature-isnt-self-driving/91449200",
+    "Rivian Just Showed Off Its Driverless Uber. The Most Useful New Feature Isn’t Self-Driving"
+   ],
+   [
+    "CNBC",
+    "9 Dec",
+    "https://www.cnbc.com/2026/12/09/rivian-autonomy-ai-day.html",
+    "Rivian details new Anthropic Claude AI integration and Tesla-like driving technologies"
+   ]
+  ],
+  "burnham-mulls-tax-bbc-funding": [
+   [
+    "Nottinghamshire Post",
+    "9 Dec",
+    "https://www.nottinghampost.com/news/uk-world-news/andy-burnham-told-vast-majority-11272331",
+    "Andy Burnham told vast majority don't support controversial BBC plan"
+   ],
+   [
+    "Daily Mirror",
+    "9 Dec",
+    "https://www.mirror.co.uk/news/politics/bbc-household-tax-levy-licence-37958530",
+    "Andy Burnham mocks Tory ‘poll tax’ experts in heated BBC clash with Kemi Badenoch"
+   ],
+   [
+    "City AM",
+    "9 Dec",
+    "https://www.cityam.com/burnham-mulls-new-tax-for-bbc-funding/",
+    "Burnham mulls new tax for BBC funding"
+   ],
+   [
+    "Birmingham Mail",
+    "9 Dec",
+    "https://www.birminghammail.co.uk/news/cost-of-living/andy-burnham-responds-over-bbc-35031809",
+    "Andy Burnham responds over BBC 'Netflix tax plan'"
+   ],
+   [
+    "Financial Times",
+    "9 Dec",
+    "https://www.ft.com/content/fb332c72-0959-466a-afc2-a3bd6d313dc5?syn-25a6b1a6=1",
+    "MPs warn Burnham over adding BBC licence fee to council tax bills"
+   ],
+   [
+    "Manchester Evening News",
+    "9 Dec",
+    "https://www.manchestereveningnews.co.uk/news/uk-news/andy-burnham-issues-update-future-35034145",
+    "Andy Burnham issues update as future of BBC licence fee to be announced next week"
+   ],
+   [
+    "Evening Standard",
+    "9 Dec",
+    "https://www.standard.co.uk/showbiz/celebrity-news/bbc-andy-burnham-lisa-nandy-kemi-badenoch-prime-minister-b1308386.html",
+    "Burnham promises fair deal on BBC licence fee but declines to rule out poll tax"
+   ],
+   [
+    "The Sun",
+    "9 Dec",
+    "https://www.thesun.co.uk/news/41327326/andy-burnham-council-tax-farage-bbc-town-tories/",
+    "Andy Burnham faces nationwide revolt over ‘mad’ plan for £150 BBC levy as councils plot legal fight over ‘poll tax’"
+   ],
+   [
+    "BBC News",
+    "9 Dec",
+    "https://www.bbc.co.uk/news/articles/cwlympel47pjo?at_medium=RSS&at_campaign=rss",
+    "Authorities warn adding BBC levy to council tax could see non-payment rise"
+   ]
+  ],
+  "alexandria-ocasio-cortez-announces-run-chuck-schumers": [
+   [
+    "WNYW - Fox 5 -New York",
+    "8 Dec",
+    "https://www.fox5ny.com/news/new-york-rep-alexandria-ocasio-cortez-launching-2028-us-senate-bid",
+    "New York Rep. Alexandria Ocasio-Cortez launching 2028 US Senate bid"
+   ],
+   [
+    "The Post Millennial",
+    "8 Dec",
+    "https://thepostmillennial.com/news/breaking-aoc-will-run-for-senate-in-2028",
+    "BREAKING: AOC will run for Senate in 2028"
+   ],
+   [
+    "The Hindu",
+    "8 Dec",
+    "https://www.thehindu.com/news/international/ocasio-cortez-says-she-will-run-for-us-senate-in-2028/article71791815.ece",
+    "Ocasio-Cortez says she will run for U.S. Senate in 2028"
+   ],
+   [
+    "HuffPost UK",
+    "8 Dec",
+    "https://www.huffingtonpost.co.uk/entry/alexandria-ocasio-cortez-chuck-schumer-senate_uk_6b18100ee4b011ad73a554db",
+    "Alexandria Ocasio-Cortez Announces Run For Chuck Schumer's Senate Seat"
+   ],
+   [
+    "Axios",
+    "8 Dec",
+    "https://www.axios.com/2026/12/08/aoc-senate-2028-president",
+    "AOC says she'll run for Senate in New York in 2028"
+   ],
+   [
+    "Time",
+    "8 Dec",
+    "https://time.com/article/2026/12/08/aoc-bid-schumer-senate-seat/",
+    "Alexandria Ocasio-Cortez Announces 2028 Senate Bid for Schumer’s Seat"
+   ],
+   [
+    "Daily Mirror",
+    "8 Dec",
+    "https://www.mirror.co.uk/news/us-news/alexandria-ocasio-cortez-not-run-37957387",
+    "Alexandria Ocasio-Cortez will NOT run for US President to replace Donald Trump as Democrat looks to Senate"
+   ],
+   [
+    "Powerline",
+    "8 Dec",
+    "https://www.powerlineblog.com/archives/2026/12/ocasio-cortez-opts-for-the-senate.php",
+    "Ocasio-Cortez Opts for the Senate"
+   ],
+   [
+    "Haaretz",
+    "8 Dec",
+    "https://www.haaretz.com/us-news/2026-12-08/ty-article/.premium/alexandria-ocasio-cortez-announces-2028-u-s-senate-bid/000001a2-5634-ddd5-afe6-5ff6b1250000",
+    "Alexandria Ocasio-Cortez announces 2028 U.S. Senate bid"
+   ],
+   [
+    "The Bulwark",
+    "8 Dec",
+    "https://www.thebulwark.com/p/breaking-aoc-announces-run-for-senate",
+    "BREAKING: AOC Announces Run for Senate | Morning Shots"
+   ],
+   [
+    "ABC News (US)",
+    "8 Dec",
+    "https://abcnews.com/Politics/alexandria-ocasio-cortez-run-senate-2028/story?id=138750754",
+    "Alexandria Ocasio-Cortez to run for Senate in 2028"
+   ],
+   [
+    "American Wire News",
+    "8 Dec",
+    "https://americanwirenews.com/aoc-makes-her-next-political-move-official-and-shes-setting-her-sights-on-the-senate/",
+    "AOC makes her next political move official"
+   ],
+   [
+    "BBC News",
+    "8 Dec",
+    "https://www.bbc.co.uk/news/videos/cxyvd2jedn3jo?at_medium=RSS&at_campaign=rss",
+    "What AOC's Senate run could mean for her political future"
+   ],
+   [
+    "Politico",
+    "9 Dec",
+    "https://www.politico.com/live-updates/2026/12/08/congress/aoc-says-she-moved-up-senate-announcement-01200331",
+    "AOC says she moved up her Senate announcement after Schumer retirement"
+   ],
+   [
+    "Newsbusters",
+    "9 Dec",
+    "https://www.newsbusters.org/blogs/nb/alex-christy/2026/12/09/comedy-shows-enthusiastically-embrace-aocs-senate-run",
+    "Comedy Shows Enthusiastically Embrace AOC's Senate Run"
+   ],
+   [
+    "Political Wire",
+    "9 Dec",
+    "https://politicalwire.com/2026/12/09/ocasio-cortez-raised-2-million-in-a-day/",
+    "Ocasio-Cortez Raised $2 Million in a Day"
+   ],
+   [
+    "Irish Independent",
+    "9 Dec",
+    "https://www.independent.ie/world-news/us-progressives-scramble-to-find-2028-white-house-candidate-without-alexandria-ocasio-cortez/a/165793660.html",
+    "US progressives scramble to find 2028 White House candidate without Alexandria Ocasio-Cortez"
+   ],
+   [
+    "The Hill",
+    "9 Dec",
+    "https://thehill.com/homenews/campaign/6269053-clinton-predicts-contested-ny-senate-race/",
+    "Clinton on Ocasio-Cortez Senate bid: Race will be ‘more contested than it looks like right now’"
+   ],
+   [
+    "UnHerd",
+    "10 Dec",
+    "https://unherd.com/2026/12/the-aoc-i-knew-was-never-a-rebel/?edition=us",
+    "The AOC I knew was never a rebel"
+   ],
+   [
+    "We Got This Covered",
+    "10 Dec",
+    "https://wegotthiscovered.com/news/aoc-launches-senate-bid-and-her-campaign-raises-2-million-in-one-day-from-all-62-new-york-counties/",
+    "AOC launches Senate bid, and her campaign raises $2 million in one day from all 62 New York counties"
+   ]
+  ],
+  "jcb-faces-grilling-mps-alleged-russia-links": [
+   [
+    "City AM",
+    "9 Dec",
+    "https://www.cityam.com/jcb-to-be-grilled-by-mps-over-alleged-russia-war-links/",
+    "JCB faces grilling by MPs over alleged Russia links"
+   ],
+   [
+    "Construction News",
+    "9 Dec",
+    "https://www.constructionnews.co.uk/legal/mps-call-in-jcb-boss-over-claims-its-diggers-reached-russia-09-12-2026/",
+    "MPs call in JCB boss over claims its diggers reached Russia"
+   ],
+   [
+    "Euractiv",
+    "9 Dec",
+    "https://www.rapporteur.com/news/uk-firm-jcb-faces-incredibly-serious-russia-sanctions-busting-claims/",
+    "UK firm JCB faces ‘incredibly serious’ Russia sanctions-busting claims"
+   ],
+   [
+    "The Guardian",
+    "9 Dec",
+    "https://www.theguardian.com/business/2026/dec/09/jcb-boss-faces-questioning-mps-russian-war-equipment-claims",
+    "JCB boss faces questioning by MPs over Russian war equipment claims"
+   ],
+   [
+    "Birmingham Mail",
+    "9 Dec",
+    "https://www.birminghammail.co.uk/news/midlands-news/4m-jcb-announcement-shelved-over-35032848",
+    "£4m JCB announcement shelved over claims machines used by Russia in Ukraine"
+   ],
+   [
+    "Daily Mirror",
+    "9 Dec",
+    "https://www.mirror.co.uk/news/politics/jcb-russia-ukraine-tories-reform-37960425",
+    "Andy Burnham says JCB has 'questions to answer' over claims diggers sold to Russia"
+   ],
+   [
+    "Channel 4 News",
+    "9 Dec",
+    "https://www.channel4.com/news/no-10-serious-questions-for-jcb-as-diggers-reach-russia-despite-sanctions",
+    "No. 10: ‘Serious questions’ for JCB as diggers reach Russia despite sanctions"
+   ],
+   [
+    "BBC News",
+    "9 Dec",
+    "https://www.bbc.co.uk/news/articles/cq1j62w4drdgo?at_medium=RSS&at_campaign=rss",
+    "UK government drops JCB from event after claims it sold diggers to Russia"
+   ],
+   [
+    "Evening Standard",
+    "9 Dec",
+    "https://www.standard.co.uk/news/politics/jcb-russia-anas-sarwar-downing-street-conservative-party-b1308441.html",
+    "JCB ‘considering legal response’ over claims it supplied machines to Russia"
+   ],
+   [
+    "Belfast Telegraph",
+    "9 Dec",
+    "https://www.belfasttelegraph.co.uk/news/uk/jcb-considering-legal-response-over-claims-it-supplied-machines-to-russia/a/165885009.html",
+    "JCB ‘considering legal response’ over claims it supplied machines to Russia"
+   ]
+  ],
+  "house-passes-bill-curb-stock-trading-government": [
+   [
+    "Citizen Free Press",
+    "9 Dec",
+    "https://citizenfreepress.com/breaking/vote-on-congressional-stock-trading-ban-today/",
+    "Vote on Congressional stock trading ban today."
+   ],
+   [
+    "Fortune",
+    "9 Dec",
+    "https://fortune.com/2026/12/09/democrats-dont-want-to-vote-for-republican-stock-trading-ban-trump-corruption-nvidia/",
+    "Democrats don’t want to vote for a GOP stock trading ban because they want to make sure another Trump could never happen again"
+   ],
+   [
+    "Bloomberg",
+    "9 Dec",
+    "https://www.bloomberg.com/news/articles/2026-12-09/bid-to-restrict-trump-lawmakers-stock-trades-fails-in-house",
+    "House Rejects Lawmaker Trading Ban But Bars New Stock Purchases"
+   ],
+   [
+    "Daily Caller",
+    "9 Dec",
+    "https://dailycaller.com/2026/12/09/house-bryan-steil-stock-trading-restriction",
+    "House Passes Bill Restricting Lawmakers From Purchasing New Stock"
+   ],
+   [
+    "Politico",
+    "9 Dec",
+    "https://www.politico.com/live-updates/2026/12/09/congress/house-passes-stock-trading-restrictions-01203307",
+    "House passes stock-trading restrictions in last-ditch vote"
+   ],
+   [
+    "The Hill",
+    "9 Dec",
+    "https://thehill.com/homenews/house/6270365-steil-bill-bans-branch-trading/",
+    "House passes stock trading ban that extends to all three branches"
+   ],
+   [
+    "CNBC",
+    "9 Dec",
+    "https://www.cnbc.com/2026/12/09/congressional-stock-trading-ban-vote.html",
+    "House advances bill to curb congressional stock trading, with few legislative days left"
+   ],
+   [
+    "NDTV",
+    "9 Dec",
+    "https://www.ndtv.com/world-news/us-house-passes-bill-banning-lawmakers-president-from-buying-stocks-12442331#publisher=newsstand",
+    "US House Passes Bill Banning Lawmakers, President From Buying Stocks"
+   ],
+   [
+    "NBC News",
+    "9 Dec",
+    "https://www.nbcnews.com/politics/congress/house-passes-bill-ban-stock-purchases-lawmakers-president-president-su-rcna613818",
+    "House passes bill to ban stock purchases by the president and certain elected officials"
+   ],
+   [
+    "MyNorthwest",
+    "9 Dec",
+    "https://mynorthwest.com/national/house-passes-bill-to-curb-stock-trading-by-government-officials/4310171",
+    "House passes bill to curb stock trading by government officials"
+   ],
+   [
+    "Political Wire",
+    "9 Dec",
+    "https://politicalwire.com/2026/12/09/house-republicans-pass-stock-buying-ban/",
+    "House Republicans Pass Stock Buying Ban"
+   ],
+   [
+    "Off The Press",
+    "10 Dec",
+    "https://offthepress.com/r/190812?c=rss",
+    "House passes bill banning presidents, Supreme Court justices and members of Congress from purchasing stock"
+   ],
+   [
+    "The Straits Times",
+    "10 Dec",
+    "https://www.straitstimes.com/world/united-states/us-house-passes-bill-to-ban-imports-of-chinese-vehicles",
+    "US House passes bill to ban imports of Chinese vehicles"
+   ],
+   [
+    "The Guardian",
+    "10 Dec",
+    "https://www.theguardian.com/us-news/2026/dec/09/house-stock-trading-restrictions-government-officials",
+    "House passes bill to limit stock trading by top government officials"
+   ],
+   [
+    "Hindustan Times",
+    "10 Dec",
+    "https://www.hindustantimes.com/world-news/us-news/congress-moves-closer-to-stock-trading-crackdown-as-house-widens-ban-to-include-president-supreme-court-101796860040651.html",
+    "Congress moves closer to stock trading crackdown as House widens ban to include president, Supreme Court"
+   ]
+  ],
+  "education-department-revokes-american-bar-associations-authority": [
+   [
+    "Reason",
+    "9 Dec",
+    "https://reason.com/volokh/2026/12/09/buh-bye-aba/",
+    "Buh-Bye ABA"
+   ],
+   [
+    "The Hill",
+    "9 Dec",
+    "https://thehill.com/homenews/education/6270234-education-department-aba-american-bar-association-law-school-accreditation/",
+    "Education Department revokes American Bar Association’s ability to accredit law schools"
+   ],
+   [
+    "WFLA - Tampa Bay",
+    "9 Dec",
+    "https://www.wfla.com/hill-politics/education-department-revokes-american-bar-associations-ability-to-accredit-law-schools/",
+    "Education Department revokes American Bar Association's ability to accredit law schools"
+   ],
+   [
+    "Citizen Free Press",
+    "10 Dec",
+    "https://citizenfreepress.com/breaking/american-bar-association-no-longer-allowed-to-accredit-law-schools/",
+    "American Bar Association no longer allowed to accredit law schools."
+   ],
+   [
+    "The Guardian US",
+    "10 Dec",
+    "https://www.theguardian.com/us-news/2026/dec/09/trump-administration-american-bar-association-law-school-accreditor",
+    "Trump administration removes American Bar Association as official accreditor of law schools"
+   ],
+   [
+    "Political Wire",
+    "10 Dec",
+    "https://politicalwire.com/2026/12/09/trump-strips-aba-of-power-to-accredit-law-schools/",
+    "Trump Strips ABA of Power to Accredit Law Schools"
+   ],
+   [
+    "CNBC",
+    "10 Dec",
+    "https://www.cnbc.com/2026/12/10/trump-american-bar-association-accrediting-law-schools.html",
+    "Trump administration revokes American Bar Association's role accrediting law schools in escalating feud"
+   ],
+   [
+    "Hindustan Times",
+    "10 Dec",
+    "https://www.hindustantimes.com/world-news/us-news/american-bar-association-cant-accredit-us-law-schools-anymore-trump-administration-says-as-feud-escalates-101796868003971.html",
+    "American Bar Association can't accredit US law schools anymore, Trump administration says as feud escalates"
+   ],
+   [
+    "New York Post",
+    "10 Dec",
+    "https://nypost.com/2026/12/09/us-news/trump-admin-strips-american-bar-associations-role-accrediting-law-schools-in-escalating-feud/",
+    "Trump admin strips American bar Association’s role accrediting law schools in escalating feud"
+   ],
+   [
+    "Washington Examiner",
+    "10 Dec",
+    "https://www.washingtonexaminer.com/policy/education/4829134/education-department-aba-law-school-accrediting/",
+    "Education Department strips American Bar Association of law school accrediting role"
+   ],
+   [
+    "MyNorthwest",
+    "10 Dec",
+    "https://mynorthwest.com/national/trump-administration-strips-american-bar-associations-authority-to-accredit-law-schools/4310225",
+    "Trump administration strips American Bar Association’s authority to accredit law schools"
+   ],
+   [
+    "Winnipeg Free Press",
+    "10 Dec",
+    "https://www.winnipegfreepress.com/world/2026/12/09/trump-administration-strips-american-bar-associations-authority-to-accredit-law-schools",
+    "Trump administration strips American Bar Association’s authority to accredit law schools"
+   ],
+   [
+    "Washington's Top News (WTOP)",
+    "10 Dec",
+    "https://wtop.com/national/2026/12/trump-administration-strips-american-bar-associations-authority-to-accredit-law-schools/",
+    "Trump administration strips American Bar Association’s authority to accredit law schools"
+   ],
+   [
+    "Business Insider",
+    "10 Dec",
+    "https://www.businessinsider.com/trump-administration-strips-american-bar-associations-oversight-power-2026-12",
+    "Trump administration strips American Bar Association's oversight power to accredit law schools"
+   ]
+  ],
+  "nancy-pelosi-delivers-farewell-address-nearly-40": [
+   [
+    "WANE - Fort Wayne News",
+    "8 Dec",
+    "https://www.wane.com/news/national-world/nancy-pelosi-to-deliver-farewell-address-after-nearly-40-years-in-congress/",
+    "Nancy Pelosi to deliver farewell address after nearly 40 years in Congress"
+   ],
+   [
+    "KTVU Fox 2",
+    "8 Dec",
+    "https://www.ktvu.com/news/nancy-pelosi-deliver-farewell-address-after-nearly-40-years-congress",
+    "Nancy Pelosi delivers farewell address after nearly 40 years in Congress"
+   ],
+   [
+    "Citizen Free Press",
+    "8 Dec",
+    "https://citizenfreepress.com/breaking/nancy-pelosi-lowlight-from-tonights-speech/",
+    "Nancy Pelosi lowlight from tonight’s speech."
+   ],
+   [
+    "WTTG - Fox 5 - DC",
+    "9 Dec",
+    "https://www.fox5dc.com/news/nancy-pelosi-deliver-farewell-address-after-nearly-40-years-congress",
+    "Nancy Pelosi delivers farewell address after nearly 40 years in Congress"
+   ],
+   [
+    "WNYW - Fox 5 -New York",
+    "9 Dec",
+    "https://www.fox5ny.com/news/nancy-pelosi-deliver-farewell-address-after-nearly-40-years-congress",
+    "Nancy Pelosi delivers farewell address after nearly 40 years in Congress"
+   ],
+   [
+    "The Guardian US",
+    "9 Dec",
+    "https://www.theguardian.com/us-news/video/2026/dec/09/nancy-pelosi-signs-off-with-emotional-speech-on-house-floor-video",
+    "Nancy Pelosi signs off with emotional speech on House floor - video"
+   ],
+   [
+    "RTÉ News",
+    "9 Dec",
+    "https://www.rte.ie/news/2026/1209/1602238-pelosi-farewell-us-congress/",
+    "Pelosi urges sweeping change in farewell to US Congress"
+   ],
+   [
+    "The Journal",
+    "9 Dec",
+    "https://www.thejournal.ie/nancy-pelosi-political-career-7252616-Dec2026/",
+    "Nancy Pelosi ends 40-year career with call for ‘transformational’ change for working families"
+   ],
+   [
+    "ABC News (US)",
+    "9 Dec",
+    "https://abcnews.com/Politics/nancy-pelosi-1st-woman-house-speaker-deliver-farewell/story?id=138726286",
+    "Nancy Pelosi, 1st woman House speaker, delivers farewell address to Congress"
+   ],
+   [
+    "The Hill",
+    "9 Dec",
+    "https://thehill.com/homenews/house/6269216-pelosi-house-farewell-johnson-mccaul-burchett/",
+    "These 3 Republicans showed up for Pelosi’s farewell speech"
+   ],
+   [
+    "Political Wire",
+    "9 Dec",
+    "https://politicalwire.com/2026/12/09/nancy-pelosi-says-she-and-joe-biden-are-all-good-now/",
+    "Nancy Pelosi Says She and Joe Biden Are All Good Now"
+   ],
+   [
+    "Breitbart",
+    "9 Dec",
+    "https://www.breitbart.com/politics/2026/12/09/nancy-pelosi-farewell-speech-immigrants-make-america-more-american/",
+    "Nancy Pelosi Farewell Speech: 'Immigrants Make America More American'"
+   ],
+   [
+    "Taipei Times",
+    "10 Dec",
+    "https://www.taipeitimes.com/News/world/archives/2026/12/10/2003869226",
+    "Pelosi urges change in farewell speech to US Congress"
+   ]
+  ],
+  "prime-minister-mark-carney-attend-indian-pm": [
+   [
+    "Scroll.in",
+    "9 Dec",
+    "https://scroll.in/latest/1097630/canadian-opposition-leaders-sikh-groups-urge-pm-mark-carney-not-to-attend-modis-diaspora-event?utm_source=rss&utm_medium=public",
+    "Canadian Opposition leaders, Sikh groups urge PM Mark Carney not to attend Modi’s diaspora event"
+   ],
+   [
+    "CityNews Toronto",
+    "9 Dec",
+    "https://toronto.citynews.ca/2026/12/09/carney-wont-attend-indian-pm-narendra-modis-rally-in-toronto-pmo-source/",
+    "Carney won’t attend Indian PM Narendra Modi’s rally in Toronto: PMO"
+   ],
+   [
+    "CityNews Edmonton",
+    "9 Dec",
+    "https://edmonton.citynews.ca/2026/12/09/carney-wont-attend-indian-pm-narendra-modis-rally-in-toronto-pmo-source/",
+    "Carney won’t attend Indian PM Narendra Modi’s rally in Toronto: PMO source"
+   ],
+   [
+    "CityNews Halifax",
+    "9 Dec",
+    "https://halifax.citynews.ca/2026/12/09/carney-wont-attend-indian-pm-narendra-modis-rally-in-toronto-pmo-source/",
+    "Carney won’t attend Indian PM Narendra Modi’s rally in Toronto: PMO source"
+   ],
+   [
+    "CityNews Vancouver",
+    "9 Dec",
+    "https://vancouver.citynews.ca/2026/12/09/carney-wont-attend-indian-pm-narendra-modis-rally-in-toronto-pmo-source/",
+    "Carney won’t attend Indian PM Narendra Modi’s rally in Toronto: PMO source"
+   ],
+   [
+    "CityNews - Winnipeg",
+    "9 Dec",
+    "https://winnipeg.citynews.ca/2026/12/09/carney-wont-attend-indian-pm-narendra-modis-rally-in-toronto-pmo-source/",
+    "Carney won’t attend Indian PM Narendra Modi’s rally in Toronto: PMO source"
+   ],
+   [
+    "CityNews Kitchener",
+    "9 Dec",
+    "https://kitchener.citynews.ca/2026/12/09/carney-wont-attend-indian-pm-narendra-modis-rally-in-toronto-pmo-source/",
+    "Carney won’t attend Indian PM Narendra Modi’s rally in Toronto: PMO source"
+   ],
+   [
+    "CityNews Ottawa",
+    "9 Dec",
+    "https://ottawa.citynews.ca/2026/12/09/carney-wont-attend-indian-pm-narendra-modis-rally-in-toronto-pmo-source/",
+    "Carney won’t attend Indian PM Narendra Modi’s rally in Toronto: PMO source"
+   ],
+   [
+    "The Globe and Mail",
+    "9 Dec",
+    "https://www.theglobeandmail.com/politics/article-carney-will-not-attend-modis-rally-in-toronto-source-says/",
+    "Carney will not attend Modi’s rally in Toronto, source says"
+   ],
+   [
+    "India Today",
+    "9 Dec",
+    "https://www.indiatoday.in/world/canada-news/story/mark-carney-skip-narendra-modi-toronto-diaspora-rally-canada-visit-3058077-2026-12-10?utm_source=rss",
+    "He is having separate rally: Mark Carney says he will skip PM Modi's Toronto event"
+   ],
+   [
+    "Al Jazeera English",
+    "9 Dec",
+    "https://www.aljazeera.com/news/2026/12/9/canada-pm-mark-carney-to-skip-modi-rally-in-toronto?traffic_source=rss",
+    "Canada PM Mark Carney to skip Modi rally in Toronto"
+   ],
+   [
+    "The Hindu",
+    "10 Dec",
+    "https://www.thehindu.com/news/international/canadas-mark-carney-to-skip-pm-modis-toronto-rally-on-december-11/article71798177.ece",
+    "Canada’s Mark Carney to skip PM Modi's Toronto rally on December 11"
+   ]
+  ],
+  "supreme-court-considers-trumps-policy-deporting-immigrants": [
+   [
+    "Citizen Free Press",
+    "9 Dec",
+    "https://citizenfreepress.com/breaking/supreme-court-oral-argument-for-today/",
+    "Supreme Court oral argument for today."
+   ],
+   [
+    "The Hill",
+    "9 Dec",
+    "https://thehill.com/regulation/court-battles/6268057-listen-live-donald-trump-deportation-agenda-supreme-court-arguments/",
+    "Listen: Trump’s deportation crackdown faces major Supreme Court test"
+   ],
+   [
+    "WTTG - Fox 5 - DC",
+    "9 Dec",
+    "https://www.fox5dc.com/news/supreme-court-consider-deportations-migrants-third-countries",
+    "Supreme Court appears unlikely to halt Trump administration third-country deportations"
+   ],
+   [
+    "Political Wire",
+    "9 Dec",
+    "https://politicalwire.com/2026/12/09/justices-have-already-weighed-in-on-rapid-deportations/",
+    "Justices Have Already Weighed in on Rapid Deportations"
+   ],
+   [
+    "NBC News",
+    "9 Dec",
+    "https://www.nbcnews.com/video/supreme-court-hears-challenge-to-rapid-third-country-deportations-274958405887",
+    "Supreme Court weighs policy that deports migrants to third-party countries"
+   ],
+   [
+    "Financial Times",
+    "9 Dec",
+    "https://www.ft.com/content/fe9d6b12-2ce1-49b2-86c6-b351903a84f6?syn-25a6b1a6=1",
+    "Supreme Court questions Trump’s 24-hour deportations to third countries"
+   ],
+   [
+    "The Post Millennial",
+    "9 Dec",
+    "https://thepostmillennial.com/news/supreme-court-appears-likely-to-side-with-trump-admin-on-third-country-deportations",
+    "Supreme Court appears likely to side with Trump admin on third-country deportations"
+   ],
+   [
+    "Manchester Union leader",
+    "9 Dec",
+    "https://www.unionleader.com/news/nation-world/update-10-supreme-court-seems-inclined-to-allow-trump-third-country-deportations-but-may-set-limits-08a41233",
+    "Supreme Court seems inclined to allow Trump 'third country' deportations, but may set limits"
+   ],
+   [
+    "Mother Jones",
+    "9 Dec",
+    "https://www.motherjones.com/politics/2026/12/supreme-court-third-country-removals/",
+    "Supreme Court Takes Up Third Country Removals"
+   ],
+   [
+    "PBS NewsHour",
+    "9 Dec",
+    "https://www.pbs.org/newshour/show/supreme-court-weighs-trumps-third-country-deportations",
+    "Supreme Court weighs Trump's third-country deportations"
+   ],
+   [
+    "Japan Times",
+    "10 Dec",
+    "https://www.japantimes.co.jp/news/2026/12/10/world/politics/supreme-court-trump-third-country-deportations/",
+    "Supreme Court might allow Trump ‘third country’ deportations but may set limits"
+   ],
+   [
+    "Hindustan Times",
+    "10 Dec",
+    "https://www.hindustantimes.com/world-news/us-news/some-us-supreme-court-justices-question-trumps-policy-of-deporting-migrants-to-third-countries-101796867149540.html",
+    "Some US Supreme Court justices question Trump's policy of deporting migrants to third countries"
+   ]
+  ],
+  "gadi-eisenkot-aims-form-israeli-government-unseat": [
+   [
+    "The New York Times",
+    "8 Dec",
+    "https://www.nytimes.com/2026/12/07/world/israel-eisenkot-politics.html",
+    "A New Israeli Government?"
+   ],
+   [
+    "Politico",
+    "8 Dec",
+    "https://www.politico.com/news/2026/12/08/netanyahu-eisenkot-test-democrats-israel-01199438",
+    "What an Eisenkot government in Israel would mean for Democrats"
+   ],
+   [
+    "The Express Tribune",
+    "9 Dec",
+    "https://tribune.com.pk/story/2644711/israels-knesset-set-to-hold-confidence-vote-on-new-eisenkot-government-on-thursday",
+    "Israel's Eisenkot seals coalition deal with Ultra-Orthodox party in major step toward ousting Netanyahu"
+   ],
+   [
+    "New Statesman",
+    "9 Dec",
+    "https://www.newstatesman.com/international-politics/2026/12/israel-is-ready-for-a-new-prime-minister",
+    "Israel is ready for a new prime minister"
+   ],
+   [
+    "Euronews",
+    "9 Dec",
+    "https://www.euronews.com/2026/12/09/israeli-parliament-to-meet-on-thursday-to-vote-on-eisenkot-government",
+    "Israeli ultra-Orthodox party backs Eisenkot, giving key votes for new government"
+   ],
+   [
+    "The Jerusalem Post",
+    "9 Dec",
+    "https://www.jpost.com/israel-news/article-917592",
+    "Eisenkot set to become Israel's next prime minister as Yashar, UTJ seal coalition agreement"
+   ],
+   [
+    "Hindustan Times",
+    "9 Dec",
+    "https://www.hindustantimes.com/world-news/eisenkot-races-to-form-govt-knesset-vote-dec-10-netanyahu-calls-protest-utj-deal-unsigned-majority-numbers-101796801902598.html",
+    "Netanyahu calls protest, UTJ deal unsigned as Eisenkot races to form govt ahead of vote tomorrow"
+   ],
+   [
+    "The Hindu",
+    "9 Dec",
+    "https://www.thehindu.com/news/international/israeli-parliament-to-vote-on-december-10-on-eisenkot-govt-to-end-netanyahu-reign/article71795073.ece",
+    "Israeli Parliament to vote on December 10 on Eisenkot govt to end Netanyahu reign"
+   ],
+   [
+    "Sky News",
+    "9 Dec",
+    "https://news.sky.com/story/israels-gadi-eisenkot-seals-coalition-deal-in-major-step-towards-ousting-benjamin-netanyahu-his-party-says-13621894",
+    "Israel's Eisenkot seals coalition deal in major step towards ousting Netanyahu, his party says"
+   ],
+   [
+    "RTÉ News",
+    "9 Dec",
+    "https://www.rte.ie/news/world/2026/1209/1602302-gadi-eisenkot/",
+    "Israeli ultra-Orthodox party backs Gadi Eisenkot"
+   ],
+   [
+    "Times of Malta",
+    "9 Dec",
+    "https://timesofmalta.com/article/israeli-ultraorthodox-party-backs-eisenkot.1138337",
+    "Israeli ultra-Orthodox party backs Eisenkot, giving key votes for new government"
+   ],
+   [
+    "Economic Times",
+    "9 Dec",
+    "https://economictimes.indiatimes.com/news/international/world-news/israels-gadi-eisenkot-strikes-deal-with-ultra-orthodox-party-in-a-bid-to-replace-netanyahu/articleshow/136595183.cms",
+    "Eisenkot strikes deal to oust Netanyahu"
+   ],
+   [
+    "Washington Post",
+    "9 Dec",
+    "https://www.washingtonpost.com/world/2026/12/09/ultra-orthodox-party-joins-eisenkots-coalition-day-before-vote-oust-netanyahu/",
+    "Ultra-Orthodox party joins Eisenkot’s coalition a day before vote to oust Netanyahu"
+   ],
+   [
+    "France 24",
+    "9 Dec",
+    "https://www.france24.com/en/video/20261209-israel-s-eisenkot-set-to-oust-netanyahu-after-sealing-deal-with-ultra-orthodox-party",
+    "Israel's Eisenkot set to oust Netanyahu after sealing deal with ultra-Orthodox party"
+   ],
+   [
+    "Dawn",
+    "9 Dec",
+    "https://www.dawn.com/news/2050105/israeli-parliament-set-to-hold-confidence-vote-on-new-eisenkot-government-on-thursday",
+    "Israeli parliament set to hold confidence vote on new Eisenkot government on Thursday"
+   ],
+   [
+    "The Atlantic",
+    "9 Dec",
+    "https://www.theatlantic.com/international/2026/12/eisenkot-israel-government/689716/?utm_source=feed",
+    "Gadi Eisenkot Wants to Make Israel Rational Again"
+   ],
+   [
+    "Middle East Eye",
+    "9 Dec",
+    "https://www.middleeasteye.net/live-blog/live-blog-update/eisenkot-signs-deal-ultra-orthodox-party-join-new-israeli-government",
+    "Eisenkot signs deal with ultra-Orthodox party to join new Israeli government"
+   ],
+   [
+    "Irish Independent",
+    "9 Dec",
+    "https://www.independent.ie/world-news/explainer-israels-netanyahu-closer-to-losing-power-but-rival-eisenkot-still-faces-hurdles/a/165800067.html",
+    "Explainer: Israel's Netanyahu closer to losing power but rival Eisenkot still faces hurdles"
+   ],
+   [
+    "The Guardian",
+    "9 Dec",
+    "https://www.theguardian.com/world/2026/dec/09/knesset-vote-new-israel-government-gadi-eisenkot-netanyahu",
+    "Knesset to vote on installing new Israeli government on Thursday"
+   ],
+   [
+    "Legal Insurrection",
+    "9 Dec",
+    "https://legalinsurrection.com/2026/12/netanyahu-calls-for-protest-as-eisenkot-expects-to-be-sworn-in-as-prime-minister-thursday/?utm_source=rss&utm_medium=rss&utm_campaign=netanyahu-calls-for-protest-as-eisenkot-expects-to-be-sworn-in-as-prime-minister-thursday",
+    "Netanyahu Calls for Protest as Eisenkot Expects to Be Sworn in as Prime Minister Thursday"
+   ],
+   [
+    "The Hill",
+    "9 Dec",
+    "https://thehill.com/opinion/international/6267831-trump-eisengot-iran-strategy/",
+    "Will there be an Eisenkot honeymoon with America?"
+   ],
+   [
+    "Jewish News Syndicate",
+    "9 Dec",
+    "https://www.jns.org/news/israel-news/arab-parties-backing-eisenkot-want-palestinian-state-on-ruins-of-israel-netanyahu-says-at-knesset-rally",
+    "Arab parties backing Eisenkot want Palestinian state on 'ruins' of Israel, Netanyahu says at Knesset rally"
+   ],
+   [
+    "Haaretz",
+    "9 Dec",
+    "https://www.haaretz.com/israel-news/elections/2026-12-09/ty-article-magazine/.premium/who-is-gadi-eisenkot-and-what-does-he-stand-for/000001a1-7dd5-dd27-a1ef-fff549640001",
+    "Who is Gadi Eisenkot and what does he stand for?"
+   ],
+   [
+    "PBS NewsHour",
+    "9 Dec",
+    "https://www.pbs.org/newshour/world/israels-gadi-eisenkot-strikes-deal-with-ultra-orthodox-party-boosting-bid-to-become-prime-minister",
+    "Israel's Gadi Eisenkot strikes deal with ultra-Orthodox party, boosting bid to become prime minister"
+   ],
+   [
+    "Breitbart",
+    "9 Dec",
+    "https://www.breitbart.com/politics/2026/12/09/eisenkot-clinches-deal-with-netanyahus-ultra-orthodox-ally-ahead-of-vote-to-oust-israeli-prime-minister/",
+    "Eisenkot Clinches Deal with Netanyahu's Ultra-Orthodox Ally Ahead of Vote to Oust Israeli Prime Minister"
+   ],
+   [
+    "BBC News",
+    "9 Dec",
+    "https://www.bbc.co.uk/news/articles/c54gn4yvp32jo?at_medium=RSS&at_campaign=rss",
+    "Israel's Eisenkot expands coalition ahead of vote as deal agreed with ultra-Orthodox party"
+   ],
+   [
+    "Japan Times",
+    "10 Dec",
+    "https://www.japantimes.co.jp/news/2026/12/10/world/politics/israel-eisenkot-netanyahu-religious-party/",
+    "Israel’s Eisenkot set to oust Netanyahu after sealing deal with religious party"
+   ],
+   [
+    "Al-Monitor",
+    "10 Dec",
+    "https://www.al-monitor.com/originals/2026/12/eisenkot-course-become-israel-pm-ousting-netanyahu",
+    "Eisenkot on course to become Israel PM, ousting Netanyahu"
+   ],
+   [
+    "The Straits Times",
+    "10 Dec",
+    "https://www.straitstimes.com/world/middle-east/gadi-eisenkot-on-course-to-become-israel-pm-ousting-netanyahu",
+    "Gadi Eisenkot on course to become Israel PM, ousting Netanyahu"
+   ]
+  ],
+  "nasa-reveals-images-nancy-grace-roman-space": [
+   [
+    "Phys.org",
+    "8 Dec",
+    "https://phys.org/news/2026-12-pictures-nasa-roman-space-telescope.html",
+    "First pictures from NASA's Roman Space Telescope reveal the vast beauty of the universe"
+   ],
+   [
+    "Physics World",
+    "8 Dec",
+    "https://physicsworld.com/a/nasa-releases-dazzling-first-images-from-the-nancy-grace-roman-telescope/",
+    "NASA releases dazzling first images from the Nancy Grace Roman Telescope"
+   ],
+   [
+    "Space.com",
+    "8 Dec",
+    "https://www.space.com/astronomy/we-have-a-working-telescope-nasa-chief-says-the-1st-roman-space-telescope-images-are-amazing-and-a-big-relief",
+    "'We have a working telescope': NASA chief says the 1st Roman Space Telescope images are amazing — and a big relief"
+   ],
+   [
+    "The Globe and Mail",
+    "8 Dec",
+    "https://www.theglobeandmail.com/world/article-nasa-nancy-grace-roman-space-telescope-first-images/",
+    "First images from NASA’s Nancy Grace Roman Space Telescope reveals ‘magical’ cosmic scenes"
+   ],
+   [
+    "Daily Mail",
+    "8 Dec",
+    "https://www.dailymail.com/sciencetech/article-16352403/NASA-reveals-stunning-images-new-telescope.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+    "NASA reveals stunning first images from new telescope"
+   ],
+   [
+    "Popular Science",
+    "8 Dec",
+    "https://www.popsci.com/science/roman-space-telescope-first-images/",
+    "Gaze at 12 new images from the Roman Space Telescope"
+   ],
+   [
+    "Time",
+    "8 Dec",
+    "https://time.com/article/2026/12/08/nasa-nancy-grace-roman-space-telescope-images/",
+    "New NASA Space Telescope Images Reveal a Dazzling Look at our Galaxy—and Beyond"
+   ],
+   [
+    "CNET",
+    "8 Dec",
+    "https://www.cnet.com/science/space/nancy-roman-grace-space-telescope-first-images/",
+    "NASA’s Roman Telescope Is Surveying the Cosmos. Here Are the Stunning First Images"
+   ],
+   [
+    "Citizen Free Press",
+    "9 Dec",
+    "https://citizenfreepress.com/breaking/nasa-unveils-stunning-first-light-images-from-new-roman-space-telescope/",
+    "NASA unveils stunning ‘first light’ images from new Roman space telescope."
+   ]
+  ]
+ },
+ "META": {
+  "editionId": "2026-12-10",
+  "dateLabel": "Thursday 10 December 2026",
+  "range": "8–10 Dec",
+  "rangeLong": "8–10 December 2026",
+  "lastRun": "10 Dec 2026, 03:31",
+  "digest": [
+   "US Fed raises interest rates despite Trump pressure (Dawn)",
+   "Israel's Eisenkot seals coalition deal with Ultra-Orthodox party in major step toward ousting Netanyahu (The Express Tribune)",
+   "Nvidia scandal: Megaspeed denies letting Chinese businessman Shuwei Shao act on its behalf (South China Morning Post)",
+   "Princess Diana's 'revenge dress' sells for $7.2 million at auction (WPIX 11)"
+  ],
+  "generated": "automatic",
+  "articlePolicy": "source-based-v1",
+  "writer": "local-qwen"
+ },
+ "LEGACY_IDS": {}
+}
