@@ -1,0 +1,3254 @@
+{
+ "TOPICS": [
+  {
+   "id": "uk",
+   "label": "UK"
+  },
+  {
+   "id": "world",
+   "label": "World"
+  },
+  {
+   "id": "science",
+   "label": "Science"
+  },
+  {
+   "id": "tech",
+   "label": "Tech"
+  },
+  {
+   "id": "business",
+   "label": "Business"
+  },
+  {
+   "id": "finance",
+   "label": "Finance"
+  }
+ ],
+ "CATS": {
+  "uk": {
+   "label": "UK news",
+   "topic": "uk"
+  },
+  "world": {
+   "label": "World news",
+   "topic": "world"
+  },
+  "science": {
+   "label": "Science",
+   "topic": "science"
+  },
+  "tech": {
+   "label": "Tech",
+   "topic": "tech"
+  },
+  "business": {
+   "label": "Business",
+   "topic": "business"
+  }
+ },
+ "CATALOG": [
+  [
+   "telegraph",
+   "The Telegraph",
+   "uk",
+   true
+  ],
+  [
+   "bbc",
+   "BBC News",
+   "uk",
+   false
+  ],
+  [
+   "guardian",
+   "The Guardian",
+   "uk",
+   false
+  ],
+  [
+   "times",
+   "The Times",
+   "uk",
+   true
+  ],
+  [
+   "independent",
+   "The Independent",
+   "uk",
+   false
+  ],
+  [
+   "sky",
+   "Sky News",
+   "uk",
+   false
+  ],
+  [
+   "reuters",
+   "Reuters",
+   "world",
+   false
+  ],
+  [
+   "ap",
+   "Associated Press",
+   "world",
+   false
+  ],
+  [
+   "nyt",
+   "The New York Times",
+   "world",
+   true
+  ],
+  [
+   "politico",
+   "Politico Europe",
+   "world",
+   false
+  ],
+  [
+   "economist",
+   "The Economist",
+   "business",
+   true
+  ],
+  [
+   "ft",
+   "Financial Times",
+   "business",
+   true
+  ],
+  [
+   "bloomberg",
+   "Bloomberg",
+   "business",
+   true
+  ],
+  [
+   "wsj",
+   "The Wall Street Journal",
+   "business",
+   true
+  ],
+  [
+   "newscientist",
+   "New Scientist",
+   "science",
+   true
+  ],
+  [
+   "naturenews",
+   "Nature News",
+   "science",
+   false
+  ],
+  [
+   "stat",
+   "STAT",
+   "science",
+   false
+  ],
+  [
+   "ars",
+   "Ars Technica",
+   "tech",
+   false
+  ],
+  [
+   "verge",
+   "The Verge",
+   "tech",
+   false
+  ],
+  [
+   "wired",
+   "Wired",
+   "tech",
+   true
+  ]
+ ],
+ "LEAN": {
+  "L": [
+   "Left",
+   "Left"
+  ],
+  "LL": [
+   "Lean left",
+   "Left-Center"
+  ],
+  "C": [
+   "Centre",
+   "Least Biased"
+  ],
+  "LR": [
+   "Lean right",
+   "Right-Center"
+  ],
+  "R": [
+   "Right",
+   "Right"
+  ],
+  "S": [
+   "Science",
+   "Pro-Science (not rated left–right)"
+  ],
+  "P": [
+   "Primary",
+   "Primary source, not a news outlet"
+  ],
+  "NR": [
+   "Unrated",
+   "No Media Bias/Fact Check rating found"
+  ],
+  "NC": [
+   "Unchecked",
+   "Rating not looked up yet"
+  ]
+ },
+ "FOLLOWED": [
+  {
+   "name": "BBC News",
+   "topic": "uk"
+  },
+  {
+   "name": "The Guardian",
+   "topic": "uk"
+  },
+  {
+   "name": "Sky News",
+   "topic": "uk"
+  },
+  {
+   "name": "The Telegraph",
+   "topic": "uk"
+  },
+  {
+   "name": "Daily Mail",
+   "topic": "uk"
+  },
+  {
+   "name": "ITV News",
+   "topic": "uk"
+  },
+  {
+   "name": "RTÉ News",
+   "topic": "uk"
+  },
+  {
+   "name": "Financial Times",
+   "topic": "finance"
+  },
+  {
+   "name": "The Economist",
+   "topic": "finance"
+  },
+  {
+   "name": "CNBC",
+   "topic": "finance"
+  },
+  {
+   "name": "City AM",
+   "topic": "finance"
+  },
+  {
+   "name": "The New York Times",
+   "topic": "world"
+  },
+  {
+   "name": "NPR",
+   "topic": "world"
+  },
+  {
+   "name": "Fox News",
+   "topic": "world"
+  },
+  {
+   "name": "Al Jazeera English",
+   "topic": "world"
+  },
+  {
+   "name": "France 24",
+   "topic": "world"
+  },
+  {
+   "name": "DW News",
+   "topic": "world"
+  },
+  {
+   "name": "Politico Europe",
+   "topic": "world"
+  },
+  {
+   "name": "Euronews",
+   "topic": "world"
+  },
+  {
+   "name": "South China Morning Post",
+   "topic": "world"
+  },
+  {
+   "name": "Nature News",
+   "topic": "science"
+  },
+  {
+   "name": "New Scientist",
+   "topic": "science"
+  },
+  {
+   "name": "ScienceDaily",
+   "topic": "science"
+  },
+  {
+   "name": "TechCrunch",
+   "topic": "tech"
+  },
+  {
+   "name": "The Verge",
+   "topic": "tech"
+  },
+  {
+   "name": "Ars Technica",
+   "topic": "tech"
+  }
+ ],
+ "STORIES": [
+  {
+   "id": "gadi-eisenkot-becomes-israels-prime-minister-ousting",
+   "topic": "world",
+   "source": "Time",
+   "time": "10 Dec",
+   "url": "https://time.com/article/2026/12/10/gadi-eisenkot-ousts-netanyahu-winning-key-vote-to-become-israeli-prime-minister/",
+   "headline": "Gadi Eisenkot becomes Israel’s prime minister, ousting Benjamin Netanyahu",
+   "summary": "Gadi Eisenkot was sworn in as Israel’s new Prime Minister, ending Benjamin Netanyahu’s long tenure in a significant political shift.",
+   "points": [],
+   "publishedLabel": "10 Dec 2026",
+   "article": [
+    "Gadi Eisenkot was sworn in as Israel’s new Prime Minister, ending Benjamin Netanyahu’s long tenure in a significant political shift. Eisenkot, head of the center-right Yashar party, formed a coalition with the ultra-Orthodox United Torah Judaism party, a key ally previously supporting Netanyahu. The new government received approval from the Arab-led Ra’am party, with the Joint List choosing not to vote in favor.",
+    "Israel’s parliament confirmed Gadi Eisenkot as prime minister in a 58–50 confidence vote, ending Netanyahu’s time in office."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-11T15:12:01+00:00",
+   "articleSources": [
+    {
+     "name": "Time",
+     "url": "https://time.com/article/2026/12/10/gadi-eisenkot-ousts-netanyahu-winning-key-vote-to-become-israeli-prime-minister/"
+    },
+    {
+     "name": "Euronews",
+     "url": "https://www.euronews.com/2026/12/10/israeli-parliament-to-vote-on-new-government-that-could-replace-netanyahu"
+    }
+   ],
+   "location": {
+    "label": "Jerusalem, Israel",
+    "shortLabel": "Israel",
+    "lat": 31.7683,
+    "lng": 35.2137
+   },
+   "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/c8ac/live/c9313750-f4e5-11f1-a177-cdd300155b36.jpg",
+   "imageAlt": "Split-screen image showing correspondent Jon Donnison on the left, and Gadi Eisenkot on the right",
+   "imageCredit": "BBC News"
+  },
+  {
+   "id": "punch-orphaned-monkey-japan-stole-hearts-many",
+   "topic": "world",
+   "source": "CityNews Edmonton",
+   "time": "11 Dec",
+   "url": "https://edmonton.citynews.ca/2026/12/11/punch-the-orphaned-monkey-in-japan-that-stole-hearts-of-many-worldwide-has-died-zoo-officials/",
+   "headline": "Punch, the orphaned monkey in Japan that stole hearts of many worldwide, has died: zoo officials",
+   "summary": "Punch, a macaque that lost his appetite two days prior, died Friday according to the Ichikawa City Zoo.",
+   "points": [],
+   "publishedLabel": "11 Dec 2026",
+   "article": [
+    "Punch, a macaque that lost his appetite two days prior, died Friday according to the Ichikawa City Zoo.",
+    "Punch, the orphaned monkey known for clinging to a stuffed orangutan toy and capturing global hearts, died at 16 months, zoo officials confirmed Friday. The macaque showed a loss of appetite two days before and passed away Friday, the Ichikawa City Zoological and Botanical Gardens reported. Social media images of baby Punch holding his toy went viral, drawing tens of thousands of visitors to the zoo, including many from abroad."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-11T15:16:45+00:00",
+   "articleSources": [
+    {
+     "name": "CityNews Edmonton",
+     "url": "https://edmonton.citynews.ca/2026/12/11/punch-the-orphaned-monkey-in-japan-that-stole-hearts-of-many-worldwide-has-died-zoo-officials/"
+    },
+    {
+     "name": "KSTP-TV",
+     "url": "https://kstp.com/kstp-news/international/punch-the-orphaned-monkey-in-japan-that-moved-many-worldwide-has-died/"
+    }
+   ],
+   "location": {
+    "label": "Tokyo, Japan",
+    "shortLabel": "Tokyo",
+    "lat": 35.6762,
+    "lng": 139.6503
+   },
+   "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/c147/live/8dc50080-f56b-11f1-a11e-7d1d67700488.jpg",
+   "imageAlt": "A Japanese macaque monkey carrying a stuffed toy in the shape of an orangutan across a stone enclosure",
+   "imageCredit": "BBC News"
+  },
+  {
+   "id": "don-mclean-known-american-pie-dies-aged",
+   "topic": "world",
+   "source": "HuffPost UK",
+   "time": "11 Dec",
+   "url": "https://www.huffingtonpost.co.uk/entry/don-mclean-singer-songwriter-american-pie-dies_uk_6b1ba9f8e4b0043a1fe54350",
+   "headline": "Don McLean, known for 'American Pie', dies aged 81 after cardiac arrest",
+   "summary": "Singer-songwriter Don McLean has died at 81 following a cardiac arrest caused by heart disease complications in a California hospital.",
+   "points": [],
+   "publishedLabel": "11 Dec 2026",
+   "article": [
+    "Singer-songwriter Don McLean has died at 81 following a cardiac arrest caused by heart disease complications in a California hospital. Don McLean is best known for writing and performing 'American Pie', which reached number one in the US and number two in the UK in 1971. The song was inspired by the 1959 plane crash that killed musicians like Buddy Holly, a moment later known as 'The Day The Music Died'.",
+    "The news was shared on Don McLean’s social media pages, stating his passing with deep sorrow and heavy hearts. His extraordinary talent, timeless music, and lasting legacy will continue to inspire future generations, according to a statement from his brand manager."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-11T15:25:01+00:00",
+   "articleSources": [
+    {
+     "name": "HuffPost UK",
+     "url": "https://www.huffingtonpost.co.uk/entry/don-mclean-singer-songwriter-american-pie-dies_uk_6b1ba9f8e4b0043a1fe54350"
+    },
+    {
+     "name": "GB News",
+     "url": "https://www.gbnews.com/celebrity/don-mclean-dead-american-pie-singer-dies-81-cardiac-arrest"
+    }
+   ],
+   "location": {
+    "label": "London, UK",
+    "shortLabel": "London",
+    "lat": 51.5072,
+    "lng": -0.1276
+   },
+   "image": "https://www.rte.ie/images/00257f1d-1600.jpg",
+   "imageAlt": "Don McLean, known for 'American Pie', dies aged 81 after cardiac arrest",
+   "imageCredit": "RTÉ News"
+  },
+  {
+   "id": "anthropic-ceo-dario-amodei-named-times-2026",
+   "topic": "tech",
+   "source": "The Guardian",
+   "time": "10 Dec",
+   "url": "https://www.theguardian.com/technology/2026/dec/10/dario-amodei-time-person-of-the-year-anthropic",
+   "headline": "TIME names Anthropic CEO Dario Amodei Person of the Year for 2026",
+   "summary": "Sam Jacobs, Time’s editor-in-chief, praised Dario Amodei for pioneering a new form of intelligence and leading a defining race in AI, highlighting his public advocacy for both its promise and risks.",
+   "points": [],
+   "publishedLabel": "10 Dec 2026",
+   "article": [
+    "Sam Jacobs, Time’s editor-in-chief, praised Dario Amodei for pioneering a new form of intelligence and leading a defining race in AI, highlighting his public advocacy for both its promise and risks.",
+    "TIME announced on Thursday that Dario Amodei, co-founder and CEO of Anthropic, has been named its 2026 Person of the Year. TIME credited Amodei with pioneering a new form of intelligence and publicly addressing both the potential and dangers of AI, calling his leadership a defining force in the era. Amodei was previously recognized in 2025 as part of TIME’s 'Architects of AI' group, and this year received the title individually. TIME noted that public opinion about Amodei is sharply divided, with some viewing him as a responsible leader or savior of humanity, while others see him as a hypocrite or the world’s most dangerous figure."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-11T15:19:00+00:00",
+   "articleSources": [
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/technology/2026/dec/10/dario-amodei-time-person-of-the-year-anthropic"
+    },
+    {
+     "name": "The Express Tribune",
+     "url": "https://tribune.com.pk/story/2644938/anthropic-ceo-dario-amodei-times-2026-person-of-the-year"
+    }
+   ],
+   "location": {
+    "label": "San Francisco Bay Area, USA",
+    "shortLabel": "California",
+    "lat": 37.4419,
+    "lng": -122.143
+   },
+   "image": "https://www.rte.ie/images/00257e58-1600.jpg",
+   "imageAlt": "Anthropic CEO Dario Amodei Named TIME's 2026 Person of the Year",
+   "imageCredit": "RTÉ News"
+  },
+  {
+   "id": "fed-raises-interest-rates-despite-trump-pressure",
+   "topic": "business",
+   "source": "Fox Business",
+   "time": "9 Dec",
+   "url": "https://www.foxbusiness.com/economy/federal-reserve-interest-rate-decision-december-9-2026",
+   "headline": "Federal Reserve raises key interest rate amid inflation concerns",
+   "summary": "Following a rate hold before the election and a September hike after July 2023, the Fed raised rates again to counter ongoing inflation.",
+   "points": [],
+   "publishedLabel": "9 Dec 2026",
+   "article": [
+    "Following a rate hold before the election and a September hike after July 2023, the Fed raised rates again to counter ongoing inflation. The FOMC emphasized its dual mandate of price stability and full employment, noting the policy action will help achieve long-term inflation control.",
+    "Despite President Trump's call for lower rates, Fed leaders agree that further tightening is needed to curb inflation that surged over the past six years. New projections indicate that 17 of 18 officials believe at least half a point of additional rate hikes will be justified in 2027."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-11T15:15:15+00:00",
+   "articleSources": [
+    {
+     "name": "Fox Business",
+     "url": "https://www.foxbusiness.com/economy/federal-reserve-interest-rate-decision-december-9-2026"
+    },
+    {
+     "name": "Axios",
+     "url": "https://www.axios.com/2026/12/09/fed-rates-warsh-trump"
+    }
+   ],
+   "location": {
+    "label": "Washington, D.C., USA",
+    "shortLabel": "Washington, D.C.",
+    "lat": 38.9072,
+    "lng": -77.0369
+   },
+   "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/3b0d/live/eaa6b870-f403-11f1-a177-cdd300155b36.jpg",
+   "imageAlt": "Split screen. Left, Samira Hussain. Right, a person counting 100 dollar bills.",
+   "imageCredit": "BBC News"
+  },
+  {
+   "id": "eamonn-holmes-former-gmtv-morning-host-dies",
+   "topic": "uk",
+   "source": "HuffPost UK",
+   "time": "10 Dec",
+   "url": "https://www.huffingtonpost.co.uk/entry/eamonn-holmes-dead-at-67_uk_6b1ac74de4b0043a1fe385c9",
+   "headline": "Eamonn Holmes, former GMTV and This Morning host, dies at 67",
+   "summary": "TV presenter Eamonn Holmes has died at 67, having been best known for his work on GMTV and co-hosting This Morning with Ruth Langsford.",
+   "points": [],
+   "publishedLabel": "10 Dec 2026",
+   "article": [
+    "TV presenter Eamonn Holmes has died at 67, having been best known for his work on GMTV and co-hosting This Morning with Ruth Langsford. Eamonn Holmes previously co-presented Sky News' Sunrise and, from 2022, anchored GB News' breakfast show. A family statement released on Thursday confirmed Eamonn Holmes' death, praising his curiosity, quick thinking, humour, and journalistic integrity.",
+    "I was part of the early days of TV-am, whereas Eamonn became a household name with the launch of GMTV in 1993. We only became colleagues when both joined GB News, marking a shared moment in our careers. Eamonn represented a generation of broadcasters who saw television as more than just news and celebrity interviews."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-11T15:17:35+00:00",
+   "articleSources": [
+    {
+     "name": "HuffPost UK",
+     "url": "https://www.huffingtonpost.co.uk/entry/eamonn-holmes-dead-at-67_uk_6b1ac74de4b0043a1fe385c9"
+    },
+    {
+     "name": "GB News",
+     "url": "https://www.gbnews.com/opinion/eamonn-holmes-gb-news-tv-broadcaster-anne-diamond"
+    }
+   ],
+   "location": {
+    "label": "Belfast, Northern Ireland",
+    "shortLabel": "Belfast",
+    "lat": 54.5973,
+    "lng": -5.9301
+   },
+   "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/f27e/live/75c46ec0-f4bd-11f1-8195-9b194497d3ab.jpg",
+   "imageAlt": "Eamon Holmes holding a Bafta award and winking at the camera against a red background",
+   "imageCredit": "BBC News"
+  },
+  {
+   "id": "cyberattacks-disrupt-unemployment-portals-multiple-u-states",
+   "topic": "tech",
+   "source": "WITI - FOX 6 - Milwaukee",
+   "time": "10 Dec",
+   "url": "https://www.fox6now.com/news/ai-cyberattacks-hit-17-states-wisconsin-unemployment-portal-offline",
+   "headline": "Cyberattacks involving artificial intelligence disrupt unemployment portals in at least 17 U.S. states",
+   "summary": "AI-driven cyberattacks over the past six days have disabled unemployment portals in at least 17 states, with seven systems fully offline.",
+   "points": [],
+   "publishedLabel": "10 Dec 2026",
+   "article": [
+    "AI-driven cyberattacks over the past six days have disabled unemployment portals in at least 17 states, with seven systems fully offline. The Labor Department learned of the AI attacks during a Wednesday meeting with state officials, which began on Friday. Unemployment claims have surged from deceased individuals, and there have been unusual changes to claimants’ email and banking details.",
+    "A government official revealed that AI-based attacks began on Friday and have affected at least 17 states, impacting their unemployment systems. Officials observed a spike in claims from deceased individuals and a high number of unauthorized changes to claimants’ personal financial information."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-11T15:22:42+00:00",
+   "articleSources": [
+    {
+     "name": "WITI - FOX 6 - Milwaukee",
+     "url": "https://www.fox6now.com/news/ai-cyberattacks-hit-17-states-wisconsin-unemployment-portal-offline"
+    },
+    {
+     "name": "KDFW - Fox 4 - Dallas-Fort Worth",
+     "url": "https://www.fox4news.com/news/texas-takes-portal-offline-cyberattacks-hit-least-17-states-unemployment-systems"
+    }
+   ],
+   "image": "https://i.guim.co.uk/img/media/697287ad65a94b018a7a6cbe5c3b567531f1426a/26_0_6405_5125/master/6405.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=abef381a14c5480b0fb6df5e7a17c7c1",
+   "imageAlt": "Cyberattacks disrupt unemployment portals in multiple U.S. states",
+   "imageCredit": "The Guardian",
+   "location": {
+    "label": "Austin, Texas, USA",
+    "shortLabel": "Texas",
+    "lat": 30.2672,
+    "lng": -97.7431
+   }
+  },
+  {
+   "id": "trumps-miami-g20-changing-gets-seat-table",
+   "topic": "world",
+   "source": "The Conversation UK",
+   "time": "10 Dec",
+   "url": "https://theconversation.com/trumps-miami-g20-is-changing-who-gets-a-seat-at-the-table-and-on-what-terms-298290",
+   "headline": "Trump’s Miami G20 is changing who gets a seat at the table – and on what terms",
+   "summary": "The participant list reveals significant shifts in global power dynamics, reflecting current geopolitical alignments.",
+   "points": [],
+   "publishedLabel": "10 Dec 2026",
+   "article": [
+    "The participant list reveals significant shifts in global power dynamics, reflecting current geopolitical alignments. Ukraine’s President Volodymyr Zelensky is notably absent, with Russian Foreign Minister Sergey Lavrov replacing President Vladimir Putin in attendance. Zelensky, who has attended G7 meetings since 2022, has only participated in one G20 event—a virtual address in Bali in November 2022.",
+    "President Donald Trump’s long-anticipated international summit at his South Florida club will finally take place next week as a G20 meeting, years after initial attempts during his first term. Critics who opposed Trump’s 2020 proposal to host a G7 summit at Doral now see the location as a secondary concern compared to the summit’s leadership composition."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-11T15:40:28+00:00",
+   "articleSources": [
+    {
+     "name": "The Conversation UK",
+     "url": "https://theconversation.com/trumps-miami-g20-is-changing-who-gets-a-seat-at-the-table-and-on-what-terms-298290"
+    },
+    {
+     "name": "Political Wire",
+     "url": "https://politicalwire.com/2026/12/11/trump-gets-his-doral-summit-at-last/"
+    }
+   ],
+   "location": {
+    "label": "Kyiv, Ukraine",
+    "shortLabel": "Ukraine",
+    "lat": 50.4501,
+    "lng": 30.5234
+   },
+   "image": "https://i.guim.co.uk/img/media/268238af3419ebf5c0badb29ccc74fd6be2b7763/764_0_6880_5504/master/6880.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=d36346e657149033b4df2ea823ea1e3b",
+   "imageAlt": "Trump’s Miami G20 is changing who gets a seat at the table – and on what terms",
+   "imageCredit": "The Guardian"
+  },
+  {
+   "id": "canada-creating-full-fledged-foreign-spy-service",
+   "topic": "world",
+   "source": "The Hill",
+   "time": "10 Dec",
+   "url": "https://thehill.com/policy/international/6272139-carney-canada-foreign-spy-agency/",
+   "headline": "Carney says Canada to create foreign spy agency for the first time",
+   "summary": "Canadian Prime Minister Mark Carney announced Canada will establish its first foreign spy agency, comparable to the CIA or UK’s MI6.",
+   "points": [],
+   "publishedLabel": "10 Dec 2026",
+   "article": [
+    "Canadian Prime Minister Mark Carney announced Canada will establish its first foreign spy agency, comparable to the CIA or UK’s MI6. Carney stated that anticipating emerging threats is vital for Canada’s strategic autonomy in a more divided global landscape.",
+    "Canada will launch its first foreign spy agency to determine its own destiny, Carney said, amid growing geopolitical instability and a lack of independent intelligence capabilities. Carney revealed Canada is the only G7 nation without a foreign spy service, marking a shift toward greater strategic independence."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-11T15:40:53+00:00",
+   "articleSources": [
+    {
+     "name": "The Hill",
+     "url": "https://thehill.com/policy/international/6272139-carney-canada-foreign-spy-agency/"
+    },
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/world/2026/dec/10/canada-launches-first-foreign-spy-agency"
+    }
+   ],
+   "location": {
+    "label": "London, UK",
+    "shortLabel": "London",
+    "lat": 51.5072,
+    "lng": -0.1276
+   },
+   "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/127b/live/d3143f90-f4ba-11f1-adce-d13ac0b54061.jpg",
+   "imageAlt": "An image of Mark Carney speaking at a podium. Behind him are two out of focus Canadianf flags. He has short grey hair and blue eyes, and is wearing a black suit and a deep burgundy tie.",
+   "imageCredit": "BBC News"
+  },
+  {
+   "id": "hargreaves-lansdown-suffers-cyber-attack-exposing-customer",
+   "topic": "finance",
+   "source": "The Guardian",
+   "time": "10 Dec",
+   "url": "https://www.theguardian.com/business/2026/dec/10/hargreaves-lansdown-hack-are-customers-money-and-data-safe",
+   "headline": "Hargreaves Lansdown hack: are customers’ money and data safe?",
+   "summary": "Hackers have obtained sensitive data including birthdates, national insurance numbers, contact details, and account balances, raising concerns about potential fraud.",
+   "points": [],
+   "publishedLabel": "10 Dec 2026",
+   "article": [
+    "Hackers have obtained sensitive data including birthdates, national insurance numbers, contact details, and account balances, raising concerns about potential fraud.",
+    "Over two million Hargreaves Lansdown clients have had their data stolen following a cyber-attack revealed on 9 December. Hargreaves Lansdown confirms that client funds and investments are secure, with no evidence of bank details, identity documents, or passwords being compromised. The company states the incident is contained, no ongoing unauthorized access exists, additional security measures have been implemented, and authorities have been notified."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-11T15:20:24+00:00",
+   "articleSources": [
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/business/2026/dec/10/hargreaves-lansdown-hack-are-customers-money-and-data-safe"
+    },
+    {
+     "name": "MoneyWeek",
+     "url": "https://moneyweek.com/personal-finance/hargreaves-lansdown-cyber-attack-are-you-safe"
+    }
+   ],
+   "location": {
+    "label": "London, UK",
+    "shortLabel": "London",
+    "lat": 51.5072,
+    "lng": -0.1276
+   },
+   "image": "https://i.guim.co.uk/img/media/6830d0aecc723285a68d2fd2e0a32140c9b0c1d8/0_0_4083_3267/master/4083.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=e47d03ec93e48bb002374ffc90073fdc",
+   "imageAlt": "Hargreaves Lansdown suffers cyber-attack exposing customer data",
+   "imageCredit": "The Guardian"
+  },
+  {
+   "id": "saudi-crown-prince-cancels-g20-summit-participation",
+   "topic": "world",
+   "source": "Fox News",
+   "time": "11 Dec",
+   "url": "https://www.foxnews.com/world/saudi-crown-prince-pulls-out-trump-miami-g20-summit-houthi-terror-attacks-rock-kingdom",
+   "headline": "Saudi Crown Prince Cancels G20 Summit Participation Amid Houthi Attacks",
+   "summary": "The crown prince will stay in Saudi Arabia to directly manage national security efforts, as confirmed by a statement shared with Fox News.",
+   "points": [],
+   "publishedLabel": "11 Dec 2026",
+   "article": [
+    "The crown prince will stay in Saudi Arabia to directly manage national security efforts, as confirmed by a statement shared with Fox News. Prince Mohammed bin Salman will remain in Saudi Arabia to personally lead security initiatives, as stated in an official message from the crown prince's office.",
+    "Saudi Arabia has intensified security around key locations, including Jeddah port, following renewed threats from the Houthis. Saudi Crown Prince Mohammed bin Salman has canceled his G20 participation to oversee domestic security, according to Al Arabiya, citing a senior Saudi official."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-11T15:44:21+00:00",
+   "articleSources": [
+    {
+     "name": "Fox News",
+     "url": "https://www.foxnews.com/world/saudi-crown-prince-pulls-out-trump-miami-g20-summit-houthi-terror-attacks-rock-kingdom"
+    },
+    {
+     "name": "Times of India",
+     "url": "https://timesofindia.indiatimes.com/world/middle-east/houthis-threaten-jeddah-port-urge-evacuation-as-saudi-arabia-steps-up-security-measures/articleshow/136655832.cms"
+    }
+   ],
+   "location": {
+    "label": "Tehran, Iran",
+    "shortLabel": "Iran",
+    "lat": 35.6892,
+    "lng": 51.389
+   },
+   "featured": false,
+   "image": "https://static.foxnews.com/foxnews.com/content/uploads/2026/09/trump-mohammed-bin-salman-white-house.jpg",
+   "imageAlt": "Mohammed bin Salman to skip Trump's G20 summit in Miami after Houthi attack",
+   "imageCredit": "Fox News"
+  },
+  {
+   "id": "maldives-declares-state-disaster-cyclone-kaani-approaches",
+   "topic": "world",
+   "source": "Dawn",
+   "time": "11 Dec",
+   "url": "https://www.dawn.com/news/2050532/maldives-hit-by-cyclone-for-first-time-in-150-years",
+   "headline": "Maldives declares state of disaster as Cyclone Kaani approaches",
+   "summary": "Cyclone Kaani entered the Maldives shortly after midnight, bringing heavy rain and strong sea swells to the central region, according to the meteorological service.",
+   "points": [],
+   "publishedLabel": "11 Dec 2026",
+   "article": [
+    "Cyclone Kaani entered the Maldives shortly after midnight, bringing heavy rain and strong sea swells to the central region, according to the meteorological service. The storm reached wind speeds of up to 128 km/h and was expected to move away by around 12:00 pm local time, the service reported. Roofs were torn off in central Thaa Atoll, which lay directly in the path of the cyclone, as reported by local media.",
+    "Residents and visitors were advised to stay indoors and avoid sea travel; some islanders were relocated to safer areas. Forecasters warned that Kaani, with winds up to 110 kph and stronger gusts, could bring heavy rainfall and coastal flooding, especially in central and southern atolls, within the next 24 hours. Seaplane services were suspended and the Maldivian Red Crescent released emergency instructions in nine languages for tourists and migrant workers."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-11T15:45:14+00:00",
+   "articleSources": [
+    {
+     "name": "Dawn",
+     "url": "https://www.dawn.com/news/2050532/maldives-hit-by-cyclone-for-first-time-in-150-years"
+    },
+    {
+     "name": "Mongabay",
+     "url": "https://news.mongabay.com/short-article/2026/12/maldives-president-declares-state-of-disaster-as-cyclone-kaani-approaches/"
+    }
+   ],
+   "location": {
+    "label": "New Delhi, India",
+    "shortLabel": "India",
+    "lat": 28.6139,
+    "lng": 77.209
+   },
+   "featured": false,
+   "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/86db/live/00417380-f50f-11f1-bf2b-fbca60bc3727.jpg",
+   "imageAlt": "People gather near the shore during high tide as cyclone Kaani approaches near Male, Maldives",
+   "imageCredit": "BBC News"
+  },
+  {
+   "id": "raskin-shinyhunters-fbi-hack-hit-judges-white",
+   "topic": "tech",
+   "source": "Slashdot",
+   "time": "10 Dec",
+   "url": "https://it.slashdot.org/story/26/12/10/1544202/fbi-hack-hit-more-than-100k-people-including-judges-white-house-staff?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+   "headline": "FBI Hack Hit More Than 100K People, Including Judges, White House Staff",
+   "summary": "A hacking group called ShinyHunters breached the FBI earlier this year, stealing sensitive data from over 100,000 individuals, including White House staff, federal judges, and congressional employees.",
+   "points": [],
+   "publishedLabel": "10 Dec 2026",
+   "article": [
+    "A hacking group called ShinyHunters breached the FBI earlier this year, stealing sensitive data from over 100,000 individuals, including White House staff, federal judges, and congressional employees. Rep. Jamie Raskin claims the actual number of affected individuals may be much higher and alleges FBI Director Kash Patel blocked documentation of a separate breach at the National Crime Information Center. Raskin stated in a letter to Kash Patel that the hack has severely compromised national security and public safety. FBI security clearance investigations are designed to identify vulnerabilities that foreign intelligence agencies could exploit.",
+    "Raskin linked the hacking incidents to Patel’s leadership, which coincided with a significant loss of experienced cyber workforce members. Raskin accused Patel of worsening FBI cyber vulnerabilities by removing experienced cyber agents to focus on immigration enforcement."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-11T15:32:36+00:00",
+   "articleSources": [
+    {
+     "name": "Slashdot",
+     "url": "https://it.slashdot.org/story/26/12/10/1544202/fbi-hack-hit-more-than-100k-people-including-judges-white-house-staff?utm_source=rss1.0mainlinkanon&utm_medium=feed"
+    },
+    {
+     "name": "Politico",
+     "url": "https://www.politico.com/live-updates/2026/12/10/congress/jamie-raskin-kash-patel-fbi-hacks-01203179"
+    }
+   ],
+   "location": {
+    "label": "Baltimore, Maryland, USA",
+    "shortLabel": "Baltimore",
+    "lat": 39.2904,
+    "lng": -76.6122
+   },
+   "image": "https://techcrunch.com/wp-content/uploads/2026/12/patel-2294916405.jpg?resize=1200,894",
+   "imageAlt": "Raskin says ShinyHunters’ FBI hack hit judges and White House staff",
+   "imageCredit": "TechCrunch"
+  },
+  {
+   "id": "zohran-mamdani-squares-off-amazon-bill",
+   "topic": "world",
+   "source": "BizPac Review",
+   "time": "10 Dec",
+   "url": "https://www.bizpacreview.com/2026/12/10/zohran-mamdani-squares-off-with-amazon-in-new-bill-1670701/",
+   "headline": "Zohran Mamdani squares off with Amazon in new bill",
+   "summary": "The Delivery Protection Act would cap the use of subcontracted firms by Amazon and similar companies for last-mile deliveries in the city, as reported by The Wall Street Journal.",
+   "points": [],
+   "publishedLabel": "10 Dec 2026",
+   "article": [
+    "The Delivery Protection Act would cap the use of subcontracted firms by Amazon and similar companies for last-mile deliveries in the city, as reported by The Wall Street Journal. Supporters claim the bill strengthens worker protections, while critics argue it may increase prices and harm small businesses. Mamdani criticized Jeff Bezos and Amazon for allegedly pressuring the city to ignore worker safety and street safety concerns.",
+    "USA Today labeled Mayor Mamdani’s push for the Delivery Protection Act as a 'socialist attack,' claiming it targets Amazon’s delivery model. Most drivers are employed by third-party trucking firms that act as intermediaries between Amazon and the drivers. Hundreds or thousands of small companies reportedly hire drivers on Amazon’s behalf, and Amazon is said to rely heavily on this complex subcontracting network."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-11T15:46:02+00:00",
+   "articleSources": [
+    {
+     "name": "BizPac Review",
+     "url": "https://www.bizpacreview.com/2026/12/10/zohran-mamdani-squares-off-with-amazon-in-new-bill-1670701/"
+    },
+    {
+     "name": "UnHerd",
+     "url": "https://unherd.com/2026/12/mamdanis-righteous-war-on-amazon-tyranny/?edition=us"
+    }
+   ],
+   "location": {
+    "label": "Seattle, Washington, USA",
+    "shortLabel": "Seattle",
+    "lat": 47.6062,
+    "lng": -122.3321
+   },
+   "featured": false,
+   "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2022/10/06/5f5858ce-7d2e-4fc7-950d-3698ec746ee6/thumbnail/1200x630/7984f75ca7fb982a6f417a9acebcf228/hypatia-h-0ef6bfa230ec3fcbb64dd9dc0ef79102-h-0c664f5531da23753889c36b915f85ef.jpg",
+   "imageAlt": "Zohran Mamdani squares off with Amazon in new bill",
+   "imageCredit": "CBS News"
+  },
+  {
+   "id": "amazon-testing-mile-delivery-robots-texas",
+   "topic": "tech",
+   "source": "Freightwaves",
+   "time": "10 Dec",
+   "url": "https://www.freightwaves.com/news/amazon-testing-last-mile-delivery-robots-in-texas",
+   "headline": "Amazon testing last-mile delivery robots in Texas",
+   "summary": "Amazon announced in a Monday blog post that it is piloting delivery robots in Austin, Texas, through partnerships with local delivery contractors.",
+   "points": [],
+   "publishedLabel": "10 Dec 2026",
+   "article": [
+    "Amazon announced in a Monday blog post that it is piloting delivery robots in Austin, Texas, through partnerships with local delivery contractors. Amazon notes the robots are complex to fully develop, but believes they can reduce physical strain on delivery workers by transporting packages from vehicles to customer doors.",
+    "NBC News reports that four-legged delivery robots are now being deployed from Amazon trucks to customer front doors in Austin, Texas. Amazon is currently in an early testing phase for machines that transport packages from parked vehicles to customer doorsteps in Austin."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-11T15:48:45+00:00",
+   "articleSources": [
+    {
+     "name": "Freightwaves",
+     "url": "https://www.freightwaves.com/news/amazon-testing-last-mile-delivery-robots-in-texas"
+    },
+    {
+     "name": "End Time Headlines",
+     "url": "https://endtimeheadlines.org/2026/12/amazons-delivery-robots-start-rolling-around-austin/"
+    }
+   ],
+   "location": {
+    "label": "San Francisco Bay Area, USA",
+    "shortLabel": "California",
+    "lat": 37.4419,
+    "lng": -122.143
+   },
+   "featured": false,
+   "image": "https://www.freightwaves.com/wp-content/uploads/2026/12/10/Amazon-delivery-robot_1.jpg",
+   "imageAlt": "Amazon testing last-mile delivery robots in Texas",
+   "imageCredit": "Freightwaves"
+  },
+  {
+   "id": "strongest-meteor-shower-peaks-weekend-50-shooting",
+   "topic": "science",
+   "source": "ScienceDaily",
+   "time": "11 Dec",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261210215139.htm",
+   "headline": "The year’s strongest meteor shower peaks this weekend with up to 50 shooting stars an hour",
+   "summary": "The Geminid meteor shower will peak on December 13–14, offering up to 50 meteors per hour with minimal moonlight interference.",
+   "points": [],
+   "publishedLabel": "11 Dec 2026",
+   "article": [
+    "The Geminid meteor shower will peak on December 13–14, offering up to 50 meteors per hour with minimal moonlight interference. The Geminids originate from an asteroid, not a comet, making their source a cosmic enigma. Scientists believe an ancient cosmic event may have created the debris that Earth encounters annually during December.",
+    "Earth annually passes through meteoroid streams typically linked to comets that have traveled through the inner solar system. As comets approach the sun, they shed dust that spreads along their orbit, forming a persistent dust trail that Earth intersects each year."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-11T15:18:13+00:00",
+   "articleSources": [
+    {
+     "name": "ScienceDaily",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261210215139.htm"
+    },
+    {
+     "name": "Space.com",
+     "url": "https://www.space.com/stargazing/meteor-showers/the-geminid-meteor-shower-is-a-cosmic-mystery-and-its-days-may-be-numbered"
+    }
+   ],
+   "location": {
+    "label": "San Francisco Bay Area, USA",
+    "shortLabel": "California",
+    "lat": 37.4419,
+    "lng": -122.143
+   },
+   "image": "https://www.sciencedaily.com/images/1920/brilliant-meteor-shower.webp",
+   "imageAlt": "The year’s strongest meteor shower peaks this weekend with up to 50 shooting stars an hour",
+   "imageCredit": "ScienceDaily"
+  }
+ ],
+ "OUTLETS": {
+  "ITV News": "LR",
+  "RTÉ News": "C",
+  "Euronews": "LL",
+  "Times Higher Education": "NR",
+  "ScienceDaily": "S",
+  "EconoTimes": "NC",
+  "LHCb paper (arXiv)": "P",
+  "Bloomberg": "LL",
+  "TechCrunch": "LL",
+  "Latin Times": "LL",
+  "The Tech Portal": "NC",
+  "IBTimes UK": "LL",
+  "ONS (official statistics)": "P",
+  "Al Jazeera English": "LL",
+  "CNN": "LL",
+  "CBC News": "LL",
+  "PBS NewsHour": "LL",
+  "Truthout": "L",
+  "Gizmodo": "L",
+  "Archaeology Magazine": "NC",
+  "Sci.News": "NC",
+  "Axios": "LL",
+  "Reuters": "C",
+  "CBS News": "LR",
+  "CNBC": "LL",
+  "The Daily Beast": "L",
+  "Townhall": "R",
+  "City AM": "NR",
+  "Central Banking": "NC",
+  "Bank of England (speech)": "P",
+  "Ukrainska Pravda": "LL",
+  "TVP World": "NR",
+  "Euromaidan Press": "NC",
+  "Popular Science": "S",
+  "New Atlas": "S",
+  "SciTechDaily": "S",
+  "Quartz": "LL",
+  "Daily Voice": "NC",
+  "Portsmouth News": "NC",
+  "BusinessCloud": "NC",
+  "The Irish News": "LL",
+  "BMA (union statement)": "P",
+  "Phys.org": "S",
+  "Sky & Telescope": "S",
+  "IntoMobile": "NC",
+  "Tesla North": "NC",
+  "NewsBytes": "NC",
+  "Express & Star": "NR",
+  "BBC News": "LL",
+  "The Guardian": "LL",
+  "Sky News": "C",
+  "The Telegraph": "R",
+  "Daily Mail": "R",
+  "Financial Times": "C",
+  "The Economist": "C",
+  "France 24": "C",
+  "DW News": "LL",
+  "Politico Europe": "LL",
+  "NPR": "LL",
+  "The New York Times": "LL",
+  "Fox News": "R",
+  "South China Morning Post": "LL",
+  "Times of India": "LR",
+  "MercoPress": "LL",
+  "Nature News": "S",
+  "New Scientist": "S",
+  "The Verge": "LL",
+  "Ars Technica": "C",
+  "Wired": "LL",
+  "MarketWatch": "LR",
+  "ABC News Australia": "LL",
+  "Techmeme": "NR",
+  "End Time Headlines": "LR",
+  "Political Wire": "C",
+  "Hindustan Times": "LL",
+  "Investing.com": "C",
+  "7NEWS": "C",
+  "The Hill": "C",
+  "BleepingComputer": "C",
+  "WGN News": "C",
+  "WANE - Fort Wayne News": "C",
+  "WFLA - Tampa Bay": "C",
+  "NewsNation": "LR",
+  "Greek Reporter": "R",
+  "Breitbart": "R",
+  "Middle East Eye": "LL",
+  "KSTP-TV": "C",
+  "MyNorthwest": "LR",
+  "CityNews Toronto": "C",
+  "CityNews Edmonton": "C",
+  "CityNews Halifax": "C",
+  "CityNews Vancouver": "C",
+  "CityNews - Winnipeg": "C",
+  "CityNews Montreal": "C",
+  "CityNews Kitchener": "C",
+  "CityNews Ottawa": "C",
+  "CityNews Calgary": "C",
+  "Dallas Express": "R",
+  "Daily Caller": "R",
+  "WJW - Cleveland News": "C",
+  "Global News": "LL",
+  "KTLA": "C",
+  "Legal Insurrection": "R",
+  "The West Australian": "LR",
+  "NBC News": "LL",
+  "Citizen Free Press": "R",
+  "The Journal": "LL",
+  "Washington Post": "LL",
+  "RedState": "R",
+  "Washington Examiner": "LR",
+  "The Hindu": "LL",
+  "Hot Air": "R",
+  "ABC News (US)": "LL",
+  "Washington's Top News (WTOP)": "C",
+  "Scientific American": "S",
+  "Tom's Hardware": "NR",
+  "Simon Willison": "NR",
+  "Live Science": "S",
+  "The Wall Street Journal": "LR",
+  "SiliconANGLE": "NR",
+  "Decrypt": "NR",
+  "The Information": "C",
+  "Slashdot": "NR",
+  "Japan Times": "C",
+  "GB News": "R",
+  "The Decoder": "NR",
+  "The Globe and Mail": "LR",
+  "Engadget": "LL",
+  "Nottinghamshire Post": "C",
+  "Wales Online": "LL",
+  "Evening Standard": "LR",
+  "The Straits Times": "LR",
+  "Irish Mirror": "LL",
+  "E! News": "C",
+  "India Today": "LR",
+  "Sydney Morning Herald": "LL",
+  "The Age": "LL",
+  "KTTV - Fox 11 - Los Angeles": "C",
+  "KTVU Fox 2": "C",
+  "The Post Millennial": "R",
+  "KABC - Los Angeles News": "C",
+  "American Wire News": "R",
+  "BizPac Review": "R",
+  "Taipei Times": "LL",
+  "Fast Company": "LL",
+  "The Conversation UK": "C",
+  "HuffPost UK": "NR",
+  "Investors Business Daily": "R",
+  "Inc.com": "C",
+  "Slate": "L",
+  "Digital Trends": "C",
+  "Fox Business": "LR",
+  "The Citizen": "LR",
+  "Armstrong Economics": "R",
+  "Yorkshire Post": "C",
+  "Conservative Review": "R",
+  "WFLD - Fox 32 - Chicago": "C",
+  "Channel 4 News": "NR",
+  "Al-Monitor": "LL",
+  "NDTV": "LR",
+  "Military.com": "C",
+  "Euractiv": "LL",
+  "i News": "LL",
+  "CNA": "C",
+  "SOFREP": "LR",
+  "Defense One": "C",
+  "The Sun": "R",
+  "The US Sun": "R",
+  "The Express Tribune": "C",
+  "Irish Independent": "LR",
+  "Rappler": "LL",
+  "KFGO - 790 AM - Fargo": "LR",
+  "Daily Mirror": "LL",
+  "Off The Press": "R",
+  "Livemint": "C",
+  "MoneyWeek": "NR",
+  "Naked Capitalism": "LL",
+  "Jacobin": "L",
+  "Times of Malta": "C",
+  "The Local France": "LL",
+  "Dawn": "LL",
+  "Android Authority": "NR",
+  "9to5Mac": "NR",
+  "ZDNET": "C",
+  "CNET": "C",
+  "The Hacker News": "NR",
+  "Daily Express": "R",
+  "Belfast Live": "C",
+  "Metro": "LL",
+  "Belfast Telegraph": "NR",
+  "The Sun - Nigeria": "LR",
+  "Guido Fawkes": "R",
+  "The Herald": "LL",
+  "Manchester Evening News": "LL",
+  "Hello Magazine": "C",
+  "Birmingham Mail": "LL",
+  "The Week UK": "L",
+  "9to5Google": "NR",
+  "Mother Jones": "LL",
+  "MacRumors": "NR",
+  "The New American": "R",
+  "Inside Climate News": "LL",
+  "New York Observer": "LR",
+  "Space.com": "S",
+  "Eos": "NR",
+  "How-To Geek": "C",
+  "Oilprice.com": "C",
+  "Medical Xpress": "S",
+  "MarketBeat": "C",
+  "The Next Web": "LL",
+  "The Rio Times": "LR",
+  "CoinDesk": "NR",
+  "The Block": "NR",
+  "Nautilus": "S",
+  "Big Think": "C",
+  "Toledo Blade": "LR",
+  "Mexico News Daily": "LL",
+  "New York Post": "LR",
+  "The Jerusalem Post": "LR",
+  "Mongabay": "LL",
+  "RNZ": "C",
+  "US Top News and Analysis": "LL",
+  "Institute for Government": "P",
+  "Toronto Sun": "R",
+  "This is Money": "LR",
+  "Benzinga": "C",
+  "Kiplinger": "C",
+  "Haaretz": "L",
+  "Derbyshire Live": "C",
+  "DublinLive": "C",
+  "WITI - FOX 6 - Milwaukee": "C",
+  "Bristol Post": "C",
+  "WOFL Fox 35 Orlando": "C",
+  "PlymouthLive": "C",
+  "Latest Science News -- ScienceDaily": "S",
+  "ABC7 New York": "C",
+  "Cointelegraph": "NR",
+  "Forbes": "C",
+  "Freightwaves": "NR",
+  "ONS": "P",
+  "Retail Gazette": "NR",
+  "SecurityWeek": "NR",
+  "ABC7chicago.com": "C",
+  "Indian Express": "LL",
+  "Premium Times": "LL",
+  "UnHerd": "LR",
+  "Powerline": "R",
+  "Mashable": "L",
+  "PCWorld": "NR",
+  "Irish Sun": "R",
+  "Seeking Alpha": "LR",
+  "Money Crashers": "C",
+  "SomersetLive": "C",
+  "Liverpool Echo": "C",
+  "Hull Daily Mail": "C",
+  "North Wales Live": "C",
+  "Gloucestershire Live": "C",
+  "Leicester Mercury": "LR",
+  "Spiked Magazine": "R",
+  "Electrek": "LL",
+  "InsideEVs": "LL",
+  "Motley Fool UK": "NR",
+  "Economic Times": "LR",
+  "Business Insider": "LL",
+  "Resolution Foundation": "NR",
+  "VnExpress International": "NR",
+  "Scroll.in": "LL",
+  "Time": "LL",
+  "Grist": "LL",
+  "Daily Maverick": "C",
+  "Environment + Energy – The Conversation": "C",
+  "The Scotsman": "C",
+  "The Register": "C",
+  "Finextra": "C",
+  "Smithsonian Magazine": "S",
+  "Computer Weekly": "NR",
+  "Tech.eu": "NR",
+  "Page Six": "LR",
+  "WTVT - Fox 13 - Tampa Bay": "C",
+  "Interesting Engineering": "S",
+  "Newstalk ZB": "LR",
+  "Iran International": "NR",
+  "LeedsLive": "C",
+  "Pulse": "NR",
+  "Retail Dive": "C",
+  "WNYW - Fox 5 -New York": "C",
+  "Mental Floss": "C",
+  "WPIX 11": "C",
+  "Winnipeg Free Press": "C",
+  "Las Vegas Review Journal": "LR",
+  "Colorado Springs Gazette": "LR",
+  "Manchester Union leader": "LR",
+  "KUSI-TV": "C",
+  "TechRadar": "NR",
+  "WTTG - Fox 5 - DC": "C",
+  "The Federalist": "R",
+  "Twitchy": "R",
+  "Bearing Arms": "R",
+  "Fortune": "LR",
+  "Newsweek": "LR",
+  "GeekWire": "C",
+  "The Guardian US": "LL",
+  "American Council on Science and Health (ACSH)": "LR",
+  "KSAZ - Fox 10 Phoenix": "C",
+  "Stoke-On-Trent Live": "C",
+  "Universe Today": "S",
+  "Irish Examiner": "LL",
+  "The Bulwark": "LR",
+  "The Conversation": "C",
+  "Hacker News": "LL",
+  "MakeUseOf": "C",
+  "Newsbusters": "R",
+  "Organiser": "R",
+  "The Record": "NR",
+  "Glasgow Live": "C",
+  "Villages-News": "LR",
+  "KDFW - Fox 4 - Dallas-Fort Worth": "C",
+  "Williamsport Sun-Gazette": "LR",
+  "Jewish News Syndicate": "LR",
+  "Independent Online": "C",
+  "GOV.UK": "P",
+  "Bangkok Post": "LR",
+  "WAGA - Fox 5 - Atlanta": "C",
+  "We Got This Covered": "C",
+  "Yonhap": "NR",
+  "B92": "R",
+  "Philippine Daily Inquirer": "LL",
+  "Denver Gazette": "LR",
+  "Nation (Kenya)": "LL",
+  "Press Gazette": "C",
+  "Christian Science Monitor": "C",
+  "Politico": "LL",
+  "Politics.co.uk": "LL",
+  "Edinburgh Live": "C",
+  "Marginal Revolution": "LR",
+  "MyLondon": "C",
+  "Carbon Brief": "S",
+  "404 Media": "LL",
+  "Visual Capitalist": "C",
+  "ScienceAlert": "S",
+  "Science News": "S",
+  "New Statesman": "L",
+  "Reason": "LR",
+  "Popular Mechanics": "S",
+  "Foreign Affairs": "C",
+  "STAT": "LL",
+  "Android Police": "NR",
+  "The New Yorker": "L",
+  "The Atlantic": "LL",
+  "WJBK - Fox 2 - Detroit": "C",
+  "The Pour Over": "LR",
+  "Novaya Gazeta Europe": "NR",
+  "ConservativeHome": "LR",
+  "NHS England": "P",
+  "Nursing Times": "NR",
+  "American Institute for Economic Research": "LR",
+  "Physics World": "NR",
+  "cybersecurity | TechCrunch": "LL",
+  "Western Standard": "R",
+  "Construction News": "NR",
+  "Wolf Street": "C",
+  "Supply Chain Dive": "C",
+  "Sifted": "NR",
+  "The Jewish Press": "LR"
+ },
+ "QUESTIONABLE": [
+  "Breitbart",
+  "Economic Times",
+  "Fox News",
+  "GB News",
+  "Hindustan Times",
+  "NDTV",
+  "The Federalist"
+ ],
+ "COVERAGE": {
+  "gadi-eisenkot-becomes-israels-prime-minister-ousting": [
+   [
+    "Haaretz",
+    "9 Dec",
+    "https://www.haaretz.com/israel-news/elections/2026-12-09/ty-article-magazine/.premium/who-is-gadi-eisenkot-and-what-does-he-stand-for/000001a1-7dd5-dd27-a1ef-fff549640001",
+    "Who is Gadi Eisenkot and what does he stand for?"
+   ],
+   [
+    "RTÉ News",
+    "10 Dec",
+    "https://www.rte.ie/news/middle-east/2026/1210/1602396-israel-coalition/",
+    "Eisenkot dislodges Netanyahu to become Israeli PM"
+   ],
+   [
+    "CBS News",
+    "10 Dec",
+    "https://www.cbsnews.com/video/israel-could-soon-have-a-new-prime-minister-heres-what-to-know/",
+    "Israel could soon have a new prime minister. Here's what to know."
+   ],
+   [
+    "Euronews",
+    "10 Dec",
+    "https://www.euronews.com/2026/12/10/israeli-parliament-to-vote-on-new-government-that-could-replace-netanyahu",
+    "Gadi Eisenkot confirmed as Israel's prime minister with Netanyahu ousted"
+   ],
+   [
+    "Hindustan Times",
+    "10 Dec",
+    "https://www.hindustantimes.com/world-news/gadi-eisenkot-vows-to-heal-israels-divide-netanyahu-set-for-exit-as-pm-101796923105080.html",
+    "Gadi Eisenkot vows to heal Israel's divide, Netanyahu set for exit as PM"
+   ],
+   [
+    "Channel 4 News",
+    "10 Dec",
+    "https://www.channel4.com/news/will-a-new-government-in-israel-turn-a-corner-or-destabilise-the-country",
+    "Will a new government in Israel turn a corner or destabilise the country?"
+   ],
+   [
+    "Fox News",
+    "10 Dec",
+    "https://www.foxnews.com/world/netanyahu-era-ends-gadi-eisenkot-becomes-israels-new-prime-minister",
+    "Netanyahu era ends for now as Gadi Eisenkot becomes Israel’s new prime minister"
+   ],
+   [
+    "Bloomberg",
+    "10 Dec",
+    "https://www.bloomberg.com/news/articles/2026-12-10/israel-s-eisenkot-unseats-netanyahu-after-hard-fought-vote",
+    "Israel’s Eisenkot Unseats Netanyahu After Hard-Fought Vote"
+   ],
+   [
+    "Jewish News Syndicate",
+    "10 Dec",
+    "https://www.jns.org/news/israel-news/edit-hold-hold-knesset-approves-eisenkot-government-ousting-netanyahu",
+    "Knesset approves Eisenkot government, ousting Netanyahu"
+   ],
+   [
+    "Western Standard",
+    "10 Dec",
+    "https://www.westernstandard.news/international/breaking-netanyahu-out-as-israeli-pm-eisenkot-to-become-new-pm/79487",
+    "UPDATED: Netanyahu out as Israeli PM, Eisenkot to become new PM"
+   ],
+   [
+    "GB News",
+    "10 Dec",
+    "https://www.gbnews.com/news/world/benjamin-netanyahu-ousted-israel-pm-knesset-vote",
+    "Israel's Benjamin Netanyahu ousted as PM after record-breaking spell in power"
+   ],
+   [
+    "Political Wire",
+    "10 Dec",
+    "https://politicalwire.com/2026/12/10/benjamin-netanyahu-ousted-in-israel/",
+    "Benjamin Netanyahu Ousted in Israel"
+   ],
+   [
+    "WANE - Fort Wayne News",
+    "10 Dec",
+    "https://www.wane.com/news/national-world/gadi-eisenkot-wins-vote-to-become-israels-prime-minister-unseating-benjamin-netanyahu/",
+    "Gadi Eisenkot wins vote to become Israel’s prime minister, unseating Benjamin Netanyahu"
+   ],
+   [
+    "PBS NewsHour",
+    "10 Dec",
+    "https://www.pbs.org/newshour/world/eisenkot-sworn-in-as-israels-next-prime-minister-after-winning-vote-in-parliament",
+    "Eisenkot sworn in as Israel's next prime minister after winning vote in parliament"
+   ],
+   [
+    "7NEWS",
+    "10 Dec",
+    "https://7news.com.au/news/israel/gadi-eisenkot-wins-parliamentary-support-to-replace-benjamin-netanyahu-as-israels-prime-minister-c-23283220",
+    "Gadi Eisenkot wins parliamentary support to oust Benjamin Netanyahu as Israel’s prime minister"
+   ],
+   [
+    "The Hill",
+    "10 Dec",
+    "https://thehill.com/policy/international/6272914-gadi-eisenkot-ousts-netanyahu-israel/",
+    "Netanyahu ousted as Eisenkot confirmed as Israel’s prime minister"
+   ],
+   [
+    "Breitbart",
+    "10 Dec",
+    "https://www.breitbart.com/politics/2026/12/10/gadi-eisenkot-becomes-israels-prime-minister-netanyahu-vows-to-topple-evil-and-dangerous-government/",
+    "Gadi Eisenkot Becomes Israel's Prime Minister — Netanyahu Vows to Topple 'Evil and Dangerous' Government"
+   ],
+   [
+    "Legal Insurrection",
+    "10 Dec",
+    "https://legalinsurrection.com/2026/12/gadi-eisenkot-wins-confidence-vote-becomes-israels-prime-minister/?utm_source=rss&utm_medium=rss&utm_campaign=gadi-eisenkot-wins-confidence-vote-becomes-israels-prime-minister",
+    "Gadi Eisenkot Wins Confidence Vote, Becomes Israel’s Prime Minister"
+   ],
+   [
+    "Al-Monitor",
+    "10 Dec",
+    "https://www.al-monitor.com/originals/2026/12/israeli-parliament-begins-vote-eisenkot-government-netanyahus-fate",
+    "Israeli parliament begins vote on Eisenkot government, Netanyahu's fate"
+   ],
+   [
+    "Toledo Blade",
+    "10 Dec",
+    "https://www.toledoblade.com/news/World/2026/12/10/gadi-eisenkot-wins-vote-israel-prime-minister-unseating-benjamin-netanyahu/stories/20261210098",
+    "Gadi Eisenkot wins vote to become Israel’s prime minister, unseating Benjamin Netanyahu"
+   ],
+   [
+    "Middle East Eye",
+    "10 Dec",
+    "https://www.middleeasteye.net/live-blog/live-blog-update/photos-israelis-react-after-new-eisenkot-government-after-parliaments",
+    "In photos: Israelis react after new Eisenkot government after parliament's vote"
+   ],
+   [
+    "WFLA - Tampa Bay",
+    "10 Dec",
+    "https://www.wfla.com/news/national/gadi-eisenkot-wins-vote-to-become-israels-prime-minister-unseating-benjamin-netanyahu/",
+    "Gadi Eisenkot wins vote to become Israel’s prime minister, unseating Benjamin Netanyahu"
+   ],
+   [
+    "WGN News",
+    "10 Dec",
+    "https://wgntv.com/news/international/gadi-eisenkot-wins-vote-to-become-israels-prime-minister-unseating-benjamin-netanyahu/",
+    "Gadi Eisenkot wins vote to become Israel’s prime minister, unseating Benjamin Netanyahu"
+   ],
+   [
+    "Conservative Review",
+    "10 Dec",
+    "https://www.conservativereview.com/netanyahu-ousted-from-power-as-gadi-eisenkot-becomes-israel-s-prime-minister-2678688817.html",
+    "Netanyahu OUSTED from power as Gadi Eisenkot becomes Israel's prime minister"
+   ],
+   [
+    "The New York Times",
+    "10 Dec",
+    "https://www.nytimes.com/2026/12/10/world/middleeast/eisenkot-speech-israel-parliament.html",
+    "Read Gadi Eisenkot’s Speech to Israel’s Parliament"
+   ],
+   [
+    "BBC News",
+    "10 Dec",
+    "https://www.bbc.co.uk/news/videos/cvx2x3ee98reo?at_medium=RSS&at_campaign=rss",
+    "Watch: Eisenkot is Israel's new PM, so what now for Netanyahu?"
+   ],
+   [
+    "Axios",
+    "10 Dec",
+    "https://www.axios.com/2026/12/10/israel-eisenkot-new-government-sworn-in",
+    "Eisenkot unseats Netanyahu to become Israeli prime minister"
+   ],
+   [
+    "Christian Science Monitor",
+    "10 Dec",
+    "https://www.csmonitor.com/World/Middle-East/2026/1210/eisenkot-israel-netanyahu-government-knesset?icid=rss",
+    "Pledging ‘healing’ and a new direction, Israel’s Eisenkot replaces Netanyahu"
+   ],
+   [
+    "Time",
+    "10 Dec",
+    "https://time.com/article/2026/12/10/gadi-eisenkot-ousts-netanyahu-winning-key-vote-to-become-israeli-prime-minister/",
+    "Gadi Eisenkot Ousts Benjamin Netanyahu to Become Israel’s Prime Minister"
+   ],
+   [
+    "The Journal",
+    "10 Dec",
+    "https://www.thejournal.ie/new-israeli-pm-gadi-eisenkot-7254059-Dec2026/",
+    "Israeli parliament approves Eisenkot as new prime minister, ousting Netanyahu"
+   ],
+   [
+    "The Guardian",
+    "10 Dec",
+    "https://www.theguardian.com/world/2026/dec/10/gadi-eisenkot-sworn-in-as-israel-pm-ousting-benjamin-netanyahu",
+    "Gadi Eisenkot sworn in as Israeli PM, ousting Benjamin Netanyahu"
+   ],
+   [
+    "The Conversation",
+    "10 Dec",
+    "https://theconversation.com/will-new-israeli-leader-gadi-eisenkot-give-the-stalled-gaza-peace-process-renewed-life-298361",
+    "Will new Israeli leader Gadi Eisenkot give the stalled Gaza peace process renewed life?"
+   ],
+   [
+    "The Jewish Press",
+    "10 Dec",
+    "https://jewishpress.com/knesset-approves-eisenkot-government-ousting-netanyahu/?utm_source=rss&utm_medium=rss&utm_campaign=knesset-approves-eisenkot-government-ousting-netanyahu",
+    "Knesset approves Eisenkot government, ousting Netanyahu"
+   ],
+   [
+    "Washington Post",
+    "11 Dec",
+    "https://www.washingtonpost.com/world/2026/12/10/israeli-parliament-expected-elevate-eisenkot-demote-netanyahu/",
+    "Netanyahu ousted as Israeli prime minister as lawmakers back Gadi Eisenkot"
+   ],
+   [
+    "Daily Maverick",
+    "11 Dec",
+    "https://www.dailymaverick.co.za/article/2026-12-11-israels-benjamin-netanyahu-ousted-by-ex-army-chief-gadi-eisenkot/",
+    "Knesset vote: Israel’s Benjamin Netanyahu ousted by ex-army chief Gadi Eisenkot"
+   ],
+   [
+    "Daily Mail",
+    "11 Dec",
+    "https://www.dailymail.com/news/article-16360729/Netanyahu-OUSTED-Long-serving-Israeli-Prime-Minister-Eisenkot.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+    "Netanyahu is OUSTED: Long-serving Israeli Prime Minister loses power to rival Eisenkot"
+   ],
+   [
+    "Newstalk ZB",
+    "11 Dec",
+    "https://www.newstalkzb.co.nz/news/world/eisenkot-ousts-netanyahu-as-pm-promising-new-chapter-for-israel/",
+    "Eisenkot ousts Netanyahu as PM, promising ‘new chapter’ for Israel"
+   ],
+   [
+    "Scroll.in",
+    "11 Dec",
+    "https://scroll.in/latest/1097687/israel-gadi-eisenkot-replaces-benjamin-netanyahu-as-prime-minister?utm_source=rss&utm_medium=public",
+    "Israel: Gadi Eisenkot replaces Benjamin Netanyahu as prime minister"
+   ],
+   [
+    "MercoPress",
+    "11 Dec",
+    "https://en.mercopress.com/2026/12/11/eisenkot-wins-knesset-confidence-vote-sending-netanyahu-into-opposition?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+    "Eisenkot wins Knesset confidence vote, sending Netanyahu into opposition"
+   ],
+   [
+    "The Hindu",
+    "11 Dec",
+    "https://www.thehindu.com/news/international/eisenkot-on-course-to-become-israel-pm-ousting-netanyahu/article71799726.ece",
+    "Eisenkot on course to become Israel PM, ousting Netanyahu"
+   ],
+   [
+    "Dawn",
+    "11 Dec",
+    "https://www.dawn.com/news/2050515/eisenkot-ousts-netanyahu-as-pm-promising-new-chapter-for-israel",
+    "Eisenkot ousts Netanyahu as PM, promising 'new chapter' for Israel"
+   ],
+   [
+    "NewsNation",
+    "11 Dec",
+    "https://www.newsnationnow.com/world/international-headlines/ap-israeli-parliament-set-to-vote-on-eisenkot-coalition-government-and-other-mideast-news/",
+    "Eisenkot wins vote to become Israel's new prime minister, and other Mideast news"
+   ],
+   [
+    "Financial Times",
+    "11 Dec",
+    "https://www.ft.com/content/4c46e87e-b154-4bf3-a4cf-644e8532f421?syn-25a6b1a6=1",
+    "Eisenkot replaces Netanyahu as Israel’s prime minister"
+   ],
+   [
+    "Times of Malta",
+    "11 Dec",
+    "https://timesofmalta.com/article/spain-likely-new-pm-vows-new-chapter-israel-eisenkot.1138426",
+    "Spain's likely new PM vows 'new chapter' with Israel under Eisenkot"
+   ],
+   [
+    "The Jerusalem Post",
+    "11 Dec",
+    "https://www.jpost.com/opinion/article-917861",
+    "Eisenkot's secret weapon: How Israel's new prime minister outplayed Netanyahu - opinion"
+   ],
+   [
+    "France 24",
+    "11 Dec",
+    "https://www.france24.com/en/video/20261211-gadi-eisenkot-becomes-israel-s-prime-minister-unseating-benjamin-netanyahu",
+    "Gadi Eisenkot becomes Israel’s prime minister, unseating Benjamin Netanyahu"
+   ],
+   [
+    "Greek Reporter",
+    "11 Dec",
+    "https://greekreporter.com/2026/12/11/netanyahu-ousted-eisenkot-becomes-israel-prime-minister/",
+    "Netanyahu Ousted as Gadi Eisenkot Becomes Israel’s Prime Minister"
+   ],
+   [
+    "CityNews Toronto",
+    "11 Dec",
+    "https://toronto.citynews.ca/2026/12/11/world-leaders-congratulate-israels-new-prime-minister-as-challenges-loom-on-his-first-day-in-office/",
+    "Eisenkot vows to ‘write a new chapter for Israel’ as world leaders congratulate him"
+   ],
+   [
+    "NDTV",
+    "11 Dec",
+    "https://www.ndtv.com/world-news/gadi-eisenkot-is-israels-new-pm-what-it-means-for-india-12448011#publisher=newsstand",
+    "Gadi Eisenkot Is Israel's New PM. What It Means For India"
+   ],
+   [
+    "CityNews Edmonton",
+    "11 Dec",
+    "https://edmonton.citynews.ca/2026/12/11/big-story-podcast-israel-after-netanyahu/",
+    "Israel after Netanyahu"
+   ],
+   [
+    "CityNews Halifax",
+    "11 Dec",
+    "https://halifax.citynews.ca/2026/12/11/big-story-podcast-israel-after-netanyahu/",
+    "Israel after Netanyahu"
+   ],
+   [
+    "CityNews Vancouver",
+    "11 Dec",
+    "https://vancouver.citynews.ca/2026/12/11/big-story-podcast-israel-after-netanyahu/",
+    "Israel after Netanyahu"
+   ],
+   [
+    "CityNews - Winnipeg",
+    "11 Dec",
+    "https://winnipeg.citynews.ca/2026/12/11/big-story-podcast-israel-after-netanyahu/",
+    "Israel after Netanyahu"
+   ],
+   [
+    "CityNews Montreal",
+    "11 Dec",
+    "https://montreal.citynews.ca/2026/12/11/big-story-podcast-israel-after-netanyahu/",
+    "Israel after Netanyahu"
+   ],
+   [
+    "CityNews Kitchener",
+    "11 Dec",
+    "https://kitchener.citynews.ca/2026/12/11/big-story-podcast-israel-after-netanyahu/",
+    "Israel after Netanyahu"
+   ],
+   [
+    "CityNews Ottawa",
+    "11 Dec",
+    "https://ottawa.citynews.ca/2026/12/11/big-story-podcast-israel-after-netanyahu/",
+    "Israel after Netanyahu"
+   ],
+   [
+    "CityNews Calgary",
+    "11 Dec",
+    "https://calgary.citynews.ca/2026/12/11/big-story-podcast-israel-after-netanyahu/",
+    "Israel after Netanyahu"
+   ],
+   [
+    "NBC News",
+    "11 Dec",
+    "https://www.today.com/video/gadi-eisenkot-becomes-israel-s-prime-minister-ousting-netanyahu-275093061525",
+    "Gadi Eisenkot Becomes Israel’s Prime Minister, Ousting Netanyahu"
+   ],
+   [
+    "ABC7chicago.com",
+    "11 Dec",
+    "https://abc7chicago.com/story/gadi-eisenkot-ousts-netanyahu-israeli-prime-minister/20143011/",
+    "Gadi Eisenkot ousts Netanyahu as Israeli prime minister"
+   ],
+   [
+    "ABC7 New York",
+    "11 Dec",
+    "https://abc7ny.com/story/gadi-eisenkot-ousts-netanyahu-israeli-prime-minister/20143011/",
+    "Gadi Eisenkot ousts Netanyahu as Israeli prime minister"
+   ],
+   [
+    "KABC - Los Angeles News",
+    "11 Dec",
+    "https://abc7.com/story/gadi-eisenkot-ousts-netanyahu-israeli-prime-minister/20143011/",
+    "Gadi Eisenkot ousts Netanyahu as Israeli prime minister"
+   ],
+   [
+    "The West Australian",
+    "11 Dec",
+    "https://thewest.com.au/politics/election/world-leaders-congratulate-israel-pm-as-challenges-loom-c-23288654",
+    "World leaders congratulate Israel PM as challenges loom"
+   ],
+   [
+    "CNBC",
+    "11 Dec",
+    "https://www.cnbc.com/2026/12/11/gadi-eisenkot-israel-prime-minister.html",
+    "Who is Gadi Eisenkot, Israel’s new prime minister?"
+   ],
+   [
+    "Washington's Top News (WTOP)",
+    "11 Dec",
+    "https://wtop.com/world/2026/12/world-leaders-congratulate-israels-new-prime-minister-as-challenges-loom-on-his-first-day-in-office/",
+    "Eisenkot vows to ‘write a new chapter for Israel’ as world leaders congratulate him"
+   ]
+  ],
+  "punch-orphaned-monkey-japan-stole-hearts-many": [
+   [
+    "The Express Tribune",
+    "11 Dec",
+    "https://tribune.com.pk/story/2645081/what-happened-to-punch-the-monkey-japanese-macaque-famous-for-his-orangutan-plushie-dies-aged-1",
+    "What happened to Punch the monkey? Japanese macaque, famous for his orangutan plushie, dies aged 1"
+   ],
+   [
+    "Economic Times",
+    "11 Dec",
+    "https://economictimes.indiatimes.com/news/international/world-news/viral-snow-monkey-punch-known-for-cuddling-a-stuffed-orangutan-dies/articleshow/136649254.cms",
+    "Punch, viral snow monkey, passes away"
+   ],
+   [
+    "NDTV",
+    "11 Dec",
+    "https://www.ndtv.com/world-news/baby-monkey-punch-global-internet-sensation-dies-in-japan-12449636#publisher=newsstand",
+    "Baby Monkey Punch, Global Internet Sensation, Dies In Japan"
+   ],
+   [
+    "GB News",
+    "11 Dec",
+    "https://www.gbnews.com/news/world/punch-the-monkey-dead-stuffed-orangutan-japan-news",
+    "Punch the baby monkey who formed heartwarming bond with cuddly toy orangutan dies in zoo"
+   ],
+   [
+    "South China Morning Post",
+    "11 Dec",
+    "https://www.scmp.com/news/asia/east-asia/article/3377754/japans-viral-baby-monkey-punch-dies",
+    "Japan’s viral baby monkey Punch dies"
+   ],
+   [
+    "RTÉ News",
+    "11 Dec",
+    "https://www.rte.ie/news/world/2026/1211/1602564-punch-monkey-japan/",
+    "Punch the monkey of viral internet fame dies in Japan"
+   ],
+   [
+    "Sydney Morning Herald",
+    "11 Dec",
+    "https://www.smh.com.au/world/asia/internet-star-punch-the-monkey-dies-at-japanese-zoo-20261211-p61lvt.html?ref=rss&utm_medium=rss&utm_source=rss_feed",
+    "Internet star Punch the monkey dies at Japanese zoo"
+   ],
+   [
+    "The Age",
+    "11 Dec",
+    "https://www.theage.com.au/world/asia/internet-star-punch-the-monkey-dies-at-japanese-zoo-20261211-p61lvt.html?ref=rss&utm_medium=rss&utm_source=rss_feed",
+    "Internet star Punch the monkey dies at Japanese zoo"
+   ],
+   [
+    "Japan Times",
+    "11 Dec",
+    "https://www.japantimes.co.jp/news/2026/12/11/japan/punch-monkey-dies/",
+    "Punch the viral monkey dies at the age of 1"
+   ],
+   [
+    "7NEWS",
+    "11 Dec",
+    "https://7news.com.au/news/world/viral-monkey-punch-dies-aged-one-at-japanese-zoo-c-23288277",
+    "Viral monkey Punch dies aged one at Japanese zoo"
+   ],
+   [
+    "The Sun",
+    "11 Dec",
+    "https://www.thesun.co.uk/news/41347221/punch-baby-monkey-death/",
+    "How did Punch the baby monkey die?"
+   ],
+   [
+    "The Journal",
+    "11 Dec",
+    "https://www.thejournal.ie/punch-the-monkey-death-7255195-Dec2026/",
+    "Punch the monkey, who went viral for holding an Orangutan plush toy, has died"
+   ],
+   [
+    "NewsNation",
+    "11 Dec",
+    "https://www.newsnationnow.com/world/punch-the-monkey-dies/",
+    "Punch the monkey, who found comfort in a stuffed toy, dies at 1"
+   ],
+   [
+    "Rappler",
+    "11 Dec",
+    "https://www.rappler.com/people/obituary/punch-monkey-dies/",
+    "Punch the monkey dies, Japan’s Ichikawa zoo says"
+   ],
+   [
+    "WFLA - Tampa Bay",
+    "11 Dec",
+    "https://www.wfla.com/news/world/punch-the-orphaned-monkey-known-for-cuddling-a-stuffed-orangutan-dies-japanese-zoo-says/",
+    "Punch, the orphaned monkey known for cuddling a stuffed orangutan, dies, Japanese zoo says"
+   ],
+   [
+    "The Guardian",
+    "11 Dec",
+    "https://www.theguardian.com/world/2026/dec/11/punch-the-monkey-dies-japan",
+    "Punch the monkey, who won hearts for bonding with cuddly toy, dies in Japan"
+   ],
+   [
+    "KSTP-TV",
+    "11 Dec",
+    "https://kstp.com/kstp-news/international/punch-the-orphaned-monkey-in-japan-that-moved-many-worldwide-has-died/",
+    "Punch, the orphaned monkey in Japan that moved many worldwide, has died"
+   ],
+   [
+    "CityNews Toronto",
+    "11 Dec",
+    "https://toronto.citynews.ca/2026/12/11/punch-the-orphaned-monkey-in-japan-that-stole-hearts-of-many-worldwide-has-died-zoo-officials/",
+    "Punch, the orphaned monkey in Japan that moved many worldwide, has died"
+   ],
+   [
+    "CityNews Edmonton",
+    "11 Dec",
+    "https://edmonton.citynews.ca/2026/12/11/punch-the-orphaned-monkey-in-japan-that-stole-hearts-of-many-worldwide-has-died-zoo-officials/",
+    "Punch, the orphaned monkey in Japan that stole hearts of many worldwide, has died: zoo officials"
+   ],
+   [
+    "CityNews Halifax",
+    "11 Dec",
+    "https://halifax.citynews.ca/2026/12/11/punch-the-orphaned-monkey-in-japan-that-stole-hearts-of-many-worldwide-has-died-zoo-officials/",
+    "Punch, the orphaned monkey in Japan that stole hearts of many worldwide, has died: zoo officials"
+   ],
+   [
+    "CityNews Vancouver",
+    "11 Dec",
+    "https://vancouver.citynews.ca/2026/12/11/punch-the-orphaned-monkey-in-japan-that-stole-hearts-of-many-worldwide-has-died-zoo-officials/",
+    "Punch, the orphaned monkey in Japan that stole hearts of many worldwide, has died: zoo officials"
+   ],
+   [
+    "CityNews - Winnipeg",
+    "11 Dec",
+    "https://winnipeg.citynews.ca/2026/12/11/punch-the-orphaned-monkey-in-japan-that-stole-hearts-of-many-worldwide-has-died-zoo-officials/",
+    "Punch, the orphaned monkey in Japan that stole hearts of many worldwide, has died: zoo officials"
+   ],
+   [
+    "CityNews Kitchener",
+    "11 Dec",
+    "https://kitchener.citynews.ca/2026/12/11/punch-the-orphaned-monkey-in-japan-that-stole-hearts-of-many-worldwide-has-died-zoo-officials/",
+    "Punch, the orphaned monkey in Japan that stole hearts of many worldwide, has died: zoo officials"
+   ],
+   [
+    "CityNews Ottawa",
+    "11 Dec",
+    "https://ottawa.citynews.ca/2026/12/11/punch-the-orphaned-monkey-in-japan-that-stole-hearts-of-many-worldwide-has-died-zoo-officials/",
+    "Punch, the orphaned monkey in Japan that stole hearts of many worldwide, has died: zoo officials"
+   ],
+   [
+    "CityNews Calgary",
+    "11 Dec",
+    "https://calgary.citynews.ca/2026/12/11/punch-the-orphaned-monkey-in-japan-that-stole-hearts-of-many-worldwide-has-died-zoo-officials/",
+    "Punch, the orphaned monkey in Japan that stole hearts of many worldwide, has died: zoo officials"
+   ],
+   [
+    "WJW - Cleveland News",
+    "11 Dec",
+    "https://fox8.com/news/punch-the-orphaned-monkey-in-japan-that-moved-many-worldwide-has-died-zoo-officials-say/",
+    "Punch, the orphaned monkey in Japan that moved many worldwide, has died, zoo officials say"
+   ],
+   [
+    "The Hindu",
+    "11 Dec",
+    "https://www.thehindu.com/news/international/baby-monkey-punch-global-internet-sensation-dies-in-japan-zoo/article71803566.ece",
+    "Baby monkey Punch, global internet sensation, dies in Japan: zoo"
+   ],
+   [
+    "The New York Times",
+    "11 Dec",
+    "https://www.nytimes.com/2026/12/11/world/asia/japan-punch-monkey-dead.html",
+    "Punch, the Lonely Monkey Who Won Global Fame, Has Died"
+   ],
+   [
+    "The West Australian",
+    "11 Dec",
+    "https://thewest.com.au/news/animals/punch-the-beloved-toy-clutching-monkey-dies-in-japan-c-23288385",
+    "Punch the beloved toy-clutching monkey dies in Japan"
+   ],
+   [
+    "WPIX 11",
+    "11 Dec",
+    "https://pix11.com/news/us-world-news/punch-orphaned-monkey-in-japan-that-moved-many-worldwide-has-died/",
+    "Punch, orphaned monkey in Japan that moved many worldwide, has died"
+   ],
+   [
+    "Liverpool Echo",
+    "11 Dec",
+    "https://www.liverpoolecho.co.uk/news/uk-world-news/punch-monkey-dies-after-melting-35041882",
+    "'Punch' the monkey dies after melting hearts with cuddly orangutan"
+   ],
+   [
+    "Times of Malta",
+    "11 Dec",
+    "https://timesofmalta.com/article/baby-monkey-punch-global-internet-sensation-dies-japan.1138431",
+    "Baby monkey Punch, global internet sensation, dies in Japan"
+   ],
+   [
+    "E! News",
+    "11 Dec",
+    "https://www.eonline.com/news/1438764/punch-the-monkey-dies-at-12-months?cmpid=rss-syndicate-genericrss-us-top_stories",
+    "Punch the Monkey Dies at 16 Months"
+   ],
+   [
+    "VnExpress International",
+    "11 Dec",
+    "https://e.vnexpress.net/news/news/punch-the-baby-monkey-who-clung-to-an-ikea-stuffed-orangutan-dies-at-1-5155173.html",
+    "Punch, the baby monkey who clung to an IKEA stuffed orangutan, dies at 1"
+   ],
+   [
+    "Mashable",
+    "11 Dec",
+    "https://mashable.com/life/punch-the-monkey-died",
+    "Punch the Monkey has died, and the internet is not OK"
+   ],
+   [
+    "KTLA",
+    "11 Dec",
+    "https://ktla.com/news/punch-orphaned-monkey-in-japan-has-died/",
+    "Punch, orphaned monkey in Japan that moved many worldwide, has died"
+   ],
+   [
+    "Washington Post",
+    "11 Dec",
+    "https://www.washingtonpost.com/world/2026/12/11/punch-monkey-who-captured-hearts-around-world-dies-japan/",
+    "Punch the monkey, who captured hearts around the world, dies in Japan"
+   ],
+   [
+    "Belfast Telegraph",
+    "11 Dec",
+    "https://www.belfasttelegraph.co.uk/news/world-news/punch-the-orphaned-monkey-who-became-a-social-media-star-dies-in-japanese-zoo/a/166006922.html",
+    "Punch, the orphaned monkey who became a social media star, dies in Japanese zoo"
+   ],
+   [
+    "BBC News",
+    "11 Dec",
+    "https://www.bbc.co.uk/news/articles/c3y0x4zqzrplo?at_medium=RSS&at_campaign=rss",
+    "Punch, the internet-famous monkey, dies aged one at Japanese zoo"
+   ],
+   [
+    "Toronto Sun",
+    "11 Dec",
+    "https://torontosun.com/news/world/baby-monkey-punch-dies",
+    "Beloved baby monkey Punch, who became viral sensation, dies"
+   ],
+   [
+    "ABC7chicago.com",
+    "11 Dec",
+    "https://abc7chicago.com/story/punch-monkey-dies-age-1-months-melting-hearts-online/20146047/",
+    "Punch the monkey dies at age 1, months after melting hearts online"
+   ],
+   [
+    "ABC7 New York",
+    "11 Dec",
+    "https://abc7ny.com/story/punch-monkey-dies-age-1-months-melting-hearts-online/20146047/",
+    "Punch the monkey dies at age 1, months after melting hearts online"
+   ],
+   [
+    "KABC - Los Angeles News",
+    "11 Dec",
+    "https://abc7.com/story/punch-monkey-dies-age-1-months-melting-hearts-online/20146047/",
+    "Punch the monkey dies at age 1, months after melting hearts online"
+   ],
+   [
+    "ABC News (US)",
+    "11 Dec",
+    "https://abcnews.com/International/punch-monkey-dies-japan-zoo-treated-suspected-parasitic/story?id=138841153",
+    "Punch the monkey dies at Japan zoo while being treated for parasitic infection"
+   ],
+   [
+    "Phys.org",
+    "11 Dec",
+    "https://phys.org/news/2026-12-baby-monkey-global-internet-sensation.html",
+    "Baby monkey Punch, global internet sensation, dies in Japan"
+   ],
+   [
+    "Las Vegas Review Journal",
+    "11 Dec",
+    "https://www.reviewjournal.com/news/nation-and-world/punch-the-orphaned-monkey-that-moved-many-worldwide-has-died-3925654/",
+    "Punch, the orphaned monkey that moved many worldwide, has died"
+   ],
+   [
+    "Daily Mail",
+    "11 Dec",
+    "https://www.dailymail.com/news/article-16362109/Punch-monkey-dies-Japanese-zoo.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+    "Punch the monkey - who went viral after his mother rejected him and he had just a cuddly toy for company - dies aged one in Japanese animal hospital"
+   ],
+   [
+    "WGN News",
+    "11 Dec",
+    "https://wgntv.com/news/international/ap-international/ap-punch-the-orphaned-monkey-in-japan-that-moved-many-worldwide-has-died-zoo-officials-say/",
+    "Punch, the orphaned monkey in Japan that moved many worldwide, has died"
+   ],
+   [
+    "Off The Press",
+    "11 Dec",
+    "https://offthepress.com/r/191649?c=rss",
+    "Punch the viral snow monkey dies at age 1"
+   ],
+   [
+    "CBS News",
+    "11 Dec",
+    "https://www.cbsnews.com/video/punch-the-monkey-dies-in-japan-zoo-says/",
+    "Punch the monkey dies in Japan, zoo says"
+   ]
+  ],
+  "strongest-meteor-shower-peaks-weekend-50-shooting": [
+   [
+    "Space.com",
+    "10 Dec",
+    "https://www.space.com/stargazing/meteor-showers/the-geminid-meteor-shower-is-a-cosmic-mystery-and-its-days-may-be-numbered",
+    "The Geminid meteor shower is a cosmic mystery — and its days may be numbered"
+   ],
+   [
+    "RNZ",
+    "10 Dec",
+    "https://www.rnz.co.nz/news/science-and-technology/3160353/the-upcoming-meteor-shower-that-s-worth-being-late-to-work-for",
+    "The upcoming meteor shower that's worth being late to work for"
+   ],
+   [
+    "Time",
+    "11 Dec",
+    "https://time.com/article/2026/12/11/geminid-meteor-shower-when-how-to-watch/",
+    "One of the Best Meteor Showers of the Year Is Peaking Soon. Here's How to Watch It"
+   ],
+   [
+    "ScienceDaily",
+    "11 Dec",
+    "https://www.sciencedaily.com/releases/2026/12/261210215139.htm",
+    "The year’s strongest meteor shower peaks this weekend with up to 50 shooting stars an hour"
+   ],
+   [
+    "New Scientist",
+    "11 Dec",
+    "https://www.newscientist.com/article/2603658-spectacular-geminid-meteor-shower-will-peak-in-intensity-this-weekend/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+    "Spectacular Geminid meteor shower will peak in intensity this weekend"
+   ],
+   [
+    "Universe Today",
+    "11 Dec",
+    "https://www.universetoday.com/articles/from-frost-to-fire-catching-the-december-2026-geminid-meteors",
+    "From Frost to Fire: Catching the December 2026 Geminid Meteors"
+   ]
+  ],
+  "don-mclean-known-american-pie-dies-aged": [
+   [
+    "RTÉ News",
+    "10 Dec",
+    "https://www.rte.ie/entertainment/2026/1210/1602531-don-mclean-american-pie-singer-dies-at-81/",
+    "Don McLean, American Pie singer, dies aged 81"
+   ],
+   [
+    "KTLA",
+    "10 Dec",
+    "https://ktla.com/entertainment/american-pie-singer-don-mclean-dies-at-81/",
+    "'American Pie' singer Don McLean dies at 81"
+   ],
+   [
+    "The Post Millennial",
+    "10 Dec",
+    "https://thepostmillennial.com/culture/breaking-american-pie-singer-songwriter-don-mclean-dead-at-81",
+    "BREAKING: 'American Pie' singer-songwriter Don McLean dead at 81"
+   ],
+   [
+    "GB News",
+    "10 Dec",
+    "https://www.gbnews.com/celebrity/don-mclean-dead-american-pie-singer-dies-81-cardiac-arrest",
+    "American Pie singer Don McLean dies aged 81 after cardiac arrest"
+   ],
+   [
+    "Hull Daily Mail",
+    "10 Dec",
+    "https://www.hulldailymail.co.uk/news/celebs-tv/american-pie-singer-don-mclean-11275347",
+    "American Pie singer Don McLean dies aged 81"
+   ],
+   [
+    "RNZ",
+    "10 Dec",
+    "https://www.rnz.co.nz/life/music/american-pie-singer-don-mclean-has-died-aged-81",
+    "'American Pie' singer Don McLean dies at age 81"
+   ],
+   [
+    "Hot Air",
+    "10 Dec",
+    "https://hotair.com/headlines/2026/12/10/the-music-died-don-mcclean-dead-at-81-n3821806",
+    "The Music Died - Don McLean Dead at 81"
+   ],
+   [
+    "RedState",
+    "10 Dec",
+    "https://redstate.com/wardclark/2026/12/10/the-day-the-music-died-rip-don-mclean-1945-2026-n2210357",
+    "The Day the Music Died: RIP Don McLean, 1945-2026"
+   ],
+   [
+    "7NEWS",
+    "10 Dec",
+    "https://7news.com.au/entertainment/celebrity/american-pie-singer-songwriter-don-mclean-dies-at-81-c-23283665",
+    "American Pie singer-songwriter Don McLean dies at 81: ‘Musical genius’"
+   ],
+   [
+    "Breitbart",
+    "10 Dec",
+    "https://www.breitbart.com/entertainment/2026/12/10/don-mclean-american-pie-singer-songwriter-dies-at-81/",
+    "Don McLean, 'American Pie' Singer-Songwriter, Dies at 81"
+   ],
+   [
+    "WFLA - Tampa Bay",
+    "10 Dec",
+    "https://www.wfla.com/news/national/don-mclean-who-wrote-the-masterpiece-eulogy-american-pie-dies-at-81/",
+    "Don McLean, who wrote the masterpiece eulogy 'American Pie,' dies at 81"
+   ],
+   [
+    "The Herald",
+    "10 Dec",
+    "https://www.heraldscotland.com/news/26808763.american-pie-singer-don-mclean-dies-aged-81/?ref=rss",
+    "American Pie singer Don McLean dies aged 81"
+   ],
+   [
+    "Marginal Revolution",
+    "10 Dec",
+    "https://marginalrevolution.com/marginalrevolution/2026/12/the-day-the-music-died-don-mclean-rip.html?utm_source=rss&utm_medium=rss&utm_campaign=the-day-the-music-died-don-mclean-rip",
+    "The day the music died…Don McLean, RIP"
+   ],
+   [
+    "PBS NewsHour",
+    "10 Dec",
+    "https://www.pbs.org/newshour/arts/don-mclean-who-penned-the-masterpiece-eulogy-american-pie-dies-at-81",
+    "Don McLean, who penned the masterpiece eulogy 'American Pie,' dies at 81"
+   ],
+   [
+    "Toledo Blade",
+    "10 Dec",
+    "https://www.toledoblade.com/news/deaths/2026/12/10/don-mclean-masterpiece-eulogy-american-pie-dies-81/stories/20261210108",
+    "Don McLean, who wrote the masterpiece eulogy 'American Pie,' dies at 81"
+   ],
+   [
+    "The Journal",
+    "10 Dec",
+    "https://www.thejournal.ie/us-singer-songwriter-don-mclean-dies-aged-81-7254977-Dec2026/",
+    "Don McLean, singer-songwriter behind hits American Pie and Vincent, has died aged 81"
+   ],
+   [
+    "Conservative Review",
+    "10 Dec",
+    "https://www.conservativereview.com/legendary-american-pie-singer-songwriter-don-mclean-dies-at-age-81-2678689616.html",
+    "Legendary 'American Pie' singer-songwriter Don McLean dies at age 81"
+   ],
+   [
+    "WGN News",
+    "10 Dec",
+    "https://wgntv.com/news/the-weekender/ap-don-mclean-who-wrote-the-masterpiece-eulogy-american-pie-dies-at-81/",
+    "Don McLean, who wrote the masterpiece eulogy 'American Pie,' dies at 81"
+   ],
+   [
+    "Citizen Free Press",
+    "10 Dec",
+    "https://citizenfreepress.com/breaking/don-mclean-passes-away-at-81/",
+    "Don McLean passes away at 81."
+   ],
+   [
+    "E! News",
+    "11 Dec",
+    "https://www.eonline.com/news/1438757/don-mcleans-girlfriend-paris-dylan-mourns-his-death-due-to-cardiac-arrest?cmpid=rss-syndicate-genericrss-us-top_stories",
+    "Don McLean's Girlfriend Paris Dylan, 32, Reacts to His Death at 81"
+   ],
+   [
+    "NBC News",
+    "11 Dec",
+    "https://www.nbcnews.com/nightly-news/video/singer-songwriter-don-mclean-dies-at-81-275075141963",
+    "Singer-songwriter Don McLean dies at 81"
+   ],
+   [
+    "KUSI-TV",
+    "11 Dec",
+    "https://fox5sandiego.com/news/world-news/ap-international/ap-don-mclean-who-wrote-the-masterpiece-eulogy-american-pie-dies-at-81/",
+    "Don McLean, who wrote the masterpiece eulogy 'American Pie,' dies at 81"
+   ],
+   [
+    "The Express Tribune",
+    "11 Dec",
+    "https://tribune.com.pk/story/2645065/bye-bye-american-pie-singer-don-mclean-has-died",
+    "'Bye bye, American Pie' singer Don McLean has died"
+   ],
+   [
+    "Scroll.in",
+    "11 Dec",
+    "https://scroll.in/latest/1097689/singer-don-mclean-known-for-hit-song-american-pie-dies-at-81?utm_source=rss&utm_medium=public",
+    "Singer Don McLean, known for hit song ‘American Pie’, dies at 81"
+   ],
+   [
+    "HuffPost UK",
+    "11 Dec",
+    "https://www.huffingtonpost.co.uk/entry/don-mclean-singer-songwriter-american-pie-dies_uk_6b1ba9f8e4b0043a1fe54350",
+    "Don McLean, American Pie And Vincent Singer, Dies Aged 81"
+   ],
+   [
+    "Daily Mail",
+    "11 Dec",
+    "https://www.dailymail.com/tvshowbiz/article-16361131/don-mclean-dead-81-american-pie-hit-cardiac-arrest.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+    "Don McLean dead at 81: American Pie hitmaker held historic half-century record that was broken by Taylor Swift"
+   ],
+   [
+    "Evening Standard",
+    "11 Dec",
+    "https://www.standard.co.uk/showbiz/celebrity-news/don-mclean-dave-davies-buddy-holly-california-palm-springs-b1308654.html",
+    "Tributes paid to ‘extraordinary talent’ Don McLean after singer dies aged 81"
+   ],
+   [
+    "Powerline",
+    "11 Dec",
+    "https://www.powerlineblog.com/archives/2026/12/don-mclean-american-high.php",
+    "Don McLean: American high"
+   ],
+   [
+    "Jewish News Syndicate",
+    "11 Dec",
+    "https://www.jns.org/feature/american-singer-don-mclean-a-lifelong-friend-of-israel",
+    "American singer Don McLean: a lifelong friend of Israel"
+   ]
+  ],
+  "trumps-miami-g20-changing-gets-seat-table": [
+   [
+    "The Conversation UK",
+    "10 Dec",
+    "https://theconversation.com/trumps-miami-g20-is-changing-who-gets-a-seat-at-the-table-and-on-what-terms-298290",
+    "Trump’s Miami G20 is changing who gets a seat at the table – and on what terms"
+   ],
+   [
+    "The Guardian",
+    "11 Dec",
+    "https://www.theguardian.com/world/2026/dec/11/andy-burnham-un-secretary-general-uae",
+    "Burnham expected to be drawn into battle over new UN secretary general"
+   ],
+   [
+    "Hindustan Times",
+    "11 Dec",
+    "https://www.hindustantimes.com/world-news/xi-jinping-pm-modi-set-for-trump-g20-summit-from-december-13-16-as-saudi-crown-prince-pulls-out-101796974844960.html",
+    "Xi, Modi set for Trump’s G20 summit from Dec 13-16 as Saudi Crown Prince pulls out"
+   ],
+   [
+    "Belfast Telegraph",
+    "11 Dec",
+    "https://www.belfasttelegraph.co.uk/news/world-news/china-confirms-xis-trip-to-g20-summit/a/165993464.html",
+    "China confirms Xi’s trip to G20 summit"
+   ],
+   [
+    "Political Wire",
+    "11 Dec",
+    "https://politicalwire.com/2026/12/11/trump-gets-his-doral-summit-at-last/",
+    "Trump Gets His Doral Summit at Last"
+   ],
+   [
+    "Bloomberg",
+    "11 Dec",
+    "https://www.bloomberg.com/news/features/2026-12-11/trump-s-doral-g20-summit-has-mayor-preparing-for-turnpike-shutdown-traffic",
+    "Trump's Doral G20 Summit Has Mayor Preparing for Turnpike Shutdown, Traffic"
+   ],
+   [
+    "The Straits Times",
+    "11 Dec",
+    "https://www.straitstimes.com/world/europe/burnham-will-use-g20-presidency-to-tell-moscow-hard-truths-uk-official",
+    "Burnham will use G20 presidency to tell Moscow hard truths - UK official"
+   ],
+   [
+    "Evening Standard",
+    "11 Dec",
+    "https://www.standard.co.uk/news/politics/andy-burnham-prime-minister-g20-miami-donald-trump-b1308662.html",
+    "Burnham ‘practising golf swing’ ahead of G20 summit hosted by Trump"
+   ],
+   [
+    "The Hill",
+    "11 Dec",
+    "https://thehill.com/policy/international/6273970-xi-jinping-to-attend-g20-summit-florida-trump/",
+    "China’s Xi to attend G20 in Miami"
+   ],
+   [
+    "DW News",
+    "11 Dec",
+    "https://www.dw.com/en/what-does-china-want-to-achieve-at-trump-s-g20-summit/a-80200191?maca=en-rss-en-world-4025-xml-mrss",
+    "What does China want to achieve at Trump's G20 summit?"
+   ],
+   [
+    "Off The Press",
+    "11 Dec",
+    "https://offthepress.com/r/191638?c=rss",
+    "Chinese President Xi to attend G20 summit in Miami on Trump's invitation"
+   ]
+  ],
+  "saudi-crown-prince-cancels-g20-summit-participation": [
+   [
+    "Washington Post",
+    "9 Dec",
+    "https://www.washingtonpost.com/world/2026/12/09/riyadh-landmark-kingdom-tower-damaged-houthi-attack/",
+    "A 99-story skyscraper is struck as Houthis attack symbols of Saudi power"
+   ],
+   [
+    "Citizen Free Press",
+    "9 Dec",
+    "https://citizenfreepress.com/breaking/houthi-missile-trikes-iconic-kingdom-tower-in-saudi-land/",
+    "Houthi missile strikes iconic Kingdom tower in Saudi land."
+   ],
+   [
+    "The Hindu",
+    "10 Dec",
+    "https://www.thehindu.com/news/international/houthi-media-say-saudis-hit-yemen-after-riyadh-tower-attack/article71801185.ece",
+    "Houthi media say Saudis hit Yemen after Riyadh tower attack"
+   ],
+   [
+    "RTÉ News",
+    "11 Dec",
+    "https://www.rte.ie/news/2026/1211/1602539-saudi-g20/",
+    "Saudi crown prince to miss G20 summit amid Houthi attacks"
+   ],
+   [
+    "Hindustan Times",
+    "11 Dec",
+    "https://www.hindustantimes.com/world-news/saudi-crown-prince-mohammed-bin-salman-cancels-g20-trip-to-us-as-houthi-attacks-disrupt-kingdom-101796955174998.html",
+    "Saudi Crown Prince Mohammed bin Salman cancels G20 trip to US as Houthi attacks disrupt kingdom"
+   ],
+   [
+    "Fox News",
+    "11 Dec",
+    "https://www.foxnews.com/world/saudi-crown-prince-pulls-out-trump-miami-g20-summit-houthi-terror-attacks-rock-kingdom",
+    "Saudi crown prince pulls out of Trump's Miami G20 summit as Houthi terror attacks rock kingdom"
+   ],
+   [
+    "Times of India",
+    "11 Dec",
+    "https://timesofindia.indiatimes.com/world/middle-east/houthis-threaten-jeddah-port-urge-evacuation-as-saudi-arabia-steps-up-security-measures/articleshow/136655832.cms",
+    "Houthis threaten Jeddah port, urge evacuation as Saudi steps up security measures"
+   ],
+   [
+    "KFGO - 790 AM - Fargo",
+    "11 Dec",
+    "https://kfgo.com/2026/12/11/yemens-houthis-threaten-saudi-capitals-towers-jeddah-port/",
+    "Yemen’s Houthis threaten Saudi capital’s towers, Jeddah port"
+   ],
+   [
+    "The Straits Times",
+    "11 Dec",
+    "https://www.straitstimes.com/world/middle-east/yemens-houthis-threaten-saudi-capitals-towers-jeddah-port",
+    "Yemen's Houthis threaten Saudi capital's towers, Jeddah port"
+   ]
+  ],
+  "maldives-declares-state-disaster-cyclone-kaani-approaches": [
+   [
+    "Mongabay",
+    "10 Dec",
+    "https://news.mongabay.com/short-article/2026/12/maldives-president-declares-state-of-disaster-as-cyclone-kaani-approaches/",
+    "Maldives president declares state of disaster as Cyclone Kaani approaches"
+   ],
+   [
+    "BBC News",
+    "11 Dec",
+    "https://www.bbc.co.uk/news/articles/cw8082m5ydx7o?at_medium=RSS&at_campaign=rss",
+    "Cyclone lashes Maldives after triggering floods in Sri Lanka"
+   ],
+   [
+    "Hindustan Times",
+    "11 Dec",
+    "https://www.hindustantimes.com/world-news/cyclone-kaani-hits-maldives-first-cyclonic-storm-in-island-nation-in-150-years-buildings-damaged-101796961600908.html",
+    "Cyclone Kaani hits Maldives, first cyclonic storm in island nation in 150 years; buildings damaged"
+   ],
+   [
+    "Dawn",
+    "11 Dec",
+    "https://www.dawn.com/news/2050532/maldives-hit-by-cyclone-for-first-time-in-150-years",
+    "Maldives hit by cyclone for first time in 150 years"
+   ],
+   [
+    "The West Australian",
+    "11 Dec",
+    "https://thewest.com.au/news/weather/cyclone-makes-rare-direct-hit-on-maldives-c-23287596",
+    "Cyclone makes rare direct hit on Maldives"
+   ],
+   [
+    "VnExpress International",
+    "11 Dec",
+    "https://e.vnexpress.net/news/news/environment/maldives-shuts-schools-halts-tourism-operations-ahead-of-first-cyclone-in-150-years-5155070.html",
+    "Maldives shuts schools, halts tourism operations ahead of first cyclone in 150 years"
+   ],
+   [
+    "The Hindu",
+    "11 Dec",
+    "https://www.thehindu.com/news/international/maldives-hit-by-cyclone-for-first-time-in-150-years/article71802911.ece",
+    "Maldives hit by cyclone for first time in 150 years"
+   ],
+   [
+    "Phys.org",
+    "11 Dec",
+    "https://phys.org/news/2026-12-rare-twin-cyclone-phenomenon-batters.html",
+    "Rare twin-cyclone phenomenon batters Maldives"
+   ],
+   [
+    "Daily Mail",
+    "11 Dec",
+    "https://www.dailymail.com/news/article-16362307/Brits-flee-Maldives-paradise-destination-smashed-double-cyclone.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+    "Brits flee Maldives as paradise destination is smashed by double cyclone in first major storm to hit in 150 years"
+   ],
+   [
+    "The Sun",
+    "11 Dec",
+    "https://www.thesun.co.uk/news/41350129/brit-tourists-flee-maldives-cyclone-emergency/",
+    "Brit tourists flee Maldives as holiday hotspot is battered by powerful double cyclone with national emergency declared"
+   ]
+  ],
+  "zohran-mamdani-squares-off-amazon-bill": [
+   [
+    "Jacobin",
+    "9 Dec",
+    "https://jacobin.com/2026/12/amazon-nyc-delivery-wages-insurance",
+    "Amazon Is Just Making Stuff Up Against NYC’s Driver Proposal"
+   ],
+   [
+    "The Wall Street Journal",
+    "10 Dec",
+    "https://www.wsj.com/politics/policy/mamdani-and-nyc-council-agree-on-bill-set-to-upend-amazon-delivery-business-12eed28b?mod=pls_whats_news_us_business_f",
+    "Mamdani and NYC Council Agree on Bill Set to Upend Amazon Delivery Business"
+   ],
+   [
+    "CNBC",
+    "10 Dec",
+    "https://www.cnbc.com/2026/12/10/amazon-nyc-delivery-protection-act-vote.html",
+    "Mamdani-backed Amazon delivery bill faces vote next week, targeting tech giant’s NYC network"
+   ],
+   [
+    "Mashable",
+    "10 Dec",
+    "https://mashable.com/tech/amazon-flash-sale-stocking-stuffers-2026",
+    "Amazon has launched a huge flash sale with cheap stocking stuffers: Shop deals starting at $0.10"
+   ],
+   [
+    "Fox Business",
+    "10 Dec",
+    "https://www.foxbusiness.com/politics/mamdani-nyc-council-strike-deal-revised-amazon-delivery-bill-dec-17-vote",
+    "Mamdani, NYC Council strike deal on revised Amazon delivery bill ahead of Dec. 17 vote"
+   ],
+   [
+    "Freightwaves",
+    "10 Dec",
+    "https://www.freightwaves.com/news/nyc-delivery-bill-allows-3rd-party-operators-raises-independent-contractor-status-question",
+    "NYC delivery bill allows 3rd-party operators, raises independent contractor status question"
+   ],
+   [
+    "BizPac Review",
+    "10 Dec",
+    "https://www.bizpacreview.com/2026/12/10/zohran-mamdani-squares-off-with-amazon-in-new-bill-1670701/",
+    "Zohran Mamdani squares off with Amazon in new bill"
+   ],
+   [
+    "CBS News",
+    "10 Dec",
+    "https://www.cbsnews.com/news/delivery-protection-act-mamdani-nyc-amazon-drivers-teamsters/",
+    "New York City takes aim at how Amazon delivers your packages"
+   ],
+   [
+    "UnHerd",
+    "11 Dec",
+    "https://unherd.com/2026/12/mamdanis-righteous-war-on-amazon-tyranny/?edition=us",
+    "Mamdani’s righteous war on Amazon tyranny"
+   ],
+   [
+    "ABC News (US)",
+    "11 Dec",
+    "https://abcnews.com/video/138843009/",
+    "WATCH: NYC, Amazon clash over delivery worker rules"
+   ]
+  ],
+  "amazon-testing-mile-delivery-robots-texas": [
+   [
+    "Citizen Free Press",
+    "9 Dec",
+    "https://citizenfreepress.com/breaking/anthropic-is-building-robots/",
+    "Anthropic is building robots — and they’re hiring at $400,000."
+   ],
+   [
+    "The Guardian",
+    "9 Dec",
+    "https://www.theguardian.com/technology/2026/dec/09/amazon-trials-step-climbing-robot-delivery-dog-in-texas",
+    "Amazon trials step-climbing robot delivery dog in Texas"
+   ],
+   [
+    "Supply Chain Dive",
+    "10 Dec",
+    "https://www.supplychaindive.com/news/amazon-tests-robots-in-texas-that-can-assist-delivery-drivers/876815/",
+    "Amazon tests robots in Texas that can assist delivery drivers"
+   ],
+   [
+    "Defense One",
+    "10 Dec",
+    "https://www.defenseone.com/technology/2026/12/robot-wars-part-ii-defense-one-futures-ep-2/417690/",
+    "Defense One Futures, Ep. 2: ‘Robot War, Part II’"
+   ],
+   [
+    "Freightwaves",
+    "10 Dec",
+    "https://www.freightwaves.com/news/amazon-testing-last-mile-delivery-robots-in-texas",
+    "Amazon testing last-mile delivery robots in Texas"
+   ],
+   [
+    "Fox News",
+    "10 Dec",
+    "https://www.foxnews.com/tech/ai-robot-brain-handle-40-household-tasks",
+    "AI robot brain can handle more than 40 household tasks"
+   ],
+   [
+    "Nottinghamshire Post",
+    "11 Dec",
+    "https://www.nottinghampost.com/news/nottingham-news/ai-powered-food-delivery-robots-11275566",
+    "AI-powered food delivery robots are live on the streets of Nottingham"
+   ],
+   [
+    "End Time Headlines",
+    "11 Dec",
+    "https://endtimeheadlines.org/2026/12/amazons-delivery-robots-start-rolling-around-austin/",
+    "Amazon’s delivery robots start rolling around Austin"
+   ]
+  ],
+  "anthropic-ceo-dario-amodei-named-times-2026": [
+   [
+    "The Express Tribune",
+    "10 Dec",
+    "https://tribune.com.pk/story/2644938/anthropic-ceo-dario-amodei-times-2026-person-of-the-year",
+    "Anthropic CEO Dario Amodei: TIME's 2026 Person of the Year"
+   ],
+   [
+    "Time",
+    "10 Dec",
+    "https://time.com/article/2026/12/10/person-of-the-year-2026-dario-amodei/",
+    "Dario Amodei Is TIME’s 2026 Person of the Year"
+   ],
+   [
+    "Daily Caller",
+    "10 Dec",
+    "https://dailycaller.com/2026/12/10/time-person-of-the-year-dario-amodei-anthropic",
+    "Time Names Anthropic CEO Dario Amodei 2026 Person Of The Year"
+   ],
+   [
+    "Livemint",
+    "10 Dec",
+    "https://www.livemint.com/companies/people/anthropic-ceo-dario-amodei-is-time-s-2026-person-of-the-year-salvation-of-our-species-or-world-s-most-dangerous-man-11796910711298.html",
+    "Anthropic CEO Dario Amodei is TIME’s 2026 Person of the Year: ‘Salvation of our species or world’s most dangerous man’"
+   ],
+   [
+    "RTÉ News",
+    "10 Dec",
+    "https://www.rte.ie/news/world/2026/1210/1602483-times-person-year/",
+    "Anthropic CEO named Time's Person of the Year"
+   ],
+   [
+    "Washington Post",
+    "10 Dec",
+    "https://www.washingtonpost.com/technology/2026/12/10/time-magazine-names-anthropic-ceo-dario-amodei-its-2026-person-year/",
+    "Time magazine names Anthropic CEO Dario Amodei its 2026 Person of the Year"
+   ],
+   [
+    "The Hill",
+    "10 Dec",
+    "https://thehill.com/homenews/media/6271594-time-person-of-year-dario-amodei-anthropic/",
+    "Anthropic CEO named Time person of the year"
+   ],
+   [
+    "Mashable",
+    "10 Dec",
+    "https://mashable.com/tech/dario-amodei-time-person-of-the-year-2026",
+    "Time names Anthropic CEO Dario Amodei its 2026 Person of the Year. Why?"
+   ],
+   [
+    "The Guardian",
+    "10 Dec",
+    "https://www.theguardian.com/technology/2026/dec/10/dario-amodei-time-person-of-the-year-anthropic",
+    "Time magazine names Anthropic CEO Dario Amodei ‘Person of the Year’"
+   ],
+   [
+    "The Hindu",
+    "10 Dec",
+    "https://www.thehindu.com/news/international/time-names-anthropic-ceo-dario-amodei-as-person-of-the-year/article71801291.ece",
+    "Time names Anthropic CEO Dario Amodei as Person of the Year"
+   ],
+   [
+    "Inc.com",
+    "10 Dec",
+    "https://www.inc.com/chris-morris/dario-amodei-just-joined-a-club-that-eluded-steve-jobs-thats-not-the-most-impressive-part/91450044",
+    "Dario Amodei Just Joined a Club That Eluded Steve Jobs. That’s Not the Most Impressive Part"
+   ],
+   [
+    "Citizen Free Press",
+    "10 Dec",
+    "https://citizenfreepress.com/breaking/time-person-of-the-year-is-dario-amodei/",
+    "TIME person of the year is Dario Amodei."
+   ],
+   [
+    "Hindustan Times",
+    "10 Dec",
+    "https://www.hindustantimes.com/world-news/us-news/ridiculous-conspiracy-theory-anthropics-dario-amodei-denies-he-was-behind-leaks-that-led-to-jensen-huang-scandal-101796926061289.html",
+    "Anthropic's Dario Amodei denies he was behind leaks that led to Jensen Huang scandal: ‘Ridiculous’"
+   ],
+   [
+    "404 Media",
+    "10 Dec",
+    "https://www.404media.co/times-person-of-the-year-dario-amodei-is-a-piracy-kingpin/",
+    "TIME's Person of the Year Is a Piracy Kingpin"
+   ],
+   [
+    "Slashdot",
+    "10 Dec",
+    "https://slashdot.org/story/26/12/10/1813209/anthropic-ceo-dario-amodei-named-times-2026-person-of-the-year?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+    "Anthropic CEO Dario Amodei Named Time's 2026 Person of the Year"
+   ],
+   [
+    "Phys.org",
+    "10 Dec",
+    "https://techxplore.com/news/2026-12-anthropic-ceo-dario-amodei-person.html",
+    "Time names Anthropic CEO Dario Amodei as Person of the Year"
+   ],
+   [
+    "MarketWatch",
+    "10 Dec",
+    "https://www.marketwatch.com/bulletins/redirect/go?g=942e6509-b7dc-4c11-979e-e745180ab55c&mod=mw_rss_bulletins",
+    "Anthropic's Dario Amodei is Time’s ‘Person of the Year’ — and now the face of AI"
+   ],
+   [
+    "WFLA - Tampa Bay",
+    "10 Dec",
+    "https://www.wfla.com/news/national/anthropic-ceo-named-times-2026-person-of-the-year/",
+    "Anthropic CEO named Time's 2026 Person of the Year"
+   ],
+   [
+    "7NEWS",
+    "10 Dec",
+    "https://7news.com.au/business/media/anthropic-boss-dario-amodei-named-times-person-of-the-year-c-23283094",
+    "Anthropic boss Dario Amodei named Time's Person of the Year"
+   ],
+   [
+    "CNET",
+    "10 Dec",
+    "https://www.cnet.com/tech/services-and-software/time-person-of-the-year-2026-dario-amodei/",
+    "Dario Amodei Is Time’s Person of the Year Amid AI’s ‘Dizzying Moment’"
+   ],
+   [
+    "CNBC",
+    "10 Dec",
+    "https://www.cnbc.com/2026/12/10/time-person-year-dario-amodei-prediction-markets.html",
+    "Prediction markets whiff on Time ‘Person of the Year’ after Dario Amodei revealed as winner"
+   ],
+   [
+    "WGN News",
+    "10 Dec",
+    "https://wgntv.com/news/trending/anthropic-ceo-named-times-2026-person-of-the-year/",
+    "Anthropic CEO named Time's 2026 Person of the Year"
+   ],
+   [
+    "TechRadar",
+    "10 Dec",
+    "https://www.techradar.com/ai-platforms-assistants/anthropic-has-a-wet-lab-and-now-i-am-full-on-freaking-out",
+    "Anthropic has a 'wet lab,' and now I am full-on freaking out"
+   ],
+   [
+    "Mother Jones",
+    "10 Dec",
+    "https://www.motherjones.com/politics/2026/12/time-person-of-year-anthropic-ceo-dario-amodei-trump-wars-voters-tariffs/",
+    "Dario Amodei Is Not the Person of the Year"
+   ],
+   [
+    "BBC News",
+    "11 Dec",
+    "https://www.bbc.co.uk/news/articles/c6d71w0v1030o?at_medium=RSS&at_campaign=rss",
+    "Who is Time Person of The Year Dario Amodei?"
+   ],
+   [
+    "Sydney Morning Herald",
+    "11 Dec",
+    "https://www.smh.com.au/world/anthropic-boss-is-time-person-of-2026-20261211-p61lkf.html?ref=rss&utm_medium=rss&utm_source=rss_feed",
+    "Anthropic boss is Time Person of 2026"
+   ],
+   [
+    "The Age",
+    "11 Dec",
+    "https://www.theage.com.au/world/anthropic-boss-is-time-person-of-2026-20261211-p61lkf.html?ref=rss&utm_medium=rss&utm_source=rss_feed",
+    "Anthropic boss is Time Person of 2026"
+   ]
+  ],
+  "fed-raises-interest-rates-despite-trump-pressure": [
+   [
+    "CBS News",
+    "9 Dec",
+    "https://www.cbsnews.com/news/trump-federal-reserve-interest-rates-rate-cut-demand/",
+    "Trump urges Fed to cut borrowing costs as rate hike looms"
+   ],
+   [
+    "The Globe and Mail",
+    "9 Dec",
+    "https://www.theglobeandmail.com/business/commentary/article-the-bank-of-canada-should-be-in-no-rush-to-raise-rates-again/",
+    "The Bank of Canada should be in no rush to raise rates again"
+   ],
+   [
+    "The New York Times",
+    "9 Dec",
+    "https://www.nytimes.com/2026/12/09/business/fed-meeting-interest-rates.html",
+    "Fed Is Widely Expected to Raise Interest Rates at December Meeting: What to Watch"
+   ],
+   [
+    "Fox Business",
+    "9 Dec",
+    "https://www.foxbusiness.com/economy/federal-reserve-interest-rate-decision-december-9-2026",
+    "Federal Reserve raises key interest rate amid inflation concerns"
+   ],
+   [
+    "Citizen Free Press",
+    "9 Dec",
+    "https://citizenfreepress.com/breaking/fed-raises-interest-rates-by-1-4-point/",
+    "FED RAISES RATES BY 1/4 POINT."
+   ],
+   [
+    "NPR",
+    "9 Dec",
+    "https://www.npr.org/2026/12/09/nx-s1-6068232/federal-reserve-trump-interest-rate-inflation",
+    "The Federal Reserve raises key interest rate despite pressure from Trump to cut"
+   ],
+   [
+    "Decrypt",
+    "9 Dec",
+    "https://decrypt.co/384918/fed-raises-interest-rates-25-basis-points-bitcoin-price",
+    "Fed Raises Interest Rates by 25 Basis Points as Bitcoin Again Trades Above $50K"
+   ],
+   [
+    "BBC News",
+    "9 Dec",
+    "https://www.bbc.co.uk/news/videos/c64gn41vw8k9o?at_medium=RSS&at_campaign=rss",
+    "Why the US central bank has raised interest rates despite Trump's call for cuts"
+   ],
+   [
+    "Euronews",
+    "9 Dec",
+    "https://www.euronews.com/2026/12/09/federal-reserve-raises-rates-and-signals-more-hikes-in-2027-despite-trumps-call-for-cuts",
+    "US Federal Reserve raises rates and signals more hikes in 2027 despite Trump's call for cuts"
+   ],
+   [
+    "Financial Times",
+    "9 Dec",
+    "https://www.ft.com/content/45eb604e-c2bd-4056-825e-d7d0903e2a2d",
+    "Hawkish Fed unanimously raises rates and projects further rises in 2027"
+   ],
+   [
+    "The Post Millennial",
+    "9 Dec",
+    "https://thepostmillennial.com/news/breaking-fed-chair-warsh-jacks-interest-rates-to-4-25",
+    "BREAKING: Fed Chair Warsh jacks interest rates to 4.25%"
+   ],
+   [
+    "Washington Post",
+    "9 Dec",
+    "https://www.washingtonpost.com/business/2026/12/09/fed-raises-interest-rates-again-trump-demands-cuts/",
+    "Fed raises rates again, defying Trump’s demand for a cut"
+   ],
+   [
+    "Kiplinger",
+    "9 Dec",
+    "https://www.kiplinger.com/investing/stocks/stocks-stabilize-after-hawkish-fed-raises-interest-rates-stock-market-today",
+    "Stocks Stabilize After Hawkish Fed Raises Interest Rates: Stock Market Today"
+   ],
+   [
+    "Axios",
+    "9 Dec",
+    "https://www.axios.com/2026/12/09/fed-rates-warsh-trump",
+    "Fed raises rates, sees more to come in '27"
+   ],
+   [
+    "France 24",
+    "9 Dec",
+    "https://www.france24.com/en/federal-reserve-defies-trump-with-second-rate-hike",
+    "Federal Reserve defies Trump with second rate hike"
+   ],
+   [
+    "South China Morning Post",
+    "9 Dec",
+    "https://www.scmp.com/business/banking-finance/article/3377497/hong-kong-follows-us-federal-reserve-second-base-rate-increase-year",
+    "Hongkongers face higher borrowing costs in banks’ first rate increase since 2023"
+   ],
+   [
+    "PBS NewsHour",
+    "9 Dec",
+    "https://www.pbs.org/newshour/show/why-the-fed-raised-interest-rates-despite-white-house-pressure",
+    "Why the Fed raised interest rates despite White House pressure"
+   ],
+   [
+    "City AM",
+    "10 Dec",
+    "https://www.cityam.com/markets-back-hawkish-fed/",
+    "Markets back hawkish Fed"
+   ],
+   [
+    "Supply Chain Dive",
+    "10 Dec",
+    "https://www.supplychaindive.com/news/fed-raises-main-rate-by-quarter-point-seeking-to-curb-rising-inflation/876936/",
+    "Fed raises main rate by quarter point, seeking to curb rising inflation"
+   ],
+   [
+    "Hindustan Times",
+    "10 Dec",
+    "https://www.hindustantimes.com/world-news/us-news/fed-rate-hikes-put-us-jobs-market-at-risk-as-inflation-stays-high-more-increases-expected-in-2027-101796920323406.html",
+    "Fed rate hikes put US jobs market at risk as inflation stays high, more increases expected in 2027"
+   ],
+   [
+    "Cointelegraph",
+    "10 Dec",
+    "https://cointelegraph.com/news/us-inflation-cpi-november-little-relief-battered-crypto-markets?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "US inflation holds at 3.7%, offers little relief for battered crypto markets"
+   ],
+   [
+    "Armstrong Economics",
+    "11 Dec",
+    "https://www.armstrongeconomics.com/armstrongeconomics101/inflation/inflation-remains-entrenched-as-the-fed-raises-rates/",
+    "Inflation Remains Entrenched as the Fed Raises Rates"
+   ],
+   [
+    "Bloomberg",
+    "11 Dec",
+    "https://www.bloomberg.com/news/articles/2026-12-11/brazil-inflation-picks-up-again-as-central-bank-holds-rates-high",
+    "Brazil Inflation Picks Up as Central Bank Holds Rates High"
+   ],
+   [
+    "The Rio Times",
+    "11 Dec",
+    "https://www.riotimesonline.com/brazil-ipca-inflation-november-2026-food-prices/",
+    "Brazil Inflation Hits 4.82% in November"
+   ]
+  ],
+  "eamonn-holmes-former-gmtv-morning-host-dies": [
+   [
+    "Guido Fawkes",
+    "10 Dec",
+    "https://order-order.com/2026/12/10/eamonn-holmes-dies-aged-67/",
+    "Eamonn Holmes Dies Aged 67"
+   ],
+   [
+    "RTÉ News",
+    "10 Dec",
+    "https://www.rte.ie/entertainment/2026/1210/1602493-broadcaster-eamonn-holmes-has-died-aged-67/",
+    "Broadcaster Eamonn Holmes dies aged 67"
+   ],
+   [
+    "The Herald",
+    "10 Dec",
+    "https://www.heraldscotland.com/news/26807703.broadcaster-eamonn-holmes-dies-aged-67/?ref=rss",
+    "Broadcaster Eamonn Holmes dies aged 67"
+   ],
+   [
+    "HuffPost UK",
+    "10 Dec",
+    "https://www.huffingtonpost.co.uk/entry/eamonn-holmes-dead-at-67_uk_6b1ac74de4b0043a1fe385c9",
+    "Eamonn Holmes, Former GMTV And This Morning Host, Dies Aged 67"
+   ],
+   [
+    "North Wales Live",
+    "10 Dec",
+    "https://www.dailypost.co.uk/news/north-wales-news/eamonn-holmes-dead-tributes-gmtv-35038578",
+    "Broadcaster and breakfast TV legend Eamonn Holmes is dead"
+   ],
+   [
+    "MyLondon",
+    "10 Dec",
+    "https://www.mylondon.news/news/uk-world-news/broadcaster-eamonn-holmes-died-age-35038699",
+    "Broadcaster Eamonn Holmes dead at 67 as children give statement"
+   ],
+   [
+    "Edinburgh Live",
+    "10 Dec",
+    "https://www.edinburghlive.co.uk/news/celebs-tv/broadcaster-eamonn-holmes-dies-aged-35038658",
+    "Broadcaster Eamonn Holmes dies aged 67 as family pay touching tribute"
+   ],
+   [
+    "Hull Daily Mail",
+    "10 Dec",
+    "https://www.hulldailymail.co.uk/news/celebs-tv/broadcaster-eamonn-holmes-dead-children-11275113",
+    "Broadcaster Eamonn Holmes dead as children release statement"
+   ],
+   [
+    "Yorkshire Post",
+    "10 Dec",
+    "https://www.yorkshirepost.co.uk/news/people/broadcaster-eamonn-holmes-has-died-at-the-age-of-67-9498834",
+    "Eamonn Holmes: Broadcaster dies at the age of 67"
+   ],
+   [
+    "The Scotsman",
+    "10 Dec",
+    "https://www.scotsman.com/news/uk-news/tv-broadcaster-eamonn-holmes-dies-aged-67-9498703",
+    "TV broadcaster Eamonn Holmes dies aged 67"
+   ],
+   [
+    "BBC News",
+    "10 Dec",
+    "https://www.bbc.co.uk/news/videos/cmr4g7eq1qzdo?at_medium=RSS&at_campaign=rss",
+    "Watch: A look back at Eamonn Holmes' broadcasting career"
+   ],
+   [
+    "Press Gazette",
+    "10 Dec",
+    "https://pressgazette.co.uk/the-wire/king-of-breakfast-television-eamonn-holmes-dies-aged-67/",
+    "‘King of breakfast television’ Eamonn Holmes dies aged 67"
+   ],
+   [
+    "Daily Mail",
+    "10 Dec",
+    "https://www.dailymail.com/news/article-16360329/Eamonn-Holmes-alpha-male-morning-television-career-defined-women.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+    "OBITUARY: Eamonn Holmes was the alpha male of morning television. His career was defined by the women in his life, but he enjoyed an easy relationship with few of them..."
+   ],
+   [
+    "GB News",
+    "10 Dec",
+    "https://www.gbnews.com/opinion/eamonn-holmes-gb-news-tv-broadcaster-anne-diamond",
+    "Our Eamonn: the King of Breakfast television"
+   ],
+   [
+    "7NEWS",
+    "11 Dec",
+    "https://7news.com.au/entertainment/inspiring-legacy-veteran-uk-tv-presenter-eamonn-holmes-dies-aged-67--c-23283895",
+    "‘Inspiring legacy’: Veteran UK TV presenter Eamonn Holmes dies aged 67"
+   ],
+   [
+    "Nottinghamshire Post",
+    "11 Dec",
+    "https://www.nottinghampost.com/news/uk-world-news/eamonn-holmes-tragic-final-message-11275424",
+    "Eamonn Holmes' tragic final message on Instagram"
+   ],
+   [
+    "Evening Standard",
+    "11 Dec",
+    "https://www.standard.co.uk/showbiz/eamonn-holmes-katie-alexander-death-stroke-relationship-b1308577.html",
+    "Who is Katie Alexander? Girlfriend of Eamonn Holmes left ‘distraught’ by his death"
+   ],
+   [
+    "Belfast Live",
+    "11 Dec",
+    "https://www.belfastlive.co.uk/news/tv/eamonn-holmes-made-heartbreaking-death-35040633",
+    "Eamonn Holmes made heartbreaking death admission to GB News co-star before he died"
+   ],
+   [
+    "Liverpool Echo",
+    "11 Dec",
+    "https://www.liverpoolecho.co.uk/news/showbiz-news/eamonn-holmes-son-shares-heartbreaking-35040783",
+    "Eamonn Holmes' son shares heartbreaking two-word tribute after star's death aged 67"
+   ],
+   [
+    "Birmingham Mail",
+    "11 Dec",
+    "https://www.birminghammail.co.uk/news/showbiz-tv/eamonn-holmes-dies-aged-67-35041843",
+    "Eamonn Holmes dies aged 67 as son Declan pays tribute with emotional two-word message"
+   ]
+  ],
+  "cyberattacks-disrupt-unemployment-portals-multiple-u-states": [
+   [
+    "WANE - Fort Wayne News",
+    "10 Dec",
+    "https://www.wane.com/top-stories/cyberattacks-hit-at-least-17-states-unemployment-systems-7-take-portals-offline-ap-source-says/",
+    "Cyberattacks hit at least 17 states’ unemployment systems, 7 take portals offline, AP source says"
+   ],
+   [
+    "The Guardian",
+    "10 Dec",
+    "https://www.theguardian.com/us-news/2026/dec/09/ai-attacks-unemployment-systems",
+    "AI attacks targeted at least 17 US states’ unemployment systems"
+   ],
+   [
+    "Citizen Free Press",
+    "10 Dec",
+    "https://citizenfreepress.com/breaking/ai-hackers-inflitrate-unemployment-systems-for-17-states-grand-scheme-to-steal-billions/",
+    "AI hackers inflitrate unemployment systems for 17 states — Grand scheme to steal billions."
+   ],
+   [
+    "End Time Headlines",
+    "10 Dec",
+    "https://endtimeheadlines.org/2026/12/unemployment-systems-across-at-least-17-states-struck-by-ai-attacks-7-forced-offline/",
+    "Unemployment systems across at least 17 states struck by AI attacks, 7 Forced offline"
+   ],
+   [
+    "WITI - FOX 6 - Milwaukee",
+    "10 Dec",
+    "https://www.fox6now.com/news/ai-cyberattacks-hit-17-states-wisconsin-unemployment-portal-offline",
+    "AI cyberattacks hit 17 states, Wisconsin unemployment portal offline"
+   ],
+   [
+    "CBS News",
+    "10 Dec",
+    "https://www.cbsnews.com/video/cyberattacks-impact-at-least-17-states-force-shutdowns-of-unemployment-sites/",
+    "Cyberattacks impact at least 17 states, force shutdowns of unemployment sites"
+   ],
+   [
+    "Fast Company",
+    "10 Dec",
+    "https://www.fastcompany.com/91656211/17-states-hit-ai-attacks-unemployment-systems-causing-some-offline?partner=rss&amp;utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=rss+fastcompany&amp;utm_content=rss",
+    "17 states hit by AI attacks to unemployment systems, causing some to go offline"
+   ],
+   [
+    "WGN News",
+    "10 Dec",
+    "https://wgntv.com/news/cyberattacks-hit-at-least-17-states-unemployment-systems-7-take-portals-offline-ap-source-says/",
+    "Cyberattacks hit at least 17 states’ unemployment systems, 7 take portals offline, AP source says"
+   ],
+   [
+    "Washington Post",
+    "10 Dec",
+    "https://www.washingtonpost.com/business/2026/12/09/unemployment-sites-multiple-states-blocked-by-major-cyberattacks/",
+    "Unemployment sites in more than a dozen states hit by major cyberattacks"
+   ],
+   [
+    "Legal Insurrection",
+    "10 Dec",
+    "https://legalinsurrection.com/2026/12/ai-agents-suspected-of-targeting-state-unemployment-insurance-systems/?utm_source=rss&utm_medium=rss&utm_campaign=ai-agents-suspected-of-targeting-state-unemployment-insurance-systems",
+    "AI Agents Suspected of Targeting State Unemployment Insurance Systems"
+   ],
+   [
+    "Political Wire",
+    "10 Dec",
+    "https://politicalwire.com/2026/12/10/unemployment-sites-in-multiple-states-hacked/",
+    "Unemployment Sites in Multiple States Hacked"
+   ],
+   [
+    "Breitbart",
+    "10 Dec",
+    "https://www.breitbart.com/tech/2026/12/10/ai-powered-attacks-disrupt-unemployment-systems-in-at-least-17-states/",
+    "AI-Powered Cyberattacks Disrupt Unemployment Systems in At Least 17 States"
+   ],
+   [
+    "Engadget",
+    "10 Dec",
+    "https://www.engadget.com/2342533/unemployment-websites-in-at-least-17-states-have-been-hit-by-major-cyberattacks/",
+    "Unemployment websites in at least 17 states have been hit by major cyberattacks"
+   ],
+   [
+    "US Top News and Analysis",
+    "10 Dec",
+    "https://www.cnbc.com/2026/12/10/unemployment-cyberattacks-state-sites.html",
+    "Unemployment cyberattacks disrupt state benefits websites. What jobless workers should know"
+   ],
+   [
+    "Daily Mail",
+    "10 Dec",
+    "https://www.dailymail.com/sciencetech/article-16359711/cyberattack-unemployment-systems-ai-hackers-states.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+    "America hit by suspected AI crime wave across 17 states as hackers target unemployment systems"
+   ],
+   [
+    "KSAZ - Fox 10 Phoenix",
+    "10 Dec",
+    "https://www.fox10phoenix.com/news/cyberattack-behind-arizona-state-payroll-issue-associated-press-reports",
+    "Cyberattack behind Arizona state payroll issue, Associated Press reports"
+   ],
+   [
+    "Inc.com",
+    "10 Dec",
+    "https://www.inc.com/chloe-aiello/hackers-attacked-unemployment-systems-in-17-states-is-yours-on-the-list/91450063",
+    "Hackers Attacked Unemployment Systems in 17 States. Is Yours on the List?"
+   ],
+   [
+    "PBS NewsHour",
+    "10 Dec",
+    "https://www.pbs.org/newshour/nation/cyberattacks-hit-unemployment-claims-and-government-payroll-systems-in-multiple-states",
+    "Cyberattacks hit unemployment claims and government payroll systems in multiple states"
+   ],
+   [
+    "The New York Times",
+    "10 Dec",
+    "https://www.nytimes.com/2026/12/10/business/economy/ai-attack-unemployment-states.html",
+    "State Unemployment Benefits Systems Are Hit in Cyberattack"
+   ],
+   [
+    "KDFW - Fox 4 - Dallas-Fort Worth",
+    "11 Dec",
+    "https://www.fox4news.com/news/texas-takes-portal-offline-cyberattacks-hit-least-17-states-unemployment-systems",
+    "Texas takes portal offline as cyberattacks hit at least 17 states’ unemployment systems"
+   ]
+  ],
+  "canada-creating-full-fledged-foreign-spy-service": [
+   [
+    "The Hill",
+    "10 Dec",
+    "https://thehill.com/policy/international/6272139-carney-canada-foreign-spy-agency/",
+    "Carney says Canada to create foreign spy agency for the first time"
+   ],
+   [
+    "BBC News",
+    "10 Dec",
+    "https://www.bbc.co.uk/news/articles/cmqj51yddq10o?at_medium=RSS&at_campaign=rss",
+    "Canada has been quietly building its first ever foreign spy service, Carney says"
+   ],
+   [
+    "Hindustan Times",
+    "10 Dec",
+    "https://www.hindustantimes.com/world-news/canada-to-create-first-foreign-spy-agency-like-cia-mi6-pm-mark-carney-says-101796925243776.html",
+    "Canada to create first foreign spy agency like CIA, MI6, PM Mark Carney says"
+   ],
+   [
+    "The Guardian",
+    "10 Dec",
+    "https://www.theguardian.com/world/2026/dec/10/canada-launches-first-foreign-spy-agency",
+    "Canada launches first foreign spy agency ‘to determine own destiny’"
+   ],
+   [
+    "The New York Times",
+    "10 Dec",
+    "https://www.nytimes.com/2026/12/10/world/canada/canada-intelligence-spy-agency.html",
+    "Canada Will Create Its First Foreign Spy Agency, Carney Says"
+   ],
+   [
+    "Washington Post",
+    "10 Dec",
+    "https://www.washingtonpost.com/world/2026/12/10/amid-strains-with-us-canada-launch-its-own-foreign-intelligence-agency/",
+    "Amid strain with U.S., Canada to launch its own foreign intelligence agency"
+   ],
+   [
+    "Citizen Free Press",
+    "10 Dec",
+    "https://citizenfreepress.com/breaking/canada-launches-first-foreign-spy-agency/",
+    "Canada launches first foreign spy agency."
+   ],
+   [
+    "Breitbart",
+    "10 Dec",
+    "https://www.breitbart.com/national-security/2026/12/10/canada-opens-spy-agency-months-after-reestablishing-defense-ties-with-china/",
+    "Canada Opens Spy Agency Months After Reestablishing Defense Ties with China"
+   ],
+   [
+    "Japan Times",
+    "11 Dec",
+    "https://www.japantimes.co.jp/news/2026/12/11/world/canada-foreign-spy-agency/",
+    "Canada to launch foreign intel service, Carney says"
+   ],
+   [
+    "Off The Press",
+    "11 Dec",
+    "https://offthepress.com/r/191623?c=rss",
+    "Carney announces Canada will create its first foreign spy agency"
+   ],
+   [
+    "Al Jazeera English",
+    "11 Dec",
+    "https://www.aljazeera.com/news/2026/12/11/why-is-canada-launching-its-first-foreign-spy-agency?traffic_source=rss",
+    "Why is Canada launching its first foreign spy agency?"
+   ]
+  ],
+  "hargreaves-lansdown-suffers-cyber-attack-exposing-customer": [
+   [
+    "Sky News",
+    "9 Dec",
+    "https://news.sky.com/story/hargreaves-lansdown-hacking-sees-some-client-data-obtained-13621973",
+    "'Client data obtained' in cyber attack on investment firm"
+   ],
+   [
+    "The Register",
+    "9 Dec",
+    "https://www.theregister.com/security/2026/12/09/hargreaves-lansdown-breach-exposes-investor-details-and-holdings-balances/5315649",
+    "Hargreaves Lansdown breach exposes investor details and holdings balances"
+   ],
+   [
+    "Finextra",
+    "9 Dec",
+    "https://www.finextra.com/newsarticle/48879/hargreaves-lansdown-customer-data-stolen-in-cyber-attack?utm_medium=rssfinextra&utm_source=finextrafeed",
+    "Hargreaves Lansdown customer data stolen in cyber-attack"
+   ],
+   [
+    "BBC News",
+    "9 Dec",
+    "https://www.bbc.co.uk/news/articles/c6vg2zw3z7wqo?at_medium=RSS&at_campaign=rss",
+    "NI numbers and account information stolen in Hargreaves Lansdown cyber-attack"
+   ],
+   [
+    "MoneyWeek",
+    "10 Dec",
+    "https://moneyweek.com/personal-finance/hargreaves-lansdown-cyber-attack-are-you-safe",
+    "Hargreaves Lansdown cyber attack: Is your money safe and how to protect against scams?"
+   ],
+   [
+    "City AM",
+    "10 Dec",
+    "https://www.cityam.com/hargreaves-lansdown-credit-service-outages/",
+    "‘I’m spitting mad’: Second Hargreaves Lansdown service facing outages"
+   ],
+   [
+    "The Guardian",
+    "10 Dec",
+    "https://www.theguardian.com/business/2026/dec/10/hargreaves-lansdown-hack-are-customers-money-and-data-safe",
+    "Hargreaves Lansdown hack: are customers’ money and data safe?"
+   ],
+   [
+    "Daily Mail",
+    "10 Dec",
+    "https://www.dailymail.com/money/investing/article-16356661/Hargreaves-Lansdown-hit-suspected-cyber-attack-Millions-customers-details-including-NI-numbers-said-breached.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+    "Hargreaves Lansdown customer data stolen in AI attack: Investment giant managing £172billion for two million clients is targeted in an alarming cyber breach"
+   ],
+   [
+    "This is Money",
+    "10 Dec",
+    "https://www.thisismoney.co.uk/money/investing/article-16356661/Hargreaves-Lansdown-hit-suspected-cyber-attack-Millions-customers-details-including-NI-numbers-said-breached.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+    "Hargreaves Lansdown customer data stolen in AI attack: Investment giant managing £172billion for two million clients is targeted in an alarming cyber breach"
+   ],
+   [
+    "Financial Times",
+    "11 Dec",
+    "https://www.ft.com/content/713de8f0-443f-4135-9011-4afb61b9f221?syn-25a6b1a6=1",
+    "Cyber attack at Hargreaves Lansdown prompts rivals to check their security"
+   ]
+  ],
+  "raskin-shinyhunters-fbi-hack-hit-judges-white": [
+   [
+    "Politico",
+    "10 Dec",
+    "https://www.politico.com/live-updates/2026/12/10/congress/jamie-raskin-kash-patel-fbi-hacks-01203179",
+    "Top Dem demands Kash Patel testify about FBI hacking incidents"
+   ],
+   [
+    "End Time Headlines",
+    "10 Dec",
+    "https://endtimeheadlines.org/2026/12/over-100000-were-compromised-in-recent-hack-of-f-b-i/",
+    "Over 100,000 Were Compromised in Recent Hack of F.B.I"
+   ],
+   [
+    "The Hill",
+    "10 Dec",
+    "https://thehill.com/national-security/6271464-jamie-raskin-kash-patel-fbi-hack-transparency/",
+    "Raskin demands Patel testify on FBI hack that exposed White House, congressional staff"
+   ],
+   [
+    "Slashdot",
+    "10 Dec",
+    "https://it.slashdot.org/story/26/12/10/1544202/fbi-hack-hit-more-than-100k-people-including-judges-white-house-staff?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+    "FBI Hack Hit More Than 100K People, Including Judges, White House Staff"
+   ],
+   [
+    "The Record",
+    "10 Dec",
+    "https://therecord.media/raskin-demands-answers-from-fbi-patel-over-data-breaches",
+    "Raskin demands answers from FBI director over hacks that compromised sensitive data"
+   ],
+   [
+    "Political Wire",
+    "10 Dec",
+    "https://politicalwire.com/2026/12/10/fbi-hack-hit-more-than-100000-people/",
+    "FBI Hack Hit More Than 100,000 People"
+   ],
+   [
+    "BleepingComputer",
+    "10 Dec",
+    "https://www.bleepingcomputer.com/news/security/shinyhunters-fbi-breach-exposed-sensitive-data-of-at-least-100-000-people/",
+    "ShinyHunters FBI breach exposed sensitive data of at least 100,000 people"
+   ],
+   [
+    "TechCrunch",
+    "10 Dec",
+    "https://techcrunch.com/2026/12/10/fbi-data-breach-exposed-personal-information-of-100000-people-lawmaker-says/",
+    "FBI data breach exposed personal information of 100,000 people, lawmaker says"
+   ],
+   [
+    "PBS NewsHour",
+    "11 Dec",
+    "https://www.pbs.org/newshour/politics/fbi-portal-hack-compromised-personal-data-of-at-least-100000-people-lawmaker-says",
+    "FBI portal hack compromised personal data of at least 100,000 people, lawmaker says"
+   ],
+   [
+    "SecurityWeek",
+    "11 Dec",
+    "https://www.securityweek.com/hack-of-fbi-jobs-portal-compromised-personal-information-on-at-least-100000-people-lawmaker-says/",
+    "Hack of FBI Jobs Portal Compromised Personal Information on at Least 100,000 People, Lawmaker Says"
+   ]
+  ]
+ },
+ "META": {
+  "editionId": "2026-12-11",
+  "dateLabel": "Friday 11 December 2026",
+  "range": "9–12 Dec",
+  "rangeLong": "9–12 December 2026",
+  "lastRun": "11 Dec 2026, 15:49",
+  "digest": [
+   "Gadi Eisenkot becomes Israel’s prime minister, ousting Benjamin Netanyahu (Time)",
+   "Punch, the orphaned monkey in Japan that stole hearts of many worldwide, has died: zoo officials (CityNews Edmonton)",
+   "Don McLean, known for 'American Pie', dies aged 81 after cardiac arrest (HuffPost UK)",
+   "TIME names Anthropic CEO Dario Amodei Person of the Year for 2026 (The Guardian)"
+  ],
+  "generated": "automatic",
+  "articlePolicy": "source-based-v1",
+  "writer": "local-qwen"
+ },
+ "LEGACY_IDS": {}
+}
