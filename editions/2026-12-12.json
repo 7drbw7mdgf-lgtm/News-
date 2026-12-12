@@ -1,0 +1,3136 @@
+{
+ "TOPICS": [
+  {
+   "id": "uk",
+   "label": "UK"
+  },
+  {
+   "id": "world",
+   "label": "World"
+  },
+  {
+   "id": "science",
+   "label": "Science"
+  },
+  {
+   "id": "tech",
+   "label": "Tech"
+  },
+  {
+   "id": "business",
+   "label": "Business"
+  },
+  {
+   "id": "finance",
+   "label": "Finance"
+  }
+ ],
+ "CATS": {
+  "uk": {
+   "label": "UK news",
+   "topic": "uk"
+  },
+  "world": {
+   "label": "World news",
+   "topic": "world"
+  },
+  "science": {
+   "label": "Science",
+   "topic": "science"
+  },
+  "tech": {
+   "label": "Tech",
+   "topic": "tech"
+  },
+  "business": {
+   "label": "Business",
+   "topic": "business"
+  }
+ },
+ "CATALOG": [
+  [
+   "telegraph",
+   "The Telegraph",
+   "uk",
+   true
+  ],
+  [
+   "bbc",
+   "BBC News",
+   "uk",
+   false
+  ],
+  [
+   "guardian",
+   "The Guardian",
+   "uk",
+   false
+  ],
+  [
+   "times",
+   "The Times",
+   "uk",
+   true
+  ],
+  [
+   "independent",
+   "The Independent",
+   "uk",
+   false
+  ],
+  [
+   "sky",
+   "Sky News",
+   "uk",
+   false
+  ],
+  [
+   "reuters",
+   "Reuters",
+   "world",
+   false
+  ],
+  [
+   "ap",
+   "Associated Press",
+   "world",
+   false
+  ],
+  [
+   "nyt",
+   "The New York Times",
+   "world",
+   true
+  ],
+  [
+   "politico",
+   "Politico Europe",
+   "world",
+   false
+  ],
+  [
+   "economist",
+   "The Economist",
+   "business",
+   true
+  ],
+  [
+   "ft",
+   "Financial Times",
+   "business",
+   true
+  ],
+  [
+   "bloomberg",
+   "Bloomberg",
+   "business",
+   true
+  ],
+  [
+   "wsj",
+   "The Wall Street Journal",
+   "business",
+   true
+  ],
+  [
+   "newscientist",
+   "New Scientist",
+   "science",
+   true
+  ],
+  [
+   "naturenews",
+   "Nature News",
+   "science",
+   false
+  ],
+  [
+   "stat",
+   "STAT",
+   "science",
+   false
+  ],
+  [
+   "ars",
+   "Ars Technica",
+   "tech",
+   false
+  ],
+  [
+   "verge",
+   "The Verge",
+   "tech",
+   false
+  ],
+  [
+   "wired",
+   "Wired",
+   "tech",
+   true
+  ]
+ ],
+ "LEAN": {
+  "L": [
+   "Left",
+   "Left"
+  ],
+  "LL": [
+   "Lean left",
+   "Left-Center"
+  ],
+  "C": [
+   "Centre",
+   "Least Biased"
+  ],
+  "LR": [
+   "Lean right",
+   "Right-Center"
+  ],
+  "R": [
+   "Right",
+   "Right"
+  ],
+  "S": [
+   "Science",
+   "Pro-Science (not rated left–right)"
+  ],
+  "P": [
+   "Primary",
+   "Primary source, not a news outlet"
+  ],
+  "NR": [
+   "Unrated",
+   "No Media Bias/Fact Check rating found"
+  ],
+  "NC": [
+   "Unchecked",
+   "Rating not looked up yet"
+  ]
+ },
+ "FOLLOWED": [
+  {
+   "name": "BBC News",
+   "topic": "uk"
+  },
+  {
+   "name": "The Guardian",
+   "topic": "uk"
+  },
+  {
+   "name": "Sky News",
+   "topic": "uk"
+  },
+  {
+   "name": "The Telegraph",
+   "topic": "uk"
+  },
+  {
+   "name": "Daily Mail",
+   "topic": "uk"
+  },
+  {
+   "name": "ITV News",
+   "topic": "uk"
+  },
+  {
+   "name": "RTÉ News",
+   "topic": "uk"
+  },
+  {
+   "name": "Financial Times",
+   "topic": "finance"
+  },
+  {
+   "name": "The Economist",
+   "topic": "finance"
+  },
+  {
+   "name": "CNBC",
+   "topic": "finance"
+  },
+  {
+   "name": "City AM",
+   "topic": "finance"
+  },
+  {
+   "name": "The New York Times",
+   "topic": "world"
+  },
+  {
+   "name": "NPR",
+   "topic": "world"
+  },
+  {
+   "name": "Fox News",
+   "topic": "world"
+  },
+  {
+   "name": "Al Jazeera English",
+   "topic": "world"
+  },
+  {
+   "name": "France 24",
+   "topic": "world"
+  },
+  {
+   "name": "DW News",
+   "topic": "world"
+  },
+  {
+   "name": "Politico Europe",
+   "topic": "world"
+  },
+  {
+   "name": "Euronews",
+   "topic": "world"
+  },
+  {
+   "name": "South China Morning Post",
+   "topic": "world"
+  },
+  {
+   "name": "Nature News",
+   "topic": "science"
+  },
+  {
+   "name": "New Scientist",
+   "topic": "science"
+  },
+  {
+   "name": "ScienceDaily",
+   "topic": "science"
+  },
+  {
+   "name": "TechCrunch",
+   "topic": "tech"
+  },
+  {
+   "name": "The Verge",
+   "topic": "tech"
+  },
+  {
+   "name": "Ars Technica",
+   "topic": "tech"
+  }
+ ],
+ "STORIES": [
+  {
+   "id": "19-old-man-kills-injures-another-targeted",
+   "topic": "world",
+   "source": "CityNews Edmonton",
+   "time": "11 Dec",
+   "url": "https://edmonton.citynews.ca/2026/12/11/police-respond-to-milwaukee-islamic-center-shooting-mayors-office-says-possibly-multiple-victims/",
+   "headline": "19-year-old man kills one and injures another in targeted attack at Milwaukee mosque",
+   "summary": "A 19-year-old man with multiple weapons and a swastika-emblazoned ballistic vest killed one person and wounded another outside a Milwaukee mosque during Friday prayers.",
+   "points": [],
+   "publishedLabel": "11 Dec 2026",
+   "article": [
+    "A 19-year-old man with multiple weapons and a swastika-emblazoned ballistic vest killed one person and wounded another outside a Milwaukee mosque during Friday prayers. The attack took place during Friday afternoon prayers at the Jummah gathering, where over 200 people usually attend a sermon followed by prayer. A pre-attack document obtained by the AP reveals the suspect’s expressed grievances about demographic shifts harming the 'white race,' and claims he planned the attack for months, quit his job, stockpiled weapons, and intended to livestream it.",
+    "The attack happened during Friday afternoon prayers at the Jummah service, which typically draws over 200 attendees for a sermon and communal prayer. A document found before the attack, obtained by The Associated Press, contains race-based complaints about U.S. demographic changes, with the writer claiming he planned the attack for months, quit his job, stockpiled weapons, and intended to livestream it."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-12T09:39:44+00:00",
+   "articleSources": [
+    {
+     "name": "CityNews Edmonton",
+     "url": "https://edmonton.citynews.ca/2026/12/11/police-respond-to-milwaukee-islamic-center-shooting-mayors-office-says-possibly-multiple-victims/"
+    },
+    {
+     "name": "MyNorthwest",
+     "url": "https://mynorthwest.com/national/suspect-in-shooting-at-milwaukee/4311063"
+    }
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/74f1/live/53fd1ac0-f5b8-11f1-a0b3-dd947cb09e37.jpg",
+   "imageAlt": "Women wait near the Islamic Dawah Center on December 11, 2026 in Milwaukee, Wisconsin.",
+   "imageCredit": "BBC News"
+  },
+  {
+   "id": "gadi-eisenkot-becomes-israels-prime-minister-ousting",
+   "topic": "world",
+   "source": "Time",
+   "time": "10 Dec",
+   "url": "https://time.com/article/2026/12/10/gadi-eisenkot-ousts-netanyahu-winning-key-vote-to-become-israeli-prime-minister/",
+   "headline": "Gadi Eisenkot becomes Israel’s prime minister, ousting Benjamin Netanyahu",
+   "summary": "Gadi Eisenkot was sworn in as Israel’s new Prime Minister, ending Benjamin Netanyahu’s long tenure in a significant political shift.",
+   "points": [],
+   "publishedLabel": "10 Dec 2026",
+   "article": [
+    "Gadi Eisenkot was sworn in as Israel’s new Prime Minister, ending Benjamin Netanyahu’s long tenure in a significant political shift. Eisenkot, head of the center-right Yashar party, formed a coalition with the ultra-Orthodox United Torah Judaism party, a key ally previously supporting Netanyahu. The new government received approval from the Arab-led Ra’am party, with the Joint List choosing not to vote in favor.",
+    "Israel’s parliament confirmed Gadi Eisenkot as prime minister in a 58–50 confidence vote, ending Netanyahu’s time in office. This decisive vote reflects a major political realignment in Israel following prolonged coalition talks."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-12T09:44:02+00:00",
+   "articleSources": [
+    {
+     "name": "Time",
+     "url": "https://time.com/article/2026/12/10/gadi-eisenkot-ousts-netanyahu-winning-key-vote-to-become-israeli-prime-minister/"
+    },
+    {
+     "name": "Euronews",
+     "url": "https://www.euronews.com/2026/12/10/israeli-parliament-to-vote-on-new-government-that-could-replace-netanyahu"
+    }
+   ],
+   "location": {
+    "label": "Jerusalem, Israel",
+    "shortLabel": "Israel",
+    "lat": 31.7683,
+    "lng": 35.2137
+   },
+   "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/c8ac/live/c9313750-f4e5-11f1-a177-cdd300155b36.jpg",
+   "imageAlt": "Split-screen image showing correspondent Jon Donnison on the left, and Gadi Eisenkot on the right",
+   "imageCredit": "BBC News"
+  },
+  {
+   "id": "openai-launches-gpt-6-3-astra-sound",
+   "topic": "tech",
+   "source": "Android Authority",
+   "time": "11 Dec",
+   "url": "https://www.androidauthority.com/gpt-6-3-astra-3745840/",
+   "headline": "OpenAI launches GPT-6.3 Astra with new sound and video understanding capabilities",
+   "summary": "OpenAI has launched GPT-6.3 Astra, three weeks after GPT-6.2 Astra, introducing tools to directly perceive sound and motion in video.",
+   "points": [],
+   "publishedLabel": "11 Dec 2026",
+   "article": [
+    "OpenAI has launched GPT-6.3 Astra, three weeks after GPT-6.2 Astra, introducing tools to directly perceive sound and motion in video. Early users praise GPT-6.3 Astra’s intuitive interface and improved performance on complex tasks, following concerns from the GPT-6.2 release. OpenAI’s GPT-6.3 Astra is positioned as a high-performance, efficient model, marking its fastest frontier release to date.",
+    "GPT-6.3 Astra features a persistent mode enabling it to work on a single problem for over a day. OpenAI’s new GPT-6.3 Astra can process sound and video directly, without needing transcripts or still images."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-12T09:43:02+00:00",
+   "articleSources": [
+    {
+     "name": "Android Authority",
+     "url": "https://www.androidauthority.com/gpt-6-3-astra-3745840/"
+    },
+    {
+     "name": "NDTV",
+     "url": "https://www.ndtv.com/world-news/openai-launches-new-model-gpt-6-3-astra-amid-growing-calls-to-slow-ai-race-12452350#publisher=newsstand"
+    }
+   ],
+   "location": {
+    "label": "San Francisco Bay Area, USA",
+    "shortLabel": "California",
+    "lat": 37.4419,
+    "lng": -122.143
+   },
+   "image": "https://image.cnbcfm.com/api/v1/image/108554244-1795016014396-gettyimages-2305717102-6k4a2892_vmlaymeh.jpeg?v=1795016036&w=1920&h=1080",
+   "imageAlt": "OpenAI launches GPT-6.3 Astra with new sound and video understanding capabilities",
+   "imageCredit": "CNBC"
+  },
+  {
+   "id": "ethel-caterham-worlds-oldest-person-dies-117",
+   "topic": "uk",
+   "source": "The Guardian",
+   "time": "11 Dec",
+   "url": "https://www.theguardian.com/society/2026/dec/11/worlds-oldest-person-ethel-caterham-dies-at-117-in-surrey",
+   "headline": "Ethel Caterham, world’s oldest person, dies at 117 in England",
+   "summary": "Ethel Caterham, the world’s oldest person and UK’s longest-lived recorded individual, has died at 117 years old.",
+   "points": [],
+   "publishedLabel": "11 Dec 2026",
+   "article": [
+    "Ethel Caterham, the world’s oldest person and UK’s longest-lived recorded individual, has died at 117 years old. Ethel Caterham, the last surviving Edwardian, passed away in her sleep at a care home in Surrey, England, according to LongeviQuest.",
+    "Ethel Caterham, the world’s oldest person, died at 117 after living through two world wars, global travel, and surviving the pandemic. Ethel Caterham died peacefully in her sleep at 117 years and 111 days at a care home in England, where she had resided for years."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-12T09:42:04+00:00",
+   "articleSources": [
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/society/2026/dec/11/worlds-oldest-person-ethel-caterham-dies-at-117-in-surrey"
+    },
+    {
+     "name": "Times of Malta",
+     "url": "https://timesofmalta.com/article/world-oldest-person-ethel-caterham-dies-117.1138472"
+    }
+   ],
+   "location": {
+    "label": "London, UK",
+    "shortLabel": "London",
+    "lat": 51.5072,
+    "lng": -0.1276
+   },
+   "image": "https://i.guim.co.uk/img/media/e46d8515849d52c86f8298bb36e14fc583dafd3f/352_22_2961_2368/master/2961.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=9a414e6c3d3753454162e4f4cdbc6bb8",
+   "imageAlt": "Ethel Caterham, world’s oldest person, dies at 117 in England",
+   "imageCredit": "The Guardian"
+  },
+  {
+   "id": "don-mclean-known-american-pie-dies-aged",
+   "topic": "world",
+   "source": "HuffPost UK",
+   "time": "11 Dec",
+   "url": "https://www.huffingtonpost.co.uk/entry/don-mclean-singer-songwriter-american-pie-dies_uk_6b1ba9f8e4b0043a1fe54350",
+   "headline": "Singer Don McLean, known for 'American Pie', dies at 81",
+   "summary": "Don McLean, the singer-songwriter behind the classic 'American Pie', has died at 81 after a cardiac arrest linked to heart disease in a California hospital.",
+   "points": [],
+   "publishedLabel": "11 Dec 2026",
+   "article": [
+    "Don McLean, the singer-songwriter behind the classic 'American Pie', has died at 81 after a cardiac arrest linked to heart disease in a California hospital. The song's reference to 'The Day The Music Died' reflects the tragic loss of several key rock and roll figures in a 1959 plane crash.",
+    "Donald McLean, famous for his 1971 hit 'American Pie', passed away on Thursday at the age of 81. According to his manager, McLean died in a California hospital from cardiac arrest due to complications from heart disease. The song 'American Pie' commemorates the 1959 plane crash that claimed the lives of rock legends Buddy Holly, The Big Bopper, and Ritchie Valens."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-12T09:53:47+00:00",
+   "articleSources": [
+    {
+     "name": "HuffPost UK",
+     "url": "https://www.huffingtonpost.co.uk/entry/don-mclean-singer-songwriter-american-pie-dies_uk_6b1ba9f8e4b0043a1fe54350"
+    },
+    {
+     "name": "Scroll.in",
+     "url": "https://scroll.in/latest/1097689/singer-don-mclean-known-for-hit-song-american-pie-dies-at-81?utm_source=rss&utm_medium=public"
+    }
+   ],
+   "location": {
+    "label": "San Francisco Bay Area, USA",
+    "shortLabel": "California",
+    "lat": 37.4419,
+    "lng": -122.143
+   },
+   "image": "https://www.rte.ie/images/00257f1d-1600.jpg",
+   "imageAlt": "Don McLean, known for 'American Pie', dies aged 81 after cardiac arrest",
+   "imageCredit": "RTÉ News"
+  },
+  {
+   "id": "indian-prime-minister-modi-visits-canada-finalize",
+   "topic": "world",
+   "source": "Washington's Top News (WTOP)",
+   "time": "12 Dec",
+   "url": "https://wtop.com/world/2026/12/indias-modi-visits-canada-with-a-free-trade-deal-in-sight-2-years-after-diplomatic-expulsions/",
+   "headline": "Indian Prime Minister Modi visits Canada to finalize trade deal after two years of diplomatic tensions",
+   "summary": "Indian Prime Minister Narendra Modi arrived in Canada to finalize a trade agreement two years after diplomatic expulsions over allegations of murder and intimidation.",
+   "points": [],
+   "publishedLabel": "12 Dec 2026",
+   "article": [
+    "Indian Prime Minister Narendra Modi arrived in Canada to finalize a trade agreement two years after diplomatic expulsions over allegations of murder and intimidation. At a Toronto rally, Modi praised Mark Carney, saying his leadership has helped revive relations between India and Canada. The proposed agreement aims to expand cooperation in energy, critical minerals, AI, and agriculture, opening new markets for both nations.",
+    "Modi held a large rally in Toronto before meeting Canadian Prime Minister Mark Carney to finalize a trade deal and rebuild strained bilateral ties. This visit, Modi’s first to Canada in 11 years, follows Carney’s trip to India, where initial trade talks began after Canada’s former PM Justin Trudeau made serious allegations about Indian involvement in a Sikh separatist’s assassination. Canada’s push to diversify trade away from the U.S. after Trump’s tariffs has prompted Carney to strengthen economic ties with India."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-12T09:55:52+00:00",
+   "articleSources": [
+    {
+     "name": "Washington's Top News (WTOP)",
+     "url": "https://wtop.com/world/2026/12/indias-modi-visits-canada-with-a-free-trade-deal-in-sight-2-years-after-diplomatic-expulsions/"
+    },
+    {
+     "name": "Dawn",
+     "url": "https://www.dawn.com/news/2050751/modi-kicks-off-trip-to-repair-canada-ties-with-toronto-rally-as-sikhs-protest-visit"
+    }
+   ],
+   "location": {
+    "label": "London, UK",
+    "shortLabel": "London",
+    "lat": 51.5072,
+    "lng": -0.1276
+   },
+   "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/12d3/live/5a8e6b80-f583-11f1-9aeb-93c1e64a38f2.jpg",
+   "imageAlt": "Mark Carney, in a black suit and tie, walks alongside Narendra Modi, who is bearded and wears wire-rimmed glasses, a beige vest and white shirt.",
+   "imageCredit": "BBC News"
+  },
+  {
+   "id": "nationwide-hemp-ban-still-buy-michigan",
+   "topic": "world",
+   "source": "WJBK - Fox 2 - Detroit",
+   "time": "11 Dec",
+   "url": "https://www.fox2detroit.com/news/nationwide-hemp-ban-dispensaries-affect-still-buy-michigan",
+   "headline": "Nationwide hemp ban: What you can still buy in Michigan",
+   "summary": "Michigan shoppers will soon face a split as some cannabis products remain in dispensaries while others, like those in gas stations, may be removed from shelves.",
+   "points": [],
+   "publishedLabel": "11 Dec 2026",
+   "article": [
+    "Michigan shoppers will soon face a split as some cannabis products remain in dispensaries while others, like those in gas stations, may be removed from shelves.",
+    "Wisconsin residents will face uncertainty as the federal hemp ban takes effect on Dec. 11, potentially removing cannabis products from local shelves. Most THC-containing edibles and drinks in Wisconsin, including those sold at breweries and gas stations, rely on hemp-derived THC legalized under the 2018 Farm Bill. After Dec. 11, Wisconsin stores will have to remove hemp-derived intoxicating products from shelves due to the federal ban."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-12T09:56:34+00:00",
+   "articleSources": [
+    {
+     "name": "WJBK - Fox 2 - Detroit",
+     "url": "https://www.fox2detroit.com/news/nationwide-hemp-ban-dispensaries-affect-still-buy-michigan"
+    },
+    {
+     "name": "WITI - FOX 6 - Milwaukee",
+     "url": "https://www.fox6now.com/news/federal-hemp-ban-what-can-you-still-buy-wisconsin"
+    }
+   ],
+   "location": {
+    "label": "Chicago, Illinois, USA",
+    "shortLabel": "Chicago",
+    "lat": 41.8781,
+    "lng": -87.6298
+   },
+   "featured": false,
+   "image": "https://i.guim.co.uk/img/media/a620f949a27c1d591e9d84db8e63e363f2dc6004/342_0_4892_3914/master/4892.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=254ef968c5b74bc20e72225b8f1b97ee",
+   "imageAlt": "Nationwide hemp ban: What you can still buy in Michigan",
+   "imageCredit": "The Guardian"
+  },
+  {
+   "id": "maryland-declares-state-emergency-cyberattacks-targeting-unemployment",
+   "topic": "world",
+   "source": "WTTG - Fox 5 - DC",
+   "time": "11 Dec",
+   "url": "https://www.fox5dc.com/news/maryland-declares-state-of-emergency-over-cyberattacks-unemployment-portal",
+   "headline": "Maryland declares state of emergency over cyberattacks targeting unemployment portals",
+   "summary": "Moore stated the emergency allows rapid deployment of cyber specialists from the Maryland National Guard to secure the unemployment insurance portal and ensure benefit payments continue.",
+   "points": [],
+   "publishedLabel": "11 Dec 2026",
+   "article": [
+    "Moore stated the emergency allows rapid deployment of cyber specialists from the Maryland National Guard to secure the unemployment insurance portal and ensure benefit payments continue. Maryland’s unemployment portal was shut down following attacks officials believe used artificial intelligence to amplify the breaches. The governor emphasized the emergency gives the state authority to quickly adapt rules and respond to evolving cybersecurity threats.",
+    "The Labor Department is conducting a criminal investigation into the attacks, which affected multiple state unemployment systems and prompted Maryland’s emergency declaration. Maryland joined 17 other states targeted in AI-driven cyberattacks, with the state’s unemployment system still offline as of Friday."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-12T09:57:42+00:00",
+   "articleSources": [
+    {
+     "name": "WTTG - Fox 5 - DC",
+     "url": "https://www.fox5dc.com/news/maryland-declares-state-of-emergency-over-cyberattacks-unemployment-portal"
+    },
+    {
+     "name": "Business Insider",
+     "url": "https://www.businessinsider.com/maryland-unemployment-cyberattack-state-of-emergency-wes-moore-2026-12"
+    }
+   ],
+   "location": {
+    "label": "Baltimore, Maryland, USA",
+    "shortLabel": "Baltimore",
+    "lat": 39.2904,
+    "lng": -76.6122
+   },
+   "featured": false,
+   "image": "https://i.guim.co.uk/img/media/7fa9f0d670721e0a02f94741471ea13e6cf0bad1/1733_54_5897_4718/master/5897.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=2f22eca456281d6088b05ae9dcba8100",
+   "imageAlt": "Maryland declares state of emergency over cyberattacks targeting unemployment portals",
+   "imageCredit": "The Guardian"
+  },
+  {
+   "id": "we-jacky-fatal-attack-chinese-chef-york",
+   "topic": "world",
+   "source": "Scroll.in",
+   "time": "10 Dec",
+   "url": "https://scroll.in/article/1097670/we-are-jacky-fatal-attack-on-chinese-chef-in-new-york-sparks-protests-against-anti-asian-violence?utm_source=rss&utm_medium=public",
+   "headline": "‘We are Jacky’: Fatal attack on Chinese chef in New York sparks protests against anti-Asian violence",
+   "summary": "On November 25, Liang Jie Cai was attacked on a subway train in Brooklyn after an altercation with three young people, resulting in his death.",
+   "points": [],
+   "publishedLabel": "10 Dec 2026",
+   "article": [
+    "On November 25, Liang Jie Cai was attacked on a subway train in Brooklyn after an altercation with three young people, resulting in his death. Videos show the initial altercation on the train escalating to a violent confrontation on a south Brooklyn station platform.",
+    "Seven Chicago agencies are uniting for a peace march and rally in Chinatown, led by the Chinese American Service League, to honor the victim and combat hate crimes. The subway attack on Jacky Liang has resonated with the Chicago community, highlighted by an online image of him smiling and cooking, a passion he shared. Residents are expressing anger that a Chinese chef was killed while returning home from an 11-hour workday on a subway train."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-12T09:59:04+00:00",
+   "articleSources": [
+    {
+     "name": "Scroll.in",
+     "url": "https://scroll.in/article/1097670/we-are-jacky-fatal-attack-on-chinese-chef-in-new-york-sparks-protests-against-anti-asian-violence?utm_source=rss&utm_medium=public"
+    },
+    {
+     "name": "WFLD - Fox 32 - Chicago",
+     "url": "https://www.fox32chicago.com/news/chicagos-chinatown-honor-victim-deadly-nyc-subway-attack"
+    }
+   ],
+   "location": {
+    "label": "Beijing, China",
+    "shortLabel": "Beijing",
+    "lat": 39.9042,
+    "lng": 116.4074
+   },
+   "featured": false,
+   "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630,f_auto,q_auto:best/rockcms/2026-12/261211-Liang-Jie-Cai-vigil-ew-103p-a52aeb.jpg",
+   "imageAlt": "‘We are Jacky’: Fatal attack on Chinese chef in New York sparks protests against anti-Asian violence",
+   "imageCredit": "NBC News"
+  },
+  {
+   "id": "andy-burnham-had-54-meetings-manchester-city",
+   "topic": "uk",
+   "source": "Channel 4 News",
+   "time": "11 Dec",
+   "url": "https://www.channel4.com/news/andy-burnham-met-manchester-city-bosses-at-54-events-while-greater-manchester-mayor",
+   "headline": "Andy Burnham had 54 meetings with Manchester City officials during his tenure as Greater Manchester Mayor",
+   "summary": "10 Downing Street has released records showing Andy Burnham met Manchester City officials at 54 events while serving as Greater Manchester Mayor.",
+   "points": [],
+   "publishedLabel": "11 Dec 2026",
+   "article": [
+    "10 Downing Street has released records showing Andy Burnham met Manchester City officials at 54 events while serving as Greater Manchester Mayor.",
+    "Downing Street released a full report detailing 54 meetings between Andy Burnham and Manchester City officials during his time as mayor. The report was delayed after further investigations uncovered additional events, such as a dinner where Burnham and club representatives attended. The government emphasized transparency to avoid appearing to interfere in Premier League affairs, stressing full disclosure of all contacts with Manchester City ownership."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-12T09:46:50+00:00",
+   "articleSources": [
+    {
+     "name": "Channel 4 News",
+     "url": "https://www.channel4.com/news/andy-burnham-met-manchester-city-bosses-at-54-events-while-greater-manchester-mayor"
+    },
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/politics/live/2026/dec/11/no-10-publishes-man-city-dossier-outlining-burnhams-meetings-with-club-latest-updates"
+    }
+   ],
+   "location": {
+    "label": "Manchester, UK",
+    "shortLabel": "Manchester",
+    "lat": 53.4808,
+    "lng": -2.2426
+   },
+   "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/ab10/live/2153d320-f487-11f1-82ed-d7a9ea026b70.jpg",
+   "imageAlt": "Andy Burnham with Manchester City chairman Khaldoon Al Mubarak at the Ethiad Stadium before the Vincent Kompany Testimonial match in September 2019.",
+   "imageCredit": "BBC News"
+  },
+  {
+   "id": "elon-musk-plans-build-massive-64-foot",
+   "topic": "tech",
+   "source": "Tom's Hardware",
+   "time": "11 Dec",
+   "url": "https://www.tomshardware.com/tech-industry/data-centers/elon-musk-plans-to-build-massive-64ft-wall-around-colossus-ai-data-center-power-plant-to-reduce-noise-pollution-barriers-will-be-taller-than-mexico-border-wall-and-great-wall-of-china",
+   "headline": "Elon Musk plans to build massive 64-foot-tall wall around Colossus AI data center power plant to reduce noise ",
+   "summary": "Southaven Mayor Darren Musselwhite announced during a city meeting that SpaceXSI is building a wall around the powerplant supplying Colossus I and II data centers near the Tennessee- Mississippi border.",
+   "points": [],
+   "publishedLabel": "11 Dec 2026",
+   "article": [
+    "Southaven Mayor Darren Musselwhite announced during a city meeting that SpaceXSI is building a wall around the powerplant supplying Colossus I and II data centers near the Tennessee- Mississippi border. The Wall Street Journal reports the wall, set for completion by end of January 2027, will be 64 feet tall and aim to reduce noise pollution affecting nearby neighborhoods. Musselwhite described the wall as likely the tallest in DeSoto County, Mississippi, surpassing the 30-foot height of the U.S.-Mexico border wall and the 46-foot limit of the Great Wall of China. Residents have long voiced complaints about noise from data centers that operate their own power supply.",
+    "The barrier is being proposed in response to growing community concerns over noise pollution from expanding data center operations."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-12T09:47:24+00:00",
+   "articleSources": [
+    {
+     "name": "Tom's Hardware",
+     "url": "https://www.tomshardware.com/tech-industry/data-centers/elon-musk-plans-to-build-massive-64ft-wall-around-colossus-ai-data-center-power-plant-to-reduce-noise-pollution-barriers-will-be-taller-than-mexico-border-wall-and-great-wall-of-china"
+    },
+    {
+     "name": "Livemint",
+     "url": "https://www.livemint.com/companies/news/elon-musk-s-spacex-planning-to-construct-a-64-foot-tall-wall-around-data-center-in-mississippi-here-s-why-11797046760180.html"
+    }
+   ],
+   "location": {
+    "label": "Mexico City, Mexico",
+    "shortLabel": "Mexico",
+    "lat": 19.4326,
+    "lng": -99.1332
+   },
+   "image": "https://i.guim.co.uk/img/media/7cafd0b743f4b30a10ebf4d0d070a6882b4fc40e/670_0_6696_5357/master/6696.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=c2806980fbcef4ccf6e92484d715030e",
+   "imageAlt": "Elon Musk plans to build massive 64-foot-tall wall around Colossus AI data center power plant to reduce noise ",
+   "imageCredit": "The Guardian"
+  },
+  {
+   "id": "cyberattacks-disrupt-unemployment-portals-multiple-u-states",
+   "topic": "tech",
+   "source": "KDFW - Fox 4 - Dallas-Fort Worth",
+   "time": "11 Dec",
+   "url": "https://www.fox4news.com/news/texas-takes-portal-offline-cyberattacks-hit-least-17-states-unemployment-systems",
+   "headline": "Cyberattacks on U.S. unemployment systems affect at least 17 states, with portals taken offline",
+   "summary": "Texas and at least eight other states shut down their unemployment portals on Wednesday amid suspected cyberattacks.",
+   "points": [],
+   "publishedLabel": "11 Dec 2026",
+   "article": [
+    "Texas and at least eight other states shut down their unemployment portals on Wednesday amid suspected cyberattacks. A government official said AI-linked attacks began Friday and have disrupted unemployment systems in at least 17 states. Unemployment claim spikes from deceased individuals and unusual changes to claimants’ financial details have been reported. By Wednesday evening, multiple states had suspended access to their unemployment websites, though the full connection to the attacks remains unclear.",
+    "Nearly half of U.S. states have seen their unemployment websites compromised, with outages potentially delaying benefit payments. The attacks, first detected last week, affected seven states initially, prompting them to go offline as investigations began. Since then, an additional 10 states have either been breached or have temporarily shut down their portals for safety. The cyber intrusions were first identified on Friday, December [date unspecified]."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-12T09:49:26+00:00",
+   "articleSources": [
+    {
+     "name": "KDFW - Fox 4 - Dallas-Fort Worth",
+     "url": "https://www.fox4news.com/news/texas-takes-portal-offline-cyberattacks-hit-least-17-states-unemployment-systems"
+    },
+    {
+     "name": "Mashable",
+     "url": "https://mashable.com/tech/unemployment-benefits-hack-what-to-know"
+    }
+   ],
+   "location": {
+    "label": "Austin, Texas, USA",
+    "shortLabel": "Texas",
+    "lat": 30.2672,
+    "lng": -97.7431
+   },
+   "image": "https://i.guim.co.uk/img/media/697287ad65a94b018a7a6cbe5c3b567531f1426a/26_0_6405_5125/master/6405.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=abef381a14c5480b0fb6df5e7a17c7c1",
+   "imageAlt": "Cyberattacks disrupt unemployment portals in multiple U.S. states",
+   "imageCredit": "The Guardian"
+  },
+  {
+   "id": "powerful-explosions-rip-through-industrial-area-serbia",
+   "topic": "world",
+   "source": "KFGO - 790 AM - Fargo",
+   "time": "12 Dec",
+   "url": "https://kfgo.com/2026/12/11/powerful-explosions-rip-through-industrial-area-in-serbia/",
+   "headline": "Powerful explosions rip through industrial area in Serbia",
+   "summary": "A powerful explosion struck a chemical industrial area in Belgrade on Saturday, with the blast heard for kilometers around.",
+   "points": [],
+   "publishedLabel": "12 Dec 2026",
+   "article": [
+    "A powerful explosion struck a chemical industrial area in Belgrade on Saturday, with the blast heard for kilometers around. Residents of Baric were urged to evacuate due to fears of secondary explosions, with authorities advising people to stay indoors. Firefighters, rescuers, and police rushed to the site, which appeared to have sustained extensive damage.",
+    "A powerful explosion occurred at Block A of the Prva Iskra defence plant in Serbia, according to emergency sector head Luka Čaušić. European Pravda reported that many people were affected by the explosion at the defence facility. Over 60 firefighters and rescue workers were immediately dispatched to the site, along with police and municipal emergency personnel. Čaušić confirmed a series of strong detonations that caused significant damage at the arms factory."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-12T10:03:14+00:00",
+   "articleSources": [
+    {
+     "name": "KFGO - 790 AM - Fargo",
+     "url": "https://kfgo.com/2026/12/11/powerful-explosions-rip-through-industrial-area-in-serbia/"
+    },
+    {
+     "name": "Ukrainska Pravda",
+     "url": "https://www.pravda.com.ua/eng/news/2026/12/12/8067413/"
+    }
+   ],
+   "featured": false,
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b1d0aea-1797065450.jpg?resize=1920%2C1440",
+   "imageAlt": "One killed, hundreds injured as blasts rock Serbia explosives factory",
+   "imageCredit": "Al Jazeera English"
+  },
+  {
+   "id": "delays-saudi-nuclear-deal-until-saudi-arabia",
+   "topic": "world",
+   "source": "Middle East Eye",
+   "time": "12 Dec",
+   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/trump-puts-us-saudi-nuclear-deal-hold-over-israel-ties-report-says",
+   "headline": "US delays Saudi nuclear deal until Saudi Arabia joins Abraham Accords",
+   "summary": "US President Donald Trump has paused the Saudi nuclear deal, demanding Saudi Arabia establish diplomatic ties with Israel first.",
+   "points": [],
+   "publishedLabel": "12 Dec 2026",
+   "article": [
+    "US President Donald Trump has paused the Saudi nuclear deal, demanding Saudi Arabia establish diplomatic ties with Israel first. A senior US official confirmed Trump's stance that Saudi Arabia must join the Abraham Accords before accessing US nuclear technology. The Saudis have declined to proceed unless Israel agrees to a path toward a Palestinian state, which remains a condition for the deal's advancement.",
+    "Trump is insisting Saudi Arabia join the Abraham Accords before the multibillion-dollar civil nuclear deal with the US takes effect. The final diplomatic step, expected as early as Monday, will be postponed until Saudi Arabia meets the condition of joining the Abraham Accords. The delay raises concerns about the 30-year agreement, which was set to be finalised just days before its scheduled implementation. According to a senior US official, the deal's finalisation is contingent on Saudi Arabia joining the Abraham Accords, following a Senate block attempt on Tuesday."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-12T10:05:10+00:00",
+   "articleSources": [
+    {
+     "name": "Middle East Eye",
+     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/trump-puts-us-saudi-nuclear-deal-hold-over-israel-ties-report-says"
+    },
+    {
+     "name": "The Express Tribune",
+     "url": "https://tribune.com.pk/story/2645206/us-to-delay-saudi-civil-nuclear-deal-until-riyadh-joins-abraham-accords-report"
+    }
+   ],
+   "location": {
+    "label": "Jerusalem, Israel",
+    "shortLabel": "Israel",
+    "lat": 31.7683,
+    "lng": 35.2137
+   },
+   "featured": false,
+   "image": "https://img.haarets.co.il/bs/000001a2-68d0-d6f3-aff7-7ef7c2250000/ed/b9/c799aeb845ae94cfee785759942b/344309.webp?precrop=1500,872,x0,y0&width=1200&height=630&cmsprod",
+   "imageAlt": "US delays Saudi nuclear deal until Saudi Arabia joins Abraham Accords",
+   "imageCredit": "Haaretz"
+  },
+  {
+   "id": "digital-passport-applications-go-ahead-schedule",
+   "topic": "world",
+   "source": "The Hill",
+   "time": "11 Dec",
+   "url": "https://thehill.com/homenews/administration/6275008-rubio-launches-digital-passports/",
+   "headline": "Digital passport applications go live ahead of schedule",
+   "summary": "Secretary of State Marco Rubio confirmed in a video that online passport applications are launching ahead of the originally planned 2027 date.",
+   "points": [],
+   "publishedLabel": "11 Dec 2026",
+   "article": [
+    "Secretary of State Marco Rubio confirmed in a video that online passport applications are launching ahead of the originally planned 2027 date.",
+    "The General Services Administration announced that eligible citizens can now apply for a U.S. passport entirely online via America.gov. The GSA, in collaboration with the National Design Studio and the State Department, has launched a new initiative that eliminates paper forms, appointments, and in-person visits, reimagining the application process from the ground up. GSA Administrator Ed Forst stated that President Trump directed them to lead in technological innovation, which they have achieved. Forst expressed pride in launching the first fully online passport application with NDS and the State Department, emphasizing that success lies in removing barriers and improving access."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-12T10:06:14+00:00",
+   "articleSources": [
+    {
+     "name": "The Hill",
+     "url": "https://thehill.com/homenews/administration/6275008-rubio-launches-digital-passports/"
+    },
+    {
+     "name": "Fox Business",
+     "url": "https://www.foxbusiness.com/politics/new-program-lets-eligible-americans-apply-passports-entirely-online"
+    }
+   ],
+   "location": {
+    "label": "Washington, D.C., USA",
+    "shortLabel": "Washington, D.C.",
+    "lat": 38.9072,
+    "lng": -77.0369
+   },
+   "featured": false,
+   "image": "https://a57.foxnews.com/static.foxbusiness.com/foxbusiness.com/content/uploads/2026/12/0/0/us-passport-airport.jpg?ve=1&tl=1",
+   "imageAlt": "Digital passport applications go live ahead of schedule",
+   "imageCredit": "Fox Business"
+  },
+  {
+   "id": "hargreaves-lansdown-suffers-cyber-attack-exposing-customer",
+   "topic": "finance",
+   "source": "The Guardian",
+   "time": "10 Dec",
+   "url": "https://www.theguardian.com/business/2026/dec/10/hargreaves-lansdown-hack-are-customers-money-and-data-safe",
+   "headline": "Hargreaves Lansdown hack: are customers’ money and data safe?",
+   "summary": "Hackers have obtained sensitive data including contact details and account balances, raising concerns about potential fraud.",
+   "points": [],
+   "publishedLabel": "10 Dec 2026",
+   "article": [
+    "Hackers have obtained sensitive data including contact details and account balances, raising concerns about potential fraud.",
+    "Over two million Hargreaves Lansdown accounts have had customer data stolen following a cyber-attack revealed on 9 December. An unauthorized third party accessed client data, including names, national insurance numbers, and account values, as confirmed in a client email. The company stated that client funds and investments are safe, with no evidence of bank details, identity documents, or passwords being compromised. The breach has been contained, with no ongoing unauthorized access, additional security measures implemented, and authorities notified."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-12T09:46:07+00:00",
+   "articleSources": [
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/business/2026/dec/10/hargreaves-lansdown-hack-are-customers-money-and-data-safe"
+    },
+    {
+     "name": "MoneyWeek",
+     "url": "https://moneyweek.com/personal-finance/hargreaves-lansdown-cyber-attack-are-you-safe"
+    }
+   ],
+   "location": {
+    "label": "London, UK",
+    "shortLabel": "London",
+    "lat": 51.5072,
+    "lng": -0.1276
+   },
+   "image": "https://i.guim.co.uk/img/media/6830d0aecc723285a68d2fd2e0a32140c9b0c1d8/0_0_4083_3267/master/4083.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=e47d03ec93e48bb002374ffc90073fdc",
+   "imageAlt": "Hargreaves Lansdown suffers cyber-attack exposing customer data",
+   "imageCredit": "The Guardian"
+  },
+  {
+   "id": "mosquitoes-attracted-less-responsible-people-festivals",
+   "topic": "science",
+   "source": "Slashdot",
+   "time": "12 Dec",
+   "url": "https://science.slashdot.org/story/26/12/12/0157228/mosquitoes-more-attracted-to-less-responsible-people-at-festivals?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+   "headline": "Mosquitoes More Attracted To 'Less Responsible' People At Festivals",
+   "summary": "A study suggests that people who drink more beer or share beds at festivals are more attractive to mosquitoes.",
+   "points": [],
+   "publishedLabel": "12 Dec 2026",
+   "article": [
+    "A study suggests that people who drink more beer or share beds at festivals are more attractive to mosquitoes. Research indicates that beer consumption and bed-sharing increase a person's attractiveness to mosquitoes at events. Scientists conclude that those making less responsible choices at festivals may be more appealing to mosquitoes. Experts recommend long sleeves and mosquito repellent to reduce the risk of bites at outdoor events.",
+    "It is commonly believed that some people attract more mosquitoes than others during events. Scientists are investigating factors that make certain individuals more appealing to mosquitoes. A new study in PLOS Neglected Tropical Diseases identifies beer, cannabis, bed-sharing, and sunburn as key attractants. The more one parties, the higher the likelihood of being bitten by mosquitoes."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-12T09:48:54+00:00",
+   "articleSources": [
+    {
+     "name": "Slashdot",
+     "url": "https://science.slashdot.org/story/26/12/12/0157228/mosquitoes-more-attracted-to-less-responsible-people-at-festivals?utm_source=rss1.0mainlinkanon&utm_medium=feed"
+    },
+    {
+     "name": "Ars Technica",
+     "url": "https://arstechnica.com/culture/2026/12/mosquitoes-seem-to-have-a-taste-for-people-who-party-hard/"
+    }
+   ],
+   "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/mosquito1-1152x648-1796664032.jpg",
+   "imageAlt": "The study team getting ready for action.",
+   "imageCredit": "Ars Technica"
+  },
+  {
+   "id": "voyager-1-stopped-communicating-nasa-tried-turning",
+   "topic": "science",
+   "source": "Ars Technica",
+   "time": "11 Dec",
+   "url": "https://arstechnica.com/space/2026/12/voyager-1-stopped-communicating-so-nasa-tried-turning-it-off-and-on-again/",
+   "headline": "Voyager 1 stopped communicating, so NASA tried turning it off and on again",
+   "summary": "On November 14, NASA's team observed that Voyager 1 had ceased sending science and engineering data, though it continued sending a radio carrier signal.",
+   "points": [],
+   "publishedLabel": "11 Dec 2026",
+   "article": [
+    "On November 14, NASA's team observed that Voyager 1 had ceased sending science and engineering data, though it continued sending a radio carrier signal. This is not the first time Voyager 1 has experienced such a disruption, but its age raises concerns about potential technical failures.",
+    "NASA's Voyager 1 spacecraft has resumed sending engineering data to Earth after unexpectedly going silent on November 14. The engineering telemetry now being received provides insight into the spacecraft's current health status. Data transmission resumed after NASA reset the flight data subsystem, an onboard computer responsible for packaging data before sending it to Earth."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-12T09:51:42+00:00",
+   "articleSources": [
+    {
+     "name": "Ars Technica",
+     "url": "https://arstechnica.com/space/2026/12/voyager-1-stopped-communicating-so-nasa-tried-turning-it-off-and-on-again/"
+    },
+    {
+     "name": "Slashdot",
+     "url": "https://science.slashdot.org/story/26/12/11/1729249/voyager-1-is-sending-data-back-to-earth-again?utm_source=rss1.0mainlinkanon&utm_medium=feed"
+    }
+   ],
+   "location": {
+    "label": "Mountain View, California, USA",
+    "shortLabel": "California",
+    "lat": 37.3861,
+    "lng": -122.0839
+   },
+   "image": "https://cdn.arstechnica.net/wp-content/uploads/2023/07/GettyImages-1157145069-1152x648.jpg",
+   "imageAlt": "Voyager 1 stopped communicating, so NASA tried turning it off and on again",
+   "imageCredit": "Ars Technica"
+  }
+ ],
+ "OUTLETS": {
+  "ITV News": "LR",
+  "RTÉ News": "C",
+  "Euronews": "LL",
+  "Times Higher Education": "NR",
+  "ScienceDaily": "S",
+  "EconoTimes": "NC",
+  "LHCb paper (arXiv)": "P",
+  "Bloomberg": "LL",
+  "TechCrunch": "LL",
+  "Latin Times": "LL",
+  "The Tech Portal": "NC",
+  "IBTimes UK": "LL",
+  "ONS (official statistics)": "P",
+  "Al Jazeera English": "LL",
+  "CNN": "LL",
+  "CBC News": "LL",
+  "PBS NewsHour": "LL",
+  "Truthout": "L",
+  "Gizmodo": "L",
+  "Archaeology Magazine": "NC",
+  "Sci.News": "NC",
+  "Axios": "LL",
+  "Reuters": "C",
+  "CBS News": "LR",
+  "CNBC": "LL",
+  "The Daily Beast": "L",
+  "Townhall": "R",
+  "City AM": "NR",
+  "Central Banking": "NC",
+  "Bank of England (speech)": "P",
+  "Ukrainska Pravda": "LL",
+  "TVP World": "NR",
+  "Euromaidan Press": "NC",
+  "Popular Science": "S",
+  "New Atlas": "S",
+  "SciTechDaily": "S",
+  "Quartz": "LL",
+  "Daily Voice": "NC",
+  "Portsmouth News": "NC",
+  "BusinessCloud": "NC",
+  "The Irish News": "LL",
+  "BMA (union statement)": "P",
+  "Phys.org": "S",
+  "Sky & Telescope": "S",
+  "IntoMobile": "NC",
+  "Tesla North": "NC",
+  "NewsBytes": "NC",
+  "Express & Star": "NR",
+  "BBC News": "LL",
+  "The Guardian": "LL",
+  "Sky News": "C",
+  "The Telegraph": "R",
+  "Daily Mail": "R",
+  "Financial Times": "C",
+  "The Economist": "C",
+  "France 24": "C",
+  "DW News": "LL",
+  "Politico Europe": "LL",
+  "NPR": "LL",
+  "The New York Times": "LL",
+  "Fox News": "R",
+  "South China Morning Post": "LL",
+  "Times of India": "LR",
+  "MercoPress": "LL",
+  "Nature News": "S",
+  "New Scientist": "S",
+  "The Verge": "LL",
+  "Ars Technica": "C",
+  "Wired": "LL",
+  "MarketWatch": "LR",
+  "ABC News Australia": "LL",
+  "Techmeme": "NR",
+  "End Time Headlines": "LR",
+  "Political Wire": "C",
+  "Hindustan Times": "LL",
+  "Investing.com": "C",
+  "7NEWS": "C",
+  "The Hill": "C",
+  "BleepingComputer": "C",
+  "WGN News": "C",
+  "WANE - Fort Wayne News": "C",
+  "WFLA - Tampa Bay": "C",
+  "NewsNation": "LR",
+  "Greek Reporter": "R",
+  "Breitbart": "R",
+  "Middle East Eye": "LL",
+  "KSTP-TV": "C",
+  "MyNorthwest": "LR",
+  "CityNews Toronto": "C",
+  "CityNews Edmonton": "C",
+  "CityNews Halifax": "C",
+  "CityNews Vancouver": "C",
+  "CityNews - Winnipeg": "C",
+  "CityNews Montreal": "C",
+  "CityNews Kitchener": "C",
+  "CityNews Ottawa": "C",
+  "CityNews Calgary": "C",
+  "Dallas Express": "R",
+  "Daily Caller": "R",
+  "WJW - Cleveland News": "C",
+  "Global News": "LL",
+  "KTLA": "C",
+  "Legal Insurrection": "R",
+  "The West Australian": "LR",
+  "NBC News": "LL",
+  "Citizen Free Press": "R",
+  "The Journal": "LL",
+  "Washington Post": "LL",
+  "RedState": "R",
+  "Washington Examiner": "LR",
+  "The Hindu": "LL",
+  "Hot Air": "R",
+  "ABC News (US)": "LL",
+  "Washington's Top News (WTOP)": "C",
+  "Scientific American": "S",
+  "Tom's Hardware": "NR",
+  "Simon Willison": "NR",
+  "Live Science": "S",
+  "The Wall Street Journal": "LR",
+  "SiliconANGLE": "NR",
+  "Decrypt": "NR",
+  "The Information": "C",
+  "Slashdot": "NR",
+  "Japan Times": "C",
+  "GB News": "R",
+  "The Decoder": "NR",
+  "The Globe and Mail": "LR",
+  "Engadget": "LL",
+  "Nottinghamshire Post": "C",
+  "Wales Online": "LL",
+  "Evening Standard": "LR",
+  "The Straits Times": "LR",
+  "Irish Mirror": "LL",
+  "E! News": "C",
+  "India Today": "LR",
+  "Sydney Morning Herald": "LL",
+  "The Age": "LL",
+  "KTTV - Fox 11 - Los Angeles": "C",
+  "KTVU Fox 2": "C",
+  "The Post Millennial": "R",
+  "KABC - Los Angeles News": "C",
+  "American Wire News": "R",
+  "BizPac Review": "R",
+  "Taipei Times": "LL",
+  "Fast Company": "LL",
+  "The Conversation UK": "C",
+  "HuffPost UK": "NR",
+  "Investors Business Daily": "R",
+  "Inc.com": "C",
+  "Slate": "L",
+  "Digital Trends": "C",
+  "Fox Business": "LR",
+  "The Citizen": "LR",
+  "Armstrong Economics": "R",
+  "Yorkshire Post": "C",
+  "Conservative Review": "R",
+  "WFLD - Fox 32 - Chicago": "C",
+  "Channel 4 News": "NR",
+  "Al-Monitor": "LL",
+  "NDTV": "LR",
+  "Military.com": "C",
+  "Euractiv": "LL",
+  "i News": "LL",
+  "CNA": "C",
+  "SOFREP": "LR",
+  "Defense One": "C",
+  "The Sun": "R",
+  "The US Sun": "R",
+  "The Express Tribune": "C",
+  "Irish Independent": "LR",
+  "Rappler": "LL",
+  "KFGO - 790 AM - Fargo": "LR",
+  "Daily Mirror": "LL",
+  "Off The Press": "R",
+  "Livemint": "C",
+  "MoneyWeek": "NR",
+  "Naked Capitalism": "LL",
+  "Jacobin": "L",
+  "Times of Malta": "C",
+  "The Local France": "LL",
+  "Dawn": "LL",
+  "Android Authority": "NR",
+  "9to5Mac": "NR",
+  "ZDNET": "C",
+  "CNET": "C",
+  "The Hacker News": "NR",
+  "Daily Express": "R",
+  "Belfast Live": "C",
+  "Metro": "LL",
+  "Belfast Telegraph": "NR",
+  "The Sun - Nigeria": "LR",
+  "Guido Fawkes": "R",
+  "The Herald": "LL",
+  "Manchester Evening News": "LL",
+  "Hello Magazine": "C",
+  "Birmingham Mail": "LL",
+  "The Week UK": "L",
+  "9to5Google": "NR",
+  "Mother Jones": "LL",
+  "MacRumors": "NR",
+  "The New American": "R",
+  "Inside Climate News": "LL",
+  "New York Observer": "LR",
+  "Space.com": "S",
+  "Eos": "NR",
+  "How-To Geek": "C",
+  "Oilprice.com": "C",
+  "Medical Xpress": "S",
+  "MarketBeat": "C",
+  "The Next Web": "LL",
+  "The Rio Times": "LR",
+  "CoinDesk": "NR",
+  "The Block": "NR",
+  "Nautilus": "S",
+  "Big Think": "C",
+  "Toledo Blade": "LR",
+  "Mexico News Daily": "LL",
+  "New York Post": "LR",
+  "The Jerusalem Post": "LR",
+  "Mongabay": "LL",
+  "RNZ": "C",
+  "US Top News and Analysis": "LL",
+  "Institute for Government": "P",
+  "Toronto Sun": "R",
+  "This is Money": "LR",
+  "Benzinga": "C",
+  "Kiplinger": "C",
+  "Haaretz": "L",
+  "Derbyshire Live": "C",
+  "DublinLive": "C",
+  "WITI - FOX 6 - Milwaukee": "C",
+  "Bristol Post": "C",
+  "WOFL Fox 35 Orlando": "C",
+  "PlymouthLive": "C",
+  "Latest Science News -- ScienceDaily": "S",
+  "ABC7 New York": "C",
+  "Cointelegraph": "NR",
+  "Forbes": "C",
+  "Freightwaves": "NR",
+  "ONS": "P",
+  "Retail Gazette": "NR",
+  "SecurityWeek": "NR",
+  "ABC7chicago.com": "C",
+  "Indian Express": "LL",
+  "Premium Times": "LL",
+  "UnHerd": "LR",
+  "Powerline": "R",
+  "Mashable": "L",
+  "PCWorld": "NR",
+  "Irish Sun": "R",
+  "Seeking Alpha": "LR",
+  "Money Crashers": "C",
+  "SomersetLive": "C",
+  "Liverpool Echo": "C",
+  "Hull Daily Mail": "C",
+  "North Wales Live": "C",
+  "Gloucestershire Live": "C",
+  "Leicester Mercury": "LR",
+  "Spiked Magazine": "R",
+  "Electrek": "LL",
+  "InsideEVs": "LL",
+  "Motley Fool UK": "NR",
+  "Economic Times": "LR",
+  "Business Insider": "LL",
+  "Resolution Foundation": "NR",
+  "VnExpress International": "NR",
+  "Scroll.in": "LL",
+  "Time": "LL",
+  "Grist": "LL",
+  "Daily Maverick": "C",
+  "Environment + Energy – The Conversation": "C",
+  "The Scotsman": "C",
+  "The Register": "C",
+  "Finextra": "C",
+  "Smithsonian Magazine": "S",
+  "Computer Weekly": "NR",
+  "Tech.eu": "NR",
+  "Page Six": "LR",
+  "WTVT - Fox 13 - Tampa Bay": "C",
+  "Interesting Engineering": "S",
+  "Newstalk ZB": "LR",
+  "Iran International": "NR",
+  "LeedsLive": "C",
+  "Pulse": "NR",
+  "Retail Dive": "C",
+  "WNYW - Fox 5 -New York": "C",
+  "Mental Floss": "C",
+  "WPIX 11": "C",
+  "Winnipeg Free Press": "C",
+  "Las Vegas Review Journal": "LR",
+  "Colorado Springs Gazette": "LR",
+  "Manchester Union leader": "LR",
+  "KUSI-TV": "C",
+  "TechRadar": "NR",
+  "WTTG - Fox 5 - DC": "C",
+  "The Federalist": "R",
+  "Twitchy": "R",
+  "Bearing Arms": "R",
+  "Fortune": "LR",
+  "Newsweek": "LR",
+  "GeekWire": "C",
+  "The Guardian US": "LL",
+  "American Council on Science and Health (ACSH)": "LR",
+  "KSAZ - Fox 10 Phoenix": "C",
+  "Stoke-On-Trent Live": "C",
+  "Universe Today": "S",
+  "Irish Examiner": "LL",
+  "The Bulwark": "LR",
+  "The Conversation": "C",
+  "Hacker News": "LL",
+  "MakeUseOf": "C",
+  "Newsbusters": "R",
+  "Organiser": "R",
+  "The Record": "NR",
+  "Glasgow Live": "C",
+  "Villages-News": "LR",
+  "KDFW - Fox 4 - Dallas-Fort Worth": "C",
+  "Williamsport Sun-Gazette": "LR",
+  "Jewish News Syndicate": "LR",
+  "Independent Online": "C",
+  "GOV.UK": "P",
+  "Bangkok Post": "LR",
+  "WAGA - Fox 5 - Atlanta": "C",
+  "We Got This Covered": "C",
+  "Yonhap": "NR",
+  "B92": "R",
+  "Philippine Daily Inquirer": "LL",
+  "Denver Gazette": "LR",
+  "Nation (Kenya)": "LL",
+  "Press Gazette": "C",
+  "Christian Science Monitor": "C",
+  "Politico": "LL",
+  "Politics.co.uk": "LL",
+  "Edinburgh Live": "C",
+  "Marginal Revolution": "LR",
+  "MyLondon": "C",
+  "Carbon Brief": "S",
+  "404 Media": "LL",
+  "Visual Capitalist": "C",
+  "ScienceAlert": "S",
+  "Science News": "S",
+  "New Statesman": "L",
+  "Reason": "LR",
+  "Popular Mechanics": "S",
+  "Foreign Affairs": "C",
+  "STAT": "LL",
+  "Android Police": "NR",
+  "The New Yorker": "L",
+  "The Atlantic": "LL",
+  "WJBK - Fox 2 - Detroit": "C",
+  "The Pour Over": "LR",
+  "Novaya Gazeta Europe": "NR",
+  "ConservativeHome": "LR",
+  "NHS England": "P",
+  "Nursing Times": "NR",
+  "American Institute for Economic Research": "LR",
+  "Physics World": "NR",
+  "cybersecurity | TechCrunch": "LL",
+  "Western Standard": "R",
+  "Construction News": "NR",
+  "Wolf Street": "C",
+  "Supply Chain Dive": "C",
+  "Sifted": "NR",
+  "The Jewish Press": "LR"
+ },
+ "QUESTIONABLE": [
+  "Breitbart",
+  "Economic Times",
+  "Fox News",
+  "GB News",
+  "Hindustan Times",
+  "NDTV",
+  "The Federalist"
+ ],
+ "COVERAGE": {
+  "19-old-man-kills-injures-another-targeted": [
+   [
+    "KSTP-TV",
+    "11 Dec",
+    "https://kstp.com/ap-top-news/ap-top-news-us-headlines/19-year-old-man-kills-1-and-wounds-another-in-a-targeted-attack-at-a-milwaukee-mosque-police-say/",
+    "19-year-old man kills 1 and wounds another in a ‘targeted attack’ at a Milwaukee mosque, police say"
+   ],
+   [
+    "CityNews Edmonton",
+    "11 Dec",
+    "https://edmonton.citynews.ca/2026/12/11/police-respond-to-milwaukee-islamic-center-shooting-mayors-office-says-possibly-multiple-victims/",
+    "19-year-old man kills 1 and injures another in a ‘targeted attack’ at a Milwaukee mosque, police say"
+   ],
+   [
+    "CityNews Halifax",
+    "11 Dec",
+    "https://halifax.citynews.ca/2026/12/11/police-respond-to-milwaukee-islamic-center-shooting-mayors-office-says-possibly-multiple-victims/",
+    "19-year-old man kills 1 and injures another in a ‘targeted attack’ at a Milwaukee mosque, police say"
+   ],
+   [
+    "CityNews - Winnipeg",
+    "11 Dec",
+    "https://winnipeg.citynews.ca/2026/12/11/police-respond-to-milwaukee-islamic-center-shooting-mayors-office-says-possibly-multiple-victims/",
+    "19-year-old man kills 1 and injures another in a ‘targeted attack’ at a Milwaukee mosque, police say"
+   ],
+   [
+    "CityNews Montreal",
+    "11 Dec",
+    "https://montreal.citynews.ca/2026/12/11/police-respond-to-milwaukee-islamic-center-shooting-mayors-office-says-possibly-multiple-victims/",
+    "19-year-old man kills 1 and injures another in a ‘targeted attack’ at a Milwaukee mosque, police say"
+   ],
+   [
+    "CityNews Kitchener",
+    "11 Dec",
+    "https://kitchener.citynews.ca/2026/12/11/police-respond-to-milwaukee-islamic-center-shooting-mayors-office-says-possibly-multiple-victims/",
+    "19-year-old man kills 1 and injures another in a ‘targeted attack’ at a Milwaukee mosque, police say"
+   ],
+   [
+    "CityNews Ottawa",
+    "11 Dec",
+    "https://ottawa.citynews.ca/2026/12/11/police-respond-to-milwaukee-islamic-center-shooting-mayors-office-says-possibly-multiple-victims/",
+    "19-year-old man kills 1 and injures another in a ‘targeted attack’ at a Milwaukee mosque, police say"
+   ],
+   [
+    "CityNews Calgary",
+    "11 Dec",
+    "https://calgary.citynews.ca/2026/12/11/police-respond-to-milwaukee-islamic-center-shooting-mayors-office-says-possibly-multiple-victims/",
+    "19-year-old man kills 1 and injures another in a ‘targeted attack’ at a Milwaukee mosque, police say"
+   ],
+   [
+    "CityNews Toronto",
+    "11 Dec",
+    "https://toronto.citynews.ca/2026/12/11/police-respond-to-milwaukee-islamic-center-shooting-mayors-office-says-possibly-multiple-victims/",
+    "19-year-old man kills 1 and wounds another in a ‘targeted attack’ at a Milwaukee mosque, police say"
+   ],
+   [
+    "The Sun",
+    "11 Dec",
+    "https://www.thesun.co.uk/news/41355349/milwaukee-islamic-center-mass-shooting/",
+    "Milwaukee mosque shooting suspect ID’d as teen wrestler after deadly gun rampage that ‘looked like disturbing game’"
+   ],
+   [
+    "WJW - Cleveland News",
+    "11 Dec",
+    "https://fox8.com/news/police-respond-to-milwaukee-islamic-center-shooting-mayors-office-says-possibly-multiple-victims/",
+    "Shooting that killed 1 person at Milwaukee mosque was a ‘targeted attack’ carried out by 19-year-old man, police say"
+   ],
+   [
+    "Hindustan Times",
+    "11 Dec",
+    "https://www.hindustantimes.com/world-news/milwaukee-shooting-videos-show-large-police-presence-at-islamic-center-mayor-says-multiple-victims-101797017235488.html",
+    "Shooting at Milwaukee Islamic center leaves two dead, including suspect"
+   ],
+   [
+    "WGN News",
+    "11 Dec",
+    "https://wgntv.com/news/wisconsin/police-respond-to-milwaukee-islamic-center-shooting-mayors-office-says-possibly-multiple-victims/",
+    "19-year-old man kills 1 and injures another in a ‘targeted attack’ at a Milwaukee mosque, police say"
+   ],
+   [
+    "WANE - Fort Wayne News",
+    "11 Dec",
+    "https://www.wane.com/top-stories/multiple-victims-in-milwaukee-islamic-center-shooting-mayors-office-says/",
+    "19 year-old's deadly shooting at Milwaukee mosque was 'targeted attack,' police say"
+   ],
+   [
+    "Euronews",
+    "11 Dec",
+    "https://www.euronews.com/2026/12/11/multiple-victims-feared-in-milwaukee-islamic-centre-shooting",
+    "Two dead, including suspected gunman, in Milwaukee mosque shooting"
+   ],
+   [
+    "The West Australian",
+    "11 Dec",
+    "https://thewest.com.au/news/crime/multiple-victims-shot-at-wisconsin-mosque-report-c-23288996",
+    "'Targeted attack': Gunman, 19, kills one at US mosque"
+   ],
+   [
+    "The Post Millennial",
+    "11 Dec",
+    "https://thepostmillennial.com/news/breaking-police-respond-to-shooting-at-milwaukee-islamic-center-with-multiple-victims-report",
+    "BREAKING UPDATE: Gunman dead after livestreaming shooting at Milwaukee Islamic center"
+   ],
+   [
+    "NewsNation",
+    "11 Dec",
+    "https://www.newsnationnow.com/crime/milwaukee-mosque-shooting-has-multiple-victims-mayor/",
+    "One dead, another injured in Milwaukee mosque shooting"
+   ],
+   [
+    "End Time Headlines",
+    "11 Dec",
+    "https://endtimeheadlines.org/2026/12/developing-police-respond-to-mass-shooting-at-milwaukee-islamic-center/",
+    "DEVELOPING: Police respond to Mass Shooting at Milwaukee Islamic center"
+   ],
+   [
+    "PBS NewsHour",
+    "11 Dec",
+    "https://www.pbs.org/newshour/nation/police-respond-to-shooting-at-milwaukee-islamic-center-with-possibly-multiple-victims",
+    "'Targeted attack' on Milwaukee Islamic center leaves 2 dead, including suspect, police say"
+   ],
+   [
+    "WFLA - Tampa Bay",
+    "11 Dec",
+    "https://www.wfla.com/news/national/multiple-victims-in-milwaukee-islamic-center-shooting-mayors-office-says/",
+    "19 year-old's deadly shooting at Milwaukee mosque was 'targeted attack,' police say"
+   ],
+   [
+    "KTLA",
+    "11 Dec",
+    "https://ktla.com/news/nationworld/multiple-victims-in-milwaukee-islamic-center-shooting-mayors-office-says/",
+    "19 year-old's deadly shooting at Milwaukee mosque was 'targeted attack,' police say"
+   ],
+   [
+    "KUSI-TV",
+    "11 Dec",
+    "https://fox5sandiego.com/news/multiple-victims-in-milwaukee-islamic-center-shooting-mayors-office-says/",
+    "19 year-old's deadly shooting at Milwaukee mosque was 'targeted attack,' police say"
+   ],
+   [
+    "NBC News",
+    "11 Dec",
+    "https://www.nbcnews.com/video/man-who-was-inside-milwaukee-islamic-da-wa-center-describes-hearing-gunshots-275134533986",
+    "Man who was inside Milwaukee Islamic Da’wa Center describes hearing gunshots"
+   ],
+   [
+    "Haaretz",
+    "11 Dec",
+    "https://www.haaretz.com/us-news/2026-12-11/ty-article/two-killed-in-shooting-at-milwaukee-islamic-center-police-source-says/000001a2-6702-d619-adb3-7f1a8e360000",
+    "Gunman wearing swastika-marked body armor kills one in 'targeted attack' on Milwaukee mosque, police say"
+   ],
+   [
+    "Toledo Blade",
+    "11 Dec",
+    "https://www.toledoblade.com/news/nation/2026/12/11/2-dead-including-suspected-shooter-after-shooting-milwaukee-mosque/stories/20261211079",
+    "19-year-old man kills 1 and injures another in a ‘targeted attack’ at a Milwaukee mosque, police say"
+   ],
+   [
+    "RedState",
+    "11 Dec",
+    "https://redstate.com/nick-arama/2026/12/11/shooting-at-milwaukee-islamic-center-multiple-victims-reported-n2210390",
+    "Report: Officials Say 1 Victim, Alleged Shooter Dead in Milwaukee Islamic Center Shooting (Update)"
+   ],
+   [
+    "RTÉ News",
+    "11 Dec",
+    "https://www.rte.ie/news/2026/1211/1602659-milwaukee-shooting-islamic-center/",
+    "Gunman with swastika among two dead in US mosque shooting"
+   ],
+   [
+    "Belfast Telegraph",
+    "11 Dec",
+    "https://www.belfasttelegraph.co.uk/news/world-news/teenager-kills-one-in-targeted-attack-at-mosque-in-milwaukee/a/166040858.html",
+    "Teenager kills one in ‘targeted attack’ at mosque in Milwaukee"
+   ],
+   [
+    "WITI - FOX 6 - Milwaukee",
+    "11 Dec",
+    "https://www.fox6now.com/news/milwaukee-islamic-dawah-center-shooting-shooters-perspective-video",
+    "Milwaukee Islamic Dawah Center shooting: Shooter livestreamed 'targeted attack'"
+   ],
+   [
+    "The Hill",
+    "11 Dec",
+    "https://thehill.com/homenews/state-watch/6275737-1-killed-in-milwaukee-islamic-center-shooting-another-victim-injured/",
+    "19 year-old’s deadly shooting at Milwaukee mosque was ‘targeted attack,’ police say"
+   ],
+   [
+    "MyNorthwest",
+    "11 Dec",
+    "https://mynorthwest.com/national/suspect-in-shooting-at-milwaukee/4311063",
+    "19-year-old man kills 1 and injures another in a ‘targeted attack’ at a Milwaukee mosque, police say"
+   ],
+   [
+    "GB News",
+    "11 Dec",
+    "https://www.gbnews.com/news/us/milwaukee-shooting-news-gunman-islamic-centre",
+    "One killed as gunman opens fire at Islamic centre in 'targeted attack on Muslim community'"
+   ],
+   [
+    "The Journal",
+    "11 Dec",
+    "https://www.thejournal.ie/milwaukee-mosque-shooting-7256129-Dec2026/",
+    "Gunman opens fire at mosque in US city of Milwaukee"
+   ],
+   [
+    "Citizen Free Press",
+    "11 Dec",
+    "https://citizenfreepress.com/breaking/attack-on-islamic-center-in-milwaukee-first-video/",
+    "ATTACK ON ISLAMIC CENTER IN MILWAUKEE — FIRST VIDEO FROM SHOOTER’S LIVESTREAM."
+   ],
+   [
+    "Global News",
+    "11 Dec",
+    "https://globalnews.ca/news/12189891/milwaukee-mosque-shooting/",
+    "Milwaukee mosque shooting a ‘targeted attack’, police say"
+   ],
+   [
+    "7NEWS",
+    "11 Dec",
+    "https://7news.com.au/news/united-states/teenager-kills-one-and-injures-another-in-a-targeted-attack-at-a-us-mosque-c-23289447",
+    "Footage emerges of fatal ‘targeted’ attack on mosque in Milwaukee, US"
+   ],
+   [
+    "Breitbart",
+    "11 Dec",
+    "https://www.breitbart.com/2nd-amendment/2026/12/11/police-chief-milwaukee-mosque-attacker-a-19-year-old-with-numerous-guns-swastika-on-bullet-proof-vest/",
+    "Police Chief: Milwaukee Mosque Attacker a 19-Year-Old with Numerous Guns, Swastika on Bullet-Proof Vest"
+   ],
+   [
+    "Japan Times",
+    "11 Dec",
+    "https://www.japantimes.co.jp/news/2026/12/12/world/crime-legal/gunman-us-mosque-shooting/",
+    "Gunman with swastika kills one at U.S. mosque before being shot dead"
+   ],
+   [
+    "NDTV",
+    "12 Dec",
+    "https://www.ndtv.com/world-news/multiple-injured-in-shooting-at-us-milwaukee-islamic-center-mayor-12452429#publisher=newsstand",
+    "1 Killed In Shooting At US' Milwaukee Mosque, Teen Suspect Also Dead"
+   ],
+   [
+    "The Express Tribune",
+    "12 Dec",
+    "https://tribune.com.pk/story/2645202/gunman-bearing-a-swastika-kills-1-at-milwaukee-mosque-is-then-shot-dead",
+    "Gunman bearing a swastika kills 1 in Milwaukee, is then shot dead"
+   ],
+   [
+    "Hot Air",
+    "12 Dec",
+    "https://hotair.com/john-s-2/2026/12/11/shooting-at-a-milwaukee-mosque-by-19-year-old-n3821843",
+    "Shooting at a Milwaukee Mosque by 19-Year-Old"
+   ],
+   [
+    "Bearing Arms",
+    "12 Dec",
+    "https://bearingarms.com/tomknighton/2026/12/11/armed-individual-stops-deadly-attack-at-milwaukee-muslim-center-n1234789",
+    "BREAKING: 'Armed Individual' Stops Deadly Attack at Milwaukee Muslim Center"
+   ],
+   [
+    "BBC News",
+    "12 Dec",
+    "https://www.bbc.co.uk/news/articles/cq4gnd3v81dro?at_medium=RSS&at_campaign=rss",
+    "One person killed in 'targeted attack on Muslim community' at Milwaukee mosque"
+   ],
+   [
+    "KSAZ - Fox 10 Phoenix",
+    "12 Dec",
+    "https://www.fox10phoenix.com/news/latest-deadly-milwaukee-islamic-dawah-center-shooting-nightly-roundup",
+    "Latest on the deadly Milwaukee Islamic Dawah Center shooting | Nightly Roundup"
+   ],
+   [
+    "Twitchy",
+    "12 Dec",
+    "https://twitchy.com/justmindy/2026/12/11/mamdani-mosque-shooting-n2435313",
+    "Mamdani Rushed to Comment on Milwaukee Mosque Shooting—Took 7 Days for Brutal Murder in His Own City"
+   ],
+   [
+    "Legal Insurrection",
+    "12 Dec",
+    "https://legalinsurrection.com/2026/12/targeted-attack-two-dead-including-gunman-in-milwaukee-mosque-shooting/?utm_source=rss&utm_medium=rss&utm_campaign=targeted-attack-two-dead-including-gunman-in-milwaukee-mosque-shooting",
+    "‘Targeted Attack’: Two Dead, Including Gunman, in Milwaukee Mosque Shooting"
+   ],
+   [
+    "Dallas Express",
+    "12 Dec",
+    "https://dallasexpress.com/crime/armed-man-stops-gunman-who-livestreamed-deadly-milwaukee-mosque-attack/",
+    "Armed Man Stops Gunman Who Livestreamed Deadly Milwaukee Mosque Attack"
+   ],
+   [
+    "The Guardian",
+    "12 Dec",
+    "https://www.theguardian.com/us-news/2026/dec/11/milwaukee-shooting-islamic-center",
+    "One person dead and another injured in ‘targeted attack’ on Milwaukee mosque"
+   ],
+   [
+    "Bloomberg",
+    "12 Dec",
+    "https://www.bloomberg.com/news/audio/2026-12-12/government-shutdown-averted-milwaukee-mosque-shooting-more",
+    "Government Shutdown Averted, Milwaukee Mosque Shooting, More"
+   ],
+   [
+    "Al Jazeera English",
+    "12 Dec",
+    "https://www.aljazeera.com/news/2026/12/12/milwaukee-mosque-shooting-what-to-know-about-gunman?traffic_source=rss",
+    "Milwaukee mosque attack: What we know about the victims, suspect"
+   ],
+   [
+    "WJBK - Fox 2 - Detroit",
+    "12 Dec",
+    "https://www.fox2detroit.com/news/metro-detroit-mosques-tighten-security-after-targeted-attack-milwaukee",
+    "Metro Detroit mosques tighten security after targeted attack in Milwaukee"
+   ],
+   [
+    "WAGA - Fox 5 - Atlanta",
+    "12 Dec",
+    "https://www.fox5atlanta.com/news/georgia-muslim-leaders-urge-heightened-security-after-milwaukee-shooting",
+    "Georgia Muslim leaders urge heightened security after Milwaukee shooting"
+   ],
+   [
+    "ABC7 New York",
+    "12 Dec",
+    "https://abc7ny.com/post/new-york-boosts-mosque-security-deadly-shooting/20149330/",
+    "Deadly mosque attack sparks increased security across New York"
+   ],
+   [
+    "Dawn",
+    "12 Dec",
+    "https://www.dawn.com/news/2050743/gunman-bearing-a-swastika-kills-1-at-us-mosque-in-wisconsin-is-then-shot-dead",
+    "Gunman bearing a swastika kills 1 at US mosque in Wisconsin, is then shot dead"
+   ],
+   [
+    "ABC News (US)",
+    "12 Dec",
+    "https://abcnews.com/US/1-dead-1-injured-shooting-islamic-center-milwaukee/story?id=138857329",
+    "1 dead, 1 injured in 'targeted attack' on Milwaukee Islamic center: Police"
+   ],
+   [
+    "ABC7chicago.com",
+    "12 Dec",
+    "https://abc7chicago.com/story/1-dead-injured-shooting-islamic-center-milwaukee-gunman-believed-officials/20148528/",
+    "1 dead, 1 injured in shooting at Islamic center in Milwaukee, Wisconsin; gunman also believed to be dead: Officials"
+   ],
+   [
+    "KABC - Los Angeles News",
+    "12 Dec",
+    "https://abc7.com/story/1-dead-injured-shooting-islamic-center-milwaukee-gunman-believed-officials/20148528/",
+    "1 dead, 1 injured in shooting at Islamic center in Milwaukee, Wisconsin; gunman also believed to be dead: Officials"
+   ],
+   [
+    "Times of Malta",
+    "12 Dec",
+    "https://timesofmalta.com/article/gunman-swastika-kills-one-us-mosque-shot.1138473",
+    "Gunman with swastika kills one at US mosque before being shot"
+   ],
+   [
+    "France 24",
+    "12 Dec",
+    "https://www.france24.com/en/americas/20261212-gunman-with-swastika-conducts-deadly-targeted-attack-at-milwaukee-mosque",
+    "Gunman with swastika conducts deadly ‘targeted attack’ at US mosque"
+   ],
+   [
+    "Sydney Morning Herald",
+    "12 Dec",
+    "https://www.smh.com.au/world/gunman-kills-one-at-american-islamic-centre-20261212-p61lyv.html?ref=rss&utm_medium=rss&utm_source=rss_feed",
+    "Gunman kills one at American Islamic centre"
+   ],
+   [
+    "The Age",
+    "12 Dec",
+    "https://www.theage.com.au/world/gunman-kills-one-at-american-islamic-centre-20261212-p61lyv.html?ref=rss&utm_medium=rss&utm_source=rss_feed",
+    "Gunman kills one at American Islamic centre"
+   ],
+   [
+    "Independent Online",
+    "12 Dec",
+    "https://iol.co.za/news/world/2026-12-12-police-praise-heroic-guard-who-fatally-shot-swastika-wearing-gunman-at-mosque/",
+    "Police praise 'heroic' guard who fatally shot swastika-wearing gunman at mosque"
+   ]
+  ],
+  "ethel-caterham-worlds-oldest-person-dies-117": [
+   [
+    "GB News",
+    "11 Dec",
+    "https://www.gbnews.com/news/ethel-caterham-dead-worlds-oldest-person-dies-aged-117",
+    "World’s oldest person dies aged 117 after setting record as longest-living Briton"
+   ],
+   [
+    "Sky News",
+    "11 Dec",
+    "https://news.sky.com/story/worlds-oldest-person-ethel-caterham-dies-aged-117-13622752",
+    "World's oldest person, Ethel Caterham, dies"
+   ],
+   [
+    "The Guardian",
+    "11 Dec",
+    "https://www.theguardian.com/society/2026/dec/11/worlds-oldest-person-ethel-caterham-dies-at-117-in-surrey",
+    "World’s oldest person, Ethel Caterham, dies aged 117 in England"
+   ],
+   [
+    "BBC News",
+    "11 Dec",
+    "https://www.bbc.co.uk/news/articles/cj1dv1576x6qo?at_medium=RSS&at_campaign=rss",
+    "World's oldest person dies aged 117"
+   ],
+   [
+    "Evening Standard",
+    "11 Dec",
+    "https://www.standard.co.uk/news/uk/edward-vii-world-norman-king-british-b1308723.html",
+    "World’s oldest person, British great-grandmother Ethel Caterham, dies aged 117"
+   ],
+   [
+    "Belfast Telegraph",
+    "11 Dec",
+    "https://www.belfasttelegraph.co.uk/news/uk/worlds-oldest-person-british-great-grandmother-ethel-caterham-dies-aged-117/a/166039791.html",
+    "World’s oldest person, British great-grandmother Ethel Caterham, dies aged 117"
+   ],
+   [
+    "Metro",
+    "11 Dec",
+    "https://metro.co.uk/2026/12/11/british-great-grandma-ethel-died-age-117-crowned-worlds-oldest-person-29847167/",
+    "British great-grandma Ethel has died age 117 after being crowned world’s oldest person"
+   ],
+   [
+    "RTÉ News",
+    "11 Dec",
+    "https://www.rte.ie/news/uk/2026/1211/1602658-worlds-oldest-person-dies/",
+    "World's oldest person dies aged 117"
+   ],
+   [
+    "NDTV",
+    "11 Dec",
+    "https://www.ndtv.com/world-news/worlds-oldest-person-ethel-caterham-dies-in-uk-at-117-12452534#publisher=newsstand",
+    "World's Oldest Person, Ethel Caterham, Dies In UK At 117"
+   ],
+   [
+    "Japan Times",
+    "12 Dec",
+    "https://www.japantimes.co.jp/news/2026/12/12/world/science-health/worlds-oldest-person-dies/",
+    "World’s oldest person Ethel Caterham dies at 117"
+   ],
+   [
+    "7NEWS",
+    "12 Dec",
+    "https://7news.com.au/news/world/ethel-caterham-worlds-oldest-person-dies-aged-117-c-23289387",
+    "Ethel Caterham, world's oldest person, dies aged 117"
+   ],
+   [
+    "Washington Examiner",
+    "12 Dec",
+    "https://www.washingtonexaminer.com/news/world/4832106/world-oldest-person-dead-117/",
+    "World’s oldest person dies 117 years after 1909 birth in England"
+   ],
+   [
+    "Daily Mail",
+    "12 Dec",
+    "https://www.dailymail.com/news/article-16363401/World-oldest-person-dies-117-British-grandmother-Ethel-Caterham.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+    "World's oldest person dies aged 117: British great-grandmother Ethel Caterham passes away peacefully in her sleep"
+   ],
+   [
+    "Off The Press",
+    "12 Dec",
+    "https://offthepress.com/r/192070?c=rss",
+    "World’s oldest person dies at 117, born in England in 1909"
+   ],
+   [
+    "The Hindu",
+    "12 Dec",
+    "https://www.thehindu.com/news/international/worlds-oldest-person-ethel-caterham-dies-at-117-researchers/article71806760.ece",
+    "World’s oldest person Ethel Caterham dies at 117: researchers"
+   ],
+   [
+    "The Straits Times",
+    "12 Dec",
+    "https://www.straitstimes.com/world/worlds-oldest-person-ethel-caterham-dies-at-117",
+    "World’s oldest person Ethel Caterham dies at 117"
+   ],
+   [
+    "Times of Malta",
+    "12 Dec",
+    "https://timesofmalta.com/article/world-oldest-person-ethel-caterham-dies-117.1138472",
+    "World's oldest person Ethel Caterham dies at 117"
+   ],
+   [
+    "Bristol Post",
+    "12 Dec",
+    "https://www.bristolpost.co.uk/news/uk-world-news/worlds-oldest-person-british-great-11277238",
+    "World’s oldest person, British great-grandmother Ethel Caterham, dies aged 117"
+   ],
+   [
+    "MyLondon",
+    "12 Dec",
+    "https://www.mylondon.news/news/local-news/worlds-oldest-person-dies-aged-35046770",
+    "World’s oldest person dies aged 117 at her Surrey nursing home"
+   ]
+  ],
+  "openai-launches-gpt-6-3-astra-sound": [
+   [
+    "The Verge",
+    "11 Dec",
+    "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
+    "OpenAI says GPT-6.3 Astra now natively understands video and audio"
+   ],
+   [
+    "Fortune",
+    "11 Dec",
+    "https://fortune.com/2026/12/11/openai-launches-new-frontier-model-gpt-6-3-ceo-sam-altman-says-it-is-not/",
+    "OpenAI launches a new flagship model, GPT-6.3 Astra: ‘Clearly, there was stuff people didn’t like about 6.2,’ CEO Sam Altman says"
+   ],
+   [
+    "CNBC",
+    "11 Dec",
+    "https://www.cnbc.com/2026/12/11/openai-announces-gpt-6point3-astra-its-latest-ai-model.html",
+    "OpenAI announces GPT-6.3 Astra after lukewarm reception to its previous model"
+   ],
+   [
+    "The Information",
+    "11 Dec",
+    "https://www.theinformation.com/briefings/openai-aims-rebound-new-astra-model",
+    "OpenAI Aims for a Rebound With New Astra Model"
+   ],
+   [
+    "9to5Mac",
+    "11 Dec",
+    "https://9to5mac.com/2026/12/11/openai-gpt-6-3-astra-announcement/",
+    "OpenAI updates ChatGPT with Astra GPT-6.3 model, here’s what’s new"
+   ],
+   [
+    "The Next Web",
+    "11 Dec",
+    "https://thenextweb.com/news/openai-gpt-6-3-astra-system-card-chrome-exploits",
+    "OpenAI’s GPT-6.3 Astra arrives with sharper hacking skills and fewer pauses"
+   ],
+   [
+    "Digital Trends",
+    "11 Dec",
+    "https://www.digitaltrends.com/computing/chatgpt-gets-a-huge-gpt-6-3-astra-upgrade-that-lets-it-understand-audio-visuals-and-work-autonomously-for-24-hours/",
+    "ChatGPT gets a huge GPT 6.3 Astra upgrade that lets it understand audio, video, and work autonomously for a day"
+   ],
+   [
+    "Slashdot",
+    "11 Dec",
+    "https://slashdot.org/story/26/12/11/1959239/openai-announces-gpt-63-astra-after-lukewarm-reception-to-previous-model?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+    "OpenAI Announces GPT-6.3 Astra After Lukewarm Reception To Previous Model"
+   ],
+   [
+    "NDTV",
+    "11 Dec",
+    "https://www.ndtv.com/world-news/openai-launches-new-model-gpt-6-3-astra-amid-growing-calls-to-slow-ai-race-12452350#publisher=newsstand",
+    "Amid AI Slowdown Calls, OpenAI Launches New GPT-6.3 Astra"
+   ],
+   [
+    "The Wall Street Journal",
+    "11 Dec",
+    "https://www.wsj.com/tech/ai/openai-releases-new-gpt-6-3-astra-ai-model-amid-year-end-revenue-push-02b055e9?mod=rss_Technology",
+    "OpenAI Releases New GPT-6.3 Astra AI Model Amid Year-End Revenue Push"
+   ],
+   [
+    "The Decoder",
+    "11 Dec",
+    "https://the-decoder.com/openai-launches-gpt-6-3-astra-with-direct-audio-video-processing-and-a-day-long-persistent-mode/",
+    "OpenAI launches GPT-6.3 Astra with direct audio-video processing and a day-long persistent mode"
+   ],
+   [
+    "Hindustan Times",
+    "11 Dec",
+    "https://www.hindustantimes.com/world-news/openai-rolls-out-latest-astra-ai-model-with-advanced-features-after-mixed-response-to-gpt62-101797021639151.html",
+    "OpenAI rolls out latest Astra AI model with advanced features after mixed response to GPT-6.2"
+   ],
+   [
+    "MacRumors",
+    "11 Dec",
+    "https://www.macrumors.com/2026/12/11/openai-gpt-6-3-astra/",
+    "OpenAI Launches GPT-6.3 Astra as New ChatGPT Flagship"
+   ],
+   [
+    "How-To Geek",
+    "11 Dec",
+    "https://www.howtogeek.com/chatgpt-is-learning-to-hear-the-things-you-leave-unsaid/",
+    "ChatGPT is learning to hear the things you leave unsaid"
+   ],
+   [
+    "Gizmodo",
+    "11 Dec",
+    "https://gizmodo.com/openai-really-wants-you-to-know-its-new-model-doesnt-suck-2000851978",
+    "OpenAI Really Wants You to Know Its New Model Doesn’t Suck"
+   ],
+   [
+    "Simon Willison",
+    "11 Dec",
+    "https://simonwillison.net/2026/Dec/11/gpt-63-astra/",
+    "GPT-6.3 Astra"
+   ],
+   [
+    "Android Authority",
+    "11 Dec",
+    "https://www.androidauthority.com/gpt-6-3-astra-3745840/",
+    "OpenAI launches GPT-6.3 Astra with new ways to understand sound and video"
+   ],
+   [
+    "SiliconANGLE",
+    "12 Dec",
+    "https://siliconangle.com/2026/12/11/openai-launches-flagship-gpt-6-3-model-with-efficiency-video-processing-improvements/",
+    "OpenAI launches flagship GPT-6.3 model with efficiency, video processing improvements"
+   ],
+   [
+    "Dawn",
+    "12 Dec",
+    "https://www.dawn.com/news/2050747/openai-unveils-gpt-63-astra-as-it-seeks-to-keep-pace-with-anthropic",
+    "OpenAI unveils GPT-6.3 Astra as it seeks to keep pace with Anthropic"
+   ],
+   [
+    "India Today",
+    "12 Dec",
+    "https://www.indiatoday.in/technology/news/story/openai-launches-gpt-63-astra-with-video-understanding-and-improved-coding-capabilities-3059703-2026-12-12?utm_source=rss",
+    "OpenAI launches GPT-6.3 Astra with video understanding and improved coding capabilities"
+   ],
+   [
+    "Investing.com",
+    "12 Dec",
+    "https://www.investing.com/news/stock-market-news/openai-unveils-gpt63-astra-as-it-seeks-to-keep-pace-with-anthropic-5082524",
+    "OpenAI unveils GPT-6.3 Astra as it seeks to keep pace with Anthropic"
+   ]
+  ],
+  "andy-burnham-had-54-meetings-manchester-city": [
+   [
+    "Daily Mirror",
+    "10 Dec",
+    "https://www.mirror.co.uk/news/politics/andy-burnham-manchester-city-meetings-37963409",
+    "Andy Burnham under pressure over Manchester City meetings as No10 trawls files"
+   ],
+   [
+    "Belfast Telegraph",
+    "11 Dec",
+    "https://www.belfasttelegraph.co.uk/news/uk/andy-burnham-publishes-record-of-manchester-city-meetings/a/166036437.html",
+    "Andy Burnham publishes record of Manchester City meetings"
+   ],
+   [
+    "Evening Standard",
+    "11 Dec",
+    "https://www.standard.co.uk/news/politics/andy-burnham-prime-minister-manchester-city-greater-manchester-b1308718.html",
+    "Andy Burnham publishes record of Manchester City meetings"
+   ],
+   [
+    "RTÉ News",
+    "11 Dec",
+    "https://www.rte.ie/news/uk/2026/1211/1602650-burnham-manchester-city/",
+    "British PM publishes record of Manchester City meetings"
+   ],
+   [
+    "i News",
+    "11 Dec",
+    "https://inews.co.uk/news/politics/the-54-man-city-meetings-that-could-come-back-to-haunt-burnham-4972047",
+    "The 54 Man City meetings that could come back to haunt Burnham"
+   ],
+   [
+    "Channel 4 News",
+    "11 Dec",
+    "https://www.channel4.com/news/andy-burnham-met-manchester-city-bosses-at-54-events-while-greater-manchester-mayor",
+    "Andy Burnham met Manchester City officials at 54 events while Greater Manchester Mayor"
+   ],
+   [
+    "The Guardian",
+    "11 Dec",
+    "https://www.theguardian.com/politics/live/2026/dec/11/no-10-publishes-man-city-dossier-outlining-burnhams-meetings-with-club-latest-updates",
+    "No 10 publishes Man City dossier outlining Burnham’s meetings with club – as it happened"
+   ],
+   [
+    "Daily Mail",
+    "11 Dec",
+    "https://www.dailymail.com/news/article-16363429/Andy-Burnham-50-meetings-scandal-hit-Manchester-City-following-trawl-PMs-diary-mayor.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+    "Slippery Andy Burnham held 54 meetings linked to scandal-hit Manchester City"
+   ],
+   [
+    "Manchester Evening News",
+    "11 Dec",
+    "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/full-list-meetings-events-andy-35046329",
+    "Full list of meetings and events in Andy Burnham's Manchester City dossier"
+   ],
+   [
+    "BBC News",
+    "12 Dec",
+    "https://www.bbc.co.uk/news/articles/ckreglqz01e2o?at_medium=RSS&at_campaign=rss",
+    "Burnham releases list of 54 events showing dealings with Manchester City"
+   ]
+  ],
+  "elon-musk-plans-build-massive-64-foot": [
+   [
+    "The Wall Street Journal",
+    "11 Dec",
+    "https://www.wsj.com/tech/elon-musk-mississippi-data-center-wall-d5bd04d3?mod=rss_Technology",
+    "Elon Musk Is Building a 64-Foot Wall Around His Data Center to Stop the Noise"
+   ],
+   [
+    "Hindustan Times",
+    "11 Dec",
+    "https://www.hindustantimes.com/world-news/us-news/elon-musk-plans-6-story-64-foot-wall-to-block-spacexs-mississippi-data-center-noise-set-to-top-great-wall-of-china-101796993123921.html",
+    "Elon Musk plans ‘6-story, 64-foot wall’ to block SpaceX's Mississippi data center noise; set to top Great Wall of China"
+   ],
+   [
+    "Tom's Hardware",
+    "11 Dec",
+    "https://www.tomshardware.com/tech-industry/data-centers/elon-musk-plans-to-build-massive-64ft-wall-around-colossus-ai-data-center-power-plant-to-reduce-noise-pollution-barriers-will-be-taller-than-mexico-border-wall-and-great-wall-of-china",
+    "Elon Musk plans to build massive 64-foot-tall wall around Colossus AI data center power plant to reduce noise pollution"
+   ],
+   [
+    "The Guardian",
+    "11 Dec",
+    "https://www.theguardian.com/technology/2026/dec/11/elon-musk-wall-data-center-noise-complaints",
+    "Elon Musk building 64ft wall around datacenter campus after noise complaints – reports"
+   ],
+   [
+    "Benzinga",
+    "11 Dec",
+    "https://www.benzinga.com/etfs/sector-etfs/26/12/64089858/elon-musk-debt-crisis-warning-reveals-why-the-next-ai-etf-winners-may-not-be-about-data-centers",
+    "Elon Musk Debt Crisis Warning Reveals Why the Next AI ETF Winners May Not Be About Data Centers"
+   ],
+   [
+    "Citizen Free Press",
+    "11 Dec",
+    "https://citizenfreepress.com/breaking/elon-musk-plans-64-foot-wall-around-texas-data-center-to-soundproof-the-humming/",
+    "Elon Musk plans 64 foot wall around Texas data center to soundproof ‘the humming.’"
+   ],
+   [
+    "The Hill",
+    "11 Dec",
+    "https://thehill.com/policy/technology/6275575-musk-builds-ai-data-center-wall/",
+    "Musk to build 64-foot wall around Mississippi data center to block out noise"
+   ],
+   [
+    "TechCrunch",
+    "11 Dec",
+    "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/",
+    "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?"
+   ],
+   [
+    "CBS News",
+    "11 Dec",
+    "https://www.cbsnews.com/news/elon-musk-wall-spacex-data-center-mississippi-noise/",
+    "Musk building wall taller than the Great Wall to hush data center"
+   ],
+   [
+    "Livemint",
+    "12 Dec",
+    "https://www.livemint.com/companies/news/elon-musk-s-spacex-planning-to-construct-a-64-foot-tall-wall-around-data-center-in-mississippi-here-s-why-11797046760180.html",
+    "Elon Musk’s SpaceX planning to construct a 64-foot-tall wall around data center in Mississippi: Here’s why"
+   ]
+  ],
+  "mosquitoes-attracted-less-responsible-people-festivals": [
+   [
+    "Nautilus",
+    "10 Dec",
+    "https://nautil.us/drinking-beer-and-sharing-your-bed-may-attract-more-mosquitoes-1287525/",
+    "Drinking Beer and Sharing Your Bed May Attract More Mosquitoes"
+   ],
+   [
+    "Daily Mail",
+    "10 Dec",
+    "https://www.dailymail.com/sciencetech/article-16359609/magnet-mosquitos-insects-people-beer-study.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+    "Desperate to avoid mosquito bites? Ditch the pints and sleep alone! Insects are drawn to people who drink beer and share a bed, study finds"
+   ],
+   [
+    "Ars Technica",
+    "11 Dec",
+    "https://arstechnica.com/culture/2026/12/mosquitoes-seem-to-have-a-taste-for-people-who-party-hard/",
+    "Want to avoid mosquito bites? Skip the beer and sleep alone."
+   ],
+   [
+    "Slashdot",
+    "12 Dec",
+    "https://science.slashdot.org/story/26/12/12/0157228/mosquitoes-more-attracted-to-less-responsible-people-at-festivals?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+    "Mosquitoes More Attracted To 'Less Responsible' People At Festivals"
+   ]
+  ],
+  "voyager-1-stopped-communicating-nasa-tried-turning": [
+   [
+    "Space.com",
+    "11 Dec",
+    "https://www.space.com/space-exploration/voyager/nasas-voyager-1-probe-phones-home-from-interstellar-space-after-4-weeks-of-silence",
+    "NASA's Voyager 1 probe phones home from interstellar space after 4 weeks of silence"
+   ],
+   [
+    "Popular Science",
+    "11 Dec",
+    "https://www.popsci.com/science/voyager-1-back-online-2026/",
+    "Voyager 1 is online again after tense 3-week blackout"
+   ],
+   [
+    "Ars Technica",
+    "11 Dec",
+    "https://arstechnica.com/space/2026/12/voyager-1-stopped-communicating-so-nasa-tried-turning-it-off-and-on-again/",
+    "Voyager 1 stopped communicating, so NASA tried turning it off and on again"
+   ],
+   [
+    "Slashdot",
+    "12 Dec",
+    "https://science.slashdot.org/story/26/12/11/1729249/voyager-1-is-sending-data-back-to-earth-again?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+    "Voyager 1 Is Sending Data Back to Earth Again"
+   ]
+  ],
+  "indian-prime-minister-modi-visits-canada-finalize": [
+   [
+    "The Globe and Mail",
+    "10 Dec",
+    "https://www.theglobeandmail.com/canada/article-canada-india-safeguards-intelligence-sharing/",
+    "Canada, India aim to finalize deal to safeguard intelligence sharing during Modi visit"
+   ],
+   [
+    "The Hindu",
+    "11 Dec",
+    "https://www.thehindu.com/news/national/modi-congratulates-israels-new-prime-minister-eisenkot-hails-indias-enduring-friendship/article71801664.ece",
+    "Modi congratulates Israel’s new Prime Minister Eisenkot, hails India’s ‘enduring friendship’"
+   ],
+   [
+    "Hindustan Times",
+    "11 Dec",
+    "https://www.hindustantimes.com/world-news/celebration-for-us-says-organiser-for-modi-diaspora-event-in-toronto-101796980803331.html",
+    "‘Celebration for us’, says organiser of Modi diaspora event in Toronto"
+   ],
+   [
+    "NDTV",
+    "11 Dec",
+    "https://www.ndtv.com/world-news/trade-deal-in-focus-as-pm-modi-visits-canada-for-first-bilateral-in-11-years-12452226#publisher=newsstand",
+    "Trade Deal In Focus As PM Modi Visits Canada For First Bilateral In 11 Years"
+   ],
+   [
+    "The New York Times",
+    "11 Dec",
+    "https://www.nytimes.com/2026/12/11/world/asia/modi-canada-india-g20.html",
+    "Narenda Modi, India’s Prime Minister, Visits Canada and the U.S.: What to Know"
+   ],
+   [
+    "BBC News",
+    "11 Dec",
+    "https://www.bbc.co.uk/news/articles/cxq6e15l223vo?at_medium=RSS&at_campaign=rss",
+    "How Canada's Carney and India's Modi are mending ruptured ties"
+   ],
+   [
+    "Bloomberg",
+    "12 Dec",
+    "https://www.bloomberg.com/news/articles/2026-12-12/modi-eyes-major-trade-deals-in-global-trip-as-us-talks-drag-on",
+    "Modi Eyes Key Trade Deals in Global Trip as US Talks Drag On"
+   ],
+   [
+    "Japan Times",
+    "12 Dec",
+    "https://www.japantimes.co.jp/business/2026/12/12/economy/modi-global-trip-trade-deals/",
+    "India’s Modi eyes major trade deals in global trip as U.S. talks drag on"
+   ],
+   [
+    "Financial Times",
+    "12 Dec",
+    "https://www.ft.com/content/1b60cb27-6dfa-4dc9-91c6-536aa85788b1?syn-25a6b1a6=1",
+    "Modi hosts rally in Toronto as India and Canada seek trade deal"
+   ],
+   [
+    "The Straits Times",
+    "12 Dec",
+    "https://www.straitstimes.com/world/modi-kicks-off-trip-to-repair-canada-ties-boost-trade-with-toronto-mega-rally",
+    "Modi kicks off trip to repair Canada ties, boost trade with Toronto mega rally"
+   ],
+   [
+    "CNA",
+    "12 Dec",
+    "https://www.channelnewsasia.com/world/narendra-modi-new-momentum-india-canada-ties-6711716",
+    "Indian PM hails 'new momentum' in Canada ties in Toronto stadium speech"
+   ],
+   [
+    "Organiser",
+    "12 Dec",
+    "https://organiser.org/2026/12/12/432083/world/pm-modi-lauds-indian-diaspora-in-canada-highlights-contributions-to-economy-and-strengthening-india-canada-relations/",
+    "PM Modi lauds Indian diaspora in Canada, highlights contributions to economy and strengthening India-Canada relations"
+   ],
+   [
+    "Al Jazeera English",
+    "12 Dec",
+    "https://www.aljazeera.com/video/newsfeed/2026/12/12/indias-modi-faces-sikh-protesters-at-toronto-rally?traffic_source=rss",
+    "India’s Modi faces Sikh protesters at Toronto rally"
+   ],
+   [
+    "Dawn",
+    "12 Dec",
+    "https://www.dawn.com/news/2050751/modi-kicks-off-trip-to-repair-canada-ties-with-toronto-rally-as-sikhs-protest-visit",
+    "Modi kicks off trip to repair Canada ties with Toronto rally as Sikhs protest visit"
+   ],
+   [
+    "Washington's Top News (WTOP)",
+    "12 Dec",
+    "https://wtop.com/world/2026/12/indias-modi-visits-canada-with-a-free-trade-deal-in-sight-2-years-after-diplomatic-expulsions/",
+    "India’s Modi arrives in Canada with a trade deal in sight 2 years after diplomatic expulsions"
+   ],
+   [
+    "France 24",
+    "12 Dec",
+    "https://www.france24.com/en/narendra-modi-to-meet-carney-on-saturday",
+    "Narendra Modi to meet Carney on Saturday"
+   ]
+  ],
+  "nationwide-hemp-ban-still-buy-michigan": [
+   [
+    "WANE - Fort Wayne News",
+    "10 Dec",
+    "https://www.wane.com/top-stories/what-products-will-be-impacted-by-new-hemp-ban/",
+    "What products will be impacted by new hemp ban?"
+   ],
+   [
+    "The Hill",
+    "10 Dec",
+    "https://thehill.com/newsletters/healthcare/6273460-intoxicating-hemp-ban-posied-to-take-effect/",
+    "Intoxicating hemp ban posied to take effect"
+   ],
+   [
+    "WFLD - Fox 32 - Chicago",
+    "11 Dec",
+    "https://www.fox32chicago.com/news/federal-hemp-ban-what-you-can-still-buy-illinois",
+    "Federal hemp ban: What you can still buy in Illinois"
+   ],
+   [
+    "WITI - FOX 6 - Milwaukee",
+    "11 Dec",
+    "https://www.fox6now.com/news/federal-hemp-ban-what-can-you-still-buy-wisconsin",
+    "Federal hemp ban: What can you still buy in Wisconsin?"
+   ],
+   [
+    "NPR",
+    "11 Dec",
+    "https://www.npr.org/2026/12/11/nx-s1-6065813/federal-thc-ban-north-carolina",
+    "A federal THC ban is a buzzkill for customers and businesses"
+   ],
+   [
+    "Wired",
+    "11 Dec",
+    "https://www.wired.com/story/the-federal-government-just-banned-your-favorite-hemp-based-thc-drinks-and-gummies/",
+    "The Federal Government Just Banned Your Favorite Hemp-Based THC Drinks and Gummies"
+   ],
+   [
+    "WGN News",
+    "11 Dec",
+    "https://wgntv.com/news/federal-hemp-ban-taking-effect-friday-as-hope-dims-for-last-minute-deal/",
+    "Federal hemp ban taking effect Friday as hope dims for last-minute deal"
+   ],
+   [
+    "WJBK - Fox 2 - Detroit",
+    "11 Dec",
+    "https://www.fox2detroit.com/news/nationwide-hemp-ban-dispensaries-affect-still-buy-michigan",
+    "Nationwide hemp ban: What you can still buy in Michigan"
+   ],
+   [
+    "The Guardian",
+    "11 Dec",
+    "https://www.theguardian.com/society/2026/dec/11/federal-ban-hemp-derived-products",
+    "Federal ban on hemp-derived products throws THC edibles and beverage industry into turmoil"
+   ],
+   [
+    "PBS NewsHour",
+    "11 Dec",
+    "https://www.pbs.org/newshour/economy/hemp-industry-calls-ban-thats-taking-effect-devastating-as-hope-dims-for-a-last-minute-deal",
+    "Hemp industry calls ban that's taking effect devastating as hope dims for a last-minute deal"
+   ],
+   [
+    "CNBC",
+    "11 Dec",
+    "https://www.cnbc.com/2026/12/11/federal-hemp-thc-limits-take-effect.html",
+    "U.S. hemp THC restrictions take effect after shoppers rush to stock up"
+   ],
+   [
+    "CBS News",
+    "11 Dec",
+    "https://www.cbsnews.com/news/hemp-ban-thc-products-farm-bill-loophole/",
+    "What the new hemp ban means for THC-infused products"
+   ],
+   [
+    "WFLA - Tampa Bay",
+    "11 Dec",
+    "https://www.wfla.com/news/polk-county/hemp-products-removed-from-tampa-bay-area-shelves-as-ban-goes-into-effect/",
+    "Hemp products removed from Tampa Bay area shelves as ban goes into effect"
+   ],
+   [
+    "WTTG - Fox 5 - DC",
+    "11 Dec",
+    "https://www.fox5dc.com/news/what-federal-hemp-thc-ban-means-businesses-consumers-dc-maryland-virginia",
+    "What the federal Hemp THC ban means for businesses and consumers in DC, Maryland and Virginia"
+   ],
+   [
+    "Washington Examiner",
+    "12 Dec",
+    "https://www.washingtonexaminer.com/news/business/4831756/total-wine-empty-thc-shelves-hemp-ban/",
+    "Total Wine empties THC shelves as businesses adjust to hemp ban taking effect"
+   ],
+   [
+    "WAGA - Fox 5 - Atlanta",
+    "12 Dec",
+    "https://www.fox5atlanta.com/news/georgia-craft-brewers-push-back-against-federal-hemp-drink-ban",
+    "Small Georgia craft brewers push back against federal hemp drink ban"
+   ]
+  ],
+  "maryland-declares-state-emergency-cyberattacks-targeting-unemployment": [
+   [
+    "WTTG - Fox 5 - DC",
+    "11 Dec",
+    "https://www.fox5dc.com/news/maryland-declares-state-of-emergency-over-cyberattacks-unemployment-portal",
+    "Maryland declares state of emergency over cyberattacks targeting unemployment portals"
+   ],
+   [
+    "Bloomberg",
+    "11 Dec",
+    "https://www.bloomberg.com/news/articles/2026-12-11/maryland-declares-emergency-after-cybersecurity-attack-on-states",
+    "Maryland Declares Emergency After Cyberattacks Hit States"
+   ],
+   [
+    "PBS NewsHour",
+    "11 Dec",
+    "https://www.pbs.org/newshour/nation/maryland-is-1st-state-to-declare-emergency-over-cyberattacks-targeting-government-agencies",
+    "Maryland is 1st state to declare emergency over cyberattacks targeting government agencies"
+   ],
+   [
+    "Business Insider",
+    "11 Dec",
+    "https://www.businessinsider.com/maryland-unemployment-cyberattack-state-of-emergency-wes-moore-2026-12",
+    "Maryland declares a state of emergency over AI-powered cyberattacks"
+   ],
+   [
+    "The New York Times",
+    "11 Dec",
+    "https://www.nytimes.com/2026/12/11/business/economy/maryland-unemployment-insurance-cyberattack.html",
+    "Maryland Declares Emergency Amid Cyberattack on Unemployment Systems"
+   ],
+   [
+    "Citizen Free Press",
+    "11 Dec",
+    "https://citizenfreepress.com/breaking/maryland-is-first-state-will-not-be-the-last/",
+    "Maryland is first state, will not be the last."
+   ],
+   [
+    "CNA",
+    "11 Dec",
+    "https://www.channelnewsasia.com/business/maryland-governor-declares-state-emergency-amid-cyberattacks-unemployment-insurance-system-6711551",
+    "Maryland governor declares state of emergency amid cyberattacks on unemployment insurance system"
+   ],
+   [
+    "Slashdot",
+    "12 Dec",
+    "https://yro.slashdot.org/story/26/12/11/2313208/maryland-declares-emergency-amid-cyberattack-on-unemployment-systems?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+    "Maryland Declares Emergency Amid Cyberattack On Unemployment Systems"
+   ],
+   [
+    "Daily Caller",
+    "12 Dec",
+    "https://dailycaller.com/2026/12/11/wes-moore-maryland-state-of-emergency-cyberattacks-unemployment-portal",
+    "Maryland Governor Declares State Of Emergency Over Cyberattacks"
+   ],
+   [
+    "The Guardian",
+    "12 Dec",
+    "https://www.theguardian.com/us-news/2026/dec/11/maryland-ai-emergency-wes-moore",
+    "Maryland declares state of emergency as cyber-attacks affect government websites across US"
+   ],
+   [
+    "Al Jazeera English",
+    "12 Dec",
+    "https://www.aljazeera.com/video/newsfeed/2026/12/12/aje-onl-nf_maryland-declares-state-of-emergency-cyberattacks-111226?traffic_source=rss",
+    "Maryland declares State of Emergency over cyberattacks"
+   ],
+   [
+    "The Straits Times",
+    "12 Dec",
+    "https://www.straitstimes.com/world/united-states/maryland-becomes-first-us-state-to-declare-emergency-over-cyberattacks-targeting-government-agencies",
+    "Maryland becomes first US state to declare emergency over cyberattacks targeting government agencies"
+   ],
+   [
+    "Phys.org",
+    "12 Dec",
+    "https://techxplore.com/news/2026-12-maryland-state-declare-emergency-cyberattacks.html",
+    "Maryland becomes first state to declare emergency over cyberattacks targeting government agencies"
+   ]
+  ],
+  "we-jacky-fatal-attack-chinese-chef-york": [
+   [
+    "VnExpress International",
+    "10 Dec",
+    "https://e.vnexpress.net/news/news/malaysian-star-michelle-yeoh-gives-25-000-to-family-of-chinese-chef-killed-in-new-york-subway-attack-5154621.html",
+    "Malaysian star Michelle Yeoh gives $25,000 to family of Chinese chef killed in New York subway attack"
+   ],
+   [
+    "American Wire News",
+    "10 Dec",
+    "https://americanwirenews.com/blanche-offers-mamdani-federal-help-as-nyc-subway-carnage-spirals/",
+    "Blanche offers Mamdani federal help as NYC subway carnage spirals"
+   ],
+   [
+    "Scroll.in",
+    "10 Dec",
+    "https://scroll.in/article/1097670/we-are-jacky-fatal-attack-on-chinese-chef-in-new-york-sparks-protests-against-anti-asian-violence?utm_source=rss&utm_medium=public",
+    "‘We are Jacky’: Fatal attack on Chinese chef in New York sparks protests against anti-Asian violence"
+   ],
+   [
+    "WNYW - Fox 5 -New York",
+    "10 Dec",
+    "https://www.fox5ny.com/news/gofundme-brooklyn-subway-victims-family-tops-10m-becoming-largest-2026",
+    "GoFundMe for Brooklyn subway victim's family tops $10M, becoming largest of 2026"
+   ],
+   [
+    "The Atlantic",
+    "10 Dec",
+    "https://www.theatlantic.com/ideas/2026/12/jacky-liang-subway-safety/689731/?utm_source=feed",
+    "Why New York Sacrificed Its Safe Subways"
+   ],
+   [
+    "South China Morning Post",
+    "11 Dec",
+    "https://www.scmp.com/week-asia/people/article/3377640/our-own-journey-jacky-liangs-death-stirs-grief-anger-among-shared-asian-identities",
+    "‘Our own journey’: Jacky Liang’s death stirs grief, anger among shared Asian identities"
+   ],
+   [
+    "WFLD - Fox 32 - Chicago",
+    "11 Dec",
+    "https://www.fox32chicago.com/news/chicagos-chinatown-honor-victim-deadly-nyc-subway-attack",
+    "Chicago’s Chinatown to honor victim of deadly NYC subway attack"
+   ],
+   [
+    "NBC News",
+    "11 Dec",
+    "https://www.nbcnews.com/news/us-news/national-jacky-liang-day-rallies-nationwide-rcna614087",
+    "Nationwide rallies planned for Liang Jie Cai, chef who died after Brooklyn subway beating"
+   ],
+   [
+    "Off The Press",
+    "12 Dec",
+    "https://offthepress.com/r/192054?c=rss",
+    "Family of slain subway victim Jacky Liang arrives in New York City after Trump approves visas, Mamdani says"
+   ],
+   [
+    "MyNorthwest",
+    "12 Dec",
+    "https://mynorthwest.com/national/vigil-honors-liang-jiecai-fatally-attacked-on-a-new-york-city-subway-in-photos/4311124",
+    "Vigil honors Liang Jiecai, fatally attacked on a New York City subway, in photos"
+   ],
+   [
+    "The Straits Times",
+    "12 Dec",
+    "https://www.straitstimes.com/world/united-states/what-we-know-about-the-death-of-jacky-liang-jiecai-chinese-chef-killed-in-new-york-subway-attack",
+    "What we know about the death of Jacky Liang Jiecai, Chinese chef killed in New York subway attack"
+   ],
+   [
+    "Daily Mail",
+    "12 Dec",
+    "https://www.dailymail.com/news/article-16364123/NYC-chefs-raise-money-chef-beaten-death-subway-attack.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+    "NYC's most celebrated chefs rally around grieving family of fellow chef brutally beaten to death in subway attack that sparked outrage across the city"
+   ]
+  ],
+  "powerful-explosions-rip-through-industrial-area-serbia": [
+   [
+    "WOFL Fox 35 Orlando",
+    "11 Dec",
+    "https://www.fox35orlando.com/news/florida-hotel-employee-injured-after-chemical-explosion-police-say",
+    "Florida hotel employee injured after chemical explosion, police say"
+   ],
+   [
+    "KFGO - 790 AM - Fargo",
+    "12 Dec",
+    "https://kfgo.com/2026/12/11/powerful-explosions-rip-through-industrial-area-in-serbia/",
+    "Powerful explosions rip through industrial area in Serbia"
+   ],
+   [
+    "Ukrainska Pravda",
+    "12 Dec",
+    "https://www.pravda.com.ua/eng/news/2026/12/12/8067413/",
+    "Powerful explosions rock arms factory in Serbia"
+   ],
+   [
+    "New York Post",
+    "12 Dec",
+    "https://nypost.com/2026/12/12/world-news/serbia-explosion-rips-through-industrial-complex-near-belgrade/",
+    "Powerful explosions rip through industrial area in Serbia injuring over 300"
+   ],
+   [
+    "CNA",
+    "12 Dec",
+    "https://www.channelnewsasia.com/world/serbia-belgrade-explosion-prva-iskra-industrial-6711821",
+    "700 people injured, deaths reported as powerful explosion rips through industrial area in Serbia"
+   ],
+   [
+    "RTÉ News",
+    "12 Dec",
+    "https://www.rte.ie/news/2026/1212/1602670-serbia-explosion/",
+    "Explosion at Serbian defence facility leaves 700 injured"
+   ],
+   [
+    "Al Jazeera English",
+    "12 Dec",
+    "https://www.aljazeera.com/news/liveblog/2026/12/12/serbia-live-explosion-at-serbia-defence-facility-injures-700?traffic_source=rss",
+    "Serbia live: Explosions at defence facility in Baric kill one, injures 700"
+   ],
+   [
+    "Irish Independent",
+    "12 Dec",
+    "https://www.independent.ie/world-news/www.independent.co.uknewsworldeuropeserbia-explosion-belgrade-today-latest-baric-blast-b3101531.html/a/166044665.html",
+    "Explosion in Serbia’s capital Belgrade injures at least 700 people"
+   ]
+  ],
+  "delays-saudi-nuclear-deal-until-saudi-arabia": [
+   [
+    "Political Wire",
+    "11 Dec",
+    "https://politicalwire.com/2026/12/11/trump-to-hold-up-saudi-deal-over-israel-normalization/",
+    "Trump to Hold Up Saudi Deal Over Israel Normalization"
+   ],
+   [
+    "The Jerusalem Post",
+    "11 Dec",
+    "https://www.jpost.com/international/article-917898",
+    "Trump requests Saudi Arabia joins Abraham Accords before implementation of nuclear deal - report"
+   ],
+   [
+    "The Hill",
+    "11 Dec",
+    "https://thehill.com/policy/international/6276084-trump-saudi-nuclear-deal-stalled-israel/",
+    "Trump holds up Saudi nuclear deal over Israel"
+   ],
+   [
+    "Hindustan Times",
+    "11 Dec",
+    "https://www.hindustantimes.com/world-news/us-news/trump-pressing-saudi-arabia-to-mend-ties-with-israel-before-signing-proposed-civil-nuclear-deal-report-101797030900849.html",
+    "Trump pressing Saudi Arabia to mend ties with Israel before signing proposed civil nuclear deal: Report"
+   ],
+   [
+    "Bloomberg",
+    "12 Dec",
+    "https://www.bloomberg.com/news/articles/2026-12-12/trump-may-hold-up-saudi-nuclear-deal-over-abraham-accords-pledge",
+    "Trump May Hold Up Saudi Nuclear Deal Over Abraham Accords Pledge"
+   ],
+   [
+    "The Express Tribune",
+    "12 Dec",
+    "https://tribune.com.pk/story/2645206/us-to-delay-saudi-civil-nuclear-deal-until-riyadh-joins-abraham-accords-report",
+    "US to delay Saudi civil nuclear deal until Riyadh joins Abraham Accords: report"
+   ],
+   [
+    "Middle East Eye",
+    "12 Dec",
+    "https://www.middleeasteye.net/live-blog/live-blog-update/trump-puts-us-saudi-nuclear-deal-hold-over-israel-ties-report-says",
+    "Trump puts US-Saudi nuclear deal on hold over Israel ties, report says"
+   ],
+   [
+    "Haaretz",
+    "12 Dec",
+    "https://www.haaretz.com/us-news/2026-12-12/ty-article/.premium/report-trump-to-condition-saudi-nuclear-deal-on-normalization-with-israel/000001a2-68d0-d6f3-aff7-7ef7c2250000",
+    "Report: Trump to condition Saudi nuclear deal on normalization with Israel"
+   ]
+  ],
+  "digital-passport-applications-go-ahead-schedule": [
+   [
+    "Fox Business",
+    "11 Dec",
+    "https://www.foxbusiness.com/politics/new-program-lets-eligible-americans-apply-passports-entirely-online",
+    "New program lets eligible Americans apply for passports entirely online"
+   ],
+   [
+    "The Hill",
+    "11 Dec",
+    "https://thehill.com/homenews/administration/6275008-rubio-launches-digital-passports/",
+    "Digital passport applications go live ahead of schedule"
+   ],
+   [
+    "WFLA - Tampa Bay",
+    "11 Dec",
+    "https://www.wfla.com/news/national/digital-passport-applications-go-live-ahead-of-schedule/",
+    "Digital passport applications go live ahead of schedule"
+   ],
+   [
+    "WANE - Fort Wayne News",
+    "11 Dec",
+    "https://www.wane.com/hill-politics/digital-passport-applications-go-live-ahead-of-schedule/",
+    "Digital passport applications go live ahead of schedule"
+   ],
+   [
+    "Gizmodo",
+    "11 Dec",
+    "https://gizmodo.com/how-to-apply-passport-online-2000851840",
+    "Americans Can Now Apply for Their First Passport Online, But There’s One Big Catch"
+   ],
+   [
+    "WGN News",
+    "12 Dec",
+    "https://wgntv.com/news/national/digital-passport-applications-go-live-ahead-of-schedule/",
+    "Digital passport applications go live ahead of schedule"
+   ],
+   [
+    "New York Post",
+    "12 Dec",
+    "https://nypost.com/2026/12/12/us-news/americans-can-now-apply-for-new-passports-entirely-online-through-new-program/",
+    "Americans can now apply for new passports entirely online through new program"
+   ]
+  ],
+  "gadi-eisenkot-becomes-israels-prime-minister-ousting": [
+   [
+    "Euronews",
+    "10 Dec",
+    "https://www.euronews.com/2026/12/10/israeli-parliament-to-vote-on-new-government-that-could-replace-netanyahu",
+    "Gadi Eisenkot confirmed as Israel's prime minister with Netanyahu ousted"
+   ],
+   [
+    "Fox News",
+    "10 Dec",
+    "https://www.foxnews.com/world/netanyahu-era-ends-gadi-eisenkot-becomes-israels-new-prime-minister",
+    "Netanyahu era ends for now as Gadi Eisenkot becomes Israel’s new prime minister"
+   ],
+   [
+    "Haaretz",
+    "10 Dec",
+    "https://www.haaretz.com/israel-news/israel-politics/2026-12-10/ty-article/.premium/gadi-eisenkot-becomes-israels-15th-prime-minister-after-knesset-ousts-netanyahu/000001a2-614f-dc15-a3fb-fdefb0140000",
+    "Gadi Eisenkot becomes Israel's 15th prime minister after Knesset ousts Netanyahu"
+   ],
+   [
+    "WANE - Fort Wayne News",
+    "10 Dec",
+    "https://www.wane.com/news/national-world/gadi-eisenkot-wins-vote-to-become-israels-prime-minister-unseating-benjamin-netanyahu/",
+    "Gadi Eisenkot wins vote to become Israel’s prime minister, unseating Benjamin Netanyahu"
+   ],
+   [
+    "7NEWS",
+    "10 Dec",
+    "https://7news.com.au/news/israel/gadi-eisenkot-wins-parliamentary-support-to-replace-benjamin-netanyahu-as-israels-prime-minister-c-23283220",
+    "Gadi Eisenkot wins parliamentary support to oust Benjamin Netanyahu as Israel’s prime minister"
+   ],
+   [
+    "Legal Insurrection",
+    "10 Dec",
+    "https://legalinsurrection.com/2026/12/gadi-eisenkot-wins-confidence-vote-becomes-israels-prime-minister/?utm_source=rss&utm_medium=rss&utm_campaign=gadi-eisenkot-wins-confidence-vote-becomes-israels-prime-minister",
+    "Gadi Eisenkot Wins Confidence Vote, Becomes Israel’s Prime Minister"
+   ],
+   [
+    "WGN News",
+    "10 Dec",
+    "https://wgntv.com/news/international/gadi-eisenkot-wins-vote-to-become-israels-prime-minister-unseating-benjamin-netanyahu/",
+    "Gadi Eisenkot wins vote to become Israel’s prime minister, unseating Benjamin Netanyahu"
+   ],
+   [
+    "The New York Times",
+    "10 Dec",
+    "https://www.nytimes.com/2026/12/10/world/middleeast/eisenkot-speech-israel-parliament.html",
+    "Read Gadi Eisenkot’s Speech to Israel’s Parliament"
+   ],
+   [
+    "BBC News",
+    "10 Dec",
+    "https://www.bbc.co.uk/news/videos/cvx2x3ee98reo?at_medium=RSS&at_campaign=rss",
+    "Watch: Eisenkot is Israel's new PM, so what now for Netanyahu?"
+   ],
+   [
+    "Axios",
+    "10 Dec",
+    "https://www.axios.com/2026/12/10/israel-eisenkot-new-government-sworn-in",
+    "Eisenkot unseats Netanyahu to become Israeli prime minister"
+   ],
+   [
+    "Christian Science Monitor",
+    "10 Dec",
+    "https://www.csmonitor.com/World/Middle-East/2026/1210/eisenkot-israel-netanyahu-government-knesset?icid=rss",
+    "Pledging ‘healing’ and a new direction, Israel’s Eisenkot replaces Netanyahu"
+   ],
+   [
+    "Time",
+    "10 Dec",
+    "https://time.com/article/2026/12/10/gadi-eisenkot-ousts-netanyahu-winning-key-vote-to-become-israeli-prime-minister/",
+    "Gadi Eisenkot Ousts Benjamin Netanyahu to Become Israel’s Prime Minister"
+   ],
+   [
+    "The Conversation",
+    "10 Dec",
+    "https://theconversation.com/will-new-israeli-leader-gadi-eisenkot-give-the-stalled-gaza-peace-process-renewed-life-298361",
+    "Will new Israeli leader Gadi Eisenkot give the stalled Gaza peace process renewed life?"
+   ],
+   [
+    "Washington Post",
+    "11 Dec",
+    "https://www.washingtonpost.com/world/2026/12/10/israeli-parliament-expected-elevate-eisenkot-demote-netanyahu/",
+    "Netanyahu ousted as Israeli prime minister as lawmakers back Gadi Eisenkot"
+   ],
+   [
+    "End Time Headlines",
+    "11 Dec",
+    "https://endtimeheadlines.org/2026/12/netanyahu-goes-scorched-earth-as-hes-officially-voted-out-of-prime-minister-role/",
+    "Netanyahu Goes Scorched-Earth as He’s Officially Voted Out of Prime Minister Role"
+   ],
+   [
+    "Daily Maverick",
+    "11 Dec",
+    "https://www.dailymaverick.co.za/article/2026-12-11-israels-benjamin-netanyahu-ousted-by-ex-army-chief-gadi-eisenkot/",
+    "Knesset vote: Israel’s Benjamin Netanyahu ousted by ex-army chief Gadi Eisenkot"
+   ],
+   [
+    "Newstalk ZB",
+    "11 Dec",
+    "https://www.newstalkzb.co.nz/news/world/eisenkot-ousts-netanyahu-as-pm-promising-new-chapter-for-israel/",
+    "Eisenkot ousts Netanyahu as PM, promising ‘new chapter’ for Israel"
+   ],
+   [
+    "Scroll.in",
+    "11 Dec",
+    "https://scroll.in/latest/1097687/israel-gadi-eisenkot-replaces-benjamin-netanyahu-as-prime-minister?utm_source=rss&utm_medium=public",
+    "Israel: Gadi Eisenkot replaces Benjamin Netanyahu as prime minister"
+   ],
+   [
+    "The Guardian",
+    "11 Dec",
+    "https://www.theguardian.com/world/live/2026/dec/10/israel-gadi-eisenkot-benjamin-netanyahu-knesset-vote-latest-news-updates",
+    "World leaders welcome Eisenkot’s election – as it happened"
+   ],
+   [
+    "MercoPress",
+    "11 Dec",
+    "https://en.mercopress.com/2026/12/11/eisenkot-wins-knesset-confidence-vote-sending-netanyahu-into-opposition?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+    "Eisenkot wins Knesset confidence vote, sending Netanyahu into opposition"
+   ],
+   [
+    "The Hindu",
+    "11 Dec",
+    "https://www.thehindu.com/news/international/eisenkot-on-course-to-become-israel-pm-ousting-netanyahu/article71799726.ece",
+    "Eisenkot on course to become Israel PM, ousting Netanyahu"
+   ],
+   [
+    "Hindustan Times",
+    "11 Dec",
+    "https://www.hindustantimes.com/world-news/now-that-netanyahu-is-no-longer-israeli-pm-can-the-icc-arrest-him-for-war-crimes-in-gaza-101796962687094.html",
+    "Now that Netanyahu is no longer Israeli PM, can the ICC arrest him for ‘war crimes’ in Gaza?"
+   ],
+   [
+    "RTÉ News",
+    "11 Dec",
+    "https://www.rte.ie/news/middle-east/2026/1211/1602546-israel-eisenkot/",
+    "New Israel PM calls for calm as Netanyahu urges protests"
+   ],
+   [
+    "CBS News",
+    "11 Dec",
+    "https://www.cbsnews.com/news/israel-benjamin-netanyahu-gadi-eisenkot-united-torah-judaism-government/",
+    "Gadi Eisenkot becomes Israeli leader, ousting Benjamin Netanyahu"
+   ],
+   [
+    "Jewish News Syndicate",
+    "11 Dec",
+    "https://www.jns.org/news/israel-news/world-leaders-welcome-eisenkot-government-as-israeli-political-divisions-persist",
+    "World leaders welcome Eisenkot government as Israeli political divisions persist"
+   ],
+   [
+    "Political Wire",
+    "11 Dec",
+    "https://politicalwire.com/2026/12/11/netanyahu-leaves-a-more-dominant-divided-israel/",
+    "Netanyahu Leaves a More Dominant, Divided Israel"
+   ],
+   [
+    "CNBC",
+    "11 Dec",
+    "https://www.cnbc.com/2026/12/11/gadi-eisenkot-israel-prime-minister.html",
+    "Who is Gadi Eisenkot, Israel’s new prime minister?"
+   ],
+   [
+    "The Jerusalem Post",
+    "11 Dec",
+    "https://www.jpost.com/israel-news/politics-and-diplomacy/article-917870",
+    "Who is Israel’s 15th prime minister, Gadi Eisenkot? - explainer"
+   ],
+   [
+    "The Straits Times",
+    "11 Dec",
+    "https://www.straitstimes.com/world/middle-east/israels-eisenkot-vows-to-boost-military-meets-netanyahu-on-first-day-in-power",
+    "Israel’s Eisenkot vows to boost military, meets Netanyahu on first day in power"
+   ],
+   [
+    "Military.com",
+    "11 Dec",
+    "https://www.military.com/trump-invites-new-israeli-prime-minister-eisenkot-to-the-white-house-for-talks",
+    "Trump Invites New Israeli Prime Minister Eisenkot to the White House for Talks"
+   ],
+   [
+    "France 24",
+    "11 Dec",
+    "https://www.france24.com/en/middle-east/20261211-israel-s-new-pm-eisenkot-vows-to-boost-military-meets-netanyahu-on-first-day-in-office",
+    "Israel's Eisenkot vows to boost military, meets Netanyahu on first day in office"
+   ],
+   [
+    "Daily Mail",
+    "11 Dec",
+    "https://www.dailymail.com/news/article-16362601/donald-trump-gadi-eisenkot-white-house-netanyahu-time-go.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+    "Donald Trump invites Eisenkot to the White House and says 'it was time' for Netanyahu to go"
+   ],
+   [
+    "Al-Monitor",
+    "11 Dec",
+    "https://www.al-monitor.com/originals/2026/12/eisenkot-offers-hope-fresh-start-us-israel-ties",
+    "Eisenkot offers hope for fresh start in US-Israel ties"
+   ],
+   [
+    "Channel 4 News",
+    "11 Dec",
+    "https://www.channel4.com/news/eisenkot-vows-a-better-chapter-for-israel-on-first-day-as-new-prime-minister",
+    "Eisenkot vows ‘a better chapter for Israel’ on first day as new prime minister"
+   ],
+   [
+    "NDTV",
+    "11 Dec",
+    "https://www.ndtv.com/world-news/gadi-eisenkot-offers-hope-for-fresh-start-in-us-israel-ties-12452373#publisher=newsstand",
+    "Gadi Eisenkot Offers Hope For Fresh Start In US-Israel Ties"
+   ],
+   [
+    "Breitbart",
+    "11 Dec",
+    "https://www.breitbart.com/politics/2026/12/11/trump-it-was-time-for-benjamin-netanyahu-to-go-gadi-eisenkot-will-be-much-better-with-the-outside-world/",
+    "Trump: ‘It Was Time’ for Benjamin Netanyahu to Go, Gadi Eisenkot Will Be ‘Much Better’ With the Outside World"
+   ],
+   [
+    "Taipei Times",
+    "12 Dec",
+    "https://www.taipeitimes.com/News/world/archives/2026/12/12/2003869348",
+    "Gadi Eisenkot takes over as Israeli PM"
+   ],
+   [
+    "Irish Independent",
+    "12 Dec",
+    "https://www.independent.ie/world-news/donald-trump-invites-gadi-eisenkot-to-white-house-for-tough-talks-on-iran-and-gaza/a/166033622.html",
+    "Donald Trump invites Gadi Eisenkot to White House for tough talks on Iran and Gaza"
+   ],
+   [
+    "Premium Times",
+    "12 Dec",
+    "https://www.premiumtimesng.com/news/top-news/931897-israels-eisenkot-vows-to-boost-military-meets-netanyahu-on-1st-day-in-power.html",
+    "Israel’s Eisenkot vows to boost military, meets Netanyahu on 1st day in power"
+   ]
+  ],
+  "don-mclean-known-american-pie-dies-aged": [
+   [
+    "RTÉ News",
+    "10 Dec",
+    "https://www.rte.ie/entertainment/2026/1210/1602531-don-mclean-american-pie-singer-dies-at-81/",
+    "Don McLean, American Pie singer, dies aged 81"
+   ],
+   [
+    "The Post Millennial",
+    "10 Dec",
+    "https://thepostmillennial.com/culture/breaking-american-pie-singer-songwriter-don-mclean-dead-at-81",
+    "BREAKING: 'American Pie' singer-songwriter Don McLean dead at 81"
+   ],
+   [
+    "Hull Daily Mail",
+    "10 Dec",
+    "https://www.hulldailymail.co.uk/news/celebs-tv/american-pie-singer-don-mclean-11275347",
+    "American Pie singer Don McLean dies aged 81"
+   ],
+   [
+    "Daily Caller",
+    "10 Dec",
+    "https://dailycaller.com/2026/12/10/music-legend-don-mclean-dead-81-grammy-american-pie-vincent-cardiac-arrest-obituary",
+    "Music Legend Don McLean Dead At 81"
+   ],
+   [
+    "7NEWS",
+    "10 Dec",
+    "https://7news.com.au/entertainment/celebrity/american-pie-singer-songwriter-don-mclean-dies-at-81-c-23283665",
+    "American Pie singer-songwriter Don McLean dies at 81: ‘Musical genius’"
+   ],
+   [
+    "WFLA - Tampa Bay",
+    "10 Dec",
+    "https://www.wfla.com/news/national/don-mclean-who-wrote-the-masterpiece-eulogy-american-pie-dies-at-81/",
+    "Don McLean, who wrote the masterpiece eulogy 'American Pie,' dies at 81"
+   ],
+   [
+    "The Herald",
+    "10 Dec",
+    "https://www.heraldscotland.com/news/26808763.american-pie-singer-don-mclean-dies-aged-81/?ref=rss",
+    "American Pie singer Don McLean dies aged 81"
+   ],
+   [
+    "Marginal Revolution",
+    "10 Dec",
+    "https://marginalrevolution.com/marginalrevolution/2026/12/the-day-the-music-died-don-mclean-rip.html?utm_source=rss&utm_medium=rss&utm_campaign=the-day-the-music-died-don-mclean-rip",
+    "The day the music died…Don McLean, RIP"
+   ],
+   [
+    "The Express Tribune",
+    "11 Dec",
+    "https://tribune.com.pk/story/2645065/bye-bye-american-pie-singer-don-mclean-has-died",
+    "'Bye bye, American Pie' singer Don McLean has died"
+   ],
+   [
+    "Scroll.in",
+    "11 Dec",
+    "https://scroll.in/latest/1097689/singer-don-mclean-known-for-hit-song-american-pie-dies-at-81?utm_source=rss&utm_medium=public",
+    "Singer Don McLean, known for hit song ‘American Pie’, dies at 81"
+   ],
+   [
+    "HuffPost UK",
+    "11 Dec",
+    "https://www.huffingtonpost.co.uk/entry/don-mclean-singer-songwriter-american-pie-dies_uk_6b1ba9f8e4b0043a1fe54350",
+    "Don McLean, American Pie And Vincent Singer, Dies Aged 81"
+   ],
+   [
+    "Hacker News",
+    "11 Dec",
+    "https://apnews.com/article/don-mclean-dead-american-pie-095dd9178ebf867f1994e44b65100dfa",
+    "Don McLean has died"
+   ],
+   [
+    "Powerline",
+    "11 Dec",
+    "https://www.powerlineblog.com/archives/2026/12/don-mclean-american-high.php",
+    "Don McLean: American high"
+   ],
+   [
+    "Jewish News Syndicate",
+    "11 Dec",
+    "https://www.jns.org/feature/american-singer-don-mclean-a-lifelong-friend-of-israel",
+    "American singer Don McLean, a longtime friend of Israel, dies at 81"
+   ],
+   [
+    "Citizen Free Press",
+    "11 Dec",
+    "https://citizenfreepress.com/breaking/don-mclean-passes-away-at-81/",
+    "Don McLean passes away at 81."
+   ],
+   [
+    "Evening Standard",
+    "11 Dec",
+    "https://www.standard.co.uk/culture/music/jon-bon-jovi-don-mclean-madonna-buddy-holly-california-b1308708.html",
+    "Jon Bon Jovi ‘wishes he wrote Don McLean’s American Pie’ in heartfelt tribute"
+   ],
+   [
+    "Taipei Times",
+    "12 Dec",
+    "https://www.taipeitimes.com/News/world/archives/2026/12/12/2003869350",
+    "Don McLean, who wrote ‘American Pie,’ dies"
+   ],
+   [
+    "UnHerd",
+    "12 Dec",
+    "https://unherd.com/2026/12/don-mclean-the-last-boomer/?edition=us",
+    "Don McLean: The Last Boomer"
+   ],
+   [
+    "Hello Magazine",
+    "12 Dec",
+    "https://www.hellomagazine.com/us/940517/don-mcleans-net-worth-revealed-after-death-at-81-including-huge-annual-royalties-from-american-pie/",
+    "Don McLean's fortune revealed after death at 81 — including annual royalties from 'American Pie'"
+   ],
+   [
+    "Irish Independent",
+    "12 Dec",
+    "https://www.independent.ie/entertainment/music/don-mclean-told-me-american-pie-changed-his-life-it-changed-mine-too/a/166017304.html",
+    "Don McLean told me ‘American Pie’ changed his life – it changed mine, too"
+   ]
+  ],
+  "cyberattacks-disrupt-unemployment-portals-multiple-u-states": [
+   [
+    "Citizen Free Press",
+    "10 Dec",
+    "https://citizenfreepress.com/breaking/ai-hackers-inflitrate-unemployment-systems-for-17-states-grand-scheme-to-steal-billions/",
+    "AI hackers inflitrate unemployment systems for 17 states — Grand scheme to steal billions."
+   ],
+   [
+    "End Time Headlines",
+    "10 Dec",
+    "https://endtimeheadlines.org/2026/12/unemployment-systems-across-at-least-17-states-struck-by-ai-attacks-7-forced-offline/",
+    "Unemployment systems across at least 17 states struck by AI attacks, 7 Forced offline"
+   ],
+   [
+    "CBS News",
+    "10 Dec",
+    "https://www.cbsnews.com/video/cyberattacks-impact-at-least-17-states-force-shutdowns-of-unemployment-sites/",
+    "Cyberattacks impact at least 17 states, force shutdowns of unemployment sites"
+   ],
+   [
+    "Fast Company",
+    "10 Dec",
+    "https://www.fastcompany.com/91656211/17-states-hit-ai-attacks-unemployment-systems-causing-some-offline?partner=rss&amp;utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=rss+fastcompany&amp;utm_content=rss",
+    "17 states hit by AI attacks to unemployment systems, causing some to go offline"
+   ],
+   [
+    "Washington Post",
+    "10 Dec",
+    "https://www.washingtonpost.com/business/2026/12/09/unemployment-sites-multiple-states-blocked-by-major-cyberattacks/",
+    "Unemployment sites in more than a dozen states hit by major cyberattacks"
+   ],
+   [
+    "Engadget",
+    "10 Dec",
+    "https://www.engadget.com/2342533/unemployment-websites-in-at-least-17-states-have-been-hit-by-major-cyberattacks/",
+    "Unemployment websites in at least 17 states have been hit by major cyberattacks"
+   ],
+   [
+    "Daily Mail",
+    "10 Dec",
+    "https://www.dailymail.com/sciencetech/article-16359711/cyberattack-unemployment-systems-ai-hackers-states.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+    "America hit by suspected AI crime wave across 17 states as hackers target unemployment systems"
+   ],
+   [
+    "The New York Times",
+    "10 Dec",
+    "https://www.nytimes.com/2026/12/10/business/economy/ai-attack-unemployment-states.html",
+    "State Unemployment Benefits Systems Are Hit in Cyberattack"
+   ],
+   [
+    "KDFW - Fox 4 - Dallas-Fort Worth",
+    "11 Dec",
+    "https://www.fox4news.com/news/texas-takes-portal-offline-cyberattacks-hit-least-17-states-unemployment-systems",
+    "Texas takes portal offline as cyberattacks hit at least 17 states’ unemployment systems"
+   ],
+   [
+    "WANE - Fort Wayne News",
+    "11 Dec",
+    "https://www.wane.com/news/indiana/indianas-unemployment-insurance-system-targeted-during-nationwide-cyberattack/",
+    "Indiana's unemployment insurance system targeted during nationwide cyberattack"
+   ],
+   [
+    "Conservative Review",
+    "11 Dec",
+    "https://www.conservativereview.com/cyberattacks-hit-state-unemployment-websites-nationwide-amid-alleged-increase-in-dead-claimants-2678698030.html",
+    "Cyberattacks hit state unemployment websites nationwide — amid alleged increase in dead claimants"
+   ],
+   [
+    "Mashable",
+    "11 Dec",
+    "https://mashable.com/tech/unemployment-benefits-hack-what-to-know",
+    "At least 17 state unemployment websites hacked: What you need to know"
+   ]
+  ],
+  "hargreaves-lansdown-suffers-cyber-attack-exposing-customer": [
+   [
+    "MoneyWeek",
+    "10 Dec",
+    "https://moneyweek.com/personal-finance/hargreaves-lansdown-cyber-attack-are-you-safe",
+    "Hargreaves Lansdown cyber attack: Is your money safe and how to protect against scams?"
+   ],
+   [
+    "The Guardian",
+    "10 Dec",
+    "https://www.theguardian.com/business/2026/dec/10/hargreaves-lansdown-hack-are-customers-money-and-data-safe",
+    "Hargreaves Lansdown hack: are customers’ money and data safe?"
+   ],
+   [
+    "Daily Mail",
+    "10 Dec",
+    "https://www.dailymail.com/money/investing/article-16356661/Hargreaves-Lansdown-hit-suspected-cyber-attack-Millions-customers-details-including-NI-numbers-said-breached.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+    "Hargreaves Lansdown customer data stolen in AI attack: Investment giant managing £172billion for two million clients is targeted in an alarming cyber breach"
+   ],
+   [
+    "This is Money",
+    "10 Dec",
+    "https://www.thisismoney.co.uk/money/investing/article-16356661/Hargreaves-Lansdown-hit-suspected-cyber-attack-Millions-customers-details-including-NI-numbers-said-breached.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+    "Hargreaves Lansdown customer data stolen in AI attack: Investment giant managing £172billion for two million clients is targeted in an alarming cyber breach"
+   ],
+   [
+    "BBC News",
+    "10 Dec",
+    "https://www.bbc.co.uk/news/articles/c8lydr5k9wryo?at_medium=RSS&at_campaign=rss",
+    "Hargreaves Lansdown customers struggle to access checking service after cyber-attack"
+   ],
+   [
+    "City AM",
+    "11 Dec",
+    "https://www.cityam.com/hargreaves-lansdown-warns-former-customers-at-risk-after-hack/",
+    "Hargreaves Lansdown warns former customers at risk after hack"
+   ],
+   [
+    "Financial Times",
+    "11 Dec",
+    "https://www.ft.com/content/713de8f0-443f-4135-9011-4afb61b9f221?syn-25a6b1a6=1",
+    "Cyber attack at Hargreaves Lansdown prompts rivals to check their security"
+   ]
+  ]
+ },
+ "META": {
+  "editionId": "2026-12-12",
+  "dateLabel": "Saturday 12 December 2026",
+  "range": "10–12 Dec",
+  "rangeLong": "10–12 December 2026",
+  "lastRun": "12 Dec 2026, 10:06",
+  "digest": [
+   "19-year-old man kills one and injures another in targeted attack at Milwaukee mosque (CityNews Edmonton)",
+   "Gadi Eisenkot becomes Israel’s prime minister, ousting Benjamin Netanyahu (Time)",
+   "OpenAI launches GPT-6.3 Astra with new sound and video understanding capabilities (Android Authority)",
+   "Ethel Caterham, world’s oldest person, dies at 117 in England (The Guardian)"
+  ],
+  "generated": "automatic",
+  "articlePolicy": "source-based-v1",
+  "writer": "local-qwen"
+ },
+ "LEGACY_IDS": {}
+}
