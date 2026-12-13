@@ -1,0 +1,3202 @@
+{
+ "TOPICS": [
+  {
+   "id": "uk",
+   "label": "UK"
+  },
+  {
+   "id": "world",
+   "label": "World"
+  },
+  {
+   "id": "science",
+   "label": "Science"
+  },
+  {
+   "id": "tech",
+   "label": "Tech"
+  },
+  {
+   "id": "business",
+   "label": "Business"
+  },
+  {
+   "id": "finance",
+   "label": "Finance"
+  }
+ ],
+ "CATS": {
+  "uk": {
+   "label": "UK news",
+   "topic": "uk"
+  },
+  "world": {
+   "label": "World news",
+   "topic": "world"
+  },
+  "science": {
+   "label": "Science",
+   "topic": "science"
+  },
+  "tech": {
+   "label": "Tech",
+   "topic": "tech"
+  },
+  "business": {
+   "label": "Business",
+   "topic": "business"
+  }
+ },
+ "CATALOG": [
+  [
+   "telegraph",
+   "The Telegraph",
+   "uk",
+   true
+  ],
+  [
+   "bbc",
+   "BBC News",
+   "uk",
+   false
+  ],
+  [
+   "guardian",
+   "The Guardian",
+   "uk",
+   false
+  ],
+  [
+   "times",
+   "The Times",
+   "uk",
+   true
+  ],
+  [
+   "independent",
+   "The Independent",
+   "uk",
+   false
+  ],
+  [
+   "sky",
+   "Sky News",
+   "uk",
+   false
+  ],
+  [
+   "reuters",
+   "Reuters",
+   "world",
+   false
+  ],
+  [
+   "ap",
+   "Associated Press",
+   "world",
+   false
+  ],
+  [
+   "nyt",
+   "The New York Times",
+   "world",
+   true
+  ],
+  [
+   "politico",
+   "Politico Europe",
+   "world",
+   false
+  ],
+  [
+   "economist",
+   "The Economist",
+   "business",
+   true
+  ],
+  [
+   "ft",
+   "Financial Times",
+   "business",
+   true
+  ],
+  [
+   "bloomberg",
+   "Bloomberg",
+   "business",
+   true
+  ],
+  [
+   "wsj",
+   "The Wall Street Journal",
+   "business",
+   true
+  ],
+  [
+   "newscientist",
+   "New Scientist",
+   "science",
+   true
+  ],
+  [
+   "naturenews",
+   "Nature News",
+   "science",
+   false
+  ],
+  [
+   "stat",
+   "STAT",
+   "science",
+   false
+  ],
+  [
+   "ars",
+   "Ars Technica",
+   "tech",
+   false
+  ],
+  [
+   "verge",
+   "The Verge",
+   "tech",
+   false
+  ],
+  [
+   "wired",
+   "Wired",
+   "tech",
+   true
+  ]
+ ],
+ "LEAN": {
+  "L": [
+   "Left",
+   "Left"
+  ],
+  "LL": [
+   "Lean left",
+   "Left-Center"
+  ],
+  "C": [
+   "Centre",
+   "Least Biased"
+  ],
+  "LR": [
+   "Lean right",
+   "Right-Center"
+  ],
+  "R": [
+   "Right",
+   "Right"
+  ],
+  "S": [
+   "Science",
+   "Pro-Science (not rated left–right)"
+  ],
+  "P": [
+   "Primary",
+   "Primary source, not a news outlet"
+  ],
+  "NR": [
+   "Unrated",
+   "No Media Bias/Fact Check rating found"
+  ],
+  "NC": [
+   "Unchecked",
+   "Rating not looked up yet"
+  ]
+ },
+ "FOLLOWED": [
+  {
+   "name": "BBC News",
+   "topic": "uk"
+  },
+  {
+   "name": "The Guardian",
+   "topic": "uk"
+  },
+  {
+   "name": "Sky News",
+   "topic": "uk"
+  },
+  {
+   "name": "The Telegraph",
+   "topic": "uk"
+  },
+  {
+   "name": "Daily Mail",
+   "topic": "uk"
+  },
+  {
+   "name": "ITV News",
+   "topic": "uk"
+  },
+  {
+   "name": "RTÉ News",
+   "topic": "uk"
+  },
+  {
+   "name": "Financial Times",
+   "topic": "finance"
+  },
+  {
+   "name": "The Economist",
+   "topic": "finance"
+  },
+  {
+   "name": "CNBC",
+   "topic": "finance"
+  },
+  {
+   "name": "City AM",
+   "topic": "finance"
+  },
+  {
+   "name": "The New York Times",
+   "topic": "world"
+  },
+  {
+   "name": "NPR",
+   "topic": "world"
+  },
+  {
+   "name": "Fox News",
+   "topic": "world"
+  },
+  {
+   "name": "Al Jazeera English",
+   "topic": "world"
+  },
+  {
+   "name": "France 24",
+   "topic": "world"
+  },
+  {
+   "name": "DW News",
+   "topic": "world"
+  },
+  {
+   "name": "Politico Europe",
+   "topic": "world"
+  },
+  {
+   "name": "Euronews",
+   "topic": "world"
+  },
+  {
+   "name": "South China Morning Post",
+   "topic": "world"
+  },
+  {
+   "name": "Nature News",
+   "topic": "science"
+  },
+  {
+   "name": "New Scientist",
+   "topic": "science"
+  },
+  {
+   "name": "ScienceDaily",
+   "topic": "science"
+  },
+  {
+   "name": "TechCrunch",
+   "topic": "tech"
+  },
+  {
+   "name": "The Verge",
+   "topic": "tech"
+  },
+  {
+   "name": "Ars Technica",
+   "topic": "tech"
+  }
+ ],
+ "STORIES": [
+  {
+   "id": "senate-house-pass-bill-avert-government-shutdown",
+   "topic": "world",
+   "source": "KSTP-TV",
+   "time": "12 Dec",
+   "url": "https://kstp.com/ap-top-news/ap-top-news-business/trump-signs-bill-that-keeps-the-government-open-and-averts-shutdown-the-next-deadline-is-in-march/",
+   "headline": "Senate and House pass bill to avert government shutdown ahead of deadline",
+   "summary": "President Donald Trump signed legislation that prevented a government shutdown and funded most agencies through March 19.",
+   "points": [],
+   "publishedLabel": "12 Dec 2026",
+   "article": [
+    "President Donald Trump signed legislation that prevented a government shutdown and funded most agencies through March 19. The Senate passed the short-term funding bill just before the midnight deadline, with Democrats set to control both chambers after the November midterms. The agreement ensures full-year funding for the Department of Veterans Affairs, military construction, and the legislative branch.",
+    "Congress passed a bill to avoid a third government shutdown this year just hours before the 11:59 p.m. deadline. The Senate approved the bill around 9 p.m. Friday after the House passed it 344-74 with a reduced funding package. The bill now goes to President Trump, who has said he will sign it to ensure the government remains open."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-13T04:37:39+00:00",
+   "articleSources": [
+    {
+     "name": "KSTP-TV",
+     "url": "https://kstp.com/ap-top-news/ap-top-news-business/trump-signs-bill-that-keeps-the-government-open-and-averts-shutdown-the-next-deadline-is-in-march/"
+    },
+    {
+     "name": "WTTG - Fox 5 - DC",
+     "url": "https://www.fox5dc.com/news/will-there-be-government-shutdown-senate-considers-house-bill-march-19"
+    }
+   ],
+   "location": {
+    "label": "Washington, D.C., USA",
+    "shortLabel": "Washington, D.C.",
+    "lat": 38.9072,
+    "lng": -77.0369
+   },
+   "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/a13f/live/45ee57e0-f59b-11f1-85d6-313907e4218c.jpg",
+   "imageAlt": "The US Capitol building",
+   "imageCredit": "BBC News"
+  },
+  {
+   "id": "airlines-data-half-million-customers-compromised",
+   "topic": "world",
+   "source": "CityNews Toronto",
+   "time": "12 Dec",
+   "url": "https://toronto.citynews.ca/2026/12/12/airlines-say-data-from-over-half-a-million-customers-has-been-compromised/",
+   "headline": "Airlines say data from over half a million customers has been compromised",
+   "summary": "Ryanair confirms that 500,000 passengers had their names, contact details, and booking references exposed in a breach at APEXX Global.",
+   "points": [],
+   "publishedLabel": "12 Dec 2026",
+   "article": [
+    "Ryanair confirms that 500,000 passengers had their names, contact details, and booking references exposed in a breach at APEXX Global. Ryanair stated it is notifying affected customers and taking steps to prevent unauthorized access to bookings following the data breach. Until the incident is fully resolved, APEXX has suspended all payment processing for Ryanair customers.",
+    "The breach occurred at APEXX, a third-party payment processor used by Ryanair for transactions. Passengers' names, contact information, and booking references were compromised, though Ryanair emphasized no payment details were accessed."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-13T04:38:48+00:00",
+   "articleSources": [
+    {
+     "name": "CityNews Toronto",
+     "url": "https://toronto.citynews.ca/2026/12/12/airlines-say-data-from-over-half-a-million-customers-has-been-compromised/"
+    },
+    {
+     "name": "GB News",
+     "url": "https://www.gbnews.com/news/ryanair-confirms-data-breach-half-million-customers-targeted-cyber-attack"
+    }
+   ],
+   "location": {
+    "label": "London, UK",
+    "shortLabel": "London",
+    "lat": 51.5072,
+    "lng": -0.1276
+   },
+   "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/3f13/live/83464970-8414-11f1-b3ec-1d7f0502d196.png",
+   "imageAlt": "Passengers head towards a Ryanair plane on a runway",
+   "imageCredit": "BBC News"
+  },
+  {
+   "id": "nationwide-rallies-honor-chinese-immigrant-killed-youths",
+   "topic": "world",
+   "source": "CityNews Edmonton",
+   "time": "12 Dec",
+   "url": "https://edmonton.citynews.ca/2026/12/12/nationwide-rallies-honor-chinese-immigrant-killed-by-youths-in-brutal-nyc-subway-attack/",
+   "headline": "Nationwide rallies honor Chinese immigrant killed by youths in brutal NYC subway attack",
+   "summary": "Rallies, marches, and vigils are taking place across North America Saturday to honor a Chinese immigrant killed in a brutal subway attack in New York City.",
+   "points": [],
+   "publishedLabel": "12 Dec 2026",
+   "article": [
+    "Rallies, marches, and vigils are taking place across North America Saturday to honor a Chinese immigrant killed in a brutal subway attack in New York City. Demonstrations in Toronto, Los Angeles, Chicago, Houston, and other cities are demanding public safety reforms and better protection for immigrant families.",
+    "Rallies, marches, and vigils are underway across the U.S. Saturday to remember a Chinese immigrant who died in a violent subway attack in New York City. More than 100 events are planned from Anchorage to Brooklyn, where Liang Jiecai was attacked the day before Thanksgiving, as reported by United Chinese Americans. Protests in Los Angeles, Chicago, Houston, and other cities are calling for public safety reforms and stronger protections for working and immigrant families."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-13T04:43:11+00:00",
+   "articleSources": [
+    {
+     "name": "CityNews Edmonton",
+     "url": "https://edmonton.citynews.ca/2026/12/12/nationwide-rallies-honor-chinese-immigrant-killed-by-youths-in-brutal-nyc-subway-attack/"
+    },
+    {
+     "name": "MyNorthwest",
+     "url": "https://mynorthwest.com/national/nationwide-rallies-honor-chinese-immigrant-killed-by-youths-in-brutal-nyc-subway-attack/4311296"
+    }
+   ],
+   "location": {
+    "label": "Beijing, China",
+    "shortLabel": "Beijing",
+    "lat": 39.9042,
+    "lng": 116.4074
+   },
+   "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630,f_auto,q_auto:best/mpx/2704722219/2026_12/1797119107198_wnn_vca_rallies_jacky_liang_261212_S3_1920x1080-advbwu.jpg",
+   "imageAlt": "Nationwide rallies honor Chinese immigrant killed by youths in brutal NYC subway attack",
+   "imageCredit": "NBC News"
+  },
+  {
+   "id": "viral-japanese-monkey-punch-dies-zoo",
+   "topic": "world",
+   "source": "Fox News",
+   "time": "11 Dec",
+   "url": "https://www.foxnews.com/world/punch-viral-japanese-zoo-monkey-known-hugging-orangutan-plush-dies-1",
+   "headline": "Viral Japanese monkey Punch dies at zoo",
+   "summary": "Punch, the Japanese zoo monkey who went viral for hugging an orangutan plush, has died, zoo officials confirmed.",
+   "points": [],
+   "publishedLabel": "11 Dec 2026",
+   "article": [
+    "Punch, the Japanese zoo monkey who went viral for hugging an orangutan plush, has died, zoo officials confirmed. Punch, a young macaque who lost his appetite on Wednesday, was placed under intensive care before his death, the Ichikawa City Zoological and Botanical Gardens reported. A flower-offering stand will be set up at the park Saturday as a tribute to Punch, who was widely loved and supported online.",
+    "Punch, a Japanese macaque who became an international sensation with his devotion to a plush toy, gained fame through memes and even won favor at the White House."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-13T04:45:08+00:00",
+   "articleSources": [
+    {
+     "name": "Fox News",
+     "url": "https://www.foxnews.com/world/punch-viral-japanese-zoo-monkey-known-hugging-orangutan-plush-dies-1"
+    },
+    {
+     "name": "South China Morning Post",
+     "url": "https://www.scmp.com/news/asia/east-asia/article/3377754/japans-viral-baby-monkey-punch-dies"
+    }
+   ],
+   "location": {
+    "label": "Tokyo, Japan",
+    "shortLabel": "Tokyo",
+    "lat": 35.6762,
+    "lng": 139.6503
+   },
+   "image": "https://static.foxnews.com/foxnews.com/content/uploads/2026/02/orphaned-baby-monkey-carries-stuffie.gif",
+   "imageAlt": "Punch, Japanese zoo monkey who hugged stuffed orangutan toy, dies",
+   "imageCredit": "Fox News"
+  },
+  {
+   "id": "zelenskyy-renews-invitation-trump-visit-ukraine-holiday",
+   "topic": "world",
+   "source": "MyNorthwest",
+   "time": "12 Dec",
+   "url": "https://mynorthwest.com/world/zelenskyy-renews-invitation-for-trump-to-visit-ukraine-as-holiday-ceasefires-are-set/4311190",
+   "headline": "Zelenskyy renews invitation for Trump to visit Ukraine as holiday ceasefires are set",
+   "summary": "Ukrainian President Volodymyr Zelenskyy renewed his invitation to Donald Trump to visit Ukraine on Saturday.",
+   "points": [],
+   "publishedLabel": "12 Dec 2026",
+   "article": [
+    "Ukrainian President Volodymyr Zelenskyy renewed his invitation to Donald Trump to visit Ukraine on Saturday. Trump announced a Christmas and New Year ceasefire with Russia and a prisoner swap, claiming the agreement was reached during a call with Vladimir Putin. Zelenskyy praised Trump’s potential role in achieving a truce, noting that the ceasefire shows what can happen when the U.S. is actively involved.",
+    "The ceasefire is set to run from Dec. 31 to Jan. 2 and will resume on Jan. 2."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-13T04:47:26+00:00",
+   "articleSources": [
+    {
+     "name": "MyNorthwest",
+     "url": "https://mynorthwest.com/world/zelenskyy-renews-invitation-for-trump-to-visit-ukraine-as-holiday-ceasefires-are-set/4311190"
+    },
+    {
+     "name": "The Hill",
+     "url": "https://thehill.com/homenews/administration/6275181-new-year-orthodox-christmas-truce/"
+    }
+   ],
+   "location": {
+    "label": "Kyiv, Ukraine",
+    "shortLabel": "Ukraine",
+    "lat": 50.4501,
+    "lng": 30.5234
+   },
+   "featured": false,
+   "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/1695/live/1d56ed30-f59e-11f1-9963-4b3a7197140e.jpg",
+   "imageAlt": "US President Donald Trump looks ahead. He is wearing a dark jacket, white shirt, blue tie and a lapel badge.",
+   "imageCredit": "BBC News"
+  },
+  {
+   "id": "baby-gaza-delivered-alive-critical-condition-israeli",
+   "topic": "world",
+   "source": "CityNews Edmonton",
+   "time": "12 Dec",
+   "url": "https://edmonton.citynews.ca/2026/12/12/baby-delivered-alive-but-in-critical-condition-after-israeli-strike-kills-his-parents-in-gaza/",
+   "headline": "A baby in Gaza was delivered alive but in critical condition after an Israeli strike killed his parents",
+   "summary": "A Palestinian baby was delivered alive after an Israeli strike killed his parents in Gaza, with doctors performing an emergency operation.",
+   "points": [],
+   "publishedLabel": "12 Dec 2026",
+   "article": [
+    "A Palestinian baby was delivered alive after an Israeli strike killed his parents in Gaza, with doctors performing an emergency operation. The newborn had shrapnel near his heart and was in critical condition, according to health officials at Nasser Hospital. The strike in the Muwasi area of Khan Younis killed Tawfiq and Rawia Abu Mousa, who were in a tent with their unborn child.",
+    "Medical staff said the baby’s condition is very critical, with a 50-50 chance of survival after the strike killed the parents. The Israeli military claimed the strike targeted a militant, and medical officials noted the mother was in her final month of pregnancy."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-13T04:49:23+00:00",
+   "articleSources": [
+    {
+     "name": "CityNews Edmonton",
+     "url": "https://edmonton.citynews.ca/2026/12/12/baby-delivered-alive-but-in-critical-condition-after-israeli-strike-kills-his-parents-in-gaza/"
+    },
+    {
+     "name": "CityNews Toronto",
+     "url": "https://toronto.citynews.ca/2026/12/12/baby-delivered-alive-but-in-critical-condition-after-israeli-strike-kills-his-parents-in-gaza/"
+    }
+   ],
+   "location": {
+    "label": "Jerusalem, Israel",
+    "shortLabel": "Israel",
+    "lat": 31.7683,
+    "lng": 35.2137
+   },
+   "featured": false,
+   "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/2707/live/b8e27460-f619-11f1-86ec-f5133ef2b269.jpg",
+   "imageAlt": "a woman in a headscarf leans over baby with a dressing on its mouth in a hospital",
+   "imageCredit": "BBC News"
+  },
+  {
+   "id": "maryland-declares-state-emergency-cyberattacks-targeting-unemployment",
+   "topic": "world",
+   "source": "Slashdot",
+   "time": "12 Dec",
+   "url": "https://yro.slashdot.org/story/26/12/11/2313208/maryland-declares-emergency-amid-cyberattack-on-unemployment-systems?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+   "headline": "Maryland Declares Emergency Over Cyberattacks on Unemployment Portals",
+   "summary": "Maryland has declared a state of emergency after suspected AI-assisted cyberattacks disrupted unemployment insurance systems across more than a dozen states.",
+   "points": [],
+   "publishedLabel": "12 Dec 2026",
+   "article": [
+    "Maryland has declared a state of emergency after suspected AI-assisted cyberattacks disrupted unemployment insurance systems across more than a dozen states. Gov. Wes Moore activated Maryland National Guard cyber specialists and urged federal AI oversight as officials investigate attacks believed to use artificial intelligence.",
+    "Moore said the emergency allows rapid deployment of National Guard cyber experts and emergency adjustments to ensure unemployment benefits continue through secure backup methods. Following the shutdown of Maryland’s unemployment portal, officials believe the attacks were aided by artificial intelligence tools. The governor stated the emergency order grants the state authority to quickly adapt regulations and respond to evolving cybersecurity threats."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-13T04:52:14+00:00",
+   "articleSources": [
+    {
+     "name": "Slashdot",
+     "url": "https://yro.slashdot.org/story/26/12/11/2313208/maryland-declares-emergency-amid-cyberattack-on-unemployment-systems?utm_source=rss1.0mainlinkanon&utm_medium=feed"
+    },
+    {
+     "name": "WTTG - Fox 5 - DC",
+     "url": "https://www.fox5dc.com/news/maryland-declares-state-of-emergency-over-cyberattacks-unemployment-portal"
+    }
+   ],
+   "location": {
+    "label": "Baltimore, Maryland, USA",
+    "shortLabel": "Baltimore",
+    "lat": 39.2904,
+    "lng": -76.6122
+   },
+   "featured": false,
+   "image": "https://i.guim.co.uk/img/media/7fa9f0d670721e0a02f94741471ea13e6cf0bad1/1733_54_5897_4718/master/5897.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=2f22eca456281d6088b05ae9dcba8100",
+   "imageAlt": "Maryland declares state of emergency over cyberattacks targeting unemployment portals",
+   "imageCredit": "The Guardian"
+  },
+  {
+   "id": "republican-gabe-firment-wins-louisiana-house-runoff",
+   "topic": "world",
+   "source": "Washington Examiner",
+   "time": "13 Dec",
+   "url": "https://www.washingtonexaminer.com/news/campaigns/congressional/4832045/gabe-firment-pat-moore-louisiana-house-runoff-result/",
+   "headline": "Republican Gabe Firment wins Louisiana House runoff to succeed Letlow",
+   "summary": "Republican Gabe Firment defeated Democratic Pat Moore in the Louisiana House runoff for the 5th Congressional District.",
+   "points": [],
+   "publishedLabel": "13 Dec 2026",
+   "article": [
+    "Republican Gabe Firment defeated Democratic Pat Moore in the Louisiana House runoff for the 5th Congressional District. Firment will replace outgoing Rep. Julia Letlow, who won Louisiana’s Senate seat in November with support from President Donald Trump. The Associated Press declared Firment the winner at 10:27 p.m., marking a hopeful turnaround for Republicans after their major losses in the 2026 midterms. Republicans had anticipated that the negative political climate from November would impact their runoff chances.",
+    "Louisiana’s final House races of the 2026 midterms are set for Saturday, with Republicans aiming to avoid further losses and flip a redrawn district. The 5th and 6th districts—where President Trump would have won by about 30 points in 2024—were considered marginal in most political contexts. Both House races advanced to runoffs after no candidate secured 50% in the crowded primary on Election Day."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-13T04:53:32+00:00",
+   "articleSources": [
+    {
+     "name": "Washington Examiner",
+     "url": "https://www.washingtonexaminer.com/news/campaigns/congressional/4832045/gabe-firment-pat-moore-louisiana-house-runoff-result/"
+    },
+    {
+     "name": "Political Wire",
+     "url": "https://politicalwire.com/2026/12/12/two-runoffs-cap-off-the-2026-elections/"
+    }
+   ],
+   "location": {
+    "label": "Washington, D.C., USA",
+    "shortLabel": "Washington, D.C.",
+    "lat": 38.9072,
+    "lng": -77.0369
+   },
+   "featured": false,
+   "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630,f_auto,q_auto:best/rockcms/2026-12/261210-gabe-firment-mn-1250-b5bbc5.jpg",
+   "imageAlt": "Republican Gabe Firment wins Louisiana House runoff to succeed Letlow",
+   "imageCredit": "NBC News"
+  },
+  {
+   "id": "prosecutors-liken-killing-unitedhealthcare-ceo-brian-thompson",
+   "topic": "world",
+   "source": "MyNorthwest",
+   "time": "12 Dec",
+   "url": "https://mynorthwest.com/national/prosecutors-liken-killing-of-unitedhealthcare-ceo-brian-thompson-to-an-act-of-terrorism/4311176",
+   "headline": "Prosecutors liken killing of UnitedHealthcare CEO Brian Thompson to an act of terrorism",
+   "summary": "Federal prosecutors compared the killing of UnitedHealthcare CEO Brian Thompson to terrorism, urging a life sentence for Luigi Mangione in a court filing early Saturday.",
+   "points": [],
+   "publishedLabel": "12 Dec 2026",
+   "article": [
+    "Federal prosecutors compared the killing of UnitedHealthcare CEO Brian Thompson to terrorism, urging a life sentence for Luigi Mangione in a court filing early Saturday. Prosecutors stated that Mangione’s murder advanced a dangerous belief that violence can be justified to force others to accept a cause, calling it terrorism through calculated fear-based violence.",
+    "Prosecutors argue Mangione’s killing of Brian Thompson constitutes terrorism and deserves a life sentence, citing a court filing on Saturday. They claimed Mangione promoted the dangerous idea that strong belief in a cause justifies violence to force others to acknowledge it, defining that as terrorism."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-13T04:56:33+00:00",
+   "articleSources": [
+    {
+     "name": "MyNorthwest",
+     "url": "https://mynorthwest.com/national/prosecutors-liken-killing-of-unitedhealthcare-ceo-brian-thompson-to-an-act-of-terrorism/4311176"
+    },
+    {
+     "name": "Washington Examiner",
+     "url": "https://www.washingtonexaminer.com/news/crime/4832622/prosecutors-pursue-life-sentence-mangione-case/"
+    }
+   ],
+   "location": {
+    "label": "New York, USA",
+    "shortLabel": "New York",
+    "lat": 40.7128,
+    "lng": -74.006
+   },
+   "featured": false,
+   "image": "https://www.rte.ie/images/00257e8f-1600.jpg",
+   "imageAlt": "Prosecutors liken killing of UnitedHealthcare CEO Brian Thompson to an act of terrorism",
+   "imageCredit": "RTÉ News"
+  },
+  {
+   "id": "uks-nuclear-agency-hit-cybersecurity-breach",
+   "topic": "uk",
+   "source": "Metro",
+   "time": "12 Dec",
+   "url": "https://metro.co.uk/2026/12/12/uks-nuclear-agency-latest-hit-cybersecurity-breach-29847419/",
+   "headline": "UK’s nuclear agency latest to be hit by cybersecurity breach",
+   "summary": "The UKAEA, responsible for fusion energy research, suspended operations after discovering a cyber breach earlier this week.",
+   "points": [],
+   "publishedLabel": "12 Dec 2026",
+   "article": [
+    "The UKAEA, responsible for fusion energy research, suspended operations after discovering a cyber breach earlier this week. The UKAEA, which leads fusion energy development, operates under the Department for Energy Security and Net Zero. The National Cyber Security Centre confirmed it is collaborating with the UKAEA and partners to address a cyber incident.",
+    "The cyber crisis continues into next week, with no confirmed cause or evidence of a deliberate attack. The UKAEA is developing fusion as a clean energy source for future generations and is not involved in nuclear weapons development."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-13T04:31:51+00:00",
+   "articleSources": [
+    {
+     "name": "Metro",
+     "url": "https://metro.co.uk/2026/12/12/uks-nuclear-agency-latest-hit-cybersecurity-breach-29847419/"
+    },
+    {
+     "name": "i News",
+     "url": "https://inews.co.uk/news/uks-nuclear-agency-cyber-incident-what-know-4976282"
+    }
+   ],
+   "location": {
+    "label": "London, UK",
+    "shortLabel": "London",
+    "lat": 51.5072,
+    "lng": -0.1276
+   },
+   "image": "https://metro.co.uk/wp-content/uploads/2026/12/AY_21094152-4ba4_1797090526.jpg?quality=90&strip=all&w=1200&h=630&crop=1",
+   "imageAlt": "UK’s nuclear agency latest to be hit by cybersecurity breach",
+   "imageCredit": "Metro"
+  },
+  {
+   "id": "openai-launches-gpt-6-3-astra-sound",
+   "topic": "tech",
+   "source": "Mashable",
+   "time": "12 Dec",
+   "url": "https://mashable.com/tech/openai-releases-gpt-6-3-astra",
+   "headline": "OpenAI releases GPT-6.3 Astra",
+   "summary": "OpenAI introduced GPT-6.2 Astra last month, which faced criticism for poor performance.",
+   "points": [],
+   "publishedLabel": "12 Dec 2026",
+   "article": [
+    "OpenAI introduced GPT-6.2 Astra last month, which faced criticism for poor performance. OpenAI responded to user concerns by launching GPT-6.3 Astra just weeks later, addressing previous shortcomings. OpenAI released GPT-6.3 Astra late Friday, claiming it can now perceive motion and sound directly, enabling deeper understanding of audio and action in video.",
+    "Users report a more helpful and intuitive interface, with GPT-6.3 Astra showing improved performance on complex tasks compared to its predecessor. OpenAI's GPT-6.3 Astra is positioned as a high-performance model for professional work, marking its fastest frontier to date."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-13T04:36:55+00:00",
+   "articleSources": [
+    {
+     "name": "Mashable",
+     "url": "https://mashable.com/tech/openai-releases-gpt-6-3-astra"
+    },
+    {
+     "name": "Android Authority",
+     "url": "https://www.androidauthority.com/gpt-6-3-astra-3745840/"
+    }
+   ],
+   "location": {
+    "label": "San Francisco Bay Area, USA",
+    "shortLabel": "California",
+    "lat": 37.4419,
+    "lng": -122.143
+   },
+   "image": "https://image.cnbcfm.com/api/v1/image/108554244-1795016014396-gettyimages-2305717102-6k4a2892_vmlaymeh.jpeg?v=1795016036&w=1920&h=1080",
+   "imageAlt": "OpenAI launches GPT-6.3 Astra with new sound and video understanding capabilities",
+   "imageCredit": "CNBC"
+  },
+  {
+   "id": "netflix-wins-exclusive-broadcasting-rights-2030-2034",
+   "topic": "business",
+   "source": "The Guardian",
+   "time": "11 Dec",
+   "url": "https://www.theguardian.com/football/2026/dec/11/netflix-wins-exclusive-us-broadcast-rights-for-2030-and-2034-world-cups",
+   "headline": "Netflix wins exclusive US broadcasting rights for 2030 and 2034 World Cups",
+   "summary": "Netflix has secured exclusive US broadcast rights for the 2030 and 2034 FIFA World Cups, reportedly through a $4 billion bid that outbids Fox Sports.",
+   "points": [],
+   "publishedLabel": "11 Dec 2026",
+   "article": [
+    "Netflix has secured exclusive US broadcast rights for the 2030 and 2034 FIFA World Cups, reportedly through a $4 billion bid that outbids Fox Sports. A $4 billion combined bid by Netflix for the 2030 and 2034 World Cups was confirmed as the highest in the auction, securing exclusive US rights.",
+    "Saudi Arabia will host the 2034 World Cup, with Netflix confirming that all subscription tiers will have access to matches. Netflix will offer free viewing through partnerships with bars, restaurants, and public screening venues."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-13T04:33:55+00:00",
+   "articleSources": [
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/football/2026/dec/11/netflix-wins-exclusive-us-broadcast-rights-for-2030-and-2034-world-cups"
+    },
+    {
+     "name": "The Citizen",
+     "url": "https://www.citizen.co.za/lifestyle/entertainment/netflix-wins-us-broadcasting-rights-for-world-cup/"
+    }
+   ],
+   "location": {
+    "label": "Riyadh, Saudi Arabia",
+    "shortLabel": "Saudi Arabia",
+    "lat": 24.7136,
+    "lng": 46.6753
+   },
+   "image": "https://i.guim.co.uk/img/media/2f8bdc9ab7fdf565964c662863eb27acf69a03c5/212_0_4400_3520/master/4400.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=e0371ca16acc3dcb2ebb754ed1eee282",
+   "imageAlt": "Netflix wins exclusive US broadcasting rights for 2030 and 2034 World Cups",
+   "imageCredit": "The Guardian"
+  },
+  {
+   "id": "nationwide-hemp-ban-still-buy-michigan",
+   "topic": "world",
+   "source": "American Wire News",
+   "time": "12 Dec",
+   "url": "https://americanwirenews.com/kentucky-gov-moves-to-save-hemp-industry-within-state-after-congress-lets-federal-ban-take-effect/",
+   "headline": "Federal THC ban on hemp products affects industry and consumers across the U.S.",
+   "summary": "A multi-billion-dollar hemp industry halted after a federal rule banned THC products sold outside regulated dispensaries.",
+   "points": [],
+   "publishedLabel": "12 Dec 2026",
+   "article": [
+    "A multi-billion-dollar hemp industry halted after a federal rule banned THC products sold outside regulated dispensaries. Supporters argue the unregulated industry posed safety risks, justifying the new federal ban under the Controlled Substances Act.",
+    "New federal restrictions took effect Friday, altering the market for hemp-derived THC products in D.C., Maryland, and Virginia, impacting local businesses and creating inconsistent regulations. A single 10mg THC gummy exceeds the federal limit by 25 times. The rule closes a 2018 Farm Bill loophole allowing intoxicating hemp products outside licensed marijuana markets, but does not override local marijuana laws."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-13T04:59:02+00:00",
+   "articleSources": [
+    {
+     "name": "American Wire News",
+     "url": "https://americanwirenews.com/kentucky-gov-moves-to-save-hemp-industry-within-state-after-congress-lets-federal-ban-take-effect/"
+    },
+    {
+     "name": "WTTG - Fox 5 - DC",
+     "url": "https://www.fox5dc.com/news/what-federal-hemp-thc-ban-means-businesses-consumers-dc-maryland-virginia"
+    }
+   ],
+   "location": {
+    "label": "Baltimore, Maryland, USA",
+    "shortLabel": "Baltimore",
+    "lat": 39.2904,
+    "lng": -76.6122
+   },
+   "featured": false,
+   "image": "https://i.guim.co.uk/img/media/a620f949a27c1d591e9d84db8e63e363f2dc6004/342_0_4892_3914/master/4892.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=254ef968c5b74bc20e72225b8f1b97ee",
+   "imageAlt": "Nationwide hemp ban: What you can still buy in Michigan",
+   "imageCredit": "The Guardian"
+  },
+  {
+   "id": "andy-burnham-had-54-meetings-manchester-city",
+   "topic": "uk",
+   "source": "i News",
+   "time": "11 Dec",
+   "url": "https://inews.co.uk/news/politics/the-54-man-city-meetings-that-could-come-back-to-haunt-burnham-4972047",
+   "headline": "Andy Burnham held 54 meetings with Manchester City officials during his tenure as Greater Manchester Mayor",
+   "summary": "In October, initial reports revealed only four meetings between Burnham and Manchester City officials amid concerns over the club’s governance.",
+   "points": [],
+   "publishedLabel": "11 Dec 2026",
+   "article": [
+    "In October, initial reports revealed only four meetings between Burnham and Manchester City officials amid concerns over the club’s governance. A newly published dossier shows Burnham met Manchester City officials at 54 events between 2017 and 2025, surpassing earlier estimates. No evidence suggests Burnham was aware of misconduct by key figures at Manchester City during his time as mayor.",
+    "10 Downing Street has released records of 54 meetings between Andy Burnham and Manchester City officials while serving as Greater Manchester Mayor."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-13T04:39:27+00:00",
+   "articleSources": [
+    {
+     "name": "i News",
+     "url": "https://inews.co.uk/news/politics/the-54-man-city-meetings-that-could-come-back-to-haunt-burnham-4972047"
+    },
+    {
+     "name": "Channel 4 News",
+     "url": "https://www.channel4.com/news/andy-burnham-met-manchester-city-bosses-at-54-events-while-greater-manchester-mayor"
+    }
+   ],
+   "location": {
+    "label": "Manchester, UK",
+    "shortLabel": "Manchester",
+    "lat": 53.4808,
+    "lng": -2.2426
+   },
+   "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/ab10/live/2153d320-f487-11f1-82ed-d7a9ea026b70.jpg",
+   "imageAlt": "Andy Burnham with Manchester City chairman Khaldoon Al Mubarak at the Ethiad Stadium before the Vincent Kompany Testimonial match in September 2019.",
+   "imageCredit": "BBC News"
+  },
+  {
+   "id": "wizz-air-jet-2-premier-inn-hacked",
+   "topic": "uk",
+   "source": "Metro",
+   "time": "12 Dec",
+   "url": "https://metro.co.uk/2026/12/12/wizz-air-jet-2-premier-inn-hacked-customers-details-stolen-29847339/",
+   "headline": "Wizz Air, Jet 2 and Premier Inn hacked with hundreds of thousands of customers’ details stolen",
+   "summary": "Wizz Air, Jet2, Premier Inn, and Gumtree have been targeted in cyber-attacks, with hundreds of thousands of customer details compromised.",
+   "points": [],
+   "publishedLabel": "12 Dec 2026",
+   "article": [
+    "Wizz Air, Jet2, Premier Inn, and Gumtree have been targeted in cyber-attacks, with hundreds of thousands of customer details compromised. Ryanair reported that 500,000 passengers’ names, contact details, and booking references were exposed in a data breach.",
+    "A wave of data breaches has affected Wizz Air, Jet2, Premier Inn, and Gumtree, following Ryanair’s earlier disclosure of a third-party data compromise. The breaches follow a recent incident at Ryanair involving a third-party platform, with cybersecurity experts noting a rise in attacks linked to AI technologies."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-13T04:43:53+00:00",
+   "articleSources": [
+    {
+     "name": "Metro",
+     "url": "https://metro.co.uk/2026/12/12/wizz-air-jet-2-premier-inn-hacked-customers-details-stolen-29847339/"
+    },
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/technology/2026/dec/12/premier-inn-gumtree-jet2-cyber-attacks"
+    }
+   ],
+   "image": "https://metro.co.uk/wp-content/uploads/2026/12/SEI_323743574-869d.jpg?quality=90&strip=all",
+   "imageAlt": "Wizz Air, Jet 2 and Premier Inn hacked with hundreds of thousands of customers’ details stolen",
+   "imageCredit": "Metro"
+  },
+  {
+   "id": "elon-musk-plans-build-massive-64-foot",
+   "topic": "tech",
+   "source": "Tom's Hardware",
+   "time": "11 Dec",
+   "url": "https://www.tomshardware.com/tech-industry/data-centers/elon-musk-plans-to-build-massive-64ft-wall-around-colossus-ai-data-center-power-plant-to-reduce-noise-pollution-barriers-will-be-taller-than-mexico-border-wall-and-great-wall-of-china",
+   "headline": "Elon Musk plans to build 64-foot wall around Colossus AI data center to reduce noise pollution",
+   "summary": "The Wall Street Journal reports a proposed 64-foot-tall wall, set for completion by end of January 2027, to reduce noise from the data center facility affecting nearby neighborhoods.",
+   "points": [],
+   "publishedLabel": "11 Dec 2026",
+   "article": [
+    "The Wall Street Journal reports a proposed 64-foot-tall wall, set for completion by end of January 2027, to reduce noise from the data center facility affecting nearby neighborhoods. Musselwhite described the wall as likely the tallest ever in DeSoto County, Mississippi, surpassing both the 30-foot-tall U.S.-Mexico border wall and the 46-foot peak of the Great Wall of China. Local communities have raised concerns about noise pollution from data centers that bring their own power supply.",
+    "Reports indicate Elon Musk is building a 64-foot wall around his expansive datacenter campus spanning over 600 acres in Mississippi and Tennessee to mitigate noise complaints from residents. The Wall Street Journal reported that Musk’s SpaceXSI AI arm is facing resident complaints about noise from data centers that generate significant community disruption."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-13T04:40:56+00:00",
+   "articleSources": [
+    {
+     "name": "Tom's Hardware",
+     "url": "https://www.tomshardware.com/tech-industry/data-centers/elon-musk-plans-to-build-massive-64ft-wall-around-colossus-ai-data-center-power-plant-to-reduce-noise-pollution-barriers-will-be-taller-than-mexico-border-wall-and-great-wall-of-china"
+    },
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/technology/2026/dec/11/elon-musk-wall-data-center-noise-complaints"
+    }
+   ],
+   "location": {
+    "label": "Mexico City, Mexico",
+    "shortLabel": "Mexico",
+    "lat": 19.4326,
+    "lng": -99.1332
+   },
+   "image": "https://i.guim.co.uk/img/media/7cafd0b743f4b30a10ebf4d0d070a6882b4fc40e/670_0_6696_5357/master/6696.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=c2806980fbcef4ccf6e92484d715030e",
+   "imageAlt": "Elon Musk plans to build massive 64-foot-tall wall around Colossus AI data center power plant to reduce noise ",
+   "imageCredit": "The Guardian"
+  },
+  {
+   "id": "soft-nationalization-ai-trouble-security-clearances",
+   "topic": "tech",
+   "source": "Slashdot",
+   "time": "13 Dec",
+   "url": "https://yro.slashdot.org/story/26/12/12/0830233/a-us-soft-nationalization-of-ai-could-have-trouble-with-security-clearances?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+   "headline": "A US 'Soft Nationalization' of AI Could Have Trouble with Security Clearances",
+   "summary": "Proposed measures include embedding national security personnel within companies and requiring federal approval before deploying the most advanced AI models.",
+   "points": [],
+   "publishedLabel": "13 Dec 2026",
+   "article": [
+    "Proposed measures include embedding national security personnel within companies and requiring federal approval before deploying the most advanced AI models. Existing voluntary federal oversight, involving the National Security Agency, already exists, with proposals now resurfacing to pair tighter control with financial incentives like loan guarantees or tax credits. A key concern is the origin of top AI company employees, particularly those born in China or other countries, raising questions about eligibility for security clearances.",
+    "Many leading AI researchers in the U.S. face major obstacles in obtaining the highest-level security clearances due to their backgrounds or non-traditional lifestyles. U.S. officials and AI leaders are privately exploring a version of AI nationalization, possibly involving classification of frontier AI or enhanced federal security oversight. Several top AI researchers are unable to pass the background checks required for handling top-secret materials or programs. Some of the most skilled and high-paid AI researchers earn hundreds of millions annually, making the clearance issue particularly significant."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-13T04:46:45+00:00",
+   "articleSources": [
+    {
+     "name": "Slashdot",
+     "url": "https://yro.slashdot.org/story/26/12/12/0830233/a-us-soft-nationalization-of-ai-could-have-trouble-with-security-clearances?utm_source=rss1.0mainlinkanon&utm_medium=feed"
+    },
+    {
+     "name": "Axios",
+     "url": "https://www.axios.com/2026/12/11/ai-soft-nationalization-security-clearance"
+    }
+   ],
+   "location": {
+    "label": "Beijing, China",
+    "shortLabel": "Beijing",
+    "lat": 39.9042,
+    "lng": 116.4074
+   },
+   "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-1158432130.jpg?w=1024",
+   "imageAlt": "A US 'Soft Nationalization' of AI Could Have Trouble with Security Clearances",
+   "imageCredit": "TechCrunch"
+  },
+  {
+   "id": "tesla-talks-end-pay-elon-musks-data",
+   "topic": "finance",
+   "source": "New York Observer",
+   "time": "11 Dec",
+   "url": "https://observer.com/2026/12/elon-musk-spacex-starmind-solar-cell-equipment-order/",
+   "headline": "After the Tesla Talks End, Who Will Pay for Elon Musk’s Data Centers in Space?",
+   "summary": "Elon Musk is advancing his AI-in-space goals after SpaceX and Tesla abandoned their proposed merger.",
+   "points": [],
+   "publishedLabel": "11 Dec 2026",
+   "article": [
+    "Elon Musk is advancing his AI-in-space goals after SpaceX and Tesla abandoned their proposed merger. Negotiations concluded on Dec. 7 without agreement on key terms, including company valuation. SpaceX remains committed to its independent path, gaining regulatory approval for up to 1 million solar-powered orbital data centers under the Starmind program. On Nov. 25, the FCC approved backup communication links for SpaceX’s Starmind satellite initiative.",
+    "The hypothetical union would have offered consumers everything from electric vehicles to space travel and short, witty social media posts about James Bond choices."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-13T04:42:16+00:00",
+   "articleSources": [
+    {
+     "name": "New York Observer",
+     "url": "https://observer.com/2026/12/elon-musk-spacex-starmind-solar-cell-equipment-order/"
+    },
+    {
+     "name": "MoneyWeek",
+     "url": "https://moneyweek.com/investments/tech-stocks/why-elon-musks-spacex-and-tesla-merger-made-no-sense"
+    }
+   ],
+   "location": {
+    "label": "San Francisco Bay Area, USA",
+    "shortLabel": "California",
+    "lat": 37.4419,
+    "lng": -122.143
+   },
+   "image": "https://cdn.mos.cms.futurecdn.net/F7YLD3m8DaK2T7WtMiMbGA-1024-80.jpg",
+   "imageAlt": "SpaceX and Tesla – roadster car in space",
+   "imageCredit": "MoneyWeek"
+  }
+ ],
+ "OUTLETS": {
+  "ITV News": "LR",
+  "RTÉ News": "C",
+  "Euronews": "LL",
+  "Times Higher Education": "NR",
+  "ScienceDaily": "S",
+  "EconoTimes": "NC",
+  "LHCb paper (arXiv)": "P",
+  "Bloomberg": "LL",
+  "TechCrunch": "LL",
+  "Latin Times": "LL",
+  "The Tech Portal": "NC",
+  "IBTimes UK": "LL",
+  "ONS (official statistics)": "P",
+  "Al Jazeera English": "LL",
+  "CNN": "LL",
+  "CBC News": "LL",
+  "PBS NewsHour": "LL",
+  "Truthout": "L",
+  "Gizmodo": "L",
+  "Archaeology Magazine": "NC",
+  "Sci.News": "NC",
+  "Axios": "LL",
+  "Reuters": "C",
+  "CBS News": "LR",
+  "CNBC": "LL",
+  "The Daily Beast": "L",
+  "Townhall": "R",
+  "City AM": "NR",
+  "Central Banking": "NC",
+  "Bank of England (speech)": "P",
+  "Ukrainska Pravda": "LL",
+  "TVP World": "NR",
+  "Euromaidan Press": "NC",
+  "Popular Science": "S",
+  "New Atlas": "S",
+  "SciTechDaily": "S",
+  "Quartz": "LL",
+  "Daily Voice": "NC",
+  "Portsmouth News": "NC",
+  "BusinessCloud": "NC",
+  "The Irish News": "LL",
+  "BMA (union statement)": "P",
+  "Phys.org": "S",
+  "Sky & Telescope": "S",
+  "IntoMobile": "NC",
+  "Tesla North": "NC",
+  "NewsBytes": "NC",
+  "Express & Star": "NR",
+  "BBC News": "LL",
+  "The Guardian": "LL",
+  "Sky News": "C",
+  "The Telegraph": "R",
+  "Daily Mail": "R",
+  "Financial Times": "C",
+  "The Economist": "C",
+  "France 24": "C",
+  "DW News": "LL",
+  "Politico Europe": "LL",
+  "NPR": "LL",
+  "The New York Times": "LL",
+  "Fox News": "R",
+  "South China Morning Post": "LL",
+  "Times of India": "LR",
+  "MercoPress": "LL",
+  "Nature News": "S",
+  "New Scientist": "S",
+  "The Verge": "LL",
+  "Ars Technica": "C",
+  "Wired": "LL",
+  "MarketWatch": "LR",
+  "ABC News Australia": "LL",
+  "Techmeme": "NR",
+  "End Time Headlines": "LR",
+  "Political Wire": "C",
+  "Hindustan Times": "LL",
+  "Investing.com": "C",
+  "7NEWS": "C",
+  "The Hill": "C",
+  "BleepingComputer": "C",
+  "WGN News": "C",
+  "WANE - Fort Wayne News": "C",
+  "WFLA - Tampa Bay": "C",
+  "NewsNation": "LR",
+  "Greek Reporter": "R",
+  "Breitbart": "R",
+  "Middle East Eye": "LL",
+  "KSTP-TV": "C",
+  "MyNorthwest": "LR",
+  "CityNews Toronto": "C",
+  "CityNews Edmonton": "C",
+  "CityNews Halifax": "C",
+  "CityNews Vancouver": "C",
+  "CityNews - Winnipeg": "C",
+  "CityNews Montreal": "C",
+  "CityNews Kitchener": "C",
+  "CityNews Ottawa": "C",
+  "CityNews Calgary": "C",
+  "Dallas Express": "R",
+  "Daily Caller": "R",
+  "WJW - Cleveland News": "C",
+  "Global News": "LL",
+  "KTLA": "C",
+  "Legal Insurrection": "R",
+  "The West Australian": "LR",
+  "NBC News": "LL",
+  "Citizen Free Press": "R",
+  "The Journal": "LL",
+  "Washington Post": "LL",
+  "RedState": "R",
+  "Washington Examiner": "LR",
+  "The Hindu": "LL",
+  "Hot Air": "R",
+  "ABC News (US)": "LL",
+  "Washington's Top News (WTOP)": "C",
+  "Scientific American": "S",
+  "Tom's Hardware": "NR",
+  "Simon Willison": "NR",
+  "Live Science": "S",
+  "The Wall Street Journal": "LR",
+  "SiliconANGLE": "NR",
+  "Decrypt": "NR",
+  "The Information": "C",
+  "Slashdot": "NR",
+  "Japan Times": "C",
+  "GB News": "R",
+  "The Decoder": "NR",
+  "The Globe and Mail": "LR",
+  "Engadget": "LL",
+  "Nottinghamshire Post": "C",
+  "Wales Online": "LL",
+  "Evening Standard": "LR",
+  "The Straits Times": "LR",
+  "Irish Mirror": "LL",
+  "E! News": "C",
+  "India Today": "LR",
+  "Sydney Morning Herald": "LL",
+  "The Age": "LL",
+  "KTTV - Fox 11 - Los Angeles": "C",
+  "KTVU Fox 2": "C",
+  "The Post Millennial": "R",
+  "KABC - Los Angeles News": "C",
+  "American Wire News": "R",
+  "BizPac Review": "R",
+  "Taipei Times": "LL",
+  "Fast Company": "LL",
+  "The Conversation UK": "C",
+  "HuffPost UK": "NR",
+  "Investors Business Daily": "R",
+  "Inc.com": "C",
+  "Slate": "L",
+  "Digital Trends": "C",
+  "Fox Business": "LR",
+  "The Citizen": "LR",
+  "Armstrong Economics": "R",
+  "Yorkshire Post": "C",
+  "Conservative Review": "R",
+  "WFLD - Fox 32 - Chicago": "C",
+  "Channel 4 News": "NR",
+  "Al-Monitor": "LL",
+  "NDTV": "LR",
+  "Military.com": "C",
+  "Euractiv": "LL",
+  "i News": "LL",
+  "CNA": "C",
+  "SOFREP": "LR",
+  "Defense One": "C",
+  "The Sun": "R",
+  "The US Sun": "R",
+  "The Express Tribune": "C",
+  "Irish Independent": "LR",
+  "Rappler": "LL",
+  "KFGO - 790 AM - Fargo": "LR",
+  "Daily Mirror": "LL",
+  "Off The Press": "R",
+  "Livemint": "C",
+  "MoneyWeek": "NR",
+  "Naked Capitalism": "LL",
+  "Jacobin": "L",
+  "Times of Malta": "C",
+  "The Local France": "LL",
+  "Dawn": "LL",
+  "Android Authority": "NR",
+  "9to5Mac": "NR",
+  "ZDNET": "C",
+  "CNET": "C",
+  "The Hacker News": "NR",
+  "Daily Express": "R",
+  "Belfast Live": "C",
+  "Metro": "LL",
+  "Belfast Telegraph": "NR",
+  "The Sun - Nigeria": "LR",
+  "Guido Fawkes": "R",
+  "The Herald": "LL",
+  "Manchester Evening News": "LL",
+  "Hello Magazine": "C",
+  "Birmingham Mail": "LL",
+  "The Week UK": "L",
+  "9to5Google": "NR",
+  "Mother Jones": "LL",
+  "MacRumors": "NR",
+  "The New American": "R",
+  "Inside Climate News": "LL",
+  "New York Observer": "LR",
+  "Space.com": "S",
+  "Eos": "NR",
+  "How-To Geek": "C",
+  "Oilprice.com": "C",
+  "Medical Xpress": "S",
+  "MarketBeat": "C",
+  "The Next Web": "LL",
+  "The Rio Times": "LR",
+  "CoinDesk": "NR",
+  "The Block": "NR",
+  "Nautilus": "S",
+  "Big Think": "C",
+  "Toledo Blade": "LR",
+  "Mexico News Daily": "LL",
+  "New York Post": "LR",
+  "The Jerusalem Post": "LR",
+  "Mongabay": "LL",
+  "RNZ": "C",
+  "US Top News and Analysis": "LL",
+  "Institute for Government": "P",
+  "Toronto Sun": "R",
+  "This is Money": "LR",
+  "Benzinga": "C",
+  "Kiplinger": "C",
+  "Haaretz": "L",
+  "Derbyshire Live": "C",
+  "DublinLive": "C",
+  "WITI - FOX 6 - Milwaukee": "C",
+  "Bristol Post": "C",
+  "WOFL Fox 35 Orlando": "C",
+  "PlymouthLive": "C",
+  "Latest Science News -- ScienceDaily": "S",
+  "ABC7 New York": "C",
+  "Cointelegraph": "NR",
+  "Forbes": "C",
+  "Freightwaves": "NR",
+  "ONS": "P",
+  "Retail Gazette": "NR",
+  "SecurityWeek": "NR",
+  "ABC7chicago.com": "C",
+  "Indian Express": "LL",
+  "Premium Times": "LL",
+  "UnHerd": "LR",
+  "Powerline": "R",
+  "Mashable": "L",
+  "PCWorld": "NR",
+  "Irish Sun": "R",
+  "Seeking Alpha": "LR",
+  "Money Crashers": "C",
+  "SomersetLive": "C",
+  "Liverpool Echo": "C",
+  "Hull Daily Mail": "C",
+  "North Wales Live": "C",
+  "Gloucestershire Live": "C",
+  "Leicester Mercury": "LR",
+  "Spiked Magazine": "R",
+  "Electrek": "LL",
+  "InsideEVs": "LL",
+  "Motley Fool UK": "NR",
+  "Economic Times": "LR",
+  "Business Insider": "LL",
+  "Resolution Foundation": "NR",
+  "VnExpress International": "NR",
+  "Scroll.in": "LL",
+  "Time": "LL",
+  "Grist": "LL",
+  "Daily Maverick": "C",
+  "Environment + Energy – The Conversation": "C",
+  "The Scotsman": "C",
+  "The Register": "C",
+  "Finextra": "C",
+  "Smithsonian Magazine": "S",
+  "Computer Weekly": "NR",
+  "Tech.eu": "NR",
+  "Page Six": "LR",
+  "WTVT - Fox 13 - Tampa Bay": "C",
+  "Interesting Engineering": "S",
+  "Newstalk ZB": "LR",
+  "Iran International": "NR",
+  "LeedsLive": "C",
+  "Pulse": "NR",
+  "Retail Dive": "C",
+  "WNYW - Fox 5 -New York": "C",
+  "Mental Floss": "C",
+  "WPIX 11": "C",
+  "Winnipeg Free Press": "C",
+  "Las Vegas Review Journal": "LR",
+  "Colorado Springs Gazette": "LR",
+  "Manchester Union leader": "LR",
+  "KUSI-TV": "C",
+  "TechRadar": "NR",
+  "WTTG - Fox 5 - DC": "C",
+  "The Federalist": "R",
+  "Twitchy": "R",
+  "Bearing Arms": "R",
+  "Fortune": "LR",
+  "Newsweek": "LR",
+  "GeekWire": "C",
+  "The Guardian US": "LL",
+  "American Council on Science and Health (ACSH)": "LR",
+  "KSAZ - Fox 10 Phoenix": "C",
+  "Stoke-On-Trent Live": "C",
+  "Universe Today": "S",
+  "Irish Examiner": "LL",
+  "The Bulwark": "LR",
+  "The Conversation": "C",
+  "Hacker News": "LL",
+  "MakeUseOf": "C",
+  "Newsbusters": "R",
+  "Organiser": "R",
+  "The Record": "NR",
+  "Glasgow Live": "C",
+  "Villages-News": "LR",
+  "KDFW - Fox 4 - Dallas-Fort Worth": "C",
+  "Williamsport Sun-Gazette": "LR",
+  "Jewish News Syndicate": "LR",
+  "Independent Online": "C",
+  "GOV.UK": "P",
+  "Bangkok Post": "LR",
+  "WAGA - Fox 5 - Atlanta": "C",
+  "We Got This Covered": "C",
+  "Yonhap": "NR",
+  "B92": "R",
+  "Philippine Daily Inquirer": "LL",
+  "Denver Gazette": "LR",
+  "Nation (Kenya)": "LL",
+  "Press Gazette": "C",
+  "Christian Science Monitor": "C",
+  "Politico": "LL",
+  "Politics.co.uk": "LL",
+  "Edinburgh Live": "C",
+  "Marginal Revolution": "LR",
+  "MyLondon": "C",
+  "Carbon Brief": "S",
+  "404 Media": "LL",
+  "Visual Capitalist": "C",
+  "ScienceAlert": "S",
+  "Science News": "S",
+  "New Statesman": "L",
+  "Reason": "LR",
+  "Popular Mechanics": "S",
+  "Foreign Affairs": "C",
+  "STAT": "LL",
+  "Android Police": "NR",
+  "The New Yorker": "L",
+  "The Atlantic": "LL",
+  "WJBK - Fox 2 - Detroit": "C",
+  "The Pour Over": "LR",
+  "Novaya Gazeta Europe": "NR",
+  "ConservativeHome": "LR",
+  "NHS England": "P",
+  "Nursing Times": "NR",
+  "American Institute for Economic Research": "LR",
+  "Physics World": "NR",
+  "cybersecurity | TechCrunch": "LL",
+  "Western Standard": "R",
+  "Construction News": "NR",
+  "Wolf Street": "C",
+  "Supply Chain Dive": "C",
+  "Sifted": "NR",
+  "The Jewish Press": "LR"
+ },
+ "QUESTIONABLE": [
+  "Breitbart",
+  "Economic Times",
+  "Fox News",
+  "GB News",
+  "Hindustan Times",
+  "NDTV",
+  "The Federalist"
+ ],
+ "COVERAGE": {
+  "uks-nuclear-agency-hit-cybersecurity-breach": [
+   [
+    "Financial Times",
+    "12 Dec",
+    "https://www.ft.com/content/e989ebf2-345b-4849-97f2-9a3574c38ccc?syn-25a6b1a6=1",
+    "UK Atomic Energy Authority hit by cyber incident"
+   ],
+   [
+    "i News",
+    "12 Dec",
+    "https://inews.co.uk/news/uks-nuclear-agency-cyber-incident-what-know-4976282",
+    "Cyber breach at UK nuclear agency raises fears for critical infrastructure"
+   ],
+   [
+    "The Straits Times",
+    "12 Dec",
+    "https://www.straitstimes.com/world/europe/uk-atomic-energy-authority-hit-by-cyberincident",
+    "UK nuclear agency says ‘cyber security incident’ is contained"
+   ],
+   [
+    "End Time Headlines",
+    "12 Dec",
+    "https://endtimeheadlines.org/2026/12/britains-nuclear-agency-targeted-by-hackers-as-forcing-it-to-suspend-operations/",
+    "Britain’s nuclear agency ‘targeted by hackers’ as forcing it to suspend operations"
+   ],
+   [
+    "Techmeme",
+    "12 Dec",
+    "https://www.techmeme.com/261212/p13#a261212p13",
+    "The UK Atomic Energy Authority says it was hit by a cyber incident on Wednesday and has contained it; operational sites \"remain safe and secure\" (Rachel Millard/Financial Times)"
+   ],
+   [
+    "GB News",
+    "12 Dec",
+    "https://www.gbnews.com/news/uk-atomic-agency-cyber-incident-data-breaches",
+    "UK Atomic Agency targeted in 'cyber incident' amid spate of data breaches"
+   ],
+   [
+    "Metro",
+    "12 Dec",
+    "https://metro.co.uk/2026/12/12/uks-nuclear-agency-latest-hit-cybersecurity-breach-29847419/",
+    "UK’s nuclear agency latest to be hit by cybersecurity breach"
+   ],
+   [
+    "The West Australian",
+    "12 Dec",
+    "https://thewest.com.au/news/crime/uk-atomic-energy-authority-hit-by-cyber-incident-c-23290925",
+    "UK Atomic Energy Authority hit by cyber incident"
+   ],
+   [
+    "North Wales Live",
+    "12 Dec",
+    "https://www.dailypost.co.uk/news/north-wales-news/uks-nuclear-agency-latest-hit-35048050",
+    "UK's nuclear agency latest to be hit by cyber breach"
+   ],
+   [
+    "The Guardian",
+    "12 Dec",
+    "https://www.theguardian.com/technology/2026/dec/12/uk-nuclear-research-agency-cybersecurity-breach",
+    "UK’s nuclear agency forced to suspend operations after cybersecurity breach"
+   ],
+   [
+    "Daily Express",
+    "12 Dec",
+    "https://www.express.co.uk/news/uk/2273725/uk-nuclear-agency-cyber-attack-shut-down",
+    "UK’s nuclear agency rocked by major cyber breach as systems shut down"
+   ],
+   [
+    "Times of Malta",
+    "12 Dec",
+    "https://timesofmalta.com/article/uk-nuclear-agency-says-cyber-security-incident-contained.1138508",
+    "UK nuclear agency says 'cyber security incident' is contained"
+   ],
+   [
+    "Evening Standard",
+    "12 Dec",
+    "https://www.standard.co.uk/news/tech/microsoft-national-cyber-security-centre-department-for-work-and-pensions-tony-blair-jet2-b1308791.html",
+    "Cybersecurity incident that hit UK’s nuclear agency ‘contained’"
+   ],
+   [
+    "Daily Mirror",
+    "12 Dec",
+    "https://www.mirror.co.uk/news/uk-news/cyber-breach-uk-nuclear-agency-37972160",
+    "UK's nuclear agency latest to be hit by cybersecurity breach"
+   ]
+  ],
+  "netflix-wins-exclusive-broadcasting-rights-2030-2034": [
+   [
+    "The Guardian",
+    "11 Dec",
+    "https://www.theguardian.com/football/2026/dec/11/netflix-wins-exclusive-us-broadcast-rights-for-2030-and-2034-world-cups",
+    "Netflix wins exclusive US broadcast rights for 2030 and 2034 World Cups"
+   ],
+   [
+    "Hindustan Times",
+    "11 Dec",
+    "https://www.hindustantimes.com/world-news/us-news/netflix-lands-us-rights-to-fifa-world-cup-2030-and-2034-as-rival-broadcaster-fox-voices-disappointment-101797011444409.html",
+    "Netflix lands US rights to FIFA World Cup 2030 and 2034 as rival broadcaster voices disappointment"
+   ],
+   [
+    "Citizen Free Press",
+    "11 Dec",
+    "https://citizenfreepress.com/breaking/netflix-outbids-fox-sports-for-world-cup-tv-rights/",
+    "Netflix outbids Fox Sports for World Cup TV rights."
+   ],
+   [
+    "Digital Trends",
+    "11 Dec",
+    "https://www.digitaltrends.com/movies/netflix-is-the-new-hub-for-the-next-two-fifa-world-cups-say-reports/",
+    "Netflix is the new hub for the next two FIFA World Cups, say reports"
+   ],
+   [
+    "The Hill",
+    "11 Dec",
+    "https://thehill.com/policy/sports-gaming/6275579-fox-netflix-fifa-world-cup-rights/",
+    "Fox blasts decision to put World Cup behind Netflix paywall: Reports"
+   ],
+   [
+    "Financial Times",
+    "11 Dec",
+    "https://www.ft.com/content/aa84551f-9f1e-4d7e-a935-8587b83798c6?syn-25a6b1a6=1",
+    "Netflix strikes deal worth at least $3.5bn to stream World Cup in US"
+   ],
+   [
+    "Livemint",
+    "11 Dec",
+    "https://www.livemint.com/companies/netflix-wins-us-broadcast-rights-to-the-2030-and-2034-mens-world-cups-ap-sources-say-11797021647185.html",
+    "Netflix wins US broadcast rights to the 2030 and 2034 Mens World Cups, AP sources say"
+   ],
+   [
+    "The New York Times",
+    "11 Dec",
+    "https://www.nytimes.com/2026/12/11/business/netflix-fifa-world-cup-media-rights.html",
+    "Netflix Is Said to Strike $3.5 Billion World Cup Deal as It Expands Live Sports"
+   ],
+   [
+    "MarketWatch",
+    "11 Dec",
+    "https://www.marketwatch.com/bulletins/redirect/go?g=20fee33d-a1bc-493a-9e41-30291b40a1c4&mod=mw_rss_bulletins",
+    "World Cup deal shows Netflix is serious about sports. But is it worth the cost?"
+   ],
+   [
+    "US Top News and Analysis",
+    "11 Dec",
+    "https://www.cnbc.com/2026/12/11/netflix-outbids-amazon-fox-univision-for-us-rights-to-2030-2034-world-cups.html",
+    "Netflix outbids Amazon, Fox-Univision for U.S. rights to 2030 and 2034 World Cups"
+   ],
+   [
+    "The Citizen",
+    "12 Dec",
+    "https://www.citizen.co.za/lifestyle/entertainment/netflix-wins-us-broadcasting-rights-for-world-cup/",
+    "Netflix wins US broadcasting rights for World Cup"
+   ],
+   [
+    "Inc.com",
+    "12 Dec",
+    "https://www.inc.com/jason-aten/fox-is-furious-netflix-got-the-world-cup-it-has-a-much-bigger-problem/91450884",
+    "Fox Is Furious Netflix Got the World Cup. It Has a Much Bigger Problem"
+   ]
+  ],
+  "senate-house-pass-bill-avert-government-shutdown": [
+   [
+    "DW News",
+    "11 Dec",
+    "https://www.dw.com/en/what-is-a-us-government-shutdown/a-71119963?maca=en-rss-en-world-4025-xml-mrss",
+    "What is a US government shutdown?"
+   ],
+   [
+    "WTTG - Fox 5 - DC",
+    "11 Dec",
+    "https://www.fox5dc.com/news/will-there-be-government-shutdown-senate-considers-house-bill-march-19",
+    "Senate passes House-approved bill to avert government shutdown hours ahead of deadline"
+   ],
+   [
+    "KSAZ - Fox 10 Phoenix",
+    "11 Dec",
+    "https://www.fox10phoenix.com/news/government-shutdown-could-impact-holiday-travel-plans-airports",
+    "Government shutdown could impact holiday travel plans at airports"
+   ],
+   [
+    "Citizen Free Press",
+    "11 Dec",
+    "https://citizenfreepress.com/breaking/federal-shutdown-live-updates/",
+    "Federal shutdown, live updates."
+   ],
+   [
+    "The Hill",
+    "11 Dec",
+    "https://thehill.com/homenews/senate/6274889-government-shutdown-senate-house-continuing-resolution-procedural-vote/",
+    "Senate takes first step to avoid shutdown, moves forward on House spending bill"
+   ],
+   [
+    "NBC News",
+    "11 Dec",
+    "https://www.nbcnews.com/politics/congress/senate-votes-short-term-funding-bill-avert-shutdown-weekend-rcna613838",
+    "Trump signs short-term funding bill, averting a government shutdown"
+   ],
+   [
+    "Axios",
+    "11 Dec",
+    "https://www.axios.com/2026/12/11/government-shutdown-senate-congress-midnight-deadline",
+    "Senate clears key hurdle to avert government shutdown"
+   ],
+   [
+    "Politico",
+    "12 Dec",
+    "https://www.politico.com/news/2026/12/11/congress-averts-shutdown-cr-01208039",
+    "Congress approves 3-month funding patch, ending shutdown threat"
+   ],
+   [
+    "BizPac Review",
+    "12 Dec",
+    "https://www.bizpacreview.com/2026/12/11/congress-averts-govt-shutdown-after-leadership-in-both-chambers-clashed-1670919/",
+    "Congress averts gov’t shutdown after leadership in both chambers clashed"
+   ],
+   [
+    "Daily Caller",
+    "12 Dec",
+    "https://dailycaller.com/2026/12/11/senate-passes-house-continuing-resolution-averts-shutdown",
+    "Congress Averts Gov’t Shutdown After Leadership In Both Chambers Clashed"
+   ],
+   [
+    "WFLA - Tampa Bay",
+    "12 Dec",
+    "https://www.wfla.com/news/politics/ap-politics/senate-passes-stopgap-bill-to-keep-government-open-sends-to-trumps-desk-for-signature/",
+    "Senate passes stopgap bill to keep government open, sends to Trump's desk for signature"
+   ],
+   [
+    "Washington Post",
+    "12 Dec",
+    "https://www.washingtonpost.com/business/2026/12/11/senate-rushes-avert-shutdown/",
+    "Senate votes to avert government shutdown, sending bill to Trump’s desk"
+   ],
+   [
+    "Japan Times",
+    "12 Dec",
+    "https://www.japantimes.co.jp/news/2026/12/12/world/politics/us-congress-funding-bill-passes-shutdown/",
+    "U.S. Congress passes funding bill to avert Christmas shutdown"
+   ],
+   [
+    "Political Wire",
+    "12 Dec",
+    "https://politicalwire.com/2026/12/11/congress-approves-3-month-funding-patch/",
+    "Congress Approves 3-Month Funding Patch"
+   ],
+   [
+    "WGN News",
+    "12 Dec",
+    "https://wgntv.com/politics-3/ap-senators-are-on-the-clock-as-they-try-to-avert-a-possible-government-shutdown/",
+    "Senate passes stopgap bill to keep government open, sends to Trump's desk for signature"
+   ],
+   [
+    "Hindustan Times",
+    "12 Dec",
+    "https://www.hindustantimes.com/world-news/us-news/senate-votes-to-avert-a-shutdown-advancing-house-stopgap-bill-101797046597920.html",
+    "US Senate votes to avert a shutdown, advancing House stopgap bill"
+   ],
+   [
+    "WAGA - Fox 5 - Atlanta",
+    "12 Dec",
+    "https://www.fox5atlanta.com/news/senate-vote-prevents-repeat-holiday-airport-shutdown-delays-atlanta",
+    "Senate vote prevents repeat of holiday airport shutdown delays in Atlanta"
+   ],
+   [
+    "RTÉ News",
+    "12 Dec",
+    "https://www.rte.ie/news/us/2026/1212/1602667-congress-bill/",
+    "US Congress passes funding bill to avert shutdown"
+   ],
+   [
+    "The Hindu",
+    "12 Dec",
+    "https://www.thehindu.com/news/international/us-government-shutdown-december-12-2026-reason-behind-it-past-impasses/article71798967.ece",
+    "Why is a U.S. government shutdown looming on December 12?"
+   ],
+   [
+    "MarketWatch",
+    "12 Dec",
+    "https://www.marketwatch.com/bulletins/redirect/go?g=7e224146-ccfd-4bc2-893b-6d13781cf9b9&mod=mw_rss_bulletins",
+    "Government shutdown averted, but new budget battles loom in new year"
+   ],
+   [
+    "KSTP-TV",
+    "12 Dec",
+    "https://kstp.com/ap-top-news/ap-top-news-business/trump-signs-bill-that-keeps-the-government-open-and-averts-shutdown-the-next-deadline-is-in-march/",
+    "Trump signs bill that keeps the government open and averts shutdown. The next deadline is in March"
+   ],
+   [
+    "MyNorthwest",
+    "12 Dec",
+    "https://mynorthwest.com/national/trump-signs-bill-that-keeps-the-government-open-and-averts-shutdown-the-next-deadline-is-in-march/4311257",
+    "Trump signs bill that keeps the government open and averts shutdown. The next deadline is in March"
+   ],
+   [
+    "Bloomberg",
+    "12 Dec",
+    "https://www.bloomberg.com/news/articles/2026-12-12/trump-signs-temporary-spending-bill-to-avert-government-shutdown",
+    "Trump Signs Temporary Spending Bill to Avert Government Shutdown"
+   ],
+   [
+    "Financial Times",
+    "12 Dec",
+    "https://www.ft.com/content/279cd337-c20c-4e8b-ba73-6fc95491b07c?syn-25a6b1a6=1",
+    "US Senate averts shutdown by passing short-term funding bill"
+   ],
+   [
+    "Investing.com",
+    "12 Dec",
+    "https://www.investing.com/news/economy-news/us-senate-poised-to-pass-spending-bill-to-avert-government-shutdown-5081632",
+    "Trump signs bill to avert government shutdown"
+   ],
+   [
+    "BBC News",
+    "12 Dec",
+    "https://www.bbc.co.uk/news/articles/cwj0538ngd21o?at_medium=RSS&at_campaign=rss",
+    "Senate passes funding bill to avert US government shutdown"
+   ],
+   [
+    "WJW - Cleveland News",
+    "12 Dec",
+    "https://fox8.com/news/president-trump-signs-bill-that-keeps-the-government-open-and-averts-shutdown/",
+    "President Trump signs bill that keeps the government open and averts shutdown"
+   ],
+   [
+    "PBS NewsHour",
+    "12 Dec",
+    "https://www.pbs.org/newshour/politics/trump-signs-bill-that-keeps-the-government-open-and-averts-shutdown",
+    "Trump signs bill that keeps the government open and averts shutdown"
+   ],
+   [
+    "Washington Examiner",
+    "12 Dec",
+    "https://www.washingtonexaminer.com/news/white-house/4832564/trump-sign-funding-bill-prevent-government-shutdown/",
+    "Trump signs funding bill preventing government shutdown"
+   ],
+   [
+    "Seeking Alpha",
+    "12 Dec",
+    "https://seekingalpha.com/news/4681914-trump-signs-short-term-funding-bill?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+    "U.S. govt. shutdown averted as Trump signs short-term funding bill"
+   ],
+   [
+    "ABC7chicago.com",
+    "12 Dec",
+    "https://abc7chicago.com/story/senate-tees-friday-test-vote-funding-bill-avoid-government-shutdown/20147078/",
+    "Senate tees up Friday test vote on funding bill to avoid government shutdown"
+   ],
+   [
+    "ABC7 New York",
+    "12 Dec",
+    "https://abc7ny.com/story/senate-tees-friday-test-vote-funding-bill-avoid-government-shutdown/20147078/",
+    "Senate tees up Friday test vote on funding bill to avoid government shutdown"
+   ],
+   [
+    "KABC - Los Angeles News",
+    "12 Dec",
+    "https://abc7.com/story/senate-tees-friday-test-vote-funding-bill-avoid-government-shutdown/20147078/",
+    "Senate tees up Friday test vote on funding bill to avoid government shutdown"
+   ],
+   [
+    "Legal Insurrection",
+    "12 Dec",
+    "https://legalinsurrection.com/2026/12/trump-confirms-he-signed-government-funding-bill/?utm_source=rss&utm_medium=rss&utm_campaign=trump-confirms-he-signed-government-funding-bill",
+    "Trump Confirms He Signed Government Funding Bill"
+   ],
+   [
+    "Time",
+    "12 Dec",
+    "https://time.com/article/2026/12/12/trump-signs-stopgap-funding-bill-to-fund-government-through-march/",
+    "Trump Signs Stopgap Funding Bill to Prevent Government Shutdown"
+   ],
+   [
+    "CNBC",
+    "12 Dec",
+    "https://www.cnbc.com/2026/12/12/trump-signs-funding-bill-to-avoid-government-shutdown.html",
+    "Trump signs funding bill to avoid government shutdown"
+   ],
+   [
+    "The Straits Times",
+    "12 Dec",
+    "https://www.straitstimes.com/world/united-states/trump-signs-bill-to-avert-government-shutdown",
+    "Trump signs Bill to avert government shutdown"
+   ],
+   [
+    "Powerline",
+    "13 Dec",
+    "https://www.powerlineblog.com/archives/2026/12/shutdown-averted.php",
+    "Shutdown averted"
+   ],
+   [
+    "Economic Times",
+    "13 Dec",
+    "https://economictimes.indiatimes.com/news/international/world-news/trump-signs-bill-that-keeps-the-government-open-and-averts-shutdown-the-next-deadline-is-in-march/articleshow/136692897.cms",
+    "Trump signs bill to avert govt shutdown"
+   ],
+   [
+    "Dawn",
+    "13 Dec",
+    "https://www.dawn.com/news/2050883/us-congress-passes-funding-bill-to-avert-christmas-shutdown",
+    "US Congress passes funding bill to avert Christmas shutdown"
+   ]
+  ],
+  "airlines-data-half-million-customers-compromised": [
+   [
+    "SecurityWeek",
+    "11 Dec",
+    "https://www.securityweek.com/avant-data-breach-impacts-close-to-11-million-people/",
+    "Avant Data Breach Impacts Close to 11 Million People"
+   ],
+   [
+    "RTÉ News",
+    "11 Dec",
+    "https://www.rte.ie/news/ireland/2026/1211/1602644-ryanair-data-breach-customers/",
+    "Data breach impacts 500k customers - Ryanair"
+   ],
+   [
+    "Sky News",
+    "11 Dec",
+    "https://news.sky.com/story/half-a-million-ryanair-passengers-hit-by-data-breach-13622764",
+    "Hundreds of thousands of customers affected by airline data breach"
+   ],
+   [
+    "Bristol Post",
+    "11 Dec",
+    "https://www.bristolpost.co.uk/news/uk-world-news/ryanair-data-breach-affects-500000-11277068",
+    "Ryanair data breach affects 500,000 passengers, airline confirms"
+   ],
+   [
+    "The Guardian",
+    "11 Dec",
+    "https://www.theguardian.com/business/2026/dec/11/ryanair-data-breach-exposes-details-of-half-a-million-passengers",
+    "Ryanair data breach exposes details of half a million passengers"
+   ],
+   [
+    "BleepingComputer",
+    "11 Dec",
+    "https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers/",
+    "Ryanair data breach at payment provider impacts 500,000 passengers"
+   ],
+   [
+    "Hindustan Times",
+    "12 Dec",
+    "https://www.hindustantimes.com/world-news/ryanair-hit-by-data-breach-personal-details-of-half-a-million-passengers-exposed-101797043135454.html",
+    "Ryanair hit by data breach; personal details of half a million passengers exposed"
+   ],
+   [
+    "GB News",
+    "12 Dec",
+    "https://www.gbnews.com/news/ryanair-confirms-data-breach-half-million-customers-targeted-cyber-attack",
+    "Ryanair confirms data breach as half a million customers targeted in cyber attack"
+   ],
+   [
+    "The Local France",
+    "12 Dec",
+    "https://www.thelocal.fr/20261212/ryanair-hit-by-data-leak-affecting-500000-passengers",
+    "Ryanair hit by data leak affecting 500,000 passengers"
+   ],
+   [
+    "Evening Standard",
+    "12 Dec",
+    "https://www.standard.co.uk/news/uk/wizz-air-jet2-ryanair-data-breach-gumtree-premier-inn-b1308755.html",
+    "Wizz Air, Jet2 and Ryanair passengers hit by data breach as further cyber attacks revealed"
+   ],
+   [
+    "Bloomberg",
+    "12 Dec",
+    "https://www.bloomberg.com/news/articles/2026-12-12/jet2-joins-ryanair-flagging-third-party-breach-of-passenger-data",
+    "Jet2 Joins Ryanair Flagging Third-Party Breach of Passenger Data"
+   ],
+   [
+    "BBC News",
+    "12 Dec",
+    "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss",
+    "Ryanair and Jet2 hit by data breach on 575,000 passengers"
+   ],
+   [
+    "The Next Web",
+    "12 Dec",
+    "https://thenextweb.com/news/apexx-breach-exposes-575000-ryanair-and-jet2-passengers-wizz-air-also-hit",
+    "Apexx breach exposes 575,000 Ryanair and Jet2 passengers; Wizz Air also hit"
+   ],
+   [
+    "CityNews Toronto",
+    "12 Dec",
+    "https://toronto.citynews.ca/2026/12/12/airlines-say-data-from-over-half-a-million-customers-has-been-compromised/",
+    "Airlines say data from over half a million customers has been compromised"
+   ],
+   [
+    "CityNews Edmonton",
+    "12 Dec",
+    "https://edmonton.citynews.ca/2026/12/12/airlines-say-data-from-over-half-a-million-customers-has-been-compromised/",
+    "Airlines say data from over half a million customers has been compromised"
+   ],
+   [
+    "CityNews Halifax",
+    "12 Dec",
+    "https://halifax.citynews.ca/2026/12/12/airlines-say-data-from-over-half-a-million-customers-has-been-compromised/",
+    "Airlines say data from over half a million customers has been compromised"
+   ],
+   [
+    "CityNews - Winnipeg",
+    "12 Dec",
+    "https://winnipeg.citynews.ca/2026/12/12/airlines-say-data-from-over-half-a-million-customers-has-been-compromised/",
+    "Airlines say data from over half a million customers has been compromised"
+   ],
+   [
+    "CityNews Ottawa",
+    "12 Dec",
+    "https://ottawa.citynews.ca/2026/12/12/airlines-say-data-from-over-half-a-million-customers-has-been-compromised/",
+    "Airlines say data from over half a million customers has been compromised"
+   ],
+   [
+    "KUSI-TV",
+    "12 Dec",
+    "https://fox5sandiego.com/news/ap-top-headlines/ap-airlines-say-data-from-over-half-a-million-customers-has-been-compromised/",
+    "Airlines say data from over half a million customers has been compromised"
+   ],
+   [
+    "Financial Times",
+    "12 Dec",
+    "https://www.ft.com/content/bf4f5eb7-5827-43ec-bcb6-9d2088050674?syn-25a6b1a6=1",
+    "Virgin Atlantic latest airline snared in data breach"
+   ],
+   [
+    "The Globe and Mail",
+    "12 Dec",
+    "https://www.theglobeandmail.com/world/article-european-airlines-cybersecurity-data-breach-ryanair-jet2-wizz-air/",
+    "European airlines say data from over half a million customers has been compromised"
+   ],
+   [
+    "North Wales Live",
+    "12 Dec",
+    "https://www.dailypost.co.uk/news/north-wales-news/ryanair-jet2-hit-data-breach-35047660",
+    "Ryanair and Jet2 hit by data breach involving 575,000 passengers"
+   ],
+   [
+    "Techmeme",
+    "12 Dec",
+    "https://www.techmeme.com/261212/p14#a261212p14",
+    "Virgin Atlantic, Ryanair, Jet2 say customer data was affected by a breach at payment processor Apexx; Ryanair says about 500K customer details were taken (Peter Campbell/Financial Times)"
+   ],
+   [
+    "Toledo Blade",
+    "12 Dec",
+    "https://www.toledoblade.com/business/technology/2026/12/12/airlines-say-data-from-over-half-a-million-customers-has-been-compromised/stories/20261212096",
+    "Airlines say data from over half a million customers has been compromised"
+   ],
+   [
+    "CNBC",
+    "12 Dec",
+    "https://www.cnbc.com/2026/12/12/data-breaches-hit-european-budget-airlines-including-ryanair-wizz-air.html",
+    "Data breaches hit European budget airlines including Ryanair and Jet2"
+   ],
+   [
+    "Seeking Alpha",
+    "12 Dec",
+    "https://seekingalpha.com/news/4681912-ryanair-wizz-air-jet2-report-data-breaches?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+    "Ryanair, Wizz Air, Jet2 report data breaches affecting over half a million customers"
+   ],
+   [
+    "Fox Business",
+    "12 Dec",
+    "https://www.foxbusiness.com/technology/half-million-passengers-data-potentially-breached-cyberattack-budget-airliners",
+    "Half a million passengers' data potentially breached in cyberattack on budget airliners"
+   ],
+   [
+    "Channel 4 News",
+    "12 Dec",
+    "https://www.channel4.com/news/airline-date-leak-affects-more-than-half-a-million-customers",
+    "Airline data leak affects more than half a million customers"
+   ],
+   [
+    "Taipei Times",
+    "13 Dec",
+    "https://www.taipeitimes.com/News/world/archives/2026/12/13/2003869397",
+    "Cyberattacks target European budget airlines"
+   ],
+   [
+    "Dawn",
+    "13 Dec",
+    "https://www.dawn.com/news/2050882/european-airlines-hit-by-major-data-breach",
+    "European airlines hit by major data breach"
+   ]
+  ],
+  "tesla-talks-end-pay-elon-musks-data": [
+   [
+    "MoneyWeek",
+    "11 Dec",
+    "https://moneyweek.com/investments/tech-stocks/why-elon-musks-spacex-and-tesla-merger-made-no-sense",
+    "Why Elon Musk's SpaceX and Tesla merger made no sense"
+   ],
+   [
+    "Investors Business Daily",
+    "11 Dec",
+    "https://www.investors.com/news/stock-market-tumbles-hawkish-fed-nvidia-tesla-spacex-talks-end/",
+    "Stock Market Tumbles Amid Hawkish Fed, Nvidia Woes; Tesla Dives As SpaceX Talks End: Weekly Review"
+   ],
+   [
+    "New York Observer",
+    "11 Dec",
+    "https://observer.com/2026/12/elon-musk-spacex-starmind-solar-cell-equipment-order/",
+    "After the Tesla Talks End, Who Will Pay for Elon Musk’s Data Centers in Space?"
+   ],
+   [
+    "Citizen Free Press",
+    "12 Dec",
+    "https://citizenfreepress.com/breaking/one-little-mistake-could-cost-tesla-owner-4000/",
+    "One little mistake could cost Tesla owner $4,000."
+   ]
+  ],
+  "nationwide-rallies-honor-chinese-immigrant-killed-youths": [
+   [
+    "MyNorthwest",
+    "12 Dec",
+    "https://mynorthwest.com/national/nationwide-rallies-honor-chinese-immigrant-killed-by-youths-in-brutal-nyc-subway-attack/4311296",
+    "Nationwide rallies honor Chinese immigrant killed by youths in brutal NYC subway attack"
+   ],
+   [
+    "CityNews Toronto",
+    "12 Dec",
+    "https://toronto.citynews.ca/2026/12/12/nationwide-rallies-honor-chinese-immigrant-killed-by-youths-in-brutal-nyc-subway-attack/",
+    "Nationwide rallies honor Chinese immigrant killed by youths in NYC subway attack"
+   ],
+   [
+    "CityNews Edmonton",
+    "12 Dec",
+    "https://edmonton.citynews.ca/2026/12/12/nationwide-rallies-honor-chinese-immigrant-killed-by-youths-in-brutal-nyc-subway-attack/",
+    "Nationwide rallies honor Chinese immigrant killed by youths in brutal NYC subway attack"
+   ],
+   [
+    "CityNews Halifax",
+    "12 Dec",
+    "https://halifax.citynews.ca/2026/12/12/nationwide-rallies-honor-chinese-immigrant-killed-by-youths-in-brutal-nyc-subway-attack/",
+    "Nationwide rallies honor Chinese immigrant killed by youths in brutal NYC subway attack"
+   ],
+   [
+    "CityNews Vancouver",
+    "12 Dec",
+    "https://vancouver.citynews.ca/2026/12/12/nationwide-rallies-honor-chinese-immigrant-killed-by-youths-in-brutal-nyc-subway-attack/",
+    "Nationwide rallies honor Chinese immigrant killed by youths in brutal NYC subway attack"
+   ],
+   [
+    "CityNews - Winnipeg",
+    "12 Dec",
+    "https://winnipeg.citynews.ca/2026/12/12/nationwide-rallies-honor-chinese-immigrant-killed-by-youths-in-brutal-nyc-subway-attack/",
+    "Nationwide rallies honor Chinese immigrant killed by youths in brutal NYC subway attack"
+   ],
+   [
+    "CityNews Montreal",
+    "12 Dec",
+    "https://montreal.citynews.ca/2026/12/12/nationwide-rallies-honor-chinese-immigrant-killed-by-youths-in-brutal-nyc-subway-attack/",
+    "Nationwide rallies honor Chinese immigrant killed by youths in brutal NYC subway attack"
+   ],
+   [
+    "CityNews Kitchener",
+    "12 Dec",
+    "https://kitchener.citynews.ca/2026/12/12/nationwide-rallies-honor-chinese-immigrant-killed-by-youths-in-brutal-nyc-subway-attack/",
+    "Nationwide rallies honor Chinese immigrant killed by youths in brutal NYC subway attack"
+   ],
+   [
+    "CityNews Ottawa",
+    "12 Dec",
+    "https://ottawa.citynews.ca/2026/12/12/nationwide-rallies-honor-chinese-immigrant-killed-by-youths-in-brutal-nyc-subway-attack/",
+    "Nationwide rallies honor Chinese immigrant killed by youths in brutal NYC subway attack"
+   ],
+   [
+    "CityNews Calgary",
+    "12 Dec",
+    "https://calgary.citynews.ca/2026/12/12/nationwide-rallies-honor-chinese-immigrant-killed-by-youths-in-brutal-nyc-subway-attack/",
+    "Nationwide rallies honor Chinese immigrant killed by youths in brutal NYC subway attack"
+   ],
+   [
+    "WGN News",
+    "12 Dec",
+    "https://wgntv.com/news/national/nationwide-rallies-honor-jacky-liang-chinese-immigrant-killed-on-nyc-subway/",
+    "Nationwide rallies honor Jacky Liang, Chinese immigrant killed on NYC subway"
+   ],
+   [
+    "WANE - Fort Wayne News",
+    "12 Dec",
+    "https://www.wane.com/top-stories/nationwide-rallies-honor-jacky-liang-chinese-immigrant-killed-on-nyc-subway/",
+    "Fort Wayne joins nationwide rallies to honor Jacky Liang, Chinese immigrant killed on NYC subway"
+   ],
+   [
+    "RedState",
+    "12 Dec",
+    "https://redstate.com/wardclark/2026/12/12/from-anchorage-to-brooklyn-americans-are-demanding-answers-after-nyc-subway-killing-n2210415",
+    "Over 100 Rallies Nationwide Demand Justice for NYC Subway Beating Victim"
+   ],
+   [
+    "The Straits Times",
+    "12 Dec",
+    "https://www.straitstimes.com/world/united-states/family-of-chinese-immigrant-killed-on-new-york-subway-has-arrived-in-us-trump-says",
+    "Family of Chinese immigrant killed on New York subway has arrived in US, Trump says"
+   ],
+   [
+    "WFLA - Tampa Bay",
+    "12 Dec",
+    "https://www.wfla.com/news/national/nationwide-rallies-honor-jacky-liang-chinese-immigrant-killed-on-nyc-subway/",
+    "Nationwide rallies honor Jacky Liang, Chinese immigrant killed on NYC subway"
+   ],
+   [
+    "CNA",
+    "12 Dec",
+    "https://www.channelnewsasia.com/world/chinese-chef-fundraiser-subway-12-million-6712421",
+    "Fundraiser for family of Chinese chef killed on NYC subway tops US$12 million"
+   ],
+   [
+    "WPIX 11",
+    "12 Dec",
+    "https://pix11.com/news/local-news/rallies-held-nationwide-honor-slain-chef-jacky-liang/",
+    "Rallies held nationwide honor slain chef Jacky Liang"
+   ],
+   [
+    "Washington Examiner",
+    "12 Dec",
+    "https://www.washingtonexaminer.com/news/crime/4832614/nyc-subway-victim-family-raises-over-12-million/",
+    "NYC subway victim’s family raises over $12 million"
+   ],
+   [
+    "ABC7chicago.com",
+    "12 Dec",
+    "https://abc7chicago.com/story/nationwide-rallies-honor-chinese-immigrant-killed-youths-brutal-nyc-subway-attack/20153100/",
+    "Nationwide rallies honor Chinese immigrant killed by youths in brutal NYC subway attack"
+   ],
+   [
+    "ABC7 New York",
+    "12 Dec",
+    "https://abc7ny.com/story/nationwide-rallies-honor-chinese-immigrant-killed-youths-brutal-nyc-subway-attack/20153100/",
+    "Nationwide rallies honor Chinese immigrant killed by youths in brutal NYC subway attack"
+   ],
+   [
+    "KABC - Los Angeles News",
+    "12 Dec",
+    "https://abc7.com/story/nationwide-rallies-honor-chinese-immigrant-killed-youths-brutal-nyc-subway-attack/20153100/",
+    "Nationwide rallies honor Chinese immigrant killed by youths in brutal NYC subway attack"
+   ],
+   [
+    "The Hindu",
+    "12 Dec",
+    "https://www.thehindu.com/news/international/nationwide-rallies-honor-chinese-immigrant-killed-by-youths-in-brutal-nyc-subway-attack/article71809005.ece",
+    "Nationwide rallies honor Chinese immigrant killed by youths in brutal NYC subway attack"
+   ],
+   [
+    "The West Australian",
+    "12 Dec",
+    "https://thewest.com.au/news/crime/marches-for-chinese-man-killed-in-new-york-subway-c-23291621",
+    "Marches for Chinese man killed in New York subway"
+   ],
+   [
+    "NBC News",
+    "12 Dec",
+    "https://www.nbcnews.com/nightly-news/video/thousands-march-for-chef-who-died-after-brooklyn-subway-beating-275176005832",
+    "Thousands march for chef who died after Brooklyn subway beating"
+   ],
+   [
+    "Daily Mail",
+    "13 Dec",
+    "https://www.dailymail.com/news/article-16364123/NYC-chefs-raise-money-chef-beaten-death-subway-attack.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+    "NYC's most celebrated chefs rally around grieving family of fellow chef brutally beaten to death in subway attack that sparked outrage across the city"
+   ],
+   [
+    "Hindustan Times",
+    "13 Dec",
+    "https://www.hindustantimes.com/world-news/us-news/fundraiser-for-family-of-chinese-chef-killed-in-new-york-tops-12-mn-101797121666638.html",
+    "Fundraiser for family of Chinese chef killed in New York tops $12 mn"
+   ],
+   [
+    "Sky News",
+    "13 Dec",
+    "https://news.sky.com/story/family-of-chinese-chef-killed-in-subway-attack-arrive-in-us-trump-confirms-13623244",
+    "Family of Chinese chef killed in subway attack arrive in US, Trump confirms"
+   ],
+   [
+    "Washington's Top News (WTOP)",
+    "13 Dec",
+    "https://wtop.com/national/2026/12/nationwide-rallies-honor-chinese-immigrant-killed-by-youths-in-brutal-nyc-subway-attack/",
+    "Nationwide rallies honor Chinese immigrant killed by youths in NYC subway attack"
+   ]
+  ],
+  "wizz-air-jet-2-premier-inn-hacked": [
+   [
+    "Financial Times",
+    "12 Dec",
+    "https://www.ft.com/content/48ce1d2e-c967-474a-b156-be59fdbd7565?syn-25a6b1a6=1",
+    "Ryanair, Jet2 and Wizz Air suffer data breaches"
+   ],
+   [
+    "Wales Online",
+    "12 Dec",
+    "https://www.walesonline.co.uk/news/uk-news/wizz-air-jet-2-premier-35046606",
+    "Wizz Air, Jet 2 and Premier Inn warning after Ryanair passengers were targeted"
+   ],
+   [
+    "Bristol Post",
+    "12 Dec",
+    "https://www.bristolpost.co.uk/news/uk-world-news/wizz-air-jet-2-premier-11277223",
+    "Wizz Air, Jet 2 and Premier Inn warning after Ryanair passengers were targeted"
+   ],
+   [
+    "The Guardian",
+    "12 Dec",
+    "https://www.theguardian.com/technology/2026/dec/12/premier-inn-gumtree-jet2-cyber-attacks",
+    "Premier Inn, Gumtree and Jet2 among companies hit by latest cyber-attacks"
+   ],
+   [
+    "Metro",
+    "12 Dec",
+    "https://metro.co.uk/2026/12/12/wizz-air-jet-2-premier-inn-hacked-customers-details-stolen-29847339/",
+    "Wizz Air, Jet 2 and Premier Inn hacked with hundreds of thousands of customers’ details stolen"
+   ],
+   [
+    "Evening Standard",
+    "12 Dec",
+    "https://www.standard.co.uk/news/tech/jet2-wizz-air-ryanair-gumtree-tony-blair-b1308763.html",
+    "Wizz Air, Jet2 and Gumtree among the latest firms hit by data breaches"
+   ],
+   [
+    "Daily Mail",
+    "12 Dec",
+    "https://www.dailymail.com/news/article-16364323/Hackers-obtain-personal-details-Ryanair-Jet-2-Wizz-Air.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+    "Hackers obtain personal details of Ryanair, Jet2 and Wizz Air customers as cyber criminals continue to wreak havoc after data breaches at Gumtree, Boots and Hargreaves Lansdown"
+   ],
+   [
+    "Nottinghamshire Post",
+    "12 Dec",
+    "https://www.nottinghampost.com/news/uk-world-news/watch-your-bank-account-alert-11277602",
+    "'Watch your bank account' alert after Ryanair, Jet2, Wizz and Premier Inn attack"
+   ]
+  ],
+  "viral-japanese-monkey-punch-dies-zoo": [
+   [
+    "South China Morning Post",
+    "11 Dec",
+    "https://www.scmp.com/news/asia/east-asia/article/3377754/japans-viral-baby-monkey-punch-dies",
+    "Japan’s viral baby monkey Punch dies"
+   ],
+   [
+    "7NEWS",
+    "11 Dec",
+    "https://7news.com.au/news/world/viral-monkey-punch-dies-aged-one-at-japanese-zoo-c-23288277",
+    "Viral monkey Punch dies aged one at Japanese zoo"
+   ],
+   [
+    "The Guardian",
+    "11 Dec",
+    "https://www.theguardian.com/world/2026/dec/11/punch-the-monkey-dies-japan",
+    "Punch the monkey, who won hearts for bonding with cuddly toy, dies in Japan"
+   ],
+   [
+    "The Hindu",
+    "11 Dec",
+    "https://www.thehindu.com/news/international/baby-monkey-punch-global-internet-sensation-dies-in-japan-zoo/article71803566.ece",
+    "Baby monkey Punch, global internet sensation, dies in Japan: zoo"
+   ],
+   [
+    "VnExpress International",
+    "11 Dec",
+    "https://e.vnexpress.net/news/news/punch-the-baby-monkey-who-clung-to-an-ikea-stuffed-orangutan-dies-at-1-5155173.html",
+    "Punch, the baby monkey who clung to an IKEA stuffed orangutan, dies at 1"
+   ],
+   [
+    "Mashable",
+    "11 Dec",
+    "https://mashable.com/life/punch-the-monkey-died",
+    "Punch the Monkey has died, and the internet is not OK"
+   ],
+   [
+    "Washington Post",
+    "11 Dec",
+    "https://www.washingtonpost.com/world/2026/12/11/punch-monkey-who-captured-hearts-around-world-dies-japan/",
+    "Punch the monkey, who captured hearts around the world, dies in Japan"
+   ],
+   [
+    "BBC News",
+    "11 Dec",
+    "https://www.bbc.co.uk/news/articles/c3y0x4zqzrplo?at_medium=RSS&at_campaign=rss",
+    "Punch, the internet-famous monkey, dies aged one at Japanese zoo"
+   ],
+   [
+    "Phys.org",
+    "11 Dec",
+    "https://phys.org/news/2026-12-baby-monkey-global-internet-sensation.html",
+    "Baby monkey Punch, global internet sensation, dies in Japan"
+   ],
+   [
+    "HuffPost UK",
+    "11 Dec",
+    "https://www.huffingtonpost.co.uk/entry/how-did-punch-monkey-die_uk_6b1c1c44e4b0d016edc89b45",
+    "How Did Punch The Monkey Die? Everything We Know So Far"
+   ],
+   [
+    "The Post Millennial",
+    "11 Dec",
+    "https://thepostmillennial.com/culture/punch-the-orphan-monkey-who-went-viral-for-cuddling-stuffed-animal-has-died",
+    "Punch, the orphan monkey who went viral for cuddling stuffed animal, has died"
+   ],
+   [
+    "Fox News",
+    "11 Dec",
+    "https://www.foxnews.com/world/punch-viral-japanese-zoo-monkey-known-hugging-orangutan-plush-dies-1",
+    "Punch, viral Japanese zoo monkey known for hugging orangutan plush, dies at 1"
+   ],
+   [
+    "The New York Times",
+    "11 Dec",
+    "https://www.nytimes.com/2026/12/11/world/asia/japan-punch-monkey-dead.html",
+    "Punch the Monkey, Who Went Viral With His Stuffed Orangutan, Dies From Parasitic Infection"
+   ],
+   [
+    "We Got This Covered",
+    "11 Dec",
+    "https://wegotthiscovered.com/news/punch-the-monkey-the-baby-snow-monkey-who-garnered-worldwide-fame-for-his-bond-with-a-stuffed-orangutan-dies-at-1/",
+    "Punch the monkey, the baby snow monkey who garnered worldwide fame for his bond with a stuffed orangutan, dies at 1"
+   ],
+   [
+    "CBS News",
+    "12 Dec",
+    "https://www.cbsnews.com/news/punch-the-monkey-dies-in-japan-zoo/",
+    "Punch, the internet's favorite baby monkey, dies in Japan zoo"
+   ],
+   [
+    "Citizen Free Press",
+    "12 Dec",
+    "https://citizenfreepress.com/breaking/punch-the-snow-monkey-dies-at-zoo/",
+    "Punch the snow monkey dies at zoo."
+   ],
+   [
+    "ABC News (US)",
+    "12 Dec",
+    "https://abcnews.com/video/138863639/",
+    "WATCH: Punch the Monkey mourned around the world"
+   ],
+   [
+    "France 24",
+    "12 Dec",
+    "https://www.france24.com/en/asia-pacific/20261212-rest-in-peace-punch-japan-bids-tearful-adieu-to-beloved-baby-monkey",
+    "Rest in peace, Punch: Japan bids tearful adieu to beloved baby monkey"
+   ],
+   [
+    "The Express Tribune",
+    "12 Dec",
+    "https://tribune.com.pk/story/2645238/japan-fans-mourn-death-of-punch-the-lonely-monkey-with-flowers",
+    "Japan fans mourn death of Punch, the lonely monkey, with flowers"
+   ],
+   [
+    "ABC7chicago.com",
+    "12 Dec",
+    "https://abc7chicago.com/story/punch-monkey-dies-fans-pray-macaque-japanese-zoo/20152276/",
+    "Punch the monkey dies: Fans pray for macaque at Japanese Zoo"
+   ],
+   [
+    "ABC7 New York",
+    "12 Dec",
+    "https://abc7ny.com/story/punch-monkey-dies-fans-pray-macaque-japanese-zoo/20152276/",
+    "Punch the monkey dies: Fans pray for macaque at Japanese Zoo"
+   ],
+   [
+    "KABC - Los Angeles News",
+    "12 Dec",
+    "https://abc7.com/story/punch-monkey-dies-fans-pray-macaque-japanese-zoo/20152276/",
+    "Punch the monkey dies: Fans pray for macaque at Japanese Zoo"
+   ],
+   [
+    "The Globe and Mail",
+    "12 Dec",
+    "https://www.theglobeandmail.com/canada/video-tearful-fans-mourn-punch-the-orphaned-monkey/",
+    "Tearful fans mourn Punch the orphaned monkey"
+   ],
+   [
+    "Daily Mail",
+    "12 Dec",
+    "https://www.dailymail.com/news/article-16362385/monkey-captured-worlds-heart-Punch-macaque-friendship-love-IKEA-cuddly-toy.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+    "Mourners weep outside Japanese zoo as they pay tribute to Punch the monkey after macaque who captured hearts around the world dies aged 16 months"
+   ],
+   [
+    "Belfast Telegraph",
+    "12 Dec",
+    "https://www.belfasttelegraph.co.uk/news/world-news/tearful-fans-pray-at-japanese-zoo-after-beloved-monkey-punch-dies/a/166055059.html",
+    "Tearful fans pray at Japanese zoo after beloved monkey Punch dies"
+   ],
+   [
+    "Japan Times",
+    "13 Dec",
+    "https://www.japantimes.co.jp/news/2026/12/13/japan/japan-fans-death-punch-monkey/",
+    "Japan fans mourn death of Punch, the lonely monkey, with flowers"
+   ]
+  ],
+  "soft-nationalization-ai-trouble-security-clearances": [
+   [
+    "Axios",
+    "11 Dec",
+    "https://www.axios.com/2026/12/11/ai-soft-nationalization-security-clearance",
+    "Exclusive: AI \"soft nationalization\" hits U.S. security clearance snag"
+   ],
+   [
+    "TechCrunch",
+    "11 Dec",
+    "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/",
+    "Sex, drugs, and security clearances: The trouble with nationalizing AI"
+   ],
+   [
+    "Reason",
+    "11 Dec",
+    "https://reason.com/2026/12/11/washington-wants-soft-nationalization-of-ai-the-industrys-weirdos-might-be-the-key-to-stopping-it/",
+    "Washington Wants 'Soft Nationalization' of AI. The Industry's Weirdos Might Be the Key To Stopping It."
+   ],
+   [
+    "Slashdot",
+    "13 Dec",
+    "https://yro.slashdot.org/story/26/12/12/0830233/a-us-soft-nationalization-of-ai-could-have-trouble-with-security-clearances?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+    "A US 'Soft Nationalization' of AI Could Have Trouble with Security Clearances"
+   ]
+  ],
+  "zelenskyy-renews-invitation-trump-visit-ukraine-holiday": [
+   [
+    "RTÉ News",
+    "11 Dec",
+    "https://www.rte.ie/news/ukraine/2026/1211/1602551-russia-ukraine/",
+    "Zelensky backs proposed ceasefires over holidays"
+   ],
+   [
+    "Hindustan Times",
+    "11 Dec",
+    "https://www.hindustantimes.com/world-news/trump-says-russia-s-putin-has-agreed-to-a-holiday-ceasefire-ukraine-russia-101797009434252.html",
+    "Trump says Putin agreed to 2 holiday ceasefires with Ukraine, finalised a prisoner exchange in ‘very productive’ call"
+   ],
+   [
+    "The Hill",
+    "11 Dec",
+    "https://thehill.com/homenews/administration/6275181-new-year-orthodox-christmas-truce/",
+    "Trump announces holiday ceasefire, prisoner exchange between Russia, Ukraine"
+   ],
+   [
+    "Citizen Free Press",
+    "11 Dec",
+    "https://citizenfreepress.com/breaking/trump-announces-holiday-ceasefire-for-ukraine-war-and-prisoner-exchange/",
+    "Trump announces holiday ceasefire for Ukraine war and prisoner exchange."
+   ],
+   [
+    "US Top News and Analysis",
+    "11 Dec",
+    "https://www.cnbc.com/2026/12/11/trump-putin-russia-ceasefire-ukraine.html",
+    "Trump says Putin agreed to ‘Holiday Ceasefire’ in war on Ukraine"
+   ],
+   [
+    "CBS News",
+    "11 Dec",
+    "https://www.cbsnews.com/news/trump-putin-russia-ukraine-ceasefire-prisoner-swap/",
+    "Trump says Putin agreed to holiday ceasefire with Ukraine"
+   ],
+   [
+    "Washington Post",
+    "11 Dec",
+    "https://www.washingtonpost.com/world/2026/12/11/russia-agrees-holiday-ceasefire-ukraine-after-trump-putin-call/",
+    "Russia agrees to holiday ceasefire in Ukraine after Trump-Putin call"
+   ],
+   [
+    "The New York Times",
+    "11 Dec",
+    "https://www.nytimes.com/2026/12/11/world/europe/trump-putin-russian-journalist-ceasefire.html",
+    "Trump and Putin Announce Holiday Cease-Fire in Ukraine War"
+   ],
+   [
+    "ABC News (US)",
+    "11 Dec",
+    "https://abcnews.com/Politics/trump-putin-agreed-holiday-ceasefire-ukraine/story?id=138854291",
+    "Trump says Putin agreed to holiday ceasefire in Ukraine"
+   ],
+   [
+    "Financial Times",
+    "11 Dec",
+    "https://www.ft.com/content/1f659276-6b8d-47a9-8eab-72d02a3b3b73?syn-25a6b1a6=1",
+    "Trump, Putin and Zelenskyy agree to Ukraine ‘holiday ceasefire’"
+   ],
+   [
+    "Fox News",
+    "12 Dec",
+    "https://www.foxnews.com/world/zelenskyy-invites-trump-war-torn-ukraine-phone-call-see-hear-himself",
+    "Zelenskyy invites Trump to war-torn Ukraine during phone call: 'See and hear for himself'"
+   ],
+   [
+    "The Hindu",
+    "12 Dec",
+    "https://www.thehindu.com/news/international/kyiv-car-bomb-kills-4-including-a-senior-military-commander-and-russian-bus-attack-kills-20/article71805394.ece",
+    "Russia hits Ukraine buses, killing 25, as Putin agrees to holiday truce"
+   ],
+   [
+    "MercoPress",
+    "12 Dec",
+    "https://en.mercopress.com/2026/12/12/russia-and-ukraine-agree-new-year-and-orthodox-christmas-truce-trump-says?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+    "Russia and Ukraine agree New Year and Orthodox Christmas truce, Trump says"
+   ],
+   [
+    "BBC News",
+    "12 Dec",
+    "https://www.bbc.co.uk/news/articles/c6y80m73jd1go?at_medium=RSS&at_campaign=rss",
+    "Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires"
+   ],
+   [
+    "GB News",
+    "12 Dec",
+    "https://www.gbnews.com/news/world/ukraine-russia-show-support-us-backed-ceasefire",
+    "Moscow and Kyiv show support for US-backed ceasefire over Christmas and New Year period"
+   ],
+   [
+    "The Journal",
+    "12 Dec",
+    "https://www.thejournal.ie/zelenskyy-backs-trump-ceasefire-7256179-Dec2026/",
+    "Zelenskyy says he supports end-of-year ceasefires proposed by Trump and Kremlin"
+   ],
+   [
+    "MyNorthwest",
+    "12 Dec",
+    "https://mynorthwest.com/world/zelenskyy-renews-invitation-for-trump-to-visit-ukraine-as-holiday-ceasefires-are-set/4311190",
+    "Zelenskyy renews invitation for Trump to visit Ukraine as holiday ceasefires are set"
+   ],
+   [
+    "France 24",
+    "12 Dec",
+    "https://www.france24.com/en/putin-agrees-to-holiday-ceasefire",
+    "Putin agrees to holiday ceasefire"
+   ],
+   [
+    "Political Wire",
+    "12 Dec",
+    "https://politicalwire.com/2026/12/12/zelensky-renews-invitation-for-trump-to-visit-ukraine/",
+    "Zelensky Renews Invitation for Trump to Visit Ukraine"
+   ],
+   [
+    "Bloomberg",
+    "12 Dec",
+    "https://www.bloomberg.com/news/audio/2026-12-12/senate-prevents-shutdown-ukraine-skeptical-of-ceasefire-more",
+    "Senate Prevents Shutdown, Ukraine Skeptical of Ceasefire, More"
+   ],
+   [
+    "Ukrainska Pravda",
+    "12 Dec",
+    "https://www.pravda.com.ua/eng/news/2026/12/12/8067460/",
+    "Zelenskyy: Putin's goal is to occupy Kyiv, and he will use any means"
+   ],
+   [
+    "The Straits Times",
+    "12 Dec",
+    "https://www.straitstimes.com/world/europe/zelensky-renews-invitation-for-trump-to-visit-ukraine-as-holiday-ceasefires-are-set",
+    "Zelensky renews invitation for Trump to visit Ukraine as holiday ceasefires are set"
+   ],
+   [
+    "Al Jazeera English",
+    "12 Dec",
+    "https://www.aljazeera.com/video/newsfeed/2026/12/12/12-12-clip-trump-zelenskyy-ukraine-war-peace-deal?traffic_source=rss",
+    "Trump urges Zelenskyy to make deal to end Ukraine war"
+   ],
+   [
+    "Washington's Top News (WTOP)",
+    "13 Dec",
+    "https://wtop.com/national/2026/12/zelenskyy-renews-invitation-for-trump-to-visit-ukraine-as-holiday-ceasefires-are-set/",
+    "Zelenskyy renews invitation for Trump to visit Ukraine as holiday ceasefires are set"
+   ]
+  ],
+  "baby-gaza-delivered-alive-critical-condition-israeli": [
+   [
+    "Hindustan Times",
+    "11 Dec",
+    "https://www.hindustantimes.com/world-news/israeli-strikes-kill-9-in-gaza-emergency-workers-101797014907953.html",
+    "Israeli strikes kill 9 in Gaza: emergency workers"
+   ],
+   [
+    "RTÉ News",
+    "11 Dec",
+    "https://www.rte.ie/news/middle-east/2026/1211/1602651-gaza-israel/",
+    "Israeli strikes kill 10 in Gaza, emergency workers say"
+   ],
+   [
+    "The Hindu",
+    "12 Dec",
+    "https://www.thehindu.com/news/international/israeli-strikes-kill-nine-in-gaza-say-emergency-workers/article71805741.ece",
+    "Israeli strikes kill nine in Gaza, say emergency workers"
+   ],
+   [
+    "The Express Tribune",
+    "12 Dec",
+    "https://tribune.com.pk/story/2645216/4-palestinians-including-pregnant-woman-killed-amid-israels-ongoing-gaza-cease-fire-violations",
+    "Palestinian basketball player among 10 killed in Israeli strikes in Gaza"
+   ],
+   [
+    "Al-Monitor",
+    "12 Dec",
+    "https://www.al-monitor.com/originals/2026/12/palestinian-basketball-player-among-10-killed-israeli-strikes-gaza",
+    "Palestinian basketball player among 10 killed in Israeli strikes in Gaza"
+   ],
+   [
+    "The Guardian",
+    "12 Dec",
+    "https://www.theguardian.com/world/2026/dec/11/israeli-strikes-kill-10-in-gaza-on-eisenkots-first-day-as-pm",
+    "Israeli strikes kill 10 in Gaza on Gadi Eisenkot’s first day as PM"
+   ],
+   [
+    "BBC News",
+    "12 Dec",
+    "https://www.bbc.co.uk/news/articles/c6y4jkvm2lkvo?at_medium=RSS&at_campaign=rss",
+    "Gaza doctors save baby delivered from mother killed in Israeli air strike"
+   ],
+   [
+    "The Straits Times",
+    "12 Dec",
+    "https://www.straitstimes.com/world/middle-east/gazan-infant-delivered-by-c-section-after-israeli-strike-kills-mother-medics-say",
+    "Baby delivered by C-section after mother dies in Israeli strike, Gaza medics say"
+   ],
+   [
+    "CityNews Toronto",
+    "12 Dec",
+    "https://toronto.citynews.ca/2026/12/12/baby-delivered-alive-but-in-critical-condition-after-israeli-strike-kills-his-parents-in-gaza/",
+    "A baby in Gaza is delivered alive but in critical condition after an Israeli strike kills his mother"
+   ],
+   [
+    "CityNews Edmonton",
+    "12 Dec",
+    "https://edmonton.citynews.ca/2026/12/12/baby-delivered-alive-but-in-critical-condition-after-israeli-strike-kills-his-parents-in-gaza/",
+    "Baby delivered alive but in critical condition after Israeli strike kills his parents in Gaza"
+   ],
+   [
+    "CityNews Halifax",
+    "12 Dec",
+    "https://halifax.citynews.ca/2026/12/12/baby-delivered-alive-but-in-critical-condition-after-israeli-strike-kills-his-parents-in-gaza/",
+    "Baby delivered alive but in critical condition after Israeli strike kills his parents in Gaza"
+   ],
+   [
+    "CityNews - Winnipeg",
+    "12 Dec",
+    "https://winnipeg.citynews.ca/2026/12/12/baby-delivered-alive-but-in-critical-condition-after-israeli-strike-kills-his-parents-in-gaza/",
+    "Baby delivered alive but in critical condition after Israeli strike kills his parents in Gaza"
+   ],
+   [
+    "CityNews Kitchener",
+    "12 Dec",
+    "https://kitchener.citynews.ca/2026/12/12/baby-delivered-alive-but-in-critical-condition-after-israeli-strike-kills-his-parents-in-gaza/",
+    "Baby delivered alive but in critical condition after Israeli strike kills his parents in Gaza"
+   ],
+   [
+    "CityNews Ottawa",
+    "12 Dec",
+    "https://ottawa.citynews.ca/2026/12/12/baby-delivered-alive-but-in-critical-condition-after-israeli-strike-kills-his-parents-in-gaza/",
+    "Baby delivered alive but in critical condition after Israeli strike kills his parents in Gaza"
+   ],
+   [
+    "France 24",
+    "12 Dec",
+    "https://www.france24.com/en/middle-east/20261212-gaza-doctors-say-saved-baby-from-womb-of-mother-killed-in-israeli-strike",
+    "Gaza doctors save baby from womb of mother killed in Israeli airstrike"
+   ],
+   [
+    "Metro",
+    "12 Dec",
+    "https://metro.co.uk/2026/12/12/palestinian-baby-delivered-shrapnel-back-israeli-strike-killed-parents-29847405/",
+    "Palestinian baby delivered with shrapnel wound after Israeli strike killed parents"
+   ],
+   [
+    "CBS News",
+    "12 Dec",
+    "https://www.cbsnews.com/news/baby-delivered-alive-after-israeli-strike-kills-his-parents-gaza/",
+    "Baby delivered alive after Israeli strike kills his parents in Gaza"
+   ],
+   [
+    "PBS NewsHour",
+    "12 Dec",
+    "https://www.pbs.org/newshour/world/baby-in-gaza-is-delivered-alive-but-in-critical-condition-after-israeli-strike-kills-his-mother",
+    "Baby in Gaza is delivered alive but in critical condition after Israeli strike kills his mother"
+   ],
+   [
+    "The West Australian",
+    "12 Dec",
+    "https://thewest.com.au/politics/baby-delivered-after-both-parents-killed-in-gaza-c-23291795",
+    "Baby delivered after both parents killed in Gaza"
+   ],
+   [
+    "Taipei Times",
+    "13 Dec",
+    "https://www.taipeitimes.com/News/world/archives/2026/12/13/2003869392",
+    "Israeli strikes reportedly kill 10 in Gaza"
+   ],
+   [
+    "Sky News",
+    "13 Dec",
+    "https://news.sky.com/story/doctors-save-baby-in-gaza-by-c-section-after-mother-killed-in-israeli-airstrike-13623246",
+    "Doctors save baby in Gaza by C-section after mother killed in Israeli airstrike"
+   ]
+  ],
+  "republican-gabe-firment-wins-louisiana-house-runoff": [
+   [
+    "Citizen Free Press",
+    "11 Dec",
+    "https://citizenfreepress.com/breaking/congressional-runoff-race-this-weekend/",
+    "Two Congressional runoff elections this weekend."
+   ],
+   [
+    "Political Wire",
+    "12 Dec",
+    "https://politicalwire.com/2026/12/12/two-runoffs-cap-off-the-2026-elections/",
+    "Two Runoffs Cap Off the 2026 Elections"
+   ],
+   [
+    "The Hill",
+    "12 Dec",
+    "https://thehill.com/homenews/house/6265872-live-results-louisana-house-runoff-miguez-banks/",
+    "Live results: Louisana holds House runoff for redistricted Fields seat"
+   ],
+   [
+    "NBC News",
+    "13 Dec",
+    "https://www.nbcnews.com/politics/2026-election/republicans-win-two-house-runoffs-louisiana-rcna613304",
+    "Republicans win two House runoffs in Louisiana"
+   ],
+   [
+    "Washington's Top News (WTOP)",
+    "13 Dec",
+    "https://wtop.com/national/2026/12/republican-gabe-firment-wins-election-to-u-s-house-in-louisianas-5th-congressional-district/",
+    "Republican Gabe Firment wins election to U.S. House in Louisiana’s 5th Congressional District"
+   ],
+   [
+    "KFGO - 790 AM - Fargo",
+    "13 Dec",
+    "https://kfgo.com/2026/12/12/republican-gabe-firment-wins-runoff-for-louisianas-5th-congressional-district-us-media-projects/",
+    "Republican Gabe Firment wins runoff for Louisiana’s 5th Congressional District, US media projects"
+   ],
+   [
+    "Off The Press",
+    "13 Dec",
+    "https://offthepress.com/r/192403?c=rss",
+    "Republicans flip Louisiana congressional seat as Miguez, Firment win runoffs"
+   ],
+   [
+    "ABC News (US)",
+    "13 Dec",
+    "https://abcnews.com/Politics/republicans-win-2-runoffs-louisiana-final-2026-house/story?id=138880603",
+    "Republicans win 2 runoffs in Louisiana in final 2026 House races"
+   ],
+   [
+    "WFLA - Tampa Bay",
+    "13 Dec",
+    "https://www.wfla.com/news/national/ap-us-news/republicans-win-2-louisiana-runoffs-the-last-us-house-contests-of-the-midterms/",
+    "Republicans win 2 Louisiana runoffs, the last US House contests of the midterms"
+   ],
+   [
+    "NewsNation",
+    "13 Dec",
+    "https://www.newsnationnow.com/politics/ap-louisiana-to-decide-final-2-midterm-house-seats-in-saturday-runoffs/",
+    "Republicans win 2 Louisiana runoffs, the last US House contests of the midterms"
+   ],
+   [
+    "Washington Examiner",
+    "13 Dec",
+    "https://www.washingtonexaminer.com/news/campaigns/congressional/4832045/gabe-firment-pat-moore-louisiana-house-runoff-result/",
+    "Republican Gabe Firment wins Louisiana House runoff to succeed Letlow"
+   ],
+   [
+    "New York Post",
+    "13 Dec",
+    "https://nypost.com/2026/12/12/us-news/republicans-win-pair-of-house-seats-in-louisiana-runoff-elections-following-midterms-shellacking/",
+    "Republicans win pair of House seats in Louisiana runoff elections following midterms shellacking"
+   ],
+   [
+    "WGN News",
+    "13 Dec",
+    "https://wgntv.com/news/nexstar-media-wire/republican-wins-louisiana-runoff-for-letlow-seat/",
+    "Republican wins Louisiana runoff for Letlow seat"
+   ]
+  ],
+  "prosecutors-liken-killing-unitedhealthcare-ceo-brian-thompson": [
+   [
+    "MyNorthwest",
+    "12 Dec",
+    "https://mynorthwest.com/national/prosecutors-liken-killing-of-unitedhealthcare-ceo-brian-thompson-to-an-act-of-terrorism/4311176",
+    "Prosecutors liken killing of UnitedHealthcare CEO Brian Thompson to an act of terrorism"
+   ],
+   [
+    "The Straits Times",
+    "12 Dec",
+    "https://www.straitstimes.com/world/united-states/us-prosecutors-seek-life-sentence-for-luigi-mangione-over-health-insurance-executives-killing",
+    "US prosecutors seek life sentence for Luigi Mangione over health insurance executive’s killing"
+   ],
+   [
+    "7NEWS",
+    "12 Dec",
+    "https://7news.com.au/news/crime/us-prosecutors-seek-life-sentence-for-luigi-mangione-for-stalking-fatally-shooting-unitedhealthcare-ceo-brian-thompson-c-23290289",
+    "US prosecutors seek life sentence for Luigi Mangione for stalking, fatally shooting UnitedHealthcare CEO Brian Thompson"
+   ],
+   [
+    "RTÉ News",
+    "12 Dec",
+    "https://www.rte.ie/news/us/2026/1212/1602679-luigi-mangione-court/",
+    "US prosecutors calling for life sentence for Mangione"
+   ],
+   [
+    "NBC News",
+    "12 Dec",
+    "https://www.nbcnews.com/news/us-news/federal-prosecutors-life-sentence-luigi-mangione-unitedhealthcare-rcna614190",
+    "Federal prosecutors seek life sentence for Luigi Mangione"
+   ],
+   [
+    "Bloomberg",
+    "12 Dec",
+    "https://www.bloomberg.com/news/articles/2026-12-12/luigi-mangione-deserves-life-term-for-ceo-assassination-us-says",
+    "Mangione Deserves Life Term for CEO Assassination, US Says"
+   ],
+   [
+    "ABC7 New York",
+    "12 Dec",
+    "https://abc7chicago.com/post/luigi-mangione-update-prosecutors-liken-killing-unitedhealthcare-ceo-brian-thompson-terrorism-ahead-sentencing-hearing/20152320/",
+    "Prosecutors liken killing of UnitedHealthcare CEO Brian Thompson to an act of terrorism"
+   ],
+   [
+    "The Hill",
+    "12 Dec",
+    "https://thehill.com/regulation/court-battles/6276648-luigi-mangione-federal-prosecutors-life-sentence/",
+    "Federal prosecutors push for life sentence in Mangione case"
+   ],
+   [
+    "WFLA - Tampa Bay",
+    "12 Dec",
+    "https://www.wfla.com/news/national/prosecutors-liken-killing-of-unitedhealthcare-ceo-to-act-of-terrorism-push-for-life-sentence/",
+    "Prosecutors liken killing of UnitedHealthcare CEO to act of terrorism, push for life sentence"
+   ],
+   [
+    "PBS NewsHour",
+    "12 Dec",
+    "https://www.pbs.org/newshour/nation/prosecutors-seek-life-sentence-for-luigi-mangione-liken-healthcare-ceo-killing-to-terrorism",
+    "Prosecutors seek life sentence for Luigi Mangione, liken healthcare CEO killing to terrorism"
+   ],
+   [
+    "Hindustan Times",
+    "12 Dec",
+    "https://www.hindustantimes.com/world-news/us-news/prosecutors-liken-killing-of-unitedhealthcare-ceo-brian-thompson-to-an-act-of-terrorism-101797101983659.html",
+    "Prosecutors liken killing of UnitedHealthcare CEO Brian Thompson to an act of terrorism"
+   ],
+   [
+    "WANE - Fort Wayne News",
+    "12 Dec",
+    "https://www.wane.com/top-stories/prosecutors-liken-killing-of-unitedhealthcare-ceo-brian-thompson-to-an-act-of-terrorism/",
+    "Prosecutors liken killing of UnitedHealthcare CEO Brian Thompson to an act of terrorism"
+   ],
+   [
+    "WGN News",
+    "12 Dec",
+    "https://wgntv.com/news/prosecutors-liken-killing-of-unitedhealthcare-ceo-brian-thompson-to-an-act-of-terrorism/",
+    "Prosecutors liken killing of UnitedHealthcare CEO Brian Thompson to an act of terrorism"
+   ],
+   [
+    "Washington Examiner",
+    "12 Dec",
+    "https://www.washingtonexaminer.com/news/crime/4832622/prosecutors-pursue-life-sentence-mangione-case/",
+    "Prosecutors pursue life sentence in Mangione case: ‘Crime of terrorism’"
+   ]
+  ],
+  "maryland-declares-state-emergency-cyberattacks-targeting-unemployment": [
+   [
+    "WTTG - Fox 5 - DC",
+    "11 Dec",
+    "https://www.fox5dc.com/news/maryland-declares-state-of-emergency-over-cyberattacks-unemployment-portal",
+    "Maryland declares state of emergency over cyberattacks targeting unemployment portals"
+   ],
+   [
+    "PBS NewsHour",
+    "11 Dec",
+    "https://www.pbs.org/newshour/nation/maryland-is-1st-state-to-declare-emergency-over-cyberattacks-targeting-government-agencies",
+    "Maryland is 1st state to declare emergency over cyberattacks targeting government agencies"
+   ],
+   [
+    "The New York Times",
+    "11 Dec",
+    "https://www.nytimes.com/2026/12/11/business/economy/maryland-unemployment-insurance-cyberattack.html",
+    "Maryland Declares Emergency Amid Cyberattack on Unemployment Systems"
+   ],
+   [
+    "Citizen Free Press",
+    "11 Dec",
+    "https://citizenfreepress.com/breaking/maryland-is-first-state-will-not-be-the-last/",
+    "Maryland is first state, will not be the last."
+   ],
+   [
+    "Slashdot",
+    "12 Dec",
+    "https://yro.slashdot.org/story/26/12/11/2313208/maryland-declares-emergency-amid-cyberattack-on-unemployment-systems?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+    "Maryland Declares Emergency Amid Cyberattack On Unemployment Systems"
+   ],
+   [
+    "NewsNation",
+    "12 Dec",
+    "https://www.newsnationnow.com/business/tech/ap-maryland-becomes-first-state-to-declare-emergency-over-cyberattacks-targeting-government-agencies/",
+    "Maryland becomes first state to declare emergency over cyberattacks"
+   ],
+   [
+    "The Guardian",
+    "12 Dec",
+    "https://www.theguardian.com/us-news/2026/dec/11/maryland-ai-emergency-wes-moore",
+    "Maryland declares state of emergency as cyber-attacks affect government websites across US"
+   ],
+   [
+    "The Straits Times",
+    "12 Dec",
+    "https://www.straitstimes.com/world/united-states/maryland-becomes-first-us-state-to-declare-emergency-over-cyberattacks-targeting-government-agencies",
+    "Maryland becomes first US state to declare emergency over cyberattacks targeting government agencies"
+   ],
+   [
+    "Phys.org",
+    "12 Dec",
+    "https://techxplore.com/news/2026-12-maryland-state-declare-emergency-cyberattacks.html",
+    "Maryland becomes first state to declare emergency over cyberattacks targeting government agencies"
+   ],
+   [
+    "Breitbart",
+    "12 Dec",
+    "https://www.breitbart.com/tech/2026/12/12/maryland-governor-declares-state-of-emergency-over-cyberattack-on-unemployment-agencies-across-the-u-s/",
+    "Maryland Governor Declares State of Emergency over Cyberattack on Unemployment Agencies Across the U.S."
+   ],
+   [
+    "The Hill",
+    "12 Dec",
+    "https://thehill.com/homenews/state-watch/6276641-maryland-declares-state-of-emergency-over-cyberattacks-on-government-websites/",
+    "Maryland declares state of emergency over cyberattacks on government websites"
+   ],
+   [
+    "Political Wire",
+    "12 Dec",
+    "https://politicalwire.com/2026/12/12/maryland-declares-state-of-emergency-over-cyberattacks/",
+    "Maryland Declares State of Emergency Over Cyberattacks"
+   ],
+   [
+    "Time",
+    "12 Dec",
+    "https://time.com/article/2026/12/12/maryland-s-cyber-emergency-highlights-a-growing-threat-to-government-systems/",
+    "Maryland’s Cyber Emergency Highlights a Growing Threat to Government Systems"
+   ],
+   [
+    "WGN News",
+    "12 Dec",
+    "https://wgntv.com/news/nexstar-media-wire/maryland-declares-state-of-emergency-over-cyberattacks-on-government-websites/",
+    "Maryland declares state of emergency over cyberattacks on government websites"
+   ],
+   [
+    "WFLA - Tampa Bay",
+    "12 Dec",
+    "https://www.wfla.com/hill-politics/maryland-declares-state-of-emergency-over-cyberattacks-on-government-websites/",
+    "Maryland declares state of emergency over cyberattacks on government websites"
+   ],
+   [
+    "NPR",
+    "12 Dec",
+    "https://www.npr.org/2026/12/12/nx-s1-6075916/maryland-declares-state-of-emergency-amid-payroll-and-benefits-cybersecurity-concern",
+    "Maryland declares state of emergency amid payroll and benefits cybersecurity concern"
+   ]
+  ],
+  "openai-launches-gpt-6-3-astra-sound": [
+   [
+    "CNBC",
+    "11 Dec",
+    "https://www.cnbc.com/2026/12/11/openai-announces-gpt-6point3-astra-its-latest-ai-model.html",
+    "OpenAI announces GPT-6.3 Astra after lukewarm reception to its previous model"
+   ],
+   [
+    "The Information",
+    "11 Dec",
+    "https://www.theinformation.com/briefings/openai-aims-rebound-new-astra-model",
+    "OpenAI Aims for a Rebound With New Astra Model"
+   ],
+   [
+    "9to5Mac",
+    "11 Dec",
+    "https://9to5mac.com/2026/12/11/openai-gpt-6-3-astra-announcement/",
+    "OpenAI updates ChatGPT with Astra GPT-6.3 model, here’s what’s new"
+   ],
+   [
+    "Digital Trends",
+    "11 Dec",
+    "https://www.digitaltrends.com/computing/chatgpt-gets-a-huge-gpt-6-3-astra-upgrade-that-lets-it-understand-audio-visuals-and-work-autonomously-for-24-hours/",
+    "ChatGPT gets a huge GPT 6.3 Astra upgrade that lets it understand audio, video, and work autonomously for a day"
+   ],
+   [
+    "The Wall Street Journal",
+    "11 Dec",
+    "https://www.wsj.com/tech/ai/openai-releases-new-gpt-6-3-astra-ai-model-amid-year-end-revenue-push-02b055e9?mod=rss_Technology",
+    "OpenAI Releases New GPT-6.3 Astra AI Model Amid Year-End Revenue Push"
+   ],
+   [
+    "The Decoder",
+    "11 Dec",
+    "https://the-decoder.com/openai-launches-gpt-6-3-astra-with-direct-audio-video-processing-and-a-day-long-persistent-mode/",
+    "OpenAI launches GPT-6.3 Astra with direct audio-video processing and a day-long persistent mode"
+   ],
+   [
+    "Hindustan Times",
+    "11 Dec",
+    "https://www.hindustantimes.com/world-news/openai-rolls-out-latest-astra-ai-model-with-advanced-features-after-mixed-response-to-gpt62-101797021639151.html",
+    "OpenAI rolls out latest Astra AI model with advanced features after mixed response to GPT-6.2"
+   ],
+   [
+    "MacRumors",
+    "11 Dec",
+    "https://www.macrumors.com/2026/12/11/openai-gpt-6-3-astra/",
+    "OpenAI Launches GPT-6.3 Astra as New ChatGPT Flagship"
+   ],
+   [
+    "Gizmodo",
+    "11 Dec",
+    "https://gizmodo.com/openai-really-wants-you-to-know-its-new-model-doesnt-suck-2000851978",
+    "OpenAI Really Wants You to Know Its New Model Doesn’t Suck"
+   ],
+   [
+    "Simon Willison",
+    "11 Dec",
+    "https://simonwillison.net/2026/Dec/11/gpt-63-astra/",
+    "GPT-6.3 Astra"
+   ],
+   [
+    "Android Authority",
+    "11 Dec",
+    "https://www.androidauthority.com/gpt-6-3-astra-3745840/",
+    "OpenAI launches GPT-6.3 Astra with new ways to understand sound and video"
+   ],
+   [
+    "SiliconANGLE",
+    "12 Dec",
+    "https://siliconangle.com/2026/12/11/openai-launches-flagship-gpt-6-3-model-with-efficiency-video-processing-improvements/",
+    "OpenAI launches flagship GPT-6.3 model with efficiency, video processing improvements"
+   ],
+   [
+    "Mashable",
+    "12 Dec",
+    "https://mashable.com/tech/openai-releases-gpt-6-3-astra",
+    "OpenAI releases GPT-6.3 Astra"
+   ]
+  ],
+  "nationwide-hemp-ban-still-buy-michigan": [
+   [
+    "NPR",
+    "11 Dec",
+    "https://www.npr.org/2026/12/11/nx-s1-6065813/federal-thc-ban-north-carolina",
+    "A federal THC ban is a buzzkill for customers and businesses"
+   ],
+   [
+    "Wired",
+    "11 Dec",
+    "https://www.wired.com/story/the-federal-government-just-banned-your-favorite-hemp-based-thc-drinks-and-gummies/",
+    "The Federal Government Just Banned Your Favorite Hemp-Based THC Drinks and Gummies"
+   ],
+   [
+    "WANE - Fort Wayne News",
+    "11 Dec",
+    "https://www.wane.com/top-stories/federal-hemp-ban-taking-effect-friday-as-hope-dims-for-last-minute-deal/",
+    "Federal hemp ban taking effect Friday as hope dims for last-minute deal"
+   ],
+   [
+    "WJBK - Fox 2 - Detroit",
+    "11 Dec",
+    "https://www.fox2detroit.com/news/nationwide-hemp-ban-dispensaries-affect-still-buy-michigan",
+    "Nationwide hemp ban: What you can still buy in Michigan"
+   ],
+   [
+    "The Guardian",
+    "11 Dec",
+    "https://www.theguardian.com/society/2026/dec/11/federal-ban-hemp-derived-products",
+    "Federal ban on hemp-derived products throws THC edibles and beverage industry into turmoil"
+   ],
+   [
+    "PBS NewsHour",
+    "11 Dec",
+    "https://www.pbs.org/newshour/economy/hemp-industry-calls-ban-thats-taking-effect-devastating-as-hope-dims-for-a-last-minute-deal",
+    "A new federal ban will eviscerate the market for hemp THC seltzers and gummies, industry says"
+   ],
+   [
+    "CNBC",
+    "11 Dec",
+    "https://www.cnbc.com/2026/12/11/federal-hemp-thc-limits-take-effect.html",
+    "U.S. hemp THC restrictions take effect after shoppers rush to stock up"
+   ],
+   [
+    "CBS News",
+    "11 Dec",
+    "https://www.cbsnews.com/news/hemp-ban-thc-products-farm-bill-loophole/",
+    "What the new hemp ban means for THC-infused products"
+   ],
+   [
+    "WFLA - Tampa Bay",
+    "11 Dec",
+    "https://www.wfla.com/news/polk-county/hemp-products-removed-from-tampa-bay-area-shelves-as-ban-goes-into-effect/",
+    "Hemp products removed from Tampa Bay area shelves as ban goes into effect"
+   ],
+   [
+    "WTTG - Fox 5 - DC",
+    "11 Dec",
+    "https://www.fox5dc.com/news/what-federal-hemp-thc-ban-means-businesses-consumers-dc-maryland-virginia",
+    "What the federal Hemp THC ban means for businesses and consumers in DC, Maryland and Virginia"
+   ],
+   [
+    "American Wire News",
+    "12 Dec",
+    "https://americanwirenews.com/kentucky-gov-moves-to-save-hemp-industry-within-state-after-congress-lets-federal-ban-take-effect/",
+    "Kentucky Gov moves to save hemp industry within state after Congress lets federal ban take effect"
+   ],
+   [
+    "BizPac Review",
+    "12 Dec",
+    "https://www.bizpacreview.com/2026/12/12/kentucky-gov-moves-to-save-hemp-industry-within-state-after-congress-lets-federal-ban-take-effect-1670950/",
+    "Kentucky Gov moves to save hemp industry within state after Congress lets federal ban take effect"
+   ],
+   [
+    "Conservative Review",
+    "12 Dec",
+    "https://www.conservativereview.com/gas-station-thc-gummies-are-sending-kids-to-the-hospital-why-are-they-still-on-shelves-2678707277.html",
+    "Gas station THC gummies are sending kids to the hospital — why are they still on shelves?"
+   ]
+  ],
+  "andy-burnham-had-54-meetings-manchester-city": [
+   [
+    "Daily Mirror",
+    "11 Dec",
+    "https://www.mirror.co.uk/news/politics/manchester-city-andy-burnham-meetings-37967832",
+    "Andy Burnham met with Manchester City officials 54 times during stint as mayor - full list revealed"
+   ],
+   [
+    "RTÉ News",
+    "11 Dec",
+    "https://www.rte.ie/news/uk/2026/1211/1602650-burnham-manchester-city/",
+    "British PM publishes record of Manchester City meetings"
+   ],
+   [
+    "i News",
+    "11 Dec",
+    "https://inews.co.uk/news/politics/the-54-man-city-meetings-that-could-come-back-to-haunt-burnham-4972047",
+    "The 54 Man City meetings that could come back to haunt Burnham"
+   ],
+   [
+    "Channel 4 News",
+    "11 Dec",
+    "https://www.channel4.com/news/andy-burnham-met-manchester-city-bosses-at-54-events-while-greater-manchester-mayor",
+    "Andy Burnham met Manchester City officials at 54 events while Greater Manchester Mayor"
+   ],
+   [
+    "The Guardian",
+    "11 Dec",
+    "https://www.theguardian.com/politics/live/2026/dec/11/no-10-publishes-man-city-dossier-outlining-burnhams-meetings-with-club-latest-updates",
+    "No 10 publishes Man City dossier outlining Burnham’s meetings with club – as it happened"
+   ],
+   [
+    "Daily Mail",
+    "12 Dec",
+    "https://www.dailymail.com/news/article-16363893/Andy-Burnham-scrutiny-Manchester-City.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+    "Slippery Andy Burnham faces fresh scrutiny as No 10 FINALLY admits Prime Minister attended 54 events connected to Manchester City"
+   ],
+   [
+    "Daily Express",
+    "12 Dec",
+    "https://www.express.co.uk/news/uk/2273708/andy-burnham-resign-manchester-city-poll",
+    "Should Andy Burnham resign over dealings with Man City?"
+   ],
+   [
+    "The Sun",
+    "12 Dec",
+    "https://www.thesun.co.uk/news/41375003/andy-burnham-secret-meetings-city-fixer-sun-says/",
+    "It’s time Burnham stopped dodging questions over his secret meetings with Man City fixer"
+   ],
+   [
+    "Taipei Times",
+    "13 Dec",
+    "https://www.taipeitimes.com/News/sport/archives/2026/12/13/2003869371",
+    "Burnham details past Man City meetings"
+   ]
+  ],
+  "elon-musk-plans-build-massive-64-foot": [
+   [
+    "The Wall Street Journal",
+    "11 Dec",
+    "https://www.wsj.com/tech/elon-musk-mississippi-data-center-wall-d5bd04d3?mod=rss_Technology",
+    "Elon Musk Is Building a 64-Foot Wall Around His Data Center to Stop the Noise"
+   ],
+   [
+    "Tom's Hardware",
+    "11 Dec",
+    "https://www.tomshardware.com/tech-industry/data-centers/elon-musk-plans-to-build-massive-64ft-wall-around-colossus-ai-data-center-power-plant-to-reduce-noise-pollution-barriers-will-be-taller-than-mexico-border-wall-and-great-wall-of-china",
+    "Elon Musk plans to build massive 64-foot-tall wall around Colossus AI data center power plant to reduce noise pollution"
+   ],
+   [
+    "The Guardian",
+    "11 Dec",
+    "https://www.theguardian.com/technology/2026/dec/11/elon-musk-wall-data-center-noise-complaints",
+    "Elon Musk building 64ft wall around datacenter campus after noise complaints – reports"
+   ],
+   [
+    "Benzinga",
+    "11 Dec",
+    "https://www.benzinga.com/etfs/sector-etfs/26/12/64089858/elon-musk-debt-crisis-warning-reveals-why-the-next-ai-etf-winners-may-not-be-about-data-centers",
+    "Elon Musk Debt Crisis Warning Reveals Why the Next AI ETF Winners May Not Be About Data Centers"
+   ],
+   [
+    "Citizen Free Press",
+    "11 Dec",
+    "https://citizenfreepress.com/breaking/elon-musk-plans-64-foot-wall-around-texas-data-center-to-soundproof-the-humming/",
+    "Elon Musk plans 64 foot wall around Texas data center to soundproof ‘the humming.’"
+   ],
+   [
+    "The Hill",
+    "11 Dec",
+    "https://thehill.com/policy/technology/6275575-musk-builds-ai-data-center-wall/",
+    "Musk to build 64-foot wall around Mississippi data center to block out noise"
+   ],
+   [
+    "TechCrunch",
+    "11 Dec",
+    "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/",
+    "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?"
+   ],
+   [
+    "CBS News",
+    "11 Dec",
+    "https://www.cbsnews.com/news/elon-musk-wall-spacex-data-center-mississippi-noise/",
+    "Musk building wall taller than the Great Wall to hush data center"
+   ],
+   [
+    "Livemint",
+    "12 Dec",
+    "https://www.livemint.com/companies/news/elon-musk-s-spacex-planning-to-construct-a-64-foot-tall-wall-around-data-center-in-mississippi-here-s-why-11797046760180.html",
+    "Elon Musk’s SpaceX planning to construct a 64-foot-tall wall around data center in Mississippi: Here’s why"
+   ]
+  ]
+ },
+ "META": {
+  "editionId": "2026-12-13",
+  "dateLabel": "Sunday 13 December 2026",
+  "range": "11–13 Dec",
+  "rangeLong": "11–13 December 2026",
+  "lastRun": "13 Dec 2026, 04:59",
+  "digest": [
+   "Senate and House pass bill to avert government shutdown ahead of deadline (KSTP-TV)",
+   "Airlines say data from over half a million customers has been compromised (CityNews Toronto)",
+   "Nationwide rallies honor Chinese immigrant killed by youths in brutal NYC subway attack (CityNews Edmonton)",
+   "Viral Japanese monkey Punch dies at zoo (Fox News)"
+  ],
+  "generated": "automatic",
+  "articlePolicy": "source-based-v1",
+  "writer": "local-qwen"
+ },
+ "LEGACY_IDS": {}
+}
