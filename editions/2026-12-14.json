@@ -1,0 +1,2566 @@
+{
+ "TOPICS": [
+  {
+   "id": "uk",
+   "label": "UK"
+  },
+  {
+   "id": "world",
+   "label": "World"
+  },
+  {
+   "id": "science",
+   "label": "Science"
+  },
+  {
+   "id": "tech",
+   "label": "Tech"
+  },
+  {
+   "id": "business",
+   "label": "Business"
+  },
+  {
+   "id": "finance",
+   "label": "Finance"
+  }
+ ],
+ "CATS": {
+  "uk": {
+   "label": "UK news",
+   "topic": "uk"
+  },
+  "world": {
+   "label": "World news",
+   "topic": "world"
+  },
+  "science": {
+   "label": "Science",
+   "topic": "science"
+  },
+  "tech": {
+   "label": "Tech",
+   "topic": "tech"
+  },
+  "business": {
+   "label": "Business",
+   "topic": "business"
+  }
+ },
+ "CATALOG": [
+  [
+   "telegraph",
+   "The Telegraph",
+   "uk",
+   true
+  ],
+  [
+   "bbc",
+   "BBC News",
+   "uk",
+   false
+  ],
+  [
+   "guardian",
+   "The Guardian",
+   "uk",
+   false
+  ],
+  [
+   "times",
+   "The Times",
+   "uk",
+   true
+  ],
+  [
+   "independent",
+   "The Independent",
+   "uk",
+   false
+  ],
+  [
+   "sky",
+   "Sky News",
+   "uk",
+   false
+  ],
+  [
+   "reuters",
+   "Reuters",
+   "world",
+   false
+  ],
+  [
+   "ap",
+   "Associated Press",
+   "world",
+   false
+  ],
+  [
+   "nyt",
+   "The New York Times",
+   "world",
+   true
+  ],
+  [
+   "politico",
+   "Politico Europe",
+   "world",
+   false
+  ],
+  [
+   "economist",
+   "The Economist",
+   "business",
+   true
+  ],
+  [
+   "ft",
+   "Financial Times",
+   "business",
+   true
+  ],
+  [
+   "bloomberg",
+   "Bloomberg",
+   "business",
+   true
+  ],
+  [
+   "wsj",
+   "The Wall Street Journal",
+   "business",
+   true
+  ],
+  [
+   "newscientist",
+   "New Scientist",
+   "science",
+   true
+  ],
+  [
+   "naturenews",
+   "Nature News",
+   "science",
+   false
+  ],
+  [
+   "stat",
+   "STAT",
+   "science",
+   false
+  ],
+  [
+   "ars",
+   "Ars Technica",
+   "tech",
+   false
+  ],
+  [
+   "verge",
+   "The Verge",
+   "tech",
+   false
+  ],
+  [
+   "wired",
+   "Wired",
+   "tech",
+   true
+  ]
+ ],
+ "LEAN": {
+  "L": [
+   "Left",
+   "Left"
+  ],
+  "LL": [
+   "Lean left",
+   "Left-Center"
+  ],
+  "C": [
+   "Centre",
+   "Least Biased"
+  ],
+  "LR": [
+   "Lean right",
+   "Right-Center"
+  ],
+  "R": [
+   "Right",
+   "Right"
+  ],
+  "S": [
+   "Science",
+   "Pro-Science (not rated left–right)"
+  ],
+  "P": [
+   "Primary",
+   "Primary source, not a news outlet"
+  ],
+  "NR": [
+   "Unrated",
+   "No Media Bias/Fact Check rating found"
+  ],
+  "NC": [
+   "Unchecked",
+   "Rating not looked up yet"
+  ]
+ },
+ "FOLLOWED": [
+  {
+   "name": "BBC News",
+   "topic": "uk"
+  },
+  {
+   "name": "The Guardian",
+   "topic": "uk"
+  },
+  {
+   "name": "Sky News",
+   "topic": "uk"
+  },
+  {
+   "name": "The Telegraph",
+   "topic": "uk"
+  },
+  {
+   "name": "Daily Mail",
+   "topic": "uk"
+  },
+  {
+   "name": "ITV News",
+   "topic": "uk"
+  },
+  {
+   "name": "RTÉ News",
+   "topic": "uk"
+  },
+  {
+   "name": "Financial Times",
+   "topic": "finance"
+  },
+  {
+   "name": "The Economist",
+   "topic": "finance"
+  },
+  {
+   "name": "CNBC",
+   "topic": "finance"
+  },
+  {
+   "name": "City AM",
+   "topic": "finance"
+  },
+  {
+   "name": "The New York Times",
+   "topic": "world"
+  },
+  {
+   "name": "NPR",
+   "topic": "world"
+  },
+  {
+   "name": "Fox News",
+   "topic": "world"
+  },
+  {
+   "name": "Al Jazeera English",
+   "topic": "world"
+  },
+  {
+   "name": "France 24",
+   "topic": "world"
+  },
+  {
+   "name": "DW News",
+   "topic": "world"
+  },
+  {
+   "name": "Politico Europe",
+   "topic": "world"
+  },
+  {
+   "name": "Euronews",
+   "topic": "world"
+  },
+  {
+   "name": "South China Morning Post",
+   "topic": "world"
+  },
+  {
+   "name": "Nature News",
+   "topic": "science"
+  },
+  {
+   "name": "New Scientist",
+   "topic": "science"
+  },
+  {
+   "name": "ScienceDaily",
+   "topic": "science"
+  },
+  {
+   "name": "TechCrunch",
+   "topic": "tech"
+  },
+  {
+   "name": "The Verge",
+   "topic": "tech"
+  },
+  {
+   "name": "Ars Technica",
+   "topic": "tech"
+  }
+ ],
+ "STORIES": [
+  {
+   "id": "earthquake-northwest-china-kills-least-61-damages",
+   "topic": "world",
+   "source": "The Express Tribune",
+   "time": "14 Dec",
+   "url": "https://tribune.com.pk/story/2645511/earthquake-in-northwest-china-kills-at-least-61-damages-thousands-of-houses",
+   "headline": "Earthquake in northwest China kills at least 61, damages thousands of houses",
+   "summary": "The earthquake hit a rural, hilly region in Gansu province at 5:13 a.m. on Monday, near the Ningxia border, at a depth of 10 km, as reported by the China Earthquake Networks Centre.",
+   "points": [],
+   "publishedLabel": "14 Dec 2026",
+   "article": [
+    "The earthquake hit a rural, hilly region in Gansu province at 5:13 a.m. on Monday, near the Ningxia border, at a depth of 10 km, as reported by the China Earthquake Networks Centre. At least 14 people died and 66 were injured in a northwestern China earthquake early Monday, as reported by state media citing local officials. The U.S. Geological Survey recorded the Gansu quake at magnitude 5.4 and depth of 10 km; by noon Monday, at least 59 were killed and 116 injured, according to local authorities.",
+    "CCTV footage showed rescue teams working in harsh winter conditions in rural Gansu province following the quake, which also affected the Ningxia region."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-14T14:16:47+00:00",
+   "articleSources": [
+    {
+     "name": "The Express Tribune",
+     "url": "https://tribune.com.pk/story/2645511/earthquake-in-northwest-china-kills-at-least-61-damages-thousands-of-houses"
+    },
+    {
+     "name": "Times of Malta",
+     "url": "https://timesofmalta.com/article/china-earthquake-kills-61-injures-121.1138549"
+    }
+   ],
+   "location": {
+    "label": "Beijing, China",
+    "shortLabel": "Beijing",
+    "lat": 39.9042,
+    "lng": 116.4074
+   },
+   "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/6a29/live/79e31c20-f799-11f1-a11e-7d1d67700488.jpg",
+   "imageAlt": "Split screen image with Laura Bicker (r) and rescue teams in the snow (r)",
+   "imageCredit": "BBC News"
+  },
+  {
+   "id": "lee-majors-star-six-million-dollar-man",
+   "topic": "world",
+   "source": "The Guardian",
+   "time": "13 Dec",
+   "url": "https://www.theguardian.com/us-news/2026/dec/13/lee-majors-star-the-six-million-dollar-man-dies",
+   "headline": "Lee Majors, star of The Six Million Dollar Man and The Fall Guy, dies aged 87",
+   "summary": "Lee Majors died on Saturday, as confirmed by his wife Faith in a statement released on Sunday.",
+   "points": [],
+   "publishedLabel": "13 Dec 2026",
+   "article": [
+    "Lee Majors died on Saturday, as confirmed by his wife Faith in a statement released on Sunday. Faith said they shared nearly 32 years and that she will always be grateful for their time together.",
+    "Television icon Lee Majors has died at 87, having gained fame in the 1960s with The Big Valley. Faith confirmed to People that Lee died peacefully and surrounded by love on Saturday. She stated they shared nearly 32 years and that she remains grateful for their shared life."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-14T14:27:26+00:00",
+   "articleSources": [
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/us-news/2026/dec/13/lee-majors-star-the-six-million-dollar-man-dies"
+    },
+    {
+     "name": "HuffPost UK",
+     "url": "https://www.huffingtonpost.co.uk/entry/lee-majors-actor-dies-aged-87_uk_6b1fa2f3e4b0a3b641e8d5c8"
+    }
+   ],
+   "image": "https://i.guim.co.uk/img/media/1faf038b452f5c02a092b4d96d77aefaff55dcc9/306_0_3060_2448/master/3060.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=39443dab0d636616114fcf3826e54258",
+   "imageAlt": "Lee Majors, star of The Six Million Dollar Man and The Fall Guy, dies aged 87",
+   "imageCredit": "The Guardian"
+  },
+  {
+   "id": "uks-burnham-vows-call-putin-ukraine-g20",
+   "topic": "world",
+   "source": "HuffPost UK",
+   "time": "14 Dec",
+   "url": "https://www.huffingtonpost.co.uk/entry/donald-trump-andy-burnham-be-respectful-putin_uk_6b1fbe5ae4b06df78a810853",
+   "headline": "Donald Trump Warns Andy Burnham To 'Be Respectful' To Vladimir Putin At G20 Summit",
+   "summary": "Donald Trump has urged Andy Burnham to be respectful of Vladimir Putin during the G20 summit.",
+   "points": [],
+   "publishedLabel": "14 Dec 2026",
+   "article": [
+    "Donald Trump has urged Andy Burnham to be respectful of Vladimir Putin during the G20 summit. Putin will join the G20 via video link from Russia, not attending in person in Miami. Burnham has stated he is prepared to publicly challenge Putin over the war in Ukraine. On his flight to the U.S., Burnham said he will remain in the room and clearly call out Russia’s invasion of Ukraine, demanding an immediate ceasefire.",
+    "Burnham aims to stay in the room and directly confront Putin during the G20 video link, demanding a ceasefire over Ukraine’s ongoing war and the high death toll. The prime minister expressed hope to speak directly with Putin and call for a ceasefire after heavy Russian attacks killed thousands in Ukrainian cities."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-14T14:28:23+00:00",
+   "articleSources": [
+    {
+     "name": "HuffPost UK",
+     "url": "https://www.huffingtonpost.co.uk/entry/donald-trump-andy-burnham-be-respectful-putin_uk_6b1fbe5ae4b06df78a810853"
+    },
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/world/2026/dec/13/burnham-hopes-to-confront-putin-over-ukraine-at-g20-summit"
+    }
+   ],
+   "location": {
+    "label": "Kyiv, Ukraine",
+    "shortLabel": "Ukraine",
+    "lat": 50.4501,
+    "lng": 30.5234
+   },
+   "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/ffda/live/0fc87bc0-f71f-11f1-8809-836296c609cb.png",
+   "imageAlt": "Prime Minister Andy Burnham",
+   "imageCredit": "BBC News"
+  },
+  {
+   "id": "eu-imposes-sanctions-iranian-cyber-unit-linked",
+   "topic": "world",
+   "source": "CityNews Toronto",
+   "time": "14 Dec",
+   "url": "https://toronto.citynews.ca/2026/12/14/eu-slaps-sanctions-on-iranian-state-actors-linked-to-cyberattacks-on-supermarkets/",
+   "headline": "EU imposes sanctions on Iranian cyber unit linked to supermarket attacks",
+   "summary": "Sanctions were directed at Iran’s Revolutionary Guard’s electronic warfare units, described as posing an external threat to EU member states, as announced by foreign policy chief Kaja Kallas.",
+   "points": [],
+   "publishedLabel": "14 Dec 2026",
+   "article": [
+    "Sanctions were directed at Iran’s Revolutionary Guard’s electronic warfare units, described as posing an external threat to EU member states, as announced by foreign policy chief Kaja Kallas. The Iranian cyber unit has carried out extensive sabotage campaigns targeting industrial control systems, mainly aimed at Israel and the U.S., with some attacks also affecting France and other European nations. In October, hackers disrupted refrigeration systems across Europe, shutting down 700 supermarkets in France alone.",
+    "The restrictions focused on Iran’s Revolutionary Guard’s electronic warfare departments, which the EU says pose an external threat to its member states, as stated by foreign policy chief Kaja Kallas. The unit has launched large-scale attacks on industrial control systems for sabotage, primarily targeting Israel and the United States, with some operations also directed at France and other European countries. In October, cyberattacks disabled refrigeration systems across Europe, affecting 700 supermarkets in France."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-14T14:29:49+00:00",
+   "articleSources": [
+    {
+     "name": "CityNews Toronto",
+     "url": "https://toronto.citynews.ca/2026/12/14/eu-slaps-sanctions-on-iranian-state-actors-linked-to-cyberattacks-on-supermarkets/"
+    },
+    {
+     "name": "CityNews Edmonton",
+     "url": "https://edmonton.citynews.ca/2026/12/14/eu-slaps-sanctions-on-iranian-state-actors-linked-to-cyberattacks-on-supermarkets/"
+    }
+   ],
+   "location": {
+    "label": "Brussels, Belgium",
+    "shortLabel": "Brussels",
+    "lat": 50.8503,
+    "lng": 4.3517
+   },
+   "image": "https://www.al-monitor.com/sites/default/files/styles/social_media_share/public/2026-12/2026-12-14T113100Z_2_LYNXNPEMBD10K_RTROPTP_3_EU-FOREIGN.JPG?h=aba66419&itok=sI4kCga5",
+   "imageAlt": "European Union Foreign Ministers meeting in Brussels",
+   "imageCredit": "Al-Monitor"
+  },
+  {
+   "id": "paul-martin-canadas-21st-prime-minister-dies",
+   "topic": "world",
+   "source": "CityNews Edmonton",
+   "time": "13 Dec",
+   "url": "https://edmonton.citynews.ca/2026/12/13/former-canadian-prime-minister-paul-martin-dead-at-88/",
+   "headline": "Paul Martin, Canada’s 21st prime minister, dies at 88",
+   "summary": "Paul Martin, a long-serving Liberal MP and cabinet minister, served as Canada’s 21st prime minister from 2003 to 2006, succeeding Jean Chrétien.",
+   "points": [],
+   "publishedLabel": "13 Dec 2026",
+   "article": [
+    "Paul Martin, a long-serving Liberal MP and cabinet minister, served as Canada’s 21st prime minister from 2003 to 2006, succeeding Jean Chrétien. His sons praised Martin for his remarkable life, noting his rare energy, deep curiosity, and consistent generosity.",
+    "Paul Martin, Canada’s 21st prime minister, is remembered as a fiscal-minded statesman with a generous heart following his death. During his premiership, Martin pursued a $41-billion 10-year agreement with provinces to improve healthcare access and reduce hospital wait times, and introduced a national child care program. He also established the Kelowna Accord, a landmark agreement with Indigenous groups to raise standards in health, education, housing, and economic opportunity to match non-Indigenous Canada. However, both the national child care program and the Kelowna Accord were abandoned after Martin’s minority government lost power in 2006 to Stephen Harper’s Conservatives."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-14T14:31:35+00:00",
+   "articleSources": [
+    {
+     "name": "CityNews Edmonton",
+     "url": "https://edmonton.citynews.ca/2026/12/13/former-canadian-prime-minister-paul-martin-dead-at-88/"
+    },
+    {
+     "name": "CityNews Toronto",
+     "url": "https://toronto.citynews.ca/2026/12/13/former-pm-martin-remembered-as-generous-man-who-paved-way-for-modern-canada/"
+    }
+   ],
+   "location": {
+    "label": "San Francisco Bay Area, USA",
+    "shortLabel": "California",
+    "lat": 37.4419,
+    "lng": -122.143
+   },
+   "image": "https://i.guim.co.uk/img/media/dea255f9f9656077c1466126d5cc16183c6ac478/0_28_2200_1759/master/2200.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=a089b99f528134989b10bf9b58f89422",
+   "imageAlt": "Paul Martin, Canada’s 21st prime minister, dies at 88",
+   "imageCredit": "The Guardian"
+  },
+  {
+   "id": "trump-meeting-gadi-eisenkot-mar-lago-talks",
+   "topic": "world",
+   "source": "Washington Examiner",
+   "time": "14 Dec",
+   "url": "https://www.washingtonexaminer.com/news/world/4833109/trump-meeting-gadi-eisenkot-first-talks-new-israeli-prime-minister-mar-a-lago/",
+   "headline": "Trump meeting Gadi Eisenkot at Mar-a-Lago in first talks with new Israeli prime minister",
+   "summary": "President Donald Trump is set to meet Israeli Prime Minister Gadi Eisenkot at Mar-a-Lago next week, following Netanyahu’s recent electoral defeat.",
+   "points": [],
+   "publishedLabel": "14 Dec 2026",
+   "article": [
+    "President Donald Trump is set to meet Israeli Prime Minister Gadi Eisenkot at Mar-a-Lago next week, following Netanyahu’s recent electoral defeat. The Israeli Knesset approved Eisenkot’s government last Thursday, ending Netanyahu’s record tenure as prime minister. Trump has expressed support for Eisenkot, calling him a 'good man' during a Hanukkah event, and stated it was time for Netanyahu to step down. The meeting is expected to take place at Trump’s Mar-a-Lago residence, where he is currently hosting Christmas events.",
+    "Following his election, Eisenkot held a call with Trump, during which they discussed regional opportunities and agreed to meet soon."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-14T14:34:39+00:00",
+   "articleSources": [
+    {
+     "name": "Washington Examiner",
+     "url": "https://www.washingtonexaminer.com/news/world/4833109/trump-meeting-gadi-eisenkot-first-talks-new-israeli-prime-minister-mar-a-lago/"
+    },
+    {
+     "name": "Political Wire",
+     "url": "https://politicalwire.com/2026/12/13/new-israeli-leader-set-to-meet-trump-next-week/"
+    }
+   ],
+   "location": {
+    "label": "Jerusalem, Israel",
+    "shortLabel": "Israel",
+    "lat": 31.7683,
+    "lng": 35.2137
+   },
+   "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/2853/live/989cc370-f779-11f1-ba1c-cb8c1304de57.jpg",
+   "imageAlt": "Newly appointed Israeli Prime Minister Gadi Eisenkot in pictured while lighting a menorah.",
+   "imageCredit": "BBC News"
+  },
+  {
+   "id": "netanyahu-weve-only-begun-protest-ends-violence",
+   "topic": "world",
+   "source": "Al-Monitor",
+   "time": "13 Dec",
+   "url": "https://www.al-monitor.com/originals/2026/12/netanyahu-says-weve-only-just-begun-after-protest-ends-violence",
+   "headline": "Netanyahu says 'We've only just begun' after protest ends in violence",
+   "summary": "Thousands of right-wing demonstrators gathered in Tel Aviv against Israel's new government, with dozens arrested after blocking a highway overnight into Sunday, following Netanyahu's call for protest.",
+   "points": [],
+   "publishedLabel": "13 Dec 2026",
+   "article": [
+    "Thousands of right-wing demonstrators gathered in Tel Aviv against Israel's new government, with dozens arrested after blocking a highway overnight into Sunday, following Netanyahu's call for protest.",
+    "Benjamin Netanyahu vowed to return to power after being ousted, as supporters rallied in Tel Aviv against Prime Minister Gadi Eisenkot's new administration just two days after his removal. Netanyahu shared video of demonstrators waving Israeli flags on Kaplan Street, a site previously associated with protests against his own rule. A defiant Shabbat message from Netanyahu earlier in the week pledged to defend Israel's security and Jewish identity, fueling the rally against the new government."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-14T14:35:56+00:00",
+   "articleSources": [
+    {
+     "name": "Al-Monitor",
+     "url": "https://www.al-monitor.com/originals/2026/12/netanyahu-says-weve-only-just-begun-after-protest-ends-violence"
+    },
+    {
+     "name": "Fox News",
+     "url": "https://www.foxnews.com/world/netanyahu-vows-political-comeback-supporters-rally-against-israels-new-government-we-will-return"
+    }
+   ],
+   "location": {
+    "label": "Jerusalem, Israel",
+    "shortLabel": "Israel",
+    "lat": 31.7683,
+    "lng": 35.2137
+   },
+   "image": "https://i.guim.co.uk/img/media/f2bc2bffc8ab3d5bce8aa9b62dd9b5b440b437bf/520_0_5200_4160/master/5200.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=e5fd56b61ca797d28398c987f745fbc8",
+   "imageAlt": "Netanyahu says 'We've only just begun' after protest ends in violence",
+   "imageCredit": "The Guardian"
+  },
+  {
+   "id": "democratic-socialist-nithya-raman-sworn-los-angeles",
+   "topic": "world",
+   "source": "MyNorthwest",
+   "time": "13 Dec",
+   "url": "https://mynorthwest.com/national/democratic-socialist-nithya-raman-to-be-sworn-in-as-los-angeles-mayor/4311611",
+   "headline": "Democratic socialist Nithya Raman to be sworn in as Los Angeles mayor",
+   "summary": "Nithya Raman will be sworn in Sunday as Los Angeles' 44th mayor, marking a generational shift and a leftward turn amid ongoing urban crises including homelessness and the 2028 Olympics.",
+   "points": [],
+   "publishedLabel": "13 Dec 2026",
+   "article": [
+    "Nithya Raman will be sworn in Sunday as Los Angeles' 44th mayor, marking a generational shift and a leftward turn amid ongoing urban crises including homelessness and the 2028 Olympics. India-born Nithya Raman, a democratic socialist, defeated outgoing Mayor Karen Bass by arguing for fresh leadership amid a city in crisis, becoming the first such candidate to lead Los Angeles. Raman’s swearing-in ceremony will take place outdoors on City Hall steps, with sunny weather expected and temperatures in the low 60s. Raman’s four-year term officially begins Monday, following a year of voter dissatisfaction with 73-year-old Karen Bass after the devastating wildfire and its aftermath.",
+    "Hundreds of residents gathered at Gloria Molina Grand Park to witness Nithya Raman take the oath of office as Los Angeles’ 44th mayor, launching a new administration focused on transparency, homelessness, and essential city services. Raman, joined by her twins who administered the oath, delivered an optimistic yet urgent message during her inaugural address. Raman praised Karen Bass as a daughter of the city, saying, 'I want to particularly recognize Mayor Karen Bass,' as the crowd applauded."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-14T14:36:53+00:00",
+   "articleSources": [
+    {
+     "name": "MyNorthwest",
+     "url": "https://mynorthwest.com/national/democratic-socialist-nithya-raman-to-be-sworn-in-as-los-angeles-mayor/4311611"
+    },
+    {
+     "name": "KTTV - Fox 11 - Los Angeles",
+     "url": "https://www.foxla.com/news/nithya-raman-sworn-los-angeles-44th-mayor-pledges-more-transparency-city-hall"
+    }
+   ],
+   "location": {
+    "label": "New Delhi, India",
+    "shortLabel": "India",
+    "lat": 28.6139,
+    "lng": 77.209
+   },
+   "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630,f_auto,q_auto:best/mpx/2704722219/2026_12/Thumb-tj1099.jpg",
+   "imageAlt": "Democratic socialist Nithya Raman to be sworn in as Los Angeles mayor",
+   "imageCredit": "NBC News"
+  },
+  {
+   "id": "rio-tinto-sets-stage-multibillion-dollar-copper",
+   "topic": "business",
+   "source": "Benzinga",
+   "time": "14 Dec",
+   "url": "https://www.benzinga.com/markets/large-cap/26/12/64112901/rio-tinto-sets-stage-for-multibillion-dollar-copper-expansion",
+   "headline": "Rio Tinto Sets Stage for Multibillion-Dollar Copper Expansion",
+   "summary": "Rio Tinto released its year-end investor update, citing higher production guidance, productivity gains, and a $12 billion capital release plan.",
+   "points": [],
+   "publishedLabel": "14 Dec 2026",
+   "article": [
+    "Rio Tinto released its year-end investor update, citing higher production guidance, productivity gains, and a $12 billion capital release plan. Rio Tinto has already surpassed its $1.8 billion annual productivity target and aims to achieve an additional $1 billion in benefits by year-end 2027. Copper production is now expected at the upper end of Rio Tinto’s 800,000–870,000-tonne range for 2026. The company anticipates receiving around $10 billion in cash by 2027 from its capital release program, including borates and infrastructure sales, pending deal completions.",
+    "Rio Tinto’s shares surged on Monday following announcements of increased copper production and a major restructuring fueled by asset disposals. The company plans to generate up to $12 billion from selling a majority stake in its borates arm and two energy infrastructure businesses. The mining firm sold a 60% stake in its U.S. borates division to a consortium led by Orion and Turkey’s Ciner Group."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-14T14:15:19+00:00",
+   "articleSources": [
+    {
+     "name": "Benzinga",
+     "url": "https://www.benzinga.com/markets/large-cap/26/12/64112901/rio-tinto-sets-stage-for-multibillion-dollar-copper-expansion"
+    },
+    {
+     "name": "City AM",
+     "url": "https://www.cityam.com/rio-tinto-shares-jump-amid-copper-drive/"
+    }
+   ],
+   "location": {
+    "label": "Antalya, Turkey",
+    "shortLabel": "Turkey",
+    "lat": 36.8969,
+    "lng": 30.7133
+   },
+   "image": "https://image.cnbcfm.com/api/v1/image/108570024-1797247228811-gettyimages-1248206860-MONGOLIA_RIO_TINTO.jpeg?v=1797247264&w=1920&h=1080",
+   "imageAlt": "Rio Tinto Sets Stage for Multibillion-Dollar Copper Expansion",
+   "imageCredit": "CNBC"
+  },
+  {
+   "id": "british-mps-urge-home-secretary-review-prince",
+   "topic": "uk",
+   "source": "CityNews Toronto",
+   "time": "14 Dec",
+   "url": "https://toronto.citynews.ca/2026/12/14/british-mps-ask-home-secretary-to-review-prince-harrys-police-protection-denial/",
+   "headline": "British MPs urge Home Secretary to review Prince Harry’s police protection denial",
+   "summary": "Following repeated requests, Prince Harry’s appeal to resume royal protection was rejected earlier this month, leading lawmakers to intervene.",
+   "points": [],
+   "publishedLabel": "14 Dec 2026",
+   "article": [
+    "Following repeated requests, Prince Harry’s appeal to resume royal protection was rejected earlier this month, leading lawmakers to intervene. Harry argues that armed police, with access to intelligence, pose a threat and that he needs protection from such forces, not private guards.",
+    "A cross-party group of MPs, including Labour’s Mike Tapp and Reform UK’s Nigel Farage, has urged Home Secretary Shabana Mahmood to urgently review Prince Harry’s security eligibility after his family was denied police protection. The MPs’ letter, led by former Home Office minister Mike Tapp, calls for a reassessment of the Duke of Sussex’s eligibility for government-provided security after his return to the UK."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-14T14:23:40+00:00",
+   "articleSources": [
+    {
+     "name": "CityNews Toronto",
+     "url": "https://toronto.citynews.ca/2026/12/14/british-mps-ask-home-secretary-to-review-prince-harrys-police-protection-denial/"
+    },
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/uk-news/2026/dec/14/prince-harry-security-mps-shabana-mahmood"
+    }
+   ],
+   "location": {
+    "label": "Windsor, Berkshire, UK",
+    "shortLabel": "Windsor",
+    "lat": 51.4839,
+    "lng": -0.6044
+   },
+   "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/2818/live/8f5ae6c0-f7b0-11f1-a177-cdd300155b36.jpg",
+   "imageAlt": "The Duke, dressed in a dark-blue shirt and jacket, and Duchess of Sussex, also dressed in a dark blue outfit look to the left as they speak with another person off camera.",
+   "imageCredit": "BBC News"
+  },
+  {
+   "id": "mike-johnson-declines-if-finish-term",
+   "topic": "world",
+   "source": "Politico",
+   "time": "13 Dec",
+   "url": "https://www.politico.com/news/2026/12/13/mike-johnson-declines-finish-new-term-01208817",
+   "headline": "Mike Johnson declines to say if he will finish out his term",
+   "summary": "In a Fox News Sunday interview, Mike Johnson stated he has not made major decisions about his future and will pray over the Christmas holiday.",
+   "points": [],
+   "publishedLabel": "13 Dec 2026",
+   "article": [
+    "In a Fox News Sunday interview, Mike Johnson stated he has not made major decisions about his future and will pray over the Christmas holiday. Mike Johnson confirmed he will take the oath of office on January 3 and said his duty is to help stabilize the new Congress. Johnson said they will decide whether to have greater influence outside or within the institution, but no final determination has been made.",
+    "Johnson said he will take the oath of office on January 3 and that stabilizing the new Congress is his duty. He added that a decision on whether to influence events outside or inside the institution is still being made, and the process is being approached prayerfully."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-14T14:43:14+00:00",
+   "articleSources": [
+    {
+     "name": "Politico",
+     "url": "https://www.politico.com/news/2026/12/13/mike-johnson-declines-finish-new-term-01208817"
+    },
+    {
+     "name": "Political Wire",
+     "url": "https://politicalwire.com/2026/12/13/mike-johnson-declines-to-say-if-he-will-finish-out-term/"
+    }
+   ],
+   "location": {
+    "label": "Washington, D.C., USA",
+    "shortLabel": "Washington, D.C.",
+    "lat": 38.9072,
+    "lng": -77.0369
+   },
+   "image": "https://media.breitbart.com/media/2026/12/Johnson12132026-640x335.jpg",
+   "imageAlt": "Johnson",
+   "imageCredit": "Breitbart"
+  },
+  {
+   "id": "trump-fire-fed-governor-lisa-cook-know",
+   "topic": "world",
+   "source": "Bloomberg",
+   "time": "14 Dec",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-14/can-trump-fire-fed-governor-lisa-cook-what-to-know-about-the-hearing",
+   "headline": "Can Trump Fire Fed Governor Lisa Cook? What to Know About the Hearing",
+   "summary": "For over a year, President Donald Trump has attempted to remove Federal Reserve Governor Lisa Cook, seeking greater control over the central bank.",
+   "points": [],
+   "publishedLabel": "14 Dec 2026",
+   "article": [
+    "For over a year, President Donald Trump has attempted to remove Federal Reserve Governor Lisa Cook, seeking greater control over the central bank.",
+    "A letter from White House economists Kevin Hassett and colleagues stated there is no active DOJ criminal investigation into Cook, with her lawyer Abbe David Lowell arguing that without probable cause, there is no legal basis to fire her. The exchange of letters occurred just before a White House hearing on Monday, convened by a three-member panel, to assess whether the allegations justify removing Cook."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-14T14:44:52+00:00",
+   "articleSources": [
+    {
+     "name": "Bloomberg",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-14/can-trump-fire-fed-governor-lisa-cook-what-to-know-about-the-hearing"
+    },
+    {
+     "name": "Washington's Top News (WTOP)",
+     "url": "https://wtop.com/national/2026/12/white-house-says-there-is-no-criminal-investigation-of-the-feds-cook-before-hearing/"
+    }
+   ],
+   "location": {
+    "label": "Washington, D.C., USA",
+    "shortLabel": "Washington, D.C.",
+    "lat": 38.9072,
+    "lng": -77.0369
+   },
+   "featured": false,
+   "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5190x2919+0+270/resize/1400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fce%2Faf%2F34b6d344419b8b0f6ab263d70074%2Fgettyimages-2309760086.jpg",
+   "imageAlt": "Can Trump Fire Fed Governor Lisa Cook? What to Know About the Hearing",
+   "imageCredit": "NPR"
+  },
+  {
+   "id": "monzo-raises-500m-9-4b-valuation-expand",
+   "topic": "tech",
+   "source": "The Next Web",
+   "time": "14 Dec",
+   "url": "https://thenextweb.com/news/monzo-500m-funding-9-4b-valuation-europe",
+   "headline": "Monzo raises $500M at $9.4B valuation to expand in Europe",
+   "summary": "British digital bank Monzo has raised $500 million at a $9.4 billion valuation, with funds directed toward its European expansion.",
+   "points": [],
+   "publishedLabel": "14 Dec 2026",
+   "article": [
+    "British digital bank Monzo has raised $500 million at a $9.4 billion valuation, with funds directed toward its European expansion. Monzo’s latest funding round, led by D.E. Shaw Ventures and Amex Ventures, increases its valuation by 60% from $5.9 billion set in October 2024.",
+    "The investment, combining new capital and share purchases, is led by D.E. Shaw Ventures and includes Amex Ventures, with existing investors ICONIQ and GIC also joining. Monzo’s $9.4 billion valuation reflects a 60% rise from its $5.7 billion valuation from a 2024 employee share sale. With 17 million customers, Monzo plans to strengthen its UK operations and expand into additional European markets beyond Ireland and Spain."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-14T14:24:22+00:00",
+   "articleSources": [
+    {
+     "name": "The Next Web",
+     "url": "https://thenextweb.com/news/monzo-500m-funding-9-4b-valuation-europe"
+    },
+    {
+     "name": "Tech.eu",
+     "url": "https://tech.eu/2026/12/14/monzos-valuation-jumps-to-94bn-as-it-raises-500m/"
+    }
+   ],
+   "location": {
+    "label": "London, UK",
+    "shortLabel": "London",
+    "lat": 51.5072,
+    "lng": -0.1276
+   },
+   "image": "https://static.standard.co.uk/2026/12/14/13/37b9fdd109a8cc1323fd1848854d25e0Y29udGVudHNlYXJjaGFwaSwxNzk3MzM5ODgx-2.76713845.jpg?crop=5:3,smart&auto=webp&quality=75&width=1200",
+   "imageAlt": "Monzo raises $500M at $9.4B valuation to expand in Europe",
+   "imageCredit": "Evening Standard"
+  },
+  {
+   "id": "48-hours-save-bbc-insiders-scramble-plan",
+   "topic": "uk",
+   "source": "i News",
+   "time": "14 Dec",
+   "url": "https://inews.co.uk/news/save-bbc-insiders-fund-licence-fee-4977740",
+   "headline": "‘48 hours to save the BBC’: Insiders scramble for new plan to fund licence fee",
+   "summary": "BBC officials are urgently seeking details of Andy Burnham’s proposed licence fee reforms ahead of a government announcement in the coming days.",
+   "points": [],
+   "publishedLabel": "14 Dec 2026",
+   "article": [
+    "BBC officials are urgently seeking details of Andy Burnham’s proposed licence fee reforms ahead of a government announcement in the coming days. Director-general Matt Brittin said the BBC is in a desperate state, urgently trying to understand the government’s plan for the licence fee, criticizing council tax funding. An insider described the situation as 'squeaky-bum time,' with just 48 hours left before a White Paper on BBC funding is expected to be released.",
+    "Andy Burnham has denied any plan for a Netflix 'top-up' tax, calling it a scare story, and affirmed his commitment to a user-pays licence fee model, even if it means being unpopular. Burnham stated he is prepared to face public criticism over BBC funding and dismissed claims that the debate has become a political issue akin to the winter fuel cut controversy under Keir Starmer."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-14T14:46:54+00:00",
+   "articleSources": [
+    {
+     "name": "i News",
+     "url": "https://inews.co.uk/news/save-bbc-insiders-fund-licence-fee-4977740"
+    },
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/media/2026/dec/13/andy-burnham-rules-out-possibility-of-netflix-top-up-tax-to-fund-bbc"
+    }
+   ],
+   "location": {
+    "label": "London, UK",
+    "shortLabel": "London",
+    "lat": 51.5072,
+    "lng": -0.1276
+   },
+   "featured": false,
+   "image": "https://i.guim.co.uk/img/media/ca82145ced0f142624ed70979e23fcc3cbdb0628/454_3_1250_999/master/1250.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=0f37aa4b2671d90eadc30d1be260fc79",
+   "imageAlt": "‘48 hours to save the BBC’: Insiders scramble for new plan to fund licence fee",
+   "imageCredit": "The Guardian"
+  },
+  {
+   "id": "fed-raised-rates-january-pause",
+   "topic": "world",
+   "source": "BizPac Review",
+   "time": "14 Dec",
+   "url": "https://www.bizpacreview.com/2026/12/14/the-fed-raised-rates-in-january-it-should-pause-1671073/",
+   "headline": "The Fed raised rates. In January, it should pause.",
+   "summary": "The November price decline does not indicate that inflation has been fully contained, supporting a pause in rate hikes.",
+   "points": [],
+   "publishedLabel": "14 Dec 2026",
+   "article": [
+    "The November price decline does not indicate that inflation has been fully contained, supporting a pause in rate hikes.",
+    "The Fed raised rates amid growing concerns about housing affordability, while Nvidia CEO Jensen Huang faced renewed scrutiny. Tesla and SpaceX abandoned their merger discussions, and New York City Mayor Zohran Mamdani introduced a proposal to tax high-income earners. The Federal Reserve raised its benchmark federal funds rate by 25 basis points to 4% to 4.25% on Wednesday, marking its second increase this year."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-14T14:48:15+00:00",
+   "articleSources": [
+    {
+     "name": "BizPac Review",
+     "url": "https://www.bizpacreview.com/2026/12/14/the-fed-raised-rates-in-january-it-should-pause-1671073/"
+    },
+    {
+     "name": "Fox Business",
+     "url": "https://www.foxbusiness.com/economy/week-review-fed-hikes-rates-tesla-spacex-talks-collapse-shutdown-averted"
+    }
+   ],
+   "location": {
+    "label": "San Francisco Bay Area, USA",
+    "shortLabel": "California",
+    "lat": 37.4419,
+    "lng": -122.143
+   },
+   "featured": false,
+   "image": "https://image.cnbcfm.com/api/v1/image/108570163-1797258588060-25_58-Alberto_Musalem_SQUAWK_BOX_261214-y130mxf.jpg?v=1797258704&w=1920&h=1080",
+   "imageAlt": "The Fed raised rates. In January, it should pause.",
+   "imageCredit": "CNBC"
+  }
+ ],
+ "OUTLETS": {
+  "ITV News": "LR",
+  "RTÉ News": "C",
+  "Euronews": "LL",
+  "Times Higher Education": "NR",
+  "ScienceDaily": "S",
+  "EconoTimes": "NC",
+  "LHCb paper (arXiv)": "P",
+  "Bloomberg": "LL",
+  "TechCrunch": "LL",
+  "Latin Times": "LL",
+  "The Tech Portal": "NC",
+  "IBTimes UK": "LL",
+  "ONS (official statistics)": "P",
+  "Al Jazeera English": "LL",
+  "CNN": "LL",
+  "CBC News": "LL",
+  "PBS NewsHour": "LL",
+  "Truthout": "L",
+  "Gizmodo": "L",
+  "Archaeology Magazine": "NC",
+  "Sci.News": "NC",
+  "Axios": "LL",
+  "Reuters": "C",
+  "CBS News": "LR",
+  "CNBC": "LL",
+  "The Daily Beast": "L",
+  "Townhall": "R",
+  "City AM": "NR",
+  "Central Banking": "NC",
+  "Bank of England (speech)": "P",
+  "Ukrainska Pravda": "LL",
+  "TVP World": "NR",
+  "Euromaidan Press": "NC",
+  "Popular Science": "S",
+  "New Atlas": "S",
+  "SciTechDaily": "S",
+  "Quartz": "LL",
+  "Daily Voice": "NC",
+  "Portsmouth News": "NC",
+  "BusinessCloud": "NC",
+  "The Irish News": "LL",
+  "BMA (union statement)": "P",
+  "Phys.org": "S",
+  "Sky & Telescope": "S",
+  "IntoMobile": "NC",
+  "Tesla North": "NC",
+  "NewsBytes": "NC",
+  "Express & Star": "NR",
+  "BBC News": "LL",
+  "The Guardian": "LL",
+  "Sky News": "C",
+  "The Telegraph": "R",
+  "Daily Mail": "R",
+  "Financial Times": "C",
+  "The Economist": "C",
+  "France 24": "C",
+  "DW News": "LL",
+  "Politico Europe": "LL",
+  "NPR": "LL",
+  "The New York Times": "LL",
+  "Fox News": "R",
+  "South China Morning Post": "LL",
+  "Times of India": "LR",
+  "MercoPress": "LL",
+  "Nature News": "S",
+  "New Scientist": "S",
+  "The Verge": "LL",
+  "Ars Technica": "C",
+  "Wired": "LL",
+  "MarketWatch": "LR",
+  "ABC News Australia": "LL",
+  "Techmeme": "NR",
+  "End Time Headlines": "LR",
+  "Political Wire": "C",
+  "Hindustan Times": "LL",
+  "Investing.com": "C",
+  "7NEWS": "C",
+  "The Hill": "C",
+  "BleepingComputer": "C",
+  "WGN News": "C",
+  "WANE - Fort Wayne News": "C",
+  "WFLA - Tampa Bay": "C",
+  "NewsNation": "LR",
+  "Greek Reporter": "R",
+  "Breitbart": "R",
+  "Middle East Eye": "LL",
+  "KSTP-TV": "C",
+  "MyNorthwest": "LR",
+  "CityNews Toronto": "C",
+  "CityNews Edmonton": "C",
+  "CityNews Halifax": "C",
+  "CityNews Vancouver": "C",
+  "CityNews - Winnipeg": "C",
+  "CityNews Montreal": "C",
+  "CityNews Kitchener": "C",
+  "CityNews Ottawa": "C",
+  "CityNews Calgary": "C",
+  "Dallas Express": "R",
+  "Daily Caller": "R",
+  "WJW - Cleveland News": "C",
+  "Global News": "LL",
+  "KTLA": "C",
+  "Legal Insurrection": "R",
+  "The West Australian": "LR",
+  "NBC News": "LL",
+  "Citizen Free Press": "R",
+  "The Journal": "LL",
+  "Washington Post": "LL",
+  "RedState": "R",
+  "Washington Examiner": "LR",
+  "The Hindu": "LL",
+  "Hot Air": "R",
+  "ABC News (US)": "LL",
+  "Washington's Top News (WTOP)": "C",
+  "Scientific American": "S",
+  "Tom's Hardware": "NR",
+  "Simon Willison": "NR",
+  "Live Science": "S",
+  "The Wall Street Journal": "LR",
+  "SiliconANGLE": "NR",
+  "Decrypt": "NR",
+  "The Information": "C",
+  "Slashdot": "NR",
+  "Japan Times": "C",
+  "GB News": "R",
+  "The Decoder": "NR",
+  "The Globe and Mail": "LR",
+  "Engadget": "LL",
+  "Nottinghamshire Post": "C",
+  "Wales Online": "LL",
+  "Evening Standard": "LR",
+  "The Straits Times": "LR",
+  "Irish Mirror": "LL",
+  "E! News": "C",
+  "India Today": "LR",
+  "Sydney Morning Herald": "LL",
+  "The Age": "LL",
+  "KTTV - Fox 11 - Los Angeles": "C",
+  "KTVU Fox 2": "C",
+  "The Post Millennial": "R",
+  "KABC - Los Angeles News": "C",
+  "American Wire News": "R",
+  "BizPac Review": "R",
+  "Taipei Times": "LL",
+  "Fast Company": "LL",
+  "The Conversation UK": "C",
+  "HuffPost UK": "NR",
+  "Investors Business Daily": "R",
+  "Inc.com": "C",
+  "Slate": "L",
+  "Digital Trends": "C",
+  "Fox Business": "LR",
+  "The Citizen": "LR",
+  "Armstrong Economics": "R",
+  "Yorkshire Post": "C",
+  "Conservative Review": "R",
+  "WFLD - Fox 32 - Chicago": "C",
+  "Channel 4 News": "NR",
+  "Al-Monitor": "LL",
+  "NDTV": "LR",
+  "Military.com": "C",
+  "Euractiv": "LL",
+  "i News": "LL",
+  "CNA": "C",
+  "SOFREP": "LR",
+  "Defense One": "C",
+  "The Sun": "R",
+  "The US Sun": "R",
+  "The Express Tribune": "C",
+  "Irish Independent": "LR",
+  "Rappler": "LL",
+  "KFGO - 790 AM - Fargo": "LR",
+  "Daily Mirror": "LL",
+  "Off The Press": "R",
+  "Livemint": "C",
+  "MoneyWeek": "NR",
+  "Naked Capitalism": "LL",
+  "Jacobin": "L",
+  "Times of Malta": "C",
+  "The Local France": "LL",
+  "Dawn": "LL",
+  "Android Authority": "NR",
+  "9to5Mac": "NR",
+  "ZDNET": "C",
+  "CNET": "C",
+  "The Hacker News": "NR",
+  "Daily Express": "R",
+  "Belfast Live": "C",
+  "Metro": "LL",
+  "Belfast Telegraph": "NR",
+  "The Sun - Nigeria": "LR",
+  "Guido Fawkes": "R",
+  "The Herald": "LL",
+  "Manchester Evening News": "LL",
+  "Hello Magazine": "C",
+  "Birmingham Mail": "LL",
+  "The Week UK": "L",
+  "9to5Google": "NR",
+  "Mother Jones": "LL",
+  "MacRumors": "NR",
+  "The New American": "R",
+  "Inside Climate News": "LL",
+  "New York Observer": "LR",
+  "Space.com": "S",
+  "Eos": "NR",
+  "How-To Geek": "C",
+  "Oilprice.com": "C",
+  "Medical Xpress": "S",
+  "MarketBeat": "C",
+  "The Next Web": "LL",
+  "The Rio Times": "LR",
+  "CoinDesk": "NR",
+  "The Block": "NR",
+  "Nautilus": "S",
+  "Big Think": "C",
+  "Toledo Blade": "LR",
+  "Mexico News Daily": "LL",
+  "New York Post": "LR",
+  "The Jerusalem Post": "LR",
+  "Mongabay": "LL",
+  "RNZ": "C",
+  "US Top News and Analysis": "LL",
+  "Institute for Government": "P",
+  "Toronto Sun": "R",
+  "This is Money": "LR",
+  "Benzinga": "C",
+  "Kiplinger": "C",
+  "Haaretz": "L",
+  "Derbyshire Live": "C",
+  "DublinLive": "C",
+  "WITI - FOX 6 - Milwaukee": "C",
+  "Bristol Post": "C",
+  "WOFL Fox 35 Orlando": "C",
+  "PlymouthLive": "C",
+  "Latest Science News -- ScienceDaily": "S",
+  "ABC7 New York": "C",
+  "Cointelegraph": "NR",
+  "Forbes": "C",
+  "Freightwaves": "NR",
+  "ONS": "P",
+  "Retail Gazette": "NR",
+  "SecurityWeek": "NR",
+  "ABC7chicago.com": "C",
+  "Indian Express": "LL",
+  "Premium Times": "LL",
+  "UnHerd": "LR",
+  "Powerline": "R",
+  "Mashable": "L",
+  "PCWorld": "NR",
+  "Irish Sun": "R",
+  "Seeking Alpha": "LR",
+  "Money Crashers": "C",
+  "SomersetLive": "C",
+  "Liverpool Echo": "C",
+  "Hull Daily Mail": "C",
+  "North Wales Live": "C",
+  "Gloucestershire Live": "C",
+  "Leicester Mercury": "LR",
+  "Spiked Magazine": "R",
+  "Electrek": "LL",
+  "InsideEVs": "LL",
+  "Motley Fool UK": "NR",
+  "Economic Times": "LR",
+  "Business Insider": "LL",
+  "Resolution Foundation": "NR",
+  "VnExpress International": "NR",
+  "Scroll.in": "LL",
+  "Time": "LL",
+  "Grist": "LL",
+  "Daily Maverick": "C",
+  "Environment + Energy – The Conversation": "C",
+  "The Scotsman": "C",
+  "The Register": "C",
+  "Finextra": "C",
+  "Smithsonian Magazine": "S",
+  "Computer Weekly": "NR",
+  "Tech.eu": "NR",
+  "Page Six": "LR",
+  "WTVT - Fox 13 - Tampa Bay": "C",
+  "Interesting Engineering": "S",
+  "Newstalk ZB": "LR",
+  "Iran International": "NR",
+  "LeedsLive": "C",
+  "Pulse": "NR",
+  "Retail Dive": "C",
+  "WNYW - Fox 5 -New York": "C",
+  "Mental Floss": "C",
+  "WPIX 11": "C",
+  "Winnipeg Free Press": "C",
+  "Las Vegas Review Journal": "LR",
+  "Colorado Springs Gazette": "LR",
+  "Manchester Union leader": "LR",
+  "KUSI-TV": "C",
+  "TechRadar": "NR",
+  "WTTG - Fox 5 - DC": "C",
+  "The Federalist": "R",
+  "Twitchy": "R",
+  "Bearing Arms": "R",
+  "Fortune": "LR",
+  "Newsweek": "LR",
+  "GeekWire": "C",
+  "The Guardian US": "LL",
+  "American Council on Science and Health (ACSH)": "LR",
+  "KSAZ - Fox 10 Phoenix": "C",
+  "Stoke-On-Trent Live": "C",
+  "Universe Today": "S",
+  "Irish Examiner": "LL",
+  "The Bulwark": "LR",
+  "The Conversation": "C",
+  "Hacker News": "LL",
+  "MakeUseOf": "C",
+  "Newsbusters": "R",
+  "Organiser": "R",
+  "The Record": "NR",
+  "Glasgow Live": "C",
+  "Villages-News": "LR",
+  "KDFW - Fox 4 - Dallas-Fort Worth": "C",
+  "Williamsport Sun-Gazette": "LR",
+  "Jewish News Syndicate": "LR",
+  "Independent Online": "C",
+  "GOV.UK": "P",
+  "Bangkok Post": "LR",
+  "WAGA - Fox 5 - Atlanta": "C",
+  "We Got This Covered": "C",
+  "Yonhap": "NR",
+  "B92": "R",
+  "Philippine Daily Inquirer": "LL",
+  "Denver Gazette": "LR",
+  "Nation (Kenya)": "LL",
+  "Press Gazette": "C",
+  "Christian Science Monitor": "C",
+  "Politico": "LL",
+  "Politics.co.uk": "LL",
+  "Edinburgh Live": "C",
+  "Marginal Revolution": "LR",
+  "MyLondon": "C",
+  "Carbon Brief": "S",
+  "404 Media": "LL",
+  "Visual Capitalist": "C",
+  "ScienceAlert": "S",
+  "Science News": "S",
+  "New Statesman": "L",
+  "Reason": "LR",
+  "Popular Mechanics": "S",
+  "Foreign Affairs": "C",
+  "STAT": "LL",
+  "Android Police": "NR",
+  "The New Yorker": "L",
+  "The Atlantic": "LL",
+  "WJBK - Fox 2 - Detroit": "C",
+  "The Pour Over": "LR",
+  "Novaya Gazeta Europe": "NR",
+  "ConservativeHome": "LR",
+  "NHS England": "P",
+  "Nursing Times": "NR",
+  "American Institute for Economic Research": "LR",
+  "Physics World": "NR",
+  "cybersecurity | TechCrunch": "LL",
+  "Western Standard": "R",
+  "Construction News": "NR",
+  "Wolf Street": "C",
+  "Supply Chain Dive": "C",
+  "Sifted": "NR",
+  "The Jewish Press": "LR"
+ },
+ "QUESTIONABLE": [
+  "Breitbart",
+  "Economic Times",
+  "Fox News",
+  "GB News",
+  "Hindustan Times",
+  "NDTV",
+  "The Federalist"
+ ],
+ "COVERAGE": {
+  "rio-tinto-sets-stage-multibillion-dollar-copper": [
+   [
+    "Bloomberg",
+    "14 Dec",
+    "https://www.bloomberg.com/news/articles/2026-12-14/rio-tinto-sells-infrastructure-assets-for-more-than-6-billion",
+    "Rio Tinto Signs Power, Boron Deals to Raise Over $6 Billion"
+   ],
+   [
+    "The West Australian",
+    "14 Dec",
+    "https://thewest.com.au/business/mining/rio-tinto-ceo-simon-trott-eyes-more-cost-cuts-as-miner-signs-53b-pilbara-power-infrastructure-deal-c-23296784",
+    "Rio Tinto CEO Simon Trott eyes more cost cuts as miner signs $5.3b Pilbara power infrastructure deal"
+   ],
+   [
+    "Financial Times",
+    "14 Dec",
+    "https://www.ft.com/content/ae7c9005-435a-445a-8f85-6f9682b3294c?syn-25a6b1a6=1",
+    "Rio Tinto raises $7bn to turbocharge copper investment"
+   ],
+   [
+    "Evening Standard",
+    "14 Dec",
+    "https://www.standard.co.uk/news/uk/rio-tinto-london-sydney-shares-press-association-b1308913.html",
+    "Mining firm Rio Tinto strikes three sale deals to raise £5.45bn"
+   ],
+   [
+    "Belfast Telegraph",
+    "14 Dec",
+    "https://www.belfasttelegraph.co.uk/business/uk-world/mining-firm-rio-tinto-strikes-three-sale-deals-to-raise-5.45bn/a/166106556.html",
+    "Mining firm Rio Tinto strikes three sale deals to raise £5.45bn"
+   ],
+   [
+    "The Wall Street Journal",
+    "14 Dec",
+    "https://www.wsj.com/business/rio-tinto-expects-higher-output-of-iron-ore-copper-in-2027-343bd5ec?mod=rss_markets_main",
+    "Rio Tinto Expects to Raise Iron Ore, Copper Output Next Year"
+   ],
+   [
+    "City AM",
+    "14 Dec",
+    "https://www.cityam.com/rio-tinto-shares-jump-amid-copper-drive/",
+    "Rio Tinto shares jump after £9bn portfolio shake-up"
+   ],
+   [
+    "CNBC",
+    "14 Dec",
+    "https://www.cnbc.com/2026/12/14/rio-tinto-copper-investment-ai-data-centers-simon-trott.html",
+    "Rio Tinto bets $4 billion on copper growth despite AI jitters"
+   ],
+   [
+    "The Globe and Mail",
+    "14 Dec",
+    "https://www.theglobeandmail.com/business/article-rio-tinto-copper-production-capital/",
+    "Rio Tinto plans to ramp up copper production after unlocking US$12-billion in capital"
+   ],
+   [
+    "Benzinga",
+    "14 Dec",
+    "https://www.benzinga.com/markets/large-cap/26/12/64112901/rio-tinto-sets-stage-for-multibillion-dollar-copper-expansion",
+    "Rio Tinto Sets Stage for Multibillion-Dollar Copper Expansion"
+   ]
+  ],
+  "earthquake-northwest-china-kills-least-61-damages": [
+   [
+    "Hindustan Times",
+    "14 Dec",
+    "https://www.hindustantimes.com/world-news/14-killed-in-china-after-5-8-magnitude-earthquake-strikes-gansu-region-101797210565156.html",
+    "61 killed, several injured as 5.8 magnitude earthquake strikes China’s Gansu region"
+   ],
+   [
+    "Indian Express",
+    "14 Dec",
+    "https://indianexpress.com/article/world/many-dead-injured-as-strong-earthquake-strikes-chinas-gansu-province-latest-11004547/",
+    "61 killed, dozens injured as 5.8 magnitude earthquake jolts China’s Gansu"
+   ],
+   [
+    "KSTP-TV",
+    "14 Dec",
+    "https://kstp.com/ap-top-news/ap-top-news-international/strong-earthquake-in-northwest-china-kills-at-least-62-as-rescuers-largely-complete-their-search/",
+    "Strong earthquake in northwest China kills at least 62 as rescuers largely complete their search"
+   ],
+   [
+    "The Express Tribune",
+    "14 Dec",
+    "https://tribune.com.pk/story/2645511/earthquake-in-northwest-china-kills-at-least-61-damages-thousands-of-houses",
+    "Earthquake in northwest China kills at least 61, damages thousands of houses"
+   ],
+   [
+    "7NEWS",
+    "14 Dec",
+    "https://7news.com.au/weather/earthquakes/more-than-a-dozen-dead-after-magnitude-58-earthquake-strikes-chinas-gansu-province-c-23295087",
+    "At least 61 dead after magnitude 5.8 earthquake strikes China’s Gansu province"
+   ],
+   [
+    "VnExpress International",
+    "14 Dec",
+    "https://e.vnexpress.net/news/news/environment/death-toll-from-china-quake-rises-to-61-5155795.html",
+    "Death toll from China quake rises to 61"
+   ],
+   [
+    "RNZ",
+    "14 Dec",
+    "https://www.rnz.co.nz/news/world/3208764/earthquake-in-northwest-china-kills-39-state-media-reports",
+    "Earthquake in northwest China kills dozens, state media reports"
+   ],
+   [
+    "Off The Press",
+    "14 Dec",
+    "https://offthepress.com/r/192704?c=rss",
+    "Earthquake in northwestern China kills more than 3 dozen people"
+   ],
+   [
+    "Euronews",
+    "14 Dec",
+    "https://www.euronews.com/2026/12/14/powerful-58-magnitude-earthquake-kills-at-least-39-people-in-chinas-northwestern-gansu-pro",
+    "Powerful 5.8 magnitude earthquake kills at least 61 people in China's northwestern Gansu province"
+   ],
+   [
+    "Daily Maverick",
+    "14 Dec",
+    "https://www.dailymaverick.co.za/article/2026-12-14-earthquake-in-northwest-china-kills-14-state-media-reports/",
+    "Earthquake in northwest China kills 14, state media reports"
+   ],
+   [
+    "RTÉ News",
+    "14 Dec",
+    "https://www.rte.ie/news/asia/2026/1214/1602793-china-earthquake/",
+    "Earthquake kills 62, injures 129 in China's northwest"
+   ],
+   [
+    "Japan Times",
+    "14 Dec",
+    "https://www.japantimes.co.jp/news/2026/12/14/asia-pacific/earthquake-in-northwest-china/",
+    "China’s deadliest earthquake of 2026 kills dozens in Gansu province"
+   ],
+   [
+    "France 24",
+    "14 Dec",
+    "https://www.france24.com/en/asia-pacific/20261214-39-dead-powerful-earthquake-north-western-china",
+    "🔴 More than 60 people dead in 5.4 magnitude earthquake in northwestern China"
+   ],
+   [
+    "Bangkok Post",
+    "14 Dec",
+    "https://www.bangkokpost.com/world/3372205/china-earthquake-kills-61-injures-121",
+    "China earthquake kills 61, injures 121"
+   ],
+   [
+    "NPR",
+    "14 Dec",
+    "https://www.npr.org/2026/12/14/nx-s1-6077987/earthquake-northwest-china",
+    "Earthquake in China kills at least 62 as rescuers search in freezing temperatures"
+   ],
+   [
+    "The Journal",
+    "14 Dec",
+    "https://www.thejournal.ie/earthquake-in-mountainous-area-of-china-kills-at-least-61-people-7257617-Dec2026/",
+    "Earthquake strikes mountains in China, killing at least 61 people and injuring 121"
+   ],
+   [
+    "The Hindu",
+    "14 Dec",
+    "https://www.thehindu.com/news/international/many-people-dead-in-china-earthquake-death-toll/article71812676.ece",
+    "61 killed as 5.8-magnitude earthquake jolts China’s Gansu Province"
+   ],
+   [
+    "Dawn",
+    "14 Dec",
+    "https://www.dawn.com/news/2051146/54-magnitude-earthquake-in-northwestern-china-kills-61-injures-121",
+    "5.4-magnitude earthquake in northwestern China kills 61, injures 121"
+   ],
+   [
+    "Times of Malta",
+    "14 Dec",
+    "https://timesofmalta.com/article/china-earthquake-kills-61-injures-121.1138549",
+    "China earthquake kills 61, injures 121"
+   ],
+   [
+    "Washington Post",
+    "14 Dec",
+    "https://www.washingtonpost.com/world/2026/12/14/deadly-earthquake-kills-least-61-northwest-china/",
+    "Earthquake kills at least 61 in northwest China"
+   ],
+   [
+    "BBC News",
+    "14 Dec",
+    "https://www.bbc.co.uk/news/videos/c98r7638km4eo?at_medium=RSS&at_campaign=rss",
+    "Scores killed as earthquake strikes mountainous Chinese region"
+   ],
+   [
+    "Al Jazeera English",
+    "14 Dec",
+    "https://www.aljazeera.com/news/2026/12/14/china-earthquake-kills-at-least-61-why-gansu-region-is-so-vulnerable?traffic_source=rss",
+    "China earthquake kills at least 61: Why Gansu region is so vulnerable"
+   ],
+   [
+    "Belfast Telegraph",
+    "14 Dec",
+    "https://www.belfasttelegraph.co.uk/news/world-news/earthquake-in-north-west-china-kills-at-least-62-as-rescuers-continue-search/a/166109887.html",
+    "Earthquake in north-west China kills at least 62 as rescuers continue search"
+   ],
+   [
+    "WJW - Cleveland News",
+    "14 Dec",
+    "https://fox8.com/news/strong-earthquake-in-northwest-china-kills-at-least-62-as-rescuers-search-in-freezing-temperatures/",
+    "Strong earthquake in northwest China kills at least 62 as rescuers search in freezing temperatures"
+   ],
+   [
+    "Fox News",
+    "14 Dec",
+    "https://www.foxnews.com/world/china-earthquake-kills-dozens-gansu-province-rescue-efforts",
+    "Deadly earthquake rocks northwestern China, killing at least 61 as rescuers brave freezing temperatures"
+   ],
+   [
+    "Daily Mail",
+    "14 Dec",
+    "https://www.dailymail.com/news/article-16367435/Dozens-dead-China-earthquake-destroys-homes.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+    "Dozens dead in China after powerful earthquake destroys 'more than 6,000 homes' - as desperate search and rescue mission underway"
+   ],
+   [
+    "Times of India",
+    "14 Dec",
+    "https://timesofindia.indiatimes.com/world/china/like-a-giant-block-of-iron-dropping-videos-show-shattered-buildings-in-china-streets-buried-in-debris/articleshow/136725411.cms",
+    "'Like a giant block of iron dropping': Aftermath of deadly China earthquake- videos"
+   ],
+   [
+    "CBS News",
+    "14 Dec",
+    "https://www.cbsnews.com/news/gansu-china-deadly-earthquake/",
+    "At least 62 killed in strong earthquake in China"
+   ],
+   [
+    "The Guardian",
+    "14 Dec",
+    "https://www.theguardian.com/world/2026/dec/14/china-earthquake-kills-gansu-rescuers-race-to-find-survivors-in-sub-zero-temperatures",
+    "China earthquake kills at least 62 as rescuers race to find survivors in sub-zero temperatures"
+   ],
+   [
+    "ABC7chicago.com",
+    "14 Dec",
+    "https://abc7chicago.com/story/54-magnitude-earthquake-northwest-china-kills-least-39-people/20159573/",
+    "5.4-magnitude earthquake in northwest China kills at least 62 as rescuers search in freezing temperatures"
+   ],
+   [
+    "ABC7 New York",
+    "14 Dec",
+    "https://abc7ny.com/story/54-magnitude-earthquake-northwest-china-kills-least-39-people/20159573/",
+    "5.4-magnitude earthquake in northwest China kills at least 62 as rescuers search in freezing temperatures"
+   ],
+   [
+    "KABC - Los Angeles News",
+    "14 Dec",
+    "https://abc7.com/story/54-magnitude-earthquake-northwest-china-kills-least-39-people/20159573/",
+    "5.4-magnitude earthquake in northwest China kills at least 62 as rescuers search in freezing temperatures"
+   ],
+   [
+    "PBS NewsHour",
+    "14 Dec",
+    "https://www.pbs.org/newshour/world/strong-earthquake-in-northwest-china-kills-at-least-62-as-rescuers-search-in-freezing-temperatures",
+    "Strong earthquake in northwest China kills at least 62 as rescuers search in freezing temperatures"
+   ],
+   [
+    "The Citizen",
+    "14 Dec",
+    "https://www.citizen.co.za/news/news-world/earthquake-kills-62-injures-129-in-chinas-freezing-northwest/",
+    "Earthquake kills 62, injures 129 in China’s freezing northwest"
+   ],
+   [
+    "NBC News",
+    "14 Dec",
+    "https://www.today.com/video/earthquake-in-northwest-china-leaves-more-than-60-dead-275221573652",
+    "Earthquake in Northwest China Leaves More Than 60 Dead"
+   ],
+   [
+    "The New York Times",
+    "14 Dec",
+    "https://www.nytimes.com/2026/12/14/world/asia/china-earthquake-gansu.html",
+    "Earthquake in Northwest China Kills at Least 62"
+   ],
+   [
+    "Washington's Top News (WTOP)",
+    "14 Dec",
+    "https://wtop.com/world/2026/12/strong-earthquake-hits-chinas-gansu-province-killing-at-least-14/",
+    "Strong earthquake in northwest China kills at least 62 as rescuers largely complete their search"
+   ],
+   [
+    "End Time Headlines",
+    "14 Dec",
+    "https://endtimeheadlines.org/2026/12/strong-earthquake-in-china-kills-dozens-and-injures-more-than-100/",
+    "Strong earthquake in China kills dozens, and injures more than 100"
+   ]
+  ],
+  "british-mps-urge-home-secretary-review-prince": [
+   [
+    "Sky News",
+    "13 Dec",
+    "https://news.sky.com/story/cross-party-mps-urge-home-secretary-to-intervene-over-prince-harrys-security-13623507",
+    "Cross-party MPs urge home secretary to intervene over Prince Harry's security"
+   ],
+   [
+    "BBC News",
+    "14 Dec",
+    "https://www.bbc.co.uk/news/articles/cm1j645ed4z0o?at_medium=RSS&at_campaign=rss",
+    "MPs urge home secretary to 'urgently review' Prince Harry's family security"
+   ],
+   [
+    "Daily Mail",
+    "14 Dec",
+    "https://www.dailymail.com/news/royals/article-16366767/Home-Secretary-urgent-review-Prince-Harry-security-cross-party-politicians.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+    "Home Secretary 'is urged to urgently review Prince Harry's security' by group of cross-party politicians"
+   ],
+   [
+    "Evening Standard",
+    "14 Dec",
+    "https://www.standard.co.uk/news/politics/nigel-farage-home-secretary-mps-shabana-mahmood-b1308897.html",
+    "MPs urge Home Secretary to ‘personally and urgently’ review Harry’s security"
+   ],
+   [
+    "The Guardian",
+    "14 Dec",
+    "https://www.theguardian.com/uk-news/2026/dec/14/prince-harry-security-mps-shabana-mahmood",
+    "Group of MPs urge Mahmood to review Prince Harry security arrangements"
+   ],
+   [
+    "Winnipeg Free Press",
+    "14 Dec",
+    "https://www.winnipegfreepress.com/arts-and-life/entertainment/2026/12/14/british-mps-ask-home-secretary-to-review-prince-harrys-police-protection-denial",
+    "British MPs ask home secretary to review Prince Harry’s police protection denial"
+   ],
+   [
+    "CityNews Toronto",
+    "14 Dec",
+    "https://toronto.citynews.ca/2026/12/14/british-mps-ask-home-secretary-to-review-prince-harrys-police-protection-denial/",
+    "British MPs ask home secretary to review Prince Harry’s police protection denial"
+   ],
+   [
+    "Washington's Top News (WTOP)",
+    "14 Dec",
+    "https://wtop.com/world/2026/12/british-mps-ask-home-secretary-to-review-prince-harrys-police-protection-denial/",
+    "British MPs ask home secretary to review Prince Harry’s police protection denial"
+   ]
+  ],
+  "monzo-raises-500m-9-4b-valuation-expand": [
+   [
+    "City AM",
+    "14 Dec",
+    "https://www.cityam.com/monzo-bags-valuation-of-9-4bn-in-fresh-funding-injection/",
+    "Monzo bags valuation of $9.4bn in fresh funding injection"
+   ],
+   [
+    "Sifted",
+    "14 Dec",
+    "https://sifted.eu/articles/monzo-funding-round-500/",
+    "Monzo raises $500m at $9.4bn valuation"
+   ],
+   [
+    "Techmeme",
+    "14 Dec",
+    "https://www.techmeme.com/261214/p17#a261214p17",
+    "UK neobank Monzo raised $500M led by DE Shaw at a $9.4B valuation, up from $5.9B in October 2024, to expand in Europe, and says it now has 17M customers (Lawrence White/Reuters)"
+   ],
+   [
+    "Tech.eu",
+    "14 Dec",
+    "https://tech.eu/2026/12/14/monzos-valuation-jumps-to-94bn-as-it-raises-500m/",
+    "Monzo’s valuation jumps to $9.4B as it raises $500M"
+   ],
+   [
+    "Evening Standard",
+    "14 Dec",
+    "https://www.standard.co.uk/business/business-news/monzo-spain-ireland-brazilian-american-express-b1308970.html",
+    "Monzo valuation jumps to £7.2bn with fresh funding round"
+   ],
+   [
+    "Belfast Telegraph",
+    "14 Dec",
+    "https://www.belfasttelegraph.co.uk/business/uk-world/monzo-valuation-jumps-to-7.2bn-with-fresh-funding-round/a/166125594.html",
+    "Monzo valuation jumps to £7.2bn with fresh funding round"
+   ],
+   [
+    "The Next Web",
+    "14 Dec",
+    "https://thenextweb.com/news/monzo-500m-funding-9-4b-valuation-europe",
+    "Monzo raises $500M at a $9.4B valuation to fund its European push"
+   ]
+  ],
+  "lee-majors-star-six-million-dollar-man": [
+   [
+    "Citizen Free Press",
+    "13 Dec",
+    "https://citizenfreepress.com/breaking/intro-and-closing-for-six-million-dollar-man/",
+    "Intro and closing for Six Million Dollar Man."
+   ],
+   [
+    "Breitbart",
+    "13 Dec",
+    "https://www.breitbart.com/entertainment/2026/12/13/lee-majors-star-of-the-six-million-dollar-man-dies-at-87/",
+    "Lee Majors, Star of ‘The Six Million Dollar Man,’ Dies at 87"
+   ],
+   [
+    "KTLA",
+    "13 Dec",
+    "https://ktla.com/entertainment/lee-majors-of-the-six-million-dollar-man-and-the-fall-guy-dies-at-87/",
+    "Lee Majors of 'The Six Million Dollar Man' and 'The Fall Guy' dies at 87"
+   ],
+   [
+    "WGN News",
+    "13 Dec",
+    "https://wgntv.com/news/the-weekender/ap-lee-majors-star-of-the-six-million-dollar-man-and-the-fall-guy-dies-at-87/",
+    "Lee Majors, star of 'The Six Million Dollar Man' and 'The Fall Guy,' dies at 87"
+   ],
+   [
+    "WFLA - Tampa Bay",
+    "13 Dec",
+    "https://www.wfla.com/news/national/lee-majors-star-of-the-six-million-dollar-man-and-the-fall-guy-dies-at-87/",
+    "Lee Majors, star of 'The Six Million Dollar Man' and 'The Fall Guy,' dies at 87"
+   ],
+   [
+    "Las Vegas Review Journal",
+    "13 Dec",
+    "https://www.reviewjournal.com/news/nation-and-world/lee-majors-star-of-the-six-million-dollar-man-and-the-fall-guy-dies-at-87-3926496/",
+    "Lee Majors, star of ‘The Six Million Dollar Man’ and ‘The Fall Guy,’ dies at 87"
+   ],
+   [
+    "WJW - Cleveland News",
+    "13 Dec",
+    "https://fox8.com/news/actor-lee-majors-star-of-the-six-million-dollar-man-and-the-fall-guy-dead-at-87/",
+    "Actor Lee Majors, star of 'The Six Million Dollar Man' and 'The Fall Guy' dead at 87"
+   ],
+   [
+    "KUSI-TV",
+    "13 Dec",
+    "https://fox5sandiego.com/news/lee-majors-of-the-six-million-dollar-man-and-the-fall-guy-dies-at-87/",
+    "Lee Majors of 'The Six Million Dollar Man' and 'The Fall Guy' dies at 87"
+   ],
+   [
+    "Sky News",
+    "13 Dec",
+    "https://news.sky.com/story/lee-majors-star-of-the-six-million-dollar-man-dies-aged-87-13623398",
+    "Lee Majors, star of The Six Million Dollar Man, dies aged 87"
+   ],
+   [
+    "The Guardian",
+    "13 Dec",
+    "https://www.theguardian.com/us-news/2026/dec/13/lee-majors-star-the-six-million-dollar-man-dies",
+    "Lee Majors, star of The Six Million Dollar Man and The Fall Guy, dies aged 87"
+   ],
+   [
+    "The Herald",
+    "13 Dec",
+    "https://www.heraldscotland.com/news/26814357.lee-majors-fall-guy-bionic-man-star-dies-aged-87/?ref=rss",
+    "Lee Majors, star of The Fall Guy and The Six Million Dollar Man, dies aged 87"
+   ],
+   [
+    "E! News",
+    "13 Dec",
+    "https://www.eonline.com/news/1438800/lee-majors-dead-six-million-dollar-man-and-fall-guy-star-was-87?cmpid=rss-syndicate-genericrss-us-top_stories",
+    "Lee Majors, Six Million Dollar Man and Fall Guy Star, Dead at 87"
+   ],
+   [
+    "North Wales Live",
+    "13 Dec",
+    "https://www.dailypost.co.uk/news/north-wales-news/six-million-dollar-man-star-35050365",
+    "The Six Million Dollar Man star Lee Majors has died, aged 87"
+   ],
+   [
+    "Belfast Live",
+    "13 Dec",
+    "https://www.belfastlive.co.uk/news/uk-world-news/lee-majors-star-fall-guy-35050387",
+    "Lee Majors, star of The Fall Guy and The Six Million Dollar Man, dies aged 87"
+   ],
+   [
+    "Gizmodo",
+    "13 Dec",
+    "https://gizmodo.com/rip-the-fall-guy-stars-lee-majors-and-al-leong-2000852163",
+    "RIP ‘The Fall Guy’ Stars Lee Majors and Al Leong"
+   ],
+   [
+    "PBS NewsHour",
+    "13 Dec",
+    "https://www.pbs.org/newshour/arts/lee-majors-star-of-the-six-million-dollar-man-and-the-fall-guy-dies-at-87",
+    "Lee Majors, star of 'The Six Million Dollar Man' and 'The Fall Guy,' dies at 87"
+   ],
+   [
+    "RTÉ News",
+    "13 Dec",
+    "https://www.rte.ie/entertainment/2026/1213/1602762-the-fall-guy-star-lee-majors-dies-aged-87/",
+    "The Fall Guy star Lee Majors dies aged 87"
+   ],
+   [
+    "Twitchy",
+    "13 Dec",
+    "https://twitchy.com/gordon-k/2026/12/13/rip-lee-majors-n2435351",
+    "RIP: Lee Majors Passed Away at 87"
+   ],
+   [
+    "7NEWS",
+    "13 Dec",
+    "https://7news.com.au/entertainment/lee-majors-prolific-us-actor-of-the-fall-guy-and-the-six-million-dollar-man-dies-aged-87-c-23293798",
+    "Lee Majors, prolific US actor of The Fall Guy and The Six Million Dollar Man dies aged 87"
+   ],
+   [
+    "NBC News",
+    "13 Dec",
+    "https://www.nbcnews.com/news/obituaries/lee-majors-star-six-million-dollar-man-dies-87-rcna614302",
+    "Lee Majors, star of ‘Six Million Dollar Man,’ dies at 87"
+   ],
+   [
+    "RedState",
+    "14 Dec",
+    "https://redstate.com/jenniferoo/2026/12/13/six-million-dollar-man-and-fall-guy-actor-producer-lee-majors-dead-at-87-n2210447",
+    "Six Million Dollar Man and Fall Guy Actor-Producer Lee Majors, Dead at 87"
+   ],
+   [
+    "HuffPost UK",
+    "14 Dec",
+    "https://www.huffingtonpost.co.uk/entry/lee-majors-actor-dies-aged-87_uk_6b1fa2f3e4b0a3b641e8d5c8",
+    "Television Icon Lee Majors Has Died, Aged 87"
+   ],
+   [
+    "Daily Mail",
+    "14 Dec",
+    "https://www.dailymail.com/tvshowbiz/article-16366853/Six-Million-Dollar-wife-rudest-Lee-Majors-Farrah-Fawcett.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+    "Lee Majors: Unapologetically arrogant Six Million Dollar Man whose wife Farrah Fawcett called him 'the rudest guy I've ever met'"
+   ],
+   [
+    "Hello Magazine",
+    "14 Dec",
+    "https://www.hellomagazine.com/celebrities/940725/six-million-dollar-man-lee-majors-last-public-appearance-co-star-lindsay-wagner/",
+    "Last photo of Six Million Dollar Man star Lee Majors before heartbreaking death"
+   ]
+  ],
+  "eu-imposes-sanctions-iranian-cyber-unit-linked": [
+   [
+    "CityNews Toronto",
+    "14 Dec",
+    "https://toronto.citynews.ca/2026/12/14/eu-slaps-sanctions-on-iranian-state-actors-linked-to-cyberattacks-on-supermarkets/",
+    "EU slaps sanctions on Iranian state actors linked to cyberattacks on supermarkets"
+   ],
+   [
+    "CityNews Edmonton",
+    "14 Dec",
+    "https://edmonton.citynews.ca/2026/12/14/eu-slaps-sanctions-on-iranian-state-actors-linked-to-cyberattacks-on-supermarkets/",
+    "EU slaps sanctions on Iranian state actors linked to cyberattacks on supermarkets"
+   ],
+   [
+    "CityNews Halifax",
+    "14 Dec",
+    "https://halifax.citynews.ca/2026/12/14/eu-slaps-sanctions-on-iranian-state-actors-linked-to-cyberattacks-on-supermarkets/",
+    "EU slaps sanctions on Iranian state actors linked to cyberattacks on supermarkets"
+   ],
+   [
+    "CityNews Vancouver",
+    "14 Dec",
+    "https://vancouver.citynews.ca/2026/12/14/eu-slaps-sanctions-on-iranian-state-actors-linked-to-cyberattacks-on-supermarkets/",
+    "EU slaps sanctions on Iranian state actors linked to cyberattacks on supermarkets"
+   ],
+   [
+    "CityNews - Winnipeg",
+    "14 Dec",
+    "https://winnipeg.citynews.ca/2026/12/14/eu-slaps-sanctions-on-iranian-state-actors-linked-to-cyberattacks-on-supermarkets/",
+    "EU slaps sanctions on Iranian state actors linked to cyberattacks on supermarkets"
+   ],
+   [
+    "CityNews Montreal",
+    "14 Dec",
+    "https://montreal.citynews.ca/2026/12/14/eu-slaps-sanctions-on-iranian-state-actors-linked-to-cyberattacks-on-supermarkets/",
+    "EU slaps sanctions on Iranian state actors linked to cyberattacks on supermarkets"
+   ],
+   [
+    "CityNews Kitchener",
+    "14 Dec",
+    "https://kitchener.citynews.ca/2026/12/14/eu-slaps-sanctions-on-iranian-state-actors-linked-to-cyberattacks-on-supermarkets/",
+    "EU slaps sanctions on Iranian state actors linked to cyberattacks on supermarkets"
+   ],
+   [
+    "CityNews Ottawa",
+    "14 Dec",
+    "https://ottawa.citynews.ca/2026/12/14/eu-slaps-sanctions-on-iranian-state-actors-linked-to-cyberattacks-on-supermarkets/",
+    "EU slaps sanctions on Iranian state actors linked to cyberattacks on supermarkets"
+   ],
+   [
+    "CityNews Calgary",
+    "14 Dec",
+    "https://calgary.citynews.ca/2026/12/14/eu-slaps-sanctions-on-iranian-state-actors-linked-to-cyberattacks-on-supermarkets/",
+    "EU slaps sanctions on Iranian state actors linked to cyberattacks on supermarkets"
+   ],
+   [
+    "Euractiv",
+    "14 Dec",
+    "https://www.rapporteur.com/news/eu-sanctions-iran-over-supermarket-cyberattacks/",
+    "EU sanctions Iran over supermarket cyberattacks"
+   ],
+   [
+    "The Straits Times",
+    "14 Dec",
+    "https://www.straitstimes.com/world/europe/eu-adopts-sanctions-against-iran-over-french-supermarket-cyber-attack",
+    "EU adopts sanctions against Iran over French supermarket cyber attack"
+   ],
+   [
+    "Al-Monitor",
+    "14 Dec",
+    "https://www.al-monitor.com/originals/2026/12/eu-adopts-sanctions-against-iran-over-french-supermarket-cyber-attack",
+    "EU adopts sanctions against Iran over French supermarket cyber attack"
+   ],
+   [
+    "The Jerusalem Post",
+    "14 Dec",
+    "https://www.jpost.com/middle-east/iran-news/article-918143",
+    "EU adopts sanctions against Iran over French supermarket cyber attack"
+   ],
+   [
+    "Times of India",
+    "14 Dec",
+    "https://timesofindia.indiatimes.com/world/europe/eu-sanctions-iranian-cyber-unit-commanders-over-french-supermarket-cyberattacks/articleshow/136725980.cms",
+    "EU sanctions Iranian cyber unit, commanders over French supermarket cyberattacks"
+   ],
+   [
+    "France 24",
+    "14 Dec",
+    "https://www.france24.com/en/europe/20261214-eu-slaps-sanctions-on-iranian-cyber-unit-over-european-supermarket-freezer-attacks",
+    "🔴 EU slaps sanctions on Iranian cyber unit over European supermarket freezer attacks"
+   ],
+   [
+    "The Hindu",
+    "14 Dec",
+    "https://www.thehindu.com/news/international/french-supermarket-cyber-attack-eu-adopts-sanctions-against-iran/article71813958.ece",
+    "French supermarket cyber attack: EU adopts sanctions against Iran"
+   ],
+   [
+    "The Journal",
+    "14 Dec",
+    "https://www.thejournal.ie/eu-sanctions-iran-cyberattack-supermarkets-7258032-Dec2026/",
+    "EU sanctions Iranian state actors over supermarket fridge hacks"
+   ]
+  ],
+  "paul-martin-canadas-21st-prime-minister-dies": [
+   [
+    "CityNews Edmonton",
+    "13 Dec",
+    "https://edmonton.citynews.ca/2026/12/13/former-canadian-prime-minister-paul-martin-dead-at-88/",
+    "Paul Martin, Canada’s 21st prime minister, is dead at 88"
+   ],
+   [
+    "CityNews Halifax",
+    "13 Dec",
+    "https://halifax.citynews.ca/2026/12/13/former-canadian-prime-minister-paul-martin-dead-at-88/",
+    "Paul Martin, Canada’s 21st prime minister, is dead at 88"
+   ],
+   [
+    "CityNews Vancouver",
+    "13 Dec",
+    "https://vancouver.citynews.ca/2026/12/13/former-canadian-prime-minister-paul-martin-dead-at-88/",
+    "Paul Martin, Canada’s 21st prime minister, is dead at 88"
+   ],
+   [
+    "CityNews - Winnipeg",
+    "13 Dec",
+    "https://winnipeg.citynews.ca/2026/12/13/former-canadian-prime-minister-paul-martin-dead-at-88/",
+    "Paul Martin, Canada’s 21st prime minister, is dead at 88"
+   ],
+   [
+    "CityNews Ottawa",
+    "13 Dec",
+    "https://ottawa.citynews.ca/2026/12/13/former-canadian-prime-minister-paul-martin-dead-at-88/",
+    "Paul Martin, Canada’s 21st prime minister, is dead at 88"
+   ],
+   [
+    "CityNews Calgary",
+    "13 Dec",
+    "https://calgary.citynews.ca/2026/12/13/former-canadian-prime-minister-paul-martin-dead-at-88/",
+    "Paul Martin, Canada’s 21st prime minister, is dead at 88"
+   ],
+   [
+    "Toronto Sun",
+    "13 Dec",
+    "https://torontosun.com/news/national/former-prime-minister-paul-martin-dead-at-88",
+    "Former prime minister Paul Martin dead at 88"
+   ],
+   [
+    "PBS NewsHour",
+    "13 Dec",
+    "https://www.pbs.org/newshour/world/former-canadian-prime-minister-paul-martin-dies-at-88",
+    "Former Canadian Prime Minister Paul Martin dies at 88"
+   ],
+   [
+    "The Globe and Mail",
+    "13 Dec",
+    "https://www.theglobeandmail.com/canada/article-paul-martin-former-prime-minister-obituary/",
+    "Paul Martin, former prime minister and deficit-slayer, dies at age 88"
+   ],
+   [
+    "Indian Express",
+    "14 Dec",
+    "https://indianexpress.com/article/world/canada-news/who-was-former-canadian-pm-paul-martin-create-g20-dies-at-88-11004477/",
+    "From cutting Canada’s deficit to helping create the G20: Former PM Paul Martin dies at 88"
+   ],
+   [
+    "The New York Times",
+    "14 Dec",
+    "https://www.nytimes.com/2026/12/13/obituaries/paul-martin-dead.html",
+    "Paul Martin, Canadian Prime Minister in the 2000s, Dies at 88"
+   ],
+   [
+    "CityNews Toronto",
+    "14 Dec",
+    "https://toronto.citynews.ca/2026/12/13/former-pm-martin-remembered-as-generous-man-who-paved-way-for-modern-canada/",
+    "Former PM Martin remembered as generous man who paved way for modern Canada"
+   ],
+   [
+    "Hindustan Times",
+    "14 Dec",
+    "https://www.hindustantimes.com/world-news/former-canadian-prime-minister-paul-martin-who-helped-create-g20-dies-at-88-101797210816476.html",
+    "Former Canadian PM Paul Martin, who helped create G20, dies at 88"
+   ],
+   [
+    "The Guardian",
+    "14 Dec",
+    "https://www.theguardian.com/world/2026/dec/14/paul-martin-former-canadia-pm-father-of-g20-dies-aged-88",
+    "Paul Martin, former Canadian PM and ‘father of G20’, dies aged 88"
+   ],
+   [
+    "The Hindu",
+    "14 Dec",
+    "https://www.thehindu.com/news/international/former-canadian-prime-minister-paul-martin-dies-at-88/article71812609.ece",
+    "Former Canadian Prime Minister Paul Martin dies at 88"
+   ],
+   [
+    "The Express Tribune",
+    "14 Dec",
+    "https://tribune.com.pk/story/2645521/former-canadian-prime-minister-paul-martin-dies-at-88",
+    "Former Canadian prime minister Paul Martin dies at 88"
+   ]
+  ],
+  "trump-meeting-gadi-eisenkot-mar-lago-talks": [
+   [
+    "Haaretz",
+    "13 Dec",
+    "https://www.haaretz.com/israel-news/israel-politics/2026-12-13/ty-article/.premium/eisenkot-is-expected-to-meet-with-trump-in-florida-next-week/000001a2-7078-dfa0-a5f2-f4fa08030000",
+    "Eisenkot is expected to meet with Trump in Florida next week"
+   ],
+   [
+    "Axios",
+    "13 Dec",
+    "https://www.axios.com/2026/12/13/trump-eisenkot-israel-mar-a-lago-iran",
+    "Trump to meet Israel's Eisenkot at Mar-a-Lago as he weighs Iran strikes"
+   ],
+   [
+    "Hindustan Times",
+    "13 Dec",
+    "https://www.hindustantimes.com/world-news/us-news/israels-eisenkot-set-for-possible-first-meeting-with-trump-in-florida-next-week-report-101797188308939.html",
+    "Israel’s Eisenkot set for possible first meeting with Trump in Florida next week: Report"
+   ],
+   [
+    "The Hindu",
+    "13 Dec",
+    "https://www.thehindu.com/news/international/trump-will-host-new-israeli-pm-eisenkot-for-upcoming-talks-in-florida/article71811827.ece",
+    "Trump will host new Israeli PM Eisenkot for upcoming talks in Florida"
+   ],
+   [
+    "The Hill",
+    "13 Dec",
+    "https://thehill.com/policy/international/6277626-trump-eisenkot-mar-a-lago-meeting/",
+    "Trump to meet with Eisenkot next week"
+   ],
+   [
+    "Washington Post",
+    "13 Dec",
+    "https://www.washingtonpost.com/world/2026/12/13/new-israeli-leader-gadi-eisenkot-set-meet-trump-mar-a-lago-next-week/",
+    "New Israeli leader Gadi Eisenkot set to meet Trump at Mar-a-Lago next week"
+   ],
+   [
+    "PBS NewsHour",
+    "13 Dec",
+    "https://www.pbs.org/newshour/world/ap-sources-trump-will-host-new-israeli-pm-eisenkot-for-upcoming-talks-in-florida",
+    "AP sources: Trump will host new Israeli PM Eisenkot for upcoming talks in Florida"
+   ],
+   [
+    "CBS News",
+    "13 Dec",
+    "https://www.cbsnews.com/news/trump-israeli-prime-minister-gadi-eisenkot-expected-meeting-florida/",
+    "Trump expected to meet with new Israeli prime minister, sources say"
+   ],
+   [
+    "WFLA - Tampa Bay",
+    "14 Dec",
+    "https://www.wfla.com/news/politics/ap-politics/trump-will-host-new-israeli-pm-eisenkot-for-talks-in-florida-officials-say/",
+    "Trump will host new Israeli PM Eisenkot for talks in Florida, officials say"
+   ],
+   [
+    "Political Wire",
+    "14 Dec",
+    "https://politicalwire.com/2026/12/13/new-israeli-leader-set-to-meet-trump-next-week/",
+    "New Israeli Leader Set to Meet Trump Next Week"
+   ],
+   [
+    "BBC News",
+    "14 Dec",
+    "https://www.bbc.co.uk/news/articles/cqn7046m1k77o?at_medium=RSS&at_campaign=rss",
+    "Trump to host new Israeli PM in Florida next week"
+   ],
+   [
+    "Jewish News Syndicate",
+    "14 Dec",
+    "https://www.jns.org/news/israel-news/eisenkot-trump-expected-to-meet-at-mar-a-lago",
+    "Eisenkot, Trump expected to meet at Mar-a-Lago"
+   ],
+   [
+    "The Guardian US",
+    "14 Dec",
+    "https://www.theguardian.com/us-news/2026/dec/14/democrats-congress-gadi-eisenkot-israel-government-gaza",
+    "‘Bigger than one man’: Democrats on what new Israeli government means for Gaza"
+   ],
+   [
+    "Washington Examiner",
+    "14 Dec",
+    "https://www.washingtonexaminer.com/news/world/4833109/trump-meeting-gadi-eisenkot-first-talks-new-israeli-prime-minister-mar-a-lago/",
+    "Trump meeting Gadi Eisenkot at Mar-a-Lago in first talks with new Israeli prime minister"
+   ]
+  ],
+  "netanyahu-weve-only-begun-protest-ends-violence": [
+   [
+    "The New York Times",
+    "12 Dec",
+    "https://www.nytimes.com/2026/12/12/world/middleeast/netanyahu-israel-new-government.html",
+    "Netanyahu Vows to Fight Israel’s New Government. It Might Be His Last Stand."
+   ],
+   [
+    "Washington Post",
+    "12 Dec",
+    "https://www.washingtonpost.com/world/2026/12/12/israelis-take-streets-after-election-eisenkot-support-protest/",
+    "Israelis take to streets after election of Eisenkot in support and protest"
+   ],
+   [
+    "Haaretz",
+    "12 Dec",
+    "https://www.haaretz.com/israel-news/israel-politics/2026-12-12/ty-article/.premium/netanyahu-era-is-over-thousands-at-tel-aviv-rally-in-support-of-eisenkot/000001a2-6c11-de6e-a7a2-ff5f5ad50000",
+    "'Netanyahu era is over': Ten thousand attend Tel Aviv rally in support of Eisenkot gov't"
+   ],
+   [
+    "Fox News",
+    "12 Dec",
+    "https://www.foxnews.com/world/netanyahu-vows-political-comeback-supporters-rally-against-israels-new-government-we-will-return",
+    "Netanyahu vows political comeback as supporters rally against Israel's new government: 'We will return'"
+   ],
+   [
+    "RTÉ News",
+    "13 Dec",
+    "https://www.rte.ie/news/world/2026/1213/1602731-israel-protests/",
+    "'We've just begun', says Netanyahu as thousands protest"
+   ],
+   [
+    "Breitbart",
+    "13 Dec",
+    "https://www.breitbart.com/politics/2026/12/12/thousands-rally-against-israels-eisenkot-government-netanyahu-weve-only-just-begun/",
+    "Thousands Rally Against Israel's Eisenkot Government — Netanyahu: ‘We've Only Just Begun’"
+   ],
+   [
+    "Hindustan Times",
+    "13 Dec",
+    "https://www.hindustantimes.com/world-news/thousands-of-israelis-take-to-streets-against-eisenkots-government-after-netanyahu-warning-protests-101797149633479.html",
+    "'We're just getting started', warns Netanyahu as thousands of Israelis take to streets against Eisenkot's government"
+   ],
+   [
+    "Al-Monitor",
+    "13 Dec",
+    "https://www.al-monitor.com/originals/2026/12/netanyahu-says-weve-only-just-begun-after-protest-ends-violence",
+    "Netanyahu says 'We've only just begun' after protest ends in violence"
+   ],
+   [
+    "Indian Express",
+    "13 Dec",
+    "https://indianexpress.com/article/world/israel-tel-aviv-protests-benjamin-netanyahu-supporters-clash-police-gadi-eisenkot-government-11003888/",
+    "Netanyahu supporters flood Tel Aviv streets, demand ouster of new Israel government"
+   ],
+   [
+    "Sky News",
+    "13 Dec",
+    "https://news.sky.com/story/netanyahu-proud-of-demonstrators-after-violent-clashes-in-tel-aviv-13623301",
+    "Netanyahu 'proud' of demonstrators after clashes in Tel Aviv, saying 'we've only just begun'"
+   ],
+   [
+    "The Hindu",
+    "13 Dec",
+    "https://www.thehindu.com/news/international/thousands-join-tel-aviv-rallies-for-and-against-new-israeli-government/article71810500.ece",
+    "Thousands join Tel Aviv rallies for and against new Israeli government"
+   ],
+   [
+    "The Guardian",
+    "13 Dec",
+    "https://www.theguardian.com/world/2026/dec/13/violence-chants-of-death-to-arabs-israeli-anti-government-protest",
+    "Benjamin Netanyahu endorses violent, racist Israeli anti-government protest"
+   ],
+   [
+    "Legal Insurrection",
+    "13 Dec",
+    "https://legalinsurrection.com/2026/12/were-just-getting-started-thousands-protest-new-israeli-government-after-netanyahus-call/?utm_source=rss&utm_medium=rss&utm_campaign=were-just-getting-started-thousands-protest-new-israeli-government-after-netanyahus-call",
+    "“We’re Just Getting Started”: Thousands Protest New Israeli Government After Netanyahu’s Call"
+   ],
+   [
+    "Daily Maverick",
+    "13 Dec",
+    "https://www.dailymaverick.co.za/article/2026-12-13-netanyahu-says-weve-only-just-begun-after-protest-ends-in-violence/",
+    "Netanyahu says ‘We’ve only just begun’ after protest ends in violence"
+   ],
+   [
+    "7NEWS",
+    "13 Dec",
+    "https://7news.com.au/news/israel/netanyahu-warns-weve-only-just-begun-after-protest-ends-in-violence-c-23294346",
+    "Netanyahu warns ‘we’ve only just begun’ after protest ends in violence"
+   ],
+   [
+    "Jewish News Syndicate",
+    "14 Dec",
+    "https://www.jns.org/news/israel-news/israeli-right-vows-sustained-protests-against-eisenkot-government",
+    "Israeli right vows sustained protests against Eisenkot government"
+   ]
+  ],
+  "democratic-socialist-nithya-raman-sworn-los-angeles": [
+   [
+    "KTLA",
+    "13 Dec",
+    "https://ktla.com/news/local-news/karen-bass-thanks-angelenos-in-open-letter-as-nithya-raman-prepares-to-take-office-as-44th-los-angeles-mayor/",
+    "Karen Bass thanks Angelenos in open letter as Nithya Raman prepares to take office as 44th Los Angeles Mayor"
+   ],
+   [
+    "MyNorthwest",
+    "13 Dec",
+    "https://mynorthwest.com/national/democratic-socialist-nithya-raman-to-be-sworn-in-as-los-angeles-mayor/4311611",
+    "Democratic socialist Nithya Raman to be sworn in as Los Angeles mayor"
+   ],
+   [
+    "ABC News (US)",
+    "14 Dec",
+    "https://abcnews.com/Politics/wireStory/democratic-socialist-nithya-raman-sworn-los-angeles-mayor-138889520",
+    "Democratic socialist Nithya Raman sworn in as Los Angeles mayor"
+   ],
+   [
+    "NBC News",
+    "14 Dec",
+    "https://www.nbcnews.com/video/nithya-raman-sworn-in-as-l-a-mayor-urges-angelenos-to-raise-expectations-275210309999",
+    "Nithya Raman sworn in as L.A. mayor, urges Angelenos to raise expectations"
+   ],
+   [
+    "KABC - Los Angeles News",
+    "14 Dec",
+    "https://abc7.com/post/nithya-raman-inaugurated-today-mayor-los-angeles/20157565/",
+    "Nithya Raman sworn in as 44th mayor of Los Angeles"
+   ],
+   [
+    "Hindustan Times",
+    "14 Dec",
+    "https://www.hindustantimes.com/world-news/us-news/indianborn-nithya-raman-sworn-in-as-los-angeles-mayor-101797218785202.html",
+    "Indian-born Nithya Raman sworn in as Los Angeles mayor"
+   ],
+   [
+    "KTTV - Fox 11 - Los Angeles",
+    "14 Dec",
+    "https://www.foxla.com/news/nithya-raman-sworn-los-angeles-44th-mayor-pledges-more-transparency-city-hall",
+    "Nithya Raman sworn in as Los Angeles’ 44th mayor, pledges more transparency at City Hall"
+   ],
+   [
+    "The Hindu",
+    "14 Dec",
+    "https://www.thehindu.com/news/international/indian-born-nithya-raman-sworn-in-as-los-angeles-mayor/article71812730.ece",
+    "India-born Nithya Raman sworn in as Los Angeles Mayor"
+   ],
+   [
+    "Political Wire",
+    "14 Dec",
+    "https://politicalwire.com/2026/12/14/new-l-a-mayor-faces-the-same-thorny-challenges/",
+    "New L.A. Mayor Faces the Same Thorny Challenges"
+   ],
+   [
+    "Indian Express",
+    "14 Dec",
+    "https://indianexpress.com/article/world/us-news/india-born-nithya-raman-sworn-in-los-angeles-first-south-asian-mayor-11005207/",
+    "India-born Nithya Raman sworn in as Mayor of Los Angeles, names 7-woman team"
+   ],
+   [
+    "India Today",
+    "14 Dec",
+    "https://www.indiatoday.in/newsmo/short-videos/nithya-raman-makes-history-as-las-first-asian-american-mayor-3061060-2026-12-14?utm_source=rss",
+    "Nithya Raman makes history as LA's first Asian American mayor"
+   ],
+   [
+    "Legal Insurrection",
+    "14 Dec",
+    "https://legalinsurrection.com/2026/12/nithya-raman-puts-deportation-defense-ahead-of-taxpayers/?utm_source=rss&utm_medium=rss&utm_campaign=nithya-raman-puts-deportation-defense-ahead-of-taxpayers",
+    "Nithya Raman Puts Deportation Defense Ahead of Taxpayers"
+   ],
+   [
+    "The Hill",
+    "14 Dec",
+    "https://thehill.com/homenews/state-watch/6278212-democratic-socialist-nithya-raman-sworn-in-los-angeles-mayor/",
+    "Democratic socialist Nithya Raman sworn in as Los Angeles’s 44th mayor"
+   ]
+  ],
+  "mike-johnson-declines-if-finish-term": [
+   [
+    "Politico",
+    "13 Dec",
+    "https://www.politico.com/news/2026/12/13/mike-johnson-declines-finish-new-term-01208817",
+    "Mike Johnson declines to say if he will finish out new term"
+   ],
+   [
+    "Political Wire",
+    "13 Dec",
+    "https://politicalwire.com/2026/12/13/mike-johnson-declines-to-say-if-he-will-finish-out-term/",
+    "Mike Johnson Declines to Say if He Will Finish Out Term"
+   ],
+   [
+    "The Hill",
+    "13 Dec",
+    "https://thehill.com/homenews/house/6277290-mike-johnson-reflects-gop-wins/",
+    "Johnson says House GOP ‘got it all done’"
+   ],
+   [
+    "Breitbart",
+    "13 Dec",
+    "https://www.breitbart.com/clips/2026/12/13/speaker-johnson-havent-made-any-big-decisions-about-my-future/",
+    "Speaker Johnson: 'Haven't Made Any Big Decisions' About My Future"
+   ],
+   [
+    "RedState",
+    "13 Dec",
+    "https://redstate.com/wardclark/2026/12/13/mike-johnson-may-give-up-more-than-the-speakers-gavel-when-democrats-take-over-n2210438",
+    "Mike Johnson May Give Up More Than the Speaker's Gavel When Democrats Take Over"
+   ],
+   [
+    "PBS NewsHour",
+    "13 Dec",
+    "https://www.pbs.org/newshour/politics/johnson-says-hes-assessing-whether-he-can-have-a-bigger-influence-on-things-from-outside-congress",
+    "Johnson says he's assessing whether he can have 'a bigger influence on things' from outside Congress"
+   ],
+   [
+    "We Got This Covered",
+    "14 Dec",
+    "https://wegotthiscovered.com/news/house-speaker-mike-johnson-prepares-to-turn-over-gavel-then-claims-his-biggest-regret-is-none-we-did-our-best-every-single-day/",
+    "House Speaker Mike Johnson prepares to turn over gavel, then claims his biggest regret is none: ‘We did our best, every single day’"
+   ]
+  ],
+  "trump-fire-fed-governor-lisa-cook-know": [
+   [
+    "Washington Post",
+    "14 Dec",
+    "https://www.washingtonpost.com/business/2026/12/14/lisa-cook-criminal-investigation-not-active-white-house-panel-says/",
+    "Trump panel says Lisa Cook isn’t under active criminal investigation"
+   ],
+   [
+    "Political Wire",
+    "14 Dec",
+    "https://politicalwire.com/2026/12/14/trump-holds-white-house-hearing-on-firing-lisa-cook/",
+    "Trump Holds White House Hearing On Firing Lisa Cook"
+   ],
+   [
+    "Bloomberg",
+    "14 Dec",
+    "https://www.bloomberg.com/news/articles/2026-12-14/can-trump-fire-fed-governor-lisa-cook-what-to-know-about-the-hearing",
+    "Can Trump Fire Fed Governor Lisa Cook? What to Know About the Hearing"
+   ],
+   [
+    "NPR",
+    "14 Dec",
+    "https://www.npr.org/2026/12/14/g-s1-159140/up-first-newsletter-g20-summit-congress-lisa-cook-white-house-hearing",
+    "Trump hosts G20 summit in Florida. And, White House holds a 'hearing' for Lisa Cook"
+   ],
+   [
+    "CNBC",
+    "14 Dec",
+    "https://www.cnbc.com/2026/12/14/lisa-cook-kevin-hassett-doj-investigation-fed.html",
+    "Last-minute revelation in Lisa Cook hearing: There’s no DOJ case against her"
+   ],
+   [
+    "The New York Times",
+    "14 Dec",
+    "https://www.nytimes.com/2026/12/14/business/lisa-cook-fed-hearing.html",
+    "Lisa Cook, Fed Governor Targeted by Trump, to Face Fresh Scrutiny in Closed-Door Hearing"
+   ],
+   [
+    "Winnipeg Free Press",
+    "14 Dec",
+    "https://www.winnipegfreepress.com/business/2026/12/14/white-house-says-there-is-no-criminal-investigation-of-the-feds-cook-before-hearing",
+    "White House says there is no criminal investigation of the Fed’s Cook before hearing"
+   ],
+   [
+    "Washington's Top News (WTOP)",
+    "14 Dec",
+    "https://wtop.com/national/2026/12/white-house-says-there-is-no-criminal-investigation-of-the-feds-cook-before-hearing/",
+    "White House says there is no criminal investigation of the Fed’s Cook before hearing"
+   ]
+  ],
+  "48-hours-save-bbc-insiders-scramble-plan": [
+   [
+    "Daily Mail",
+    "13 Dec",
+    "https://www.dailymail.com/news/article-16366015/tech-guru-revamping-BBC-licence-fee.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+    "The tech guru who wants to spend your money revamping the BBC licence fee"
+   ],
+   [
+    "Daily Mirror",
+    "13 Dec",
+    "https://www.mirror.co.uk/news/politics/bbc-licence-fee-andy-burnham-37973863",
+    "BBC licence fee row 'won't be my winter fuel' insists Andy Burnham"
+   ],
+   [
+    "The Guardian",
+    "13 Dec",
+    "https://www.theguardian.com/media/2026/dec/13/andy-burnham-rules-out-possibility-of-netflix-top-up-tax-to-fund-bbc",
+    "Andy Burnham rules out possibility of Netflix ‘top-up’ tax to fund BBC"
+   ],
+   [
+    "HuffPost UK",
+    "13 Dec",
+    "https://www.huffingtonpost.co.uk/entry/british-public-andy-burnhams-bbc-funding-plans_uk_6b1eb9d0e4b0ae36ddeb7278",
+    "British Public Reject Andy Burnham's BBC Funding Plans, Poll Shows"
+   ],
+   [
+    "The Straits Times",
+    "13 Dec",
+    "https://www.straitstimes.com/world/europe/british-pm-burnham-rules-out-funding-bbc-with-licence-fee-top-up-for-on-demand-tv-users",
+    "British PM Burnham rules out funding BBC with licence fee top-up for on-demand TV users"
+   ],
+   [
+    "i News",
+    "14 Dec",
+    "https://inews.co.uk/news/save-bbc-insiders-fund-licence-fee-4977740",
+    "‘48 hours to save the BBC’: Insiders scramble for new plan to fund licence fee"
+   ],
+   [
+    "Birmingham Mail",
+    "14 Dec",
+    "https://www.birminghammail.co.uk/news/midlands-news/im-single-dad-one-group-35051549",
+    "I'm a single dad - one group should pay less for BBC TV Licence but get same level of service"
+   ]
+  ],
+  "fed-raised-rates-january-pause": [
+   [
+    "Fox Business",
+    "12 Dec",
+    "https://www.foxbusiness.com/economy/week-review-fed-hikes-rates-tesla-spacex-talks-collapse-shutdown-averted",
+    "Week in review: Fed hikes rates, Tesla-SpaceX talks collapse, shutdown averted"
+   ],
+   [
+    "Bloomberg",
+    "14 Dec",
+    "https://www.bloomberg.com/news/articles/2026-12-14/pakistan-holds-interest-rate-as-inflation-risks-persists",
+    "Pakistan Holds Rates, Sees Inflation Returning to Target"
+   ],
+   [
+    "Seeking Alpha",
+    "14 Dec",
+    "https://seekingalpha.com/article/4977598-sp500-falls-fed-hikes-interest-rates-signals-more-coming?source=feed_all_articles",
+    "S&P 500 Falls As Fed Hikes Interest Rates And Signals More Are Coming"
+   ],
+   [
+    "BizPac Review",
+    "14 Dec",
+    "https://www.bizpacreview.com/2026/12/14/the-fed-raised-rates-in-january-it-should-pause-1671073/",
+    "The Fed raised rates. In January, it should pause."
+   ],
+   [
+    "Hindustan Times",
+    "14 Dec",
+    "https://www.hindustantimes.com/world-news/us-news/gold-prices-fall-1-2-to-3-684-as-oil-surge-fuels-inflation-fears-and-raises-expectations-of-fed-rate-hikes-101797253981419.html",
+    "Gold prices fall 1.2% to $3,684 as oil surge fuels inflation fears and raises expectations of Fed rate hikes"
+   ],
+   [
+    "CNBC",
+    "14 Dec",
+    "https://www.cnbc.com/2026/12/14/fed-alberto-musalem-interest-rate-hikes-inflation.html",
+    "St. Louis Fed President Musalem sees 'a few more' rate hikes to control inflation"
+   ]
+  ],
+  "uks-burnham-vows-call-putin-ukraine-g20": [
+   [
+    "CBS News",
+    "12 Dec",
+    "https://www.cbsnews.com/news/trump-ukraine-russia-war-putin-escalations/",
+    "Trump says Ukraine war needs to end, confident Putin will stop escalations"
+   ],
+   [
+    "The Hill",
+    "13 Dec",
+    "https://thehill.com/homenews/administration/6277092-putin-to-join-g20-summit-virtually/",
+    "Trump says Putin will join G20 via Zoom"
+   ],
+   [
+    "Euractiv",
+    "13 Dec",
+    "https://www.rapporteur.com/news/trumps-g20-to-feature-putin-on-zoom-dinner-with-xi/",
+    "Trump’s G20 to feature Putin on Zoom, dinner with Xi"
+   ],
+   [
+    "Euronews",
+    "13 Dec",
+    "https://www.euronews.com/2026/12/13/trump-confident-putin-will-stop-escalating-ukraine-war",
+    "Trump confident Putin will 'stop' escalating Ukraine war"
+   ],
+   [
+    "The Hindu",
+    "13 Dec",
+    "https://www.thehindu.com/news/international/trumps-g20-to-feature-putin-on-zoom-dinner-with-xi/article71810040.ece",
+    "Trump’s G20 to feature Putin on Zoom, dinner with Xi"
+   ],
+   [
+    "Political Wire",
+    "13 Dec",
+    "https://politicalwire.com/2026/12/13/trump-says-putin-will-join-g-20-on-zoom/",
+    "Trump Says Putin Will Join G-20 On Zoom"
+   ],
+   [
+    "i News",
+    "13 Dec",
+    "https://inews.co.uk/news/politics/burnham-collision-trump-putin-russian-4977733",
+    "Burnham on collision course with Trump over Putin – and will snub Russian diplomat"
+   ],
+   [
+    "Daily Mirror",
+    "13 Dec",
+    "https://www.mirror.co.uk/news/politics/andy-burnham-vladimir-putin-confront-37973550",
+    "Andy Burnham vows to confront Vladimir Putin over Ukraine - even if it's by video link"
+   ],
+   [
+    "The Guardian",
+    "13 Dec",
+    "https://www.theguardian.com/world/2026/dec/13/burnham-hopes-to-confront-putin-over-ukraine-at-g20-summit",
+    "Burnham hopes to confront Putin over Ukraine at G20 summit"
+   ],
+   [
+    "The Journal",
+    "13 Dec",
+    "https://www.thejournal.ie/taoiseach-declines-challenge-putin-andy-burnham-g20-7257520-Dec2026/",
+    "Taoiseach declines to say whether he will follow Andy Burnham's pledge to confront Putin at G20"
+   ],
+   [
+    "Taipei Times",
+    "14 Dec",
+    "https://www.taipeitimes.com/News/front/archives/2026/12/14/2003869419",
+    "G20 in Florida to feature Putin on Zoom, Trump says"
+   ],
+   [
+    "Fox News",
+    "14 Dec",
+    "https://www.foxnews.com/world/trump-urges-respectful-g20-summit-uk-prime-minister-vows-confront-putin-zoom",
+    "Trump urges 'respectful' G20 summit as UK prime minister vows to confront Putin on Zoom"
+   ],
+   [
+    "Japan Times",
+    "14 Dec",
+    "https://www.japantimes.co.jp/news/2026/12/14/world/politics/burnham-putin-g20-trump/",
+    "Burnham will confront Putin at G20 and risk showdown with Trump"
+   ],
+   [
+    "Daily Mail",
+    "14 Dec",
+    "https://www.dailymail.com/news/article-16365893/Trump-tells-Zelensky-Moscow-meet-Putin.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+    "Trump tells Zelensky to meet Putin in Moscow as he angrily rejects plea to invite Ukrainian leader to G20 summit"
+   ],
+   [
+    "Daily Maverick",
+    "14 Dec",
+    "https://www.dailymaverick.co.za/article/2026-12-14-uks-burnham-vows-to-call-out-putin-over-ukraine-at-g20/",
+    "UK’s Burnham vows to call out Putin over Ukraine at G20"
+   ],
+   [
+    "Daily Express",
+    "14 Dec",
+    "https://www.express.co.uk/news/politics/2273880/andy-burnham-brutal-response-vladimir",
+    "Andy Burnham in brutal response to Vladimir Putin after Kremlin attack on UK"
+   ],
+   [
+    "Evening Standard",
+    "14 Dec",
+    "https://www.standard.co.uk/news/politics/andy-burnham-vladimir-putin-russian-g20-donald-trump-b1308885.html",
+    "Andy Burnham poised for Putin confrontation at G20 summit"
+   ],
+   [
+    "Politico Europe",
+    "14 Dec",
+    "https://www.politico.eu/podcast/politics-at-sam-and-annes/trump-putin-and-burnham-todays-g20-flashpoints/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+    "Trump, Putin and Burnham: Today’s G20 flashpoints"
+   ],
+   [
+    "BBC News",
+    "14 Dec",
+    "https://www.bbc.co.uk/news/articles/cmwy0zje01glo?at_medium=RSS&at_campaign=rss",
+    "Burnham says he will call out Putin if he joins G20 via video"
+   ],
+   [
+    "HuffPost UK",
+    "14 Dec",
+    "https://www.huffingtonpost.co.uk/entry/donald-trump-andy-burnham-be-respectful-putin_uk_6b1fbe5ae4b06df78a810853",
+    "Donald Trump Warns Andy Burnham To 'Be Respectful' To Vladimir Putin At G20 Summit"
+   ],
+   [
+    "Hindustan Times",
+    "14 Dec",
+    "https://www.hindustantimes.com/world-news/us-news/uk-pm-andy-burnham-vows-to-confront-putin-at-g20-summit-rejects-walkout-over-ukraine-invasion-101797250790979.html",
+    "UK PM Andy Burnham vows to confront Putin at G20 summit, rejects walkout over Ukraine invasion"
+   ]
+  ]
+ },
+ "META": {
+  "editionId": "2026-12-14",
+  "dateLabel": "Monday 14 December 2026",
+  "range": "12–14 Dec",
+  "rangeLong": "12–14 December 2026",
+  "lastRun": "14 Dec 2026, 14:50",
+  "digest": [
+   "Earthquake in northwest China kills at least 61, damages thousands of houses (The Express Tribune)",
+   "Lee Majors, star of The Six Million Dollar Man and The Fall Guy, dies aged 87 (The Guardian)",
+   "Donald Trump Warns Andy Burnham To 'Be Respectful' To Vladimir Putin At G20 Summit (HuffPost UK)",
+   "EU imposes sanctions on Iranian cyber unit linked to supermarket attacks (CityNews Toronto)"
+  ],
+  "generated": "automatic",
+  "articlePolicy": "source-based-v1",
+  "writer": "local-qwen"
+ },
+ "LEGACY_IDS": {}
+}
