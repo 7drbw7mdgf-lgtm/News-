@@ -1,0 +1,2586 @@
+{
+ "TOPICS": [
+  {
+   "id": "uk",
+   "label": "UK"
+  },
+  {
+   "id": "world",
+   "label": "World"
+  },
+  {
+   "id": "science",
+   "label": "Science"
+  },
+  {
+   "id": "tech",
+   "label": "Tech"
+  },
+  {
+   "id": "business",
+   "label": "Business"
+  },
+  {
+   "id": "finance",
+   "label": "Finance"
+  }
+ ],
+ "CATS": {
+  "uk": {
+   "label": "UK news",
+   "topic": "uk"
+  },
+  "world": {
+   "label": "World news",
+   "topic": "world"
+  },
+  "science": {
+   "label": "Science",
+   "topic": "science"
+  },
+  "tech": {
+   "label": "Tech",
+   "topic": "tech"
+  },
+  "business": {
+   "label": "Business",
+   "topic": "business"
+  }
+ },
+ "CATALOG": [
+  [
+   "telegraph",
+   "The Telegraph",
+   "uk",
+   true
+  ],
+  [
+   "bbc",
+   "BBC News",
+   "uk",
+   false
+  ],
+  [
+   "guardian",
+   "The Guardian",
+   "uk",
+   false
+  ],
+  [
+   "times",
+   "The Times",
+   "uk",
+   true
+  ],
+  [
+   "independent",
+   "The Independent",
+   "uk",
+   false
+  ],
+  [
+   "sky",
+   "Sky News",
+   "uk",
+   false
+  ],
+  [
+   "reuters",
+   "Reuters",
+   "world",
+   false
+  ],
+  [
+   "ap",
+   "Associated Press",
+   "world",
+   false
+  ],
+  [
+   "nyt",
+   "The New York Times",
+   "world",
+   true
+  ],
+  [
+   "politico",
+   "Politico Europe",
+   "world",
+   false
+  ],
+  [
+   "economist",
+   "The Economist",
+   "business",
+   true
+  ],
+  [
+   "ft",
+   "Financial Times",
+   "business",
+   true
+  ],
+  [
+   "bloomberg",
+   "Bloomberg",
+   "business",
+   true
+  ],
+  [
+   "wsj",
+   "The Wall Street Journal",
+   "business",
+   true
+  ],
+  [
+   "newscientist",
+   "New Scientist",
+   "science",
+   true
+  ],
+  [
+   "naturenews",
+   "Nature News",
+   "science",
+   false
+  ],
+  [
+   "stat",
+   "STAT",
+   "science",
+   false
+  ],
+  [
+   "ars",
+   "Ars Technica",
+   "tech",
+   false
+  ],
+  [
+   "verge",
+   "The Verge",
+   "tech",
+   false
+  ],
+  [
+   "wired",
+   "Wired",
+   "tech",
+   true
+  ]
+ ],
+ "LEAN": {
+  "L": [
+   "Left",
+   "Left"
+  ],
+  "LL": [
+   "Lean left",
+   "Left-Center"
+  ],
+  "C": [
+   "Centre",
+   "Least Biased"
+  ],
+  "LR": [
+   "Lean right",
+   "Right-Center"
+  ],
+  "R": [
+   "Right",
+   "Right"
+  ],
+  "S": [
+   "Science",
+   "Pro-Science (not rated left–right)"
+  ],
+  "P": [
+   "Primary",
+   "Primary source, not a news outlet"
+  ],
+  "NR": [
+   "Unrated",
+   "No Media Bias/Fact Check rating found"
+  ],
+  "NC": [
+   "Unchecked",
+   "Rating not looked up yet"
+  ]
+ },
+ "FOLLOWED": [
+  {
+   "name": "BBC News",
+   "topic": "uk"
+  },
+  {
+   "name": "The Guardian",
+   "topic": "uk"
+  },
+  {
+   "name": "Sky News",
+   "topic": "uk"
+  },
+  {
+   "name": "The Telegraph",
+   "topic": "uk"
+  },
+  {
+   "name": "Daily Mail",
+   "topic": "uk"
+  },
+  {
+   "name": "ITV News",
+   "topic": "uk"
+  },
+  {
+   "name": "RTÉ News",
+   "topic": "uk"
+  },
+  {
+   "name": "Financial Times",
+   "topic": "finance"
+  },
+  {
+   "name": "The Economist",
+   "topic": "finance"
+  },
+  {
+   "name": "CNBC",
+   "topic": "finance"
+  },
+  {
+   "name": "City AM",
+   "topic": "finance"
+  },
+  {
+   "name": "The New York Times",
+   "topic": "world"
+  },
+  {
+   "name": "NPR",
+   "topic": "world"
+  },
+  {
+   "name": "Fox News",
+   "topic": "world"
+  },
+  {
+   "name": "Al Jazeera English",
+   "topic": "world"
+  },
+  {
+   "name": "France 24",
+   "topic": "world"
+  },
+  {
+   "name": "DW News",
+   "topic": "world"
+  },
+  {
+   "name": "Politico Europe",
+   "topic": "world"
+  },
+  {
+   "name": "Euronews",
+   "topic": "world"
+  },
+  {
+   "name": "South China Morning Post",
+   "topic": "world"
+  },
+  {
+   "name": "Nature News",
+   "topic": "science"
+  },
+  {
+   "name": "New Scientist",
+   "topic": "science"
+  },
+  {
+   "name": "ScienceDaily",
+   "topic": "science"
+  },
+  {
+   "name": "TechCrunch",
+   "topic": "tech"
+  },
+  {
+   "name": "The Verge",
+   "topic": "tech"
+  },
+  {
+   "name": "Ars Technica",
+   "topic": "tech"
+  }
+ ],
+ "STORIES": [
+  {
+   "id": "warren-buffett-leaves-millions-longtime-employees",
+   "topic": "world",
+   "source": "Metro",
+   "time": "15 Dec",
+   "url": "https://metro.co.uk/2026/12/15/warren-buffett-left-millions-will-longtime-workers-29850759/",
+   "headline": "Warren Buffett leaves millions to longtime employees in his will",
+   "summary": "Billionaire Buffett has set aside $100,000 for each of the roughly two dozen long-term employees at Berkshire Hathaway's Nebraska headquarters.",
+   "points": [],
+   "publishedLabel": "15 Dec 2026",
+   "article": [
+    "Billionaire Buffett has set aside $100,000 for each of the roughly two dozen long-term employees at Berkshire Hathaway's Nebraska headquarters. Debbie Bosanek, Buffett’s longtime assistant, receives $3 million, while Marc Hamburg, the CFO, gets $2 million in his will. Buffett’s pledge to donate 99% of his fortune to charity remains, with his children set to inherit and distribute Berkshire shares worth over $153 billion over eight years.",
+    "Warren Buffett’s will allocates $100 million to his wife and $20 million each to his three children, while also providing $100,000 to long-term employees at the Berkshire Hathaway headquarters. Debbie Bosanek, Buffett’s decades-long assistant, will receive $3 million, and CFO Marc Hamburg will get $2 million under the terms of his will."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-15T14:07:23+00:00",
+   "articleSources": [
+    {
+     "name": "Metro",
+     "url": "https://metro.co.uk/2026/12/15/warren-buffett-left-millions-will-longtime-workers-29850759/"
+    },
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/us-news/2026/dec/14/warren-buffett-will-employees-details"
+    }
+   ],
+   "image": "https://metro.co.uk/wp-content/uploads/2026/12/SEI_322720126-6f72_1797336773.jpg?quality=90&strip=all&w=1200&h=630&crop=1",
+   "imageAlt": "Warren Buffett leaves millions to longtime employees in his will",
+   "imageCredit": "Metro"
+  },
+  {
+   "id": "openai-launches-skydive-faster-mac-control-feature",
+   "topic": "tech",
+   "source": "MacRumors",
+   "time": "15 Dec",
+   "url": "https://www.macrumors.com/2026/12/14/openai-skydive-real-time-mac-control/",
+   "headline": "OpenAI launches Skydive, a faster Mac control feature for ChatGPT",
+   "summary": "Skydive enables ChatGPT to view your screen live and perform tasks like navigating apps, typing, and file access as you communicate.",
+   "points": [],
+   "publishedLabel": "15 Dec 2026",
+   "article": [
+    "Skydive enables ChatGPT to view your screen live and perform tasks like navigating apps, typing, and file access as you communicate. OpenAI claims Skydive is 17 times faster on default and up to 26 times faster on fastest speed compared to previous Mac integration methods. The feature is designed to assist users who find typing or mouse use challenging.",
+    "OpenAI announced Skydive on Monday, enabling ChatGPT to operate a Mac in real time through voice or text commands. In a Dec. 14 blog post, OpenAI states Skydive is over 10 times faster than the existing Mac control feature in ChatGPT. The feature was demonstrated in a rare livestream led by Product & Engineering Manager Ari Weinstein, showcasing impressive real-time interactions."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-15T14:05:37+00:00",
+   "articleSources": [
+    {
+     "name": "MacRumors",
+     "url": "https://www.macrumors.com/2026/12/14/openai-skydive-real-time-mac-control/"
+    },
+    {
+     "name": "Mashable",
+     "url": "https://mashable.com/tech/openai-launches-skydive-faster-way-to-use-chatgpt"
+    }
+   ],
+   "location": {
+    "label": "San Francisco Bay Area, USA",
+    "shortLabel": "California",
+    "lat": 37.4419,
+    "lng": -122.143
+   },
+   "image": "https://image.cnbcfm.com/api/v1/image/108369620-1790703036232-gettyimages-2297209357-20090101260929-99-803103.jpeg?v=1792535657&w=1920&h=1080",
+   "imageAlt": "OpenAI launches Skydive, a faster Mac control feature for ChatGPT",
+   "imageCredit": "CNBC"
+  },
+  {
+   "id": "india-united-states-announce-trade-deal",
+   "topic": "world",
+   "source": "Scroll.in",
+   "time": "15 Dec",
+   "url": "https://scroll.in/latest/1097749/india-united-states-sign-trade-deal?utm_source=rss&utm_medium=public",
+   "headline": "India, United States announce trade deal",
+   "summary": "India and the United States announced an interim trade deal during the G20 summit in Miami on Monday.",
+   "points": [],
+   "publishedLabel": "15 Dec 2026",
+   "article": [
+    "India and the United States announced an interim trade deal during the G20 summit in Miami on Monday. The agreement targets $500 billion in bilateral trade by 2030, according to New Delhi.",
+    "The US and India signed a trade deal on Monday during the G20 summit in Miami, with President Trump calling it one of the largest such agreements. The deal has been in development for months, and Trump stated it would reach $500 billion, noting it includes the purchase of Boeing aircraft. India committed to buy $500 billion in US energy products, aircraft, parts, technology, and coal over the next five years, according to Trump’s top trade official."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-15T14:17:18+00:00",
+   "articleSources": [
+    {
+     "name": "Scroll.in",
+     "url": "https://scroll.in/latest/1097749/india-united-states-sign-trade-deal?utm_source=rss&utm_medium=public"
+    },
+    {
+     "name": "Dawn",
+     "url": "https://www.dawn.com/news/2051374/us-india-sign-trade-deal-on-g20-summit-sidelines"
+    }
+   ],
+   "location": {
+    "label": "New Delhi, India",
+    "shortLabel": "India",
+    "lat": 28.6139,
+    "lng": 77.209
+   },
+   "image": "https://images.euronews.com/articles/stories/10/03/47/58/1200x675_cmsv2_ab8cddb6-4651-5557-ace1-b3e7dfd767b2-10034758.jpg",
+   "imageAlt": "US and India sign trade deal worth 'at least $500 billion' on sidelines of G20 summit",
+   "imageCredit": "Euronews"
+  },
+  {
+   "id": "does-bps-north-sea-sale-mean",
+   "topic": "uk",
+   "source": "The Week UK",
+   "time": "14 Dec",
+   "url": "https://theweek.com/environment/what-does-bps-north-sea-sale-mean-for-the-uk",
+   "headline": "What does BP’s North Sea sale mean for the UK?",
+   "summary": "BP is exiting North Sea oil and gas production after more than six decades of operations.",
+   "points": [],
+   "publishedLabel": "14 Dec 2026",
+   "article": [
+    "BP is exiting North Sea oil and gas production after more than six decades of operations. BP has agreed to sell its North Sea assets to Serica Energy for £2.8 billion, making it the largest publicly owned UK North Sea company. The UK government faces growing political scrutiny over North Sea drilling, especially regarding future plans at the Rosebank site. BP’s exit, long seen as a shift in energy focus, may intensify debates about the UK’s energy future and oil industry sustainability.",
+    "BP has announced the sale of its North Sea operations to Serica Energy for $3.6 billion, marking a significant shift after over 60 years in the region. The sale, revealed overnight, affects around 1,100 employees and includes five key oil and gas facilities off Scotland’s coast."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-15T14:00:18+00:00",
+   "articleSources": [
+    {
+     "name": "The Week UK",
+     "url": "https://theweek.com/environment/what-does-bps-north-sea-sale-mean-for-the-uk"
+    },
+    {
+     "name": "Guido Fawkes",
+     "url": "https://order-order.com/2026/12/14/bp-sells-north-sea-business-after-more-than-60-years/"
+    }
+   ],
+   "location": {
+    "label": "Edinburgh, Scotland, UK",
+    "shortLabel": "Edinburgh",
+    "lat": 55.9533,
+    "lng": -3.1883
+   },
+   "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/40d6/live/30546d40-f75b-11f1-b627-5d0a472f14c5.jpg",
+   "imageAlt": "A general view of the BP ETAP (Eastern Trough Area Project) oil platform in the North Sea on February 24, 2014, around 100 miles east of Aberdeen, Scotland.",
+   "imageCredit": "BBC News"
+  },
+  {
+   "id": "jd-vance-marco-rubio-blasted-social-media",
+   "topic": "world",
+   "source": "HuffPost UK",
+   "time": "15 Dec",
+   "url": "https://www.huffingtonpost.co.uk/entry/vance-rubio-blasted-chummy-putin-ally_uk_6b20f59fe4b0a3b641e9868b",
+   "headline": "JD Vance And Marco Rubio Blasted On Social Media For Getting Chummy With Putin Ally",
+   "summary": "A critic claimed the event showed the Trump administration treating Lavrov as a guest of honor despite ongoing war in Ukraine.",
+   "points": [],
+   "publishedLabel": "15 Dec 2026",
+   "article": [
+    "A critic claimed the event showed the Trump administration treating Lavrov as a guest of honor despite ongoing war in Ukraine.",
+    "Russian Foreign Minister Sergei Lavrov met with US officials including JD Vance, Marco Rubio, Steve Witkoff, and Elon Musk at a dinner hosted by Donald Trump at Mar-a-Lago on 14 December. The event, attended by Trump and First Lady Melania, featured Lavrov being greeted by the president and was documented by Russian Foreign Ministry spokesperson Maria Zakharova. Photos circulated showing Lavrov engaging in friendly conversation with Marco Rubio and JD Vance during the dinner. Maria Zakharova shared images of Lavrov speaking amicably with Elon Musk and Steve Witkoff, highlighting the diplomatic interaction."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-15T14:26:45+00:00",
+   "articleSources": [
+    {
+     "name": "HuffPost UK",
+     "url": "https://www.huffingtonpost.co.uk/entry/vance-rubio-blasted-chummy-putin-ally_uk_6b20f59fe4b0a3b641e9868b"
+    },
+    {
+     "name": "Ukrainska Pravda",
+     "url": "https://www.pravda.com.ua/eng/news/2026/12/15/8067825/"
+    }
+   ],
+   "location": {
+    "label": "Kyiv, Ukraine",
+    "shortLabel": "Ukraine",
+    "lat": 50.4501,
+    "lng": 30.5234
+   },
+   "image": "https://i.dailymail.com/1s/2026/12/15/13/113099181-0-image-m-18_1797341338116.jpg",
+   "imageAlt": "JD Vance And Marco Rubio Blasted On Social Media For Getting Chummy With Putin Ally",
+   "imageCredit": "Daily Mail"
+  },
+  {
+   "id": "facebook-instagram-whatsapp-users-hit-outages",
+   "topic": "tech",
+   "source": "KTTV - Fox 11 - Los Angeles",
+   "time": "14 Dec",
+   "url": "https://www.foxla.com/news/meta-outage-reported-instagram-facebook-whatsapp-users",
+   "headline": "Facebook, Instagram and WhatsApp users hit by outages",
+   "summary": "Thousands of users reported outages on Facebook, Instagram, and WhatsApp on Sunday night, affecting services across Meta's platforms.",
+   "points": [],
+   "publishedLabel": "14 Dec 2026",
+   "article": [
+    "Thousands of users reported outages on Facebook, Instagram, and WhatsApp on Sunday night, affecting services across Meta's platforms. By 9 p.m. PT, Downdetector recorded 34,000 Instagram users unable to log in during the outage. More than 3,100 WhatsApp users also reported outages around the same time, with the issue resolving by Monday.",
+    "Meta's Facebook, Instagram, and WhatsApp platforms experienced widespread disruptions, with reports from CNBC confirming service issues. On WhatsApp, images failed to send; Facebook feeds didn’t load, and Instagram profiles showed new-user screens, as reported by CNBC. Meta's status page indicated high disruptions on parts of its WhatsApp Business Platform."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-15T14:27:33+00:00",
+   "articleSources": [
+    {
+     "name": "KTTV - Fox 11 - Los Angeles",
+     "url": "https://www.foxla.com/news/meta-outage-reported-instagram-facebook-whatsapp-users"
+    },
+    {
+     "name": "Slashdot",
+     "url": "https://tech.slashdot.org/story/26/12/14/0726219/big-outage-disrupts-instagram-facebook-and-whatsapp?utm_source=rss1.0mainlinkanon&utm_medium=feed"
+    }
+   ],
+   "location": {
+    "label": "New Delhi, India",
+    "shortLabel": "India",
+    "lat": 28.6139,
+    "lng": 77.209
+   },
+   "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/f97a/live/4956e470-f7a2-11f1-b770-bfef53247cca.jpg",
+   "imageAlt": "Several widgets for Meta apps including Facebook, Instagram, WhatsApp, Threads, Meta View and Meta Horizon are displayed on a smartphone screen.",
+   "imageCredit": "BBC News"
+  },
+  {
+   "id": "revered-indigenous-leader-raoni-metuktire-dies-brazil",
+   "topic": "world",
+   "source": "Mongabay",
+   "time": "14 Dec",
+   "url": "https://news.mongabay.com/short-article/2026/12/chief-raoni-metuktire-spent-his-life-defending-the-amazon/",
+   "headline": "Revered Indigenous leader Raoni Metuktire dies in Brazil",
+   "summary": "Raoni Metuktire, a globally recognized Indigenous leader, has died after a lifetime defending the Amazon and the Kayapó’s ancestral lands.",
+   "points": [],
+   "publishedLabel": "14 Dec 2026",
+   "article": [
+    "Raoni Metuktire, a globally recognized Indigenous leader, has died after a lifetime defending the Amazon and the Kayapó’s ancestral lands. Raoni first met non-Indigenous Brazilians in the 1950s through the Villas-Bôas brothers, explorers involved in the expansion of frontier settlements.",
+    "Raoni Metuktire, aged 89 or 94, died as Brazil’s most revered Indigenous leader, known for opposing environmental destruction and defending Indigenous territories. Known for his distinctive lip plate and yellow feather headdress, Raoni belonged to the Mebêngôkre people, referred to by outsiders as the Kayapó."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-15T14:28:16+00:00",
+   "articleSources": [
+    {
+     "name": "Mongabay",
+     "url": "https://news.mongabay.com/short-article/2026/12/chief-raoni-metuktire-spent-his-life-defending-the-amazon/"
+    },
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/world/2026/dec/14/indigenous-leader-raoni-metuktire-dies-brazil"
+    }
+   ],
+   "location": {
+    "label": "Brasília, Brazil",
+    "shortLabel": "Brasília",
+    "lat": -15.7975,
+    "lng": -47.8919
+   },
+   "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/88a7/live/63a7a260-f83d-11f1-a177-cdd300155b36.jpg",
+   "imageAlt": "Chief Raoni Metuktire",
+   "imageCredit": "BBC News"
+  },
+  {
+   "id": "u-vietnam-sign-trade-deal-announcement-919",
+   "topic": "world",
+   "source": "Time",
+   "time": "15 Dec",
+   "url": "https://time.com/article/2026/12/15/us-vietnam-trade-deal-hanoi-trump-tower-real-estate/",
+   "headline": "U.S. and Vietnam Sign Trade Deal Amid Announcement of $919 Million Trump Tower in Hanoi",
+   "summary": "The U.S. and Vietnam finalized a trade agreement on Monday, following Vietnam’s approval of a $919 million Trump Tower project in Hanoi.",
+   "points": [],
+   "publishedLabel": "15 Dec 2026",
+   "article": [
+    "The U.S. and Vietnam finalized a trade agreement on Monday, following Vietnam’s approval of a $919 million Trump Tower project in Hanoi. The trade deal includes Vietnam eliminating tariffs on most American goods and committing to purchase significant U.S. defense equipment and over $2.6 billion in agricultural products.",
+    "President Donald Trump and Vietnamese President Tô Lâm formally agreed to the trade deal during the G20 summit at the Trump National Doral resort in Florida. Vietnamese authorities had been working to finalize the $920 million Trump Tower project ahead of the summit, as state media reported last week."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-15T14:29:07+00:00",
+   "articleSources": [
+    {
+     "name": "Time",
+     "url": "https://time.com/article/2026/12/15/us-vietnam-trade-deal-hanoi-trump-tower-real-estate/"
+    },
+    {
+     "name": "Political Wire",
+     "url": "https://politicalwire.com/2026/12/14/u-s-inks-trade-deal-with-vietnam/"
+    }
+   ],
+   "location": {
+    "label": "New Delhi, India",
+    "shortLabel": "India",
+    "lat": 28.6139,
+    "lng": 77.209
+   },
+   "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/917f/live/339ca9a0-f83b-11f1-aa6e-fb4b04ba0b85.jpg",
+   "imageAlt": "US President Donald Trump and India's Prime Minister Narendra Modi speak to reporters during a bilateral signing ceremony on the sidelines of the G20 Leaders' Summit at Trump National Doral resort in Doral, Florida, a su",
+   "imageCredit": "BBC News"
+  },
+  {
+   "id": "astrazeneca-buy-obesity-drugmaker-rhythm-11-2bn",
+   "topic": "business",
+   "source": "The Guardian",
+   "time": "15 Dec",
+   "url": "https://www.theguardian.com/business/2026/dec/15/astrazeneca-buy-us-obesity-drugmaker-rhythm-pharmaceuticals",
+   "headline": "AstraZeneca to buy US obesity drugmaker Rhythm in $11.2bn deal",
+   "summary": "AstraZeneca has agreed to buy US biotech Rhythm Pharmaceuticals in a $11.2 billion deal for a drug targeting rare obesity conditions with insatiable hunger.",
+   "points": [],
+   "publishedLabel": "15 Dec 2026",
+   "article": [
+    "AstraZeneca has agreed to buy US biotech Rhythm Pharmaceuticals in a $11.2 billion deal for a drug targeting rare obesity conditions with insatiable hunger. The acquisition marks the second major deal under CEO Pascal Soriot, following AstraZeneca’s $39 billion purchase of Alexion in 2020.",
+    "AstraZeneca announced a $10.1 billion cash deal to acquire Rhythm Pharmaceuticals, adding a specialized obesity franchise to its rare disease portfolio. Rhythm Pharmaceuticals develops drugs for rare melanocortin-4 receptor diseases that disrupt appetite and lead to severe obesity and uncontrolled hunger."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-15T14:01:55+00:00",
+   "articleSources": [
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/business/2026/dec/15/astrazeneca-buy-us-obesity-drugmaker-rhythm-pharmaceuticals"
+    },
+    {
+     "name": "Benzinga",
+     "url": "https://www.benzinga.com/m-a/26/12/64151068/astrazeneca-charges-obesity-drug-race-with-10-billion-deal-to-acquire-rhythm-pharmaceuticals"
+    }
+   ],
+   "location": {
+    "label": "London, UK",
+    "shortLabel": "London",
+    "lat": 51.5072,
+    "lng": -0.1276
+   },
+   "image": "https://i.guim.co.uk/img/media/5b2f561ba459e1e3995a8c38032d285fb6960866/0_0_4024_3220/master/4024.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=ccfe80d6d0afc7aeecd37ef9c5d176dc",
+   "imageAlt": "AstraZeneca to buy US obesity drugmaker Rhythm in $11.2bn deal",
+   "imageCredit": "The Guardian"
+  },
+  {
+   "id": "morocco-appoints-ambassador-israel",
+   "topic": "world",
+   "source": "The Guardian",
+   "time": "14 Dec",
+   "url": "https://www.theguardian.com/world/2026/dec/14/morocco-appoints-first-israel-ambassador",
+   "headline": "Morocco appoints first ambassador to Israel",
+   "summary": "King Mohammed VI appointed Zineb Bentahila as Morocco’s first ambassador to Israel on Monday, signaling a step toward closer ties with Israel.",
+   "points": [],
+   "publishedLabel": "14 Dec 2026",
+   "article": [
+    "King Mohammed VI appointed Zineb Bentahila as Morocco’s first ambassador to Israel on Monday, signaling a step toward closer ties with Israel. Israeli Prime Minister Gadi Eisenkot, a descendant of Moroccan Jewish immigrants, welcomed the appointment as a historic development for Israeli citizens of Moroccan descent.",
+    "Morocco appointed its first ambassador to Israel despite public opposition and the ongoing Gaza conflict, marking a new phase in relations under the 2020 normalisation agreement. The appointment strengthens bilateral relations, with Israeli PM Gadi Eisenkot calling it 'historic' amid continued public opposition in Morocco. Morocco, along with UAE and Bahrain, normalized ties with Israel in 2020, receiving recognition of its sovereignty over Western Sahara in return."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-15T14:31:06+00:00",
+   "articleSources": [
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/world/2026/dec/14/morocco-appoints-first-israel-ambassador"
+    },
+    {
+     "name": "Middle East Eye",
+     "url": "https://www.middleeasteye.net/news/morocco-appoints-first-ambassador-israel"
+    }
+   ],
+   "location": {
+    "label": "Dublin, Ireland",
+    "shortLabel": "Dublin",
+    "lat": 53.3498,
+    "lng": -6.2603
+   },
+   "featured": false,
+   "image": "https://i.guim.co.uk/img/media/c278db3fac13f8e6ff9f0460a8bee23c1564c5e0/531_0_4764_3814/master/4764.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=5d6e4b15edfa909309c8de771475572e",
+   "imageAlt": "Morocco appoints first ambassador to Israel",
+   "imageCredit": "The Guardian"
+  },
+  {
+   "id": "trump-hosts-g20-leaders-tech-moguls-mar",
+   "topic": "world",
+   "source": "Dawn",
+   "time": "15 Dec",
+   "url": "https://www.dawn.com/news/2051399/trump-hosts-g20-leaders-tech-moguls-for-mar-a-lago-dinner",
+   "headline": "Trump hosts G20 leaders and tech moguls at Mar-a-Lago dinner",
+   "summary": "Trump praised guests as the most powerful people in the world, including Russian Foreign Minister Sergei Lavrov, despite Russia’s ongoing war in Ukraine.",
+   "points": [],
+   "publishedLabel": "15 Dec 2026",
+   "article": [
+    "Trump praised guests as the most powerful people in the world, including Russian Foreign Minister Sergei Lavrov, despite Russia’s ongoing war in Ukraine. Trump welcomed Lavrov and Chinese President Xi Jinping at his doorstep, with a private dinner scheduled for Tuesday during the G20. Elon Musk, Sam Altman, Dario Amodei, Tim Cook, and Alex Karp attended the event, according to AFP reporters.",
+    "President Donald Trump hosted global leaders and prominent US tech executives for the G20’s black-tie dinner at Mar-a-Lago in Florida on Monday. Trump said guests were the most powerful people in the world and expressed admiration, including for Sergei Lavrov, despite Russia’s war in Ukraine. Trump greeted Lavrov and Xi Jinping at his doorstep, with a private meeting planned for Tuesday during the G20."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-15T14:31:55+00:00",
+   "articleSources": [
+    {
+     "name": "Dawn",
+     "url": "https://www.dawn.com/news/2051399/trump-hosts-g20-leaders-tech-moguls-for-mar-a-lago-dinner"
+    },
+    {
+     "name": "The Express Tribune",
+     "url": "https://tribune.com.pk/story/2645698/trump-hosts-g20-leaders-tech-moguls-for-mar-a-lago-dinner"
+    }
+   ],
+   "location": {
+    "label": "Kyiv, Ukraine",
+    "shortLabel": "Ukraine",
+    "lat": 50.4501,
+    "lng": 30.5234
+   },
+   "featured": false,
+   "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/910b/live/ab7790a0-f883-11f1-a177-cdd300155b36.jpg",
+   "imageAlt": "Donald Trump wearing a dinner suit speaking into a microphone with musicians holding violins and wearing red behind him",
+   "imageCredit": "BBC News"
+  },
+  {
+   "id": "venezuela-releases-some-prisoners-rodr-guez-announces",
+   "topic": "world",
+   "source": "CityNews Toronto",
+   "time": "15 Dec",
+   "url": "https://toronto.citynews.ca/2026/12/14/venezuelas-delcy-rodriguez-announces-pardons-for-more-than-1000-people/",
+   "headline": "Venezuela releases some prisoners after Rodríguez announces pardons for more than 1,000 people",
+   "summary": "Rodríguez stated in a national address that the pardon was a constitutional act of clemency, respecting the Constitution and the law.",
+   "points": [],
+   "publishedLabel": "15 Dec 2026",
+   "article": [
+    "Rodríguez stated in a national address that the pardon was a constitutional act of clemency, respecting the Constitution and the law. Within hours of the announcement, activists and family members confirmed that the release of political detainees had started.",
+    "Interim President Delcy Rodriguez pardoned approximately 1,200 people on Monday, including many in custody, calling it the largest amnesty in Venezuela’s history. The amnesty comes amid U.S. pressure on Venezuela to free political prisoners following the removal of President Nicolás Maduro."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-15T14:33:05+00:00",
+   "articleSources": [
+    {
+     "name": "CityNews Toronto",
+     "url": "https://toronto.citynews.ca/2026/12/14/venezuelas-delcy-rodriguez-announces-pardons-for-more-than-1000-people/"
+    },
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/en/americas/20261215-venezuela-rodriguez-pardons-1200-people-in-major-amnesty-push"
+    }
+   ],
+   "location": {
+    "label": "Caracas, Venezuela",
+    "shortLabel": "Caracas",
+    "lat": 10.4806,
+    "lng": -66.9036
+   },
+   "featured": false,
+   "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/e087/live/97c2eb10-f872-11f1-a11e-7d1d67700488.jpg",
+   "imageAlt": "Gilbert Barillas, wearing a white T-shirt and brown-frame glasses, hugs his daughter who has her eyes closed and appears to be crying. She is seen in profile, with long black hair and a grew hoodie.",
+   "imageCredit": "BBC News"
+  },
+  {
+   "id": "chicago-expects-snow-season-monday",
+   "topic": "world",
+   "source": "WGN News",
+   "time": "13 Dec",
+   "url": "https://wgntv.com/weather/finally-snow-chicagos-first-snow-of-the-season-looks-to-arrive-monday/",
+   "headline": "Chicago expects first snow of season Monday",
+   "summary": "Chicago is set to receive its first official snowfall of the season on Monday, marking a significant late arrival compared to historical records.",
+   "points": [],
+   "publishedLabel": "13 Dec 2026",
+   "article": [
+    "Chicago is set to receive its first official snowfall of the season on Monday, marking a significant late arrival compared to historical records. While slushy snow fell in NW Indiana and brief flakes landed in DeKalb and McHenry counties last week, they didn’t stick, making Monday’s snow the first confirmed accumulation.",
+    "The first snow of the season is expected in parts of Chicagoland today, though exact snow coverage and boundaries remain uncertain. Today’s weather will feature a mix of rain and snow, with minimal accumulation expected until late evening, and no major impact on morning commutes."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-15T14:33:41+00:00",
+   "articleSources": [
+    {
+     "name": "WGN News",
+     "url": "https://wgntv.com/weather/finally-snow-chicagos-first-snow-of-the-season-looks-to-arrive-monday/"
+    },
+    {
+     "name": "WFLD - Fox 32 - Chicago",
+     "url": "https://www.fox32chicago.com/weather/chicago-snow-timeline-first-flakes-arrive-soon"
+    }
+   ],
+   "location": {
+    "label": "Austin, Texas, USA",
+    "shortLabel": "Texas",
+    "lat": 30.2672,
+    "lng": -97.7431
+   },
+   "featured": false,
+   "image": "https://montreal.citynews.ca/wp-content/blogs.dir/sites/19/2026/02/Martin-Daigle-Feb-9-2026.jpg",
+   "imageAlt": "Chicago expects first snow of season Monday",
+   "imageCredit": "CityNews Montreal"
+  },
+  {
+   "id": "wage-growth-slows-unemployment-rises-ons-data",
+   "topic": "uk",
+   "source": "The Guardian",
+   "time": "15 Dec",
+   "url": "https://www.theguardian.com/business/2026/dec/15/uk-wage-growth-unemployment-interest-rates",
+   "headline": "UK wage growth slows and unemployment rises as ONS data raises uncertainty over interest rates",
+   "summary": "Wage growth has stalled and unemployment has risen, highlighting a difficult winter for UK consumers as inflation pressures persist.",
+   "points": [],
+   "publishedLabel": "15 Dec 2026",
+   "article": [
+    "Wage growth has stalled and unemployment has risen, highlighting a difficult winter for UK consumers as inflation pressures persist.",
+    "Wage growth declined in the October quarter, adding to uncertainty about a potential interest rate hike this week. Annual earnings growth excluding bonuses fell to 3.4% between August and October, below the 3.6% recorded in the previous quarter. Including bonuses, wage growth reached 3.3%, below expectations, while unemployment rose to 4.7% and job vacancies fell by 3,000 between September and November."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-15T14:13:59+00:00",
+   "articleSources": [
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/business/2026/dec/15/uk-wage-growth-unemployment-interest-rates"
+    },
+    {
+     "name": "City AM",
+     "url": "https://www.cityam.com/wage-growth-cools-as-ons-print-sparks-interest-rates-conundrum/"
+    }
+   ],
+   "location": {
+    "label": "City of London, UK",
+    "shortLabel": "City of London",
+    "lat": 51.5142,
+    "lng": -0.0886
+   },
+   "image": "https://i.guim.co.uk/img/media/024000e72698222af5d97d4f80d4392c8da1d4cc/192_42_6749_5400/master/6749.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=6224c15299091830095d587cc1829d6d",
+   "imageAlt": "UK wage growth slows and unemployment rises as ONS data raises uncertainty over interest rates",
+   "imageCredit": "The Guardian"
+  },
+  {
+   "id": "sainsburys-hit-cyber-attack-ahead-christmas-order",
+   "topic": "uk",
+   "source": "Retail Gazette",
+   "time": "15 Dec",
+   "url": "https://www.retailgazette.co.uk/blog/2026/12/sainsburys-hit-by-cyber-attack-ahead-of-christmas-order-deadline/",
+   "headline": "Sainsbury’s hit by cyber attack ahead of Christmas order deadline",
+   "summary": "Sainsbury’s warned customers that hackers may have accessed personal details from its Food to Order website, just one day before the Christmas order deadline.",
+   "points": [],
+   "publishedLabel": "15 Dec 2026",
+   "article": [
+    "Sainsbury’s warned customers that hackers may have accessed personal details from its Food to Order website, just one day before the Christmas order deadline. The cyberattack, which occurred at the end of last week, only affected the Food to Order website, not the main grocery site, app, or Argos services, and did not compromise passwords, Nectar cards, or payment details. Sainsbury’s chief technology officer Mark Given stated that the incident was contained quickly and that existing orders would proceed as planned, with the service remaining operational.",
+    "Sainsbury’s reported a cyberattack on its food-to-order service amid ongoing hacking efforts targeting major UK companies. On Tuesday, Sainsbury’s informed customers of a cyber incident involving its food-to-order platform, where some personal data may have been accessed. Customer information such as names, email addresses, home addresses, and phone numbers may have been obtained during the breach."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-15T14:19:53+00:00",
+   "articleSources": [
+    {
+     "name": "Retail Gazette",
+     "url": "https://www.retailgazette.co.uk/blog/2026/12/sainsburys-hit-by-cyber-attack-ahead-of-christmas-order-deadline/"
+    },
+    {
+     "name": "City AM",
+     "url": "https://www.cityam.com/sainsburys-food-to-order-site-hit-by-cyber-attack/"
+    }
+   ],
+   "location": {
+    "label": "City of London, UK",
+    "shortLabel": "City of London",
+    "lat": 51.5142,
+    "lng": -0.0886
+   },
+   "image": "https://i.guim.co.uk/img/media/fbaf59ce12ee3edef5ca35f8f2ccc0457b5ec7f4/483_0_4267_3415/master/4267.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=16b3038e0bae9c9167724589f4dec543",
+   "imageAlt": "Sainsbury’s hit by cyber attack ahead of Christmas order deadline",
+   "imageCredit": "The Guardian"
+  },
+  {
+   "id": "north-korea-blames-south-korea-japan-nuclear",
+   "topic": "world",
+   "source": "South China Morning Post",
+   "time": "15 Dec",
+   "url": "https://www.scmp.com/news/asia/east-asia/article/3378075/north-korea-blames-us-south-korea-japan-nuclear-posture-reset",
+   "headline": "North Korea blames US, South Korea, Japan for nuclear posture reset",
+   "summary": "The announcement followed a statement that North Korea would target Japan’s long-range weapons sites, accusing Tokyo of military aggression.",
+   "points": [],
+   "publishedLabel": "15 Dec 2026",
+   "article": [
+    "The announcement followed a statement that North Korea would target Japan’s long-range weapons sites, accusing Tokyo of military aggression.",
+    "North Korea said on Tuesday it plans to strengthen its nuclear posture in response to escalating threats from the US, South Korea, and Japan. Despite ongoing UN sanctions, Pyongyang has advanced its nuclear program and affirmed its nuclear status as permanent and unchangeable. The decision came after North Korea accused Japan of expanding pre-emptive strike capabilities by targeting long-range weapons sites."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-15T14:37:15+00:00",
+   "articleSources": [
+    {
+     "name": "South China Morning Post",
+     "url": "https://www.scmp.com/news/asia/east-asia/article/3378075/north-korea-blames-us-south-korea-japan-nuclear-posture-reset"
+    },
+    {
+     "name": "Dawn",
+     "url": "https://www.dawn.com/news/2051398/north-korea-says-will-bolster-nuclear-posture-due-to-threats"
+    }
+   ],
+   "location": {
+    "label": "Kyiv, Ukraine",
+    "shortLabel": "Ukraine",
+    "lat": 50.4501,
+    "lng": 30.5234
+   },
+   "featured": false,
+   "image": "https://images.euronews.com/articles/stories/10/03/50/14/1200x675_cmsv2_b4c4bf0b-c134-507c-a69a-c34ae50e9d7d-10035014.jpg",
+   "imageAlt": "North Korea says US, South Korea, Japan threats prompt nuclear policy shift",
+   "imageCredit": "Euronews"
+  },
+  {
+   "id": "stellantis-plans-idle-north-american-plants-stock",
+   "topic": "business",
+   "source": "BizPac Review",
+   "time": "14 Dec",
+   "url": "https://www.bizpacreview.com/2026/12/14/stellantis-plans-to-idle-north-american-plants-stock-continues-slide-toward-zero-1671213/",
+   "headline": "Stellantis plans to idle North American plants, stock continues slide toward zero",
+   "summary": "Stellantis confirmed in an emailed statement that production pauses will help match output with demand, improve efficiency, and relieve pressure on dealers.",
+   "points": [],
+   "publishedLabel": "14 Dec 2026",
+   "article": [
+    "Stellantis confirmed in an emailed statement that production pauses will help match output with demand, improve efficiency, and relieve pressure on dealers. Stellantis shares dropped 8% to a record low of $3.06 in early trading on Monday, according to CNBC.",
+    "Stellantis will pause operations at several of its plants, including four in Michigan, to align production with inventory levels. Plants affected include Jefferson and Mack in Detroit, as well as those in Warren and Sterling Heights, according to the company’s news release."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-15T14:12:39+00:00",
+   "articleSources": [
+    {
+     "name": "BizPac Review",
+     "url": "https://www.bizpacreview.com/2026/12/14/stellantis-plans-to-idle-north-american-plants-stock-continues-slide-toward-zero-1671213/"
+    },
+    {
+     "name": "WJBK - Fox 2 - Detroit",
+     "url": "https://www.fox2detroit.com/news/stellantis-plant-pause-inventory-mack-jefferson"
+    }
+   ],
+   "location": {
+    "label": "Mexico City, Mexico",
+    "shortLabel": "Mexico",
+    "lat": 19.4326,
+    "lng": -99.1332
+   },
+   "image": "https://image.cnbcfm.com/api/v1/image/108570204-1797262110018-gettyimages-1233378761-DET038.jpeg?v=1797267384&w=1920&h=1080",
+   "imageAlt": "Stellantis plans to idle North American plants, stock continues slide toward zero",
+   "imageCredit": "CNBC"
+  }
+ ],
+ "OUTLETS": {
+  "ITV News": "LR",
+  "RTÉ News": "C",
+  "Euronews": "LL",
+  "Times Higher Education": "NR",
+  "ScienceDaily": "S",
+  "EconoTimes": "NC",
+  "LHCb paper (arXiv)": "P",
+  "Bloomberg": "LL",
+  "TechCrunch": "LL",
+  "Latin Times": "LL",
+  "The Tech Portal": "NC",
+  "IBTimes UK": "LL",
+  "ONS (official statistics)": "P",
+  "Al Jazeera English": "LL",
+  "CNN": "LL",
+  "CBC News": "LL",
+  "PBS NewsHour": "LL",
+  "Truthout": "L",
+  "Gizmodo": "L",
+  "Archaeology Magazine": "NC",
+  "Sci.News": "NC",
+  "Axios": "LL",
+  "Reuters": "C",
+  "CBS News": "LR",
+  "CNBC": "LL",
+  "The Daily Beast": "L",
+  "Townhall": "R",
+  "City AM": "NR",
+  "Central Banking": "NC",
+  "Bank of England (speech)": "P",
+  "Ukrainska Pravda": "LL",
+  "TVP World": "NR",
+  "Euromaidan Press": "NC",
+  "Popular Science": "S",
+  "New Atlas": "S",
+  "SciTechDaily": "S",
+  "Quartz": "LL",
+  "Daily Voice": "NC",
+  "Portsmouth News": "NC",
+  "BusinessCloud": "NC",
+  "The Irish News": "LL",
+  "BMA (union statement)": "P",
+  "Phys.org": "S",
+  "Sky & Telescope": "S",
+  "IntoMobile": "NC",
+  "Tesla North": "NC",
+  "NewsBytes": "NC",
+  "Express & Star": "NR",
+  "BBC News": "LL",
+  "The Guardian": "LL",
+  "Sky News": "C",
+  "The Telegraph": "R",
+  "Daily Mail": "R",
+  "Financial Times": "C",
+  "The Economist": "C",
+  "France 24": "C",
+  "DW News": "LL",
+  "Politico Europe": "LL",
+  "NPR": "LL",
+  "The New York Times": "LL",
+  "Fox News": "R",
+  "South China Morning Post": "LL",
+  "Times of India": "LR",
+  "MercoPress": "LL",
+  "Nature News": "S",
+  "New Scientist": "S",
+  "The Verge": "LL",
+  "Ars Technica": "C",
+  "Wired": "LL",
+  "MarketWatch": "LR",
+  "ABC News Australia": "LL",
+  "Techmeme": "NR",
+  "End Time Headlines": "LR",
+  "Political Wire": "C",
+  "Hindustan Times": "LL",
+  "Investing.com": "C",
+  "7NEWS": "C",
+  "The Hill": "C",
+  "BleepingComputer": "C",
+  "WGN News": "C",
+  "WANE - Fort Wayne News": "C",
+  "WFLA - Tampa Bay": "C",
+  "NewsNation": "LR",
+  "Greek Reporter": "R",
+  "Breitbart": "R",
+  "Middle East Eye": "LL",
+  "KSTP-TV": "C",
+  "MyNorthwest": "LR",
+  "CityNews Toronto": "C",
+  "CityNews Edmonton": "C",
+  "CityNews Halifax": "C",
+  "CityNews Vancouver": "C",
+  "CityNews - Winnipeg": "C",
+  "CityNews Montreal": "C",
+  "CityNews Kitchener": "C",
+  "CityNews Ottawa": "C",
+  "CityNews Calgary": "C",
+  "Dallas Express": "R",
+  "Daily Caller": "R",
+  "WJW - Cleveland News": "C",
+  "Global News": "LL",
+  "KTLA": "C",
+  "Legal Insurrection": "R",
+  "The West Australian": "LR",
+  "NBC News": "LL",
+  "Citizen Free Press": "R",
+  "The Journal": "LL",
+  "Washington Post": "LL",
+  "RedState": "R",
+  "Washington Examiner": "LR",
+  "The Hindu": "LL",
+  "Hot Air": "R",
+  "ABC News (US)": "LL",
+  "Washington's Top News (WTOP)": "C",
+  "Scientific American": "S",
+  "Tom's Hardware": "NR",
+  "Simon Willison": "NR",
+  "Live Science": "S",
+  "The Wall Street Journal": "LR",
+  "SiliconANGLE": "NR",
+  "Decrypt": "NR",
+  "The Information": "C",
+  "Slashdot": "NR",
+  "Japan Times": "C",
+  "GB News": "R",
+  "The Decoder": "NR",
+  "The Globe and Mail": "LR",
+  "Engadget": "LL",
+  "Nottinghamshire Post": "C",
+  "Wales Online": "LL",
+  "Evening Standard": "LR",
+  "The Straits Times": "LR",
+  "Irish Mirror": "LL",
+  "E! News": "C",
+  "India Today": "LR",
+  "Sydney Morning Herald": "LL",
+  "The Age": "LL",
+  "KTTV - Fox 11 - Los Angeles": "C",
+  "KTVU Fox 2": "C",
+  "The Post Millennial": "R",
+  "KABC - Los Angeles News": "C",
+  "American Wire News": "R",
+  "BizPac Review": "R",
+  "Taipei Times": "LL",
+  "Fast Company": "LL",
+  "The Conversation UK": "C",
+  "HuffPost UK": "NR",
+  "Investors Business Daily": "R",
+  "Inc.com": "C",
+  "Slate": "L",
+  "Digital Trends": "C",
+  "Fox Business": "LR",
+  "The Citizen": "LR",
+  "Armstrong Economics": "R",
+  "Yorkshire Post": "C",
+  "Conservative Review": "R",
+  "WFLD - Fox 32 - Chicago": "C",
+  "Channel 4 News": "NR",
+  "Al-Monitor": "LL",
+  "NDTV": "LR",
+  "Military.com": "C",
+  "Euractiv": "LL",
+  "i News": "LL",
+  "CNA": "C",
+  "SOFREP": "LR",
+  "Defense One": "C",
+  "The Sun": "R",
+  "The US Sun": "R",
+  "The Express Tribune": "C",
+  "Irish Independent": "LR",
+  "Rappler": "LL",
+  "KFGO - 790 AM - Fargo": "LR",
+  "Daily Mirror": "LL",
+  "Off The Press": "R",
+  "Livemint": "C",
+  "MoneyWeek": "NR",
+  "Naked Capitalism": "LL",
+  "Jacobin": "L",
+  "Times of Malta": "C",
+  "The Local France": "LL",
+  "Dawn": "LL",
+  "Android Authority": "NR",
+  "9to5Mac": "NR",
+  "ZDNET": "C",
+  "CNET": "C",
+  "The Hacker News": "NR",
+  "Daily Express": "R",
+  "Belfast Live": "C",
+  "Metro": "LL",
+  "Belfast Telegraph": "NR",
+  "The Sun - Nigeria": "LR",
+  "Guido Fawkes": "R",
+  "The Herald": "LL",
+  "Manchester Evening News": "LL",
+  "Hello Magazine": "C",
+  "Birmingham Mail": "LL",
+  "The Week UK": "L",
+  "9to5Google": "NR",
+  "Mother Jones": "LL",
+  "MacRumors": "NR",
+  "The New American": "R",
+  "Inside Climate News": "LL",
+  "New York Observer": "LR",
+  "Space.com": "S",
+  "Eos": "NR",
+  "How-To Geek": "C",
+  "Oilprice.com": "C",
+  "Medical Xpress": "S",
+  "MarketBeat": "C",
+  "The Next Web": "LL",
+  "The Rio Times": "LR",
+  "CoinDesk": "NR",
+  "The Block": "NR",
+  "Nautilus": "S",
+  "Big Think": "C",
+  "Toledo Blade": "LR",
+  "Mexico News Daily": "LL",
+  "New York Post": "LR",
+  "The Jerusalem Post": "LR",
+  "Mongabay": "LL",
+  "RNZ": "C",
+  "US Top News and Analysis": "LL",
+  "Institute for Government": "P",
+  "Toronto Sun": "R",
+  "This is Money": "LR",
+  "Benzinga": "C",
+  "Kiplinger": "C",
+  "Haaretz": "L",
+  "Derbyshire Live": "C",
+  "DublinLive": "C",
+  "WITI - FOX 6 - Milwaukee": "C",
+  "Bristol Post": "C",
+  "WOFL Fox 35 Orlando": "C",
+  "PlymouthLive": "C",
+  "Latest Science News -- ScienceDaily": "S",
+  "ABC7 New York": "C",
+  "Cointelegraph": "NR",
+  "Forbes": "C",
+  "Freightwaves": "NR",
+  "ONS": "P",
+  "Retail Gazette": "NR",
+  "SecurityWeek": "NR",
+  "ABC7chicago.com": "C",
+  "Indian Express": "LL",
+  "Premium Times": "LL",
+  "UnHerd": "LR",
+  "Powerline": "R",
+  "Mashable": "L",
+  "PCWorld": "NR",
+  "Irish Sun": "R",
+  "Seeking Alpha": "LR",
+  "Money Crashers": "C",
+  "SomersetLive": "C",
+  "Liverpool Echo": "C",
+  "Hull Daily Mail": "C",
+  "North Wales Live": "C",
+  "Gloucestershire Live": "C",
+  "Leicester Mercury": "LR",
+  "Spiked Magazine": "R",
+  "Electrek": "LL",
+  "InsideEVs": "LL",
+  "Motley Fool UK": "NR",
+  "Economic Times": "LR",
+  "Business Insider": "LL",
+  "Resolution Foundation": "NR",
+  "VnExpress International": "NR",
+  "Scroll.in": "LL",
+  "Time": "LL",
+  "Grist": "LL",
+  "Daily Maverick": "C",
+  "Environment + Energy – The Conversation": "C",
+  "The Scotsman": "C",
+  "The Register": "C",
+  "Finextra": "C",
+  "Smithsonian Magazine": "S",
+  "Computer Weekly": "NR",
+  "Tech.eu": "NR",
+  "Page Six": "LR",
+  "WTVT - Fox 13 - Tampa Bay": "C",
+  "Interesting Engineering": "S",
+  "Newstalk ZB": "LR",
+  "Iran International": "NR",
+  "LeedsLive": "C",
+  "Pulse": "NR",
+  "Retail Dive": "C",
+  "WNYW - Fox 5 -New York": "C",
+  "Mental Floss": "C",
+  "WPIX 11": "C",
+  "Winnipeg Free Press": "C",
+  "Las Vegas Review Journal": "LR",
+  "Colorado Springs Gazette": "LR",
+  "Manchester Union leader": "LR",
+  "KUSI-TV": "C",
+  "TechRadar": "NR",
+  "WTTG - Fox 5 - DC": "C",
+  "The Federalist": "R",
+  "Twitchy": "R",
+  "Bearing Arms": "R",
+  "Fortune": "LR",
+  "Newsweek": "LR",
+  "GeekWire": "C",
+  "The Guardian US": "LL",
+  "American Council on Science and Health (ACSH)": "LR",
+  "KSAZ - Fox 10 Phoenix": "C",
+  "Stoke-On-Trent Live": "C",
+  "Universe Today": "S",
+  "Irish Examiner": "LL",
+  "The Bulwark": "LR",
+  "The Conversation": "C",
+  "Hacker News": "LL",
+  "MakeUseOf": "C",
+  "Newsbusters": "R",
+  "Organiser": "R",
+  "The Record": "NR",
+  "Glasgow Live": "C",
+  "Villages-News": "LR",
+  "KDFW - Fox 4 - Dallas-Fort Worth": "C",
+  "Williamsport Sun-Gazette": "LR",
+  "Jewish News Syndicate": "LR",
+  "Independent Online": "C",
+  "GOV.UK": "P",
+  "Bangkok Post": "LR",
+  "WAGA - Fox 5 - Atlanta": "C",
+  "We Got This Covered": "C",
+  "Yonhap": "NR",
+  "B92": "R",
+  "Philippine Daily Inquirer": "LL",
+  "Denver Gazette": "LR",
+  "Nation (Kenya)": "LL",
+  "Press Gazette": "C",
+  "Christian Science Monitor": "C",
+  "Politico": "LL",
+  "Politics.co.uk": "LL",
+  "Edinburgh Live": "C",
+  "Marginal Revolution": "LR",
+  "MyLondon": "C",
+  "Carbon Brief": "S",
+  "404 Media": "LL",
+  "Visual Capitalist": "C",
+  "ScienceAlert": "S",
+  "Science News": "S",
+  "New Statesman": "L",
+  "Reason": "LR",
+  "Popular Mechanics": "S",
+  "Foreign Affairs": "C",
+  "STAT": "LL",
+  "Android Police": "NR",
+  "The New Yorker": "L",
+  "The Atlantic": "LL",
+  "WJBK - Fox 2 - Detroit": "C",
+  "The Pour Over": "LR",
+  "Novaya Gazeta Europe": "NR",
+  "ConservativeHome": "LR",
+  "NHS England": "P",
+  "Nursing Times": "NR",
+  "American Institute for Economic Research": "LR",
+  "Physics World": "NR",
+  "cybersecurity | TechCrunch": "LL",
+  "Western Standard": "R",
+  "Construction News": "NR",
+  "Wolf Street": "C",
+  "Supply Chain Dive": "C",
+  "Sifted": "NR",
+  "The Jewish Press": "LR"
+ },
+ "QUESTIONABLE": [
+  "Breitbart",
+  "Economic Times",
+  "Fox News",
+  "GB News",
+  "Hindustan Times",
+  "NDTV",
+  "The Federalist"
+ ],
+ "COVERAGE": {
+  "does-bps-north-sea-sale-mean": [
+   [
+    "Sky News",
+    "14 Dec",
+    "https://news.sky.com/story/bp-strikes-deal-worth-up-to-36bn-to-exit-north-sea-13623589",
+    "BP strikes deal worth up to $3.6bn to exit North Sea"
+   ],
+   [
+    "Euronews",
+    "14 Dec",
+    "https://www.euronews.com/2026/12/14/bp-agrees-to-sell-north-sea-business-to-serica-energy-for-up-to-334bn",
+    "BP agrees to sell North Sea business to Serica Energy for up to €3.34bn"
+   ],
+   [
+    "Guido Fawkes",
+    "14 Dec",
+    "https://order-order.com/2026/12/14/bp-sells-north-sea-business-after-more-than-60-years/",
+    "BP Sells North Sea Business After More Than 60 Years"
+   ],
+   [
+    "BBC News",
+    "14 Dec",
+    "https://www.bbc.co.uk/news/articles/c9zr5zyk16r5o?at_medium=RSS&at_campaign=rss",
+    "BP agrees $3.6bn deal to exit North Sea after 60 years"
+   ],
+   [
+    "The New York Times",
+    "14 Dec",
+    "https://www.nytimes.com/2026/12/14/business/bp-north-sea-serica-energy.html",
+    "BP Strikes $3.6 Billion Deal to Sell Its Last North Sea Business"
+   ],
+   [
+    "The Week UK",
+    "14 Dec",
+    "https://theweek.com/environment/what-does-bps-north-sea-sale-mean-for-the-uk",
+    "What does BP’s North Sea sale mean for the UK?"
+   ],
+   [
+    "Financial Times",
+    "14 Dec",
+    "https://www.ft.com/content/c8131ed3-b2cf-490b-8a24-a3167e096e0e?syn-25a6b1a6=1",
+    "North Sea oil is now in the hands of the B-team"
+   ],
+   [
+    "The Scotsman",
+    "14 Dec",
+    "https://www.scotsman.com/news/politics/bp-to-sell-its-north-sea-assets-for-ps27bn-ending-60-years-of-operation-in-uk-waters-9503514",
+    "BP to sell its North Sea assets for £2.7bn, ending 60 years of operation in UK waters"
+   ],
+   [
+    "The Guardian",
+    "14 Dec",
+    "https://www.theguardian.com/business/nils-pratley-on-finance/2026/dec/14/andy-burnham-bp-oil-gas-north-sea",
+    "The question for Burnham after BP’s exit: how many barrels do you want from the North Sea? | Nils Pratley"
+   ],
+   [
+    "Oilprice.com",
+    "14 Dec",
+    "https://oilprice.com/Energy/Energy-General/Who-Owns-Serica-the-28-Billon-Buyer-of-BPs-North-Sea-Business.html",
+    "Who Owns Serica, the £2.8 Billon Buyer of BP’s North Sea Business?"
+   ],
+   [
+    "France 24",
+    "14 Dec",
+    "https://www.france24.com/en/tv-shows/business/20261214-bp-inks-3-6-billion-deal-to-exit-north-sea-production",
+    "BP inks $3.6 billion deal to exit North Sea oil production"
+   ],
+   [
+    "The Herald",
+    "15 Dec",
+    "https://www.heraldscotland.com/news/26816225.ithaca-energy-appoints-antonio-baldassarre-new-ceo/?ref=rss",
+    "New boss takes charge at North Sea giant as major decisions loom"
+   ],
+   [
+    "GB News",
+    "15 Dec",
+    "https://www.gbnews.com/opinion/bp-north-sea-labour-andy-burnham-energy-policy-oil-gas-bills-andrew-bowie",
+    "BP's exit from the North Sea proves the folly of Labour's Net Zero madness"
+   ],
+   [
+    "Daily Mail",
+    "15 Dec",
+    "https://www.dailymail.com/money/markets/article-16369327/BPs-North-Sea-exit-transforms-Serica-2-7bn-deal-UK-listed-minnow-triple-production-snapping-giant-rivals-assets.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+    "BP's North Sea exit transforms minnow Serica Energy into a whale thanks to an astonishing £2.7bn deal"
+   ],
+   [
+    "This is Money",
+    "15 Dec",
+    "https://www.thisismoney.co.uk/money/markets/article-16369327/BPs-North-Sea-exit-transforms-Serica-2-7bn-deal-UK-listed-minnow-triple-production-snapping-giant-rivals-assets.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+    "BP's North Sea exit transforms minnow Serica Energy into a whale thanks to an astonishing £2.7bn deal"
+   ]
+  ],
+  "astrazeneca-buy-obesity-drugmaker-rhythm-11-2bn": [
+   [
+    "The Wall Street Journal",
+    "13 Dec",
+    "https://www.wsj.com/health/pharma/astrazeneca-nears-rhythm-deal-that-could-top-10-5-billion-29877e77?mod=rss_Technology",
+    "AstraZeneca Nears Rhythm Deal That Could Top $10.5 Billion"
+   ],
+   [
+    "Financial Times",
+    "15 Dec",
+    "https://www.ft.com/content/bee788d5-43d1-455b-bb65-fca571c01a8f?syn-25a6b1a6=1",
+    "AstraZeneca to buy biotech Rhythm for $11.2bn"
+   ],
+   [
+    "City AM",
+    "15 Dec",
+    "https://www.cityam.com/astrazeneca-picks-up-rare-disease-biotech-rhythm-for-up-to-11-2bn/",
+    "Astrazeneca picks up rare disease biotech Rhythm for up to $11.2bn"
+   ],
+   [
+    "The Guardian",
+    "15 Dec",
+    "https://www.theguardian.com/business/2026/dec/15/astrazeneca-buy-us-obesity-drugmaker-rhythm-pharmaceuticals",
+    "AstraZeneca to buy US obesity drugmaker Rhythm in $11.2bn deal"
+   ],
+   [
+    "STAT",
+    "15 Dec",
+    "https://www.statnews.com/2026/12/15/astrazeneca-acquires-rhythm-pharmaceuticals-obesity-imcivree/?utm_campaign=rss",
+    "STAT+: AstraZeneca to buy Rhythm Pharmaceuticals for $10.1B upfront"
+   ],
+   [
+    "Belfast Telegraph",
+    "15 Dec",
+    "https://www.belfasttelegraph.co.uk/business/uk-world/astrazeneca-agrees-8.7bn-buyout-of-drug-firm-targeting-severe-obesity/a/166166361.html",
+    "AstraZeneca agrees £8.7bn buyout of drug firm targeting severe obesity"
+   ],
+   [
+    "Evening Standard",
+    "15 Dec",
+    "https://www.standard.co.uk/news/uk/astrazeneca-boston-swedish-massachusetts-wegovy-b1309074.html",
+    "AstraZeneca agrees £8.7bn buyout of drug firm targeting severe obesity"
+   ],
+   [
+    "Benzinga",
+    "15 Dec",
+    "https://www.benzinga.com/m-a/26/12/64151068/astrazeneca-charges-obesity-drug-race-with-10-billion-deal-to-acquire-rhythm-pharmaceuticals",
+    "AstraZeneca Charges Obesity Drug Race With $10 Billion Deal To Acquire Rhythm Pharmaceuticals"
+   ],
+   [
+    "Investing.com",
+    "15 Dec",
+    "https://www.investing.com/news/stock-market-news/astrazeneca-agrees-to-acquire-obesity-drugmaker-rhythm-for-112-billion-5086581",
+    "AstraZeneca strikes $11 billion deal for obesity drugmaker Rhythm"
+   ]
+  ],
+  "openai-launches-skydive-faster-mac-control-feature": [
+   [
+    "9to5Mac",
+    "14 Dec",
+    "https://9to5mac.com/2026/12/14/openai-teases-mysterious-livestream-announcement-today-dive-in/",
+    "OpenAI teases mysterious Skydive announcement today: ‘Dive in’"
+   ],
+   [
+    "The Verge",
+    "14 Dec",
+    "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use",
+    "OpenAI claims ChatGPT will use your computer faster than you can with Skydive"
+   ],
+   [
+    "Engadget",
+    "14 Dec",
+    "https://www.engadget.com/2345641/chatgpt-can-now-use-your-computer-while-you-tell-it-what-to-do/",
+    "ChatGPT can now use your computer while you tell it what to do"
+   ],
+   [
+    "CNET",
+    "14 Dec",
+    "https://www.cnet.com/tech/services-and-software/openai-chatgpt-skydive-mac-tool-voice-control/",
+    "OpenAI’s New ChatGPT Tool Skydive Can Quick-Control Your Mac Completely With Voice"
+   ],
+   [
+    "TechCrunch",
+    "14 Dec",
+    "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
+    "OpenAI’s Skydive offers high-speed voice-controlled computer use"
+   ],
+   [
+    "The Information",
+    "14 Dec",
+    "https://www.theinformation.com/briefings/openai-unveils-new-voice-command-tool-pro-premium-users",
+    "OpenAI Unveils New Voice Command Tool For Pro And Premium Users"
+   ],
+   [
+    "Digital Trends",
+    "14 Dec",
+    "https://www.digitaltrends.com/computing/openai-reveals-skydive-a-new-tool-to-let-chatgpt-control-your-computer-faster-than-a-human/",
+    "OpenAI reveals Skydive, a new tool to let ChatGPT control your computer faster than a human"
+   ],
+   [
+    "Inc.com",
+    "14 Dec",
+    "https://www.inc.com/aaron-mok/openai-skydive-chatgpt-voice-command-how-it-works/91451051",
+    "OpenAI’s New ChatGPT Feature Lets You Run Your Computer With Just Your Voice. Here’s How It Works"
+   ],
+   [
+    "Slashdot",
+    "14 Dec",
+    "https://slashdot.org/story/26/12/14/1958229/openais-skydive-feature-lets-users-control-a-computer-by-talking-to-it?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+    "OpenAI's 'Skydive' Feature Lets Users Control a Computer By Talking To It"
+   ],
+   [
+    "The Decoder",
+    "14 Dec",
+    "https://the-decoder.com/openai-launches-skydive-to-let-chatgpt-control-computers-via-live-video/",
+    "OpenAI launches Skydive to let ChatGPT control computers via live video"
+   ],
+   [
+    "CNBC",
+    "14 Dec",
+    "https://www.cnbc.com/2026/12/14/openai-rolls-out-skydive-lets-users-control-computer-by-talking-to-it.html",
+    "OpenAI rolls out AI that lets users control a computer by talking to it"
+   ],
+   [
+    "Decrypt",
+    "14 Dec",
+    "https://decrypt.co/385095/openai-skydive-chatgpt-control-your-computer-real-time",
+    "OpenAI Launches Skydive, Letting ChatGPT Control Your Computer in Real Time"
+   ],
+   [
+    "TechRadar",
+    "14 Dec",
+    "https://www.techradar.com/ai-platforms-assistants/openais-skydive-is-so-much-more-than-voice-control-for-your-mac-and-its-demo-nearly-brought-me-to-tears",
+    "OpenAI’s Skydive is so much more than voice control for your Mac — and its demo nearly brought me to tears"
+   ],
+   [
+    "Mashable",
+    "14 Dec",
+    "https://mashable.com/tech/openai-launches-skydive-faster-way-to-use-chatgpt",
+    "OpenAI launches Skydive, a much faster way for ChatGPT to use your Mac"
+   ],
+   [
+    "Fast Company",
+    "14 Dec",
+    "https://www.fastcompany.com/91658001/openai-skydive-ai-model-release?partner=rss&amp;utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=rss+fastcompany&amp;utm_content=rss",
+    "OpenAI’s Skydive AI model can see your screen, listen to your commands, and operate desktop software in real time"
+   ],
+   [
+    "SiliconANGLE",
+    "14 Dec",
+    "https://siliconangle.com/2026/12/14/openai-launches-skydive-a-faster-real-time-way-for-chatgpt-to-operate-a-mac/",
+    "OpenAI launches Skydive, a faster real-time way for ChatGPT to operate a Mac"
+   ],
+   [
+    "MacRumors",
+    "15 Dec",
+    "https://www.macrumors.com/2026/12/14/openai-skydive-real-time-mac-control/",
+    "OpenAI Launches Skydive for Real-Time Mac Control in ChatGPT"
+   ],
+   [
+    "The Straits Times",
+    "15 Dec",
+    "https://www.straitstimes.com/world/united-states/openai-will-let-users-control-computers-by-voice-at-human-speed",
+    "OpenAI will let users control computers by voice at human speed"
+   ],
+   [
+    "Android Authority",
+    "15 Dec",
+    "https://www.androidauthority.com/openai-skydive-computer-use-3746433/",
+    "ChatGPT’s new Skydive mode can control your Mac while you’re still talking"
+   ],
+   [
+    "Axios",
+    "15 Dec",
+    "https://www.axios.com/2026/12/15/openai-skydive-review-future-computing",
+    "My first day with Skydive — and the future of computing"
+   ],
+   [
+    "Business Insider",
+    "15 Dec",
+    "https://www.businessinsider.com/openai-skydive-chatgpt-reactions-iron-man-memes-praise-warnings-2026-12",
+    "Iron Man memes and astonishment: The first reactions are in for Skydive, OpenAI’s ‘game-changer’ new release"
+   ]
+  ],
+  "warren-buffett-leaves-millions-longtime-employees": [
+   [
+    "The Jewish Press",
+    "14 Dec",
+    "https://jewishpress.com/warren-buffetts-ultimate-measure-of-success/?utm_source=rss&utm_medium=rss&utm_campaign=warren-buffetts-ultimate-measure-of-success",
+    "Warren Buffett's Ultimate Measure of Success"
+   ],
+   [
+    "Livemint",
+    "14 Dec",
+    "https://www.livemint.com/companies/billionaire-warren-buffetts-will-sets-aside-money-for-all-the-longtime-employees-at-his-hq-11797265742845.html",
+    "Billionaire Warren Buffetts will sets aside money for all the longtime employees at his HQ"
+   ],
+   [
+    "The Globe and Mail",
+    "14 Dec",
+    "https://www.theglobeandmail.com/world/article-warren-buffett-will/",
+    "Warren Buffett’s will leaves money for all long-time employees at Omaha headquarters"
+   ],
+   [
+    "Hindustan Times",
+    "14 Dec",
+    "https://www.hindustantimes.com/world-news/billionaire-warren-buffetts-will-sets-aside-money-for-all-the-longtime-employees-at-his-hq-101797273405817.html",
+    "Billionaire Warren Buffett's will sets aside money for all the longtime employees at his HQ"
+   ],
+   [
+    "WGN News",
+    "14 Dec",
+    "https://wgntv.com/news/warren-buffetts-will-revealed-who-will-get-part-of-his-fortune/",
+    "Warren Buffett's will revealed: Who will get part of his fortune?"
+   ],
+   [
+    "WFLA - Tampa Bay",
+    "14 Dec",
+    "https://www.wfla.com/news/warren-buffetts-will-revealed-who-will-get-part-of-his-fortune/",
+    "Warren Buffett's will revealed: Who will get part of his fortune?"
+   ],
+   [
+    "Washington Post",
+    "14 Dec",
+    "https://www.washingtonpost.com/business/2026/12/14/whats-warren-buffetts-will/",
+    "What’s in Warren Buffett’s will?"
+   ],
+   [
+    "Inc.com",
+    "14 Dec",
+    "https://www.inc.com/victoria-salves/warren-buffett-will-berkshire-employees-100000-dollars/91451312",
+    "Warren Buffett’s Will Gives Some Berkshire Employees at Least $100,000. They Don’t Need Decades of Service to Qualify"
+   ],
+   [
+    "The Guardian",
+    "15 Dec",
+    "https://www.theguardian.com/us-news/2026/dec/14/warren-buffett-will-employees-details",
+    "Warren Buffett’s will sets aside millions for his longtime employees"
+   ],
+   [
+    "MarketWatch",
+    "15 Dec",
+    "https://www.marketwatch.com/bulletins/redirect/go?g=4c031dac-3172-4642-8a51-ac8f57d73d7f&mod=mw_rss_bulletins",
+    "How Warren Buffett was as thoughtful in death as he was in life"
+   ],
+   [
+    "Daily Mail",
+    "15 Dec",
+    "https://www.dailymail.com/news/article-16369117/Warren-Buffett-28m-employees-favorite-journalists-bridge-player.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+    "Warren Buffett left behind $28m for his trusted employees - including favorite journalists and bridge player"
+   ],
+   [
+    "E! News",
+    "15 Dec",
+    "https://www.eonline.com/news/1438541/warren-buffett-dead-billionaires-money-fortune-to-be-donated?cmpid=rss-syndicate-genericrss-us-top_stories",
+    "Billionaire Warren Buffett’s Will Revealed After His Death"
+   ],
+   [
+    "Toronto Sun",
+    "15 Dec",
+    "https://torontosun.com/news/world/billionaire-buffetts-will-leaves-major-cash-to-plenty-of-people",
+    "Billionaire Buffett's will leaves major cash to plenty of people"
+   ],
+   [
+    "KTLA",
+    "15 Dec",
+    "https://ktla.com/news/nationworld/warren-buffetts-will-revealed-who-will-get-part-of-his-fortune/",
+    "Warren Buffett's will revealed: Who will get part of his fortune?"
+   ],
+   [
+    "Sky News",
+    "15 Dec",
+    "https://news.sky.com/story/warren-buffetts-will-reveals-how-much-his-family-are-receiving-13623956",
+    "Warren Buffett's will reveals how much his family are receiving"
+   ],
+   [
+    "The New York Times",
+    "15 Dec",
+    "https://www.nytimes.com/2026/12/14/business/warren-buffett-will-beneficiaries.html",
+    "Warren Buffett Didn’t Forget Employees, Journalists and a Bridge Partner in His Will"
+   ],
+   [
+    "The Journal",
+    "15 Dec",
+    "https://www.thejournal.ie/warren-buffetts-will-gives-20-million-each-to-his-children-160-billion-to-charity-7258957-Dec2026/",
+    "Warren Buffett’s will gives $20 million each to his children and $160 billion to charity"
+   ],
+   [
+    "The Sun",
+    "15 Dec",
+    "https://www.thesun.co.uk/news/41394980/warren-buffett-will-employees-personal-trainer-berkshire-hathaway/",
+    "Warren Buffett leaves millions to longtime employees in will – including $100,000 for his personal trainer"
+   ],
+   [
+    "Independent Online",
+    "15 Dec",
+    "https://iol.co.za/news/2026-12-15-warren-buffett-sets-aside-r176m-for-staff-and-r269-trillion-for-charity-in-final-will/",
+    "Warren Buffett sets aside R1.76m for staff, and R2.69 trillion for charity in final will"
+   ],
+   [
+    "BBC News",
+    "15 Dec",
+    "https://www.bbc.co.uk/news/articles/cmz9dzz9jzzyo?at_medium=RSS&at_campaign=rss",
+    "Billionaire Warren Buffett leaves millions for longtime employees"
+   ],
+   [
+    "Metro",
+    "15 Dec",
+    "https://metro.co.uk/2026/12/15/warren-buffett-left-millions-will-longtime-workers-29850759/",
+    "How billionaire investor Warren Buffett left millions in his will to longtime workers"
+   ],
+   [
+    "Newsweek",
+    "15 Dec",
+    "https://www.newsweek.com/warren-buffett-orders-personal-files-to-be-destroyed-in-will-12825951",
+    "Warren Buffett Orders Personal Files To Be Destroyed in Will"
+   ]
+  ],
+  "stellantis-plans-idle-north-american-plants-stock": [
+   [
+    "The Globe and Mail",
+    "14 Dec",
+    "https://www.theglobeandmail.com/business/article-stellantis-windsor-plant-production-pause-north-america/",
+    "Stellantis to pause production at Windsor plant, eight others in U.S. and Mexico"
+   ],
+   [
+    "Toledo Blade",
+    "14 Dec",
+    "https://www.toledoblade.com/business/automotive/2026/12/14/stellantis-to-shut-down-north-toledo-jeep-plant-during-january/stories/20261214082",
+    "Stellantis to shut down North Toledo Jeep plant during January"
+   ],
+   [
+    "Livemint",
+    "14 Dec",
+    "https://www.livemint.com/companies/stellantis-to-idle-plants-for-weeks-to-trim-bloated-inventories-11797275155063.html",
+    "Stellantis to Idle Plants for Weeks to Trim Bloated Inventories"
+   ],
+   [
+    "WJBK - Fox 2 - Detroit",
+    "14 Dec",
+    "https://www.fox2detroit.com/news/stellantis-plant-pause-inventory-mack-jefferson",
+    "Stellantis pausing production at 9 plants to slash inventory"
+   ],
+   [
+    "BizPac Review",
+    "14 Dec",
+    "https://www.bizpacreview.com/2026/12/14/stellantis-plans-to-idle-north-american-plants-stock-continues-slide-toward-zero-1671213/",
+    "Stellantis plans to idle North American plants, stock continues slide toward zero"
+   ],
+   [
+    "CNBC",
+    "14 Dec",
+    "https://www.cnbc.com/2026/12/14/stellantis-idle-north-american-plants.html",
+    "Stellantis stock falls as automaker cuts North American production to reduce inventories, costs"
+   ],
+   [
+    "The Wall Street Journal",
+    "14 Dec",
+    "https://www.wsj.com/business/stellantis-will-idle-nine-plants-to-realign-north-american-inventory-b55e2b1a?mod=pls_whats_news_us_business_f",
+    "Stellantis to Idle Nine Plants to Realign North American Inventory"
+   ]
+  ],
+  "wage-growth-slows-unemployment-rises-ons-data": [
+   [
+    "Bloomberg",
+    "15 Dec",
+    "https://www.bloomberg.com/news/articles/2026-12-15/uk-jobless-rate-rises-wages-slow-before-boe-rates-decision",
+    "UK Jobless Rate Edges Up and Wages Slow Before BOE Decision"
+   ],
+   [
+    "City AM",
+    "15 Dec",
+    "https://www.cityam.com/wage-growth-cools-as-ons-print-sparks-interest-rates-conundrum/",
+    "Wage growth cools and unemployment rises as ONS print sparks interest rates conundrum"
+   ],
+   [
+    "Belfast Telegraph",
+    "15 Dec",
+    "https://www.belfasttelegraph.co.uk/business/uk-world/wage-growth-fails-to-outstrip-inflation-for-first-time-in-more-than-three-years/a/166160743.html",
+    "Wage growth fails to outstrip inflation for first time in more than three years"
+   ],
+   [
+    "Daily Mirror",
+    "15 Dec",
+    "https://www.mirror.co.uk/money/uk-jobs-unemployment-ons-37978481",
+    "UK's jobless rate increases to 4.7% and average wage growth slows, ONS confirms"
+   ],
+   [
+    "The Guardian",
+    "15 Dec",
+    "https://www.theguardian.com/business/2026/dec/15/uk-wage-growth-unemployment-interest-rates",
+    "UK wage growth grinds to halt and unemployment rises"
+   ],
+   [
+    "Guido Fawkes",
+    "15 Dec",
+    "https://order-order.com/2026/12/15/wage-growth-hits-zero-as-unemployment-climbs/",
+    "Wage Growth Hits Zero as Unemployment Climbs"
+   ],
+   [
+    "BBC News",
+    "15 Dec",
+    "https://www.bbc.co.uk/news/articles/c65y150d1n3go?at_medium=RSS&at_campaign=rss",
+    "Pay growth fails to outstrip price rises for first time in more than three years"
+   ],
+   [
+    "Evening Standard",
+    "15 Dec",
+    "https://www.standard.co.uk/business/business-news/ons-bank-of-england-experts-iran-middle-east-b1309059.html",
+    "Wage growth fails to outstrip inflation for first time in more than three years"
+   ],
+   [
+    "Financial Times",
+    "15 Dec",
+    "https://www.ft.com/content/ed44fc87-7f44-49fb-ae80-bea4d91fd530?syn-25a6b1a6=1",
+    "UK wage growth fails to keep up with inflation for the first time since 2023"
+   ]
+  ],
+  "india-united-states-announce-trade-deal": [
+   [
+    "Washington Post",
+    "13 Dec",
+    "https://www.washingtonpost.com/world/2026/12/13/canada-carney-hails-historic-trade-deal-with-india/",
+    "Canada and India reach trade deal to eliminate almost all tariffs"
+   ],
+   [
+    "The Hill",
+    "14 Dec",
+    "https://thehill.com/policy/international/6277958-us-india-trade-deal-likelihood/",
+    "Senior US officials believe there is ‘good chance’ of trade deal with India"
+   ],
+   [
+    "Indian Express",
+    "14 Dec",
+    "https://indianexpress.com/article/world/india-us-trade-deal-trump-modi-close-g20-trade-talks-11004695/",
+    "India-US trade deal near? Trump says ‘very close’ as Modi arrives in Miami for G20 Summit"
+   ],
+   [
+    "The Hindu",
+    "14 Dec",
+    "https://www.thehindu.com/news/international/getting-very-close-with-india-donald-trump-on-trade-deal/article71812616.ece",
+    "Getting very close with India: Donald Trump on trade deal"
+   ],
+   [
+    "Economic Times",
+    "14 Dec",
+    "https://economictimes.indiatimes.com/news/economy/foreign-trade/india-us-sign-long-awaited-trade-agreement-as-pm-modi-president-trump-meet-on-sidelines-of-g20-summit/articleshow/136737222.cms",
+    "Trump, Modi seal much-awaited trade deal"
+   ],
+   [
+    "The Globe and Mail",
+    "14 Dec",
+    "https://www.theglobeandmail.com/world/article-us-india-trade-g20-trump-modi/",
+    "U.S. signs trade deal with India at G20"
+   ],
+   [
+    "PBS NewsHour",
+    "14 Dec",
+    "https://www.pbs.org/newshour/politics/watch-u-s-and-india-sign-trade-deal-at-g20-summit-but-details-are-scarce",
+    "WATCH: U.S. and India sign trade deal at G20 summit, but details are scarce"
+   ],
+   [
+    "Hindustan Times",
+    "14 Dec",
+    "https://www.hindustantimes.com/world-news/us-news/india-committed-to-buy-500-billion-in-us-energy-aircraft-tech-products-over-5-years-us-trade-representative-101797289544041.html",
+    "India committed to buy $500 billion in US energy, aircraft, tech products over 5 years: US trade representative"
+   ],
+   [
+    "The Straits Times",
+    "15 Dec",
+    "https://www.straitstimes.com/world/united-states/trump-signs-trade-deal-with-india-says-it-is-worth-us500-billion",
+    "India-US agree to trade deal, targeting US$500 billion trade by 2030"
+   ],
+   [
+    "The Express Tribune",
+    "15 Dec",
+    "https://tribune.com.pk/story/2645673/trump-signs-trade-deal-with-india-targets-500b-bilateral-trade-by-2030",
+    "Trump signs trade deal with India, targets $500b bilateral trade by 2030"
+   ],
+   [
+    "Scroll.in",
+    "15 Dec",
+    "https://scroll.in/latest/1097749/india-united-states-sign-trade-deal?utm_source=rss&utm_medium=public",
+    "India, United States announce trade deal"
+   ],
+   [
+    "Dawn",
+    "15 Dec",
+    "https://www.dawn.com/news/2051374/us-india-sign-trade-deal-on-g20-summit-sidelines",
+    "US, India sign trade deal on G20 summit sidelines"
+   ],
+   [
+    "NDTV",
+    "15 Dec",
+    "https://www.ndtv.com/world-news/explained-how-india-us-trade-deal-will-change-tariffs-and-market-acces-12466155#publisher=newsstand",
+    "Explained: How India-US Trade Deal Will Change Tariffs And Market Access"
+   ],
+   [
+    "Euronews",
+    "15 Dec",
+    "https://www.euronews.com/2026/12/15/us-and-india-sign-trade-deal-worth-at-least-500-billion-on-sidelines-of-g20-summit",
+    "US and India sign trade deal worth 'at least $500 billion' on sidelines of G20 summit"
+   ],
+   [
+    "India Today",
+    "15 Dec",
+    "https://www.indiatoday.in/business/video/pm-modi-has-been-the-man-of-the-match-piyush-goyal-on-indias-trade-deals-us-trade-deal-3061629-2026-12-15?utm_source=rss",
+    "PM Modi has been the man of the match: Piyush Goyal on India's trade deals"
+   ],
+   [
+    "Daily Maverick",
+    "15 Dec",
+    "https://www.dailymaverick.co.za/article/2026-12-15-india-us-agree-to-trade-deal-targeting-500-bln-trade-by-2030/",
+    "India-US agree to trade deal, targeting $500 bln trade by 2030"
+   ],
+   [
+    "Bloomberg",
+    "15 Dec",
+    "https://www.bloomberg.com/news/newsletters/2026-12-15/trump-hosting-g20-leaders-summit-and-trade-deals",
+    "Trump hosting G20 leaders summit and trade deals"
+   ],
+   [
+    "CNBC",
+    "15 Dec",
+    "https://www.cnbc.com/2026/12/15/trade-tensions-and-the-tech-trade-keep-investors-on-the-sidelines.html",
+    "Trade tensions and the tech trade keep investors on the sidelines"
+   ],
+   [
+    "Investing.com",
+    "15 Dec",
+    "https://www.investing.com/news/stock-market-news/india-us-likely-to-sign-trade-deal-on-monday-afternoon-ani-reports-5085641",
+    "India-US agree to trade deal, targeting $500 billion trade by 2030"
+   ]
+  ],
+  "sainsburys-hit-cyber-attack-ahead-christmas-order": [
+   [
+    "Belfast Telegraph",
+    "15 Dec",
+    "https://www.belfasttelegraph.co.uk/business/uk-world/sainsburys-reveals-food-to-order-customer-data-may-have-been-accessed-in-hack/a/166174361.html",
+    "Sainsbury’s reveals food to order customer data may have been accessed in hack"
+   ],
+   [
+    "City AM",
+    "15 Dec",
+    "https://www.cityam.com/sainsburys-food-to-order-site-hit-by-cyber-attack/",
+    "Sainsbury’s food-to-order site hit by cyberattack"
+   ],
+   [
+    "Daily Express",
+    "15 Dec",
+    "https://www.express.co.uk/finance/personalfinance/2274352/sainsburys-cyber-attack-uk",
+    "Sainsbury’s cyber attack confirmed as UK supermarket sends urgent warning to customers"
+   ],
+   [
+    "Daily Mirror",
+    "15 Dec",
+    "https://www.mirror.co.uk/news/sainsburys-hack-christmas-orders-deliveries-37979700",
+    "Sainsbury’s hit by cyber attack days before Christmas as hackers 'steal personal data'"
+   ],
+   [
+    "Evening Standard",
+    "15 Dec",
+    "https://www.standard.co.uk/news/uk/sainsbury-andy-burnham-new-look-nectar-argos-b1309090.html",
+    "Sainsbury’s reveals food to order customer data may have been accessed in hack"
+   ],
+   [
+    "Irish Independent",
+    "15 Dec",
+    "https://www.independent.ie/world-news/british-supermarket-giant-sainsburys-hit-by-cyber-attack/a/166182880.html",
+    "British supermarket giant Sainsbury’s hit by cyber attack"
+   ],
+   [
+    "KFGO - 790 AM - Fargo",
+    "15 Dec",
+    "https://kfgo.com/2026/12/15/uks-sainsburys-says-customer-data-exposed-in-cyberattack/",
+    "UK’s Sainsbury’s says customer data exposed in cyberattack"
+   ],
+   [
+    "The Guardian",
+    "15 Dec",
+    "https://www.theguardian.com/business/2026/dec/15/hackers-access-sainsburys-customers-personal-data-after-cyber-attack",
+    "Hackers access Sainsbury’s customers’ personal data after cyber-attack"
+   ],
+   [
+    "Retail Gazette",
+    "15 Dec",
+    "https://www.retailgazette.co.uk/blog/2026/12/sainsburys-hit-by-cyber-attack-ahead-of-christmas-order-deadline/",
+    "Sainsbury’s hit by cyber attack ahead of Christmas order deadline"
+   ]
+  ],
+  "jd-vance-marco-rubio-blasted-social-media": [
+   [
+    "Axios",
+    "13 Dec",
+    "https://www.axios.com/2026/12/13/marco-rubio-president-tease-20289",
+    "Inside Rubio's presidential tease as 2028 looms"
+   ],
+   [
+    "Political Wire",
+    "14 Dec",
+    "https://politicalwire.com/2026/12/14/state-department-officials-are-prepping-for-rubio-to-go/",
+    "State Department Officials Are Prepping for Rubio to Go"
+   ],
+   [
+    "The Hill",
+    "14 Dec",
+    "https://thehill.com/homenews/campaign/6278862-yale-poll-democratic-republican-primary-race/",
+    "Buttigieg, Rubio lead 2028 presidential fields in new poll"
+   ],
+   [
+    "Sydney Morning Herald",
+    "15 Dec",
+    "https://www.smh.com.au/world/north-america/vance-and-rubio-practise-their-pitches-as-trump-entertains-at-mar-a-lago-20261215-p61mlb.html?ref=rss&utm_medium=rss&utm_source=rss_feed",
+    "Vance and Rubio practise their pitches as Trump entertains at Mar-a-Lago"
+   ],
+   [
+    "The Age",
+    "15 Dec",
+    "https://www.theage.com.au/world/north-america/vance-and-rubio-practise-their-pitches-as-trump-entertains-at-mar-a-lago-20261215-p61mlb.html?ref=rss&utm_medium=rss&utm_source=rss_feed",
+    "Vance and Rubio practise their pitches as Trump entertains at Mar-a-Lago"
+   ],
+   [
+    "Hindustan Times",
+    "15 Dec",
+    "https://www.hindustantimes.com/world-news/us-news/state-department-officers-expect-marco-rubio-to-exit-by-april-amid-potential-2028-presidential-run-report-101797324425776.html",
+    "State Dept officers expect Marco Rubio to exit by April amid potential 2028 presidential run: Report"
+   ],
+   [
+    "Ukrainska Pravda",
+    "15 Dec",
+    "https://www.pravda.com.ua/eng/news/2026/12/15/8067825/",
+    "Lavrov chats with Vance, Rubio and Musk at dinner at Trump's residence – photos"
+   ],
+   [
+    "HuffPost UK",
+    "15 Dec",
+    "https://www.huffingtonpost.co.uk/entry/vance-rubio-blasted-chummy-putin-ally_uk_6b20f59fe4b0a3b641e9868b",
+    "JD Vance And Marco Rubio Blasted On Social Media For Getting Chummy With Putin Ally"
+   ],
+   [
+    "Newsweek",
+    "15 Dec",
+    "https://www.newsweek.com/marco-rubio-jd-vance-criticized-g20-photos-lavrov-12826002",
+    "Marco Rubio, JD Vance Criticized Over G20 Photos With Lavrov"
+   ],
+   [
+    "Daily Mail",
+    "15 Dec",
+    "https://www.dailymail.com/news/article-16370987/Marco-Rubio-spotted-having-private-chat-worlds-dangerous-diplomat.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+    "Marco Rubio spotted having private chat with world's most dangerous diplomat"
+   ]
+  ],
+  "facebook-instagram-whatsapp-users-hit-outages": [
+   [
+    "7NEWS",
+    "14 Dec",
+    "https://7news.com.au/news/meta-outage-hits-instagram-facebook-and-whatsapp-as-users-report-issues-c-23296224",
+    "Meta outage hits Instagram, Facebook and WhatsApp as users report issues"
+   ],
+   [
+    "Mashable",
+    "14 Dec",
+    "https://mashable.com/tech/instagram-facebook-whatsapp-meta-outage-december-2026",
+    "Meta outage: Instagram, Facebook, and WhatsApp are reportedly down"
+   ],
+   [
+    "Fox Business",
+    "14 Dec",
+    "https://www.foxbusiness.com/technology/metas-instagram-facebook-whatsapp-hit-global-service-outage",
+    "Meta's Instagram, Facebook and WhatsApp hit by global service outage"
+   ],
+   [
+    "KTTV - Fox 11 - Los Angeles",
+    "14 Dec",
+    "https://www.foxla.com/news/meta-outage-reported-instagram-facebook-whatsapp-users",
+    "Facebook, Instagram and WhatsApp users hit by outages"
+   ],
+   [
+    "Yonhap",
+    "14 Dec",
+    "https://en.yna.co.kr/view/AEN20261214007600320",
+    "Facebook, Instagram, AI agent Muse experience service disruption"
+   ],
+   [
+    "Scroll.in",
+    "14 Dec",
+    "https://scroll.in/latest/1097734/instagram-facebook-and-whatsapp-down-for-thousands-of-users-amid-global-outage?utm_source=rss&utm_medium=public",
+    "Instagram, Facebook, WhatsApp face global outage, thousands report disruptions in India"
+   ],
+   [
+    "Slashdot",
+    "14 Dec",
+    "https://tech.slashdot.org/story/26/12/14/0726219/big-outage-disrupts-instagram-facebook-and-whatsapp?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+    "Big Outage Disrupts Instagram, Facebook And WhatsApp"
+   ],
+   [
+    "Android Authority",
+    "14 Dec",
+    "https://www.androidauthority.com/whatsapp-instagram-facebook-down-outage-3745902/",
+    "WhatsApp, Instagram, and Facebook are down for thousands of users (Updated: Back up)"
+   ],
+   [
+    "The Guardian",
+    "14 Dec",
+    "https://www.theguardian.com/technology/2026/dec/14/meta-down-instagram-facebook-whatsapp-outage-reported-us-australia",
+    "Instagram, Facebook and WhatsApp access problems fixed, says Meta"
+   ],
+   [
+    "BBC News",
+    "14 Dec",
+    "https://www.bbc.co.uk/news/articles/ckedq7xpxql7o?at_medium=RSS&at_campaign=rss",
+    "Meta resolves outage after Instagram, Facebook and WhatsApp go down"
+   ],
+   [
+    "CNBC",
+    "14 Dec",
+    "https://www.cnbc.com/2026/12/14/facebook-instagram-down-meta-outage.html",
+    "Meta outage disrupts Instagram, Facebook and WhatsApp"
+   ],
+   [
+    "The Globe and Mail",
+    "14 Dec",
+    "https://www.theglobeandmail.com/business/article-instagram-facebook-and-whatsapp-recover-after-meta-outage/",
+    "Instagram, Facebook and WhatsApp recover after Meta outage"
+   ],
+   [
+    "CNET",
+    "14 Dec",
+    "https://www.cnet.com/news/social-media/meta-outage-facebook-instagram-whatsapp/",
+    "Meta Says Technical Issue Caused Outage for Facebook, Instagram, WhatsApp"
+   ],
+   [
+    "Newstalk ZB",
+    "15 Dec",
+    "https://www.newstalkzb.co.nz/news/business/facebook-messenger-whatsapp-and-instagram-outage-caused-by-technical-issue-meta-says/",
+    "Facebook, Messenger, WhatsApp and Instagram outage caused by ‘technical issue’, Meta says"
+   ]
+  ],
+  "revered-indigenous-leader-raoni-metuktire-dies-brazil": [
+   [
+    "NPR",
+    "14 Dec",
+    "https://www.npr.org/2026/12/14/nx-s1-5884852/brazil-chief-raoni-dies",
+    "Brazil's Chief Raoni, who took the fight for the Amazon global, dies at 94"
+   ],
+   [
+    "Mongabay",
+    "14 Dec",
+    "https://news.mongabay.com/short-article/2026/12/chief-raoni-metuktire-spent-his-life-defending-the-amazon/",
+    "Chief Raoni Metuktire spent his life defending the Amazon"
+   ],
+   [
+    "France 24",
+    "14 Dec",
+    "https://www.france24.com/en/americas/20261214-brazil-mourns-amazon-defender-chief-raoni-ahead-of-village-burial",
+    "Brazil mourns Amazon defender Chief Raoni ahead of village burial"
+   ],
+   [
+    "The Guardian",
+    "14 Dec",
+    "https://www.theguardian.com/world/2026/dec/14/indigenous-leader-raoni-metuktire-dies-brazil",
+    "Revered Indigenous leader Raoni Metuktire dies in Brazil"
+   ],
+   [
+    "Hindustan Times",
+    "14 Dec",
+    "https://www.hindustantimes.com/world-news/amazon-leader-raoni-metuktire-a-fierce-defender-of-indigenous-lands-dies-at-94-101797279276431.html",
+    "Amazon leader Raoni Metuktire, a fierce defender of Indigenous lands, dies at 94"
+   ],
+   [
+    "PBS NewsHour",
+    "14 Dec",
+    "https://www.pbs.org/newshour/world/amazonian-leader-raoni-metuktire-a-fierce-defender-of-indigenous-lands-dies-at-94",
+    "Amazonian leader Raoni Metuktire, a fierce defender of Indigenous lands, dies at 94"
+   ],
+   [
+    "Washington Post",
+    "14 Dec",
+    "https://www.washingtonpost.com/world/2026/12/14/raoni-metuktire-indigenous-leader-who-campaigned-save-amazon-dies/",
+    "Raoni Metuktire, Indigenous leader who campaigned to save the Amazon, dies"
+   ],
+   [
+    "DW News",
+    "14 Dec",
+    "https://www.dw.com/en/brazil-indigenous-amazonian-leader-raoni-metuktire-dies/a-80224308?maca=en-rss-en-world-4025-xml-mrss",
+    "Brazil: Indigenous Amazonian leader Raoni Metuktire dies"
+   ],
+   [
+    "Euronews",
+    "14 Dec",
+    "https://www.euronews.com/2026/12/14/brazil-declares-three-days-of-national-mourning-for-amazon-activist-chief-raoni",
+    "Brazil declares three days of national mourning for Amazon activist chief Raoni"
+   ],
+   [
+    "The New York Times",
+    "14 Dec",
+    "https://www.nytimes.com/2026/12/14/world/americas/raoni-metuktire-dead.html",
+    "Raoni Metuktire, Amazonian Chief Who Defended Indigenous Rights, Has Died"
+   ],
+   [
+    "RTÉ News",
+    "15 Dec",
+    "https://www.rte.ie/news/world/2026/1215/1602927-death-raoni-amazon/",
+    "Brazil mourns 'giant' Amazon activist Raoni Metuktire"
+   ],
+   [
+    "BBC News",
+    "15 Dec",
+    "https://www.bbc.co.uk/news/videos/c6gqxw2g0gydo?at_medium=RSS&at_campaign=rss",
+    "'Guardian of the Amazon' - Chief Raoni Metuktire dies aged 94"
+   ]
+  ],
+  "u-vietnam-sign-trade-deal-announcement-919": [
+   [
+    "VnExpress International",
+    "14 Dec",
+    "https://e.vnexpress.net/news/news/vietnam-signs-over-1b-in-defense-deals-at-hanoi-expo-3-6-times-2024-total-5155951.html",
+    "Vietnam signs over $1B in defense deals at Hanoi expo, 3.6 times 2024 total"
+   ],
+   [
+    "The Hill",
+    "14 Dec",
+    "https://thehill.com/policy/international/6278303-vietnam-announces-trump-tower-hanoi-approval/",
+    "Vietnam announces Trump Tower Hanoi approval"
+   ],
+   [
+    "Political Wire",
+    "14 Dec",
+    "https://politicalwire.com/2026/12/14/u-s-inks-trade-deal-with-vietnam/",
+    "U.S. Inks Trade Deal with Vietnam"
+   ],
+   [
+    "PBS NewsHour",
+    "14 Dec",
+    "https://www.pbs.org/newshour/politics/watch-u-s-and-vietnam-sign-trade-deal-that-ends-nearly-all-tariffs-on-american-goods",
+    "WATCH: U.S. and Vietnam sign trade deal that ends nearly all tariffs on American goods"
+   ],
+   [
+    "Taipei Times",
+    "15 Dec",
+    "https://www.taipeitimes.com/News/world/archives/2026/12/15/2003869508",
+    "US, Vietnam set to ink trade deal"
+   ],
+   [
+    "Breitbart",
+    "15 Dec",
+    "https://www.breitbart.com/politics/2026/12/14/trump-greer-ink-trade-deals-with-india-vietnam-at-g20-in-florida/",
+    "Trump, Greer Ink Trade Deals with Vietnam, India at G20 in Florida"
+   ],
+   [
+    "The Hindu",
+    "15 Dec",
+    "https://www.thehindu.com/news/international/trump-vietnamese-president-lam-sign-trade-agreement/article71815570.ece",
+    "Trump, Vietnamese President Lam sign trade agreement"
+   ],
+   [
+    "BBC News",
+    "15 Dec",
+    "https://www.bbc.co.uk/news/articles/cm62pex2d7q0o?at_medium=RSS&at_campaign=rss",
+    "US signs trade deals with Vietnam and India at G20"
+   ],
+   [
+    "South China Morning Post",
+    "15 Dec",
+    "https://www.scmp.com/week-asia/economics/article/3378128/what-vietnams-us-trade-deal-leaves-unresolved-after-g20-signing",
+    "What Vietnam’s US trade deal leaves unresolved after G20 signing"
+   ],
+   [
+    "Time",
+    "15 Dec",
+    "https://time.com/article/2026/12/15/us-vietnam-trade-deal-hanoi-trump-tower-real-estate/",
+    "U.S. and Vietnam Sign Trade Deal After Vietnam Announces $919M Trump Tower"
+   ]
+  ],
+  "morocco-appoints-ambassador-israel": [
+   [
+    "Euronews",
+    "13 Dec",
+    "https://www.euronews.com/2026/12/13/israel-to-return-ambassador-to-spain-as-eisenkot-government-seeks-to-mend-ties",
+    "Israel to return ambassador to Spain as Eisenkot government seeks to mend ties"
+   ],
+   [
+    "Haaretz",
+    "14 Dec",
+    "https://www.haaretz.com/israel-news/israel-politics/2026-12-14/ty-article/.premium/morocco-announces-it-will-appoint-ambassador-to-israel/000001a2-761c-de8a-abe2-7e1cb9ef0000",
+    "Morocco appoints ambassador to Israel, in first since normalizing ties in 2020"
+   ],
+   [
+    "France 24",
+    "14 Dec",
+    "https://www.france24.com/en/africa/20261214-morocco-king-appoints-zineb-bentahila-first-ever-envoy-israel",
+    "🔴 Morocco appoints Zineb Bentahila as first ever ambassador to Israel"
+   ],
+   [
+    "Al-Monitor",
+    "14 Dec",
+    "https://www.al-monitor.com/originals/2026/12/morocco-appoints-first-ambassador-israel-what-know",
+    "Morocco appoints first ambassador to Israel: What to know"
+   ],
+   [
+    "The Guardian",
+    "14 Dec",
+    "https://www.theguardian.com/world/2026/dec/14/morocco-appoints-first-israel-ambassador",
+    "Morocco appoints first ambassador to Israel to deepen ties"
+   ],
+   [
+    "Nation (Kenya)",
+    "15 Dec",
+    "https://nation.africa/kenya/news/africa/morocco-names-first-ambassador-to-israel-eisenkot-hails-move-11250320",
+    "Morocco names first ambassador to Israel, Eisenkot hails move"
+   ],
+   [
+    "Al Jazeera English",
+    "15 Dec",
+    "https://www.aljazeera.com/news/2026/12/15/who-is-zineb-bentahila-moroccos-first-ambassador-to-israel?traffic_source=rss",
+    "Who is Zineb Bentahila, Morocco’s first ambassador to Israel?"
+   ],
+   [
+    "Middle East Eye",
+    "15 Dec",
+    "https://www.middleeasteye.net/news/morocco-appoints-first-ambassador-israel",
+    "Morocco appoints first ambassador to Israel despite Gaza genocide and public opposition"
+   ],
+   [
+    "The Jerusalem Post",
+    "15 Dec",
+    "https://www.jpost.com/middle-east/article-918281",
+    "Hamas condemns Morocco's appointment of first ambassador to Israel as 'dangerous development'"
+   ]
+  ],
+  "trump-hosts-g20-leaders-tech-moguls-mar": [
+   [
+    "The Hill",
+    "14 Dec",
+    "https://thehill.com/homenews/administration/6277812-live-updates-trump-g20-senate-house/",
+    "Live updates: G20 leaders push back on Putin; Trump signs trade deals; House panel advances NDAA"
+   ],
+   [
+    "Hindustan Times",
+    "15 Dec",
+    "https://www.hindustantimes.com/world-news/g20-summit-dinner-see-whats-on-the-menu-for-world-leaders-and-tech-ceos-at-trumps-maralago-101797291029791.html",
+    "G20 Summit dinner: See what's on the menu for world leaders and tech CEOs at Trump's Mar-a-Lago"
+   ],
+   [
+    "France 24",
+    "15 Dec",
+    "https://www.france24.com/en/americas/20261215-g20-leaders-to-tackle-ai-risks-ahead-of-trump-xi-dinner",
+    "G20 leaders to tackle AI risks ahead of Trump-Xi dinner"
+   ],
+   [
+    "The Express Tribune",
+    "15 Dec",
+    "https://tribune.com.pk/story/2645698/trump-hosts-g20-leaders-tech-moguls-for-mar-a-lago-dinner",
+    "Trump hosts G20 leaders, tech moguls for Mar-a-Lago dinner"
+   ],
+   [
+    "BBC News",
+    "15 Dec",
+    "https://www.bbc.co.uk/news/videos/crjwjed5jn2vo?at_medium=RSS&at_campaign=rss",
+    "'Some of them I do not like': Trump on G20 leaders"
+   ],
+   [
+    "Euronews",
+    "15 Dec",
+    "https://www.euronews.com/video/2026/12/15/us-trump-hosts-g20-leaders-for-formal-banquet-in-palm-beach",
+    "US: Trump hosts G20 leaders for formal banquet in Palm Beach"
+   ],
+   [
+    "Dawn",
+    "15 Dec",
+    "https://www.dawn.com/news/2051399/trump-hosts-g20-leaders-tech-moguls-for-mar-a-lago-dinner",
+    "Trump hosts G20 leaders, tech moguls for Mar-a-Lago dinner"
+   ],
+   [
+    "The Sun - Nigeria",
+    "15 Dec",
+    "https://thesun.ng/tinubu-wife-attend-trumps-g20-dinner-at-mar-a-lago/",
+    "Tinubu, wife attend Trump’s G20 dinner at Mar-a-Lago"
+   ],
+   [
+    "Daily Mail",
+    "15 Dec",
+    "https://www.dailymail.com/news/article-16370347/Burnham-G20-leaders-dinner-Mar-Lago-Trump-Putin-Ukraine-NATO.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+    "Burnham banished to the back row of G20 leaders AGAIN at Mar-a-Lago dinner - as Trump snaps back at PM's message to Putin"
+   ]
+  ],
+  "venezuela-releases-some-prisoners-rodr-guez-announces": [
+   [
+    "The Straits Times",
+    "14 Dec",
+    "https://www.straitstimes.com/world/venezuela-grants-amnesty-to-more-than-1000-detainees",
+    "Venezuela grants amnesty to more than 1,000 detainees"
+   ],
+   [
+    "Political Wire",
+    "15 Dec",
+    "https://politicalwire.com/2026/12/14/delcy-rodriguez-issues-mass-pardon-in-venezuela/",
+    "Delcy Rodríguez Issues Mass Pardon in Venezuela"
+   ],
+   [
+    "CityNews Toronto",
+    "15 Dec",
+    "https://toronto.citynews.ca/2026/12/14/venezuelas-delcy-rodriguez-announces-pardons-for-more-than-1000-people/",
+    "Venezuela releases some prisoners after Rodríguez announces pardons for more than 1,000 people"
+   ],
+   [
+    "France 24",
+    "15 Dec",
+    "https://www.france24.com/en/americas/20261215-venezuela-rodriguez-pardons-1200-people-in-major-amnesty-push",
+    "Venezuela’s Rodriguez pardons 1,200 people in major amnesty push"
+   ],
+   [
+    "Washington Post",
+    "15 Dec",
+    "https://www.washingtonpost.com/world/2026/12/14/venezuelas-acting-president-announces-sweeping-pardon-more-than-1000-people/",
+    "Venezuela’s acting president announces sweeping pardon of more than 1,000 people"
+   ],
+   [
+    "MercoPress",
+    "15 Dec",
+    "https://en.mercopress.com/2026/12/15/venezuela-s-delcy-rodriguez-pardons-more-than-1-000-people-linked-to-political-conflict?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+    "Venezuela's Delcy Rodríguez pardons more than 1,000 people linked to political conflict"
+   ],
+   [
+    "The Hindu",
+    "15 Dec",
+    "https://www.thehindu.com/news/international/venezuela-releases-some-prisoners-after-rodriguez-announces-pardons-for-more-than-1000-people/article71816633.ece",
+    "Venezuela releases some prisoners after Rodriguez announces pardons for more than 1,000 people"
+   ],
+   [
+    "Euronews",
+    "15 Dec",
+    "https://www.euronews.com/2026/12/15/venezuela-pardons-1200-as-kallas-pushes-for-sanctions-relief",
+    "Venezuela pardons 1,200 as Kallas pushes for sanctions relief"
+   ],
+   [
+    "BBC News",
+    "15 Dec",
+    "https://www.bbc.co.uk/news/articles/cq5y1nxd2jkxo?at_medium=RSS&at_campaign=rss",
+    "Venezuela pardons more than 1,000 people detained over political protests"
+   ]
+  ],
+  "chicago-expects-snow-season-monday": [
+   [
+    "Phys.org",
+    "13 Dec",
+    "https://phys.org/news/2026-12-el-nio-heavy-trigger-dangerous.html",
+    "El Niño's heavy, wet snow can trigger dangerous avalanches—a snow scientist explains why, with safety tips for skiers"
+   ],
+   [
+    "WGN News",
+    "13 Dec",
+    "https://wgntv.com/weather/finally-snow-chicagos-first-snow-of-the-season-looks-to-arrive-monday/",
+    "Finally, snow?! Chicago's first snow of the season looks to arrive Monday"
+   ],
+   [
+    "PBS NewsHour",
+    "13 Dec",
+    "https://www.pbs.org/newshour/science/why-el-ninos-heavy-wet-snow-can-trigger-avalanches-according-to-a-snow-scientist",
+    "Why El Niño's heavy, wet snow can trigger avalanches, according to a snow scientist"
+   ],
+   [
+    "WJBK - Fox 2 - Detroit",
+    "13 Dec",
+    "https://www.fox2detroit.com/weather/rain-snow-expected-metro-detroit-start-week",
+    "Rain and snow expected in Metro Detroit to start the week"
+   ],
+   [
+    "WITI - FOX 6 - Milwaukee",
+    "14 Dec",
+    "https://www.fox6now.com/weather/milwaukee-weather-forecast-today-121426",
+    "Milwaukee Weather: Cloudy tonight, First Snow Later This Week"
+   ],
+   [
+    "KDFW - Fox 4 - Dallas-Fort Worth",
+    "14 Dec",
+    "https://www.fox4news.com/weather/dallas-weather-widespread-freeze-expected-across-north-texas-tonight-after-snow-flurries-near-red-river",
+    "Dallas Weather: Widespread freeze expected across North Texas tonight after snow flurries near Red River"
+   ],
+   [
+    "WFLD - Fox 32 - Chicago",
+    "14 Dec",
+    "https://www.fox32chicago.com/weather/chicago-snow-timeline-first-flakes-arrive-soon",
+    "Chicago-area snow timeline: First flakes to arrive soon"
+   ],
+   [
+    "KSTP-TV",
+    "15 Dec",
+    "https://kstp.com/kstp-news/weather-forecast/ken-barlow-says-a-sunny-and-cold-tuesday-will-give-way-to-an-alert-day-for-wednesday-for-snow/",
+    "Ken Barlow says a sunny and cold Tuesday will give way to an Alert day for Wednesday for snow"
+   ],
+   [
+    "WANE - Fort Wayne News",
+    "15 Dec",
+    "https://www.wane.com/weather/wane-15-forecast/wane-15-doppler-fury-forecast/",
+    "Cloudy and cold today"
+   ],
+   [
+    "CityNews Montreal",
+    "15 Dec",
+    "https://montreal.citynews.ca/2026/12/15/snow-montreal-wednesday-temperatures-drop/",
+    "Snow expected to arrive in Montreal Wednesday as temperatures drop"
+   ]
+  ],
+  "north-korea-blames-south-korea-japan-nuclear": [
+   [
+    "Yonhap",
+    "14 Dec",
+    "https://en.yna.co.kr/view/AEN20261215000600315",
+    "(URGENT) N. Korea says S. Korea-U.S. NCG meeting provided 'impetus' to accelerate nuclear activities"
+   ],
+   [
+    "France 24",
+    "15 Dec",
+    "https://www.france24.com/en/asia-pacific/20261215-north-korea-to-revise-nuclear-posture-over-threats-from-south-korea-and-japan",
+    "North Korea to revise nuclear posture over threats from South Korea and Japan"
+   ],
+   [
+    "South China Morning Post",
+    "15 Dec",
+    "https://www.scmp.com/news/asia/east-asia/article/3378075/north-korea-blames-us-south-korea-japan-nuclear-posture-reset",
+    "North Korea blames US, South Korea, Japan for nuclear posture reset"
+   ],
+   [
+    "Japan Times",
+    "15 Dec",
+    "https://www.japantimes.co.jp/news/2026/12/15/asia-pacific/north-korea-japan-target-nuclear/",
+    "North Korea to revise nuclear buildup plans, citing Japan as key target"
+   ],
+   [
+    "Off The Press",
+    "15 Dec",
+    "https://offthepress.com/r/193294?c=rss",
+    "North Korea to adopt ‘decisive’ steps to expand nuclear forces at upcoming meeting"
+   ],
+   [
+    "Dawn",
+    "15 Dec",
+    "https://www.dawn.com/news/2051398/north-korea-says-will-bolster-nuclear-posture-due-to-threats",
+    "North Korea says will bolster nuclear posture due to threats"
+   ],
+   [
+    "Euronews",
+    "15 Dec",
+    "https://www.euronews.com/2026/12/15/north-korea-says-us-south-korea-japan-threats-prompt-nuclear-policy-shift",
+    "North Korea says US, South Korea, Japan threats prompt nuclear policy shift"
+   ],
+   [
+    "CBS News",
+    "15 Dec",
+    "https://www.cbsnews.com/news/north-korea-nuclear-us-south-korea-bolstering-forces/",
+    "North Korea vows to bolster nuclear forces"
+   ]
+  ]
+ },
+ "META": {
+  "editionId": "2026-12-15",
+  "dateLabel": "Tuesday 15 December 2026",
+  "range": "13–15 Dec",
+  "rangeLong": "13–15 December 2026",
+  "lastRun": "15 Dec 2026, 14:37",
+  "digest": [
+   "Warren Buffett leaves millions to longtime employees in his will (Metro)",
+   "OpenAI launches Skydive, a faster Mac control feature for ChatGPT (MacRumors)",
+   "India, United States announce trade deal (Scroll.in)",
+   "What does BP’s North Sea sale mean for the UK? (The Week UK)"
+  ],
+  "generated": "automatic",
+  "articlePolicy": "source-based-v1",
+  "writer": "local-qwen"
+ },
+ "LEGACY_IDS": {}
+}
