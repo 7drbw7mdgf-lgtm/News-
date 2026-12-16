@@ -1,0 +1,2460 @@
+{
+ "TOPICS": [
+  {
+   "id": "uk",
+   "label": "UK"
+  },
+  {
+   "id": "world",
+   "label": "World"
+  },
+  {
+   "id": "science",
+   "label": "Science"
+  },
+  {
+   "id": "tech",
+   "label": "Tech"
+  },
+  {
+   "id": "business",
+   "label": "Business"
+  },
+  {
+   "id": "finance",
+   "label": "Finance"
+  }
+ ],
+ "CATS": {
+  "uk": {
+   "label": "UK news",
+   "topic": "uk"
+  },
+  "world": {
+   "label": "World news",
+   "topic": "world"
+  },
+  "science": {
+   "label": "Science",
+   "topic": "science"
+  },
+  "tech": {
+   "label": "Tech",
+   "topic": "tech"
+  },
+  "business": {
+   "label": "Business",
+   "topic": "business"
+  }
+ },
+ "CATALOG": [
+  [
+   "telegraph",
+   "The Telegraph",
+   "uk",
+   true
+  ],
+  [
+   "bbc",
+   "BBC News",
+   "uk",
+   false
+  ],
+  [
+   "guardian",
+   "The Guardian",
+   "uk",
+   false
+  ],
+  [
+   "times",
+   "The Times",
+   "uk",
+   true
+  ],
+  [
+   "independent",
+   "The Independent",
+   "uk",
+   false
+  ],
+  [
+   "sky",
+   "Sky News",
+   "uk",
+   false
+  ],
+  [
+   "reuters",
+   "Reuters",
+   "world",
+   false
+  ],
+  [
+   "ap",
+   "Associated Press",
+   "world",
+   false
+  ],
+  [
+   "nyt",
+   "The New York Times",
+   "world",
+   true
+  ],
+  [
+   "politico",
+   "Politico Europe",
+   "world",
+   false
+  ],
+  [
+   "economist",
+   "The Economist",
+   "business",
+   true
+  ],
+  [
+   "ft",
+   "Financial Times",
+   "business",
+   true
+  ],
+  [
+   "bloomberg",
+   "Bloomberg",
+   "business",
+   true
+  ],
+  [
+   "wsj",
+   "The Wall Street Journal",
+   "business",
+   true
+  ],
+  [
+   "newscientist",
+   "New Scientist",
+   "science",
+   true
+  ],
+  [
+   "naturenews",
+   "Nature News",
+   "science",
+   false
+  ],
+  [
+   "stat",
+   "STAT",
+   "science",
+   false
+  ],
+  [
+   "ars",
+   "Ars Technica",
+   "tech",
+   false
+  ],
+  [
+   "verge",
+   "The Verge",
+   "tech",
+   false
+  ],
+  [
+   "wired",
+   "Wired",
+   "tech",
+   true
+  ]
+ ],
+ "LEAN": {
+  "L": [
+   "Left",
+   "Left"
+  ],
+  "LL": [
+   "Lean left",
+   "Left-Center"
+  ],
+  "C": [
+   "Centre",
+   "Least Biased"
+  ],
+  "LR": [
+   "Lean right",
+   "Right-Center"
+  ],
+  "R": [
+   "Right",
+   "Right"
+  ],
+  "S": [
+   "Science",
+   "Pro-Science (not rated left–right)"
+  ],
+  "P": [
+   "Primary",
+   "Primary source, not a news outlet"
+  ],
+  "NR": [
+   "Unrated",
+   "No Media Bias/Fact Check rating found"
+  ],
+  "NC": [
+   "Unchecked",
+   "Rating not looked up yet"
+  ]
+ },
+ "FOLLOWED": [
+  {
+   "name": "BBC News",
+   "topic": "uk"
+  },
+  {
+   "name": "The Guardian",
+   "topic": "uk"
+  },
+  {
+   "name": "Sky News",
+   "topic": "uk"
+  },
+  {
+   "name": "The Telegraph",
+   "topic": "uk"
+  },
+  {
+   "name": "Daily Mail",
+   "topic": "uk"
+  },
+  {
+   "name": "ITV News",
+   "topic": "uk"
+  },
+  {
+   "name": "RTÉ News",
+   "topic": "uk"
+  },
+  {
+   "name": "Financial Times",
+   "topic": "finance"
+  },
+  {
+   "name": "The Economist",
+   "topic": "finance"
+  },
+  {
+   "name": "CNBC",
+   "topic": "finance"
+  },
+  {
+   "name": "City AM",
+   "topic": "finance"
+  },
+  {
+   "name": "The New York Times",
+   "topic": "world"
+  },
+  {
+   "name": "NPR",
+   "topic": "world"
+  },
+  {
+   "name": "Fox News",
+   "topic": "world"
+  },
+  {
+   "name": "Al Jazeera English",
+   "topic": "world"
+  },
+  {
+   "name": "France 24",
+   "topic": "world"
+  },
+  {
+   "name": "DW News",
+   "topic": "world"
+  },
+  {
+   "name": "Politico Europe",
+   "topic": "world"
+  },
+  {
+   "name": "Euronews",
+   "topic": "world"
+  },
+  {
+   "name": "South China Morning Post",
+   "topic": "world"
+  },
+  {
+   "name": "Nature News",
+   "topic": "science"
+  },
+  {
+   "name": "New Scientist",
+   "topic": "science"
+  },
+  {
+   "name": "ScienceDaily",
+   "topic": "science"
+  },
+  {
+   "name": "TechCrunch",
+   "topic": "tech"
+  },
+  {
+   "name": "The Verge",
+   "topic": "tech"
+  },
+  {
+   "name": "Ars Technica",
+   "topic": "tech"
+  }
+ ],
+ "STORIES": [
+  {
+   "id": "immigration-officer-charged-murder-shooting-alex-pretti",
+   "topic": "world",
+   "source": "Washington's Top News (WTOP)",
+   "time": "16 Dec",
+   "url": "https://wtop.com/national/2026/12/immigration-officer-charged-in-the-shooting-death-of-alex-pretti-in-minneapolis/",
+   "headline": "Immigration officer charged with murder in shooting of Alex Pretti in Minneapolis",
+   "summary": "Jesus Ochoa, 44, was charged with second-degree murder in the fatal shooting of U.S. citizen Alex Pretti during a federal immigration crackdown in January.",
+   "points": [],
+   "publishedLabel": "16 Dec 2026",
+   "article": [
+    "Jesus Ochoa, 44, was charged with second-degree murder in the fatal shooting of U.S. citizen Alex Pretti during a federal immigration crackdown in January. A nationwide warrant was issued for Ochoa’s arrest, though authorities do not know his current location.",
+    "A Minnesota prosecutor charged a federal immigration officer in the January shooting of Alex Pretti, an intensive care nurse killed during protests over a White House-ordered immigration crackdown. The incident intensified national concerns about the government’s aggressive immigration enforcement tactics."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-16T08:37:53+00:00",
+   "articleSources": [
+    {
+     "name": "Washington's Top News (WTOP)",
+     "url": "https://wtop.com/national/2026/12/immigration-officer-charged-in-the-shooting-death-of-alex-pretti-in-minneapolis/"
+    },
+    {
+     "name": "CityNews Halifax",
+     "url": "https://halifax.citynews.ca/2026/12/15/immigration-officer-charged-in-the-shooting-death-of-alex-pretti-in-minneapolis/"
+    }
+   ],
+   "location": {
+    "label": "Rochester, Minnesota, USA",
+    "shortLabel": "Minnesota",
+    "lat": 44.0225,
+    "lng": -92.4669
+   },
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797389684.jpg?resize=1620%2C1080&quality=80",
+   "imageAlt": "US Border Patrol agent charged with murder of Alex Pretti",
+   "imageCredit": "Al Jazeera English"
+  },
+  {
+   "id": "know-bbc-levy-everyone-pay",
+   "topic": "uk",
+   "source": "i News",
+   "time": "16 Dec",
+   "url": "https://inews.co.uk/news/what-to-know-about-the-new-bbc-levy-that-everyone-will-have-to-pay-4984377",
+   "headline": "What to know about the new BBC levy that everyone will have to pay",
+   "summary": "The BBC licence fee will be reduced from £180 to £150 and made mandatory for all households, as confirmed by Andy Burnham.",
+   "points": [],
+   "publishedLabel": "16 Dec 2026",
+   "article": [
+    "The BBC licence fee will be reduced from £180 to £150 and made mandatory for all households, as confirmed by Andy Burnham.",
+    "All UK households will now be required to pay the BBC licence fee as part of a controversial funding reform announced by Andy Burnham. The fee will be lowered to £150 and applied universally, regardless of whether individuals watch BBC content, as per the Prime Minister’s announcement. The change follows months of debate over the BBC’s charter renewal, including opposition to a proposed 'Netflix tax' targeting streaming service users. Currently, the licence fee is only collected from live television viewers, including some who do not watch BBC programming."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-16T08:38:35+00:00",
+   "articleSources": [
+    {
+     "name": "i News",
+     "url": "https://inews.co.uk/news/what-to-know-about-the-new-bbc-levy-that-everyone-will-have-to-pay-4984377"
+    },
+    {
+     "name": "City AM",
+     "url": "https://www.cityam.com/all-britons-forced-to-pay-licence-fee-in-bbc-overhaul/"
+    }
+   ],
+   "location": {
+    "label": "Edinburgh, Scotland, UK",
+    "shortLabel": "Edinburgh",
+    "lat": 55.9533,
+    "lng": -3.1883
+   },
+   "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/e632/live/5c94ba30-f8a1-11f1-bf9a-b5a2f62eb40e.jpg",
+   "imageAlt": "A general view of the BBC Scotland building in Glasgow which has lots of windows with blinds",
+   "imageCredit": "BBC News"
+  },
+  {
+   "id": "fda-approves-blood-test-screen-multiple-cancers",
+   "topic": "science",
+   "source": "Slashdot",
+   "time": "16 Dec",
+   "url": "https://science.slashdot.org/story/26/12/15/2137237/fda-approves-first-blood-test-to-screen-for-multiple-cancers?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+   "headline": "FDA Approves First Blood Test to Screen for Multiple Cancers",
+   "summary": "The U.S. FDA approved GRAIL's Galleri blood test on December 15, 2026, marking the first FDA-authorized multi-cancer detection test.",
+   "points": [],
+   "publishedLabel": "16 Dec 2026",
+   "article": [
+    "The U.S. FDA approved GRAIL's Galleri blood test on December 15, 2026, marking the first FDA-authorized multi-cancer detection test. When a cancer signal is detected, Galleri predicts the likely organ of origin, guiding doctors in selecting targeted diagnostic procedures.",
+    "The Galleri test, made by GRAIL, can identify 100 different cancer types and subtypes in adults aged 50 or older through one blood sample. A positive result from the test includes a prediction of the likely cancer origin, assisting physicians in diagnosing the source of the disease. GRAIL's CEO Josh Ofman called the FDA approval a pivotal moment for multi-cancer screening and early detection technology."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-16T08:39:25+00:00",
+   "articleSources": [
+    {
+     "name": "Slashdot",
+     "url": "https://science.slashdot.org/story/26/12/15/2137237/fda-approves-first-blood-test-to-screen-for-multiple-cancers?utm_source=rss1.0mainlinkanon&utm_medium=feed"
+    },
+    {
+     "name": "Interesting Engineering",
+     "url": "https://interestingengineering.com/health/fda-approves-galleri-multi-cancer-blood-test"
+    }
+   ],
+   "location": {
+    "label": "Mountain View, California, USA",
+    "shortLabel": "California",
+    "lat": 37.3861,
+    "lng": -122.0839
+   },
+   "image": "https://i.guim.co.uk/img/media/d437e8b1086508127e54113cdb90385a2cf3b8e2/792_0_7920_6336/master/7920.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=1861efb8ee96f449647807469bfd4a36",
+   "imageAlt": "FDA Approves First Blood Test to Screen for Multiple Cancers",
+   "imageCredit": "The Guardian"
+  },
+  {
+   "id": "coal-mine-explosion-india-traps-dozens-death",
+   "topic": "world",
+   "source": "Washington's Top News (WTOP)",
+   "time": "16 Dec",
+   "url": "https://wtop.com/world/2026/12/india-coal-mine-blast-death-toll-climbs-to-18-as-dozens-remain-trapped-underground/",
+   "headline": "Coal mine explosion in India traps dozens, death toll rises to 18",
+   "summary": "A coal mine explosion in eastern India killed 18 people and left dozens trapped, with rescuers finding 10 more bodies on Wednesday.",
+   "points": [],
+   "publishedLabel": "16 Dec 2026",
+   "article": [
+    "A coal mine explosion in eastern India killed 18 people and left dozens trapped, with rescuers finding 10 more bodies on Wednesday. An explosion at a mine near Asansol in West Bengal on Sunday killed one worker and trapped over 50 people, with the death toll later rising to 18. Rescuers found 10 bodies on Wednesday, bringing the total death toll to 18, according to a post by Eastern Coalfields Limited, which owns the mine.",
+    "Indian authorities are urgently trying to reach workers trapped in a coal mine in eastern India, where rescue hopes are fading after nearly three days. Experts believe methane gas, naturally released from coal seams, accumulated and triggered the mine explosion."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-16T09:00:00+00:00",
+   "articleSources": [
+    {
+     "name": "Washington's Top News (WTOP)",
+     "url": "https://wtop.com/world/2026/12/india-coal-mine-blast-death-toll-climbs-to-18-as-dozens-remain-trapped-underground/"
+    },
+    {
+     "name": "KFGO - 790 AM - Fargo",
+     "url": "https://kfgo.com/2026/12/16/factbox-how-india-is-racing-to-reach-workers-trapped-in-a-coal-mine/"
+    }
+   ],
+   "location": {
+    "label": "New Delhi, India",
+    "shortLabel": "India",
+    "lat": 28.6139,
+    "lng": 77.209
+   },
+   "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/2350/live/0666f9b0-f875-11f1-a177-cdd300155b36.jpg",
+   "imageAlt": "Split image: (L) Azadeh Moshiri, (R) rescuers wearing hard hats and breathing apparatus.",
+   "imageCredit": "BBC News"
+  },
+  {
+   "id": "g20-leaders-rally-around-international-ai-regulations",
+   "topic": "world",
+   "source": "Washington Examiner",
+   "time": "15 Dec",
+   "url": "https://www.washingtonexaminer.com/news/white-house/4835518/g20-international-ai-guardrails-trump-xi-and-other-world-leaders-social-compact/",
+   "headline": "G20 leaders rally around international AI regulations as Trump and Xi discuss guardrails",
+   "summary": "At the G20, most leaders expressed concern over AI development, while Trump opposed international AI regulations, emphasizing U.S. resistance to global governance.",
+   "points": [],
+   "publishedLabel": "15 Dec 2026",
+   "article": [
+    "At the G20, most leaders expressed concern over AI development, while Trump opposed international AI regulations, emphasizing U.S. resistance to global governance.",
+    "Trump opposed global AI regulation but supported a minimal framework led by the U.S. and China, stating the future of AI safety hinges on Beijing’s actions during his dinner with Xi at the G20 close. Trump said the U.S. would adopt guardrails only if China did the same, signaling a conditional approach to AI safety during the G20 summit’s final hours."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-16T09:01:22+00:00",
+   "articleSources": [
+    {
+     "name": "Washington Examiner",
+     "url": "https://www.washingtonexaminer.com/news/white-house/4835518/g20-international-ai-guardrails-trump-xi-and-other-world-leaders-social-compact/"
+    },
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/world/2026/dec/16/trump-xi-g20-miami-ai-safety-guardrails-china"
+    }
+   ],
+   "location": {
+    "label": "London, UK",
+    "shortLabel": "London",
+    "lat": 51.5072,
+    "lng": -0.1276
+   },
+   "image": "https://i.guim.co.uk/img/media/b66fe537ddf2dc842bded63d8b2bb4d56bd89c04/397_0_3729_2984/master/3729.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=4518504bffbb1552b4cc16e97fce9859",
+   "imageAlt": "G20 leaders rally around international AI regulations as Trump and Xi discuss guardrails",
+   "imageCredit": "The Guardian"
+  },
+  {
+   "id": "house-passes-college-sports-bill-capping-international",
+   "topic": "world",
+   "source": "The Guardian US",
+   "time": "16 Dec",
+   "url": "https://www.theguardian.com/sport/2026/dec/15/us-house-passes-sweeping-overhaul-college-sports",
+   "headline": "US House passes college sports bill capping international athletes at 20%",
+   "summary": "The U.S. House of Representatives approved a revised college sports bill by a 218-205 vote on Tuesday, introducing caps on international athletes and coaches’ contract buyouts.",
+   "points": [],
+   "publishedLabel": "16 Dec 2026",
+   "article": [
+    "The U.S. House of Representatives approved a revised college sports bill by a 218-205 vote on Tuesday, introducing caps on international athletes and coaches’ contract buyouts. The Protect College Sports Act passed with a 218-205 vote, featuring bipartisan support from some Democrats, following a failed Senate version backed by Donald Trump after over a year of negotiations.",
+    "The House passed a revised college sports bill late Tuesday, including limits on international athletes and coaches’ buyouts, as lawmakers race to establish national rules for athlete compensation and transfers. The Protect College Sports Act cleared the House 218-205, with some Democrats joining Republicans, after a previous Senate version supported by Donald Trump failed to advance less than a week earlier. Following the failed Senate vote, lawmakers made last-minute changes to the bill as they raced to pass it before Congress’s holiday break and the upcoming shift in party control. It is still uncertain whether the revised bill will gain the same bipartisan Senate support as the earlier version."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-16T09:03:34+00:00",
+   "articleSources": [
+    {
+     "name": "The Guardian US",
+     "url": "https://www.theguardian.com/sport/2026/dec/15/us-house-passes-sweeping-overhaul-college-sports"
+    },
+    {
+     "name": "MyNorthwest",
+     "url": "https://mynorthwest.com/national/house-passes-revised-college-sports-bill-with-limits-on-international-athletes-and-coaches-buyouts/4312517"
+    }
+   ],
+   "location": {
+    "label": "Washington, D.C., USA",
+    "shortLabel": "Washington, D.C.",
+    "lat": 38.9072,
+    "lng": -77.0369
+   },
+   "image": "https://media.breitbart.com/media/2026/12/Tasos-Katopodis_Getty-Images-1-640x335.jpg",
+   "imageAlt": "US House passes college sports bill capping international athletes at 20%",
+   "imageCredit": "Breitbart"
+  },
+  {
+   "id": "california-supreme-court-take-death-row-commutations",
+   "topic": "world",
+   "source": "KTVU Fox 2",
+   "time": "14 Dec",
+   "url": "https://www.ktvu.com/news/california-supreme-court-take-up-death-row-commutations",
+   "headline": "California Supreme Court to take up death row commutations",
+   "summary": "The court hearing in San Francisco will feature supporters and opponents gathering outside, with the issue of commutation under legal scrutiny.",
+   "points": [],
+   "publishedLabel": "14 Dec 2026",
+   "article": [
+    "The court hearing in San Francisco will feature supporters and opponents gathering outside, with the issue of commutation under legal scrutiny.",
+    "The California Supreme Court has set a deadline for Friday, requiring Governor Gavin Newsom to persuade its divided justices to approve his plan to commute all death sentences. Governor Newsom announced in November that he would commute all death sentences to life, reigniting debate over the death penalty in a wealthy nation that still uses it. Newsom, seen as a potential 2028 presidential candidate, stated that capital punishment contradicts the values of California’s largest population."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-16T09:05:31+00:00",
+   "articleSources": [
+    {
+     "name": "KTVU Fox 2",
+     "url": "https://www.ktvu.com/news/california-supreme-court-take-up-death-row-commutations"
+    },
+    {
+     "name": "The Citizen",
+     "url": "https://www.citizen.co.za/news/news-world/california-supreme-court-split-over-governors-death-row-commutations/"
+    }
+   ],
+   "location": {
+    "label": "San Francisco Bay Area, USA",
+    "shortLabel": "California",
+    "lat": 37.4419,
+    "lng": -122.143
+   },
+   "image": "https://www.conservativereview.com/media-library/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpbWFnZSI6Imh0dHBzOi8vdGhlZmVkZXJhbGlzdC5jb20vd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTIvY2FsLXN1cHJlbWVzLXNjYWxlZC5qcGciLCJleHBpcmVzX2F0IjoxODAzMTMyNTk1fQ.wIb_LewNB99tpx60JfOtw9TX0hBcmKfXZzZ3eTW4xmU/image.jpg?width=2000&height=2000",
+   "imageAlt": "California Supreme Court to take up death row commutations",
+   "imageCredit": "Conservative Review"
+  },
+  {
+   "id": "does-bps-north-sea-sale-mean",
+   "topic": "uk",
+   "source": "The Week UK",
+   "time": "14 Dec",
+   "url": "https://theweek.com/environment/what-does-bps-north-sea-sale-mean-for-the-uk",
+   "headline": "What does BP’s North Sea sale mean for the UK?",
+   "summary": "BP is exiting North Sea oil and gas operations after more than six decades of production.",
+   "points": [],
+   "publishedLabel": "14 Dec 2026",
+   "article": [
+    "BP is exiting North Sea oil and gas operations after more than six decades of production. BP has sold its North Sea assets to Serica Energy for £2.8 billion, making it the largest publicly owned UK North Sea company. The UK government faces growing political scrutiny over North Sea drilling plans, with the Rosebank decision expected early next year. BP's exit, alongside industry shifts, raises concerns about the UK's energy strategy and investment climate.",
+    "BP's departure from the North Sea after 60 years marks the end of an era for Britain's energy sector. BP's asset sale signals damage to investment confidence under Labour's net zero policies. EnQuest recently sold its North Sea holdings, citing a lack of investment certainty and a high-tax environment."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-16T08:52:33+00:00",
+   "articleSources": [
+    {
+     "name": "The Week UK",
+     "url": "https://theweek.com/environment/what-does-bps-north-sea-sale-mean-for-the-uk"
+    },
+    {
+     "name": "GB News",
+     "url": "https://www.gbnews.com/opinion/bp-north-sea-labour-andy-burnham-energy-policy-oil-gas-bills-andrew-bowie"
+    }
+   ],
+   "location": {
+    "label": "Edinburgh, Scotland, UK",
+    "shortLabel": "Edinburgh",
+    "lat": 55.9533,
+    "lng": -3.1883
+   },
+   "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/40d6/live/30546d40-f75b-11f1-b627-5d0a472f14c5.jpg",
+   "imageAlt": "A general view of the BP ETAP (Eastern Trough Area Project) oil platform in the North Sea on February 24, 2014, around 100 miles east of Aberdeen, Scotland.",
+   "imageCredit": "BBC News"
+  },
+  {
+   "id": "venezuela-releases-some-prisoners-rodr-guez-announces",
+   "topic": "world",
+   "source": "The Guardian",
+   "time": "15 Dec",
+   "url": "https://www.theguardian.com/world/2026/dec/15/venezuela-political-prisoners-presidential-pardon",
+   "headline": "Venezuela announces presidential pardon for more than 1,000 political prisoners",
+   "summary": "Delcy Rodríguez revealed the pardon, which was promised two weeks prior, with releases set to begin on Monday night.",
+   "points": [],
+   "publishedLabel": "15 Dec 2026",
+   "article": [
+    "Delcy Rodríguez revealed the pardon, which was promised two weeks prior, with releases set to begin on Monday night.",
+    "Interim President Delcy Rodríguez announced a mass pardon for over 1,000 detainees accused of political violence and destabilization, calling it a step toward national healing. Venezuela's interim leader announced a pardon for more than 1,000 political prisoners, signaling progress toward ending decades of political persecution under Maduro and Chávez. Opposition leader María Corina Machado hailed the pardon as an 'infinite victory,' aligning with U.S. officials including Marco Rubio who praised the move."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-16T09:08:13+00:00",
+   "articleSources": [
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/world/2026/dec/15/venezuela-political-prisoners-presidential-pardon"
+    },
+    {
+     "name": "Fox News",
+     "url": "https://www.foxnews.com/world/maria-corina-machado-declares-infinite-victory-venezuela-pardons-over-1000-detainees"
+    }
+   ],
+   "location": {
+    "label": "Caracas, Venezuela",
+    "shortLabel": "Caracas",
+    "lat": 10.4806,
+    "lng": -66.9036
+   },
+   "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/e087/live/97c2eb10-f872-11f1-a11e-7d1d67700488.jpg",
+   "imageAlt": "Gilbert Barillas, wearing a white T-shirt and brown-frame glasses, hugs his daughter who has her eyes closed and appears to be crying. She is seen in profile, with long black hair and a grew hoodie.",
+   "imageCredit": "BBC News"
+  },
+  {
+   "id": "canadian-pilot-dropped-flyers-cuba-arrested-florida",
+   "topic": "world",
+   "source": "Washington Examiner",
+   "time": "16 Dec",
+   "url": "https://www.washingtonexaminer.com/news/crime/4835681/canada-pilot-flyers-cuba-arrested-florida/",
+   "headline": "Canadian pilot who dropped flyers over Cuba arrested in Florida on battery charges",
+   "summary": "A Canadian pilot who dropped political leaflets over Cuba earlier this month was arrested in Florida after an alleged confrontation with a sheriff’s deputy.",
+   "points": [],
+   "publishedLabel": "16 Dec 2026",
+   "article": [
+    "A Canadian pilot who dropped political leaflets over Cuba earlier this month was arrested in Florida after an alleged confrontation with a sheriff’s deputy.",
+    "The Canadian pilot who flew over Cuba and dropped political flyers this month was arrested in central Florida on battery and resisting officers charges. He allegedly grabbed the deputy after the officer responded to a Waffle House report about Mylrea placing his dog on the counter. Myllrea faces two third-degree felony charges for battery and resisting an officer with violence."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-16T09:12:23+00:00",
+   "articleSources": [
+    {
+     "name": "Washington Examiner",
+     "url": "https://www.washingtonexaminer.com/news/crime/4835681/canada-pilot-flyers-cuba-arrested-florida/"
+    },
+    {
+     "name": "MyNorthwest",
+     "url": "https://mynorthwest.com/national/pilot-who-dropped-flyers-over-cuba-arrested-in-florida-on-charges-of-battery-resisting-officers/4312512"
+    }
+   ],
+   "location": {
+    "label": "Ottawa, Canada",
+    "shortLabel": "Canada",
+    "lat": 45.4215,
+    "lng": -75.6972
+   },
+   "featured": false,
+   "image": "https://mynorthwest.com/wp-content/uploads/2026/12/US_Canadian_Pilot_Cuba_94922.jpg",
+   "imageAlt": "Pilot who dropped flyers over Cuba arrested in Florida on charges of battery, resisting officers",
+   "imageCredit": "MyNorthwest"
+  },
+  {
+   "id": "india-united-states-announce-trade-deal",
+   "topic": "world",
+   "source": "Time",
+   "time": "15 Dec",
+   "url": "https://time.com/article/2026/12/15/us-vietnam-trade-deal-hanoi-trump-tower-real-estate/",
+   "headline": "U.S. and Vietnam Sign Trade Deal After Vietnam Announces $919M Trump Tower",
+   "summary": "The deal involves Vietnam removing tariffs on nearly all U.S. goods and committing to buy significant amounts of U.S. defense equipment and agricultural products worth over $2.6 billion.",
+   "points": [],
+   "publishedLabel": "15 Dec 2026",
+   "article": [
+    "The deal involves Vietnam removing tariffs on nearly all U.S. goods and committing to buy significant amounts of U.S. defense equipment and agricultural products worth over $2.6 billion. Vietnamese airline Sun PhuQuoc Airways agreed to purchase over 20 Boeing 777 planes for $13.2 billion, according to the White House.",
+    "While the trade deal reduces tariffs on Vietnamese exports, analysts note that Vietnam has made significant concessions and now faces the need to reassure Beijing. Vietnam will eliminate tariffs on nearly all U.S. imports and commit to purchasing billions in Boeing aircraft under the new trade terms."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-16T09:13:11+00:00",
+   "articleSources": [
+    {
+     "name": "Time",
+     "url": "https://time.com/article/2026/12/15/us-vietnam-trade-deal-hanoi-trump-tower-real-estate/"
+    },
+    {
+     "name": "South China Morning Post",
+     "url": "https://www.scmp.com/week-asia/economics/article/3378128/what-vietnams-us-trade-deal-leaves-unresolved-after-g20-signing"
+    }
+   ],
+   "location": {
+    "label": "New Delhi, India",
+    "shortLabel": "India",
+    "lat": 28.6139,
+    "lng": 77.209
+   },
+   "featured": false,
+   "image": "https://images.euronews.com/articles/stories/10/03/47/58/1200x675_cmsv2_ab8cddb6-4651-5557-ace1-b3e7dfd767b2-10034758.jpg",
+   "imageAlt": "US and India sign trade deal worth 'at least $500 billion' on sidelines of G20 summit",
+   "imageCredit": "Euronews"
+  },
+  {
+   "id": "stellantis-plans-idle-north-american-plants-stock",
+   "topic": "business",
+   "source": "Fox Business",
+   "time": "15 Dec",
+   "url": "https://www.foxbusiness.com/markets/stellantis-pause-production-north-american-plants-early-2027",
+   "headline": "Stellantis to pause North American production in early 2027",
+   "summary": "Stellantis announced it will pause operations at its North American assembly plants in the first quarter of 2027 to reduce vehicle inventory and support dealer network health.",
+   "points": [],
+   "publishedLabel": "15 Dec 2026",
+   "article": [
+    "Stellantis announced it will pause operations at its North American assembly plants in the first quarter of 2027 to reduce vehicle inventory and support dealer network health. Stellantis revealed plans to halt production at plants in Michigan, Ohio, Mexico, and Canada in 2027 as part of a strategy to adjust to market conditions and inventory levels. Stellantis cited its FaSTLAne 2030 five-year strategic plan, aiming to achieve sustainable, profitable growth from 2026 to 2030 through production adjustments. Stellantis stated that FaSTLAne 2030 is advancing progress and that the company is focused on building a stronger, more competitive business with customer choice at its core.",
+    "Stellantis said it is deliberately aligning North American production with market conditions and reducing inventories to improve efficiency, manage costs, and strengthen its dealer network. A separate Automotive News report indicates Stellantis has pushed dealers for weeks to take on more inventory using floorplan incentives and cash coupons."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-16T08:48:30+00:00",
+   "articleSources": [
+    {
+     "name": "Fox Business",
+     "url": "https://www.foxbusiness.com/markets/stellantis-pause-production-north-american-plants-early-2027"
+    },
+    {
+     "name": "Slashdot",
+     "url": "https://tech.slashdot.org/story/26/12/15/2111201/stellantis-to-pause-all-north-american-production-in-early-2027?utm_source=rss1.0mainlinkanon&utm_medium=feed"
+    }
+   ],
+   "location": {
+    "label": "Mexico City, Mexico",
+    "shortLabel": "Mexico",
+    "lat": 19.4326,
+    "lng": -99.1332
+   },
+   "image": "https://image.cnbcfm.com/api/v1/image/108570204-1797262110018-gettyimages-1233378761-DET038.jpeg?v=1797267384&w=1920&h=1080",
+   "imageAlt": "Stellantis plans to idle North American plants, stock continues slide toward zero",
+   "imageCredit": "CNBC"
+  },
+  {
+   "id": "loss-measles-elimination-status-means-ca-certain",
+   "topic": "science",
+   "source": "KTVU Fox 2",
+   "time": "16 Dec",
+   "url": "https://www.ktvu.com/news/what-loss-measles-elimination-status-means-ca-why-certain-vaccinated-adults-may-not-be-protected",
+   "headline": "What loss of measles elimination status means in CA and why certain vaccinated adults may not be protected",
+   "summary": "State health officials call the loss of measles elimination status a 'significant public health setback' amid a 30-year high in cases.",
+   "points": [],
+   "publishedLabel": "16 Dec 2026",
+   "article": [
+    "State health officials call the loss of measles elimination status a 'significant public health setback' amid a 30-year high in cases. A 17-year-old unvaccinated teen died in Ohio, the state’s first measles-related death in over 40 years. The CDC reports 44 new measles outbreaks in the U.S. in 2026.",
+    "An unvaccinated teenager in northeastern Ohio died from measles complications, marking the state’s first fatality in decades and raising the national death toll to 18. The 17-year-old from Wayne County died recently, as confirmed by the Ohio Department of Health. Officials did not disclose the teen’s name or medical details; the death reflects a broader measles surge across Ohio and the U.S., which recently lost its elimination status amid outbreaks in 45 states."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-16T08:42:54+00:00",
+   "articleSources": [
+    {
+     "name": "KTVU Fox 2",
+     "url": "https://www.ktvu.com/news/what-loss-measles-elimination-status-means-ca-why-certain-vaccinated-adults-may-not-be-protected"
+    },
+    {
+     "name": "Fox News",
+     "url": "https://www.foxnews.com/health/unvaccinated-teen-dies-rare-measles-complications-marking-states-first-death-decades"
+    }
+   ],
+   "image": "https://static.foxnews.com/foxnews.com/content/uploads/2026/12/holding-patient-hand.png",
+   "imageAlt": "Ohio reports first death from contagious virus in decades after unvaccinated teen’s death",
+   "imageCredit": "Fox News"
+  },
+  {
+   "id": "astrazeneca-buy-obesity-drugmaker-rhythm-11-2bn",
+   "topic": "business",
+   "source": "STAT",
+   "time": "15 Dec",
+   "url": "https://www.statnews.com/2026/12/15/astrazeneca-acquires-rhythm-pharmaceuticals-obesity-imcivree/?utm_campaign=rss",
+   "headline": "STAT+: AstraZeneca to buy Rhythm Pharmaceuticals for $10.1B upfront",
+   "summary": "AstraZeneca announced it will acquire Rhythm Pharmaceuticals for $10.1 billion, targeting rare forms of obesity and expanding its rare disease offerings.",
+   "points": [],
+   "publishedLabel": "15 Dec 2026",
+   "article": [
+    "AstraZeneca announced it will acquire Rhythm Pharmaceuticals for $10.1 billion, targeting rare forms of obesity and expanding its rare disease offerings. The purchase strengthens AstraZeneca’s position in the obesity market, adding a new franchise to its Alexion rare disease division, as the company aims for $80 billion in revenue by 2030. Rhythm’s drug targets the MC4R pathway, a biological mechanism involved in hunger regulation when disrupted.",
+    "AstraZeneca has agreed to buy Rhythm Pharmaceuticals for $11.2 billion, acquiring a US biotech focused on treating rare conditions linked to uncontrolled hunger and severe obesity. This deal marks the second-largest acquisition under CEO Pascal Soriot, following the $39 billion Alexion purchase in 2020, and underscores AstraZeneca’s expansion into rare disease therapies."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-16T08:53:20+00:00",
+   "articleSources": [
+    {
+     "name": "STAT",
+     "url": "https://www.statnews.com/2026/12/15/astrazeneca-acquires-rhythm-pharmaceuticals-obesity-imcivree/?utm_campaign=rss"
+    },
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/business/2026/dec/15/astrazeneca-buy-us-obesity-drugmaker-rhythm-pharmaceuticals"
+    }
+   ],
+   "location": {
+    "label": "London, UK",
+    "shortLabel": "London",
+    "lat": 51.5072,
+    "lng": -0.1276
+   },
+   "image": "https://i.guim.co.uk/img/media/5b2f561ba459e1e3995a8c38032d285fb6960866/0_0_4024_3220/master/4024.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=ccfe80d6d0afc7aeecd37ef9c5d176dc",
+   "imageAlt": "AstraZeneca to buy US obesity drugmaker Rhythm in $11.2bn deal",
+   "imageCredit": "The Guardian"
+  }
+ ],
+ "OUTLETS": {
+  "ITV News": "LR",
+  "RTÉ News": "C",
+  "Euronews": "LL",
+  "Times Higher Education": "NR",
+  "ScienceDaily": "S",
+  "EconoTimes": "NC",
+  "LHCb paper (arXiv)": "P",
+  "Bloomberg": "LL",
+  "TechCrunch": "LL",
+  "Latin Times": "LL",
+  "The Tech Portal": "NC",
+  "IBTimes UK": "LL",
+  "ONS (official statistics)": "P",
+  "Al Jazeera English": "LL",
+  "CNN": "LL",
+  "CBC News": "LL",
+  "PBS NewsHour": "LL",
+  "Truthout": "L",
+  "Gizmodo": "L",
+  "Archaeology Magazine": "NC",
+  "Sci.News": "NC",
+  "Axios": "LL",
+  "Reuters": "C",
+  "CBS News": "LR",
+  "CNBC": "LL",
+  "The Daily Beast": "L",
+  "Townhall": "R",
+  "City AM": "NR",
+  "Central Banking": "NC",
+  "Bank of England (speech)": "P",
+  "Ukrainska Pravda": "LL",
+  "TVP World": "NR",
+  "Euromaidan Press": "NC",
+  "Popular Science": "S",
+  "New Atlas": "S",
+  "SciTechDaily": "S",
+  "Quartz": "LL",
+  "Daily Voice": "NC",
+  "Portsmouth News": "NC",
+  "BusinessCloud": "NC",
+  "The Irish News": "LL",
+  "BMA (union statement)": "P",
+  "Phys.org": "S",
+  "Sky & Telescope": "S",
+  "IntoMobile": "NC",
+  "Tesla North": "NC",
+  "NewsBytes": "NC",
+  "Express & Star": "NR",
+  "BBC News": "LL",
+  "The Guardian": "LL",
+  "Sky News": "C",
+  "The Telegraph": "R",
+  "Daily Mail": "R",
+  "Financial Times": "C",
+  "The Economist": "C",
+  "France 24": "C",
+  "DW News": "LL",
+  "Politico Europe": "LL",
+  "NPR": "LL",
+  "The New York Times": "LL",
+  "Fox News": "R",
+  "South China Morning Post": "LL",
+  "Times of India": "LR",
+  "MercoPress": "LL",
+  "Nature News": "S",
+  "New Scientist": "S",
+  "The Verge": "LL",
+  "Ars Technica": "C",
+  "Wired": "LL",
+  "MarketWatch": "LR",
+  "ABC News Australia": "LL",
+  "Techmeme": "NR",
+  "End Time Headlines": "LR",
+  "Political Wire": "C",
+  "Hindustan Times": "LL",
+  "Investing.com": "C",
+  "7NEWS": "C",
+  "The Hill": "C",
+  "BleepingComputer": "C",
+  "WGN News": "C",
+  "WANE - Fort Wayne News": "C",
+  "WFLA - Tampa Bay": "C",
+  "NewsNation": "LR",
+  "Greek Reporter": "R",
+  "Breitbart": "R",
+  "Middle East Eye": "LL",
+  "KSTP-TV": "C",
+  "MyNorthwest": "LR",
+  "CityNews Toronto": "C",
+  "CityNews Edmonton": "C",
+  "CityNews Halifax": "C",
+  "CityNews Vancouver": "C",
+  "CityNews - Winnipeg": "C",
+  "CityNews Montreal": "C",
+  "CityNews Kitchener": "C",
+  "CityNews Ottawa": "C",
+  "CityNews Calgary": "C",
+  "Dallas Express": "R",
+  "Daily Caller": "R",
+  "WJW - Cleveland News": "C",
+  "Global News": "LL",
+  "KTLA": "C",
+  "Legal Insurrection": "R",
+  "The West Australian": "LR",
+  "NBC News": "LL",
+  "Citizen Free Press": "R",
+  "The Journal": "LL",
+  "Washington Post": "LL",
+  "RedState": "R",
+  "Washington Examiner": "LR",
+  "The Hindu": "LL",
+  "Hot Air": "R",
+  "ABC News (US)": "LL",
+  "Washington's Top News (WTOP)": "C",
+  "Scientific American": "S",
+  "Tom's Hardware": "NR",
+  "Simon Willison": "NR",
+  "Live Science": "S",
+  "The Wall Street Journal": "LR",
+  "SiliconANGLE": "NR",
+  "Decrypt": "NR",
+  "The Information": "C",
+  "Slashdot": "NR",
+  "Japan Times": "C",
+  "GB News": "R",
+  "The Decoder": "NR",
+  "The Globe and Mail": "LR",
+  "Engadget": "LL",
+  "Nottinghamshire Post": "C",
+  "Wales Online": "LL",
+  "Evening Standard": "LR",
+  "The Straits Times": "LR",
+  "Irish Mirror": "LL",
+  "E! News": "C",
+  "India Today": "LR",
+  "Sydney Morning Herald": "LL",
+  "The Age": "LL",
+  "KTTV - Fox 11 - Los Angeles": "C",
+  "KTVU Fox 2": "C",
+  "The Post Millennial": "R",
+  "KABC - Los Angeles News": "C",
+  "American Wire News": "R",
+  "BizPac Review": "R",
+  "Taipei Times": "LL",
+  "Fast Company": "LL",
+  "The Conversation UK": "C",
+  "HuffPost UK": "NR",
+  "Investors Business Daily": "R",
+  "Inc.com": "C",
+  "Slate": "L",
+  "Digital Trends": "C",
+  "Fox Business": "LR",
+  "The Citizen": "LR",
+  "Armstrong Economics": "R",
+  "Yorkshire Post": "C",
+  "Conservative Review": "R",
+  "WFLD - Fox 32 - Chicago": "C",
+  "Channel 4 News": "NR",
+  "Al-Monitor": "LL",
+  "NDTV": "LR",
+  "Military.com": "C",
+  "Euractiv": "LL",
+  "i News": "LL",
+  "CNA": "C",
+  "SOFREP": "LR",
+  "Defense One": "C",
+  "The Sun": "R",
+  "The US Sun": "R",
+  "The Express Tribune": "C",
+  "Irish Independent": "LR",
+  "Rappler": "LL",
+  "KFGO - 790 AM - Fargo": "LR",
+  "Daily Mirror": "LL",
+  "Off The Press": "R",
+  "Livemint": "C",
+  "MoneyWeek": "NR",
+  "Naked Capitalism": "LL",
+  "Jacobin": "L",
+  "Times of Malta": "C",
+  "The Local France": "LL",
+  "Dawn": "LL",
+  "Android Authority": "NR",
+  "9to5Mac": "NR",
+  "ZDNET": "C",
+  "CNET": "C",
+  "The Hacker News": "NR",
+  "Daily Express": "R",
+  "Belfast Live": "C",
+  "Metro": "LL",
+  "Belfast Telegraph": "NR",
+  "The Sun - Nigeria": "LR",
+  "Guido Fawkes": "R",
+  "The Herald": "LL",
+  "Manchester Evening News": "LL",
+  "Hello Magazine": "C",
+  "Birmingham Mail": "LL",
+  "The Week UK": "L",
+  "9to5Google": "NR",
+  "Mother Jones": "LL",
+  "MacRumors": "NR",
+  "The New American": "R",
+  "Inside Climate News": "LL",
+  "New York Observer": "LR",
+  "Space.com": "S",
+  "Eos": "NR",
+  "How-To Geek": "C",
+  "Oilprice.com": "C",
+  "Medical Xpress": "S",
+  "MarketBeat": "C",
+  "The Next Web": "LL",
+  "The Rio Times": "LR",
+  "CoinDesk": "NR",
+  "The Block": "NR",
+  "Nautilus": "S",
+  "Big Think": "C",
+  "Toledo Blade": "LR",
+  "Mexico News Daily": "LL",
+  "New York Post": "LR",
+  "The Jerusalem Post": "LR",
+  "Mongabay": "LL",
+  "RNZ": "C",
+  "US Top News and Analysis": "LL",
+  "Institute for Government": "P",
+  "Toronto Sun": "R",
+  "This is Money": "LR",
+  "Benzinga": "C",
+  "Kiplinger": "C",
+  "Haaretz": "L",
+  "Derbyshire Live": "C",
+  "DublinLive": "C",
+  "WITI - FOX 6 - Milwaukee": "C",
+  "Bristol Post": "C",
+  "WOFL Fox 35 Orlando": "C",
+  "PlymouthLive": "C",
+  "Latest Science News -- ScienceDaily": "S",
+  "ABC7 New York": "C",
+  "Cointelegraph": "NR",
+  "Forbes": "C",
+  "Freightwaves": "NR",
+  "ONS": "P",
+  "Retail Gazette": "NR",
+  "SecurityWeek": "NR",
+  "ABC7chicago.com": "C",
+  "Indian Express": "LL",
+  "Premium Times": "LL",
+  "UnHerd": "LR",
+  "Powerline": "R",
+  "Mashable": "L",
+  "PCWorld": "NR",
+  "Irish Sun": "R",
+  "Seeking Alpha": "LR",
+  "Money Crashers": "C",
+  "SomersetLive": "C",
+  "Liverpool Echo": "C",
+  "Hull Daily Mail": "C",
+  "North Wales Live": "C",
+  "Gloucestershire Live": "C",
+  "Leicester Mercury": "LR",
+  "Spiked Magazine": "R",
+  "Electrek": "LL",
+  "InsideEVs": "LL",
+  "Motley Fool UK": "NR",
+  "Economic Times": "LR",
+  "Business Insider": "LL",
+  "Resolution Foundation": "NR",
+  "VnExpress International": "NR",
+  "Scroll.in": "LL",
+  "Time": "LL",
+  "Grist": "LL",
+  "Daily Maverick": "C",
+  "Environment + Energy – The Conversation": "C",
+  "The Scotsman": "C",
+  "The Register": "C",
+  "Finextra": "C",
+  "Smithsonian Magazine": "S",
+  "Computer Weekly": "NR",
+  "Tech.eu": "NR",
+  "Page Six": "LR",
+  "WTVT - Fox 13 - Tampa Bay": "C",
+  "Interesting Engineering": "S",
+  "Newstalk ZB": "LR",
+  "Iran International": "NR",
+  "LeedsLive": "C",
+  "Pulse": "NR",
+  "Retail Dive": "C",
+  "WNYW - Fox 5 -New York": "C",
+  "Mental Floss": "C",
+  "WPIX 11": "C",
+  "Winnipeg Free Press": "C",
+  "Las Vegas Review Journal": "LR",
+  "Colorado Springs Gazette": "LR",
+  "Manchester Union leader": "LR",
+  "KUSI-TV": "C",
+  "TechRadar": "NR",
+  "WTTG - Fox 5 - DC": "C",
+  "The Federalist": "R",
+  "Twitchy": "R",
+  "Bearing Arms": "R",
+  "Fortune": "LR",
+  "Newsweek": "LR",
+  "GeekWire": "C",
+  "The Guardian US": "LL",
+  "American Council on Science and Health (ACSH)": "LR",
+  "KSAZ - Fox 10 Phoenix": "C",
+  "Stoke-On-Trent Live": "C",
+  "Universe Today": "S",
+  "Irish Examiner": "LL",
+  "The Bulwark": "LR",
+  "The Conversation": "C",
+  "Hacker News": "LL",
+  "MakeUseOf": "C",
+  "Newsbusters": "R",
+  "Organiser": "R",
+  "The Record": "NR",
+  "Glasgow Live": "C",
+  "Villages-News": "LR",
+  "KDFW - Fox 4 - Dallas-Fort Worth": "C",
+  "Williamsport Sun-Gazette": "LR",
+  "Jewish News Syndicate": "LR",
+  "Independent Online": "C",
+  "GOV.UK": "P",
+  "Bangkok Post": "LR",
+  "WAGA - Fox 5 - Atlanta": "C",
+  "We Got This Covered": "C",
+  "Yonhap": "NR",
+  "B92": "R",
+  "Philippine Daily Inquirer": "LL",
+  "Denver Gazette": "LR",
+  "Nation (Kenya)": "LL",
+  "Press Gazette": "C",
+  "Christian Science Monitor": "C",
+  "Politico": "LL",
+  "Politics.co.uk": "LL",
+  "Edinburgh Live": "C",
+  "Marginal Revolution": "LR",
+  "MyLondon": "C",
+  "Carbon Brief": "S",
+  "404 Media": "LL",
+  "Visual Capitalist": "C",
+  "ScienceAlert": "S",
+  "Science News": "S",
+  "New Statesman": "L",
+  "Reason": "LR",
+  "Popular Mechanics": "S",
+  "Foreign Affairs": "C",
+  "STAT": "LL",
+  "Android Police": "NR",
+  "The New Yorker": "L",
+  "The Atlantic": "LL",
+  "WJBK - Fox 2 - Detroit": "C",
+  "The Pour Over": "LR",
+  "Novaya Gazeta Europe": "NR",
+  "ConservativeHome": "LR",
+  "NHS England": "P",
+  "Nursing Times": "NR",
+  "American Institute for Economic Research": "LR",
+  "Physics World": "NR",
+  "cybersecurity | TechCrunch": "LL",
+  "Western Standard": "R",
+  "Construction News": "NR",
+  "Wolf Street": "C",
+  "Supply Chain Dive": "C",
+  "Sifted": "NR",
+  "The Jewish Press": "LR"
+ },
+ "QUESTIONABLE": [
+  "Breitbart",
+  "Economic Times",
+  "Fox News",
+  "GB News",
+  "Hindustan Times",
+  "NDTV",
+  "The Federalist"
+ ],
+ "COVERAGE": {
+  "immigration-officer-charged-murder-shooting-alex-pretti": [
+   [
+    "CityNews Halifax",
+    "15 Dec",
+    "https://halifax.citynews.ca/2026/12/15/immigration-officer-charged-in-the-shooting-death-of-alex-pretti-in-minneapolis/",
+    "Immigration officer charged in the shooting death of Alex Pretti in Minneapolis"
+   ],
+   [
+    "CityNews Vancouver",
+    "15 Dec",
+    "https://vancouver.citynews.ca/2026/12/15/immigration-officer-charged-in-the-shooting-death-of-alex-pretti-in-minneapolis/",
+    "Immigration officer charged in the shooting death of Alex Pretti in Minneapolis"
+   ],
+   [
+    "CityNews - Winnipeg",
+    "15 Dec",
+    "https://winnipeg.citynews.ca/2026/12/15/immigration-officer-charged-in-the-shooting-death-of-alex-pretti-in-minneapolis/",
+    "Immigration officer charged in the shooting death of Alex Pretti in Minneapolis"
+   ],
+   [
+    "CityNews Kitchener",
+    "15 Dec",
+    "https://kitchener.citynews.ca/2026/12/15/immigration-officer-charged-in-the-shooting-death-of-alex-pretti-in-minneapolis/",
+    "Immigration officer charged in the shooting death of Alex Pretti in Minneapolis"
+   ],
+   [
+    "CityNews Ottawa",
+    "15 Dec",
+    "https://ottawa.citynews.ca/2026/12/15/immigration-officer-charged-in-the-shooting-death-of-alex-pretti-in-minneapolis/",
+    "Immigration officer charged in the shooting death of Alex Pretti in Minneapolis"
+   ],
+   [
+    "PBS NewsHour",
+    "15 Dec",
+    "https://www.pbs.org/newshour/nation/immigration-officer-charged-with-murder-in-shooting-death-of-alex-pretti-in-minneapolis",
+    "Immigration officer charged with murder in shooting death of Alex Pretti in Minneapolis"
+   ],
+   [
+    "WJW - Cleveland News",
+    "15 Dec",
+    "https://fox8.com/news/immigration-officer-charged-in-the-shooting-death-of-alex-pretti-in-minneapolis/",
+    "Immigration officer charged in the shooting death of Alex Pretti in Minneapolis"
+   ],
+   [
+    "WPIX 11",
+    "15 Dec",
+    "https://pix11.com/news/national-news/ap-national/ap-immigration-officer-charged-in-the-shooting-death-of-alex-pretti-in-minneapolis/",
+    "Immigration officer charged in the shooting death of Alex Pretti in Minneapolis"
+   ],
+   [
+    "Hindustan Times",
+    "15 Dec",
+    "https://www.hindustantimes.com/world-news/us-news/immigration-officer-charged-in-the-shooting-death-of-alex-pretti-in-minneapolis-101797364573654.html",
+    "Immigration officer charged in the shooting death of Alex Pretti in Minneapolis"
+   ],
+   [
+    "NewsNation",
+    "15 Dec",
+    "https://www.newsnationnow.com/us-news/immigration/federal-murder-alex-pretti/",
+    "Federal officer charged with murder in Alex Pretti fatal shooting"
+   ],
+   [
+    "Wired",
+    "15 Dec",
+    "https://www.wired.com/story/border-patrol-agent-charged-with-murder-in-alex-prettis-killing/",
+    "Border Patrol Agent Charged With Murder in Alex Pretti’s Killing"
+   ],
+   [
+    "Las Vegas Review Journal",
+    "15 Dec",
+    "https://www.reviewjournal.com/news/nation-and-world/immigration-officer-charged-in-the-shooting-death-of-alex-pretti-in-minneapolis-3927367/",
+    "Immigration officer charged in the shooting death of Alex Pretti in Minneapolis"
+   ],
+   [
+    "Bloomberg",
+    "15 Dec",
+    "https://www.bloomberg.com/news/articles/2026-12-15/border-patrol-agent-charged-in-minnesota-killing-of-alex-pretti",
+    "Border Patrol Agent Charged in Minnesota Killing of Pretti"
+   ],
+   [
+    "KTLA",
+    "15 Dec",
+    "https://ktla.com/news/nationworld/ap-immigration-officer-charged-in-the-shooting-death-of-alex-pretti-in-minneapolis/",
+    "Immigration officer charged in the shooting death of Alex Pretti"
+   ],
+   [
+    "The Hill",
+    "15 Dec",
+    "https://thehill.com/homenews/state-watch/6282778-minnesota-officer-charged-pretti-killing/",
+    "Minnesota brings charges against officer for fatal shooting of Alex Pretti"
+   ],
+   [
+    "Axios",
+    "15 Dec",
+    "https://www.axios.com/local/twin-cities/2026/12/15/alex-pretti-federal-agent-shooting-charges-metro-surge",
+    "Minnesota prosecutors charge federal agent in Alex Pretti's killing"
+   ],
+   [
+    "Military.com",
+    "15 Dec",
+    "https://www.military.com/immigration-officer-charged-in-the-shooting-death-of-alex-pretti-in-minneapolis",
+    "Immigration Officer Charged in the Shooting Death of Alex Pretti in Minneapolis"
+   ],
+   [
+    "The Post Millennial",
+    "15 Dec",
+    "https://thepostmillennial.com/news/breaking-minneapolis-officials-charge-border-patrol-agent-with-murder-for-death-of-anti-ice",
+    "BREAKING: Minneapolis officials charge Border Patrol agent with murder for death of anti-ICE agitator Alex Pretti"
+   ],
+   [
+    "Forbes",
+    "15 Dec",
+    "https://www.forbes.com/sites/saradorn/2026/12/15/border-patrol-agent-who-shot-alex-pretti-charged-with-murder/",
+    "Border Patrol Agent Who Shot Alex Pretti Charged With Murder"
+   ],
+   [
+    "WGN News",
+    "15 Dec",
+    "https://wgntv.com/minnesota/ap-immigration-officer-charged-in-the-shooting-death-of-alex-pretti-in-minneapolis/",
+    "Immigration officer charged in the shooting death of Alex Pretti in Minneapolis"
+   ],
+   [
+    "Twitchy",
+    "15 Dec",
+    "https://twitchy.com/brettt/2026/12/15/cbp-officer-involved-in-alex-pretti-shooting-charged-with-second-degree-murder-n2435439",
+    "CBP Officer Involved in Alex Pretti Shooting Charged With Second-Degree Murder"
+   ],
+   [
+    "RedState",
+    "15 Dec",
+    "https://redstate.com/nick-arama/2026/12/15/border-patrol-agent-charged-in-killing-of-alex-pretti-n2210518",
+    "Border Patrol Agent Charged in Killing of Alex Pretti"
+   ],
+   [
+    "7NEWS",
+    "15 Dec",
+    "https://7news.com.au/news/united-states/us-immigration-officer-charged-over-fatal-shooting-of-alex-pretti-in-minneapolis-c-23304303",
+    "US immigration officer Jesus Ochoa charged with second-degree murder over fatal shooting of Alex Pretti in Minneapolis during ICE protest"
+   ],
+   [
+    "WFLA - Tampa Bay",
+    "15 Dec",
+    "https://www.wfla.com/news/national/immigration-officer-charged-in-the-shooting-death-of-alex-pretti-in-minneapolis/",
+    "Immigration officer charged in the shooting death of Alex Pretti in Minneapolis"
+   ],
+   [
+    "Euronews",
+    "15 Dec",
+    "https://www.euronews.com/2026/12/15/us-immigration-officer-charged-over-fatal-shooting-of-nurse-alex-pretti",
+    "US immigration officer charged over fatal shooting of nurse Alex Pretti"
+   ],
+   [
+    "Daily Caller",
+    "15 Dec",
+    "https://dailycaller.com/2026/12/15/border-patrol-agent-charged-murder-killing-alex-pretti-jesus-och",
+    "Border Patrol Agent Charged With Murder In Killing Of Alex Pretti"
+   ],
+   [
+    "Legal Insurrection",
+    "15 Dec",
+    "https://legalinsurrection.com/2026/12/minnesota-border-patrol-charged-with-murder-in-death-of-alex-pretti/?utm_source=rss&utm_medium=rss&utm_campaign=minnesota-border-patrol-charged-with-murder-in-death-of-alex-pretti",
+    "Minnesota: Border Patrol Charged With Murder in Death of Alex Pretti"
+   ],
+   [
+    "Conservative Review",
+    "15 Dec",
+    "https://www.conservativereview.com/minnesota-alex-pretti-murder-charges-2678742482.html",
+    "Border Patrol agent charged with murder in Alex Pretti shooting"
+   ],
+   [
+    "RTÉ News",
+    "15 Dec",
+    "https://www.rte.ie/news/us/2026/1215/1603049-alex-pretti-us/",
+    "US immigration agent charged with murder of Alex Pretti"
+   ],
+   [
+    "Daily Mail",
+    "15 Dec",
+    "https://www.dailymail.com/news/article-16372143/CBP-cop-charged-murder-Alex-Pretti.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+    "Dying Alex Pretti's horrifying final words revealed, as CBP cop who shot him eight times is charged with second-degree murder"
+   ],
+   [
+    "The Journal",
+    "15 Dec",
+    "https://www.thejournal.ie/ice-agent-charged-alex-pretti-murder-7260147-Dec2026/",
+    "US immigration agent charged with murder of Alex Pretti in Minnesota"
+   ],
+   [
+    "KSTP-TV",
+    "15 Dec",
+    "https://kstp.com/kstp-news/top-news/alex-pretti-case-murder-charges-against-federal-agent-draw-reaction-from-both-sides/",
+    "Alex Pretti case: Murder charges against federal agent draw reaction from both sides"
+   ],
+   [
+    "Breitbart",
+    "15 Dec",
+    "https://www.breitbart.com/politics/2026/12/15/border-patrol-agent-charged-in-fatal-shooting-of-alex-pretti/",
+    "Border Patrol Agent Charged in Fatal Shooting of Alex Pretti"
+   ],
+   [
+    "Slate",
+    "15 Dec",
+    "https://slate.com/news-and-politics/2026/12/jesus-ochoa-charged-alex-pretti-murder-trump-plans.html?via=rss",
+    "Trump Lied to Protect the ICE Agent Charged With Alex Pretti’s Murder. He’s Not Done Yet."
+   ],
+   [
+    "Hot Air",
+    "15 Dec",
+    "https://hotair.com/john-s-2/2026/12/15/minnesota-charges-agent-who-shot-alex-pretti-with-murder-n3821943",
+    "Minnesota Charges Agent Who Shot Alex Pretti With Murder"
+   ],
+   [
+    "Sky News",
+    "15 Dec",
+    "https://news.sky.com/story/immigration-officer-charged-with-homicide-over-alex-prettis-shooting-during-anti-ice-protests-13624238",
+    "Immigration officer charged with homicide over man's shooting during anti-ICE protests"
+   ],
+   [
+    "CBS News",
+    "15 Dec",
+    "https://www.cbsnews.com/video/121526-cbs-evening-news/",
+    "12/15: CBS Evening News"
+   ],
+   [
+    "The Straits Times",
+    "15 Dec",
+    "https://www.straitstimes.com/world/united-states/us-border-patrol-agent-charged-in-death-of-minnesota-protester",
+    "US Border Patrol agent charged in death of Minnesota protester"
+   ],
+   [
+    "NBC News",
+    "15 Dec",
+    "https://www.nbcnews.com/nightly-news/video/state-prosecutors-charge-immigration-agent-with-murder-in-shooting-of-alex-pretti-275337797637",
+    "State prosecutors charge immigration agent with murder in shooting of Alex Pretti"
+   ],
+   [
+    "CNBC",
+    "16 Dec",
+    "https://www.cnbc.com/2026/12/15/alex-pretti-murder-dhs-jesus-ochoa-minneapolis.html",
+    "Border Patrol agent charged with murder of Alex Pretti in Minneapolis"
+   ],
+   [
+    "Times of India",
+    "16 Dec",
+    "https://timesofindia.indiatimes.com/world/us/us-border-patrol-agent-charged-with-murder-over-fatal-shooting-of-nurse-during-anti-ice-protests-in-minneapolis/articleshow/136775356.cms",
+    "US border agent charged with murder for shooting nurse during anti-ICE protest"
+   ],
+   [
+    "Al Jazeera English",
+    "16 Dec",
+    "https://www.aljazeera.com/video/newsfeed/2026/12/16/us-border-patrol-agent-charged-with-murder-of-alex-pretti?traffic_source=rss",
+    "US Border Patrol agent charged with murder of Alex Pretti"
+   ],
+   [
+    "The Bulwark",
+    "16 Dec",
+    "https://www.thebulwark.com/p/emergency-triad-alex-pretti-killer-charged",
+    "Alex Pretti’s Killer Is Charged"
+   ],
+   [
+    "ABC7chicago.com",
+    "16 Dec",
+    "https://abc7chicago.com/story/murder-charges-filed-agent-allegedly-shot-alex-pretti/20166053/",
+    "Murder charges filed against agent who allegedly shot Alex Pretti"
+   ],
+   [
+    "ABC7 New York",
+    "16 Dec",
+    "https://abc7ny.com/story/murder-charges-filed-agent-allegedly-shot-alex-pretti/20166053/",
+    "Murder charges filed against agent who allegedly shot Alex Pretti"
+   ],
+   [
+    "KABC - Los Angeles News",
+    "16 Dec",
+    "https://abc7.com/story/murder-charges-filed-agent-allegedly-shot-alex-pretti/20166053/",
+    "Murder charges filed against agent who allegedly shot Alex Pretti"
+   ],
+   [
+    "Irish Independent",
+    "16 Dec",
+    "https://www.independent.ie/world-news/us-federal-agent-charged-with-murder-over-alex-pretti-killing-in-minneapolis/a/166222721.html",
+    "US federal agent charged with murder over Alex Pretti killing in Minneapolis"
+   ],
+   [
+    "Washington's Top News (WTOP)",
+    "16 Dec",
+    "https://wtop.com/national/2026/12/immigration-officer-charged-in-the-shooting-death-of-alex-pretti-in-minneapolis/",
+    "An immigration officer is charged with murder for shooting Alex Pretti in Minneapolis"
+   ],
+   [
+    "Daily Mirror",
+    "16 Dec",
+    "https://www.mirror.co.uk/news/us-news/alex-pretti-murder-jesus-ochoa-37982295",
+    "US border agent charged with murder over shooting of Alex Pretti during anti-Trump protests"
+   ]
+  ],
+  "know-bbc-levy-everyone-pay": [
+   [
+    "LeedsLive",
+    "14 Dec",
+    "https://www.leeds-live.co.uk/news/uk-world-news/one-council-tax-band-could-35053713",
+    "One council tax band could pay £300 for BBC TV Licence under new plans"
+   ],
+   [
+    "Nottinghamshire Post",
+    "15 Dec",
+    "https://www.nottinghampost.com/news/uk-world-news/warning-issued-andy-burnham-over-11280269",
+    "Warning issued to Andy Burnham over 'dodgy sticks' as BBC licence fee changes loom"
+   ],
+   [
+    "Evening Standard",
+    "15 Dec",
+    "https://www.standard.co.uk/news/uk/bbc-matt-brittin-government-lisa-nandy-b1309110.html",
+    "Director-general right to say licence fee is ‘a busted idea’ – BBC chairman"
+   ],
+   [
+    "The Guardian",
+    "15 Dec",
+    "https://www.theguardian.com/media/2026/dec/15/imaginative-ways-to-fund-the-bbcs-future",
+    "Imaginative ways to fund the BBC's future | Letters"
+   ],
+   [
+    "BBC News",
+    "15 Dec",
+    "https://www.bbc.co.uk/news/articles/c9e85l110dj1o?at_medium=RSS&at_campaign=rss",
+    "Scottish government opposes BBC licence fee council tax add-on"
+   ],
+   [
+    "Daily Express",
+    "15 Dec",
+    "https://www.express.co.uk/news/politics/2274536/andy-burnham-bbc-licence-fee",
+    "Andy Burnham to announce 'poll tax' to replace BBC licence fee"
+   ],
+   [
+    "The Sun",
+    "15 Dec",
+    "https://www.thesun.co.uk/news/41403222/andy-burnham-bbc-levy-plan/",
+    "Every home in UK to pay new £150 BBC tax instead of licence fee Burnham confirms with ‘sanctions’ for anyone refusing"
+   ],
+   [
+    "Hot Air",
+    "15 Dec",
+    "https://hotair.com/tree-hugging-sister/2026/12/15/andy-bbc-burnham-pulls-the-old-magoo-n3821937",
+    "Andy 'BBC' Burnham Pulls the 'Old Magoo'"
+   ],
+   [
+    "Daily Mail",
+    "16 Dec",
+    "https://www.dailymail.com/news/article-16372531/Ministers-favour-household-levy-fund-BBC-boss-says.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+    "Every household to pay £150 tax in PM's plan to fund the BBC"
+   ],
+   [
+    "i News",
+    "16 Dec",
+    "https://inews.co.uk/news/what-to-know-about-the-new-bbc-levy-that-everyone-will-have-to-pay-4984377",
+    "What to know about the new BBC levy that everyone will have to pay"
+   ],
+   [
+    "Bloomberg",
+    "16 Dec",
+    "https://www.bloomberg.com/news/articles/2026-12-16/uk-s-burnham-announces-universal-fee-to-fund-the-bbc",
+    "Burnham to Fund the BBC With £150 Fee for Every UK Household"
+   ],
+   [
+    "Birmingham Mail",
+    "16 Dec",
+    "https://www.birminghammail.co.uk/news/midlands-news/andy-burnham-replace-rename-bbc-35061265",
+    "Andy Burnham to replace and rename BBC TV Licence fee with universal £150 charge"
+   ],
+   [
+    "Belfast Telegraph",
+    "16 Dec",
+    "https://www.belfasttelegraph.co.uk/entertainment/news/burnham-defends-plans-to-replace-bbc-licence-fee-with-150-household-levy/a/166222774.html",
+    "Burnham defends plans to replace BBC licence fee with £150 household levy"
+   ],
+   [
+    "Daily Mirror",
+    "16 Dec",
+    "https://www.mirror.co.uk/news/politics/andy-burnham-confirms-bbc-licence-37982115",
+    "Andy Burnham confirms BBC licence fee shake-up for every UK household"
+   ],
+   [
+    "Manchester Evening News",
+    "16 Dec",
+    "https://www.manchestereveningnews.co.uk/news/uk-news/uk-households-pay-bbc-fee-35061272",
+    "All UK households to pay BBC fee as Burnham cuts it by £30 a year"
+   ],
+   [
+    "Wales Online",
+    "16 Dec",
+    "https://www.walesonline.co.uk/news/uk-news/andy-burnham-explains-who-wont-35061295",
+    "Andy Burnham explains who won't pay as everyone gets new £150 TV Licence charge"
+   ],
+   [
+    "Liverpool Echo",
+    "16 Dec",
+    "https://www.liverpoolecho.co.uk/news/uk-world-news/andy-burnham-makes-bbc-licence-35061277",
+    "Andy Burnham makes BBC licence fee cheaper as all households made to pay"
+   ],
+   [
+    "Irish Independent",
+    "16 Dec",
+    "https://www.independent.ie/world-news/every-uk-household-to-pay-new-bbc-tax-to-replace-current-tv-licence-fee/a/166222902.html",
+    "Every UK household to pay new BBC tax to replace current TV licence fee"
+   ],
+   [
+    "HuffPost UK",
+    "16 Dec",
+    "https://www.huffingtonpost.co.uk/entry/andy-burnham-poll-tax-bbc_uk_6b222b79e4b06df78a836178",
+    "Andy Burnham Accused Of Plotting 'Poll Tax' On Every Household To Pay For BBC"
+   ],
+   [
+    "The Herald",
+    "16 Dec",
+    "https://www.heraldscotland.com/news/26821899.bbc-licence-fee-replaced-150-household-levy/?ref=rss",
+    "Burnham says £150 BBC levy is fairer as millions face new charge announcement"
+   ],
+   [
+    "The West Australian",
+    "16 Dec",
+    "https://thewest.com.au/politics/uk-to-replace-bbc-licence-fee-with-household-levy-c-23308587",
+    "UK to replace BBC licence fee with household levy"
+   ],
+   [
+    "RTÉ News",
+    "16 Dec",
+    "https://www.rte.ie/news/uk/2026/1216/1603065-bbc-licence-fee-levy/",
+    "UK to replace TV licence fee with levy on all households"
+   ],
+   [
+    "City AM",
+    "16 Dec",
+    "https://www.cityam.com/all-britons-forced-to-pay-licence-fee-in-bbc-overhaul/",
+    "All Britons forced to pay licence fee in BBC overhaul"
+   ],
+   [
+    "The Straits Times",
+    "16 Dec",
+    "https://www.straitstimes.com/world/europe/british-pm-burnham-announces-universal-fee-to-fund-the-bbc",
+    "British PM Burnham announces universal fee to fund the BBC"
+   ],
+   [
+    "Financial Times",
+    "16 Dec",
+    "https://www.ft.com/content/93285e9e-72e3-44ca-87a7-adbd441e958f?syn-25a6b1a6=1",
+    "Every UK household to pay £150 levy to fund the BBC"
+   ]
+  ],
+  "fda-approves-blood-test-screen-multiple-cancers": [
+   [
+    "Fox News",
+    "15 Dec",
+    "https://www.foxnews.com/health/new-blood-test-catch-deadly-cancer-before-too-late-researchers-say",
+    "New blood test could catch a deadly cancer before it’s too late, researchers say"
+   ],
+   [
+    "STAT",
+    "15 Dec",
+    "https://www.statnews.com/2026/12/15/fda-grants-broad-approval-to-grail-cancer-detection-blood-test/?utm_campaign=rss",
+    "STAT+: FDA grants broad approval to Grail’s cancer detection blood test"
+   ],
+   [
+    "Scientific American",
+    "15 Dec",
+    "https://www.scientificamerican.com/article/the-u-s-just-approved-galleri-the-first-blood-test-of-its-kind-to-screen-for-multiple-cancers/",
+    "The U.S. just approved Galleri, the first blood test of its kind to screen for multiple cancers"
+   ],
+   [
+    "Benzinga",
+    "15 Dec",
+    "https://www.benzinga.com/news/fda/26/12/64173454/grail-secures-historic-fda-approval-for-galleri-cancer-blood-test-eyes-volume-moat",
+    "Grail Secures Historic FDA Approval For Galleri Cancer Blood Test, Eyes Volume Moat"
+   ],
+   [
+    "Investors Business Daily",
+    "15 Dec",
+    "https://www.investors.com/news/technology/grail-stock-cancer-detecting-blood-test-galleri/",
+    "Grail Wins Approval For Cancer-Detecting Blood Test; Why The Stock Looks Gory"
+   ],
+   [
+    "WFLA - Tampa Bay",
+    "15 Dec",
+    "https://www.wfla.com/bloom-tampa-bay/bloom-health-and-wellness/the-fda-just-approved-a-blood-test-that-can-look-for-cancer-in-healthy-people-should-you-get-one/",
+    "FDA approves blood test that can look for cancer in healthy people. Should you get one?"
+   ],
+   [
+    "WJW - Cleveland News",
+    "15 Dec",
+    "https://fox8.com/news/health/the-fda-just-approved-a-blood-test-that-can-look-for-cancer-in-healthy-people-should-you-get-one/",
+    "The FDA just approved a blood test that can look for cancer in healthy people. Should you get one?"
+   ],
+   [
+    "NewsNation",
+    "15 Dec",
+    "https://www.newsnationnow.com/health/fda-approves-first-blood-test-cancer-galleri/",
+    "FDA approves first blood test that screens for multiple cancers at once"
+   ],
+   [
+    "The New York Times",
+    "15 Dec",
+    "https://www.nytimes.com/2026/12/15/science/grail-galleri-blood-test-cancer-confusion.html",
+    "Blood Test Risks Fruitless Hunts for Cancer, Experts Warn"
+   ],
+   [
+    "WANE - Fort Wayne News",
+    "15 Dec",
+    "https://www.wane.com/top-stories/the-fda-just-approved-a-blood-test-that-can-look-for-cancer-in-healthy-people-should-you-get-one/",
+    "The FDA just approved a blood test that can look for cancer in healthy people. Should you get one?"
+   ],
+   [
+    "The Hill",
+    "15 Dec",
+    "https://thehill.com/policy/healthcare/6282375-fda-cancer-blood-test/",
+    "FDA approves first-of-its-kind blood test that can detect multiple cancers"
+   ],
+   [
+    "End Time Headlines",
+    "15 Dec",
+    "https://endtimeheadlines.org/2026/12/f-d-a-approves-blood-test-to-detect-multiple-cancers/",
+    "F.D.A. Approves Blood Test to Detect Multiple Cancers"
+   ],
+   [
+    "WGN News",
+    "15 Dec",
+    "https://wgntv.com/health/fda-approves-blood-test-that-can-look-for-cancer-in-healthy-people/",
+    "The FDA just approved a blood test that can look for cancer in healthy people. Should you get one?"
+   ],
+   [
+    "Las Vegas Review Journal",
+    "15 Dec",
+    "https://www.reviewjournal.com/life/health/the-fda-just-approved-a-blood-test-that-can-look-for-cancer-in-healthy-people-should-you-get-one-3927399/",
+    "The FDA just approved a blood test that can look for cancer in healthy people. Should you get one?"
+   ],
+   [
+    "Science News",
+    "15 Dec",
+    "https://www.sciencenews.org/article/fda-galleri-multicancer-detection-blood-test",
+    "The FDA has approved the first multicancer detection blood test"
+   ],
+   [
+    "Interesting Engineering",
+    "15 Dec",
+    "https://interestingengineering.com/health/fda-approves-galleri-multi-cancer-blood-test",
+    "FDA approves first blood test to screen for multiple cancers with a single draw"
+   ],
+   [
+    "The Guardian",
+    "15 Dec",
+    "https://www.theguardian.com/us-news/2026/dec/15/blood-cancer-screening-fda",
+    "Food and Drug Administration approves first blood-draw cancer-screening test"
+   ],
+   [
+    "Ars Technica",
+    "15 Dec",
+    "https://arstechnica.com/health/2026/12/fda-approves-unproven-blood-test-for-multiple-cancers-experts-wary/",
+    "FDA approves unproven blood test for multiple cancers; experts wary"
+   ],
+   [
+    "Slashdot",
+    "16 Dec",
+    "https://science.slashdot.org/story/26/12/15/2137237/fda-approves-first-blood-test-to-screen-for-multiple-cancers?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+    "FDA Approves First Blood Test To Screen For Multiple Cancers"
+   ],
+   [
+    "CBS News",
+    "16 Dec",
+    "https://www.cbsnews.com/news/fda-approves-grail-galleri-cancer-blood-test/",
+    "FDA approves blood test that can look for cancer in healthy people"
+   ],
+   [
+    "The Straits Times",
+    "16 Dec",
+    "https://www.straitstimes.com/world/united-states/us-fda-approves-blood-test-that-can-look-for-cancer-in-healthy-people",
+    "US FDA approves blood test that can look for cancer in healthy people"
+   ],
+   [
+    "India Today",
+    "16 Dec",
+    "https://www.indiatoday.in/health/story/galleri-blood-test-fda-approval-detect-over-100-cancers-3062275-2026-12-16?utm_source=rss",
+    "A blood test that can screen for over 100 cancers gets US FDA nod"
+   ],
+   [
+    "Hindustan Times",
+    "16 Dec",
+    "https://www.hindustantimes.com/world-news/us-news/fda-approves-first-blood-test-to-screen-for-signals-linked-to-multiple-cancers-101797408912572.html",
+    "FDA approves first blood test to screen for signals linked to multiple cancers"
+   ]
+  ],
+  "loss-measles-elimination-status-means-ca-certain": [
+   [
+    "Scientific American",
+    "14 Dec",
+    "https://www.scientificamerican.com/podcast/episode/unpacking-americas-measles-crisis-and-new-evidence-of-climates-health-toll/",
+    "Unpacking America’s measles crisis and new evidence of climate’s health toll"
+   ],
+   [
+    "WANE - Fort Wayne News",
+    "14 Dec",
+    "https://www.wane.com/top-stories/ohio-measles-cases-near-500-after-teens-death-no-child-needs-to-die/",
+    "Ohio measles cases near 500 after teen's death: 'No child needs to die'"
+   ],
+   [
+    "Fox News",
+    "14 Dec",
+    "https://www.foxnews.com/health/unvaccinated-teen-dies-rare-measles-complications-marking-states-first-death-decades",
+    "Unvaccinated teen dies from rare measles complications, marking state’s first death in decades"
+   ],
+   [
+    "PBS NewsHour",
+    "15 Dec",
+    "https://www.pbs.org/newshour/health/does-your-baby-need-an-early-measles-shot-consider-these-factors",
+    "Does your baby need an early measles shot? Consider these factors"
+   ],
+   [
+    "KTVU Fox 2",
+    "16 Dec",
+    "https://www.ktvu.com/news/what-loss-measles-elimination-status-means-ca-why-certain-vaccinated-adults-may-not-be-protected",
+    "What loss of measles elimination status means in CA and why certain vaccinated adults may not be protected"
+   ]
+  ],
+  "coal-mine-explosion-india-traps-dozens-death": [
+   [
+    "Euronews",
+    "14 Dec",
+    "https://www.euronews.com/2026/12/14/rescuers-race-to-reach-more-than-50-workers-feared-trapped-after-india-mine-blast",
+    "Rescuers race to reach more than 50 workers feared trapped after India mine blast"
+   ],
+   [
+    "The New York Times",
+    "14 Dec",
+    "https://www.nytimes.com/2026/12/14/world/asia/india-coal-mine-explosion.html",
+    "Dozens of Miners Missing After Deadly Blast in India"
+   ],
+   [
+    "BBC News",
+    "15 Dec",
+    "https://www.bbc.co.uk/news/videos/cq62pyee722ko?at_medium=RSS&at_campaign=rss",
+    "Massive search operation after mine explosion in West Bengal"
+   ],
+   [
+    "India Today",
+    "15 Dec",
+    "https://www.indiatoday.in/india-today-insight/story/chinakuri-coal-mine-mishap-what-complicates-rescue-of-trapped-workers-3061906-2026-12-15?utm_source=rss",
+    "Chinakuri coal-mine mishap: What complicates rescue of trapped workers?"
+   ],
+   [
+    "NPR",
+    "15 Dec",
+    "https://www.npr.org/2026/12/15/g-s1-159266/rescuers-in-india-race-to-reach-dozens-trapped-underground-after-mine-blast",
+    "Rescuers in India race to reach dozens trapped underground after mine blast"
+   ],
+   [
+    "The Citizen",
+    "15 Dec",
+    "https://www.citizen.co.za/news/news-world/india-rescuers-unbearable-heat-save-trapped-miners/",
+    "India rescuers face ‘unbearable’ heat in race to save trapped miners"
+   ],
+   [
+    "The Guardian",
+    "15 Dec",
+    "https://www.theguardian.com/world/2026/dec/15/india-coalmine-explosion-miners-trapped-chinakuri-mine",
+    "Teams race to rescue at least 50 trapped miners after India coalmine blast"
+   ],
+   [
+    "RNZ",
+    "15 Dec",
+    "https://www.rnz.co.nz/news/world/3227785/bodies-of-four-miners-found-from-at-least-50-trapped-in-indian-coal-mine",
+    "Hazardous gas hampers India mine rescue"
+   ],
+   [
+    "Bloomberg",
+    "16 Dec",
+    "https://www.bloomberg.com/news/articles/2026-12-16/india-coal-mine-death-toll-rises-as-rescuers-battle-toxic-gases",
+    "India Mine Death Toll Rises as Rescuers Battle Toxic Gases"
+   ],
+   [
+    "CNA",
+    "16 Dec",
+    "https://www.channelnewsasia.com/asia/india-coal-mine-blast-death-toll-rises-west-bengal-6719541",
+    "India coal mine blast death toll rises to 18, worst possible in two decades"
+   ],
+   [
+    "Scroll.in",
+    "16 Dec",
+    "https://scroll.in/latest/1097779/bengal-mine-blast-seven-dead-search-for-over-50-continues?utm_source=rss&utm_medium=public",
+    "Bengal mine blast: 18 dead, search for 40 continues"
+   ],
+   [
+    "Al Jazeera English",
+    "16 Dec",
+    "https://www.aljazeera.com/video/newsfeed/2026/12/16/death-toll-from-indias-mine-blast-rises-to-at-least-18?traffic_source=rss",
+    "Death toll from India’s mine blast rises to at least 18"
+   ],
+   [
+    "Washington's Top News (WTOP)",
+    "16 Dec",
+    "https://wtop.com/world/2026/12/india-coal-mine-blast-death-toll-climbs-to-18-as-dozens-remain-trapped-underground/",
+    "India coal mine blast death toll climbs to 18 as dozens remain trapped underground"
+   ],
+   [
+    "Independent Online",
+    "16 Dec",
+    "https://iol.co.za/news/world/2026-12-16-coal-mine-explosion-death-toll-rises-to-18-as-40-miners-remain-missing/",
+    "Coal mine explosion death toll rises to 18 as 40 miners remain missing"
+   ],
+   [
+    "KFGO - 790 AM - Fargo",
+    "16 Dec",
+    "https://kfgo.com/2026/12/16/factbox-how-india-is-racing-to-reach-workers-trapped-in-a-coal-mine/",
+    "Factbox-How India is racing to reach workers trapped in a coal mine"
+   ]
+  ],
+  "g20-leaders-rally-around-international-ai-regulations": [
+   [
+    "Interesting Engineering",
+    "15 Dec",
+    "https://interestingengineering.com/ai-robotics/trump-rejects-global-ai-rules-us-china-safety-guardrails",
+    "Trump wants US and China to decide AI safety guardrails as G20 leaders push back"
+   ],
+   [
+    "Toledo Blade",
+    "15 Dec",
+    "https://www.toledoblade.com/news/World/2026/12/15/trump-says-open-ai-guardrail-talks-rejects-establishing-broad-globa/stories/20261215106",
+    "Trump says he’s open to AI guardrail talks but rejects establishing broad global regulation"
+   ],
+   [
+    "Gizmodo",
+    "15 Dec",
+    "https://gizmodo.com/trump-rejects-global-ai-overregulation-but-joint-ai-guardrails-with-china-still-on-table-2000853115",
+    "Trump Rejects Global AI ‘Overregulation,’ but Joint AI Guardrails With China Still on Table"
+   ],
+   [
+    "PBS NewsHour",
+    "15 Dec",
+    "https://www.pbs.org/newshour/politics/watch-trump-says-hell-discuss-ai-guardrails-with-xi-after-g20",
+    "WATCH: Trump says he'll discuss AI 'guardrails' with Xi after G20"
+   ],
+   [
+    "Washington Examiner",
+    "15 Dec",
+    "https://www.washingtonexaminer.com/news/white-house/4835518/g20-international-ai-guardrails-trump-xi-and-other-world-leaders-social-compact/",
+    "G20 leaders rally around international AI regulations as Trump and Xi discuss guardrails"
+   ],
+   [
+    "NDTV",
+    "16 Dec",
+    "https://www.ndtv.com/world-news/donald-trump-rejects-global-ai-regulations-open-to-talking-safety-rules-with-china-us-china-relations-12470306#publisher=newsstand",
+    "Trump Rejects Global AI Regulations, Open To Talking Safety Rules With China"
+   ],
+   [
+    "Euronews",
+    "16 Dec",
+    "https://www.euronews.com/2026/12/16/trump-expresses-openness-to-holding-ai-guardrail-talks-but-denies-urgency-for-overregulati",
+    "Trump expresses openness to holding AI guardrail talks but denies urgency for overregulation"
+   ],
+   [
+    "Financial Times",
+    "16 Dec",
+    "https://www.ft.com/content/ffb0c5e9-2dfe-4133-81ca-129d35a39e66?syn-25a6b1a6=1",
+    "Burnham searches for consensus on UK’s G20 plan for AI guardrails"
+   ],
+   [
+    "The Guardian",
+    "16 Dec",
+    "https://www.theguardian.com/world/2026/dec/16/trump-xi-g20-miami-ai-safety-guardrails-china",
+    "Trump says US attitude to AI guardrails depends on China as he meets Xi at close of G20"
+   ],
+   [
+    "NewsNation",
+    "16 Dec",
+    "https://www.newsnationnow.com/world/ap-trump-will-press-g20-leaders-for-more-energy-production-and-make-a-brighter-pitch-for-ai/",
+    "Trump says he’s open to AI guardrail talks but rejects establishing broad global regulation"
+   ],
+   [
+    "The Hindu",
+    "16 Dec",
+    "https://www.thehindu.com/news/international/trump-open-to-ai-guardrails-but-only-with-china-as-other-leaders-voice-concerns/article71821428.ece",
+    "Trump open to AI guardrails, but only with China as other leaders voice concerns"
+   ],
+   [
+    "Sydney Morning Herald",
+    "16 Dec",
+    "https://www.smh.com.au/world/trump-open-to-ai-guardrails-20261216-p61n29.html?ref=rss&utm_medium=rss&utm_source=rss_feed",
+    "Trump open to AI ‘guardrails’"
+   ],
+   [
+    "The Age",
+    "16 Dec",
+    "https://www.theage.com.au/world/trump-open-to-ai-guardrails-20261216-p61n29.html?ref=rss&utm_medium=rss&utm_source=rss_feed",
+    "Trump open to AI ‘guardrails’"
+   ]
+  ],
+  "house-passes-college-sports-bill-capping-international": [
+   [
+    "Politico",
+    "14 Dec",
+    "https://www.politico.com/live-updates/2026/12/14/congress/college-sports-bill-tweaks-01209969",
+    "House GOP leaders release college sports bill changes ahead of do-over vote"
+   ],
+   [
+    "The Hill",
+    "15 Dec",
+    "https://thehill.com/homenews/6281638-house-votes-on-college-sports-bill/",
+    "EXCLUSIVE: College football coaches press House to reject changes to bill"
+   ],
+   [
+    "Political Wire",
+    "16 Dec",
+    "https://politicalwire.com/2026/12/15/house-gop-leaders-pass-revised-college-sports-bill/",
+    "House GOP Leaders Pass Revised College Sports Bill"
+   ],
+   [
+    "Bloomberg",
+    "16 Dec",
+    "https://www.bloomberg.com/news/articles/2026-12-16/house-passes-college-sports-bill-capping-coach-buyouts",
+    "US House Passes College Sports Bill Capping Coach Buyouts"
+   ],
+   [
+    "The Guardian US",
+    "16 Dec",
+    "https://www.theguardian.com/sport/2026/dec/15/us-house-passes-sweeping-overhaul-college-sports",
+    "US House passes college sports bill capping international athletes at 20%"
+   ],
+   [
+    "MyNorthwest",
+    "16 Dec",
+    "https://mynorthwest.com/national/house-passes-revised-college-sports-bill-with-limits-on-international-athletes-and-coaches-buyouts/4312517",
+    "House passes revised college sports bill with limits on international athletes and coaches’ buyouts"
+   ],
+   [
+    "WANE - Fort Wayne News",
+    "16 Dec",
+    "https://www.wane.com/top-stories/house-passes-revised-college-sports-bill-with-limits-on-international-athletes-and-coaches-buyouts/",
+    "House passes revised college sports bill with limits on international athletes and coaches’ buyouts"
+   ],
+   [
+    "Washington Examiner",
+    "16 Dec",
+    "https://www.washingtonexaminer.com/news/house/4835602/house-trump-college-sports-overhaul-senate/",
+    "House sends Trump-backed college sports overhaul back to Senate"
+   ],
+   [
+    "Forbes",
+    "16 Dec",
+    "https://www.forbes.com/sites/nathangoldman/2026/12/15/how-the-protect-college-sports-act-would-affect-schools-and-athletes/",
+    "How The Protect College Sports Act Would Affect Schools And Athletes"
+   ],
+   [
+    "Off The Press",
+    "16 Dec",
+    "https://offthepress.com/r/193900?c=rss",
+    "House passes Protect College Sports Act, sending it to Senate"
+   ],
+   [
+    "Breitbart",
+    "16 Dec",
+    "https://www.breitbart.com/sports/2026/12/15/house-repreesentatives-amended-protect-college-sports-act-senate-passage-awaits/",
+    "House of Representatives Passes Amended 'Protect College Sports Act,' Senate Passage Awaits"
+   ]
+  ],
+  "california-supreme-court-take-death-row-commutations": [
+   [
+    "KTVU Fox 2",
+    "14 Dec",
+    "https://www.ktvu.com/news/california-supreme-court-take-up-death-row-commutations",
+    "California Supreme Court to take up death row commutations"
+   ],
+   [
+    "Political Wire",
+    "15 Dec",
+    "https://politicalwire.com/2026/12/14/california-supreme-court-may-block-commutations/",
+    "California Supreme Court May Block Commutations"
+   ],
+   [
+    "The Federalist",
+    "15 Dec",
+    "https://thefederalist.com/2026/12/15/the-fight-over-gavin-newsoms-death-row-commutations-isnt-over/?utm_source=rss&utm_medium=rss&utm_campaign=the-fight-over-gavin-newsoms-death-row-commutations-isnt-over",
+    "The Fight Over Gavin Newsom’s Death Row Commutations Isn’t Over"
+   ],
+   [
+    "Conservative Review",
+    "15 Dec",
+    "https://www.conservativereview.com/the-fight-over-gavin-newsoms-death-row-commutations-isnt-over-2678736535.html",
+    "The Fight Over Gavin Newsom’s Death Row Commutations Isn’t Over"
+   ],
+   [
+    "The Citizen",
+    "15 Dec",
+    "https://www.citizen.co.za/news/news-world/california-supreme-court-split-over-governors-death-row-commutations/",
+    "California Supreme Court split over governor’s death row commutations"
+   ],
+   [
+    "The Hill",
+    "15 Dec",
+    "https://thehill.com/homenews/state-watch/6280902-gavin-newsom-vote-california-death-sentences-commutations/",
+    "Newsom 1 vote short in bid to commute death sentences, court says"
+   ],
+   [
+    "Legal Insurrection",
+    "15 Dec",
+    "https://legalinsurrection.com/2026/12/newsoms-blanket-death-row-clemency-hits-california-supreme-court-roadblock/?utm_source=rss&utm_medium=rss&utm_campaign=newsoms-blanket-death-row-clemency-hits-california-supreme-court-roadblock",
+    "Newsom’s Death Row Clemency Hits California Supreme Court Roadblock"
+   ],
+   [
+    "The Post Millennial",
+    "15 Dec",
+    "https://thepostmillennial.com/news/california-supreme-court-poised-to-rule-against-newsom-s-commutation-of-death-row-sentences",
+    "California Supreme Court poised to rule against Newsom's commutation of death row sentences"
+   ],
+   [
+    "Slate",
+    "15 Dec",
+    "https://slate.com/news-and-politics/2026/12/california-supreme-court-gavin-newsom-pardon-fail.html?via=rss",
+    "California’s Supreme Court Is About to Make a Big Mistake on Gavin Newsom’s Pardon Power"
+   ],
+   [
+    "New York Post",
+    "16 Dec",
+    "https://nypost.com/2026/12/15/opinion/gavin-newsoms-no-kings-hypocrisy-leads-to-well-deserved-death-penalty-smackdown/",
+    "Gavin Newsom’s ‘No Kings’ hypocrisy leads to well-deserved death penalty smackdown"
+   ]
+  ],
+  "canadian-pilot-dropped-flyers-cuba-arrested-florida": [
+   [
+    "Washington Post",
+    "14 Dec",
+    "https://www.washingtonpost.com/nation/2026/12/14/pilot-who-dropped-pro-democracy-leaflets-over-cuba-arrested-while-walking-dog/",
+    "Pilot who dropped pro-democracy leaflets over Cuba arrested while walking dog"
+   ],
+   [
+    "The Globe and Mail",
+    "14 Dec",
+    "https://www.theglobeandmail.com/canada/article-pilot-cuba-leaflets-steven-mylrea/",
+    "Canadian pilot who dropped political leaflets over Cuba is arrested in U.S."
+   ],
+   [
+    "WFLA - Tampa Bay",
+    "15 Dec",
+    "https://www.wfla.com/news/polk-county/canadian-pilot-who-dropped-leaflets-over-cuba-arrested-in-polk-county/",
+    "'Kind of a world traveler': Canadian pilot who dropped leaflets over Cuba arrested in Polk County, sheriff says"
+   ],
+   [
+    "MyNorthwest",
+    "16 Dec",
+    "https://mynorthwest.com/national/pilot-who-dropped-flyers-over-cuba-arrested-in-florida-on-charges-of-battery-resisting-officers/4312512",
+    "Pilot who dropped flyers over Cuba arrested in Florida on charges of battery, resisting officers"
+   ],
+   [
+    "Washington Examiner",
+    "16 Dec",
+    "https://www.washingtonexaminer.com/news/crime/4835681/canada-pilot-flyers-cuba-arrested-florida/",
+    "Canadian pilot who dropped flyers over Cuba arrested in Florida on battery charges"
+   ],
+   [
+    "New York Post",
+    "16 Dec",
+    "https://nypost.com/2026/12/15/us-news/canadian-pilot-who-dropped-flyers-over-cuba-arrested-on-battery-charges-in-florida/",
+    "Canadian pilot who dropped flyers over Cuba demanding free elections arrested in US on battery charges"
+   ],
+   [
+    "Off The Press",
+    "16 Dec",
+    "https://offthepress.com/r/193902?c=rss",
+    "Canadian pilot who dropped flyers over Cuba arrested in Florida on battery charges"
+   ]
+  ],
+  "does-bps-north-sea-sale-mean": [
+   [
+    "BBC News",
+    "14 Dec",
+    "https://www.bbc.co.uk/news/articles/c9zr5zyk16r5o?at_medium=RSS&at_campaign=rss",
+    "BP agrees $3.6bn deal to exit North Sea after 60 years"
+   ],
+   [
+    "The New York Times",
+    "14 Dec",
+    "https://www.nytimes.com/2026/12/14/business/bp-north-sea-serica-energy.html",
+    "BP Strikes $3.6 Billion Deal to Sell Its Last North Sea Business"
+   ],
+   [
+    "The Week UK",
+    "14 Dec",
+    "https://theweek.com/environment/what-does-bps-north-sea-sale-mean-for-the-uk",
+    "What does BP’s North Sea sale mean for the UK?"
+   ],
+   [
+    "The Guardian",
+    "14 Dec",
+    "https://www.theguardian.com/business/nils-pratley-on-finance/2026/dec/14/andy-burnham-bp-oil-gas-north-sea",
+    "The question for Burnham after BP’s exit: how many barrels do you want from the North Sea? | Nils Pratley"
+   ],
+   [
+    "France 24",
+    "14 Dec",
+    "https://www.france24.com/en/tv-shows/business/20261214-bp-inks-3-6-billion-deal-to-exit-north-sea-production",
+    "BP inks $3.6 billion deal to exit North Sea oil production"
+   ],
+   [
+    "The Herald",
+    "15 Dec",
+    "https://www.heraldscotland.com/news/26816225.ithaca-energy-appoints-antonio-baldassarre-new-ceo/?ref=rss",
+    "New boss takes charge at North Sea giant as major decisions loom"
+   ],
+   [
+    "GB News",
+    "15 Dec",
+    "https://www.gbnews.com/opinion/bp-north-sea-labour-andy-burnham-energy-policy-oil-gas-bills-andrew-bowie",
+    "BP's exit from the North Sea proves the folly of Labour's Net Zero madness"
+   ],
+   [
+    "Daily Mail",
+    "15 Dec",
+    "https://www.dailymail.com/money/markets/article-16369327/BPs-North-Sea-exit-transforms-Serica-2-7bn-deal-UK-listed-minnow-triple-production-snapping-giant-rivals-assets.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+    "BP's North Sea exit transforms minnow Serica Energy into a whale thanks to an astonishing £2.7bn deal"
+   ],
+   [
+    "This is Money",
+    "15 Dec",
+    "https://www.thisismoney.co.uk/money/markets/article-16369327/BPs-North-Sea-exit-transforms-Serica-2-7bn-deal-UK-listed-minnow-triple-production-snapping-giant-rivals-assets.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+    "BP's North Sea exit transforms minnow Serica Energy into a whale thanks to an astonishing £2.7bn deal"
+   ],
+   [
+    "Evening Standard",
+    "15 Dec",
+    "https://www.standard.co.uk/news/politics/north-sea-donald-trump-government-prime-minister-scotland-b1309161.html",
+    "Trump says Burnham has ‘opened up’ North Sea and UK will become ‘very rich’"
+   ],
+   [
+    "The Sun",
+    "15 Dec",
+    "https://www.thesun.co.uk/news/41405920/rosebank-oil-trump-burnham/",
+    "Trump warns Burnham to unleash North Sea oil or face Britain going bankrupt as he blasts Labour’s green agenda"
+   ]
+  ],
+  "venezuela-releases-some-prisoners-rodr-guez-announces": [
+   [
+    "Political Wire",
+    "15 Dec",
+    "https://politicalwire.com/2026/12/14/delcy-rodriguez-issues-mass-pardon-in-venezuela/",
+    "Delcy Rodríguez Issues Mass Pardon in Venezuela"
+   ],
+   [
+    "Washington Post",
+    "15 Dec",
+    "https://www.washingtonpost.com/world/2026/12/14/venezuelas-acting-president-announces-sweeping-pardon-more-than-1000-people/",
+    "Venezuela’s acting president announces sweeping pardon of more than 1,000 people"
+   ],
+   [
+    "MercoPress",
+    "15 Dec",
+    "https://en.mercopress.com/2026/12/15/venezuela-s-delcy-rodriguez-pardons-more-than-1-000-people-linked-to-political-conflict?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+    "Venezuela's Delcy Rodríguez pardons more than 1,000 people linked to political conflict"
+   ],
+   [
+    "The Hindu",
+    "15 Dec",
+    "https://www.thehindu.com/news/international/venezuela-releases-some-prisoners-after-rodriguez-announces-pardons-for-more-than-1000-people/article71816633.ece",
+    "Venezuela releases some prisoners after Rodriguez announces pardons for more than 1,000 people"
+   ],
+   [
+    "Euronews",
+    "15 Dec",
+    "https://www.euronews.com/2026/12/15/venezuela-pardons-1200-as-kallas-pushes-for-sanctions-relief",
+    "Venezuela pardons 1,200 as Kallas pushes for sanctions relief"
+   ],
+   [
+    "BBC News",
+    "15 Dec",
+    "https://www.bbc.co.uk/news/articles/cq5y1nxd2jkxo?at_medium=RSS&at_campaign=rss",
+    "Venezuela pardons more than 1,000 people detained over political protests"
+   ],
+   [
+    "The Guardian",
+    "15 Dec",
+    "https://www.theguardian.com/world/2026/dec/15/venezuela-political-prisoners-presidential-pardon",
+    "Venezuela announces presidential pardon for more than 1,000 political prisoners"
+   ],
+   [
+    "The New York Times",
+    "15 Dec",
+    "https://www.nytimes.com/2026/12/15/world/americas/venezuela-pardons-political-prisoners-delcy-rodriguez.html",
+    "Venezuela Pardons More Than 1,000 People, Including Political Prisoners"
+   ],
+   [
+    "Channel 4 News",
+    "15 Dec",
+    "https://www.channel4.com/news/presidential-pardon-for-political-prisoners-in-venezuela",
+    "Presidential pardon for political prisoners in Venezuela"
+   ],
+   [
+    "Fox News",
+    "15 Dec",
+    "https://www.foxnews.com/world/maria-corina-machado-declares-infinite-victory-venezuela-pardons-over-1000-detainees",
+    "María Corina Machado declares ‘infinite victory’ as Venezuela pardons over 1,000 detainees"
+   ]
+  ],
+  "india-united-states-announce-trade-deal": [
+   [
+    "CNBC",
+    "14 Dec",
+    "https://www.cnbc.com/2026/12/14/oracle-anthropic-divide-tech-trade.html",
+    "Oracle and Anthropic divide the tech trade"
+   ],
+   [
+    "The Hindu",
+    "14 Dec",
+    "https://www.thehindu.com/news/international/donald-trump-says-us-to-sign-trade-deal-with-india/article71815553.ece",
+    "Donald Trump says U.S. to sign trade deal with India"
+   ],
+   [
+    "The Globe and Mail",
+    "14 Dec",
+    "https://www.theglobeandmail.com/world/article-us-india-trade-g20-trump-modi/",
+    "U.S. signs trade deal with India at G20"
+   ],
+   [
+    "PBS NewsHour",
+    "14 Dec",
+    "https://www.pbs.org/newshour/politics/watch-u-s-and-vietnam-sign-trade-deal-that-ends-nearly-all-tariffs-on-american-goods",
+    "WATCH: U.S. and Vietnam sign trade deal that ends nearly all tariffs on American goods"
+   ],
+   [
+    "Scroll.in",
+    "15 Dec",
+    "https://scroll.in/latest/1097749/india-united-states-sign-trade-deal?utm_source=rss&utm_medium=public",
+    "India, United States announce trade deal"
+   ],
+   [
+    "BBC News",
+    "15 Dec",
+    "https://www.bbc.co.uk/news/articles/cm62pex2d7q0o?at_medium=RSS&at_campaign=rss",
+    "US signs trade deals with Vietnam and India at G20"
+   ],
+   [
+    "South China Morning Post",
+    "15 Dec",
+    "https://www.scmp.com/week-asia/economics/article/3378128/what-vietnams-us-trade-deal-leaves-unresolved-after-g20-signing",
+    "What Vietnam’s US trade deal leaves unresolved after G20 signing"
+   ],
+   [
+    "Euronews",
+    "15 Dec",
+    "https://www.euronews.com/2026/12/15/us-and-india-sign-trade-deal-worth-at-least-500-billion-on-sidelines-of-g20-summit",
+    "US and India sign trade deal worth 'at least $500 billion' on sidelines of G20 summit"
+   ],
+   [
+    "Time",
+    "15 Dec",
+    "https://time.com/article/2026/12/15/us-vietnam-trade-deal-hanoi-trump-tower-real-estate/",
+    "U.S. and Vietnam Sign Trade Deal After Vietnam Announces $919M Trump Tower"
+   ],
+   [
+    "Breitbart",
+    "15 Dec",
+    "https://www.breitbart.com/asia/2026/12/15/trumps-india-and-vietnam-deals-sour-xi-jinpings-g20-visit/",
+    "Trump's India and Vietnam Deals Sour Xi Jinping's G20 Visit"
+   ]
+  ],
+  "stellantis-plans-idle-north-american-plants-stock": [
+   [
+    "The Globe and Mail",
+    "14 Dec",
+    "https://www.theglobeandmail.com/business/article-stellantis-windsor-plant-production-pause-north-america/",
+    "Stellantis to pause production at Windsor plant, eight others in U.S. and Mexico"
+   ],
+   [
+    "WJBK - Fox 2 - Detroit",
+    "14 Dec",
+    "https://www.fox2detroit.com/news/stellantis-plant-pause-inventory-mack-jefferson",
+    "Stellantis pausing production at 9 plants to slash inventory"
+   ],
+   [
+    "CNBC",
+    "14 Dec",
+    "https://www.cnbc.com/2026/12/14/stellantis-idle-north-american-plants.html",
+    "Stellantis stock falls as automaker cuts North American production to reduce inventories, costs"
+   ],
+   [
+    "The Wall Street Journal",
+    "14 Dec",
+    "https://www.wsj.com/business/stellantis-will-idle-nine-plants-to-realign-north-american-inventory-b55e2b1a?mod=pls_whats_news_us_business_f",
+    "Stellantis to Idle Nine Plants to Realign North American Inventory"
+   ],
+   [
+    "Livemint",
+    "15 Dec",
+    "https://www.livemint.com/companies/stellantis-to-pause-production-at-9-north-american-assembly-plants-to-cut-inventory-11797370383533.html",
+    "Stellantis to pause production at 9 North American assembly plants to cut inventory"
+   ],
+   [
+    "Slashdot",
+    "15 Dec",
+    "https://tech.slashdot.org/story/26/12/15/2111201/stellantis-to-pause-all-north-american-production-in-early-2027?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+    "Stellantis to Pause All North American Production in Early 2027"
+   ],
+   [
+    "Fox Business",
+    "15 Dec",
+    "https://www.foxbusiness.com/markets/stellantis-pause-production-north-american-plants-early-2027",
+    "Stellantis to pause production at North American plants in early 2027"
+   ]
+  ],
+  "astrazeneca-buy-obesity-drugmaker-rhythm-11-2bn": [
+   [
+    "The Guardian",
+    "15 Dec",
+    "https://www.theguardian.com/business/2026/dec/15/astrazeneca-buy-us-obesity-drugmaker-rhythm-pharmaceuticals",
+    "AstraZeneca to buy US obesity drugmaker Rhythm in $11.2bn deal"
+   ],
+   [
+    "STAT",
+    "15 Dec",
+    "https://www.statnews.com/2026/12/15/astrazeneca-acquires-rhythm-pharmaceuticals-obesity-imcivree/?utm_campaign=rss",
+    "STAT+: AstraZeneca to buy Rhythm Pharmaceuticals for $10.1B upfront"
+   ],
+   [
+    "The Wall Street Journal",
+    "15 Dec",
+    "https://www.wsj.com/business/deals/astrazeneca-to-buy-rhythm-for-up-to-11-2-billion-926283b8?mod=rss_Technology",
+    "AstraZeneca to Buy U.S. Obesity Specialist Rhythm for Up to $11.2 Billion"
+   ],
+   [
+    "Investors Business Daily",
+    "15 Dec",
+    "https://www.investors.com/news/technology/astrazeneca-rhythm-pharmaceuticals-buyout-rare-obesity-treatment/",
+    "AstraZeneca Scoops Up Rhythm, Landing Rare Obesity Drug For $11.2 Billion"
+   ],
+   [
+    "Off The Press",
+    "16 Dec",
+    "https://offthepress.com/r/193867?c=rss",
+    "AstraZeneca to buy Boston drugmaker Rhythm Pharmaceuticals for $10.1 billion"
+   ]
+  ]
+ },
+ "META": {
+  "editionId": "2026-12-16",
+  "dateLabel": "Wednesday 16 December 2026",
+  "range": "14–16 Dec",
+  "rangeLong": "14–16 December 2026",
+  "lastRun": "16 Dec 2026, 09:15",
+  "digest": [
+   "Immigration officer charged with murder in shooting of Alex Pretti in Minneapolis (Washington's Top News (WTOP))",
+   "What to know about the new BBC levy that everyone will have to pay (i News)",
+   "FDA Approves First Blood Test to Screen for Multiple Cancers (Slashdot)",
+   "Coal mine explosion in India traps dozens, death toll rises to 18 (Washington's Top News (WTOP))"
+  ],
+  "generated": "automatic",
+  "articlePolicy": "source-based-v1",
+  "writer": "local-qwen"
+ },
+ "LEGACY_IDS": {}
+}
