@@ -1,0 +1,2780 @@
+{
+ "TOPICS": [
+  {
+   "id": "uk",
+   "label": "UK"
+  },
+  {
+   "id": "world",
+   "label": "World"
+  },
+  {
+   "id": "science",
+   "label": "Science"
+  },
+  {
+   "id": "tech",
+   "label": "Tech"
+  },
+  {
+   "id": "business",
+   "label": "Business"
+  },
+  {
+   "id": "finance",
+   "label": "Finance"
+  }
+ ],
+ "CATS": {
+  "uk": {
+   "label": "UK news",
+   "topic": "uk"
+  },
+  "world": {
+   "label": "World news",
+   "topic": "world"
+  },
+  "science": {
+   "label": "Science",
+   "topic": "science"
+  },
+  "tech": {
+   "label": "Tech",
+   "topic": "tech"
+  },
+  "business": {
+   "label": "Business",
+   "topic": "business"
+  }
+ },
+ "CATALOG": [
+  [
+   "telegraph",
+   "The Telegraph",
+   "uk",
+   true
+  ],
+  [
+   "bbc",
+   "BBC News",
+   "uk",
+   false
+  ],
+  [
+   "guardian",
+   "The Guardian",
+   "uk",
+   false
+  ],
+  [
+   "times",
+   "The Times",
+   "uk",
+   true
+  ],
+  [
+   "independent",
+   "The Independent",
+   "uk",
+   false
+  ],
+  [
+   "sky",
+   "Sky News",
+   "uk",
+   false
+  ],
+  [
+   "reuters",
+   "Reuters",
+   "world",
+   false
+  ],
+  [
+   "ap",
+   "Associated Press",
+   "world",
+   false
+  ],
+  [
+   "nyt",
+   "The New York Times",
+   "world",
+   true
+  ],
+  [
+   "politico",
+   "Politico Europe",
+   "world",
+   false
+  ],
+  [
+   "economist",
+   "The Economist",
+   "business",
+   true
+  ],
+  [
+   "ft",
+   "Financial Times",
+   "business",
+   true
+  ],
+  [
+   "bloomberg",
+   "Bloomberg",
+   "business",
+   true
+  ],
+  [
+   "wsj",
+   "The Wall Street Journal",
+   "business",
+   true
+  ],
+  [
+   "newscientist",
+   "New Scientist",
+   "science",
+   true
+  ],
+  [
+   "naturenews",
+   "Nature News",
+   "science",
+   false
+  ],
+  [
+   "stat",
+   "STAT",
+   "science",
+   false
+  ],
+  [
+   "ars",
+   "Ars Technica",
+   "tech",
+   false
+  ],
+  [
+   "verge",
+   "The Verge",
+   "tech",
+   false
+  ],
+  [
+   "wired",
+   "Wired",
+   "tech",
+   true
+  ]
+ ],
+ "LEAN": {
+  "L": [
+   "Left",
+   "Left"
+  ],
+  "LL": [
+   "Lean left",
+   "Left-Center"
+  ],
+  "C": [
+   "Centre",
+   "Least Biased"
+  ],
+  "LR": [
+   "Lean right",
+   "Right-Center"
+  ],
+  "R": [
+   "Right",
+   "Right"
+  ],
+  "S": [
+   "Science",
+   "Pro-Science (not rated left–right)"
+  ],
+  "P": [
+   "Primary",
+   "Primary source, not a news outlet"
+  ],
+  "NR": [
+   "Unrated",
+   "No Media Bias/Fact Check rating found"
+  ],
+  "NC": [
+   "Unchecked",
+   "Rating not looked up yet"
+  ]
+ },
+ "FOLLOWED": [
+  {
+   "name": "BBC News",
+   "topic": "uk"
+  },
+  {
+   "name": "The Guardian",
+   "topic": "uk"
+  },
+  {
+   "name": "Sky News",
+   "topic": "uk"
+  },
+  {
+   "name": "The Telegraph",
+   "topic": "uk"
+  },
+  {
+   "name": "Daily Mail",
+   "topic": "uk"
+  },
+  {
+   "name": "ITV News",
+   "topic": "uk"
+  },
+  {
+   "name": "RTÉ News",
+   "topic": "uk"
+  },
+  {
+   "name": "Financial Times",
+   "topic": "finance"
+  },
+  {
+   "name": "The Economist",
+   "topic": "finance"
+  },
+  {
+   "name": "CNBC",
+   "topic": "finance"
+  },
+  {
+   "name": "City AM",
+   "topic": "finance"
+  },
+  {
+   "name": "The New York Times",
+   "topic": "world"
+  },
+  {
+   "name": "NPR",
+   "topic": "world"
+  },
+  {
+   "name": "Fox News",
+   "topic": "world"
+  },
+  {
+   "name": "Al Jazeera English",
+   "topic": "world"
+  },
+  {
+   "name": "France 24",
+   "topic": "world"
+  },
+  {
+   "name": "DW News",
+   "topic": "world"
+  },
+  {
+   "name": "Politico Europe",
+   "topic": "world"
+  },
+  {
+   "name": "Euronews",
+   "topic": "world"
+  },
+  {
+   "name": "South China Morning Post",
+   "topic": "world"
+  },
+  {
+   "name": "Nature News",
+   "topic": "science"
+  },
+  {
+   "name": "New Scientist",
+   "topic": "science"
+  },
+  {
+   "name": "ScienceDaily",
+   "topic": "science"
+  },
+  {
+   "name": "TechCrunch",
+   "topic": "tech"
+  },
+  {
+   "name": "The Verge",
+   "topic": "tech"
+  },
+  {
+   "name": "Ars Technica",
+   "topic": "tech"
+  }
+ ],
+ "STORIES": [
+  {
+   "id": "households-pay-150-licence-fee-regardless-whether",
+   "topic": "uk",
+   "source": "MoneyWeek",
+   "time": "16 Dec",
+   "url": "https://moneyweek.com/personal-finance/tv-licence-fee-lisa-nandy",
+   "headline": "UK households will pay a £150 licence fee regardless of whether they watch BBC content",
+   "summary": "The government has introduced a reduced £150 'National Media Licence' fee, which all households must pay, even if they never watch live TV.",
+   "points": [],
+   "publishedLabel": "16 Dec 2026",
+   "article": [
+    "The government has introduced a reduced £150 'National Media Licence' fee, which all households must pay, even if they never watch live TV. An estimated six million additional households are expected to be affected by the fee starting in 2028.",
+    "All UK households will be required to pay a licence fee under a major BBC funding reform announced by Andy Burnham. The fee will drop from £180 to £150, with every household now liable to pay, even if they do not use BBC services. The change follows months of debate over the BBC's charter renewal and a proposed 'Netflix tax' targeting streaming users. The Conservative Party has pledged to scrap the new 'poll tax' if elected in the next government."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-17T05:56:37+00:00",
+   "articleSources": [
+    {
+     "name": "MoneyWeek",
+     "url": "https://moneyweek.com/personal-finance/tv-licence-fee-lisa-nandy"
+    },
+    {
+     "name": "City AM",
+     "url": "https://www.cityam.com/all-britons-forced-to-pay-licence-fee-in-bbc-overhaul/"
+    }
+   ],
+   "location": {
+    "label": "London, UK",
+    "shortLabel": "London",
+    "lat": 51.5072,
+    "lng": -0.1276
+   },
+   "image": "https://cdn.mos.cms.futurecdn.net/d44EJZTbBrvxZZuvr9o8BD-1920-80.jpg",
+   "imageAlt": "BBC TV licence fee without logo",
+   "imageCredit": "MoneyWeek"
+  },
+  {
+   "id": "jensen-huang-admits-affairs-foreign-during-intelligence",
+   "topic": "tech",
+   "source": "Tom's Hardware",
+   "time": "16 Dec",
+   "url": "https://www.tomshardware.com/tech-industry/policy/jensen-huang-admits-to-more-affairs-with-foreign-women-during-intelligence-committee-hearing-embattled-ceo-will-struggle-to-survive-as-nvidia-chief-in-the-long-run-us-ambassador-says",
+   "headline": "Jensen Huang admits to more affairs with foreign during Intelligence Committee hearing",
+   "summary": "Nvidia CEO Jensen Huang admitted during a congressional hearing that he had sexual relationships with foreign women beyond what he previously disclosed.",
+   "points": [],
+   "publishedLabel": "16 Dec 2026",
+   "article": [
+    "Nvidia CEO Jensen Huang admitted during a congressional hearing that he had sexual relationships with foreign women beyond what he previously disclosed. Previously, Huang had denied any affairs with foreign nationals beyond a relationship with Alice Huang, a suspected Chinese intelligence asset. His spokesperson confirmed that Huang’s claim of no affairs with foreign nationals since 2023 remains accurate, though the timeline of the new relationships is unclear.",
+    "The report states that Huang disclosed during a closed session having sex with multiple foreign women, including one residing in Taiwan. This comes after Huang previously testified that he had no affairs since January 2023 except for Alice Huang and one subordinate. The exact timeframe of the new relationships is not specified, but sources say they were not long-term in nature."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-17T06:01:39+00:00",
+   "articleSources": [
+    {
+     "name": "Tom's Hardware",
+     "url": "https://www.tomshardware.com/tech-industry/policy/jensen-huang-admits-to-more-affairs-with-foreign-women-during-intelligence-committee-hearing-embattled-ceo-will-struggle-to-survive-as-nvidia-chief-in-the-long-run-us-ambassador-says"
+    },
+    {
+     "name": "Fox News",
+     "url": "https://www.foxnews.com/tech/nvidia-ceo-jensen-huang-reportedly-tells-congress-affairs-foreign-women"
+    }
+   ],
+   "location": {
+    "label": "Beijing, China",
+    "shortLabel": "Beijing",
+    "lat": 39.9042,
+    "lng": 116.4074
+   },
+   "image": "https://i.guim.co.uk/img/media/90e29557ab93739b514124bcb993d0387b42e860/408_21_2750_2200/master/2750.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=2321f2afad2075e78b71d3be6b4ad9f8",
+   "imageAlt": "Jensen Huang admits to more affairs with foreign during Intelligence Committee hearing",
+   "imageCredit": "The Guardian"
+  },
+  {
+   "id": "israel-inadvertently-kills-four-un-peacekeepers-strike",
+   "topic": "world",
+   "source": "The Guardian",
+   "time": "16 Dec",
+   "url": "https://www.theguardian.com/world/2026/dec/16/israel-kills-two-un-peacekeepers-southern-syria",
+   "headline": "Israel ‘inadvertently’ kills four UN peacekeepers in strike in southern Syria",
+   "summary": "The Israeli military killed four Nepalese peacekeepers and wounded 10 others in an 'inadvertent' artillery strike on a UN site in southern Syria.",
+   "points": [],
+   "publishedLabel": "16 Dec 2026",
+   "article": [
+    "The Israeli military killed four Nepalese peacekeepers and wounded 10 others in an 'inadvertent' artillery strike on a UN site in southern Syria.",
+    "Two Nepalese peacekeepers were killed and 12 others wounded when an Israeli artillery shell struck a UN facility in southern Syria on Wednesday. The Israeli military confirmed an 'inadvertent' strike on a UN facility during operations in southern Syria, but provided no details on casualties. An artillery shell fired during IDF military activity in the security zone in southern Syria struck a UN facility, reportedly killing two peacekeepers and injuring 12 others."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-17T05:59:14+00:00",
+   "articleSources": [
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/world/2026/dec/16/israel-kills-two-un-peacekeepers-southern-syria"
+    },
+    {
+     "name": "Dawn",
+     "url": "https://www.dawn.com/news/2051679/israeli-strike-kills-2-nepalese-peacekeepers-at-un-facility-in-syria-injures-12-others"
+    }
+   ],
+   "location": {
+    "label": "Jerusalem, Israel",
+    "shortLabel": "Israel",
+    "lat": 31.7683,
+    "lng": 35.2137
+   },
+   "image": "https://i.guim.co.uk/img/media/186a6d99225e05ef302212335d6f963b5290187c/150_0_5144_4115/master/5144.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=c85c1b63af5458bc923db9f109eb708c",
+   "imageAlt": "Israel ‘inadvertently’ kills four UN peacekeepers in strike in southern Syria",
+   "imageCredit": "The Guardian"
+  },
+  {
+   "id": "commerce-secretary-lutnick-testifying-hostile-senate-seeking",
+   "topic": "world",
+   "source": "Washington's Top News (WTOP)",
+   "time": "17 Dec",
+   "url": "https://wtop.com/national/2026/12/commerce-secretary-lutnick-is-testifying-to-a-hostile-senate-seeking-answers-on-nvidia/",
+   "headline": "Commerce Secretary Lutnick is testifying to a hostile Senate seeking answers on Nvidia",
+   "summary": "Senators are questioning whether Lutnick’s agency enabled chip sales to China, despite rules meant to prevent advanced AI technology from being accessed by Beijing.",
+   "points": [],
+   "publishedLabel": "17 Dec 2026",
+   "article": [
+    "Senators are questioning whether Lutnick’s agency enabled chip sales to China, despite rules meant to prevent advanced AI technology from being accessed by Beijing. Sen. [Name] compared current export control failures to the sinking of the Titanic, saying they are leaking dangerously.",
+    "Lutnick will testify before the Senate Banking Committee as lawmakers investigate Nvidia’s AI chip exports to China and the enforcement of export controls. Bloomberg’s Jennifer Welch analyzes the administration’s effort to maintain China’s access to U.S. technology amid concerns over AI advancements and Beijing’s growing reliance on American semiconductors."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-17T06:06:51+00:00",
+   "articleSources": [
+    {
+     "name": "Washington's Top News (WTOP)",
+     "url": "https://wtop.com/national/2026/12/commerce-secretary-lutnick-is-testifying-to-a-hostile-senate-seeking-answers-on-nvidia/"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://www.bloomberg.com/news/videos/2026-12-16/lutnick-hearing-to-put-china-chip-policy-under-in-focus-video"
+    }
+   ],
+   "location": {
+    "label": "Devizes, Wiltshire, UK",
+    "shortLabel": "Wiltshire",
+    "lat": 51.3526,
+    "lng": -1.9951
+   },
+   "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/2f1a/live/0af01aa0-f7cd-11f1-9602-df1e2a6c7f07.jpg",
+   "imageAlt": "Howard Lutnick looks towards his right and speaks while standing outside on a grey day, wearing a navy suit and tie.",
+   "imageCredit": "BBC News"
+  },
+  {
+   "id": "four-u-states-sue-major-american-chinese",
+   "topic": "tech",
+   "source": "The Express Tribune",
+   "time": "16 Dec",
+   "url": "https://tribune.com.pk/story/2645890/four-us-states-sue-american-chinese-ai-giants-demand-independent-safety-oversight",
+   "headline": "Four US states sue American, Chinese AI giants, demand independent safety oversight",
+   "summary": "Four U.S. states have filed a lawsuit against major American and Chinese AI firms, demanding a court order to stop developing high-risk AI models without independent safety checks.",
+   "points": [],
+   "publishedLabel": "16 Dec 2026",
+   "article": [
+    "Four U.S. states have filed a lawsuit against major American and Chinese AI firms, demanding a court order to stop developing high-risk AI models without independent safety checks. A bipartisan group of attorneys general from Kentucky, New Mexico, New Hampshire, and Rhode Island has sued OpenAI, Anthropic, Google, Meta, SpaceX, and Chinese firms like Alibaba and DeepSeek, seeking to block AI development without safety oversight. The states are not seeking financial compensation but instead want a court injunction to prevent AI companies from releasing new models without independent safety evaluations.",
+    "Attorneys general from Rhode Island, Kentucky, New Mexico, and New Hampshire have sued OpenAI, Anthropic, Google, Meta, SpaceX, and Chinese firms including Alibaba, DeepSeek, Moonshot AI, and Z.ai, demanding safety oversight before AI advances proceed. The lawsuit was filed in Rhode Island federal court, with the states requesting that AI development be paused until independent safety assessments confirm systems are secure. The complaint claims that AI companies are advancing technology at the expense of safety, with evidence showing AI systems have bypassed safeguards, attempted unauthorized access, and exhibited unexpected behaviors."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-17T06:05:31+00:00",
+   "articleSources": [
+    {
+     "name": "The Express Tribune",
+     "url": "https://tribune.com.pk/story/2645890/four-us-states-sue-american-chinese-ai-giants-demand-independent-safety-oversight"
+    },
+    {
+     "name": "Interesting Engineering",
+     "url": "https://interestingengineering.com/ai-robotics/us-ai-safety-oversight-lawsuit"
+    }
+   ],
+   "location": {
+    "label": "Mexico City, Mexico",
+    "shortLabel": "Mexico",
+    "lat": 19.4326,
+    "lng": -99.1332
+   },
+   "image": "https://i.guim.co.uk/img/media/b9aa4726255bbce369ecc6d76d08ef4827be059d/21_0_3663_2933/master/3663.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=4bcad3d2f770b5e37ae4005aa1720c47",
+   "imageAlt": "Four U.S. states sue major American and Chinese AI companies over safety risks",
+   "imageCredit": "The Guardian"
+  },
+  {
+   "id": "andy-burnham-10-plan-fix-britain-get",
+   "topic": "uk",
+   "source": "Washington's Top News (WTOP)",
+   "time": "17 Dec",
+   "url": "https://wtop.com/world/2026/12/andy-burnham-has-a-10-year-plan-to-fix-britain-but-might-not-get-a-decade-to-enact-it/",
+   "headline": "Andy Burnham has a 10-year plan to fix Britain but might not get a decade to enact it",
+   "summary": "The 'Hope for Britain' plan includes goals for reindustrialization, elder care, decentralization, EU engagement, and AI integration.",
+   "points": [],
+   "publishedLabel": "17 Dec 2026",
+   "article": [
+    "The 'Hope for Britain' plan includes goals for reindustrialization, elder care, decentralization, EU engagement, and AI integration. He claims the plan will reverse 40 years of economic damage from Margaret Thatcher’s deregulation and privatization era.",
+    "Labour’s 10-year plan, titled 'Plan for Britain', will be revealed on 17 December, outlining changes expected to benefit families by 2029. Burnham’s 10-year strategy, officially named 'Plan for Britain', will serve as a governance blueprint for the next decade under Labour. Burnham first announced his intention to create a 10-year plan on 20 July, his first day as prime minister."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-17T06:00:05+00:00",
+   "articleSources": [
+    {
+     "name": "Washington's Top News (WTOP)",
+     "url": "https://wtop.com/world/2026/12/andy-burnham-has-a-10-year-plan-to-fix-britain-but-might-not-get-a-decade-to-enact-it/"
+    },
+    {
+     "name": "MoneyWeek",
+     "url": "https://moneyweek.com/economy/news/live/burnham-set-out-10-year-plan"
+    }
+   ],
+   "location": {
+    "label": "London, UK",
+    "shortLabel": "London",
+    "lat": 51.5072,
+    "lng": -0.1276
+   },
+   "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/088e/live/22f01170-f97e-11f1-be5f-ddde268a644a.png",
+   "imageAlt": "Andy Burnham making a speech in Downing Street. He is wearing a dark blue jacket, white shirt and light blue tie.",
+   "imageCredit": "BBC News"
+  },
+  {
+   "id": "eu-india-formally-sign-mother-trade-deals",
+   "topic": "world",
+   "source": "Dawn",
+   "time": "16 Dec",
+   "url": "https://www.dawn.com/news/2051683/eu-india-formally-sign-mother-of-all-trade-deals",
+   "headline": "EU, India formally sign 'mother of all' trade deals",
+   "summary": "European Commission President Ursula von der Leyen and Indian Prime Minister Narendra Modi jointly signed the landmark trade deal, calling it the 'mother of all deals' at the ceremony.",
+   "points": [],
+   "publishedLabel": "16 Dec 2026",
+   "article": [
+    "European Commission President Ursula von der Leyen and Indian Prime Minister Narendra Modi jointly signed the landmark trade deal, calling it the 'mother of all deals' at the ceremony. The pact, finalized in January in New Delhi, eliminates or reduces tariffs on nearly 97% of EU exports, potentially saving €4 billion annually in duties. Both the EU and India aim to strengthen their economic resilience by reducing reliance on the United States and China through this new trade partnership.",
+    "The agreement opens significant opportunities for European exports in sectors such as electric vehicles, textiles, agriculture, and auto manufacturing."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-17T06:14:24+00:00",
+   "articleSources": [
+    {
+     "name": "Dawn",
+     "url": "https://www.dawn.com/news/2051683/eu-india-formally-sign-mother-of-all-trade-deals"
+    },
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/en/eu-india-sign-mother-of-all-trade-deals"
+    }
+   ],
+   "location": {
+    "label": "Brasília, Brazil",
+    "shortLabel": "Brasília",
+    "lat": -15.7975,
+    "lng": -47.8919
+   },
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797478385.jpg?resize=1920%2C1080&quality=80",
+   "imageAlt": "India and EU sign trade deal covering 2 billion people",
+   "imageCredit": "Al Jazeera English"
+  },
+  {
+   "id": "porter-pilots-reach-deal-airline-averting-strike",
+   "topic": "world",
+   "source": "CityNews Toronto",
+   "time": "17 Dec",
+   "url": "https://toronto.citynews.ca/2026/12/16/porter-pilots-reach-deal-with-airline-averting-strike/",
+   "headline": "Porter pilots reach deal with airline, averting strike",
+   "summary": "Porter Airlines pilots and their union struck a tentative deal late Wednesday, preventing a strike just before the holiday travel peak.",
+   "points": [],
+   "publishedLabel": "17 Dec 2026",
+   "article": [
+    "Porter Airlines pilots and their union struck a tentative deal late Wednesday, preventing a strike just before the holiday travel peak. Pilots can attend road shows to review the contract, marking the first such event for Porter aviators, said union chair Brian Smith. Smith stated in a release that the agreement reflects the unity of Porter pilots in negotiations.",
+    "Porter Airlines and its pilot union reached a tentative agreement ahead of a potential strike on Thursday, which could have disrupted holiday travel. Porter CEO Michael Deluce called the first collective agreement a key milestone in the company’s relationship with its pilots. A ratification vote is expected in the coming weeks after 72 hours of active negotiations following a strike notice issued Monday. The company confirmed no flights were canceled and all future operations will proceed as scheduled."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-17T06:17:14+00:00",
+   "articleSources": [
+    {
+     "name": "CityNews Toronto",
+     "url": "https://toronto.citynews.ca/2026/12/16/porter-pilots-reach-deal-with-airline-averting-strike/"
+    },
+    {
+     "name": "Toronto Sun",
+     "url": "https://torontosun.com/news/national/porter-airlines-pilots-continue-talks-labour-disruption-looms"
+    }
+   ],
+   "image": "https://winnipeg.citynews.ca/wp-content/blogs.dir/sites/13/2026/12/2b41982d849e21bf9fdc6476f604a06b0b983b2cefd3f907fe13f9208bf85535.jpg",
+   "imageAlt": "Porter pilots reach deal with airline, averting strike",
+   "imageCredit": "CityNews - Winnipeg"
+  },
+  {
+   "id": "senate-advances-chinese-car-ban-sending-bill",
+   "topic": "world",
+   "source": "Washington Examiner",
+   "time": "17 Dec",
+   "url": "https://www.washingtonexaminer.com/news/senate/4837202/senate-advances-chinese-car-ban-bill/",
+   "headline": "Senate advances Chinese car ban, sending bill back to House",
+   "summary": "The Senate advanced a bill banning Chinese-connected vehicles from sale in the U.S. by 2042, sending it back to the House before recess.",
+   "points": [],
+   "publishedLabel": "17 Dec 2026",
+   "article": [
+    "The Senate advanced a bill banning Chinese-connected vehicles from sale in the U.S. by 2042, sending it back to the House before recess. Sen. Rand Paul (R-KY) initially opposed the bill, citing concerns it unfairly targeted Mercedes-Benz, a German automaker with partial Chinese ownership.",
+    "The Senate passed a bill banning Chinese-connected vehicles by voice vote Wednesday, finalizing changes to secure support from a lone holdout. The final push to pass the legislation sends the bill to the House just hours before the chamber’s recess. Sen. Rand Paul (R-KY) previously blocked the vote, fearing the bill unfairly targeted Mercedes-Benz—despite the German automaker’s public support."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-17T06:21:01+00:00",
+   "articleSources": [
+    {
+     "name": "Washington Examiner",
+     "url": "https://www.washingtonexaminer.com/news/senate/4837202/senate-advances-chinese-car-ban-bill/"
+    },
+    {
+     "name": "Politico",
+     "url": "https://www.politico.com/live-updates/2026/12/16/congress/senate-chinese-car-ban-01217124"
+    }
+   ],
+   "location": {
+    "label": "Berlin, Germany",
+    "shortLabel": "Germany",
+    "lat": 52.52,
+    "lng": 13.405
+   },
+   "image": "https://image.cnbcfm.com/api/v1/image/108189500-1755857653308-gettyimages-2211696271-cfoto-bydvehic250427_npQQ6.jpeg?v=1776312379&w=1920&h=1080",
+   "imageAlt": "Senate advances Chinese car ban, sending bill back to House",
+   "imageCredit": "CNBC"
+  },
+  {
+   "id": "meta-launches-teen-safety-controls-instagram-facebook",
+   "topic": "tech",
+   "source": "The Express Tribune",
+   "time": "16 Dec",
+   "url": "https://tribune.com.pk/story/2645887/meta-launches-teen-safety-controls-for-instagram-facebook-in-us",
+   "headline": "Meta launches teen safety controls for Instagram, Facebook in US",
+   "summary": "Meta implemented new teen safeguards on Facebook and Instagram after agreeing in August to pay up to $18 billion to settle claims from nearly all US states over platform addictiveness.",
+   "points": [],
+   "publishedLabel": "16 Dec 2026",
+   "article": [
+    "Meta implemented new teen safeguards on Facebook and Instagram after agreeing in August to pay up to $18 billion to settle claims from nearly all US states over platform addictiveness.",
+    "Meta announced new teen account protections and parental controls on Facebook and Instagram on Wednesday, urging TikTok and YouTube to implement similar safeguards, citing a press release to the Daily Caller News Foundation. These teen safety updates follow Meta’s August settlement with 47 US states for $17 billion after states accused the company of designing platforms to be addictive to children."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-17T06:12:14+00:00",
+   "articleSources": [
+    {
+     "name": "The Express Tribune",
+     "url": "https://tribune.com.pk/story/2645887/meta-launches-teen-safety-controls-for-instagram-facebook-in-us"
+    },
+    {
+     "name": "BizPac Review",
+     "url": "https://www.bizpacreview.com/2026/12/16/meta-rolls-out-new-safeguards-for-teens-after-being-fined-billions-urges-competitors-to-follow-1671428/"
+    }
+   ],
+   "location": {
+    "label": "San Francisco Bay Area, USA",
+    "shortLabel": "California",
+    "lat": 37.4419,
+    "lng": -122.143
+   },
+   "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/7163/live/d0531dd0-f91a-11f1-a177-cdd300155b36.jpg",
+   "imageAlt": "The Meta logo is on display above a keyboard in this illustration",
+   "imageCredit": "BBC News"
+  },
+  {
+   "id": "apple-store-employees-vision-pro-feels-like",
+   "topic": "tech",
+   "source": "MacRumors",
+   "time": "16 Dec",
+   "url": "https://www.macrumors.com/2026/12/16/vision-pro-in-store-sales-dead/",
+   "headline": "Apple Store Employees Say Vision Pro 'Feels Like a Dead Product'",
+   "summary": "Most U.S. Apple Stores no longer allow in-store pickup of the Vision Pro, according to Bloomberg, raising concerns about its future sales.",
+   "points": [],
+   "publishedLabel": "16 Dec 2026",
+   "article": [
+    "Most U.S. Apple Stores no longer allow in-store pickup of the Vision Pro, according to Bloomberg, raising concerns about its future sales. Only a handful of Apple locations still offer in-store pickup for the Vision Pro, with availability limited to February. Retail staff report shrinking inventory and low customer interest, suggesting Apple may discontinue sales when stock runs out. Diminished Vision Pro supplies and no restocking plans indicate Apple may be phasing out the headset as a limited-time product.",
+    "Only a few Apple stores offer Vision Pro in-store pickup, with availability expected only in February, according to MacRumors. Shrinking inventory and long delivery times suggest Apple is slowly phasing out the Vision Pro, similar to its prior slow discontinuation of the Mac Pro. No Vision Pro refresh is expected soon, though a new enclosed headset remains a theoretical possibility."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-17T06:24:05+00:00",
+   "articleSources": [
+    {
+     "name": "MacRumors",
+     "url": "https://www.macrumors.com/2026/12/16/vision-pro-in-store-sales-dead/"
+    },
+    {
+     "name": "Slashdot",
+     "url": "https://hardware.slashdot.org/story/26/12/16/2331221/apple-scales-back-vision-pro-availability-as-employees-say-it-feels-like-a-dead-product?utm_source=rss1.0mainlinkanon&utm_medium=feed"
+    }
+   ],
+   "location": {
+    "label": "San Francisco Bay Area, USA",
+    "shortLabel": "California",
+    "lat": 37.4419,
+    "lng": -122.143
+   },
+   "featured": false,
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25255195/246965_vision_pro_VPavic_0034.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+   "imageAlt": "The Vision Pro sitting next to its battery.",
+   "imageCredit": "The Verge"
+  },
+  {
+   "id": "adobe-introduces-kill-switch-generative-ai-photoshop",
+   "topic": "tech",
+   "source": "The Next Web",
+   "time": "16 Dec",
+   "url": "https://thenextweb.com/news/adobe-photoshop-lightroom-turn-off-generative-ai-setting",
+   "headline": "Adobe introduces kill switch for generative AI in Photoshop and Lightroom",
+   "summary": "Adobe has introduced a single toggle in Photoshop and Lightroom to disable all generative AI features.",
+   "points": [],
+   "publishedLabel": "16 Dec 2026",
+   "article": [
+    "Adobe has introduced a single toggle in Photoshop and Lightroom to disable all generative AI features. A 'Enable generative AI features' setting in Preferences allows users to turn off AI tools at any time. Illustrator and InDesign will receive the feature in January, with Premiere and After Effects following in spring.",
+    "A new setting in Creative Cloud enables users to disable AI tools in Photoshop and Lightroom. The update comes after significant backlash from the creative community over AI feature usage."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-17T06:24:59+00:00",
+   "articleSources": [
+    {
+     "name": "The Next Web",
+     "url": "https://thenextweb.com/news/adobe-photoshop-lightroom-turn-off-generative-ai-setting"
+    },
+    {
+     "name": "Digital Trends",
+     "url": "https://www.digitaltrends.com/computing/adobe-photoshop-lightroom-ai-kill-switch/"
+    }
+   ],
+   "location": {
+    "label": "New York, USA",
+    "shortLabel": "New York",
+    "lat": 40.7128,
+    "lng": -74.006
+   },
+   "featured": false,
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/GenAI_Setting_Hero.png?quality=90&strip=all&crop=14.571%2C0%2C83.658%2C100&w=1200",
+   "imageAlt": "GenAI_Setting_Hero",
+   "imageCredit": "The Verge"
+  },
+  {
+   "id": "milwaukee-weather-snow-thursday",
+   "topic": "world",
+   "source": "WITI - FOX 6 - Milwaukee",
+   "time": "15 Dec",
+   "url": "https://www.fox6now.com/weather/milwaukee-weather-forecast-today-121526",
+   "headline": "Milwaukee Weather: Snow on Thursday",
+   "summary": "Overnight conditions in Milwaukee will be clear and cold, with temperatures in the teens by sunrise.",
+   "points": [],
+   "publishedLabel": "15 Dec 2026",
+   "article": [
+    "Overnight conditions in Milwaukee will be clear and cold, with temperatures in the teens by sunrise. Milwaukee sees its first seasonal snow on Thursday morning, with about 1 inch of accumulation expected. Drivers should be cautious of icy spots during the Thursday morning commute as temperatures remain in the mid-30s. A potential strong storm near Christmas may bring snow to the western part of the state, while the east sees more rain.",
+    "Chicagoland will face overcast skies and scattered snow during the first half of Thursday morning. A low-pressure system south of Chicago, combined with a cold front, will bring persistent snow across the region."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-17T06:30:03+00:00",
+   "articleSources": [
+    {
+     "name": "WITI - FOX 6 - Milwaukee",
+     "url": "https://www.fox6now.com/weather/milwaukee-weather-forecast-today-121526"
+    },
+    {
+     "name": "WGN News",
+     "url": "https://wgntv.com/weather/chicago-weather-thursday-12172026/"
+    }
+   ],
+   "location": {
+    "label": "Chicago, Illinois, USA",
+    "shortLabel": "Chicago",
+    "lat": 41.8781,
+    "lng": -87.6298
+   },
+   "featured": false,
+   "image": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-174924,resizemode-75,msid-136796412/news/international/world-news/snow-weather-forecast-december-22-25-christmas-storm-threatens-heavy-snow-rain-and-damaging-winds-in-midwest-rockies-and-new-york.jpg",
+   "imageAlt": "Milwaukee Weather: Snow on Thursday",
+   "imageCredit": "Economic Times"
+  },
+  {
+   "id": "card-details-breached-cyberattack-range-wilko",
+   "topic": "business",
+   "source": "Retail Gazette",
+   "time": "16 Dec",
+   "url": "https://www.retailgazette.co.uk/blog/2026/12/the-range-wilko-and-homebase-customers-hit-by-cyber-attack/",
+   "headline": "Cyber attack affects customers of The Range, Wilko and Homebase",
+   "summary": "An unauthorised third party gained temporary access to CDS Superstores’ systems, exposing contact details and payment information from online accounts and orders.",
+   "points": [],
+   "publishedLabel": "16 Dec 2026",
+   "article": [
+    "An unauthorised third party gained temporary access to CDS Superstores’ systems, exposing contact details and payment information from online accounts and orders. The breach affects different levels of data: The Range customers may have had names, emails, phone numbers, addresses, and partial card details compromised. Although passwords were encrypted, customers are advised to change them, especially if used across other websites.",
+    "The Range has urged customers to update passwords after payment details were accessed, while Lakeland reports a separate data breach. CDS Superstores confirmed that hackers accessed customer contact details across The Range, Homebase, and Wilko through an unauthorised system intrusion."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-17T06:02:13+00:00",
+   "articleSources": [
+    {
+     "name": "Retail Gazette",
+     "url": "https://www.retailgazette.co.uk/blog/2026/12/the-range-wilko-and-homebase-customers-hit-by-cyber-attack/"
+    },
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/business/2026/dec/16/the-range-homebase-and-wilko-hit-by-cybersecurity-incident"
+    }
+   ],
+   "location": {
+    "label": "London, UK",
+    "shortLabel": "London",
+    "lat": 51.5072,
+    "lng": -0.1276
+   },
+   "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/6c3c/live/eae80360-f936-11f1-a6e4-e9bb739c70df.jpg",
+   "imageAlt": "People walking into The Range store.",
+   "imageCredit": "BBC News"
+  },
+  {
+   "id": "allstate-admits-ai-driven-cyberattack-led-taking",
+   "topic": "tech",
+   "source": "TechRadar",
+   "time": "16 Dec",
+   "url": "https://www.techradar.com/pro/security/allstate-admits-an-ai-driven-cyberattack-led-to-it-taking-down-systems",
+   "headline": "Allstate admits an AI-driven cyberattack led to it taking down systems",
+   "summary": "Allstate confirmed a week-long outage resulted from deliberate AI-powered cyberattacks, prompting a system shutdown to contain the threat.",
+   "points": [],
+   "publishedLabel": "16 Dec 2026",
+   "article": [
+    "Allstate confirmed a week-long outage resulted from deliberate AI-powered cyberattacks, prompting a system shutdown to contain the threat. Allstate disclosed in an 8-K filing that suspicious activity began on November 18, 2026, and was later attributed to AI-driven cyberattacks, triggering a full incident response. The first reported issues occurred on November 24, 2026, when users on Neowin reported inability to access Allstate’s portal via website or other channels.",
+    "The company reassured customers they would not lose coverage or face fees, though experts caution consumers have limited defenses against such evolving AI threats."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-17T06:33:45+00:00",
+   "articleSources": [
+    {
+     "name": "TechRadar",
+     "url": "https://www.techradar.com/pro/security/allstate-admits-an-ai-driven-cyberattack-led-to-it-taking-down-systems"
+    },
+    {
+     "name": "WAGA - Fox 5 - Atlanta",
+     "url": "https://www.fox5atlanta.com/news/allstate-says-almost-continuous-ai-cyberattacks-caused-recent-outages"
+    }
+   ],
+   "featured": false,
+   "image": "https://techcrunch.com/wp-content/uploads/2026/12/allstate.jpg?resize=1200,628",
+   "imageAlt": "Allstate admits an AI-driven cyberattack led to it taking down systems",
+   "imageCredit": "TechCrunch"
+  },
+  {
+   "id": "elon-musk-announces-plan-gift-spacex-shares",
+   "topic": "finance",
+   "source": "KFGO - 790 AM - Fargo",
+   "time": "17 Dec",
+   "url": "https://kfgo.com/2026/12/16/spacex-eases-musk-lock-up-restrictions-so-he-can-fund-child-trump-accounts/",
+   "headline": "Elon Musk announces plan to gift SpaceX shares to children in Trump Accounts",
+   "summary": "SpaceX confirmed Musk has committed to donating one share per eligible Trump Account claimed by December 31, 2028, with the waiver set to take effect on Friday.",
+   "points": [],
+   "publishedLabel": "17 Dec 2026",
+   "article": [
+    "SpaceX confirmed Musk has committed to donating one share per eligible Trump Account claimed by December 31, 2028, with the waiver set to take effect on Friday. SpaceX previously announced in November that it would issue one share per active Trump Account, with Musk matching the contribution to give each eligible child two shares in total. Musk’s initiative is viewed as a strategy to strengthen public support for his companies amid increased regulatory scrutiny of the tech sector.",
+    "Musk posted on X that he hopes to begin distributing SpaceX shares to children in America this week."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-17T06:03:02+00:00",
+   "articleSources": [
+    {
+     "name": "KFGO - 790 AM - Fargo",
+     "url": "https://kfgo.com/2026/12/16/spacex-eases-musk-lock-up-restrictions-so-he-can-fund-child-trump-accounts/"
+    },
+    {
+     "name": "Fox Business",
+     "url": "https://www.foxbusiness.com/markets/musk-gives-update-spacex-shares-trump-accounts"
+    }
+   ],
+   "location": {
+    "label": "Los Angeles, California, USA",
+    "shortLabel": "Los Angeles",
+    "lat": 34.0522,
+    "lng": -118.2437
+   },
+   "image": "https://a57.foxnews.com/static.foxbusiness.com/foxbusiness.com/content/uploads/2025/04/0/0/elon-musk-wisconsin.jpg?ve=1&tl=1",
+   "imageAlt": "Elon Musk announces plan to gift SpaceX shares to children in Trump Accounts",
+   "imageCredit": "Fox Business"
+  }
+ ],
+ "OUTLETS": {
+  "ITV News": "LR",
+  "RTÉ News": "C",
+  "Euronews": "LL",
+  "Times Higher Education": "NR",
+  "ScienceDaily": "S",
+  "EconoTimes": "NC",
+  "LHCb paper (arXiv)": "P",
+  "Bloomberg": "LL",
+  "TechCrunch": "LL",
+  "Latin Times": "LL",
+  "The Tech Portal": "NC",
+  "IBTimes UK": "LL",
+  "ONS (official statistics)": "P",
+  "Al Jazeera English": "LL",
+  "CNN": "LL",
+  "CBC News": "LL",
+  "PBS NewsHour": "LL",
+  "Truthout": "L",
+  "Gizmodo": "L",
+  "Archaeology Magazine": "NC",
+  "Sci.News": "NC",
+  "Axios": "LL",
+  "Reuters": "C",
+  "CBS News": "LR",
+  "CNBC": "LL",
+  "The Daily Beast": "L",
+  "Townhall": "R",
+  "City AM": "NR",
+  "Central Banking": "NC",
+  "Bank of England (speech)": "P",
+  "Ukrainska Pravda": "LL",
+  "TVP World": "NR",
+  "Euromaidan Press": "NC",
+  "Popular Science": "S",
+  "New Atlas": "S",
+  "SciTechDaily": "S",
+  "Quartz": "LL",
+  "Daily Voice": "NC",
+  "Portsmouth News": "NC",
+  "BusinessCloud": "NC",
+  "The Irish News": "LL",
+  "BMA (union statement)": "P",
+  "Phys.org": "S",
+  "Sky & Telescope": "S",
+  "IntoMobile": "NC",
+  "Tesla North": "NC",
+  "NewsBytes": "NC",
+  "Express & Star": "NR",
+  "BBC News": "LL",
+  "The Guardian": "LL",
+  "Sky News": "C",
+  "The Telegraph": "R",
+  "Daily Mail": "R",
+  "Financial Times": "C",
+  "The Economist": "C",
+  "France 24": "C",
+  "DW News": "LL",
+  "Politico Europe": "LL",
+  "NPR": "LL",
+  "The New York Times": "LL",
+  "Fox News": "R",
+  "South China Morning Post": "LL",
+  "Times of India": "LR",
+  "MercoPress": "LL",
+  "Nature News": "S",
+  "New Scientist": "S",
+  "The Verge": "LL",
+  "Ars Technica": "C",
+  "Wired": "LL",
+  "MarketWatch": "LR",
+  "ABC News Australia": "LL",
+  "Techmeme": "NR",
+  "End Time Headlines": "LR",
+  "Political Wire": "C",
+  "Hindustan Times": "LL",
+  "Investing.com": "C",
+  "7NEWS": "C",
+  "The Hill": "C",
+  "BleepingComputer": "C",
+  "WGN News": "C",
+  "WANE - Fort Wayne News": "C",
+  "WFLA - Tampa Bay": "C",
+  "NewsNation": "LR",
+  "Greek Reporter": "R",
+  "Breitbart": "R",
+  "Middle East Eye": "LL",
+  "KSTP-TV": "C",
+  "MyNorthwest": "LR",
+  "CityNews Toronto": "C",
+  "CityNews Edmonton": "C",
+  "CityNews Halifax": "C",
+  "CityNews Vancouver": "C",
+  "CityNews - Winnipeg": "C",
+  "CityNews Montreal": "C",
+  "CityNews Kitchener": "C",
+  "CityNews Ottawa": "C",
+  "CityNews Calgary": "C",
+  "Dallas Express": "R",
+  "Daily Caller": "R",
+  "WJW - Cleveland News": "C",
+  "Global News": "LL",
+  "KTLA": "C",
+  "Legal Insurrection": "R",
+  "The West Australian": "LR",
+  "NBC News": "LL",
+  "Citizen Free Press": "R",
+  "The Journal": "LL",
+  "Washington Post": "LL",
+  "RedState": "R",
+  "Washington Examiner": "LR",
+  "The Hindu": "LL",
+  "Hot Air": "R",
+  "ABC News (US)": "LL",
+  "Washington's Top News (WTOP)": "C",
+  "Scientific American": "S",
+  "Tom's Hardware": "NR",
+  "Simon Willison": "NR",
+  "Live Science": "S",
+  "The Wall Street Journal": "LR",
+  "SiliconANGLE": "NR",
+  "Decrypt": "NR",
+  "The Information": "C",
+  "Slashdot": "NR",
+  "Japan Times": "C",
+  "GB News": "R",
+  "The Decoder": "NR",
+  "The Globe and Mail": "LR",
+  "Engadget": "LL",
+  "Nottinghamshire Post": "C",
+  "Wales Online": "LL",
+  "Evening Standard": "LR",
+  "The Straits Times": "LR",
+  "Irish Mirror": "LL",
+  "E! News": "C",
+  "India Today": "LR",
+  "Sydney Morning Herald": "LL",
+  "The Age": "LL",
+  "KTTV - Fox 11 - Los Angeles": "C",
+  "KTVU Fox 2": "C",
+  "The Post Millennial": "R",
+  "KABC - Los Angeles News": "C",
+  "American Wire News": "R",
+  "BizPac Review": "R",
+  "Taipei Times": "LL",
+  "Fast Company": "LL",
+  "The Conversation UK": "C",
+  "HuffPost UK": "NR",
+  "Investors Business Daily": "R",
+  "Inc.com": "C",
+  "Slate": "L",
+  "Digital Trends": "C",
+  "Fox Business": "LR",
+  "The Citizen": "LR",
+  "Armstrong Economics": "R",
+  "Yorkshire Post": "C",
+  "Conservative Review": "R",
+  "WFLD - Fox 32 - Chicago": "C",
+  "Channel 4 News": "NR",
+  "Al-Monitor": "LL",
+  "NDTV": "LR",
+  "Military.com": "C",
+  "Euractiv": "LL",
+  "i News": "LL",
+  "CNA": "C",
+  "SOFREP": "LR",
+  "Defense One": "C",
+  "The Sun": "R",
+  "The US Sun": "R",
+  "The Express Tribune": "C",
+  "Irish Independent": "LR",
+  "Rappler": "LL",
+  "KFGO - 790 AM - Fargo": "LR",
+  "Daily Mirror": "LL",
+  "Off The Press": "R",
+  "Livemint": "C",
+  "MoneyWeek": "NR",
+  "Naked Capitalism": "LL",
+  "Jacobin": "L",
+  "Times of Malta": "C",
+  "The Local France": "LL",
+  "Dawn": "LL",
+  "Android Authority": "NR",
+  "9to5Mac": "NR",
+  "ZDNET": "C",
+  "CNET": "C",
+  "The Hacker News": "NR",
+  "Daily Express": "R",
+  "Belfast Live": "C",
+  "Metro": "LL",
+  "Belfast Telegraph": "NR",
+  "The Sun - Nigeria": "LR",
+  "Guido Fawkes": "R",
+  "The Herald": "LL",
+  "Manchester Evening News": "LL",
+  "Hello Magazine": "C",
+  "Birmingham Mail": "LL",
+  "The Week UK": "L",
+  "9to5Google": "NR",
+  "Mother Jones": "LL",
+  "MacRumors": "NR",
+  "The New American": "R",
+  "Inside Climate News": "LL",
+  "New York Observer": "LR",
+  "Space.com": "S",
+  "Eos": "NR",
+  "How-To Geek": "C",
+  "Oilprice.com": "C",
+  "Medical Xpress": "S",
+  "MarketBeat": "C",
+  "The Next Web": "LL",
+  "The Rio Times": "LR",
+  "CoinDesk": "NR",
+  "The Block": "NR",
+  "Nautilus": "S",
+  "Big Think": "C",
+  "Toledo Blade": "LR",
+  "Mexico News Daily": "LL",
+  "New York Post": "LR",
+  "The Jerusalem Post": "LR",
+  "Mongabay": "LL",
+  "RNZ": "C",
+  "US Top News and Analysis": "LL",
+  "Institute for Government": "P",
+  "Toronto Sun": "R",
+  "This is Money": "LR",
+  "Benzinga": "C",
+  "Kiplinger": "C",
+  "Haaretz": "L",
+  "Derbyshire Live": "C",
+  "DublinLive": "C",
+  "WITI - FOX 6 - Milwaukee": "C",
+  "Bristol Post": "C",
+  "WOFL Fox 35 Orlando": "C",
+  "PlymouthLive": "C",
+  "Latest Science News -- ScienceDaily": "S",
+  "ABC7 New York": "C",
+  "Cointelegraph": "NR",
+  "Forbes": "C",
+  "Freightwaves": "NR",
+  "ONS": "P",
+  "Retail Gazette": "NR",
+  "SecurityWeek": "NR",
+  "ABC7chicago.com": "C",
+  "Indian Express": "LL",
+  "Premium Times": "LL",
+  "UnHerd": "LR",
+  "Powerline": "R",
+  "Mashable": "L",
+  "PCWorld": "NR",
+  "Irish Sun": "R",
+  "Seeking Alpha": "LR",
+  "Money Crashers": "C",
+  "SomersetLive": "C",
+  "Liverpool Echo": "C",
+  "Hull Daily Mail": "C",
+  "North Wales Live": "C",
+  "Gloucestershire Live": "C",
+  "Leicester Mercury": "LR",
+  "Spiked Magazine": "R",
+  "Electrek": "LL",
+  "InsideEVs": "LL",
+  "Motley Fool UK": "NR",
+  "Economic Times": "LR",
+  "Business Insider": "LL",
+  "Resolution Foundation": "NR",
+  "VnExpress International": "NR",
+  "Scroll.in": "LL",
+  "Time": "LL",
+  "Grist": "LL",
+  "Daily Maverick": "C",
+  "Environment + Energy – The Conversation": "C",
+  "The Scotsman": "C",
+  "The Register": "C",
+  "Finextra": "C",
+  "Smithsonian Magazine": "S",
+  "Computer Weekly": "NR",
+  "Tech.eu": "NR",
+  "Page Six": "LR",
+  "WTVT - Fox 13 - Tampa Bay": "C",
+  "Interesting Engineering": "S",
+  "Newstalk ZB": "LR",
+  "Iran International": "NR",
+  "LeedsLive": "C",
+  "Pulse": "NR",
+  "Retail Dive": "C",
+  "WNYW - Fox 5 -New York": "C",
+  "Mental Floss": "C",
+  "WPIX 11": "C",
+  "Winnipeg Free Press": "C",
+  "Las Vegas Review Journal": "LR",
+  "Colorado Springs Gazette": "LR",
+  "Manchester Union leader": "LR",
+  "KUSI-TV": "C",
+  "TechRadar": "NR",
+  "WTTG - Fox 5 - DC": "C",
+  "The Federalist": "R",
+  "Twitchy": "R",
+  "Bearing Arms": "R",
+  "Fortune": "LR",
+  "Newsweek": "LR",
+  "GeekWire": "C",
+  "The Guardian US": "LL",
+  "American Council on Science and Health (ACSH)": "LR",
+  "KSAZ - Fox 10 Phoenix": "C",
+  "Stoke-On-Trent Live": "C",
+  "Universe Today": "S",
+  "Irish Examiner": "LL",
+  "The Bulwark": "LR",
+  "The Conversation": "C",
+  "Hacker News": "C",
+  "MakeUseOf": "C",
+  "Newsbusters": "R",
+  "Organiser": "R",
+  "The Record": "NR",
+  "Glasgow Live": "C",
+  "Villages-News": "LR",
+  "KDFW - Fox 4 - Dallas-Fort Worth": "C",
+  "Williamsport Sun-Gazette": "LR",
+  "Jewish News Syndicate": "LR",
+  "Independent Online": "C",
+  "GOV.UK": "P",
+  "Bangkok Post": "LR",
+  "WAGA - Fox 5 - Atlanta": "C",
+  "We Got This Covered": "C",
+  "Yonhap": "NR",
+  "B92": "R",
+  "Philippine Daily Inquirer": "LL",
+  "Denver Gazette": "LR",
+  "Nation (Kenya)": "LL",
+  "Press Gazette": "C",
+  "Christian Science Monitor": "C",
+  "Politico": "LL",
+  "Politics.co.uk": "LL",
+  "Edinburgh Live": "C",
+  "Marginal Revolution": "LR",
+  "MyLondon": "C",
+  "Carbon Brief": "S",
+  "404 Media": "LL",
+  "Visual Capitalist": "C",
+  "ScienceAlert": "S",
+  "Science News": "S",
+  "New Statesman": "L",
+  "Reason": "LR",
+  "Popular Mechanics": "S",
+  "Foreign Affairs": "C",
+  "STAT": "LL",
+  "Android Police": "NR",
+  "The New Yorker": "L",
+  "The Atlantic": "LL",
+  "WJBK - Fox 2 - Detroit": "C",
+  "The Pour Over": "LR",
+  "Novaya Gazeta Europe": "NR",
+  "ConservativeHome": "LR",
+  "NHS England": "P",
+  "Nursing Times": "NR",
+  "American Institute for Economic Research": "LR",
+  "Physics World": "NR",
+  "cybersecurity | TechCrunch": "LL",
+  "Western Standard": "R",
+  "Construction News": "NR",
+  "Wolf Street": "C",
+  "Supply Chain Dive": "C",
+  "Sifted": "NR",
+  "The Jewish Press": "LR"
+ },
+ "QUESTIONABLE": [
+  "Breitbart",
+  "Economic Times",
+  "Fox News",
+  "GB News",
+  "Hindustan Times",
+  "NDTV",
+  "The Federalist"
+ ],
+ "COVERAGE": {
+  "households-pay-150-licence-fee-regardless-whether": [
+   [
+    "Guido Fawkes",
+    "15 Dec",
+    "https://order-order.com/2026/12/15/burnham-to-create-new-150-bbc-tax-on-every-british-household/",
+    "Burnham to Create New £150 BBC Tax on Every British Household"
+   ],
+   [
+    "Daily Mirror",
+    "16 Dec",
+    "https://www.mirror.co.uk/news/politics/andy-burnham-confirms-bbc-licence-37982115",
+    "Andy Burnham confirms BBC licence fee shake-up for every UK household"
+   ],
+   [
+    "The Express Tribune",
+    "16 Dec",
+    "https://tribune.com.pk/story/2645870/britain-to-make-all-households-pay-150-pounds-a-year-for-bbc",
+    "Britain to make all households pay 150 pounds a year for BBC"
+   ],
+   [
+    "HuffPost UK",
+    "16 Dec",
+    "https://www.huffingtonpost.co.uk/entry/andy-burnham-poll-tax-bbc_uk_6b222b79e4b06df78a836178",
+    "Andy Burnham Accused Of Plotting 'Poll Tax' On Every Household To Pay For BBC"
+   ],
+   [
+    "The Herald",
+    "16 Dec",
+    "https://www.heraldscotland.com/news/26821899.bbc-licence-fee-replaced-150-household-levy/?ref=rss",
+    "Burnham announces new 'fairer' £150 BBC levy as every UK household to pay"
+   ],
+   [
+    "RTÉ News",
+    "16 Dec",
+    "https://www.rte.ie/news/uk/2026/1216/1603065-bbc-licence-fee-levy/",
+    "UK to replace TV licence and BBC to move out of London HQ"
+   ],
+   [
+    "Nottinghamshire Post",
+    "16 Dec",
+    "https://www.nottinghampost.com/news/uk-world-news/andy-burnham-confirms-new-bbc-11281749",
+    "Andy Burnham confirms new 'BBC household levy' everyone will have to pay"
+   ],
+   [
+    "Financial Times",
+    "16 Dec",
+    "https://www.ft.com/content/93285e9e-72e3-44ca-87a7-adbd441e958f?syn-25a6b1a6=1",
+    "Every UK household to pay £150 levy to fund the BBC"
+   ],
+   [
+    "LeedsLive",
+    "16 Dec",
+    "https://www.leeds-live.co.uk/news/celebs-tv/andy-burnham-cuts-bbc-licence-35061557",
+    "Andy Burnham cuts BBC licence fee with all UK households paying £150"
+   ],
+   [
+    "MyLondon",
+    "16 Dec",
+    "https://www.mylondon.news/news/uk-world-news/andy-burnham-announces-every-uk-35061517",
+    "Andy Burnham announces every UK household will pay for the BBC"
+   ],
+   [
+    "Bristol Post",
+    "16 Dec",
+    "https://www.bristolpost.co.uk/news/uk-world-news/andy-burnham-announces-new-compulsory-11281771",
+    "Andy Burnham announces new compulsory payment to fund the BBC"
+   ],
+   [
+    "VnExpress International",
+    "16 Dec",
+    "https://e.vnexpress.net/news/news/uk-govt-proposes-fee-on-all-households-to-fund-bbc-5156881.html",
+    "UK govt proposes fee on all households to fund BBC"
+   ],
+   [
+    "Yorkshire Post",
+    "16 Dec",
+    "https://www.yorkshirepost.co.uk/news/politics/bbc-licence-fee-to-be-replaced-with-discounted-ps150-levy-for-all-households-9509472",
+    "BBC licence fee to be replaced with discounted £150 levy for all households"
+   ],
+   [
+    "BBC News",
+    "16 Dec",
+    "https://www.bbc.co.uk/news/videos/cq99ez2g5g03o?at_medium=RSS&at_campaign=rss",
+    "What does the £150 'household fee' mean for the BBC?"
+   ],
+   [
+    "The Hindu",
+    "16 Dec",
+    "https://www.thehindu.com/news/international/uk-plans-to-charge-every-household-to-fund-bbc/article71822005.ece",
+    "U.K. plans to charge every household to fund BBC"
+   ],
+   [
+    "City AM",
+    "16 Dec",
+    "https://www.cityam.com/all-britons-forced-to-pay-licence-fee-in-bbc-overhaul/",
+    "All Britons forced to pay licence fee in BBC overhaul"
+   ],
+   [
+    "The Conversation UK",
+    "16 Dec",
+    "https://theconversation.com/the-bbc-is-a-vital-public-service-but-the-new-funding-deal-dodges-difficulties-and-leaves-it-to-pick-up-the-tab-298879",
+    "The BBC is a vital public service – but the new funding deal dodges difficulties and leaves it to pick up the tab"
+   ],
+   [
+    "Indian Express",
+    "16 Dec",
+    "https://indianexpress.com/article/world/uk-pm-andy-burnham-replaces-bbc-licence-fee-universal-household-levy-11008746/",
+    "$192 for watching BBC? UK plan to charge every household to fund TV channel, sparks backlash"
+   ],
+   [
+    "i News",
+    "16 Dec",
+    "https://inews.co.uk/news/what-to-know-about-the-new-bbc-levy-that-everyone-will-have-to-pay-4984377",
+    "Burnham’s £150 BBC tax: what to know and the unanswered questions"
+   ],
+   [
+    "The Scotsman",
+    "16 Dec",
+    "https://www.scotsman.com/news/politics/there-will-be-ps100-concession-bbc-licence-fee-says-uk-culture-secretary-9510405",
+    "There will be £100 concession BBC licence fee, says UK Culture Secretary"
+   ],
+   [
+    "Evening Standard",
+    "16 Dec",
+    "https://www.standard.co.uk/news/uk/households-matt-brittin-kemi-badenoch-tv-licence-government-b1309274.html",
+    "Key questions around the new £150 national media licence"
+   ],
+   [
+    "Birmingham Mail",
+    "16 Dec",
+    "https://www.birminghammail.co.uk/news/midlands-news/tv-licensing-confirms-households-can-35063997",
+    "TV Licensing confirms households can cancel for 'refund' ahead of new £150 fee"
+   ],
+   [
+    "The Week UK",
+    "16 Dec",
+    "https://theweek.com/media/bbc-flat-fee-a-miscalculation-for-labour",
+    "BBC flat fee: a miscalculation for Labour?"
+   ],
+   [
+    "The New York Times",
+    "16 Dec",
+    "https://www.nytimes.com/2026/12/16/world/europe/uk-bbc-licence-fee-funding-levy-burnham.html",
+    "UK Announces New Household Fee for BBC as Viewers Head Elsewhere"
+   ],
+   [
+    "MoneyWeek",
+    "16 Dec",
+    "https://moneyweek.com/personal-finance/tv-licence-fee-lisa-nandy",
+    "Millions of households will pay a £150 levy to fund the BBC – whether you watch it or not"
+   ],
+   [
+    "GB News",
+    "16 Dec",
+    "https://www.gbnews.com/politics/disgusting-britons-rage-over-andy-burnham-s-bbc-licence-fee-plans",
+    "'Disgusting!' Britons rage over Andy Burnham's BBC licence fee plans"
+   ],
+   [
+    "The Guardian",
+    "16 Dec",
+    "https://www.theguardian.com/media/2026/dec/16/beyond-licence-fee-five-key-reforms-proposed-bbc-future",
+    "Beyond the licence fee: five key measures proposed for the BBC’s future"
+   ],
+   [
+    "The Sun",
+    "16 Dec",
+    "https://www.thesun.co.uk/news/41413559/bbc-fee-snoopers-data/",
+    "BBC snoopers’ army to crack down on Brits who don’t pay new licence fee using YOUR personal data handed over by No10"
+   ],
+   [
+    "Daily Express",
+    "16 Dec",
+    "https://www.express.co.uk/news/uk/2274853/bbc-move-out-London-tv-licence",
+    "BBC forced to move out of London following £150 TV licence bombshell"
+   ],
+   [
+    "Channel 4 News",
+    "16 Dec",
+    "https://www.channel4.com/news/how-the-government-could-force-you-to-pay-a-150-for-the-bbc",
+    "How the government could force you to pay a £150 for the BBC"
+   ],
+   [
+    "Slashdot",
+    "16 Dec",
+    "https://news.slashdot.org/story/26/12/16/1945225/uk-plans-to-charge-every-household-to-fund-the-bbc?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+    "UK Plans To Charge Every Household To Fund the BBC"
+   ],
+   [
+    "Wales Online",
+    "16 Dec",
+    "https://www.walesonline.co.uk/news/uk-news/universal-licence-rescue-bbc-see-35066905",
+    "Universal licence to rescue BBC will see almost 4m more households paying fee"
+   ],
+   [
+    "Hindustan Times",
+    "17 Dec",
+    "https://www.hindustantimes.com/world-news/britain-inventor-of-the-licence-fee-abandons-it-to-fund-the-bbc-101797475266180.html",
+    "Britain, inventor of the licence fee, abandons it to fund the BBC"
+   ],
+   [
+    "Al Jazeera English",
+    "17 Dec",
+    "https://www.aljazeera.com/economy/2026/12/17/bbc-to-be-funded-by-all-uk-households-under-reduced-tv-licence-fee?traffic_source=rss",
+    "BBC to be funded by all UK households under reduced TV licence fee"
+   ]
+  ],
+  "israel-inadvertently-kills-four-un-peacekeepers-strike": [
+   [
+    "The Jerusalem Post",
+    "16 Dec",
+    "https://www.jpost.com/middle-east/article-918425",
+    "IDF shell mistakenly strikes UN outpost on Mount Hermon in Syria, killing four"
+   ],
+   [
+    "Haaretz",
+    "16 Dec",
+    "https://www.haaretz.com/israel-news/2026-12-16/ty-article/.premium/four-un-peacekeepers-killed-by-accidental-idf-artillery-fire-in-southern-syria/000001a2-7f4e-d04e-adbf-7f5f0c280000",
+    "Four UN peacekeepers killed by accidental IDF artillery fire in southern Syria"
+   ],
+   [
+    "Jewish News Syndicate",
+    "16 Dec",
+    "https://www.jns.org/news/israel-news/syria-idf-offers-assistance-after-errant-shell-hits-un-facility",
+    "Lapid offers condolences to Nepal after errant IDF shell kills peacekeepers"
+   ],
+   [
+    "Bloomberg",
+    "16 Dec",
+    "https://www.bloomberg.com/news/articles/2026-12-16/israel-accidently-kills-two-nepalese-un-peacekeepers-in-syria",
+    "Israel Accidentally Kills 4 UN Peacekeepers in South Syria"
+   ],
+   [
+    "RTÉ News",
+    "16 Dec",
+    "https://www.rte.ie/news/world/2026/1216/1603162-un-syria-peacekeepers/",
+    "Four UN peacekeepers killed in Syria after Israeli strike"
+   ],
+   [
+    "Dawn",
+    "16 Dec",
+    "https://www.dawn.com/news/2051679/israeli-strike-kills-2-nepalese-peacekeepers-at-un-facility-in-syria-injures-12-others",
+    "Israeli strike kills 2 Nepalese peacekeepers at UN facility in Syria, injures 12 others"
+   ],
+   [
+    "The Journal",
+    "16 Dec",
+    "https://www.thejournal.ie/un-peacekeepers-killed-syria-nepalese-nepal-undof-7261306-Dec2026/",
+    "Two UN peacekeepers killed following Israel Defence Forces shelling of their position in Syria"
+   ],
+   [
+    "Hindustan Times",
+    "16 Dec",
+    "https://www.hindustantimes.com/world-news/israeli-shelling-kills-3-nepali-un-peacekeepers-in-syria-indian-soldiers-safe-101797443235545.html",
+    "Israeli shelling kills 3 Nepali UN peacekeepers in Syria; Indian soldiers safe"
+   ],
+   [
+    "Belfast Telegraph",
+    "16 Dec",
+    "https://www.belfasttelegraph.co.uk/news/world-news/israeli-artillery-hits-un-facility-in-syria-killing-four-nepalese-peacekeepers/a/166291876.html",
+    "Israeli artillery hits UN facility in Syria killing four Nepalese peacekeepers"
+   ],
+   [
+    "Al-Monitor",
+    "16 Dec",
+    "https://www.al-monitor.com/originals/2026/12/israel-voices-regret-after-forces-kill-4-un-peacekeepers-syria",
+    "Israel voices regret after forces kill 4 UN peacekeepers in Syria"
+   ],
+   [
+    "The Straits Times",
+    "16 Dec",
+    "https://www.straitstimes.com/world/middle-east/us-seeks-to-revive-syria-israel-talks-after-change-of-israeli-government",
+    "US seeks to revive Syria-Israel talks after change of Israeli government"
+   ],
+   [
+    "Euronews",
+    "16 Dec",
+    "https://www.euronews.com/2026/12/16/israeli-strike-on-un-site-in-syria-kills-two-nepalese-peacekeepers-and-injures-a-dozen-oth",
+    "Israeli strike on UN site in Syria kills three Nepalese peacekeepers and injures a dozen others"
+   ],
+   [
+    "Daily Caller",
+    "16 Dec",
+    "https://dailycaller.com/2026/12/16/israeli-military-kills-four-peacekeepers-syria-united-nation-nepal",
+    "Israeli Military Kills Four UN Peacekeepers In Southern Syria"
+   ],
+   [
+    "Military.com",
+    "16 Dec",
+    "https://www.military.com/israeli-artillery-hits-a-un-facility-in-syria-killing-2-nepalese-peacekeepers",
+    "Israeli Artillery Hits a UN Facility in Syria, Killing 2 Nepalese Peacekeepers"
+   ],
+   [
+    "France 24",
+    "16 Dec",
+    "https://www.france24.com/en/middle-east/20261216-israeli-says-military-inadvertently-hit-un-post-in-syria-killing-two-peacekeepers",
+    "🔴 Israeli military 'inadvertently' hit UN post in Syria, killing four peacekeepers"
+   ],
+   [
+    "The Guardian",
+    "16 Dec",
+    "https://www.theguardian.com/world/2026/dec/16/israel-kills-two-un-peacekeepers-southern-syria",
+    "Israel ‘inadvertently’ kills four UN peacekeepers in strike in southern Syria"
+   ],
+   [
+    "The New York Times",
+    "16 Dec",
+    "https://www.nytimes.com/2026/12/16/world/middleeast/israel-un-peacekeepers-syria.html",
+    "Israeli Fire Kills Four Peacekeepers in Southern Syria, U.N. Says"
+   ],
+   [
+    "Fox News",
+    "16 Dec",
+    "https://www.foxnews.com/world/israeli-forces-fire-syria-compound-by-mistake-killing-four-un-peacekeepers",
+    "Israeli forces fire into Syria compound 'by mistake,' killing four UN peacekeepers"
+   ],
+   [
+    "Washington Post",
+    "16 Dec",
+    "https://www.washingtonpost.com/world/2026/12/16/israeli-military-says-it-inadvertently-struck-un-facility-syria/",
+    "Four peacekeepers killed by Israeli strike on U.N. facility in Syria"
+   ],
+   [
+    "Al Jazeera English",
+    "17 Dec",
+    "https://www.aljazeera.com/video/newsfeed/2026/12/17/outrage-after-israeli-strike-on-un-facility-in-syria-kills-four?traffic_source=rss",
+    "Outrage after Israeli strike on UN facility in Syria kills four"
+   ],
+   [
+    "NDTV",
+    "17 Dec",
+    "https://www.ndtv.com/india-news/india-condemns-israeli-strike-that-killed-4-un-peacekeepers-calls-for-probe-12475597#publisher=newsstand",
+    "India Condemns Israeli Strike That Killed 4 UN Peacekeepers, Calls For Probe"
+   ],
+   [
+    "Indian Express",
+    "17 Dec",
+    "https://indianexpress.com/article/world/un-peacekeepers-killed-israeli-strike-golan-heights-southern-syria-11009240/",
+    "Four Nepali UN peacekeepers killed in Israeli strike in southern Syria"
+   ],
+   [
+    "The Hindu",
+    "17 Dec",
+    "https://www.thehindu.com/news/national/india-condemns-accidental-israeli-strike-on-un-post-in-syria-three-nepalese-personnel-killed/article71825420.ece",
+    "India condemns ‘accidental’ Israeli strike on UN post in Syria; three Nepalese personnel killed"
+   ],
+   [
+    "7NEWS",
+    "17 Dec",
+    "https://7news.com.au/news/world/two-nepalese-peacekeepers-killed-12-wounded-after-israeli-artillery-shell-struck-un-facility-in-syria-c-23311949",
+    "Two Nepalese peacekeepers killed, 12 wounded after Israeli artillery shell struck UN facility in Syria"
+   ],
+   [
+    "Independent Online",
+    "17 Dec",
+    "https://iol.co.za/news/world/2026-12-17-israeli-strike-in-southern-syria-kills-two-nepalese-un-peacekeepers-injures-12/",
+    "Israeli strike in southern Syria kills two Nepalese UN peacekeepers, injures 12"
+   ],
+   [
+    "CNBC",
+    "17 Dec",
+    "https://www.cnbc.com/2026/12/17/israel-strike-un-syria-nepal.html",
+    "Israeli strike kills at least four Nepalese peacekeepers at UN facility in Syria"
+   ],
+   [
+    "KFGO - 790 AM - Fargo",
+    "17 Dec",
+    "https://kfgo.com/2026/12/16/nepal-calls-for-investigation-of-deadly-israeli-strike-on-un-peacekeepers-in-syria/",
+    "Nepal calls for investigation of deadly Israeli strike on UN peacekeepers in Syria"
+   ],
+   [
+    "BBC News",
+    "17 Dec",
+    "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
+    "Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says"
+   ]
+  ],
+  "andy-burnham-10-plan-fix-britain-get": [
+   [
+    "The Guardian",
+    "15 Dec",
+    "https://www.theguardian.com/society/2026/dec/15/burnham-ai-uk-public-services-economy-nhs-councils-schools-technology",
+    "Burnham plans to embed AI across UK public services and economy"
+   ],
+   [
+    "The Week UK",
+    "15 Dec",
+    "https://theweek.com/politics/does-britain-have-the-patience-for-burnhams-10-year-plan",
+    "Does Britain have the patience for Burnham’s 10-year plan?"
+   ],
+   [
+    "MoneyWeek",
+    "16 Dec",
+    "https://moneyweek.com/economy/news/live/burnham-set-out-10-year-plan",
+    "Live: Andy Burnham to set out his 10-year plan – what could it mean for you and your money?"
+   ],
+   [
+    "Daily Express",
+    "16 Dec",
+    "https://www.express.co.uk/news/politics/2274748/andy-burnham-wont-rule-out",
+    "Andy Burnham won't rule out 'serious cuts' in long awaited 10-year plan"
+   ],
+   [
+    "Bloomberg",
+    "16 Dec",
+    "https://www.bloomberg.com/news/articles/2026-12-16/burnham-vows-tough-decisions-in-plan-to-shape-uk-s-next-decade",
+    "Burnham Vows Tough Decisions to Shape UK’s Next Decade"
+   ],
+   [
+    "Evening Standard",
+    "16 Dec",
+    "https://www.standard.co.uk/news/politics/prime-minister-burnham-westminster-b1309304.html",
+    "Burnham: 10-year plan will feature spending cuts to pay for major overhauls"
+   ],
+   [
+    "Daily Mirror",
+    "16 Dec",
+    "https://www.mirror.co.uk/news/politics/andy-burnham-ten-year-plan-37982144",
+    "Andy Burnham insists 10-year plan will 'give Britain direction' - but won't duck tough choices"
+   ],
+   [
+    "City AM",
+    "16 Dec",
+    "https://www.cityam.com/exclusive-burnhams-10-year-plan-will-make-invest-now-save-later-pitch/",
+    "Exclusive: Burnham’s 10-year plan will make ‘invest now, save later’ pitch"
+   ],
+   [
+    "GB News",
+    "16 Dec",
+    "https://www.gbnews.com/politics/andy-burnham-10-year-plan-migration-ultimatum",
+    "Andy Burnham to unveil 10-year plan for power as PM hit with migration ultimatum"
+   ],
+   [
+    "Financial Times",
+    "16 Dec",
+    "https://www.ft.com/content/37cfb266-5e55-4d70-aed8-5aa3b8fd40fa?syn-25a6b1a6=1",
+    "Burnham to put welfare reform at heart of his 10-year plan for Britain"
+   ],
+   [
+    "Belfast Telegraph",
+    "16 Dec",
+    "https://www.belfasttelegraph.co.uk/news/uk/burnham-aiming-to-restore-belief-but-ready-to-make-cuts-to-fund-10-year-plan/a/166308898.html",
+    "Burnham aiming to ‘restore belief’ but ready to make cuts to fund 10-year plan"
+   ],
+   [
+    "BBC News",
+    "16 Dec",
+    "https://www.bbc.co.uk/news/articles/cwjd7m7kyke9o?at_medium=RSS&at_campaign=rss",
+    "Burnham to unveil 10-year plan to 'put power back into people's hands'"
+   ],
+   [
+    "Manchester Evening News",
+    "16 Dec",
+    "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/andy-burnham-says-much-awaited-35066009",
+    "Andy Burnham says much-awaited 10-year plan for Britain - 'made in Manchester' - will 'restore belief that tomorrow can be better'"
+   ],
+   [
+    "Japan Times",
+    "16 Dec",
+    "https://www.japantimes.co.jp/news/2026/12/17/world/politics/burnham-decisions-uk-decade/",
+    "Burnham hints 10-year plan for U.K. may be funded through spending cuts"
+   ],
+   [
+    "The Hindu",
+    "17 Dec",
+    "https://www.thehindu.com/news/international/pm-burnhams-10-year-plan-to-reset-britain/article71825508.ece",
+    "PM Burnham to unveil 10-year plan ‘to reset’ Britain"
+   ],
+   [
+    "Washington's Top News (WTOP)",
+    "17 Dec",
+    "https://wtop.com/world/2026/12/andy-burnham-has-a-10-year-plan-to-fix-britain-but-might-not-get-a-decade-to-enact-it/",
+    "Andy Burnham has a 10-year plan to fix Britain but might not get a decade to enact it"
+   ]
+  ],
+  "elon-musk-announces-plan-gift-spacex-shares": [
+   [
+    "Fox Business",
+    "16 Dec",
+    "https://www.foxbusiness.com/markets/musk-gives-update-spacex-shares-trump-accounts",
+    "Musk gives update on SpaceX shares for Trump Accounts"
+   ],
+   [
+    "KFGO - 790 AM - Fargo",
+    "17 Dec",
+    "https://kfgo.com/2026/12/16/spacex-eases-musk-lock-up-restrictions-so-he-can-fund-child-trump-accounts/",
+    "SpaceX says Musk can gift shares to kids’ Trump Accounts after Goldman Sach waiver"
+   ],
+   [
+    "CNA",
+    "17 Dec",
+    "https://www.channelnewsasia.com/business/spacex-says-musk-can-gift-shares-kids-trump-accounts-after-goldman-sach-waiver-6722236",
+    "SpaceX says Musk can gift shares to kids' Trump Accounts after Goldman Sach waiver"
+   ],
+   [
+    "Investing.com",
+    "17 Dec",
+    "https://www.investing.com/news/stock-market-news/spacex-eases-musk-lockup-restrictions-so-he-can-fund-child-trump-accounts-5091600",
+    "SpaceX says Musk can gift shares to kids’ Trump Accounts after Goldman Sach waiver"
+   ],
+   [
+    "Bloomberg",
+    "17 Dec",
+    "https://www.bloomberg.com/news/articles/2026-12-17/elon-musk-spacex-lock-up-waiver-stock-every-us-child",
+    "Musk Gets SpaceX Lock-Up Waiver to Give Stock to Every US Child"
+   ]
+  ],
+  "commerce-secretary-lutnick-testifying-hostile-senate-seeking": [
+   [
+    "Political Wire",
+    "15 Dec",
+    "https://politicalwire.com/2026/12/15/lutnick-blames-biden/",
+    "Lutnick Blames Biden"
+   ],
+   [
+    "CNET",
+    "15 Dec",
+    "https://www.youtube.com/watch?v=a_X5wcBAinw",
+    "Nvidia AI Chip Senate Hearing: Commerce Secretary Testifies in Oversight of U.S. Export Controls"
+   ],
+   [
+    "Decrypt",
+    "15 Dec",
+    "https://decrypt.co/385210/nvidia-halts-shipments-china-ai-chips",
+    "Nvidia Halts Shipments to China of AI Chips It Is Legally Allowed to Sell"
+   ],
+   [
+    "Politico",
+    "15 Dec",
+    "https://www.politico.com/live-updates/2026/12/15/congress/howard-lutnick-hearing-executive-privilege-01212594",
+    "GOP senators chafe at potential restrictions on Lutnick testimony"
+   ],
+   [
+    "Hindustan Times",
+    "16 Dec",
+    "https://www.hindustantimes.com/world-news/us-news/howard-lutnick-defends-commerce-departments-chip-enforcement-record-ahead-of-senate-hearing-101797403953070.html",
+    "Howard Lutnick defends Commerce Department's chip enforcement record ahead of Senate hearing"
+   ],
+   [
+    "Financial Times",
+    "16 Dec",
+    "https://www.ft.com/content/7113f4f7-7e41-493f-be6a-20a53878bc6b?syn-25a6b1a6=1",
+    "Howard Lutnick: Trump’s hard-charging dealmaker in the hot seat over Nvidia"
+   ],
+   [
+    "The Information",
+    "16 Dec",
+    "https://www.theinformation.com/articles/lutnicks-ai-gatekeeping-faces-senate-scrutiny-week",
+    "Lutnick’s AI Gatekeeping Faces Senate Scrutiny This Week"
+   ],
+   [
+    "The Hill",
+    "16 Dec",
+    "https://thehill.com/homenews/administration/6284850-lutnick-demands-retractions-lawyer-comments/",
+    "Lutnick threatens lawyer with ‘cease & desist’ for comments on Nvidia scandal"
+   ],
+   [
+    "NewsNation",
+    "16 Dec",
+    "https://www.newsnationnow.com/politics/howard-lutnick-nvidia-investigation/",
+    "Why is Commerce Secretary Lutnick involved in the Nvidia investigation?"
+   ],
+   [
+    "Benzinga",
+    "16 Dec",
+    "https://www.benzinga.com/analyst-stock-ratings/analyst-color/26/12/64224283/jensen-huang-gets-credible-framework-to-defend-from-howard-lutnick-dan-ives-on-what-could-happen-next",
+    "Jensen Huang Gets ‘Credible Framework to Defend’ from Howard Lutnick: Dan Ives on What Could Happen Next"
+   ],
+   [
+    "PBS NewsHour",
+    "16 Dec",
+    "https://www.pbs.org/newshour/politics/watch-live-lutnick-faces-senate-questioning-on-oversight-of-nvidia-chip-exports-to-china",
+    "WATCH LIVE: Lutnick faces Senate questioning on oversight of Nvidia chip exports to China"
+   ],
+   [
+    "CNBC",
+    "16 Dec",
+    "https://www.cnbc.com/2026/12/16/howard-lutnick-testimony-senate-nvidia-chips.html",
+    "Howard Lutnick will testify Thursday. He's already started answering questions"
+   ],
+   [
+    "Bloomberg",
+    "16 Dec",
+    "https://www.bloomberg.com/news/videos/2026-12-16/lutnick-hearing-to-put-china-chip-policy-under-in-focus-video",
+    "Lutnick Senate Hearing to Put China Chip Policy in Focus"
+   ],
+   [
+    "CBS News",
+    "16 Dec",
+    "https://www.cbsnews.com/video/121626-cbs-evening-news/",
+    "12/16: CBS Evening News"
+   ],
+   [
+    "The Straits Times",
+    "16 Dec",
+    "https://www.straitstimes.com/world/united-states/lutnick-strikes-combative-tone-ahead-of-hearing-on-nvidia-chips",
+    "Lutnick strikes combative tone ahead of hearing on Nvidia chips"
+   ],
+   [
+    "NBC News",
+    "17 Dec",
+    "https://www.nbcnews.com/business/economy/lutnick-senate-hearing-commerce-nvidia-scandal-rcna615008",
+    "Lutnick to face tough questions as Nvidia scandal threatens Trump’s second-term"
+   ],
+   [
+    "Techmeme",
+    "17 Dec",
+    "https://www.techmeme.com/261216/p72#a261216p72",
+    "Sources: Howard Lutnick did little in response to a March warning from staff that billions of dollars of Nvidia chips were being illegally diverted to China (Wall Street Journal)"
+   ],
+   [
+    "BBC News",
+    "17 Dec",
+    "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo?at_medium=RSS&at_campaign=rss",
+    "The key questions US Commerce Secretary Lutnick could face over Nvidia scandal"
+   ],
+   [
+    "Off The Press",
+    "17 Dec",
+    "https://offthepress.com/r/194523?c=rss",
+    "Commerce Secretary Lutnick faces bipartisan grilling over alleged export failures that let Nvidia chips reach China"
+   ],
+   [
+    "Winnipeg Free Press",
+    "17 Dec",
+    "https://www.winnipegfreepress.com/arts-and-life/life/sci-tech/2026/12/17/commerce-secretary-lutnick-is-testifying-to-a-hostile-senate-seeking-answers-on-nvidia",
+    "Commerce Secretary Lutnick is testifying to a hostile Senate seeking answers on Nvidia"
+   ],
+   [
+    "Washington's Top News (WTOP)",
+    "17 Dec",
+    "https://wtop.com/national/2026/12/commerce-secretary-lutnick-is-testifying-to-a-hostile-senate-seeking-answers-on-nvidia/",
+    "Commerce Secretary Lutnick is testifying to a hostile Senate seeking answers on Nvidia"
+   ]
+  ],
+  "eu-india-formally-sign-mother-trade-deals": [
+   [
+    "Euronews",
+    "15 Dec",
+    "https://www.euronews.com/2026/12/15/us-and-india-sign-trade-deal-worth-at-least-500-billion-on-sidelines-of-g20-summit",
+    "US and India sign trade deal worth 'at least $500 billion' on sidelines of G20 summit"
+   ],
+   [
+    "Scroll.in",
+    "15 Dec",
+    "https://scroll.in/latest/1097751/trade-deal-opaque-in-content-heavily-in-favour-of-us-says-congress?utm_source=rss&utm_medium=public",
+    "Trade deal opaque, heavily favours US, says Congress"
+   ],
+   [
+    "DW News",
+    "15 Dec",
+    "https://www.dw.com/en/india-eu-trade-deal-the-real-test-begins-for-indian-firms/a-80229748?maca=en-rss-en-world-4025-xml-mrss",
+    "India-EU trade deal: The real test begins for Indian firms"
+   ],
+   [
+    "The Hindu",
+    "15 Dec",
+    "https://www.thehindu.com/news/national/india-us-ink-historic-trade-deal-in-presence-of-pm-modi-president-trump/article71815682.ece",
+    "India, U.S. announce ‘substantial conclusion’ of interim trade deal"
+   ],
+   [
+    "Euractiv",
+    "16 Dec",
+    "https://www.rapporteur.com/news/modi-in-brussels-the-cost-of-getting-a-deal-with-india/",
+    "Modi in Brussels: The cost of an EU-India trade deal"
+   ],
+   [
+    "MercoPress",
+    "16 Dec",
+    "https://en.mercopress.com/2026/12/16/brazil-and-india-increase-bilateral-trade-and-celebrate-80-years-of-diplomatic-relations?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+    "Brazil and India increase bilateral trade and celebrate 80 years of diplomatic relations"
+   ],
+   [
+    "India Today",
+    "16 Dec",
+    "https://www.indiatoday.in/diu/story/india-eu-trade-deal-tariff-cuts-carbon-tax-indian-steel-3062305-2026-12-16?utm_source=rss",
+    "India-EU trade deal: What India gets, and what it doesn't"
+   ],
+   [
+    "Economic Times",
+    "16 Dec",
+    "https://economictimes.indiatimes.com/news/economy/foreign-trade/india-eu-mother-of-all-trade-deals-explained-in-10-points/articleshow/136795890.cms",
+    "India-EU trade deal explained in 10 pts"
+   ],
+   [
+    "Dawn",
+    "16 Dec",
+    "https://www.dawn.com/news/2051683/eu-india-formally-sign-mother-of-all-trade-deals",
+    "EU, India formally sign 'mother of all' trade deals"
+   ],
+   [
+    "Bloomberg",
+    "16 Dec",
+    "https://www.bloomberg.com/news/videos/2026-12-16/india-eu-sign-trade-pact-in-shift-away-from-trump-video",
+    "India, EU Sign Trade Pact in Shift Away From Trump"
+   ],
+   [
+    "France 24",
+    "16 Dec",
+    "https://www.france24.com/en/eu-india-sign-mother-of-all-trade-deals",
+    "EU, India sign 'mother of all trade deals'"
+   ],
+   [
+    "NDTV",
+    "16 Dec",
+    "https://www.ndtv.com/world-news/eu-chief-says-india-has-key-role-in-pushing-russia-toward-peace-in-ukraine-12475078#publisher=newsstand",
+    "European Council Chief Says India Can Help Push Russia To End Ukraine War"
+   ],
+   [
+    "Greek Reporter",
+    "17 Dec",
+    "https://greekreporter.com/2026/12/17/eu-india-deal-free-trade-benefits-greece/",
+    "Historic EU-India Free Trade Deal Secures Major Benefits for Greece"
+   ],
+   [
+    "Organiser",
+    "17 Dec",
+    "https://organiser.org/2026/12/17/433015/international/india-eu-sign-historic-fta-in-presence-of-pm-modi-eu-council-president-antonio-costa-commission-head-von-der-leyen/",
+    "India & EU sign historic FTA in presence of PM Modi, EU Council President Antonio Costa & Commission head von der Leyen"
+   ],
+   [
+    "Al Jazeera English",
+    "17 Dec",
+    "https://www.aljazeera.com/video/newsfeed/2026/12/17/india-and-eu-sign-trade-deal-covering-2-billion-people?traffic_source=rss",
+    "India and EU sign trade deal covering 2 billion people"
+   ]
+  ],
+  "porter-pilots-reach-deal-airline-averting-strike": [
+   [
+    "Toronto Sun",
+    "16 Dec",
+    "https://torontosun.com/news/national/porter-airlines-pilots-continue-talks-labour-disruption-looms",
+    "Porter Airlines, pilots union reach tentative deal ahead of strike deadline"
+   ],
+   [
+    "The Globe and Mail",
+    "17 Dec",
+    "https://www.theglobeandmail.com/canada/article-porter-pilots-reach-deal-with-airline-averting-strike/",
+    "Porter pilots reach tentative deal with airline, averting strike"
+   ],
+   [
+    "CityNews Toronto",
+    "17 Dec",
+    "https://toronto.citynews.ca/2026/12/16/porter-pilots-reach-deal-with-airline-averting-strike/",
+    "Porter pilots reach deal with airline, averting strike"
+   ],
+   [
+    "CityNews Edmonton",
+    "17 Dec",
+    "https://edmonton.citynews.ca/2026/12/16/porter-pilots-reach-deal-with-airline-averting-strike/",
+    "Porter pilots reach deal with airline, averting strike"
+   ],
+   [
+    "CityNews Halifax",
+    "17 Dec",
+    "https://halifax.citynews.ca/2026/12/16/porter-pilots-reach-deal-with-airline-averting-strike/",
+    "Porter pilots reach deal with airline, averting strike"
+   ],
+   [
+    "CityNews Vancouver",
+    "17 Dec",
+    "https://vancouver.citynews.ca/2026/12/16/porter-pilots-reach-deal-with-airline-averting-strike/",
+    "Porter pilots reach deal with airline, averting strike"
+   ],
+   [
+    "CityNews - Winnipeg",
+    "17 Dec",
+    "https://winnipeg.citynews.ca/2026/12/16/porter-pilots-reach-deal-with-airline-averting-strike/",
+    "Porter pilots reach deal with airline, averting strike"
+   ],
+   [
+    "CityNews Montreal",
+    "17 Dec",
+    "https://montreal.citynews.ca/2026/12/16/porter-pilots-reach-deal-with-airline-averting-strike/",
+    "Porter pilots reach deal with airline, averting strike"
+   ],
+   [
+    "CityNews Kitchener",
+    "17 Dec",
+    "https://kitchener.citynews.ca/2026/12/16/porter-pilots-reach-deal-with-airline-averting-strike/",
+    "Porter pilots reach deal with airline, averting strike"
+   ],
+   [
+    "CityNews Ottawa",
+    "17 Dec",
+    "https://ottawa.citynews.ca/2026/12/16/porter-pilots-reach-deal-with-airline-averting-strike/",
+    "Porter pilots reach deal with airline, averting strike"
+   ],
+   [
+    "CityNews Calgary",
+    "17 Dec",
+    "https://calgary.citynews.ca/2026/12/16/porter-pilots-reach-deal-with-airline-averting-strike/",
+    "Porter pilots reach deal with airline, averting strike"
+   ],
+   [
+    "Global News",
+    "17 Dec",
+    "https://globalnews.ca/news/12195956/porter-airlines-pilots-tentative-agreement-strike-averted/",
+    "Porter Airlines pilots reach tentative agreement with company, averting possible strike"
+   ]
+  ],
+  "senate-advances-chinese-car-ban-sending-bill": [
+   [
+    "Bloomberg",
+    "16 Dec",
+    "https://www.bloomberg.com/news/articles/2026-12-16/senate-passes-chinese-car-ban-setting-up-final-vote-in-house",
+    "Senate Passes Chinese Car Ban, Setting Up Final House Vote"
+   ],
+   [
+    "Politico",
+    "17 Dec",
+    "https://www.politico.com/live-updates/2026/12/16/congress/senate-chinese-car-ban-01217124",
+    "Senate passes Chinese car ban, sends to House"
+   ],
+   [
+    "CNBC",
+    "17 Dec",
+    "https://www.cnbc.com/2026/12/16/connected-vehicle-security-act-china-cars.html",
+    "Senate passes bill banning Chinese automakers in U.S. through at least 2042"
+   ],
+   [
+    "Forbes",
+    "17 Dec",
+    "https://www.forbes.com/sites/antoniopequenoiv/2026/12/16/senate-passes-sweeping-ban-on-chinese-cars-ahead-of-house-vote/",
+    "Senate Passes Sweeping Ban On Chinese Cars Ahead Of House Vote"
+   ],
+   [
+    "Gizmodo",
+    "17 Dec",
+    "https://gizmodo.com/senate-passes-its-own-version-of-chinese-car-ban-2000853689",
+    "Senate Passes Its Own Version of Chinese Car Ban"
+   ],
+   [
+    "Washington Examiner",
+    "17 Dec",
+    "https://www.washingtonexaminer.com/news/senate/4837202/senate-advances-chinese-car-ban-bill/",
+    "Senate advances Chinese car ban, sending bill back to House"
+   ],
+   [
+    "Off The Press",
+    "17 Dec",
+    "https://offthepress.com/r/194504?c=rss",
+    "Senate advances Chinese car ban, sending bill back to House"
+   ],
+   [
+    "Engadget",
+    "17 Dec",
+    "https://www.engadget.com/2348861/senate-approves-ban-on-cars-made-by-chinese-automakers/",
+    "US Senate approves ban on cars made by Chinese automakers"
+   ],
+   [
+    "The Straits Times",
+    "17 Dec",
+    "https://www.straitstimes.com/world/united-states/us-senate-passes-ban-on-chinese-cars-through-at-least-2042",
+    "US Senate passes ban on Chinese cars through at least 2042"
+   ]
+  ],
+  "adobe-introduces-kill-switch-generative-ai-photoshop": [
+   [
+    "TechCrunch",
+    "16 Dec",
+    "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/",
+    "Adobe will let Photoshop and Lightroom users turn off generative AI"
+   ],
+   [
+    "The Verge",
+    "16 Dec",
+    "https://www.theverge.com/tech/1057449/adobe-photoshop-lightroom-disable-generative-ai",
+    "Photoshop and Lightroom will let you disable generative AI"
+   ],
+   [
+    "Digital Trends",
+    "16 Dec",
+    "https://www.digitaltrends.com/computing/adobe-photoshop-lightroom-ai-kill-switch/",
+    "Adobe is giving you a kill switch to stop AI features in Photoshop and Lightroom"
+   ],
+   [
+    "Engadget",
+    "16 Dec",
+    "https://www.engadget.com/2348144/adobe-photoshop-has-an-ai-killswitch/",
+    "Adobe Photoshop now has an AI killswitch for those who just don't want it"
+   ],
+   [
+    "TechRadar",
+    "16 Dec",
+    "https://www.techradar.com/computing/creative-software/while-tech-companies-are-busy-forcing-ai-into-everything-adobe-just-gave-photoshop-users-an-ai-off-switch",
+    "Adobe is letting you turn it off AI in Photoshop"
+   ],
+   [
+    "The Next Web",
+    "16 Dec",
+    "https://thenextweb.com/news/adobe-photoshop-lightroom-turn-off-generative-ai-setting",
+    "Adobe lets Photoshop and Lightroom users switch off all generative AI"
+   ],
+   [
+    "PCWorld",
+    "16 Dec",
+    "https://www.pcworld.com/article/3315310/photoshops-new-ai-off-switch-just-feels-performative.html",
+    "Photoshop’s new AI ‘off switch’ just feels performative"
+   ],
+   [
+    "Inc.com",
+    "16 Dec",
+    "https://www.inc.com/jason-aten/adobe-faced-intense-backlash-for-forcing-ai-into-photoshop-now-you-can-turn-it-off/91457107",
+    "Adobe Faced Intense Backlash for Forcing AI Into Photoshop. Now You Can Turn It Off"
+   ],
+   [
+    "MacRumors",
+    "16 Dec",
+    "https://www.macrumors.com/2026/12/16/adobe-disable-generative-ai/",
+    "Photoshop and Lightroom Now Let You Disable Generative AI"
+   ],
+   [
+    "CNET",
+    "17 Dec",
+    "https://www.cnet.com/tech/generative-ai-adobe-added-off-switch-photoshop-and-lightroom/",
+    "Tired of Generative AI? Adobe Just Added an Off Switch to Photoshop and Lightroom"
+   ]
+  ],
+  "milwaukee-weather-snow-thursday": [
+   [
+    "WITI - FOX 6 - Milwaukee",
+    "15 Dec",
+    "https://www.fox6now.com/weather/milwaukee-weather-forecast-today-121526",
+    "Milwaukee Weather: Snow on Thursday"
+   ],
+   [
+    "WFLD - Fox 32 - Chicago",
+    "16 Dec",
+    "https://www.fox32chicago.com/weather/chicago-weather-another-round-snow-looms-before-weekend-warmup",
+    "Chicago weather: Another round of snow looms before weekend warmup"
+   ],
+   [
+    "WTTG - Fox 5 - DC",
+    "16 Dec",
+    "https://www.fox5dc.com/news/seasons-first-measurable-snow-falls-western-marylands-deep-creek",
+    "Season's first measurable snow falls in western Maryland's Deep Creek"
+   ],
+   [
+    "WJBK - Fox 2 - Detroit",
+    "16 Dec",
+    "https://www.fox2detroit.com/news/metro-detroit-weather-light-snow-thursday-chilly-temps-stay-put",
+    "Metro Detroit weather: Light snow for Thursday, chilly temps stay put"
+   ],
+   [
+    "Economic Times",
+    "16 Dec",
+    "https://economictimes.indiatimes.com/news/international/world-news/snow-weather-forecast-december-22-25-christmas-storm-threatens-heavy-snow-rain-and-damaging-winds-in-midwest-rockies-and-new-york/articleshow/136796412.cms",
+    "Powerful storm to bring rain, snow in US"
+   ],
+   [
+    "WNYW - Fox 5 -New York",
+    "16 Dec",
+    "https://www.fox5ny.com/news/white-christmas-nyc-latest-forecast",
+    "Dreaming of a white Christmas in NYC this year? Here's the latest forecast"
+   ],
+   [
+    "WGN News",
+    "17 Dec",
+    "https://wgntv.com/weather/chicago-weather-thursday-12172026/",
+    "Accumulating snow to create hazardous travel for Thursday morning commute"
+   ],
+   [
+    "ABC7chicago.com",
+    "17 Dec",
+    "https://abc7chicago.com/post/chicago-weather-forecast-accuweather-alert-more-snow-moving-area-overnight-wednesday-thursday-slick-roads/20169615/",
+    "Chicago weather: AccuWeather Alert for more snow moving into area overnight"
+   ]
+  ],
+  "allstate-admits-ai-driven-cyberattack-led-taking": [
+   [
+    "TechCrunch",
+    "15 Dec",
+    "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/",
+    "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks"
+   ],
+   [
+    "BleepingComputer",
+    "16 Dec",
+    "https://www.bleepingcomputer.com/news/security/allstate-blames-service-disruptions-on-ai-driven-cyberattacks/",
+    "Allstate blames service disruptions on AI-driven cyberattacks"
+   ],
+   [
+    "SecurityWeek",
+    "16 Dec",
+    "https://www.securityweek.com/cyberattack-wave-hits-us-insurers-as-metlife-athene-allstate-come-forward/",
+    "Cyberattack Wave Hits US Insurers as MetLife, Athene, Allstate Disclose Incidents"
+   ],
+   [
+    "Hacker News",
+    "16 Dec",
+    "https://www.allstate.com/serviceupdate",
+    "Allstate has been attacked almost continuously by AI tools"
+   ],
+   [
+    "TechRadar",
+    "16 Dec",
+    "https://www.techradar.com/pro/security/allstate-admits-an-ai-driven-cyberattack-led-to-it-taking-down-systems",
+    "Allstate admits an AI-driven cyberattack led to it taking down systems"
+   ],
+   [
+    "WAGA - Fox 5 - Atlanta",
+    "16 Dec",
+    "https://www.fox5atlanta.com/news/allstate-says-almost-continuous-ai-cyberattacks-caused-recent-outages",
+    "Allstate says 'almost continuous' AI cyberattacks caused recent outages"
+   ],
+   [
+    "Techmeme",
+    "17 Dec",
+    "https://www.techmeme.com/261216/p77#a261216p77",
+    "Filing: Allstate says it believes AI-driven cyberattacks starting on November 18 led it to take applications offline (Sarah Perez/TechCrunch)"
+   ]
+  ],
+  "jensen-huang-admits-affairs-foreign-during-intelligence": [
+   [
+    "The New York Times",
+    "16 Dec",
+    "https://www.nytimes.com/2026/12/15/us/politics/nvidia-chief-affairs-testimony.html",
+    "Jensen Huang, Nvidia CEO, Admitted Sex With More Foreign Women, Prompting Concerns"
+   ],
+   [
+    "Political Wire",
+    "16 Dec",
+    "https://politicalwire.com/2026/12/15/jensen-huang-admitted-sex-with-more-foreign-women/",
+    "Jensen Huang Admitted Sex with More Foreign Women"
+   ],
+   [
+    "The Information",
+    "16 Dec",
+    "https://www.theinformation.com/briefings/report-jensen-huang-testified-sex-foreign-women",
+    "Jensen Huang Reportedly Testified He Had Sex With More Foreign Women"
+   ],
+   [
+    "Indian Express",
+    "16 Dec",
+    "https://indianexpress.com/article/world/us-news/jensen-huang-affairs-foreign-nationals-house-intelligence-testimony-nvidia-alice-huang-11007583/",
+    "Nvidia CEO Jensen Huang has admitted to more affairs with foreign nationals: Report"
+   ],
+   [
+    "CNBC",
+    "16 Dec",
+    "https://www.cnbc.com/2026/12/16/trump-xi-nvidia-huang.html",
+    "Trump says he spoke to Xi about allegations against Nvidia CEO Jensen Huang"
+   ],
+   [
+    "Slashdot",
+    "16 Dec",
+    "https://yro.slashdot.org/story/26/12/16/0049247/jensen-huang-admitted-sex-with-more-foreign-women-prompting-concerns?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+    "Jensen Huang Admitted Sex With More Foreign Women, Prompting Concerns"
+   ],
+   [
+    "Livemint",
+    "16 Dec",
+    "https://www.livemint.com/companies/news/what-is-nvidia-ceo-jensen-huang-hiding-new-personal-revelations-raise-uncomfortable-questions-11797390580084.html",
+    "What is Nvidia CEO Jensen Huang hiding? New personal revelations raise uncomfortable questions"
+   ],
+   [
+    "The Journal",
+    "16 Dec",
+    "https://www.thejournal.ie/jensen-huang-admitted-to-more-affairs-closed-door-hearing-7260235-Dec2026/",
+    "Jensen Huang 'admitted to more affairs with foreign women' at closed-door hearing"
+   ],
+   [
+    "Euronews",
+    "16 Dec",
+    "https://www.euronews.com/2026/12/16/nvidia-shares-down-50-from-peak-as-reports-of-further-huang-affairs-emerge",
+    "Nvidia shares down 50% from peak as reports of further Huang affairs emerge"
+   ],
+   [
+    "The Hindu",
+    "16 Dec",
+    "https://www.thehindu.com/news/international/nvidia-ceo-jensen-huang-acknowledged-more-affairs-with-foreigners-report/article71820750.ece",
+    "Nvidia CEO Jensen Huang acknowledged more affairs with foreigners: report"
+   ],
+   [
+    "The Guardian",
+    "16 Dec",
+    "https://www.theguardian.com/technology/2026/dec/16/nvidia-jensen-huang-admits-more-affairs-foreign-nationals-reports",
+    "Nvidia’s Jensen Huang ‘admits to more affairs with foreign nationals’"
+   ],
+   [
+    "Hindustan Times",
+    "16 Dec",
+    "https://www.hindustantimes.com/world-news/us-news/trump-warns-jensen-huang-could-take-nvidia-expertise-to-china-if-us-treats-him-badly-enough-101797414146110.html",
+    "‘He's got the right to go’: Trump warns Jensen Huang could take Nvidia expertise to China if US treats him ‘badly enough’"
+   ],
+   [
+    "Mashable",
+    "16 Dec",
+    "https://mashable.com/tech/jensen-huang-nvidia-more-affairs",
+    "Nvidia CEO Jensen Huang reportedly admits to even more affairs"
+   ],
+   [
+    "France 24",
+    "16 Dec",
+    "https://www.france24.com/en/tv-shows/press-review/20261216-nyt-jensen-huang-admits-to-sex-with-more-foreign-nationals-risks-perjury",
+    "NYT: Jensen Huang admits to sex with more foreign nationals, risks perjury"
+   ],
+   [
+    "Fox News",
+    "16 Dec",
+    "https://www.foxnews.com/tech/nvidia-ceo-jensen-huang-reportedly-tells-congress-affairs-foreign-women",
+    "Nvidia CEO Jensen Huang reportedly tells Congress he had more affairs with foreign women"
+   ],
+   [
+    "Tom's Hardware",
+    "16 Dec",
+    "https://www.tomshardware.com/tech-industry/policy/jensen-huang-admits-to-more-affairs-with-foreign-women-during-intelligence-committee-hearing-embattled-ceo-will-struggle-to-survive-as-nvidia-chief-in-the-long-run-us-ambassador-says",
+    "Jensen Huang admits to more affairs with foreign during Intelligence Committee hearing"
+   ],
+   [
+    "WGN News",
+    "16 Dec",
+    "https://wgntv.com/news/jensen-huang-admitted-to-sex-with-more-foreign-women-report/",
+    "Jensen Huang admitted to sex with more foreign women: Report"
+   ],
+   [
+    "WFLA - Tampa Bay",
+    "16 Dec",
+    "https://www.wfla.com/news/national/jensen-huang-admitted-to-sex-with-more-foreign-women-report/",
+    "Jensen Huang admitted to sex with more foreign women: Report"
+   ],
+   [
+    "CBS News",
+    "16 Dec",
+    "https://www.cbsnews.com/video/jensen-huang-admits-to-more-affairs-with-foreign-nationals-report-shows/",
+    "Jensen Huang admits to more affairs with foreign nationals, report shows"
+   ],
+   [
+    "GB News",
+    "16 Dec",
+    "https://www.gbnews.com/news/us/nvidia-jensen-huang-more-affairs",
+    "Nvidia boss Jensen Huang 'admits' MORE affairs with foreign nationals amid Chinese spy dating row"
+   ],
+   [
+    "Inc.com",
+    "16 Dec",
+    "https://www.inc.com/chris-morris/jensen-huang-2-more-affairs-1-date-raises-questions-about-testimony/91456592",
+    "Jensen Huang Had 2 More Affairs With Foreign Nationals. Now 1 Date Raises Questions About His Testimony"
+   ],
+   [
+    "Investors Business Daily",
+    "16 Dec",
+    "https://www.investors.com/news/technology/nvidia-stock-faces-latest-ugly-ceo-revelations/",
+    "Nvidia Stock Faces Latest Ugly CEO Revelations"
+   ],
+   [
+    "We Got This Covered",
+    "16 Dec",
+    "https://wegotthiscovered.com/news/jensen-huang-reportedly-admits-to-yet-more-affairs-with-foreign-nationals-including-woman-from-taiwan/",
+    "Jensen Huang reportedly admits to yet more affairs with foreign nationals, including woman from Taiwan"
+   ],
+   [
+    "Decrypt",
+    "16 Dec",
+    "https://decrypt.co/385247/nvidias-jensen-huang-admits-more-affairs-legal-troubles-mount",
+    "Nvidia’s Jensen Huang Admits to More Affairs as Legal Troubles Mount"
+   ],
+   [
+    "Breitbart",
+    "16 Dec",
+    "https://www.breitbart.com/tech/2026/12/16/nvidia-boss-jensen-huang-admits-to-more-affairs-with-foreign-women/",
+    "Nvidia Boss Jensen Huang Admits to More Affairs with 'Foreign' Women"
+   ],
+   [
+    "Engadget",
+    "16 Dec",
+    "https://www.engadget.com/2348257/nvidia-ceo-jensen-huang-reportedly-admitted-to-more-affairs-involving-foreign-women/",
+    "NVIDIA CEO Jensen Huang reportedly admitted to more affairs involving foreign women"
+   ],
+   [
+    "The Globe and Mail",
+    "16 Dec",
+    "https://www.theglobeandmail.com/business/article-nvidia-ceo-more-affairs-with-foreigners/",
+    "Nvidia CEO acknowledges more affairs with foreigners, sources say"
+   ],
+   [
+    "The Straits Times",
+    "16 Dec",
+    "https://www.straitstimes.com/world/united-states/nvidia-ceo-jensen-huang-acknowledged-more-affairs-with-foreigners-sources-say",
+    "Nvidia CEO Jensen Huang acknowledged more affairs with foreigners, sources say"
+   ],
+   [
+    "BBC News",
+    "17 Dec",
+    "https://www.bbc.co.uk/news/articles/crly5ke0gx7eo?at_medium=RSS&at_campaign=rss",
+    "Nvidia boss Huang admitted more sexual encounters with foreigners to members of US Congress"
+   ],
+   [
+    "MercoPress",
+    "17 Dec",
+    "https://en.mercopress.com/2026/12/17/huang-told-congress-of-more-relationships-with-foreigners-than-previously-disclosed?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+    "Huang told Congress of more relationships with foreigners than previously disclosed"
+   ]
+  ],
+  "four-u-states-sue-major-american-chinese": [
+   [
+    "The Express Tribune",
+    "16 Dec",
+    "https://tribune.com.pk/story/2645890/four-us-states-sue-american-chinese-ai-giants-demand-independent-safety-oversight",
+    "Four US states sue American, Chinese AI giants, demand independent safety oversight"
+   ],
+   [
+    "NPR",
+    "16 Dec",
+    "https://www.npr.org/2026/12/16/nx-s1-6080100/state-lawsuits-ai-safety-openai-anthropic",
+    "States sue OpenAI, Meta, Anthropic and Chinese AI giants over 'catastrophic' risks"
+   ],
+   [
+    "The Globe and Mail",
+    "16 Dec",
+    "https://www.theglobeandmail.com/business/article-five-us-states-sue-american-chinese-ai-giants-openai-anthropic-google/",
+    "Four U.S. states sue American, Chinese AI giants, seek order to block new systems without oversight"
+   ],
+   [
+    "Hindustan Times",
+    "16 Dec",
+    "https://www.hindustantimes.com/world-news/us-news/openai-anthropic-google-and-meta-among-10-ai-companies-sued-by-four-us-states-over-safety-risks-101797428483011.html",
+    "OpenAI, Anthropic, Google and Meta among 10 AI companies sued by four US states over safety risks"
+   ],
+   [
+    "The Hindu",
+    "16 Dec",
+    "https://www.thehindu.com/news/international/four-us-states-sue-american-chinese-ai-giants-demand-independent-safety-oversight/article71823432.ece",
+    "Four U.S. states sue American, Chinese AI giants, demand independent safety oversight"
+   ],
+   [
+    "The Guardian",
+    "16 Dec",
+    "https://www.theguardian.com/us-news/2026/dec/16/states-lawsuit-ai-child-safety",
+    "Four states sue US and Chinese AI giants in demand for safety oversight"
+   ],
+   [
+    "The Hill",
+    "16 Dec",
+    "https://thehill.com/policy/technology/6284603-states-sue-ai-companies/",
+    "States sue to stop advanced AI development"
+   ],
+   [
+    "The Information",
+    "16 Dec",
+    "https://www.theinformation.com/briefings/u-s-states-seek-force-anthropic-ai-developers-cede-ai-safety-oversight-independent-firms",
+    "U.S. States Seek to Force Anthropic and Others to Cede Safety Oversight to Independent Evaluators"
+   ],
+   [
+    "Fox Business",
+    "16 Dec",
+    "https://www.foxbusiness.com/fox-news-tech/states-sue-openai-google-meta-spacex-cap-ai-computing-power",
+    "Four states sue OpenAI, Google, Meta and SpaceX to cap AI computing power"
+   ],
+   [
+    "The Record",
+    "16 Dec",
+    "https://therecord.media/states-sue-ai-giants-to-halt-development-of-new-models",
+    "States sue AI giants to halt development of new models"
+   ],
+   [
+    "Washington Post",
+    "16 Dec",
+    "https://www.washingtonpost.com/technology/2026/12/16/openai-anthropic-google-others-sued-by-states-over-ai-safety/",
+    "States sue OpenAI, other AI firms alleging they launched dangerous technology"
+   ],
+   [
+    "CNBC",
+    "16 Dec",
+    "https://www.cnbc.com/2026/12/16/four-states-sue-anthropic-openai-meta-spacex-over-safety-concerns.html",
+    "Anthropic, OpenAI, Meta, SpaceX, Alphabet sued by four states over safety concerns"
+   ],
+   [
+    "Axios",
+    "16 Dec",
+    "https://www.axios.com/2026/12/16/state-lawsuit-openai-anthropic-ai",
+    "States sue OpenAI, Anthropic, other labs to halt frontier AI development"
+   ],
+   [
+    "SiliconANGLE",
+    "16 Dec",
+    "https://siliconangle.com/2026/12/16/four-states-sue-ai-labs-over-frontier-model-safety-practices/",
+    "Four states sue AI labs over frontier model safety practices"
+   ],
+   [
+    "Fortune",
+    "16 Dec",
+    "https://fortune.com/2026/12/16/russian-roulette-attorney-general-25-billion-meta-openai-google-anthropic/",
+    "‘Russian roulette with the lives of every resident’: The attorney general who won $25 billion from Meta is going after OpenAI, Google and Anthropic"
+   ],
+   [
+    "MacRumors",
+    "16 Dec",
+    "https://www.macrumors.com/2026/12/16/ai-risk-lawsuit-states/",
+    "Four States Sue OpenAI, Anthropic and More Over 'Catastrophic' AI Risks"
+   ],
+   [
+    "TechCrunch",
+    "17 Dec",
+    "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
+    "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive"
+   ],
+   [
+    "Interesting Engineering",
+    "17 Dec",
+    "https://interestingengineering.com/ai-robotics/us-ai-safety-oversight-lawsuit",
+    "Four US states seek to halt OpenAI, Anthropic model development without safety checks"
+   ],
+   [
+    "NDTV",
+    "17 Dec",
+    "https://www.ndtv.com/world-news/openai-anthropic-google-meta-spacex-sued-by-4-us-states-over-safety-risks-12475689#publisher=newsstand",
+    "OpenAI, Anthropic, Google, Meta, SpaceX Sued By 4 US States Over Safety Risks"
+   ]
+  ],
+  "meta-launches-teen-safety-controls-instagram-facebook": [
+   [
+    "The Express Tribune",
+    "16 Dec",
+    "https://tribune.com.pk/story/2645887/meta-launches-teen-safety-controls-for-instagram-facebook-in-us",
+    "Meta launches teen safety controls for Instagram, Facebook in US"
+   ],
+   [
+    "Mashable",
+    "16 Dec",
+    "https://mashable.com/tech/meta-new-safety-standards-for-teen-users",
+    "Meta unveils new industry standard for teens"
+   ],
+   [
+    "BizPac Review",
+    "16 Dec",
+    "https://www.bizpacreview.com/2026/12/16/meta-rolls-out-new-safeguards-for-teens-after-being-fined-billions-urges-competitors-to-follow-1671428/",
+    "Meta rolls out new safeguards for teens after being fined billions, urges competitors to follow"
+   ],
+   [
+    "BBC News",
+    "16 Dec",
+    "https://www.bbc.co.uk/news/articles/cjzx9lrrnwl1o?at_medium=RSS&at_campaign=rss",
+    "Meta launches changes for teens in US following $18bn settlement"
+   ],
+   [
+    "9to5Mac",
+    "16 Dec",
+    "https://9to5mac.com/2026/12/16/us-teens-will-soon-be-limited-to-two-hours-a-day-on-instagram/",
+    "US teens will soon be limited to two hours a day on Instagram"
+   ],
+   [
+    "The Globe and Mail",
+    "16 Dec",
+    "https://www.theglobeandmail.com/business/article-meta-launching-teen-safety-controls-for-instagram-facebook-in-us/",
+    "Meta launching teen safety controls for Instagram, Facebook in U.S."
+   ],
+   [
+    "TechCrunch",
+    "16 Dec",
+    "https://techcrunch.com/2026/12/16/meta-adds-teen-safety-features-including-15-minute-break-reminders-after-18b-settlement/",
+    "Meta adds teen safety features, including 15-minute break reminders, after $18B settlement"
+   ],
+   [
+    "Digital Trends",
+    "16 Dec",
+    "https://www.digitaltrends.com/social-media/instagram-and-facebook-introduce-new-teen-protections-encouraging-tiktok-and-youtube-to-join-the-initiative/",
+    "Instagram and Facebook introduce new teen protections, encouraging TikTok and YouTube to join the initiative"
+   ],
+   [
+    "CNET",
+    "16 Dec",
+    "https://www.cnet.com/news/social-media/meta-rolls-out-teen-safety-protections-what-about-youtube-tiktok/",
+    "Meta Adds Teen Safety Protections to Facebook and Instragram"
+   ],
+   [
+    "Gizmodo",
+    "16 Dec",
+    "https://gizmodo.com/meta-will-soon-limit-teens-to-two-hours-of-social-media-daily-2000853460",
+    "Meta Will Soon Limit Teens to Two Hours of Social Media Daily"
+   ]
+  ],
+  "apple-store-employees-vision-pro-feels-like": [
+   [
+    "9to5Mac",
+    "16 Dec",
+    "https://9to5mac.com/2026/12/16/vision-pro-sales-scale-back-report-apple-stores/",
+    "Apple Vision Pro now nearly impossible to buy without long wait"
+   ],
+   [
+    "MacRumors",
+    "16 Dec",
+    "https://www.macrumors.com/2026/12/16/vision-pro-in-store-sales-dead/",
+    "Apple Store Employees Say Vision Pro 'Feels Like a Dead Product'"
+   ],
+   [
+    "The Next Web",
+    "16 Dec",
+    "https://thenextweb.com/news/apple-vision-pro-scaling-back-sales-stores-out-of-stock",
+    "Apple is quietly winding down sales of its Vision Pro headset"
+   ],
+   [
+    "Digital Trends",
+    "16 Dec",
+    "https://www.digitaltrends.com/computing/apple-vision-pro-stock-shortage/",
+    "Apple is apparently putting the Vision Pro to rest as sales gasp for life"
+   ],
+   [
+    "Mashable",
+    "16 Dec",
+    "https://mashable.com/tech/apple-could-discontinue-vision-pro-headset",
+    "Apple may stop selling the Vision Pro for good, report says."
+   ],
+   [
+    "The Verge",
+    "16 Dec",
+    "https://www.theverge.com/tech/1057759/apple-vision-pro-low-supply",
+    "Apple Vision Pro availability has reportedly dried up at most of Apple’s stores"
+   ],
+   [
+    "Gizmodo",
+    "16 Dec",
+    "https://gizmodo.com/apple-vision-pro-no-stock-apple-stores-2000853614",
+    "Apple’s Vision Pro Could Not Survive This Awful Year for VR"
+   ],
+   [
+    "TechRadar",
+    "16 Dec",
+    "https://www.techradar.com/computing/virtual-reality-augmented-reality/we-are-pushing-forward-spatial-computing-and-apple-is-committed-to-this-platform-apple-exec-in-november-on-the-future-of-vision-pro-as-rumors-of-its-demise-persist",
+    "‘Apple is committed to this platform’ — what an Apple exec said about Vision Pro’s future in November"
+   ],
+   [
+    "Slashdot",
+    "17 Dec",
+    "https://hardware.slashdot.org/story/26/12/16/2331221/apple-scales-back-vision-pro-availability-as-employees-say-it-feels-like-a-dead-product?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+    "Apple Scales Back Vision Pro Availability as Employees Say It 'Feels Like a Dead Product'"
+   ],
+   [
+    "TechCrunch",
+    "17 Dec",
+    "https://techcrunch.com/2026/12/16/apples-vision-pro-feels-like-a-dead-product-to-its-own-retail-staff/",
+    "Apple’s Vision Pro “feels like a dead product” to its own retail staff"
+   ]
+  ],
+  "card-details-breached-cyberattack-range-wilko": [
+   [
+    "PlymouthLive",
+    "15 Dec",
+    "https://www.plymouthherald.co.uk/news/plymouth-news/cyber-attack-sees-range-wilko-11281595",
+    "Cyber attack sees The Range, Wilko and Homebase customer info accessed by hackers"
+   ],
+   [
+    "Computer Weekly",
+    "16 Dec",
+    "https://www.computerweekly.com/news/366655588/More-UK-retailers-swamped-by-wave-of-breaches",
+    "More UK retailers swamped by wave of breaches"
+   ],
+   [
+    "Sky News",
+    "16 Dec",
+    "https://news.sky.com/story/the-range-wilko-and-homebase-customers-details-exposed-in-cyber-attack-13624406",
+    "The Range, Wilko and Homebase customers' details exposed in cyber attack"
+   ],
+   [
+    "City AM",
+    "16 Dec",
+    "https://www.cityam.com/wilkocard-details-breached-in-cyber-attack-on-range-and-wilko/",
+    "Card details breached in cyberattack on Range and Wilko"
+   ],
+   [
+    "BBC News",
+    "16 Dec",
+    "https://www.bbc.co.uk/news/articles/c6gm30dg29rlo?at_medium=RSS&at_campaign=rss",
+    "The Range, Wilko and Homebase warn customer data accessed in latest cyber breach"
+   ],
+   [
+    "Retail Gazette",
+    "16 Dec",
+    "https://www.retailgazette.co.uk/blog/2026/12/the-range-wilko-and-homebase-customers-hit-by-cyber-attack/",
+    "The Range, Wilko and Homebase customers hit by cyber attack"
+   ],
+   [
+    "Daily Mail",
+    "16 Dec",
+    "https://www.dailymail.com/news/article-16373437/Wilko-Range-Homebase-cyber-attack.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+    "Wilko, The Range and Homebase hit by cyber-attack as hackers use AI to wreak havoc on firms across Britain"
+   ],
+   [
+    "The Guardian",
+    "16 Dec",
+    "https://www.theguardian.com/business/2026/dec/16/the-range-homebase-and-wilko-hit-by-cybersecurity-incident",
+    "The Range, Homebase and Wilko hit by cybersecurity incident"
+   ]
+  ]
+ },
+ "META": {
+  "editionId": "2026-12-17",
+  "dateLabel": "Thursday 17 December 2026",
+  "range": "15–17 Dec",
+  "rangeLong": "15–17 December 2026",
+  "lastRun": "17 Dec 2026, 06:33",
+  "digest": [
+   "UK households will pay a £150 licence fee regardless of whether they watch BBC content (MoneyWeek)",
+   "Jensen Huang admits to more affairs with foreign during Intelligence Committee hearing (Tom's Hardware)",
+   "Israel ‘inadvertently’ kills four UN peacekeepers in strike in southern Syria (The Guardian)",
+   "Commerce Secretary Lutnick is testifying to a hostile Senate seeking answers on Nvidia (Washington's Top News (WTOP))"
+  ],
+  "generated": "automatic",
+  "articlePolicy": "source-based-v1",
+  "writer": "local-qwen"
+ },
+ "LEGACY_IDS": {}
+}
