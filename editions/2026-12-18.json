@@ -1,0 +1,3294 @@
+{
+ "TOPICS": [
+  {
+   "id": "uk",
+   "label": "UK"
+  },
+  {
+   "id": "world",
+   "label": "World"
+  },
+  {
+   "id": "science",
+   "label": "Science"
+  },
+  {
+   "id": "tech",
+   "label": "Tech"
+  },
+  {
+   "id": "business",
+   "label": "Business"
+  },
+  {
+   "id": "finance",
+   "label": "Finance"
+  }
+ ],
+ "CATS": {
+  "uk": {
+   "label": "UK news",
+   "topic": "uk"
+  },
+  "world": {
+   "label": "World news",
+   "topic": "world"
+  },
+  "science": {
+   "label": "Science",
+   "topic": "science"
+  },
+  "tech": {
+   "label": "Tech",
+   "topic": "tech"
+  },
+  "business": {
+   "label": "Business",
+   "topic": "business"
+  }
+ },
+ "CATALOG": [
+  [
+   "telegraph",
+   "The Telegraph",
+   "uk",
+   true
+  ],
+  [
+   "bbc",
+   "BBC News",
+   "uk",
+   false
+  ],
+  [
+   "guardian",
+   "The Guardian",
+   "uk",
+   false
+  ],
+  [
+   "times",
+   "The Times",
+   "uk",
+   true
+  ],
+  [
+   "independent",
+   "The Independent",
+   "uk",
+   false
+  ],
+  [
+   "sky",
+   "Sky News",
+   "uk",
+   false
+  ],
+  [
+   "reuters",
+   "Reuters",
+   "world",
+   false
+  ],
+  [
+   "ap",
+   "Associated Press",
+   "world",
+   false
+  ],
+  [
+   "nyt",
+   "The New York Times",
+   "world",
+   true
+  ],
+  [
+   "politico",
+   "Politico Europe",
+   "world",
+   false
+  ],
+  [
+   "economist",
+   "The Economist",
+   "business",
+   true
+  ],
+  [
+   "ft",
+   "Financial Times",
+   "business",
+   true
+  ],
+  [
+   "bloomberg",
+   "Bloomberg",
+   "business",
+   true
+  ],
+  [
+   "wsj",
+   "The Wall Street Journal",
+   "business",
+   true
+  ],
+  [
+   "newscientist",
+   "New Scientist",
+   "science",
+   true
+  ],
+  [
+   "naturenews",
+   "Nature News",
+   "science",
+   false
+  ],
+  [
+   "stat",
+   "STAT",
+   "science",
+   false
+  ],
+  [
+   "ars",
+   "Ars Technica",
+   "tech",
+   false
+  ],
+  [
+   "verge",
+   "The Verge",
+   "tech",
+   false
+  ],
+  [
+   "wired",
+   "Wired",
+   "tech",
+   true
+  ]
+ ],
+ "LEAN": {
+  "L": [
+   "Left",
+   "Left"
+  ],
+  "LL": [
+   "Lean left",
+   "Left-Center"
+  ],
+  "C": [
+   "Centre",
+   "Least Biased"
+  ],
+  "LR": [
+   "Lean right",
+   "Right-Center"
+  ],
+  "R": [
+   "Right",
+   "Right"
+  ],
+  "S": [
+   "Science",
+   "Pro-Science (not rated left–right)"
+  ],
+  "P": [
+   "Primary",
+   "Primary source, not a news outlet"
+  ],
+  "NR": [
+   "Unrated",
+   "No Media Bias/Fact Check rating found"
+  ],
+  "NC": [
+   "Unchecked",
+   "Rating not looked up yet"
+  ]
+ },
+ "FOLLOWED": [
+  {
+   "name": "BBC News",
+   "topic": "uk"
+  },
+  {
+   "name": "The Guardian",
+   "topic": "uk"
+  },
+  {
+   "name": "Sky News",
+   "topic": "uk"
+  },
+  {
+   "name": "The Telegraph",
+   "topic": "uk"
+  },
+  {
+   "name": "Daily Mail",
+   "topic": "uk"
+  },
+  {
+   "name": "ITV News",
+   "topic": "uk"
+  },
+  {
+   "name": "RTÉ News",
+   "topic": "uk"
+  },
+  {
+   "name": "Financial Times",
+   "topic": "finance"
+  },
+  {
+   "name": "The Economist",
+   "topic": "finance"
+  },
+  {
+   "name": "CNBC",
+   "topic": "finance"
+  },
+  {
+   "name": "City AM",
+   "topic": "finance"
+  },
+  {
+   "name": "The New York Times",
+   "topic": "world"
+  },
+  {
+   "name": "NPR",
+   "topic": "world"
+  },
+  {
+   "name": "Fox News",
+   "topic": "world"
+  },
+  {
+   "name": "Al Jazeera English",
+   "topic": "world"
+  },
+  {
+   "name": "France 24",
+   "topic": "world"
+  },
+  {
+   "name": "DW News",
+   "topic": "world"
+  },
+  {
+   "name": "Politico Europe",
+   "topic": "world"
+  },
+  {
+   "name": "Euronews",
+   "topic": "world"
+  },
+  {
+   "name": "South China Morning Post",
+   "topic": "world"
+  },
+  {
+   "name": "Nature News",
+   "topic": "science"
+  },
+  {
+   "name": "New Scientist",
+   "topic": "science"
+  },
+  {
+   "name": "ScienceDaily",
+   "topic": "science"
+  },
+  {
+   "name": "TechCrunch",
+   "topic": "tech"
+  },
+  {
+   "name": "The Verge",
+   "topic": "tech"
+  },
+  {
+   "name": "Ars Technica",
+   "topic": "tech"
+  }
+ ],
+ "STORIES": [
+  {
+   "id": "trump-vetoes-epstein-files-transparency-bill-minutes",
+   "topic": "world",
+   "source": "Conservative Review",
+   "time": "17 Dec",
+   "url": "https://www.conservativereview.com/no-excuse-for-it-congress-poised-to-override-trumps-last-minute-veto-of-epstein-files-bill-2678763330.html",
+   "headline": "House overrides Trump's last-minute veto of Epstein files bill",
+   "summary": "Trump vetoed the bill minutes before it became law, calling it 'an unconstitutional, anti-victim, and anti-witness disaster,' and demanded a constitutional alternative with no liability for innocent officials.",
+   "points": [],
+   "publishedLabel": "17 Dec 2026",
+   "article": [
+    "Trump vetoed the bill minutes before it became law, calling it 'an unconstitutional, anti-victim, and anti-witness disaster,' and demanded a constitutional alternative with no liability for innocent officials.",
+    "The House voted Thursday to override President Trump's veto of a transparency bill seeking to release more records on Jeffrey Epstein. This is the first veto override of Trump’s second term and reflects strong bipartisan support for greater transparency in Epstein-related investigations. Democrats and Republicans united within less than 12 hours of Trump’s veto, demonstrating swift congressional resistance. The Senate is expected to follow with a similar override, as the bill passed both chambers with near-unanimous support."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-18T05:28:22+00:00",
+   "articleSources": [
+    {
+     "name": "Conservative Review",
+     "url": "https://www.conservativereview.com/no-excuse-for-it-congress-poised-to-override-trumps-last-minute-veto-of-epstein-files-bill-2678763330.html"
+    },
+    {
+     "name": "CityNews Ottawa",
+     "url": "https://ottawa.citynews.ca/2026/12/17/house-votes-overwhelmingly-to-override-trumps-veto-of-epstein-transparency-bill-senate-comes-next/"
+    }
+   ],
+   "location": {
+    "label": "New York, USA",
+    "shortLabel": "New York",
+    "lat": 40.7128,
+    "lng": -74.006
+   },
+   "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/0ba5/live/a2b803d0-f9ed-11f1-857b-116d6e26972c.jpg",
+   "imageAlt": "Man hands piece of paper to another man at podium, US flag behind him",
+   "imageCredit": "BBC News"
+  },
+  {
+   "id": "pm-andy-burnham-announces-plan-abolish-house",
+   "topic": "uk",
+   "source": "Politics.co.uk",
+   "time": "17 Dec",
+   "url": "https://www.politics.co.uk/2026/12/burnham-to-replace-house-of-lords-with-senate-of-the-nations-and-regions/",
+   "headline": "Burnham to replace House of Lords with senate of the nations and regions",
+   "summary": "The government’s plan, titled Hope for Britain, states that the House of Lords cannot continue into the 2030s and will be replaced by a senate formed from votes cast in the next general election.",
+   "points": [],
+   "publishedLabel": "17 Dec 2026",
+   "article": [
+    "The government’s plan, titled Hope for Britain, states that the House of Lords cannot continue into the 2030s and will be replaced by a senate formed from votes cast in the next general election. Burnham’s proposal suggests the new senate will be elected by the public, based on votes for MPs in the next general election, marking the first time voters will elect both Houses of Parliament.",
+    "Prime Minister Andy Burnham announced his government’s plan to replace the unelected House of Lords with a public Senate, to be elected based on votes from the next general election. This reform is part of a 10-year Labour Party plan, whose success depends on Burnham winning the 2029 election. Burnham unveiled his agenda publicly after taking office in July, following a loss of confidence in his predecessor Keir Starmer."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-18T05:29:28+00:00",
+   "articleSources": [
+    {
+     "name": "Politics.co.uk",
+     "url": "https://www.politics.co.uk/2026/12/burnham-to-replace-house-of-lords-with-senate-of-the-nations-and-regions/"
+    },
+    {
+     "name": "Dawn",
+     "url": "https://www.dawn.com/news/2051894/uk-pm-aims-to-replace-house-of-lords-with-elected-senate-as-he-unveils-10-year-plan-to-reshape-britain"
+    }
+   ],
+   "location": {
+    "label": "Brussels, Belgium",
+    "shortLabel": "Brussels",
+    "lat": 50.8503,
+    "lng": 4.3517
+   },
+   "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/5cc2/live/d69890a0-fa26-11f1-857b-116d6e26972c.jpg",
+   "imageAlt": "Andy Burnham in an open necked blue shirt and dark suit jacket, holding notes for the speech he is making at an industrial venue",
+   "imageCredit": "BBC News"
+  },
+  {
+   "id": "eu-imposes-record-fine-tiktok-addictive-design",
+   "topic": "tech",
+   "source": "Rappler",
+   "time": "18 Dec",
+   "url": "https://www.rappler.com/technology/social-media/tiktok-fined-eu-harmful-addictive-design-features/",
+   "headline": "TikTok fined record $2 billion by EU over harmful addictive designs",
+   "summary": "EU regulators fined TikTok €1.91 billion ($2.04 billion) on Thursday, citing addictive design features that harm users, especially children.",
+   "points": [],
+   "publishedLabel": "18 Dec 2026",
+   "article": [
+    "EU regulators fined TikTok €1.91 billion ($2.04 billion) on Thursday, citing addictive design features that harm users, especially children. TikTok stated it will challenge the fine in court, emphasizing its recommendation algorithm as vital to its global business model. TikTok, with 189 million EU users, must submit a compliance plan by May or face daily fines up to 5% of its daily global turnover under the DSA.",
+    "TikTok disputed the fine, arguing it had proactively addressed the issues and claiming the EU regulator ignored its attempts to resolve concerns. The company said it will appeal the decision, highlighting its algorithm as a core element of its global platform and success. With 189 million users across the EU, TikTok has until May to submit a compliance plan or face escalating fines under the Digital Services Act."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-18T05:39:56+00:00",
+   "articleSources": [
+    {
+     "name": "Rappler",
+     "url": "https://www.rappler.com/technology/social-media/tiktok-fined-eu-harmful-addictive-design-features/"
+    },
+    {
+     "name": "The Express Tribune",
+     "url": "https://tribune.com.pk/story/2646060/tiktok-fined-record-2b-by-eu-over-harmful-addictive-designs"
+    }
+   ],
+   "location": {
+    "label": "Brussels, Belgium",
+    "shortLabel": "Brussels",
+    "lat": 50.8503,
+    "lng": 4.3517
+   },
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/23951406/STK051_VRG_Illo_N_Barclay_6_tiktok.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+   "imageAlt": "The TikTok logo on a black background with repeating geometric shapes",
+   "imageCredit": "The Verge"
+  },
+  {
+   "id": "nyc-council-passes-delivery-protection-act-regulating",
+   "topic": "business",
+   "source": "WNYW - Fox 5 -New York",
+   "time": "17 Dec",
+   "url": "https://www.fox5ny.com/news/amazon-5-fee-nyc-delivery-protection-act-vote",
+   "headline": "NYC Council passes Delivery Protection Act, regulating last mile deliveries",
+   "summary": "The New York City Council has overwhelmingly passed the Delivery Protection Act, according to Councilmember Tiffany Cabán.",
+   "points": [],
+   "publishedLabel": "17 Dec 2026",
+   "article": [
+    "The New York City Council has overwhelmingly passed the Delivery Protection Act, according to Councilmember Tiffany Cabán. The legislation seeks to compel Amazon to shift from using independent third-party drivers to hiring its own workforce in line with New York labor standards. The bill restricts current contracts with third-party drivers and mandates that Amazon directly hire delivery workers to meet local labor laws.",
+    "The bill has the support of Mayor Zohran Mamdani, who is expected to sign it into law, and labor organizations such as the Teamsters. The legislation introduces new constraints on how Amazon and other companies operate their third-party delivery networks."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-18T05:31:28+00:00",
+   "articleSources": [
+    {
+     "name": "WNYW - Fox 5 -New York",
+     "url": "https://www.fox5ny.com/news/amazon-5-fee-nyc-delivery-protection-act-vote"
+    },
+    {
+     "name": "The Verge",
+     "url": "https://www.theverge.com/policy/1058863/new-york-city-delivery-protection-act-passed-amazon"
+    }
+   ],
+   "location": {
+    "label": "Seattle, Washington, USA",
+    "shortLabel": "Seattle",
+    "lat": 47.6062,
+    "lng": -122.3321
+   },
+   "image": "https://image.cnbcfm.com/api/v1/image/108372781-1791226106524-gettyimages-2217045008-cha_0008-enhanced-nr.jpeg?v=1791226134&w=1920&h=1080",
+   "imageAlt": "NYC Council passes Delivery Protection Act, regulating last mile deliveries",
+   "imageCredit": "CNBC"
+  },
+  {
+   "id": "whats-andy-burnhams-10-plan-britain-achievable",
+   "topic": "uk",
+   "source": "The Express Tribune",
+   "time": "17 Dec",
+   "url": "https://tribune.com.pk/story/2646059/whats-in-andy-burnhams-10-year-plan-for-britain-and-is-it-achievable",
+   "headline": "What's in Andy Burnham's 10-year plan for Britain, and is it achievable?",
+   "summary": "Prime Minister Andy Burnham revealed a 10-year vision for Britain, aiming to bring change, renewal, and hope amid years of political stagnation.",
+   "points": [],
+   "publishedLabel": "17 Dec 2026",
+   "article": [
+    "Prime Minister Andy Burnham revealed a 10-year vision for Britain, aiming to bring change, renewal, and hope amid years of political stagnation. The government will back British AI companies by taking stakes, boosting public procurement of local AI products, and expanding hardware manufacturing capacity. Britain will prioritize domestic AI chip production to become a global leader in AI-dependent hardware technology.",
+    "Burnham aimed to revive national optimism, drawing inspiration from the 2012 London Olympics to instill hope in the public. Prime Minister Andy Burnham delivered a speech in London on Thursday, December, outlining a transformative 10-year strategy for the UK."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-18T05:33:57+00:00",
+   "articleSources": [
+    {
+     "name": "The Express Tribune",
+     "url": "https://tribune.com.pk/story/2646059/whats-in-andy-burnhams-10-year-plan-for-britain-and-is-it-achievable"
+    },
+    {
+     "name": "HuffPost UK",
+     "url": "https://www.huffingtonpost.co.uk/entry/andy-burnham-britain-10-year-plan_uk_6b23abf6e4b0f34c7556a452"
+    }
+   ],
+   "location": {
+    "label": "Brussels, Belgium",
+    "shortLabel": "Brussels",
+    "lat": 50.8503,
+    "lng": 4.3517
+   },
+   "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/93f0/live/cfc2b910-f9e8-11f1-a427-219a16e113e9.jpg",
+   "imageAlt": "Henry Zeffman stood outside a Christmasy Number 10 Downing Street",
+   "imageCredit": "BBC News"
+  },
+  {
+   "id": "millions-households-pay-150-levy-fund-bbc",
+   "topic": "uk",
+   "source": "MoneyWeek",
+   "time": "16 Dec",
+   "url": "https://moneyweek.com/personal-finance/tv-licence-fee-lisa-nandy",
+   "headline": "Millions of households will pay a £150 levy to fund the BBC",
+   "summary": "A new £150 household levy will replace the current BBC TV licence fee, applying to all households regardless of media consumption.",
+   "points": [],
+   "publishedLabel": "16 Dec 2026",
+   "article": [
+    "A new £150 household levy will replace the current BBC TV licence fee, applying to all households regardless of media consumption. An estimated six million additional households will be required to pay the new fee starting in 2028.",
+    "The government is planning a concessionary £100 licence fee for households unable to afford the new £150 annual BBC levy. The change follows a wider funding overhaul, with nearly four million more households expected to be required to pay the new fee. With the BBC's charter set to expire on December 31, 2027, Culture Secretary Lisa Nandy warned the broadcaster would 'die' without a new funding model."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-18T05:38:00+00:00",
+   "articleSources": [
+    {
+     "name": "MoneyWeek",
+     "url": "https://moneyweek.com/personal-finance/tv-licence-fee-lisa-nandy"
+    },
+    {
+     "name": "HuffPost UK",
+     "url": "https://www.huffingtonpost.co.uk/entry/lisa-nandy-bbc-licence-fee_uk_6b22c65be4b06df78a83ebb7"
+    }
+   ],
+   "location": {
+    "label": "London, UK",
+    "shortLabel": "London",
+    "lat": 51.5072,
+    "lng": -0.1276
+   },
+   "image": "https://cdn.mos.cms.futurecdn.net/d44EJZTbBrvxZZuvr9o8BD-1920-80.jpg",
+   "imageAlt": "BBC TV licence fee without logo",
+   "imageCredit": "MoneyWeek"
+  },
+  {
+   "id": "jensen-huang-admits-affairs-foreign-during-intelligence",
+   "topic": "tech",
+   "source": "Tom's Hardware",
+   "time": "16 Dec",
+   "url": "https://www.tomshardware.com/tech-industry/policy/jensen-huang-admits-to-more-affairs-with-foreign-women-during-intelligence-committee-hearing-embattled-ceo-will-struggle-to-survive-as-nvidia-chief-in-the-long-run-us-ambassador-says",
+   "headline": "Jensen Huang admits to more affairs with foreign during Intelligence Committee hearing",
+   "summary": "Nvidia CEO Jensen Huang reportedly admitted during a congressional hearing that he had sex with foreign women beyond what he previously disclosed.",
+   "points": [],
+   "publishedLabel": "16 Dec 2026",
+   "article": [
+    "Nvidia CEO Jensen Huang reportedly admitted during a congressional hearing that he had sex with foreign women beyond what he previously disclosed. His spokesperson confirmed that Huang’s claim of no affairs with foreign nationals since 2023 remains accurate, though the timeline of the new relationships is unclear.",
+    "The Times reported that Huang disclosed during a closed session having sex with multiple additional women, including one residing in Taiwan. The duration of the newly disclosed relationships is not specified, but sources say they were not long-term in nature."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-18T05:46:55+00:00",
+   "articleSources": [
+    {
+     "name": "Tom's Hardware",
+     "url": "https://www.tomshardware.com/tech-industry/policy/jensen-huang-admits-to-more-affairs-with-foreign-women-during-intelligence-committee-hearing-embattled-ceo-will-struggle-to-survive-as-nvidia-chief-in-the-long-run-us-ambassador-says"
+    },
+    {
+     "name": "Fox News",
+     "url": "https://www.foxnews.com/tech/nvidia-ceo-jensen-huang-reportedly-tells-congress-affairs-foreign-women"
+    }
+   ],
+   "location": {
+    "label": "Taipei, Taiwan",
+    "shortLabel": "Taiwan",
+    "lat": 25.033,
+    "lng": 121.5654
+   },
+   "image": "https://images.euronews.com/articles/stories/10/03/71/51/1200x675_cmsv2_25c83463-e0d9-5474-902f-f0d3303db536-10037151.jpg",
+   "imageAlt": "Nvidia shares down 50% from peak as reports of further Huang affairs emerge",
+   "imageCredit": "Euronews"
+  },
+  {
+   "id": "israel-inadvertently-kills-four-un-peacekeepers-strike",
+   "topic": "world",
+   "source": "The Guardian",
+   "time": "16 Dec",
+   "url": "https://www.theguardian.com/world/2026/dec/16/israel-kills-two-un-peacekeepers-southern-syria",
+   "headline": "Israel ‘inadvertently’ kills four UN peacekeepers in strike in southern Syria",
+   "summary": "During military operations in southern Syria, Israeli forces fired artillery into a UN observer post in the Golan Heights, claiming the strike was unintentional and part of operational activity.",
+   "points": [],
+   "publishedLabel": "16 Dec 2026",
+   "article": [
+    "During military operations in southern Syria, Israeli forces fired artillery into a UN observer post in the Golan Heights, claiming the strike was unintentional and part of operational activity.",
+    "A mistaken Israeli artillery shell hit a UN outpost near Mount Hermon, killing four Nepalese peacekeepers and injuring about a dozen others early Wednesday. Initial reports of two deaths and 12 injuries at a UN site in Syria were updated to four deaths and more injuries after further confirmation from UN officials."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-18T05:53:03+00:00",
+   "articleSources": [
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/world/2026/dec/16/israel-kills-two-un-peacekeepers-southern-syria"
+    },
+    {
+     "name": "Fox News",
+     "url": "https://www.foxnews.com/world/israeli-forces-fire-syria-compound-by-mistake-killing-four-un-peacekeepers"
+    }
+   ],
+   "location": {
+    "label": "Jerusalem, Israel",
+    "shortLabel": "Israel",
+    "lat": 31.7683,
+    "lng": 35.2137
+   },
+   "image": "https://i.guim.co.uk/img/media/186a6d99225e05ef302212335d6f963b5290187c/150_0_5144_4115/master/5144.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=c85c1b63af5458bc923db9f109eb708c",
+   "imageAlt": "Israel ‘inadvertently’ kills four UN peacekeepers in strike in southern Syria",
+   "imageCredit": "The Guardian"
+  },
+  {
+   "id": "border-patrol-agent-charged-murder-alex-pretti",
+   "topic": "world",
+   "source": "Reason",
+   "time": "16 Dec",
+   "url": "https://reason.com/2026/12/16/murder-charges-against-the-agent-who-killed-alex-pretti-refute-the-governments-lies-about-the-shooting/",
+   "headline": "Murder Charges Against the Agent Who Killed Alex Pretti Refute the Government's Lies About the Shooting",
+   "summary": "Immigration agents fired 10 shots at Minneapolis protester Alex Pretti within six seconds on January 24.",
+   "points": [],
+   "publishedLabel": "16 Dec 2026",
+   "article": [
+    "Immigration agents fired 10 shots at Minneapolis protester Alex Pretti within six seconds on January 24. Border Patrol agent Jesus Ochoa fired eight shots, including the first, while Pretti was on his knees, holding his phone and glasses, with his upper body restrained by two officers and his pistol already removed. Hennepin County Attorney Mary Moriarty stated Ochoa’s use of lethal force constitutes second-degree murder. The incident, occurring just weeks after Renée Good’s death, sparked national outrage and renewed protests against ICE.",
+    "A nationwide warrant was issued for a Border Patrol agent after murder charges were labeled 'politically motivated retaliation' in the Alex Pretti case. Following Renée Good’s death, another protest-related shooting of Alex Pretti intensified anti-ICE demonstrations."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-18T05:53:55+00:00",
+   "articleSources": [
+    {
+     "name": "Reason",
+     "url": "https://reason.com/2026/12/16/murder-charges-against-the-agent-who-killed-alex-pretti-refute-the-governments-lies-about-the-shooting/"
+    },
+    {
+     "name": "American Wire News",
+     "url": "https://americanwirenews.com/alex-pretti-shooting-takes-major-legal-turn-as-federal-officer-is-charged-with-murder/"
+    }
+   ],
+   "location": {
+    "label": "Beijing, China",
+    "shortLabel": "Beijing",
+    "lat": 39.9042,
+    "lng": 116.4074
+   },
+   "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/8192x4608+0+428/resize/1400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fb1%2Fa8%2Fb7fffffb41879654de42288a7fde%2Fgettyimages-2258951737.jpg",
+   "imageAlt": "Will Border Patrol agent charged with murder of Alex Pretti turn himself in? Minnesota officials to try.",
+   "imageCredit": "NPR"
+  },
+  {
+   "id": "india-eu-sign-trade-deal-liberalising-99",
+   "topic": "world",
+   "source": "Scroll.in",
+   "time": "17 Dec",
+   "url": "https://scroll.in/latest/1097801/india-european-union-sign-trade-deal?utm_source=rss&utm_medium=public",
+   "headline": "India, EU sign trade deal liberalising over 99% of Indian exports",
+   "summary": "A landmark agreement, reached in January 2026, establishes a free trade zone covering nearly two billion people and 25% of the world’s population and economy.",
+   "points": [],
+   "publishedLabel": "17 Dec 2026",
+   "article": [
+    "A landmark agreement, reached in January 2026, establishes a free trade zone covering nearly two billion people and 25% of the world’s population and economy. Nearly 97% of European exports to India will see tariffs reduced or eliminated, according to a joint statement from New Delhi and Brussels. More than 99% of Indian exports to the EU will be liberalised under the new agreement.",
+    "The EU and India have signed what they call the 'mother of all trade deals'. The deal creates new opportunities for key sectors including autos, textiles, and agricultural products in both markets."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-18T05:56:04+00:00",
+   "articleSources": [
+    {
+     "name": "Scroll.in",
+     "url": "https://scroll.in/latest/1097801/india-european-union-sign-trade-deal?utm_source=rss&utm_medium=public"
+    },
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/en/eu-india-sign-mother-of-all-trade-deals"
+    }
+   ],
+   "location": {
+    "label": "Brussels, Belgium",
+    "shortLabel": "Brussels",
+    "lat": 50.8503,
+    "lng": 4.3517
+   },
+   "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/b1dd/live/5387bf90-f9dd-11f1-84f5-b94b3c47d8c3.jpg",
+   "imageAlt": "Ursula von der Leyen, president of the European Commission, left, Narendra Modi, India's prime minister, center, and Antonio Costa, president of the European Council, at the EU-India Summit in Brussels, Belgium, on Wedne",
+   "imageCredit": "BBC News"
+  },
+  {
+   "id": "claudes-quick-write-feature-lets-dictate-almost",
+   "topic": "tech",
+   "source": "MacRumors",
+   "time": "18 Dec",
+   "url": "https://www.macrumors.com/2026/12/17/anthropic-claude-quick-write/",
+   "headline": "Anthropic's Claude Gains Quick Write Dictation and Live Translation",
+   "summary": "Anthropic updated Claude with voice-based features like quick write and live translation, now available in beta on desktop and mobile apps.",
+   "points": [],
+   "publishedLabel": "18 Dec 2026",
+   "article": [
+    "Anthropic updated Claude with voice-based features like quick write and live translation, now available in beta on desktop and mobile apps. Users can talk to Claude while on any website or app, with the AI transcribing and editing their spoken words in real time. Two keyboard shortcuts are available: one for direct dictation and another to assist with tone or wording adjustments.",
+    "Anthropic has introduced Quick Write to the Claude desktop app, allowing Mac, Windows, and Linux users to dictate into almost any app using a keyboard shortcut."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-18T05:49:04+00:00",
+   "articleSources": [
+    {
+     "name": "MacRumors",
+     "url": "https://www.macrumors.com/2026/12/17/anthropic-claude-quick-write/"
+    },
+    {
+     "name": "The Decoder",
+     "url": "https://the-decoder.com/claudes-new-quick-write-feature-lets-you-dictate-into-almost-any-desktop-app/"
+    }
+   ],
+   "location": {
+    "label": "San Francisco Bay Area, USA",
+    "shortLabel": "California",
+    "lat": 37.4419,
+    "lng": -122.143
+   },
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/claude-quick-write-beta.jpg?quality=90&strip=all&crop=0%2C3.4613147178592%2C100%2C93.077370564282&w=1200",
+   "imageAlt": "A promotional screenshot for Claude’s quick write feature",
+   "imageCredit": "The Verge"
+  },
+  {
+   "id": "anthropic-offers-100m-test-hundreds-biology-ideas",
+   "topic": "tech",
+   "source": "The Next Web",
+   "time": "17 Dec",
+   "url": "https://thenextweb.com/news/anthropic-claude-conjectures-biology-100m-grants",
+   "headline": "Anthropic offers $100M to test hundreds of biology ideas found by Claude",
+   "summary": "Anthropic has released an open catalog of hundreds of unconfirmed biology discoveries generated by Claude AI agents and refined by its scientists.",
+   "points": [],
+   "publishedLabel": "17 Dec 2026",
+   "article": [
+    "Anthropic has released an open catalog of hundreds of unconfirmed biology discoveries generated by Claude AI agents and refined by its scientists. The company is offering up to $100 million in grants to academic and nonprofit labs to experimentally validate these hypotheses, citing early lab evidence for four.",
+    "Claude AI agents generated tens of thousands of potential biological hypotheses in two months by analyzing public genomic data. Anthropic credits the researchers who pursue and validate one of these conjectures, noting the discoveries span bacteria, viruses, fungi, plants, and animals."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-18T05:57:42+00:00",
+   "articleSources": [
+    {
+     "name": "The Next Web",
+     "url": "https://thenextweb.com/news/anthropic-claude-conjectures-biology-100m-grants"
+    },
+    {
+     "name": "Slashdot",
+     "url": "https://science.slashdot.org/story/26/12/17/2258235/anthropic-offers-100-million-to-test-tens-of-thousands-of-potential-ai-generated-biology-discoveries?utm_source=rss1.0mainlinkanon&utm_medium=feed"
+    }
+   ],
+   "location": {
+    "label": "San Francisco Bay Area, USA",
+    "shortLabel": "California",
+    "lat": 37.4419,
+    "lng": -122.143
+   },
+   "featured": false,
+   "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/0804/live/2cf3fdc0-fa88-11f1-8d8a-73ac6882da44.jpg",
+   "imageAlt": "Hands of lab assistant fills vials with pipette on metal surface",
+   "imageCredit": "BBC News"
+  },
+  {
+   "id": "apple-micron-join-hands-8-5-billion",
+   "topic": "tech",
+   "source": "Livemint",
+   "time": "16 Dec",
+   "url": "https://www.livemint.com/companies/news/apple-micron-join-hands-in-8-5-billion-deal-to-make-advanced-memory-chips-in-us-amid-trumps-manufacturing-push-11797443692070.html",
+   "headline": "Apple, Micron join hands in $8.5 billion deal to make advanced memory chips in US amid Trump's manufacturing p",
+   "summary": "Apple and Micron have agreed to a $8.5 billion deal to produce advanced memory chips in the United States, including components for Apple’s 5G modems.",
+   "points": [],
+   "publishedLabel": "16 Dec 2026",
+   "article": [
+    "Apple and Micron have agreed to a $8.5 billion deal to produce advanced memory chips in the United States, including components for Apple’s 5G modems. Production of the memory chips is set to begin in 2028, with Micron investing over $1 billion to upgrade its Virginia facility.",
+    "Apple and Micron are expanding their partnership to supply LPDDR5X memory for Apple’s cellular modems, with production beginning in 2028. Micron will spend over $1 billion to expand its Manassas, Virginia facility as part of the agreement. The partnership involves $8.5 billion in direct financial commitments, though the breakdown by component or purchase is not disclosed. In June 2025, Micron secured up to $275 million in CHIPS Act funding for its Manassas facility expansion."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-18T05:59:18+00:00",
+   "articleSources": [
+    {
+     "name": "Livemint",
+     "url": "https://www.livemint.com/companies/news/apple-micron-join-hands-in-8-5-billion-deal-to-make-advanced-memory-chips-in-us-amid-trumps-manufacturing-push-11797443692070.html"
+    },
+    {
+     "name": "Ars Technica",
+     "url": "https://arstechnica.com/gadgets/2026/12/apple-and-micron-announce-8-5-billion-deal-for-american-made-memory/"
+    }
+   ],
+   "location": {
+    "label": "San Francisco Bay Area, USA",
+    "shortLabel": "California",
+    "lat": 37.4419,
+    "lng": -122.143
+   },
+   "featured": false,
+   "image": "https://image.cnbcfm.com/api/v1/image/108570436-1797279142016-gettyimages-2309295551-MICRON_EARNS.jpeg?v=1797279264&w=1920&h=1080",
+   "imageAlt": "Apple, Micron join hands in $8.5 billion deal to make advanced memory chips in US amid Trump's manufacturing p",
+   "imageCredit": "CNBC"
+  },
+  {
+   "id": "do-need-measles-vaccine",
+   "topic": "world",
+   "source": "American Council on Science and Health (ACSH)",
+   "time": "18 Dec",
+   "url": "https://www.acsh.org/news/2026/12/18/do-i-need-measles-vaccine-50529",
+   "headline": "Do I need a measles vaccine?",
+   "summary": "Vaccination history affects long-term protection, especially for those vaccinated in the 1960s.",
+   "points": [],
+   "publishedLabel": "18 Dec 2026",
+   "article": [
+    "Vaccination history affects long-term protection, especially for those vaccinated in the 1960s.",
+    "Measles immunization guidelines in the U.S. have remained consistent since the 1990s, with vaccines given at 12–15 months and again at 4–6 years. The routine vaccination schedule prevents about 97% of measles infections for life in most individuals. This year has been unprecedented, with nearly 8,000 confirmed measles cases as of last Friday, and likely many more infections. The Pan American Health Organization recently declared the U.S. no longer measles-free after 25 years of elimination status."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-18T06:00:53+00:00",
+   "articleSources": [
+    {
+     "name": "American Council on Science and Health (ACSH)",
+     "url": "https://www.acsh.org/news/2026/12/18/do-i-need-measles-vaccine-50529"
+    },
+    {
+     "name": "The Atlantic",
+     "url": "https://www.theatlantic.com/health/2026/12/measles-vaccine-early-immune-blunting/689815/?utm_source=feed"
+    }
+   ],
+   "location": {
+    "label": "Washington, D.C., USA",
+    "shortLabel": "Washington, D.C.",
+    "lat": 38.9072,
+    "lng": -77.0369
+   },
+   "featured": false,
+   "image": "https://cdn.abcotvs.com/dip/images/20120384_120426-wls-indiana-measles-death-10p-vo-vid.jpg?w=1600",
+   "imageAlt": "Do I need a measles vaccine?",
+   "imageCredit": "ABC7chicago.com"
+  },
+  {
+   "id": "ethics-panel-refers-andy-ogles-justice-department",
+   "topic": "world",
+   "source": "Washington Examiner",
+   "time": "17 Dec",
+   "url": "https://www.washingtonexaminer.com/news/house/4838733/ethics-panel-refers-andy-ogles-to-justice-department-over-possible-campaign-finance-violations/",
+   "headline": "Ethics panel refers Andy Ogles to Justice Department over possible campaign finance violations",
+   "summary": "An investigation revealed a $320,000 loan reported in 2022, when only $20,000 was actually loaned by Ogles' campaign.",
+   "points": [],
+   "publishedLabel": "17 Dec 2026",
+   "article": [
+    "An investigation revealed a $320,000 loan reported in 2022, when only $20,000 was actually loaned by Ogles' campaign.",
+    "The committee found substantial evidence that Ogles knowingly inflated his 2022 fundraising totals and concealed the misreporting for two years. The probe focused on a $320,000 loan reported in Ogles’ 2022 FEC filing, when only $20,000 was actually transferred. The committee stated that Ogles knowingly misrepresented the loan to the FEC and engaged in deliberate efforts to hide the misreporting for two years."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-18T06:01:53+00:00",
+   "articleSources": [
+    {
+     "name": "Washington Examiner",
+     "url": "https://www.washingtonexaminer.com/news/house/4838733/ethics-panel-refers-andy-ogles-to-justice-department-over-possible-campaign-finance-violations/"
+    },
+    {
+     "name": "BizPac Review",
+     "url": "https://www.bizpacreview.com/2026/12/17/house-ethics-committee-makes-criminal-referral-against-andy-ogles-for-potential-criminal-law-violations-1671675/"
+    }
+   ],
+   "location": {
+    "label": "Washington, D.C., USA",
+    "shortLabel": "Washington, D.C.",
+    "lat": 38.9072,
+    "lng": -77.0369
+   },
+   "featured": false,
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b246083-1797546115.jpg?resize=1920%2C1440",
+   "imageAlt": "Panel refers Andy Ogles to US Justice Department over ‘inflated’ funds",
+   "imageCredit": "Al Jazeera English"
+  },
+  {
+   "id": "trump-fires-tammy-bruce-un-post",
+   "topic": "world",
+   "source": "Political Wire",
+   "time": "17 Dec",
+   "url": "https://politicalwire.com/2026/12/17/trump-fires-tammy-bruce-from-her-un-post/",
+   "headline": "Trump Fires Tammy Bruce From Her UN Post",
+   "summary": "President Trump dismissed Tammy Bruce, the U.S. deputy ambassador to the UN, over concerns about her relationships and alleged leaks targeting incoming Press Secretary Mike Waltz.",
+   "points": [],
+   "publishedLabel": "17 Dec 2026",
+   "article": [
+    "President Trump dismissed Tammy Bruce, the U.S. deputy ambassador to the UN, over concerns about her relationships and alleged leaks targeting incoming Press Secretary Mike Waltz. Tammy Bruce, a Fox News contributor, was viewed as disruptive at the UN and State Department before her removal.",
+    "President Trump fired Tammy Bruce, the second-highest-ranking U.S. ambassador to the UN, citing interpersonal issues and suspicions of leaking information to harm Mike Waltz. Tammy Bruce, a long-time conservative media figure, was considered a destabilizing influence at the UN and State Department prior to her dismissal. A senior administration official confirmed that Tammy Bruce has been relieved of her duties at the UN. Tammy Bruce, 64, was appointed to the administration by Trump shortly after he took office."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-18T06:02:31+00:00",
+   "articleSources": [
+    {
+     "name": "Political Wire",
+     "url": "https://politicalwire.com/2026/12/17/trump-fires-tammy-bruce-from-her-un-post/"
+    },
+    {
+     "name": "Axios",
+     "url": "https://www.axios.com/2026/12/17/trump-fires-tammy-bruce-un"
+    }
+   ],
+   "location": {
+    "label": "Washington, D.C., USA",
+    "shortLabel": "Washington, D.C.",
+    "lat": 38.9072,
+    "lng": -77.0369
+   },
+   "featured": false,
+   "image": "https://image.cnbcfm.com/api/v1/image/108160614-1750187662381-gettyimages-2212085899-MEI-USA-AT-UUCIGU-20250429-0004.jpeg?v=1750187704&w=1920&h=1080",
+   "imageAlt": "Trump Fires Tammy Bruce From Her UN Post",
+   "imageCredit": "CNBC"
+  },
+  {
+   "id": "alleged-conman-claims-role-iran-talks",
+   "topic": "business",
+   "source": "Economic Times",
+   "time": "18 Dec",
+   "url": "https://economictimes.indiatimes.com/nri/latest-updates/meet-indian-origin-gaurav-srivastava-the-alleged-conman-who-inserted-himself-into-us-iran-talks/articleshow/136839380.cms",
+   "headline": "Alleged conman claims role in US-Iran talks",
+   "summary": "US officials including Steve Witkoff and Jared Kushner have reportedly engaged with Srivastava on Iran issues since April, with the Treasury later introduced to him through informal channels.",
+   "points": [],
+   "publishedLabel": "18 Dec 2026",
+   "article": [
+    "US officials including Steve Witkoff and Jared Kushner have reportedly engaged with Srivastava on Iran issues since April, with the Treasury later introduced to him through informal channels.",
+    "An Indian businessperson under fraud allegations has reportedly acted as an unofficial link in US-Iran negotiations, gaining access to senior figures in the Trump administration. Iran has not acknowledged any official relationship with Srivastava or confirmed his claims of ties to Iranian officials. Srivastava’s alleged contacts with Tehran are based on his own statements and reports from US and regional sources, not verified by Iranian authorities."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-18T05:44:27+00:00",
+   "articleSources": [
+    {
+     "name": "Economic Times",
+     "url": "https://economictimes.indiatimes.com/nri/latest-updates/meet-indian-origin-gaurav-srivastava-the-alleged-conman-who-inserted-himself-into-us-iran-talks/articleshow/136839380.cms"
+    },
+    {
+     "name": "Dawn",
+     "url": "https://www.dawn.com/news/2052053/indian-merchant-facing-fraud-charges-acting-as-intermediary-in-iran-talks-newspaper-says"
+    }
+   ],
+   "location": {
+    "label": "Tehran, Iran",
+    "shortLabel": "Iran",
+    "lat": 35.6892,
+    "lng": 51.389
+   },
+   "image": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-74896,resizemode-75,msid-136839380/nri/latest-updates/meet-indian-origin-gaurav-srivastava-the-alleged-conman-who-inserted-himself-into-us-iran-talks.jpg",
+   "imageAlt": "Alleged conman claims role in US-Iran talks",
+   "imageCredit": "Economic Times"
+  }
+ ],
+ "OUTLETS": {
+  "ITV News": "LR",
+  "RTÉ News": "C",
+  "Euronews": "LL",
+  "Times Higher Education": "NR",
+  "ScienceDaily": "S",
+  "EconoTimes": "NC",
+  "LHCb paper (arXiv)": "P",
+  "Bloomberg": "LL",
+  "TechCrunch": "LL",
+  "Latin Times": "LL",
+  "The Tech Portal": "NC",
+  "IBTimes UK": "LL",
+  "ONS (official statistics)": "P",
+  "Al Jazeera English": "LL",
+  "CNN": "LL",
+  "CBC News": "LL",
+  "PBS NewsHour": "LL",
+  "Truthout": "L",
+  "Gizmodo": "L",
+  "Archaeology Magazine": "NC",
+  "Sci.News": "NC",
+  "Axios": "LL",
+  "Reuters": "C",
+  "CBS News": "LR",
+  "CNBC": "LL",
+  "The Daily Beast": "L",
+  "Townhall": "R",
+  "City AM": "NR",
+  "Central Banking": "NC",
+  "Bank of England (speech)": "P",
+  "Ukrainska Pravda": "LL",
+  "TVP World": "NR",
+  "Euromaidan Press": "NC",
+  "Popular Science": "S",
+  "New Atlas": "S",
+  "SciTechDaily": "S",
+  "Quartz": "LL",
+  "Daily Voice": "NC",
+  "Portsmouth News": "NC",
+  "BusinessCloud": "NC",
+  "The Irish News": "LL",
+  "BMA (union statement)": "P",
+  "Phys.org": "S",
+  "Sky & Telescope": "S",
+  "IntoMobile": "NC",
+  "Tesla North": "NC",
+  "NewsBytes": "NC",
+  "Express & Star": "NR",
+  "BBC News": "LL",
+  "The Guardian": "LL",
+  "Sky News": "C",
+  "The Telegraph": "R",
+  "Daily Mail": "R",
+  "Financial Times": "C",
+  "The Economist": "C",
+  "France 24": "C",
+  "DW News": "LL",
+  "Politico Europe": "LL",
+  "NPR": "LL",
+  "The New York Times": "LL",
+  "Fox News": "R",
+  "South China Morning Post": "LL",
+  "Times of India": "LR",
+  "MercoPress": "LL",
+  "Nature News": "S",
+  "New Scientist": "S",
+  "The Verge": "LL",
+  "Ars Technica": "C",
+  "Wired": "LL",
+  "MarketWatch": "LR",
+  "ABC News Australia": "LL",
+  "Techmeme": "NR",
+  "End Time Headlines": "LR",
+  "Political Wire": "C",
+  "Hindustan Times": "LL",
+  "Investing.com": "C",
+  "7NEWS": "C",
+  "The Hill": "C",
+  "BleepingComputer": "C",
+  "WGN News": "C",
+  "WANE - Fort Wayne News": "C",
+  "WFLA - Tampa Bay": "C",
+  "NewsNation": "LR",
+  "Greek Reporter": "R",
+  "Breitbart": "R",
+  "Middle East Eye": "LL",
+  "KSTP-TV": "C",
+  "MyNorthwest": "LR",
+  "CityNews Toronto": "C",
+  "CityNews Edmonton": "C",
+  "CityNews Halifax": "C",
+  "CityNews Vancouver": "C",
+  "CityNews - Winnipeg": "C",
+  "CityNews Montreal": "C",
+  "CityNews Kitchener": "C",
+  "CityNews Ottawa": "C",
+  "CityNews Calgary": "C",
+  "Dallas Express": "R",
+  "Daily Caller": "R",
+  "WJW - Cleveland News": "C",
+  "Global News": "LL",
+  "KTLA": "C",
+  "Legal Insurrection": "R",
+  "The West Australian": "LR",
+  "NBC News": "LL",
+  "Citizen Free Press": "R",
+  "The Journal": "LL",
+  "Washington Post": "LL",
+  "RedState": "R",
+  "Washington Examiner": "LR",
+  "The Hindu": "LL",
+  "Hot Air": "R",
+  "ABC News (US)": "LL",
+  "Washington's Top News (WTOP)": "C",
+  "Scientific American": "S",
+  "Tom's Hardware": "NR",
+  "Simon Willison": "NR",
+  "Live Science": "S",
+  "The Wall Street Journal": "LR",
+  "SiliconANGLE": "NR",
+  "Decrypt": "NR",
+  "The Information": "C",
+  "Slashdot": "NR",
+  "Japan Times": "C",
+  "GB News": "R",
+  "The Decoder": "NR",
+  "The Globe and Mail": "LR",
+  "Engadget": "LL",
+  "Nottinghamshire Post": "C",
+  "Wales Online": "LL",
+  "Evening Standard": "LR",
+  "The Straits Times": "LR",
+  "Irish Mirror": "LL",
+  "E! News": "C",
+  "India Today": "LR",
+  "Sydney Morning Herald": "LL",
+  "The Age": "LL",
+  "KTTV - Fox 11 - Los Angeles": "C",
+  "KTVU Fox 2": "C",
+  "The Post Millennial": "R",
+  "KABC - Los Angeles News": "LL",
+  "American Wire News": "R",
+  "BizPac Review": "R",
+  "Taipei Times": "LL",
+  "Fast Company": "LL",
+  "The Conversation UK": "C",
+  "HuffPost UK": "NR",
+  "Investors Business Daily": "R",
+  "Inc.com": "C",
+  "Slate": "L",
+  "Digital Trends": "C",
+  "Fox Business": "LR",
+  "The Citizen": "LR",
+  "Armstrong Economics": "R",
+  "Yorkshire Post": "C",
+  "Conservative Review": "R",
+  "WFLD - Fox 32 - Chicago": "C",
+  "Channel 4 News": "NR",
+  "Al-Monitor": "LL",
+  "NDTV": "LR",
+  "Military.com": "C",
+  "Euractiv": "LL",
+  "i News": "LL",
+  "CNA": "C",
+  "SOFREP": "LR",
+  "Defense One": "C",
+  "The Sun": "R",
+  "The US Sun": "R",
+  "The Express Tribune": "C",
+  "Irish Independent": "LR",
+  "Rappler": "LL",
+  "KFGO - 790 AM - Fargo": "LR",
+  "Daily Mirror": "LL",
+  "Off The Press": "R",
+  "Livemint": "C",
+  "MoneyWeek": "NR",
+  "Naked Capitalism": "LL",
+  "Jacobin": "L",
+  "Times of Malta": "C",
+  "The Local France": "LL",
+  "Dawn": "LL",
+  "Android Authority": "NR",
+  "9to5Mac": "NR",
+  "ZDNET": "C",
+  "CNET": "C",
+  "The Hacker News": "NR",
+  "Daily Express": "R",
+  "Belfast Live": "C",
+  "Metro": "LL",
+  "Belfast Telegraph": "NR",
+  "The Sun - Nigeria": "LR",
+  "Guido Fawkes": "R",
+  "The Herald": "LL",
+  "Manchester Evening News": "LL",
+  "Hello Magazine": "C",
+  "Birmingham Mail": "LL",
+  "The Week UK": "L",
+  "9to5Google": "NR",
+  "Mother Jones": "LL",
+  "MacRumors": "NR",
+  "The New American": "R",
+  "Inside Climate News": "LL",
+  "New York Observer": "LR",
+  "Space.com": "S",
+  "Eos": "NR",
+  "How-To Geek": "C",
+  "Oilprice.com": "C",
+  "Medical Xpress": "S",
+  "MarketBeat": "C",
+  "The Next Web": "LL",
+  "The Rio Times": "LR",
+  "CoinDesk": "NR",
+  "The Block": "NR",
+  "Nautilus": "S",
+  "Big Think": "C",
+  "Toledo Blade": "LR",
+  "Mexico News Daily": "LL",
+  "New York Post": "LR",
+  "The Jerusalem Post": "LR",
+  "Mongabay": "LL",
+  "RNZ": "C",
+  "US Top News and Analysis": "LL",
+  "Institute for Government": "P",
+  "Toronto Sun": "R",
+  "This is Money": "LR",
+  "Benzinga": "C",
+  "Kiplinger": "C",
+  "Haaretz": "L",
+  "Derbyshire Live": "C",
+  "DublinLive": "C",
+  "WITI - FOX 6 - Milwaukee": "C",
+  "Bristol Post": "C",
+  "WOFL Fox 35 Orlando": "C",
+  "PlymouthLive": "C",
+  "Latest Science News -- ScienceDaily": "S",
+  "ABC7 New York": "C",
+  "Cointelegraph": "NR",
+  "Forbes": "C",
+  "Freightwaves": "NR",
+  "ONS": "P",
+  "Retail Gazette": "NR",
+  "SecurityWeek": "NR",
+  "ABC7chicago.com": "C",
+  "Indian Express": "LL",
+  "Premium Times": "LL",
+  "UnHerd": "LR",
+  "Powerline": "R",
+  "Mashable": "L",
+  "PCWorld": "NR",
+  "Irish Sun": "R",
+  "Seeking Alpha": "LR",
+  "Money Crashers": "C",
+  "SomersetLive": "C",
+  "Liverpool Echo": "C",
+  "Hull Daily Mail": "C",
+  "North Wales Live": "C",
+  "Gloucestershire Live": "C",
+  "Leicester Mercury": "LR",
+  "Spiked Magazine": "R",
+  "Electrek": "LL",
+  "InsideEVs": "LL",
+  "Motley Fool UK": "NR",
+  "Economic Times": "LR",
+  "Business Insider": "LL",
+  "Resolution Foundation": "NR",
+  "VnExpress International": "NR",
+  "Scroll.in": "LL",
+  "Time": "LL",
+  "Grist": "LL",
+  "Daily Maverick": "C",
+  "Environment + Energy – The Conversation": "C",
+  "The Scotsman": "C",
+  "The Register": "C",
+  "Finextra": "C",
+  "Smithsonian Magazine": "S",
+  "Computer Weekly": "NR",
+  "Tech.eu": "NR",
+  "Page Six": "LR",
+  "WTVT - Fox 13 - Tampa Bay": "C",
+  "Interesting Engineering": "S",
+  "Newstalk ZB": "LR",
+  "Iran International": "NR",
+  "LeedsLive": "C",
+  "Pulse": "NR",
+  "Retail Dive": "C",
+  "WNYW - Fox 5 -New York": "C",
+  "Mental Floss": "C",
+  "WPIX 11": "C",
+  "Winnipeg Free Press": "C",
+  "Las Vegas Review Journal": "LR",
+  "Colorado Springs Gazette": "LR",
+  "Manchester Union leader": "LR",
+  "KUSI-TV": "C",
+  "TechRadar": "NR",
+  "WTTG - Fox 5 - DC": "C",
+  "The Federalist": "R",
+  "Twitchy": "R",
+  "Bearing Arms": "R",
+  "Fortune": "LR",
+  "Newsweek": "LR",
+  "GeekWire": "C",
+  "The Guardian US": "LL",
+  "American Council on Science and Health (ACSH)": "LR",
+  "KSAZ - Fox 10 Phoenix": "C",
+  "Stoke-On-Trent Live": "C",
+  "Universe Today": "S",
+  "Irish Examiner": "LL",
+  "The Bulwark": "LR",
+  "The Conversation": "C",
+  "Hacker News": "C",
+  "MakeUseOf": "C",
+  "Newsbusters": "R",
+  "Organiser": "R",
+  "The Record": "NR",
+  "Glasgow Live": "C",
+  "Villages-News": "LR",
+  "KDFW - Fox 4 - Dallas-Fort Worth": "C",
+  "Williamsport Sun-Gazette": "LR",
+  "Jewish News Syndicate": "LR",
+  "Independent Online": "C",
+  "GOV.UK": "P",
+  "Bangkok Post": "LR",
+  "WAGA - Fox 5 - Atlanta": "C",
+  "We Got This Covered": "C",
+  "Yonhap": "NR",
+  "B92": "R",
+  "Philippine Daily Inquirer": "LL",
+  "Denver Gazette": "LR",
+  "Nation (Kenya)": "LL",
+  "Press Gazette": "C",
+  "Christian Science Monitor": "C",
+  "Politico": "LL",
+  "Politics.co.uk": "LL",
+  "Edinburgh Live": "C",
+  "Marginal Revolution": "LR",
+  "MyLondon": "C",
+  "Carbon Brief": "S",
+  "404 Media": "LL",
+  "Visual Capitalist": "C",
+  "ScienceAlert": "S",
+  "Science News": "S",
+  "New Statesman": "L",
+  "Reason": "LR",
+  "Popular Mechanics": "S",
+  "Foreign Affairs": "C",
+  "STAT": "LL",
+  "Android Police": "NR",
+  "The New Yorker": "L",
+  "The Atlantic": "LL",
+  "WJBK - Fox 2 - Detroit": "C",
+  "The Pour Over": "LR",
+  "Novaya Gazeta Europe": "NR",
+  "ConservativeHome": "LR",
+  "NHS England": "P",
+  "Nursing Times": "NR",
+  "American Institute for Economic Research": "LR",
+  "Physics World": "NR",
+  "cybersecurity | TechCrunch": "LL",
+  "Western Standard": "R",
+  "Construction News": "NR",
+  "Wolf Street": "C",
+  "Supply Chain Dive": "C",
+  "Sifted": "NR",
+  "The Jewish Press": "LR"
+ },
+ "QUESTIONABLE": [
+  "Breitbart",
+  "Economic Times",
+  "Fox News",
+  "GB News",
+  "Hindustan Times",
+  "NDTV",
+  "The Federalist"
+ ],
+ "COVERAGE": {
+  "whats-andy-burnhams-10-plan-britain-achievable": [
+   [
+    "Daily Mirror",
+    "16 Dec",
+    "https://www.mirror.co.uk/news/politics/burnham-uk-rejoin-eu-brexit-37982133",
+    "Andy Burnham is no longer sure he wants Britain to rejoin the EU"
+   ],
+   [
+    "MoneyWeek",
+    "16 Dec",
+    "https://moneyweek.com/economy/news/live/burnham-set-out-10-year-plan",
+    "Live: Andy Burnham sets out his 10-year plan – what could it mean for you and your money?"
+   ],
+   [
+    "The Guardian",
+    "16 Dec",
+    "https://www.theguardian.com/politics/2026/dec/16/what-to-expect-in-andy-burnhams-10-year-plan",
+    "What to expect in Andy Burnham’s 10-year plan"
+   ],
+   [
+    "The Hindu",
+    "17 Dec",
+    "https://www.thehindu.com/news/international/pm-burnhams-10-year-plan-to-reset-britain/article71825508.ece",
+    "PM Burnham to unveil 10-year plan ‘to reset’ Britain"
+   ],
+   [
+    "The Scotsman",
+    "17 Dec",
+    "https://www.scotsman.com/news/politics/no-10-year-plan-talks-shows-andy-burnham-sees-future-without-scotland-says-john-swinney-9511103",
+    "John Swinney’s anger at lack of consultation on Andy Burnham’s 10-year ‘Plan for Britain’"
+   ],
+   [
+    "Yorkshire Post",
+    "17 Dec",
+    "https://www.yorkshirepost.co.uk/news/politics/countryside-musnt-be-a-footnote-in-andy-burnhams-plan-for-britain-9511473",
+    "Countryside musn’t be a ‘footnote’ in Andy Burnham’s Plan for Britain"
+   ],
+   [
+    "Nottinghamshire Post",
+    "17 Dec",
+    "https://www.nottinghampost.com/news/uk-world-news/andy-burnham-set-unveil-10-11283209",
+    "Andy Burnham set to unveil 10-year plan but spending cuts warning issued"
+   ],
+   [
+    "BBC News",
+    "17 Dec",
+    "https://www.bbc.co.uk/news/videos/c6rrggzlx9v9o?at_medium=RSS&at_campaign=rss",
+    "What we know about Andy Burnham's 10-year plan"
+   ],
+   [
+    "Politics.co.uk",
+    "17 Dec",
+    "https://www.politics.co.uk/2026/12/burnhams-10-year-plan-rail-fare-cap-free-bus-travel-for-teens-and-60bn-council-homes-fund/",
+    "Burnham’s 10-year plan: rail fare cap, free bus travel for teens and £60bn council homes fund"
+   ],
+   [
+    "Guido Fawkes",
+    "17 Dec",
+    "https://order-order.com/2026/12/17/live-burnham-unveils-10-year-plan-for-britain/",
+    "LIVE: Burnham Unveils 10-Year ‘Plan for Britain’"
+   ],
+   [
+    "The Express Tribune",
+    "17 Dec",
+    "https://tribune.com.pk/story/2646059/whats-in-andy-burnhams-10-year-plan-for-britain-and-is-it-achievable",
+    "What's in Andy Burnham's 10-year plan for Britain, and is it achievable?"
+   ],
+   [
+    "Daily Maverick",
+    "17 Dec",
+    "https://www.dailymaverick.co.za/article/2026-12-17-uks-burnham-to-unveil-sweeping-10-year-plan-to-reshape-britain/",
+    "UK’s Burnham to unveil sweeping 10-year plan to reshape Britain"
+   ],
+   [
+    "HuffPost UK",
+    "17 Dec",
+    "https://www.huffingtonpost.co.uk/entry/andy-burnham-britain-10-year-plan_uk_6b23abf6e4b0f34c7556a452",
+    "Andy Burnham Declares 'Britain Is Back' As He Unveils 10-Year Plan"
+   ],
+   [
+    "i News",
+    "17 Dec",
+    "https://inews.co.uk/news/politics/what-burnhams-plan-for-britain-really-means-for-you-4982291",
+    "What Burnham’s plan for Britain really means for you"
+   ],
+   [
+    "Evening Standard",
+    "17 Dec",
+    "https://www.standard.co.uk/news/politics/key-points-andy-burnham-10-year-plan-britain-b1309387.html",
+    "Andy Burnham’s 10-year plan: Key points in Prime Minister’s 200-page blueprint"
+   ],
+   [
+    "Daily Express",
+    "17 Dec",
+    "https://www.express.co.uk/news/politics/2275058/burnham-plan-blinkered-trail-hunting-rural",
+    "Andy Burnham's 10-year plan 'completely blinkered' as rural Britain left a 'footnote'"
+   ],
+   [
+    "Daily Mail",
+    "18 Dec",
+    "https://www.dailymail.com/news/article-16378563/From-housing-AI-buses-Andy-Burnhams-10-year-vision.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+    "From housing to AI and buses, Andy Burnham's 10-year vision"
+   ]
+  ],
+  "millions-households-pay-150-levy-fund-bbc": [
+   [
+    "Daily Mirror",
+    "16 Dec",
+    "https://www.mirror.co.uk/news/politics/andy-burnham-confirms-bbc-licence-37982115",
+    "Andy Burnham confirms BBC licence fee shake-up for every UK household"
+   ],
+   [
+    "RTÉ News",
+    "16 Dec",
+    "https://www.rte.ie/news/uk/2026/1216/1603065-bbc-licence-fee-levy/",
+    "UK to replace TV licence and BBC to move out of London HQ"
+   ],
+   [
+    "Financial Times",
+    "16 Dec",
+    "https://www.ft.com/content/93285e9e-72e3-44ca-87a7-adbd441e958f?syn-25a6b1a6=1",
+    "Every UK household to pay £150 levy to fund the BBC"
+   ],
+   [
+    "LeedsLive",
+    "16 Dec",
+    "https://www.leeds-live.co.uk/news/celebs-tv/andy-burnham-cuts-bbc-licence-35061557",
+    "Andy Burnham cuts BBC licence fee with all UK households paying £150"
+   ],
+   [
+    "VnExpress International",
+    "16 Dec",
+    "https://e.vnexpress.net/news/news/uk-govt-proposes-fee-on-all-households-to-fund-bbc-5156881.html",
+    "UK govt proposes fee on all households to fund BBC"
+   ],
+   [
+    "BBC News",
+    "16 Dec",
+    "https://www.bbc.co.uk/news/videos/cq99ez2g5g03o?at_medium=RSS&at_campaign=rss",
+    "What does the £150 'household fee' mean for the BBC?"
+   ],
+   [
+    "The Hindu",
+    "16 Dec",
+    "https://www.thehindu.com/news/international/uk-plans-to-charge-every-household-to-fund-bbc/article71822005.ece",
+    "U.K. plans to charge every household to fund BBC"
+   ],
+   [
+    "Guido Fawkes",
+    "16 Dec",
+    "https://order-order.com/2026/12/16/live-nandy-announces-new-bbc-tax-in-commons/",
+    "LIVE: Nandy Announces New BBC Tax in Commons"
+   ],
+   [
+    "The Conversation UK",
+    "16 Dec",
+    "https://theconversation.com/the-bbc-is-a-vital-public-service-but-the-new-funding-deal-dodges-difficulties-and-leaves-it-to-pick-up-the-tab-298879",
+    "The BBC is a vital public service – but the new funding deal dodges difficulties and leaves it to pick up the tab"
+   ],
+   [
+    "i News",
+    "16 Dec",
+    "https://inews.co.uk/news/what-to-know-about-the-new-bbc-levy-that-everyone-will-have-to-pay-4984377",
+    "Burnham’s £150 BBC tax: what to know and the unanswered questions"
+   ],
+   [
+    "The Week UK",
+    "16 Dec",
+    "https://theweek.com/media/bbc-flat-fee-a-miscalculation-for-labour",
+    "BBC flat fee: a miscalculation for Labour?"
+   ],
+   [
+    "The New York Times",
+    "16 Dec",
+    "https://www.nytimes.com/2026/12/16/world/europe/uk-bbc-licence-fee-funding-levy-burnham.html",
+    "UK Announces New Household Fee for BBC as Viewers Head Elsewhere"
+   ],
+   [
+    "MoneyWeek",
+    "16 Dec",
+    "https://moneyweek.com/personal-finance/tv-licence-fee-lisa-nandy",
+    "Millions of households will pay a £150 levy to fund the BBC"
+   ],
+   [
+    "The Guardian",
+    "16 Dec",
+    "https://www.theguardian.com/media/2026/dec/16/beyond-licence-fee-five-key-reforms-proposed-bbc-future",
+    "Beyond the licence fee: five key measures proposed for the BBC’s future"
+   ],
+   [
+    "HuffPost UK",
+    "16 Dec",
+    "https://www.huffingtonpost.co.uk/entry/lisa-nandy-bbc-licence-fee_uk_6b22c65be4b06df78a83ebb7",
+    "Concessionary £100 BBC Licence Fee Planned For Households Who Struggle To Pay New Levy"
+   ],
+   [
+    "Channel 4 News",
+    "16 Dec",
+    "https://www.channel4.com/news/if-you-benefit-from-it-you-should-pay-for-it-culture-secretary-on-new-bbc-licence-fee",
+    "‘If you benefit from it you should pay for it’ – Culture Secretary on new BBC licence fee"
+   ],
+   [
+    "The Scotsman",
+    "17 Dec",
+    "https://www.scotsman.com/news/opinion/columnists/how-licence-fee-row-has-revealed-the-bbc-isnt-as-loved-as-it-thinks-it-is-9509495",
+    "How licence fee row has revealed the BBC isn’t as loved as it thinks it is"
+   ],
+   [
+    "Nottinghamshire Post",
+    "17 Dec",
+    "https://www.nottinghampost.com/news/uk-world-news/three-groups-help-paying-new-11283191",
+    "Three groups to get help paying new £150 BBC TV Licence fee under Andy Burnham"
+   ],
+   [
+    "Glasgow Live",
+    "17 Dec",
+    "https://www.glasgowlive.co.uk/news/who-pay-cheaper-100-tv-35067494",
+    "Who will pay cheaper £100 TV Licence as Minister makes iPlayer comment"
+   ],
+   [
+    "Birmingham Mail",
+    "17 Dec",
+    "https://www.birminghammail.co.uk/news/cost-of-living/everyone-who-pay-new-150-35070232",
+    "Everyone who will have to pay new £150 BBC TV Licence announced by Andy Burnham"
+   ]
+  ],
+  "alleged-conman-claims-role-iran-talks": [
+   [
+    "Financial Times",
+    "17 Dec",
+    "https://www.ft.com/content/e44f611b-d37f-4a7d-be80-e13a223b8f09?syn-25a6b1a6=1",
+    "Alleged conman inserts himself into US-Iran talks"
+   ],
+   [
+    "Economic Times",
+    "18 Dec",
+    "https://economictimes.indiatimes.com/nri/latest-updates/meet-indian-origin-gaurav-srivastava-the-alleged-conman-who-inserted-himself-into-us-iran-talks/articleshow/136839380.cms",
+    "Alleged conman claims role in US-Iran talks"
+   ],
+   [
+    "Dawn",
+    "18 Dec",
+    "https://www.dawn.com/news/2052053/indian-merchant-facing-fraud-charges-acting-as-intermediary-in-iran-talks-newspaper-says",
+    "Indian merchant facing fraud charges acting as ‘intermediary’ in Iran talks, newspaper says"
+   ]
+  ],
+  "jensen-huang-admits-affairs-foreign-during-intelligence": [
+   [
+    "Euronews",
+    "16 Dec",
+    "https://www.euronews.com/2026/12/16/nvidia-shares-down-50-from-peak-as-reports-of-further-huang-affairs-emerge",
+    "Nvidia shares down 50% from peak as reports of further Huang affairs emerge"
+   ],
+   [
+    "The Hindu",
+    "16 Dec",
+    "https://www.thehindu.com/news/international/nvidia-ceo-jensen-huang-acknowledged-more-affairs-with-foreigners-report/article71820750.ece",
+    "Nvidia CEO Jensen Huang acknowledged more affairs with foreigners: report"
+   ],
+   [
+    "Citizen Free Press",
+    "16 Dec",
+    "https://citizenfreepress.com/breaking/jensen-huang-admits-to-sexual-affairs-with-two-more-women-from-taiwan-and-slovenia/",
+    "Jensen Huang admits to sexual affairs with two more women — from Taiwan and Slovenia."
+   ],
+   [
+    "France 24",
+    "16 Dec",
+    "https://www.france24.com/en/tv-shows/press-review/20261216-nyt-jensen-huang-admits-to-sex-with-more-foreign-nationals-risks-perjury",
+    "NYT: Jensen Huang admits to sex with more foreign nationals, risks perjury"
+   ],
+   [
+    "Fox News",
+    "16 Dec",
+    "https://www.foxnews.com/tech/nvidia-ceo-jensen-huang-reportedly-tells-congress-affairs-foreign-women",
+    "Nvidia CEO Jensen Huang reportedly tells Congress he had more affairs with foreign women"
+   ],
+   [
+    "Tom's Hardware",
+    "16 Dec",
+    "https://www.tomshardware.com/tech-industry/policy/jensen-huang-admits-to-more-affairs-with-foreign-women-during-intelligence-committee-hearing-embattled-ceo-will-struggle-to-survive-as-nvidia-chief-in-the-long-run-us-ambassador-says",
+    "Jensen Huang admits to more affairs with foreign during Intelligence Committee hearing"
+   ],
+   [
+    "The New York Times",
+    "16 Dec",
+    "https://www.nytimes.com/2026/12/16/business/dealbook/nvidia-jensen-huang-affairs.html",
+    "Another Jensen Huang Bombshell"
+   ],
+   [
+    "CBS News",
+    "16 Dec",
+    "https://www.cbsnews.com/video/jensen-huang-admits-to-more-affairs-with-foreign-nationals-report-shows/",
+    "Jensen Huang admits to more affairs with foreign nationals, report shows"
+   ],
+   [
+    "Decrypt",
+    "16 Dec",
+    "https://decrypt.co/385247/nvidias-jensen-huang-admits-more-affairs-legal-troubles-mount",
+    "Nvidia’s Jensen Huang Admits to More Affairs as Legal Troubles Mount"
+   ],
+   [
+    "Mashable",
+    "16 Dec",
+    "https://mashable.com/tech/jensen-huang-affairs-rise-nvidia-stock-falls",
+    "Jensen Huang reportedly admits to even more affairs as Nvidia stock keeps falling"
+   ],
+   [
+    "The Globe and Mail",
+    "16 Dec",
+    "https://www.theglobeandmail.com/business/article-nvidia-ceo-more-affairs-with-foreigners/",
+    "Nvidia CEO acknowledges more affairs with foreigners, sources say"
+   ],
+   [
+    "Politico",
+    "17 Dec",
+    "https://www.politico.com/live-updates/2026/12/17/congress/raskins-nvidia-probe-01217060",
+    "Raskin probing DOJ and FBI handling of Nvidia scandal"
+   ],
+   [
+    "7NEWS",
+    "17 Dec",
+    "https://7news.com.au/politics/top-democrat-probes-whether-department-of-justice-fbi-shielded-huang-c-23314422",
+    "Top Democrat probes whether Department of Justice, FBI shielded Nvidia boss Jensen Huang"
+   ],
+   [
+    "The Atlantic",
+    "17 Dec",
+    "https://www.theatlantic.com/newsletters/2026/12/jensen-huang-sex-diaries/689806/?utm_source=feed",
+    "A Day in the Sex Life of Jensen Huang"
+   ],
+   [
+    "Hindustan Times",
+    "17 Dec",
+    "https://www.hindustantimes.com/world-news/us-news/nvidia-ceo-jensen-huang-faces-fresh-scrutiny-as-democrat-questions-fbi-doj-over-china-probe-101797515586533.html",
+    "Nvidia CEO Jensen Huang faces fresh scrutiny as Democrat questions FBI, DOJ over China probe"
+   ],
+   [
+    "Financial Times",
+    "17 Dec",
+    "https://www.ft.com/content/b236bcdf-80b3-4f05-9e0c-9e54a0e0f125?syn-25a6b1a6=1",
+    "Democrats probe Trump DoJ’s ‘failure’ to investigate Jensen Huang case"
+   ],
+   [
+    "ABC News (US)",
+    "17 Dec",
+    "https://abcnews.com/Politics/raskin-blasts-blanche-patel-jensen-huang-investigation-demands/story?id=138989344",
+    "Raskin blasts Blanche and Patel over Jensen Huang investigation; demands briefing"
+   ]
+  ],
+  "india-eu-sign-trade-deal-liberalising-99": [
+   [
+    "India Today",
+    "16 Dec",
+    "https://www.indiatoday.in/diu/story/india-eu-trade-deal-tariff-cuts-carbon-tax-indian-steel-3062305-2026-12-16?utm_source=rss",
+    "India-EU trade deal: What India gets, and what it doesn't"
+   ],
+   [
+    "DW News",
+    "16 Dec",
+    "https://www.dw.com/en/india-us-trade-deal-what-s-at-stake-for-the-indian-economy/a-80240648?maca=en-rss-en-world-4025-xml-mrss",
+    "India-US trade deal: What's at stake for the Indian economy?"
+   ],
+   [
+    "The Hindu",
+    "16 Dec",
+    "https://www.thehindu.com/news/international/india-agrees-to-spend-500-billion-to-buy-american-products-says-trump/article71820808.ece",
+    "India agrees to spend $500 billion to buy American products: Trump"
+   ],
+   [
+    "France 24",
+    "16 Dec",
+    "https://www.france24.com/en/eu-india-sign-mother-of-all-trade-deals",
+    "EU, India sign 'mother of all trade deals'"
+   ],
+   [
+    "CNBC",
+    "17 Dec",
+    "https://www.cnbc.com/2026/12/17/trump-boeing-airbus-india-aviation-.html",
+    "Inside India newsletter: Trump wants a Boeing boom in India. Its airlines may not be ready"
+   ],
+   [
+    "Scroll.in",
+    "17 Dec",
+    "https://scroll.in/latest/1097801/india-european-union-sign-trade-deal?utm_source=rss&utm_medium=public",
+    "India, EU sign trade deal liberalising over 99% of Indian exports"
+   ],
+   [
+    "Armstrong Economics",
+    "17 Dec",
+    "https://www.armstrongeconomics.com/world-news/world-trade/india-and-the-united-states-trade-to-reach-500b-by-2030/",
+    "India and the United States – Trade to Reach $500B by 2030"
+   ],
+   [
+    "BBC News",
+    "17 Dec",
+    "https://www.bbc.co.uk/news/articles/c61wrrqwve1do?at_medium=RSS&at_campaign=rss",
+    "India and EU sign 'mother of all deals' as Trump reshapes global trade"
+   ],
+   [
+    "Hindustan Times",
+    "17 Dec",
+    "https://www.hindustantimes.com/world-news/canada-very-pleased-with-india-trade-deal-carney-101797498180473.html",
+    "Canada ‘very pleased’ with India trade deal: Carney"
+   ],
+   [
+    "The Globe and Mail",
+    "17 Dec",
+    "https://www.theglobeandmail.com/business/commentary/article-canada-should-limit-the-number-of-migrants-under-the-new-deal-with/",
+    "Canada should limit the number of migrants under the new deal with India"
+   ],
+   [
+    "NDTV",
+    "18 Dec",
+    "https://www.ndtv.com/world-news/no-tariff-600-billion-pledge-trumps-inflated-india-claims-on-trade-deal-12480866#publisher=newsstand",
+    "'No Tariff, $600 Billion Pledge': Trump's Inflated Claims On India Trade Deal"
+   ]
+  ],
+  "anthropic-offers-100m-test-hundreds-biology-ideas": [
+   [
+    "Wired",
+    "17 Dec",
+    "https://www.wired.com/story/anthropic-wants-to-solve-biology-it-needs-scientists-help/",
+    "Anthropic Wants to Solve Biology. It Needs Scientists’ Help"
+   ],
+   [
+    "Axios",
+    "17 Dec",
+    "https://www.axios.com/2026/12/17/anthropic-claude-biological-advances-medicine-science",
+    "Anthropic reveals trove of biological targets identified by AI"
+   ],
+   [
+    "The Next Web",
+    "17 Dec",
+    "https://thenextweb.com/news/anthropic-claude-conjectures-biology-100m-grants",
+    "Anthropic offers $100M to test hundreds of biology ideas found by Claude"
+   ],
+   [
+    "The Decoder",
+    "17 Dec",
+    "https://the-decoder.com/anthropic-publishes-hundreds-of-ai-generated-biology-hypotheses/",
+    "Anthropic publishes hundreds of AI-generated biology hypotheses"
+   ],
+   [
+    "Interesting Engineering",
+    "17 Dec",
+    "https://interestingengineering.com/ai-robotics/claude-conjectures-genome-search-biological-discoveries",
+    "Claude uncovers tens of thousands of wild biological clues across the tree of life"
+   ],
+   [
+    "Scientific American",
+    "17 Dec",
+    "https://www.scientificamerican.com/article/claude-mined-genetic-data-for-possible-discoveries-anthropic-is-asking-scientists-to-help-test-them/",
+    "Claude mined genetic data for possible discoveries—Anthropic is asking scientists to help test them"
+   ],
+   [
+    "Mashable",
+    "17 Dec",
+    "https://mashable.com/tech/anthropic-claude-conjectures-biology-grants",
+    "Anthropic asks scientists to put Claudes biology ideas to the test"
+   ],
+   [
+    "Gizmodo",
+    "17 Dec",
+    "https://gizmodo.com/anthropic-is-betting-100-million-that-ai-can-rewrite-the-rules-of-biology-2000853869",
+    "Anthropic Is Betting $100 Million That AI Can Rewrite the Rules of Biology"
+   ],
+   [
+    "SiliconANGLE",
+    "17 Dec",
+    "https://siliconangle.com/2026/12/17/anthropic-launches-claude-conjectures-biology-catalog-with-up-to-100m-in-grants/",
+    "Anthropic launches Claude Conjectures biology catalog with up to $100M in grants"
+   ],
+   [
+    "Slashdot",
+    "17 Dec",
+    "https://science.slashdot.org/story/26/12/17/2258235/anthropic-offers-100-million-to-test-tens-of-thousands-of-potential-ai-generated-biology-discoveries?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+    "Anthropic Offers $100 Million To Test Tens of Thousands of Potential AI-Generated Biology Discoveries"
+   ],
+   [
+    "NDTV",
+    "17 Dec",
+    "https://www.ndtv.com/world-news/anthropic-offers-100-million-to-prove-hundreds-of-biology-conjectures-12480572#publisher=newsstand",
+    "Anthropic Offers $100 Million To Prove Hundreds Of Biology Conjectures"
+   ],
+   [
+    "BBC News",
+    "18 Dec",
+    "https://www.bbc.co.uk/news/articles/cq8e00j065nro?at_medium=RSS&at_campaign=rss",
+    "Anthropic unveils hundreds of potential biological AI discoveries"
+   ]
+  ],
+  "do-need-measles-vaccine": [
+   [
+    "STAT",
+    "16 Dec",
+    "https://www.statnews.com/2026/12/16/us-measles-elimination-status-cdc-unveils-action-plan/?utm_campaign=rss",
+    "STAT+: CDC circulates draft plan to halt measles outbreaks and regain elimination status"
+   ],
+   [
+    "Medical Xpress",
+    "16 Dec",
+    "https://medicalxpress.com/news/2026-12-delayed-diagnosis-undervaccination-fuel-outbreaks.html",
+    "Delayed diagnosis and undervaccination can fuel U.S. outbreaks after measles arrives from abroad"
+   ],
+   [
+    "WANE - Fort Wayne News",
+    "17 Dec",
+    "https://www.wane.com/top-stories/suspected-case-of-measles-at-jay-county-jr-sr-high-school-leads-to-exclusion-of-18-students/",
+    "Suspected case of measles at Jay County Jr-Sr High School leads to exclusion of 18 students"
+   ],
+   [
+    "The Atlantic",
+    "17 Dec",
+    "https://www.theatlantic.com/health/2026/12/measles-vaccine-early-immune-blunting/689815/?utm_source=feed",
+    "The Measles Predicament More Parents Are Facing"
+   ],
+   [
+    "Citizen Free Press",
+    "17 Dec",
+    "https://citizenfreepress.com/breaking/wisconsin-has-most-measles-cases-in-u-s/",
+    "Wisconsin has most Measles cases in U.S."
+   ],
+   [
+    "WJW - Cleveland News",
+    "17 Dec",
+    "https://fox8.com/news/potenial-ohio-law-seeks-to-repeal-measles-exposure-rule-for-school-kids/",
+    "Potenial Ohio law seeks to repeal measles exposure rule for school kids"
+   ],
+   [
+    "ABC7chicago.com",
+    "18 Dec",
+    "https://abc7chicago.com/post/indiana-department-health-reports-2-more-measles-deaths-miami-parke-counties-adult-baby/20173626/",
+    "Adult, infant mark 2 more measles deaths in Indiana this year"
+   ],
+   [
+    "American Council on Science and Health (ACSH)",
+    "18 Dec",
+    "https://www.acsh.org/news/2026/12/18/do-i-need-measles-vaccine-50529",
+    "Do I need a measles vaccine?"
+   ]
+  ],
+  "ethics-panel-refers-andy-ogles-justice-department": [
+   [
+    "PBS NewsHour",
+    "17 Dec",
+    "https://www.pbs.org/newshour/politics/rep-andy-ogles-referred-for-possible-prosecution-by-house-ethics-panel",
+    "Rep. Andy Ogles referred for possible prosecution by House ethics panel"
+   ],
+   [
+    "BizPac Review",
+    "17 Dec",
+    "https://www.bizpacreview.com/2026/12/17/house-ethics-committee-makes-criminal-referral-against-andy-ogles-for-potential-criminal-law-violations-1671675/",
+    "House Ethics Committee makes criminal referral against Andy Ogles for ‘potential’ criminal law violations"
+   ],
+   [
+    "Daily Caller",
+    "17 Dec",
+    "https://dailycaller.com/2026/12/17/house-ethics-committee-andy-ogles-campaign-finance-criminal-referral",
+    "House Ethics Committee Makes Criminal Referral Against Andy Ogles For ‘Potential’ Criminal Law Violations"
+   ],
+   [
+    "Politico",
+    "17 Dec",
+    "https://www.politico.com/live-updates/2026/12/17/congress/house-ethics-andy-ogles-campaign-finance-01218835",
+    "Ethics Committee refers Ogles to DOJ in campaign finance probe"
+   ],
+   [
+    "Washington Examiner",
+    "17 Dec",
+    "https://www.washingtonexaminer.com/news/house/4838733/ethics-panel-refers-andy-ogles-to-justice-department-over-possible-campaign-finance-violations/",
+    "Ethics panel refers Andy Ogles to Justice Department over possible campaign finance violations"
+   ],
+   [
+    "Al Jazeera English",
+    "18 Dec",
+    "https://www.aljazeera.com/news/2026/12/18/panel-refers-andy-ogles-to-us-justice-department-over-inflated-funds?traffic_source=rss",
+    "Panel refers Andy Ogles to US Justice Department over ‘inflated’ funds"
+   ],
+   [
+    "Political Wire",
+    "18 Dec",
+    "https://politicalwire.com/2026/12/17/andy-ogles-faces-criminal-referral-after-taking-the-fifth/",
+    "Andy Ogles Faces Criminal Referral After Taking the Fifth"
+   ],
+   [
+    "The Hill",
+    "18 Dec",
+    "https://thehill.com/homenews/house/6289877-ogles-ethics-doj-referral/",
+    "House Ethics panel refers Ogles to DOJ for ‘misreporting’ campaign finances"
+   ]
+  ],
+  "trump-vetoes-epstein-files-transparency-bill-minutes": [
+   [
+    "NewsNation",
+    "16 Dec",
+    "https://www.newsnationnow.com/politics/trump-epstein-files-transparency-act-deadline/",
+    "Trump’s Epstein files veto overridden, transparency act becomes law"
+   ],
+   [
+    "Politico",
+    "17 Dec",
+    "https://www.politico.com/live-updates/2026/12/16/congress/house-weighs-early-exit-01217330",
+    "House GOP leaders weigh early exit amid Epstein veto question, spy powers bill debate"
+   ],
+   [
+    "Hacker News",
+    "17 Dec",
+    "https://thijs.net/posts/epstein-files-unshredded",
+    "Unshredding the Epstein Files"
+   ],
+   [
+    "KTVU Fox 2",
+    "17 Dec",
+    "https://www.ktvu.com/news/trump-vetoes-jeffrey-epstein-files-bill-rejecting-bipartisan-demands-more-transparency",
+    "Trump vetoes Jeffrey Epstein files bill, rejecting bipartisan demands for more transparency"
+   ],
+   [
+    "Political Wire",
+    "17 Dec",
+    "https://politicalwire.com/2026/12/17/trump-vetoes-new-epstein-records-transparency-bill/",
+    "Trump Vetoes New Epstein Records Transparency Bill"
+   ],
+   [
+    "HuffPost UK",
+    "17 Dec",
+    "https://www.huffingtonpost.co.uk/entry/donald-trump-vetoes-epstein-bil_uk_6b237892e4b0f34c75569469",
+    "Donald Trump Vetoes Epstein Bill Minutes Before It Was Due To Become Law"
+   ],
+   [
+    "RTÉ News",
+    "17 Dec",
+    "https://www.rte.ie/news/us/2026/1217/1603194-trump-epstein-bill/",
+    "Trump veto overridden as Epstein files bill becomes law"
+   ],
+   [
+    "Hindustan Times",
+    "17 Dec",
+    "https://www.hindustantimes.com/world-news/us-news/epstein-files-key-documents-were-reportedly-missing-after-last-release-but-trump-vetoed-new-bill-101797491140520.html",
+    "Epstein Files: Key documents were reportedly missing after last release, but Trump vetoed new bill"
+   ],
+   [
+    "The Hindu",
+    "17 Dec",
+    "https://www.thehindu.com/news/international/trump-vetoes-epstein-files-bill-rejecting-calls-for-transparency-and-daring-congress-to-override/article71825957.ece",
+    "Trump vetoes Epstein files bill, rejecting calls for transparency and daring Congress to override"
+   ],
+   [
+    "Euronews",
+    "17 Dec",
+    "https://www.euronews.com/2026/12/17/trump-vetoes-bill-forcing-release-of-more-epstein-files",
+    "US Congress overrides Trump veto to force release of more files on Jeffrey Epstein"
+   ],
+   [
+    "BBC News",
+    "17 Dec",
+    "https://www.bbc.co.uk/news/videos/cv0l33067j22o?at_medium=RSS&at_campaign=rss",
+    "Watch: Moment Trump's last-minute veto of Epstein bill is read to House"
+   ],
+   [
+    "Scroll.in",
+    "17 Dec",
+    "https://scroll.in/latest/1097806/trump-vetoes-bill-requiring-release-of-more-epstein-files?utm_source=rss&utm_medium=public",
+    "Trump vetoes bill requiring release of more Epstein files"
+   ],
+   [
+    "The Express Tribune",
+    "17 Dec",
+    "https://tribune.com.pk/story/2646061/trump-vows-to-repeatedly-veto-epstein-files-bill-even-though-us-constitution-says-he-cant",
+    "In extraordinary act of defiance, Republican Congress quickly overrides Trump Epstein veto"
+   ],
+   [
+    "Financial Times",
+    "17 Dec",
+    "https://www.ft.com/content/a1fa2f3b-dd2b-4669-ba9f-aa8534237dc4?syn-25a6b1a6=1",
+    "FirstFT: Trump vetoes bill to release more Epstein files"
+   ],
+   [
+    "Naked Capitalism",
+    "17 Dec",
+    "https://www.nakedcapitalism.com/2026/12/we-will-override-his-veto-says-khanna-as-trump-blocks-epstein-files-bill.html",
+    "‘We Will Override His Veto,’ Says Khanna as Trump Blocks Epstein Files Bill"
+   ],
+   [
+    "Axios",
+    "17 Dec",
+    "https://www.axios.com/2026/12/17/trump-epstein-files-bill-veto",
+    "Trump vetoes bill calling for release of more Epstein files"
+   ],
+   [
+    "Citizen Free Press",
+    "17 Dec",
+    "https://citizenfreepress.com/breaking/watch-live-house-attempts-to-overrride-trump-veto-on-epstein-bill/",
+    "Watch Live | House attempts to overrride Trump veto on Epstein bill."
+   ],
+   [
+    "The Hill",
+    "17 Dec",
+    "https://thehill.com/homenews/senate/6286979-tom-cotton-donald-trump-epstein-veto-override/",
+    "Cotton calls on House to override Trump veto of Epstein bill"
+   ],
+   [
+    "The Citizen",
+    "17 Dec",
+    "https://www.citizen.co.za/news/news-world/trump-vetoes-epstein-files-transparency-bill-minutes-before-deadline/",
+    "Trump vetoes Epstein files transparency bill minutes before deadline"
+   ],
+   [
+    "American Wire News",
+    "17 Dec",
+    "https://americanwirenews.com/trump-vetoes-epstein-files-bill-at-the-eleventh-hour/",
+    "Trump vetoes Epstein files bill at the eleventh-hour"
+   ],
+   [
+    "BizPac Review",
+    "17 Dec",
+    "https://www.bizpacreview.com/2026/12/17/trump-vetoes-epstein-files-bill-at-the-eleventh-hour-1671564/",
+    "Trump vetoes Epstein files bill at the eleventh-hour"
+   ],
+   [
+    "WFLA - Tampa Bay",
+    "17 Dec",
+    "https://www.wfla.com/news/national/u-s-house-to-attempt-to-override-trump-veto-of-epstein-files-bill/",
+    "Senate joins House in overriding Trump's Epstein bill veto, forcing it into law"
+   ],
+   [
+    "Time",
+    "17 Dec",
+    "https://time.com/article/2026/12/17/trump-vetoes-epstein-files-bill-setting-stage-for-congress-override-vote/",
+    "New Epstein Files Bill Becomes Law After Congress Unites to Override Trump's Veto"
+   ],
+   [
+    "Conservative Review",
+    "17 Dec",
+    "https://www.conservativereview.com/no-excuse-for-it-congress-poised-to-override-trumps-last-minute-veto-of-epstein-files-bill-2678763330.html",
+    "House overrides Trump's last-minute veto of Epstein files bill"
+   ],
+   [
+    "The New American",
+    "17 Dec",
+    "https://thenewamerican.com/us/politics/trump-vetoes-epstein-files-transparency-act-ii/",
+    "Trump Vetoes Epstein Files Transparency Act II"
+   ],
+   [
+    "CityNews Ottawa",
+    "17 Dec",
+    "https://ottawa.citynews.ca/2026/12/17/house-votes-overwhelmingly-to-override-trumps-veto-of-epstein-transparency-bill-senate-comes-next/",
+    "House votes overwhelmingly to override Trump’s veto of Epstein transparency bill. Senate comes next"
+   ],
+   [
+    "Mother Jones",
+    "17 Dec",
+    "https://www.motherjones.com/politics/2026/12/trump-announces-last-minute-veto-of-epstein-files-bill/",
+    "Trump Announces Last-Minute Veto of Epstein Files Bill"
+   ],
+   [
+    "Economic Times",
+    "17 Dec",
+    "https://economictimes.indiatimes.com/news/international/world-news/trump-faces-rare-bipartisan-rebuke-as-house-moves-to-override-veto-on-epstein-files-release/articleshow/136826250.cms",
+    "House deals Trump a 415-5 blow over Epstein files"
+   ],
+   [
+    "The Post Millennial",
+    "17 Dec",
+    "https://thepostmillennial.com/news/breaking-house-votes-to-override-trump-veto-of-epstein-transparency-act",
+    "BREAKING: House votes to override Trump veto of Epstein Transparency Act"
+   ],
+   [
+    "WANE - Fort Wayne News",
+    "17 Dec",
+    "https://www.wane.com/top-stories/house-overrides-trumps-veto-on-epstein-files-bill/",
+    "House overrides Trump's veto on Epstein files bill"
+   ],
+   [
+    "France 24",
+    "17 Dec",
+    "https://www.france24.com/en/video/20261217-trump-claims-will-veto-epstein-bill-again-and-again",
+    "Trump claims will veto Epstein bill 'again and again'"
+   ],
+   [
+    "WAGA - Fox 5 - Atlanta",
+    "17 Dec",
+    "https://www.fox5atlanta.com/news/house-votes-415-5-override-trumps-epstein-veto",
+    "House votes 415-5 to override Trump’s Epstein veto"
+   ],
+   [
+    "The Straits Times",
+    "17 Dec",
+    "https://www.straitstimes.com/world/united-states/us-house-votes-to-overturn-trumps-epstein-veto-in-extraordinary-act-of-defiance",
+    "US Congress overrides Trump’s Epstein veto in humiliating rebuke"
+   ],
+   [
+    "The Atlantic",
+    "17 Dec",
+    "https://www.theatlantic.com/newsletters/2026/12/trump-epstein-veto/689810/?utm_source=feed",
+    "Trump’s Epstein Veto Is a Tantrum"
+   ],
+   [
+    "Times of Malta",
+    "17 Dec",
+    "https://timesofmalta.com/article/us-house-votes-overwhelmingly-override-trump-epstein-bill-veto.1138752",
+    "US House votes overwhelmingly to override Trump's Epstein bill veto"
+   ],
+   [
+    "The Federalist",
+    "17 Dec",
+    "https://thefederalist.com/2026/12/17/ohio-republicans-fail-to-override-dewine-veto-of-concealed-carry-bill-by-1-vote/?utm_source=rss&utm_medium=rss&utm_campaign=ohio-republicans-fail-to-override-dewine-veto-of-concealed-carry-bill-by-1-vote",
+    "Ohio Republicans Fail To Override DeWine Veto Of Concealed Carry Bill By 1 Vote"
+   ],
+   [
+    "End Time Headlines",
+    "17 Dec",
+    "https://endtimeheadlines.org/2026/12/house-votes-to-override-trump-veto-of-epstein-files-bill/",
+    "House votes to override Trump veto of Epstein files bill"
+   ],
+   [
+    "Dawn",
+    "17 Dec",
+    "https://www.dawn.com/news/2051899/us-house-votes-to-overturn-trump-epstein-veto-in-extraordinary-act-of-defiance",
+    "US House votes to overturn Trump Epstein veto in extraordinary act of defiance"
+   ],
+   [
+    "The Bulwark",
+    "17 Dec",
+    "https://www.thebulwark.com/p/breaking-house-overrides-trumps-epstein",
+    "BREAKING: House Overrides Trump’s Epstein Files Veto"
+   ],
+   [
+    "The Guardian US",
+    "17 Dec",
+    "https://www.theguardian.com/us-news/video/2026/dec/17/house-overrides-trumps-veto-of-epstein-bill-video",
+    "House overrides Trump’s veto of Epstein bill – video"
+   ],
+   [
+    "Dallas Express",
+    "17 Dec",
+    "https://dallasexpress.com/national/house-overrides-trumps-epstein-bill-veto-sending-fight-to-senate/",
+    "House Overrides Trump’s Epstein Bill Veto, Sending Fight To Senate"
+   ],
+   [
+    "Forbes",
+    "17 Dec",
+    "https://www.forbes.com/sites/alisondurkee/2026/12/17/epstein-files-bill-will-become-law-as-senate-overrides-trumps-veto/",
+    "Epstein Files Bill Will Become Law As Senate Overrides Trump’s Veto In 98-1 Vote"
+   ],
+   [
+    "Irish Independent",
+    "17 Dec",
+    "https://www.independent.ie/world-news/us-congress-overrides-trump-veto-of-epstein-bill/a/166393424.html",
+    "US Congress overrides Trump veto of Epstein bill"
+   ],
+   [
+    "Breitbart",
+    "17 Dec",
+    "https://www.breitbart.com/politics/2026/12/17/democrat-rep-summer-lee-targets-trump-in-call-for-release-of-more-epstein-files-accountability-and-justice-are-coming/",
+    "House Democrat Summer Lee Declares ‘Trump Is a Pedophile’ After Veto of Epstein Bill"
+   ],
+   [
+    "Legal Insurrection",
+    "17 Dec",
+    "https://legalinsurrection.com/2026/12/senate-approves-epstein-files-bill-overriding-trumps-veto/?utm_source=rss&utm_medium=rss&utm_campaign=senate-approves-epstein-files-bill-overriding-trumps-veto",
+    "Senate Approves Epstein Files Bill, Overriding Trump’s Veto"
+   ],
+   [
+    "Daily Caller",
+    "17 Dec",
+    "https://dailycaller.com/2026/12/17/senate-overrides-trump-veto-epstein-files-transparency-act",
+    "Both Chambers Quickly Override Trump’s Veto Of Epstein Bill"
+   ],
+   [
+    "WGN News",
+    "17 Dec",
+    "https://wgntv.com/hill-politics/senate-overrides-trump-veto-of-epstein-bill-making-it-law/",
+    "In stunning rebuke to Trump, Epstein bill becomes law after Senate overrides veto"
+   ],
+   [
+    "WPIX 11",
+    "17 Dec",
+    "https://pix11.com/news/senate-overrides-trumps-veto-of-epstein-files-transparency-bill/",
+    "Senate overrides Trump's veto of Epstein files transparency bill"
+   ],
+   [
+    "Toledo Blade",
+    "17 Dec",
+    "https://www.toledoblade.com/news/nation/2026/12/17/epstein-records-bill-becomes-law-as-a-united-congress-swiftly-overrides-trump-s-veto/stories/20261217087",
+    "Epstein records bill becomes law as a united Congress swiftly overrides Trump’s veto"
+   ],
+   [
+    "WTTG - Fox 5 - DC",
+    "17 Dec",
+    "https://www.fox5dc.com/news/congress-overrides-trump-veto-epstein-files-bill",
+    "Congress overrides Trump veto of Epstein files bill in first rebuke of second term"
+   ],
+   [
+    "WJW - Cleveland News",
+    "17 Dec",
+    "https://fox8.com/news/epstein-records-bill-becomes-law-as-a-united-congress-swiftly-overrides-trumps-veto/",
+    "Epstein files bill becomes law as a united Congress overrides Trump’s veto"
+   ],
+   [
+    "CNBC",
+    "17 Dec",
+    "https://www.cnbc.com/2026/12/17/trump-vetoes-epstein-files-bill.html",
+    "Congress overrides Trump veto of Epstein files bill; Blanche says DOJ plans legal challenge"
+   ],
+   [
+    "Belfast Telegraph",
+    "17 Dec",
+    "https://www.belfasttelegraph.co.uk/news/world-news/epstein-records-bill-becomes-law-as-united-congress-overrides-trumps-veto/a/166413540.html",
+    "Epstein records bill becomes law as united Congress overrides Trump’s veto"
+   ],
+   [
+    "Newstalk ZB",
+    "17 Dec",
+    "https://www.newstalkzb.co.nz/news/world/house-votes-to-override-trump-s-veto-of-epstein-bill-in-stunning-rebuke/",
+    "House votes to override Trump’s veto of Epstein bill in stunning rebuke"
+   ],
+   [
+    "Channel 4 News",
+    "17 Dec",
+    "https://www.channel4.com/news/us-congress-vote-to-override-trumps-veto-making-epstein-files-bill-law",
+    "US Congress vote to override Trump’s veto making Epstein files bill law"
+   ],
+   [
+    "NDTV",
+    "17 Dec",
+    "https://www.ndtv.com/world-news/trump-epstein-files-on-releasing-more-epstein-files-us-house-votes-415-5-to-override-trumps-veto-12479662#publisher=newsstand",
+    "US Congress Overrides Epstein Files Veto, Trump Says \"Nothing To Hide\""
+   ],
+   [
+    "Premium Times",
+    "17 Dec",
+    "https://www.premiumtimesng.com/foreign/933254-us-congress-overrides-trumps-veto-of-epstein-bill.html",
+    "US Congress overrides Trump’s veto of Epstein bill"
+   ],
+   [
+    "7NEWS",
+    "17 Dec",
+    "https://7news.com.au/politics/donald-trump/republicans-and-democrats-unite-to-reject-trumps-last-minute-epstein-files-veto-c-23314885",
+    "Republicans and Democrats unite to override Donald Trump’s last-minute Epstein files veto"
+   ],
+   [
+    "The New York Times",
+    "17 Dec",
+    "https://www.nytimes.com/2026/12/17/business/epstein-victims-lawsuit-files-release.html",
+    "Epstein Victims Sue Justice Department to Slow Down Release of More Files"
+   ],
+   [
+    "The Journal",
+    "17 Dec",
+    "https://www.thejournal.ie/trump-vetoes-new-epstein-files-bill-7261715-Dec2026/",
+    "Democrats and Republicans alike vote to override Trump's veto of Epstein files bill"
+   ],
+   [
+    "Daily Mirror",
+    "17 Dec",
+    "https://www.mirror.co.uk/news/us-news/trump-epstein-bill-veto-vote-37990051",
+    "Trump humiliated as US House and Senate votes to ignore President's veto on releasing more Epstein files"
+   ],
+   [
+    "Reason",
+    "17 Dec",
+    "https://reason.com/2026/12/17/congress-overrides-trumps-veto-on-new-epstein-files-release/",
+    "Congress Overrides Trump's Veto on New Epstein Files Release"
+   ],
+   [
+    "Daily Mail",
+    "17 Dec",
+    "https://www.dailymail.com/news/us-politics/article-16377343/Trump-spectacularly-rebuked-Republicans-vote-override-veto-Epstein-files-release-historic-move.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+    "Ultimate humiliation for Trump after Senate Republicans join forces with Democrats to force release of Epstein files - crushing his presidential veto"
+   ],
+   [
+    "CBS News",
+    "17 Dec",
+    "https://www.cbsnews.com/video/121726-the-takeout-with-major-garrett/",
+    "12/17: The Takeout with Major Garrett"
+   ],
+   [
+    "Bloomberg",
+    "17 Dec",
+    "https://www.bloomberg.com/news/articles/2026-12-17/epstein-victims-sue-doj-after-congress-overrides-trump-veto",
+    "Epstein Victims Sue DOJ After Congress Overrides Trump Veto"
+   ],
+   [
+    "Al Jazeera English",
+    "17 Dec",
+    "https://www.aljazeera.com/video/newsfeed/2026/12/17/17-12-clip-trump-reacts-congress-overrides-epstein-files-veto?traffic_source=rss",
+    "Trump blasts Congress for overriding his Epstein files bill"
+   ],
+   [
+    "Washington Examiner",
+    "17 Dec",
+    "https://www.washingtonexaminer.com/news/justice/4838679/can-trump-block-release-more-epstein-files-veto-override/",
+    "Can Trump block the release of more Epstein files after the veto override?"
+   ],
+   [
+    "PBS NewsHour",
+    "17 Dec",
+    "https://www.pbs.org/newshour/show/epstein-survivor-on-trumps-veto-and-the-fight-to-make-files-public",
+    "Epstein survivor on Trump's veto and the fight to make files public"
+   ],
+   [
+    "Greek Reporter",
+    "18 Dec",
+    "https://greekreporter.com/2026/12/18/us-congress-epstein-files-veto-override/",
+    "US Congress Overrides Trump’s Veto of Epstein Files Bill"
+   ],
+   [
+    "KABC - Los Angeles News",
+    "18 Dec",
+    "https://abc30.com/post/valley-rep-mcclintock-among-republicans-voting-uphold-trump-veto-epstein-files-bill/20172546/",
+    "Central Valley Rep. McClintock among 5 Republicans voting to uphold Trump veto of Epstein files bill"
+   ],
+   [
+    "Japan Times",
+    "18 Dec",
+    "https://www.japantimes.co.jp/news/2026/12/18/world/politics/congress-overrides-epstein-veto/",
+    "Defying Trump, Republican Congress quickly overrides his Epstein veto"
+   ],
+   [
+    "NBC News",
+    "18 Dec",
+    "https://www.nbcnews.com/nightly-news/video/congress-overrides-trump-s-veto-of-epstein-files-bill-275497029511",
+    "Congress overrides Trump’s veto of Epstein files bill"
+   ],
+   [
+    "ABC7chicago.com",
+    "18 Dec",
+    "https://abc7chicago.com/story/president-donald-trump-vetoes-2nd-epstein-files-transparency-act-shortly-before-was-set-become-law/20170860/",
+    "President Donald Trump vetoes 2nd Epstein Files Transparency Act shortly before it was set to become law"
+   ],
+   [
+    "ABC7 New York",
+    "18 Dec",
+    "https://abc7ny.com/story/president-donald-trump-vetoes-2nd-epstein-files-transparency-act-shortly-before-was-set-become-law/20170860/",
+    "President Donald Trump vetoes 2nd Epstein Files Transparency Act shortly before it was set to become law"
+   ],
+   [
+    "The Guardian",
+    "18 Dec",
+    "https://www.theguardian.com/us-news/live/2026/dec/17/donald-trump-vote-epstein-files-congress-reaction-howard-lutnick-ai-latest-news-updates",
+    "Epstein survivors sue DOJ and Todd Blanche as bill becomes law; Trump doubles down on decision to veto – as it happened"
+   ],
+   [
+    "i News",
+    "18 Dec",
+    "https://inews.co.uk/news/world/donald-trump-jeffrey-epstein-veto-override-files-4991975",
+    "How Trump got into this Epstein files mess – and why it’s about to get worse"
+   ],
+   [
+    "Investing.com",
+    "18 Dec",
+    "https://www.investing.com/news/economy-news/congress-overrides-trump-veto-on-epstein-files-bill-5094125",
+    "Congress overrides Trump veto on Epstein Files bill"
+   ],
+   [
+    "Daily Maverick",
+    "18 Dec",
+    "https://www.dailymaverick.co.za/article/2026-12-18-defying-trump-republican-congress-quickly-overrides-his-epstein-veto/",
+    "Defying Trump, Republican Congress quickly overrides his Epstein veto"
+   ],
+   [
+    "Independent Online",
+    "18 Dec",
+    "https://iol.co.za/news/world/2026-12-18-us-congress-overrides-trumps-epstein-veto-in-humiliating-rebuke/",
+    "US Congress overrides Trump's Epstein veto in humiliating rebuke"
+   ],
+   [
+    "Nation (Kenya)",
+    "18 Dec",
+    "https://nation.africa/kenya/news/world/explainer-congress-override-trump-s-veto-of-epstein-transparency-bill-now-what--11253846",
+    "Explainer: Congress override Trump’s veto of Epstein transparency Bill. Now what?"
+   ]
+  ],
+  "pm-andy-burnham-announces-plan-abolish-house": [
+   [
+    "The Express Tribune",
+    "17 Dec",
+    "https://tribune.com.pk/story/2646056/uk-pm-burnham-sets-out-plan-to-abolish-house-of-lords-amid-sweeping-10-year-plan-to-reshape-britain",
+    "UK PM Burnham sets out plan to abolish House of Lords amid sweeping 10-year plan to reshape Britain"
+   ],
+   [
+    "RTÉ News",
+    "17 Dec",
+    "https://www.rte.ie/news/2026/1217/1603218-andy-burnham-plan/",
+    "Burnham sets out plan to abolish House of Lords"
+   ],
+   [
+    "Guido Fawkes",
+    "17 Dec",
+    "https://order-order.com/2026/12/17/exc-burnham-to-replace-house-of-lords-with-senate-of-the-nations-and-regions/",
+    "EXC: Burnham to Replace House of Lords with “Senate of the Nations and Regions”"
+   ],
+   [
+    "City AM",
+    "17 Dec",
+    "https://www.cityam.com/burnhams-plan-abolish-the-lords-stakes-in-ai-firms-and-consider-rejoining-eu/",
+    "Burnham’s plan: Abolish the Lords, stakes in AI firms and consider rejoining EU"
+   ],
+   [
+    "Hacker News",
+    "17 Dec",
+    "https://www.bbc.co.uk/news/live/c6n4e8gd77yrt",
+    "UK House of Lords to be scrapped in Burnham's 10-year plan"
+   ],
+   [
+    "HuffPost UK",
+    "17 Dec",
+    "https://www.huffingtonpost.co.uk/entry/house-of-lords-abolished-10-year-plan_uk_6b23ceade4b0f4f0202ddeff",
+    "House Of Lords To Be Abolished In 10-Year Plan, Says Andy Burnham"
+   ],
+   [
+    "Politics.co.uk",
+    "17 Dec",
+    "https://www.politics.co.uk/2026/12/burnham-to-replace-house-of-lords-with-senate-of-the-nations-and-regions/",
+    "Burnham to replace House of Lords with senate of the nations and regions"
+   ],
+   [
+    "Hindustan Times",
+    "17 Dec",
+    "https://www.hindustantimes.com/world-news/uk-pm-proposes-replacing-house-of-lords-with-elected-senate-under-10-year-plan-101797510891008.html",
+    "UK PM proposes replacing House of Lords with elected Senate under 10-year plan"
+   ],
+   [
+    "The Herald",
+    "17 Dec",
+    "https://www.heraldscotland.com/politics/westminster/26827176.house-lords-replaced-new-elected-senate/?ref=rss",
+    "Burnham sets out plan to replace Lords with Senate of the Nations and Regions"
+   ],
+   [
+    "CBS News",
+    "17 Dec",
+    "https://www.cbsnews.com/news/uk-house-of-lords-andy-burnham-plan-to-abolish-parliamentary-chamber/",
+    "U.K. leader Andy Burnham announces plan to abolish House of Lords"
+   ],
+   [
+    "Dawn",
+    "17 Dec",
+    "https://www.dawn.com/news/2051894/uk-pm-aims-to-replace-house-of-lords-with-elected-senate-as-he-unveils-10-year-plan-to-reshape-britain",
+    "UK PM aims to replace House of Lords with elected Senate as he unveils 10-year plan to reshape Britain"
+   ],
+   [
+    "The Hindu",
+    "17 Dec",
+    "https://www.thehindu.com/news/international/andy-burnham-says-uk-will-abolish-parliaments-unelected-house-of-lords/article71827156.ece",
+    "Andy Burnham says U.K. will abolish Parliament's unelected House of Lords"
+   ],
+   [
+    "The Week UK",
+    "17 Dec",
+    "https://theweek.com/politics/five-takeaways-from-burnhams-10-year-plan",
+    "Five takeaways from Burnham’s 10-year plan"
+   ],
+   [
+    "Yorkshire Post",
+    "17 Dec",
+    "https://www.yorkshirepost.co.uk/news/politics/senate-of-nations-and-regions-to-replace-house-of-lords-9513212",
+    "Elected Senate of Nations and Regions to replace House of Lords, Andy Burnham says"
+   ],
+   [
+    "The Guardian",
+    "17 Dec",
+    "https://www.theguardian.com/politics/video/2026/dec/17/andy-burnhams-plan-to-replace-house-of-lords-is-met-with-heckles-from-the-opposition-video",
+    "Andy Burnham's plan to replace House of Lords is met with heckles from the opposition – video"
+   ],
+   [
+    "Evening Standard",
+    "17 Dec",
+    "https://www.standard.co.uk/news/politics/house-of-lords-abolished-andy-burnham-10-year-plan-b1309399.html",
+    "Buckingham Palace wades into row over Andy Burnham’s plan to abolish House of Lords"
+   ],
+   [
+    "Financial Times",
+    "17 Dec",
+    "https://www.ft.com/content/66596aa5-e3c7-4975-89ef-816f8d5bacee?syn-25a6b1a6=1",
+    "Palace seeks assurances over Burnham plan to replace House of Lords"
+   ],
+   [
+    "Fox News",
+    "17 Dec",
+    "https://www.foxnews.com/world/uk-prime-minister-proposes-abolishing-centuries-old-chamber-parliament",
+    "UK prime minister proposes abolishing centuries-old chamber of parliament"
+   ],
+   [
+    "Belfast Telegraph",
+    "17 Dec",
+    "https://www.belfasttelegraph.co.uk/news/uk/burnham-will-take-seriously-palace-comments-on-plan-to-scrap-house-of-lords/a/166402569.html",
+    "Burnham will ‘take seriously’ Palace comments on plan to scrap House of Lords"
+   ],
+   [
+    "Manchester Evening News",
+    "17 Dec",
+    "https://www.manchestereveningnews.co.uk/news/uk-news/andy-burnhams-10-year-plan-35067095",
+    "Andy Burnham's 10-year plan as Prime Minister announces key policies including abolishing House of Lords"
+   ],
+   [
+    "Daily Mirror",
+    "17 Dec",
+    "https://www.mirror.co.uk/news/politics/house-of-lords-elected-burnham-37989609",
+    "Andy Burnham vows to replace House of Lords with elected Senate chamber in 10-year plan"
+   ],
+   [
+    "Washington Post",
+    "17 Dec",
+    "https://www.washingtonpost.com/world/2026/12/17/uks-burnham-seeks-replace-700-year-old-house-lords-with-elected-senate/",
+    "U.K.’s Burnham seeks to replace 700-year-old House of Lords with elected senate"
+   ],
+   [
+    "i News",
+    "17 Dec",
+    "https://inews.co.uk/news/politics/slight-embarrassment-king-notice-burnhams-lords-plan-4988345",
+    "‘A slight and an embarrassment’: King had little notice of Burnham’s Lords plan"
+   ],
+   [
+    "The Straits Times",
+    "17 Dec",
+    "https://www.straitstimes.com/world/europe/uk-pm-burnham-sets-out-plan-to-replace-house-of-lords-with-an-elected-senate",
+    "UK PM Burnham sets out plan to replace House of Lords with an elected Senate"
+   ],
+   [
+    "Politico Europe",
+    "17 Dec",
+    "https://www.politico.eu/article/burnham-long-range-manifesto-britain-sparks-swift-fight-plan-abolish-house-lords/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+    "Burnham’s Lords plan draws warnings from peers and Buckingham Palace"
+   ],
+   [
+    "Reason",
+    "17 Dec",
+    "https://reason.com/2026/12/17/british-prime-minister-andy-burnham-wants-to-abolish-the-house-of-lords/",
+    "British Prime Minister Andy Burnham Wants To Abolish the House of Lords"
+   ],
+   [
+    "Breitbart",
+    "17 Dec",
+    "https://www.breitbart.com/europe/2026/12/17/no-mandate-isnt-stopping-burnham-from-abolishing-half-of-parliament/",
+    "Britain's Prime Minister Has Never Won a General Election, But That Isn't Stopping Him Trying to Abolish The 700-Year-Old House of Lords"
+   ],
+   [
+    "Powerline",
+    "17 Dec",
+    "https://www.powerlineblog.com/archives/2026/12/abolish-the-house-of-lords.php",
+    "Abolish the House of Lords?"
+   ],
+   [
+    "Channel 4 News",
+    "17 Dec",
+    "https://www.channel4.com/news/the-abolition-of-the-house-of-lords-is-the-right-thing-to-do-ed-miliband",
+    "The abolition of the House of Lords is ‘the right thing to do’ – Ed Miliband"
+   ],
+   [
+    "The Scotsman",
+    "17 Dec",
+    "https://www.scotsman.com/news/politics/burnham-on-collision-course-with-king-over-abolition-of-house-of-lords-9513540",
+    "Burnham on collision course with King over abolition of House of Lords"
+   ],
+   [
+    "Daily Mail",
+    "17 Dec",
+    "https://www.dailymail.com/news/article-16376747/Burnhams-bid-stuff-Parliament-cronies-PMs-plan-abolish-Lords-sparks-fears-Tory-clearout-upper-House-favour-allies.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+    "Burnham puts himself on a collision course with the King as he vows to push ahead with abolishing House of Lords by 2030 - despite Palace raising concerns in stunning intervention"
+   ],
+   [
+    "BBC News",
+    "17 Dec",
+    "https://www.bbc.co.uk/news/articles/c50mddrpy3j4o?at_medium=RSS&at_campaign=rss",
+    "House of Lords to be scrapped in Burnham's 10-year plan as Palace seeks assurances on details"
+   ],
+   [
+    "The New York Times",
+    "17 Dec",
+    "https://www.nytimes.com/2026/12/17/world/europe/what-is-house-lords-uk-burnham.html",
+    "What Is the UK’s House of Lords and Why Does Burnham Want to Abolish It?"
+   ],
+   [
+    "Japan Times",
+    "18 Dec",
+    "https://www.japantimes.co.jp/news/2026/12/18/world/politics/burnham-house-of-lords/",
+    "Burnham sets out plan to replace House of Lords in U.K. with an elected Senate"
+   ],
+   [
+    "7NEWS",
+    "18 Dec",
+    "https://7news.com.au/politics/world-politics/king-charles-intervenes-as-uk-prime-minister-plans-to-ditch-house-of-lords-for-senate-c-23316024",
+    "King Charles intervenes as UK Prime Minister plans to ditch House of Lords for Senate"
+   ]
+  ],
+  "eu-imposes-record-fine-tiktok-addictive-design": [
+   [
+    "Sky News",
+    "17 Dec",
+    "https://news.sky.com/story/tiktok-fined-record-16bn-by-eu-13624220",
+    "TikTok fined record £1.6bn by EU"
+   ],
+   [
+    "The Express Tribune",
+    "17 Dec",
+    "https://tribune.com.pk/story/2646060/tiktok-fined-record-2b-by-eu-over-harmful-addictive-designs",
+    "TikTok fined record $2b by EU over harmful addictive designs"
+   ],
+   [
+    "Financial Times",
+    "17 Dec",
+    "https://www.ft.com/content/cdc92a44-2db5-48e3-963c-b3421eb0bb69?syn-25a6b1a6=1",
+    "EU fines TikTok almost €2bn for being too addictive"
+   ],
+   [
+    "Euractiv",
+    "17 Dec",
+    "https://www.rapporteur.com/news/eu-fines-tiktok-e1-91-billion-over-addictive-app-design/",
+    "EU fines TikTok €1.91 billion over addictive app design"
+   ],
+   [
+    "RTÉ News",
+    "17 Dec",
+    "https://www.rte.ie/news/europe/2026/1217/1603233-tiktok-fine/",
+    "TikTok fined €1.91bn by EU over harmful, addictive design"
+   ],
+   [
+    "CNBC",
+    "17 Dec",
+    "https://www.cnbc.com/2026/12/17/tiktok-eu-fine-addictive-design.html",
+    "TikTok fined $2 billion by EU over ‘harmful’ addictive app design"
+   ],
+   [
+    "TechRadar",
+    "17 Dec",
+    "https://www.techradar.com/computing/tiktok/tiktok-fined-record-usd2bn-by-eu-because-it-functions-like-a-slot-machine-and-poses-serious-well-being-risks-to-its-189-million-users",
+    "TikTok fined record $2bn by EU because it ‘functions like a slot machine’"
+   ],
+   [
+    "Hindustan Times",
+    "17 Dec",
+    "https://www.hindustantimes.com/world-news/eu-fines-tiktok-record-1-9-billion-euro-for-addictive-features-like-infinite-scroll-autoplay-101797506332729.html",
+    "EU fines TikTok record 1.9 billion euro for addictive features like infinite scroll, autoplay"
+   ],
+   [
+    "Engadget",
+    "17 Dec",
+    "https://www.engadget.com/2349011/tiktok-fined-2-billion-by-the-eu-for-its-addictive-design/",
+    "TikTok fined $2 billion by the EU over its 'addictive design'"
+   ],
+   [
+    "Guido Fawkes",
+    "17 Dec",
+    "https://order-order.com/2026/12/17/tiktok-fined-record-e1-9-billion-by-european-commission-for-addictive-design/",
+    "TikTok Fined Record €1.9 billion By European Commission for “Addictive Design”"
+   ],
+   [
+    "Wired",
+    "17 Dec",
+    "https://www.wired.com/story/tiktok-hit-with-record-eu-fine-for-addictive-design/",
+    "TikTok Hit With Record $2 Billion Fine for Addictive Design"
+   ],
+   [
+    "The Guardian",
+    "17 Dec",
+    "https://www.theguardian.com/technology/2026/dec/17/tiktok-record-eu-fine-impact-app-social-media-european-commission",
+    "TikTok hit with record €1.9bn EU fine over impact of ‘slot machine-like’ app"
+   ],
+   [
+    "7NEWS",
+    "17 Dec",
+    "https://7news.com.au/technology/social-media/european-union-hits-tiktok-with-huge-fine-for-addictive-design-c-23314466",
+    "European Union hits TikTok with huge fine for 'addictive' design"
+   ],
+   [
+    "BleepingComputer",
+    "17 Dec",
+    "https://www.bleepingcomputer.com/news/security/eu-fines-tiktok-record-2-billion-over-addictive-design/",
+    "TikTok fined $2 bilion in Europe over addictive design"
+   ],
+   [
+    "The Journal",
+    "17 Dec",
+    "https://www.thejournal.ie/eu-fines-tiktok-1-9-bn-euros-over-harmful-design-7262054-Dec2026/",
+    "EU fines TikTok €1.9bn over 'harmful' and 'addictive' design"
+   ],
+   [
+    "CNET",
+    "17 Dec",
+    "https://www.cnet.com/tech/tiktok-hit-with-2-billion-fine-and-ordered-to-remove-addictive-features/",
+    "TikTok Hit With $2 Billion Fine and Ordered to Remove ‘Addictive’ Features"
+   ],
+   [
+    "South China Morning Post",
+    "17 Dec",
+    "https://www.scmp.com/tech/big-tech/article/3378518/eu-slaps-tiktok-record-us2-billion-fine-over-alleged-addictive-design",
+    "EU slaps TikTok with record US$2 billion fine over alleged ‘addictive design’"
+   ],
+   [
+    "BBC News",
+    "17 Dec",
+    "https://www.bbc.co.uk/news/articles/cqe8770kw60go?at_medium=RSS&at_campaign=rss",
+    "TikTok fined €1.9bn and told to stop 'addictive features'"
+   ],
+   [
+    "Digital Trends",
+    "17 Dec",
+    "https://www.digitaltrends.com/social-media/tiktok-gets-slapped-with-a-nearly-2-billion-fine-but-it-wont-commit-to-safety-features-that-meta-just-adopted-to-protect-kids/",
+    "TikTok gets slapped with a nearly $2 billion fine, but it won’t commit to safety features that Meta just adopted to protect kids"
+   ],
+   [
+    "Phys.org",
+    "17 Dec",
+    "https://techxplore.com/news/2026-12-eu-fines-tiktok-billion-euros.html",
+    "EU fines TikTok 1.9 billion euros over 'harmful' design"
+   ],
+   [
+    "The New York Times",
+    "17 Dec",
+    "https://www.nytimes.com/2026/12/17/business/tiktok-europe-fine-addictive-design.html",
+    "TikTok Fined a Record $2 Billion in Europe Over ‘Addictive Design’"
+   ],
+   [
+    "The Globe and Mail",
+    "17 Dec",
+    "https://www.theglobeandmail.com/business/article-eu-issues-record-fine-to-tiktok/",
+    "EU issues record fine to TikTok over harmful addictive designs"
+   ],
+   [
+    "Ars Technica",
+    "17 Dec",
+    "https://arstechnica.com/tech-policy/2026/12/tiktok-fined-2-billion-largest-yet-under-strict-eu-tech-law/",
+    "TikTok fined $2 billion—largest yet under strict EU tech law"
+   ],
+   [
+    "The Hill",
+    "17 Dec",
+    "https://thehill.com/policy/technology/6288573-eu-fines-tiktok-billions-addictive/",
+    "EU fines TikTok $2B over ‘addictive design’"
+   ],
+   [
+    "Slashdot",
+    "17 Dec",
+    "https://news.slashdot.org/story/26/12/17/1928214/eu-fines-tiktok-2-billion-over-addictive-design?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+    "EU Fines TikTok $2 Billion Over Addictive Design"
+   ],
+   [
+    "Channel 4 News",
+    "17 Dec",
+    "https://www.channel4.com/news/eu-fines-tiktok-e1-9billion-and-orders-it-to-remove-addictive-features",
+    "EU fines TikTok €1.9billion and orders it to remove addictive features"
+   ],
+   [
+    "NPR",
+    "17 Dec",
+    "https://www.npr.org/2026/12/17/g-s1-160040/eu-fines-tiktok",
+    "The EU fines TikTok $2 billion over its 'addictive' design"
+   ],
+   [
+    "Greek Reporter",
+    "18 Dec",
+    "https://greekreporter.com/2026/12/18/eu-tiktok-fine-addictive-design/",
+    "European Union Fines TikTok $2.05 Billion Over Addictive Design"
+   ],
+   [
+    "Citizen Free Press",
+    "18 Dec",
+    "https://citizenfreepress.com/breaking/eu-fines-tiktok-2-billion-for-addictive-design/",
+    "EU fines Tiktok $2 billion for ‘addictive design.’"
+   ],
+   [
+    "Rappler",
+    "18 Dec",
+    "https://www.rappler.com/technology/social-media/tiktok-fined-eu-harmful-addictive-design-features/",
+    "TikTok fined record $2 billion by EU over harmful addictive designs"
+   ]
+  ],
+  "nyc-council-passes-delivery-protection-act-regulating": [
+   [
+    "The Post Millennial",
+    "16 Dec",
+    "https://thepostmillennial.com/news/amazon-says-mamdani-backed-delivery-bill-would-cost-5-000-nyc-jobs-could-add-usd5-per-order",
+    "Amazon says Mamdani-backed delivery bill would cost 5,000 NYC jobs, additional fees for customers"
+   ],
+   [
+    "Retail Dive",
+    "16 Dec",
+    "https://www.retaildive.com/news/amazon-tests-robots-texas-assist-delivery-drivers/877199/",
+    "Amazon tests robots in Texas that can assist delivery drivers"
+   ],
+   [
+    "Freightwaves",
+    "16 Dec",
+    "https://www.freightwaves.com/news/amazon-showdown-in-nyc-online-retailer-sticks-to-exit-threat",
+    "Amazon showdown in NYC: online retailer sticks to exit threat"
+   ],
+   [
+    "The New York Times",
+    "17 Dec",
+    "https://www.nytimes.com/2026/12/17/business/amazon-delivery-drivers-nyc-law.html",
+    "How a New Law Could Upend Speedy Amazon Deliveries in N.Y.C."
+   ],
+   [
+    "WNYW - Fox 5 -New York",
+    "17 Dec",
+    "https://www.fox5ny.com/news/amazon-5-fee-nyc-delivery-protection-act-vote",
+    "NYC Council passes Delivery Protection Act, regulating last mile deliveries"
+   ],
+   [
+    "GeekWire",
+    "17 Dec",
+    "https://www.geekwire.com/2026/andy-jassy-says-amazon-will-likely-move-delivery-operations-out-of-nyc-if-bill-passes/",
+    "NYC passes delivery bill Amazon fought, and Jassy signals company will move operations"
+   ],
+   [
+    "Livemint",
+    "17 Dec",
+    "https://www.livemint.com/companies/new-york-city-moves-to-regulate-amazon-deliveries-as-company-threatens-new-fees-11797536537565.html",
+    "New York City moves to regulate Amazon deliveries as company threatens new fees"
+   ],
+   [
+    "Business Insider",
+    "17 Dec",
+    "https://www.businessinsider.com/amazon-new-york-delivery-workers-bill-mamdani-2026-12",
+    "NYC defies Amazon, passing new regulations the company fought to scrap"
+   ],
+   [
+    "WPIX 11",
+    "17 Dec",
+    "https://pix11.com/news/local-news/nyc-passes-new-regulations-on-amazon-delivery-giants/",
+    "NYC passes new regulations on Amazon, delivery giants"
+   ],
+   [
+    "Financial Times",
+    "17 Dec",
+    "https://www.ft.com/content/83cd8f09-9775-43af-9fce-d1703a22faf0?syn-25a6b1a6=1",
+    "New York passes bill targeting Amazon delivery model"
+   ],
+   [
+    "Fox Business",
+    "17 Dec",
+    "https://www.foxbusiness.com/politics/nyc-council-passes-delivery-bill-targeting-amazon-warnings-extra-fees-job-losses",
+    "NYC Council passes delivery bill targeting Amazon despite warnings of extra fees, job losses"
+   ],
+   [
+    "Supply Chain Dive",
+    "17 Dec",
+    "https://www.supplychaindive.com/news/new-york-city-passes-bill-tightening-oversight-on-amazon-delivery-model/886050/",
+    "New York City passes bill tightening oversight on Amazon delivery model"
+   ],
+   [
+    "CNBC",
+    "17 Dec",
+    "https://www.cnbc.com/2026/12/17/nyc-delivery-protection-act-amazon-delivery.html",
+    "NYC Council passes delivery bill that targets Amazon’s package network"
+   ],
+   [
+    "The Hindu",
+    "17 Dec",
+    "https://www.thehindu.com/news/international/new-york-city-moves-to-regulate-amazon-deliveries-as-company-threatens-new-fees/article71828797.ece",
+    "New York City moves to regulate Amazon deliveries as company threatens new fees"
+   ],
+   [
+    "Techmeme",
+    "17 Dec",
+    "https://www.techmeme.com/261217/p60#a261217p60",
+    "The NY City Council approves the Delivery Protection Act, which regulates how Amazon hires delivery workers; most changes take effect 360 days after enactment (Brent D. Griffiths/Business Insider)"
+   ],
+   [
+    "Engadget",
+    "17 Dec",
+    "https://www.engadget.com/2350014/nyc-passes-bill-limiting-amazon-control-over-delivery-drivers/",
+    "NYC passes bill limiting Amazon's control over delivery drivers"
+   ],
+   [
+    "The Wall Street Journal",
+    "17 Dec",
+    "https://www.wsj.com/business/retail/nyc-council-passes-law-that-changes-how-amazon-delivers-packages-6c7a2b80?mod=rss_Technology",
+    "NYC Council Passes Law That Changes How Amazon Delivers Packages"
+   ],
+   [
+    "MyNorthwest",
+    "17 Dec",
+    "https://mynorthwest.com/national/regulate-amazon-deliveries/4313334",
+    "New York City moves to regulate Amazon deliveries as company threatens new fees"
+   ],
+   [
+    "The Information",
+    "17 Dec",
+    "https://www.theinformation.com/briefings/new-york-city-council-passes-law-regulating-amazon-deliveries",
+    "New York City Council Passes Law Regulating Amazon Deliveries"
+   ],
+   [
+    "The Straits Times",
+    "17 Dec",
+    "https://www.straitstimes.com/world/united-states/new-york-passes-landmark-bill-on-rules-for-amazon-deliveries",
+    "New York passes ‘landmark’ Bill on rules for Amazon deliveries"
+   ],
+   [
+    "ABC7 New York",
+    "17 Dec",
+    "https://abc7ny.com/post/nyc-delivery-protection-act-passes-city-council-amazon-warns-5-surcharge/20171273/",
+    "NYC Council passes Amazon delivery bill despite warnings of $5 surcharge, slower service"
+   ],
+   [
+    "The Verge",
+    "17 Dec",
+    "https://www.theverge.com/policy/1058863/new-york-city-delivery-protection-act-passed-amazon",
+    "NYC passes Delivery Protection Act that would limit Amazon’s third-party deliveries"
+   ],
+   [
+    "Washington Examiner",
+    "18 Dec",
+    "https://www.washingtonexaminer.com/news/business/4838912/nyc-passes-mamdani-bill-amazon-deliveries/",
+    "NYC Council passes Mamdani-backed bill regulating Amazon deliveries"
+   ]
+  ],
+  "israel-inadvertently-kills-four-un-peacekeepers-strike": [
+   [
+    "Haaretz",
+    "16 Dec",
+    "https://www.haaretz.com/israel-news/2026-12-16/ty-article/.premium/four-un-peacekeepers-killed-by-accidental-idf-artillery-fire-in-southern-syria/000001a2-7f4e-d04e-adbf-7f5f0c280000",
+    "Four UN peacekeepers killed by accidental IDF artillery fire in southern Syria"
+   ],
+   [
+    "RTÉ News",
+    "16 Dec",
+    "https://www.rte.ie/news/world/2026/1216/1603162-un-syria-peacekeepers/",
+    "Four UN peacekeepers killed in Syria after Israeli strike"
+   ],
+   [
+    "Euronews",
+    "16 Dec",
+    "https://www.euronews.com/2026/12/16/israeli-strike-on-un-site-in-syria-kills-two-nepalese-peacekeepers-and-injures-a-dozen-oth",
+    "Israeli strike on UN site in Syria kills three Nepalese peacekeepers and injures a dozen others"
+   ],
+   [
+    "The Guardian",
+    "16 Dec",
+    "https://www.theguardian.com/world/2026/dec/16/israel-kills-two-un-peacekeepers-southern-syria",
+    "Israel ‘inadvertently’ kills four UN peacekeepers in strike in southern Syria"
+   ],
+   [
+    "The New York Times",
+    "16 Dec",
+    "https://www.nytimes.com/2026/12/16/world/middleeast/israel-un-peacekeepers-syria.html",
+    "Israeli Fire Kills Four Peacekeepers in Southern Syria, U.N. Says"
+   ],
+   [
+    "Citizen Free Press",
+    "16 Dec",
+    "https://citizenfreepress.com/breaking/israeli-artillery-shell-accidentally-kills-four-un-peacekeepers-in-syria/",
+    "Israeli military launches artillery shell, (accidentally) killing four UN peacekeepers in Syria."
+   ],
+   [
+    "Fox News",
+    "16 Dec",
+    "https://www.foxnews.com/world/israeli-forces-fire-syria-compound-by-mistake-killing-four-un-peacekeepers",
+    "Israeli forces fire into Syria compound 'by mistake,' killing four UN peacekeepers"
+   ],
+   [
+    "Washington Post",
+    "16 Dec",
+    "https://www.washingtonpost.com/world/2026/12/16/israeli-military-says-it-inadvertently-struck-un-facility-syria/",
+    "Four peacekeepers killed by Israeli strike on U.N. facility in Syria"
+   ],
+   [
+    "The Hindu",
+    "17 Dec",
+    "https://www.thehindu.com/news/national/india-condemns-accidental-israeli-strike-on-un-post-in-syria-three-nepalese-personnel-killed/article71825420.ece",
+    "India condemns ‘accidental’ Israeli strike on UN post in Syria; three Nepalese personnel killed"
+   ],
+   [
+    "7NEWS",
+    "17 Dec",
+    "https://7news.com.au/news/world/two-nepalese-peacekeepers-killed-12-wounded-after-israeli-artillery-shell-struck-un-facility-in-syria-c-23311949",
+    "Two Nepalese peacekeepers killed, 12 wounded after Israeli artillery shell struck UN facility in Syria"
+   ],
+   [
+    "The Express Tribune",
+    "17 Dec",
+    "https://tribune.com.pk/story/2646037/saudi-arabia-qatar-uae-condemn-deadly-israeli-attack-on-undof-facility-in-southern-syria",
+    "UN opens investigation into Israeli attack that killed 4 peacekeepers in Syria"
+   ],
+   [
+    "Al-Monitor",
+    "17 Dec",
+    "https://www.al-monitor.com/originals/2026/12/un-chief-strongly-condemns-killing-peacekeepers-syria",
+    "UN chief 'strongly condemns' killing of peacekeepers in Syria"
+   ],
+   [
+    "Al Jazeera English",
+    "17 Dec",
+    "https://www.aljazeera.com/news/2026/12/17/un-envoys-demand-israeli-withdrawal-from-syria-after-peacekeepers-killed?traffic_source=rss",
+    "UN envoys demand Israeli withdrawal from Syria after peacekeepers killed"
+   ]
+  ],
+  "border-patrol-agent-charged-murder-alex-pretti": [
+   [
+    "NPR",
+    "16 Dec",
+    "https://www.npr.org/2026/12/16/g-s1-159548/up-first-newsletter-jesus-ochoa-alex-pretti-g20-russia-ukraine-howard-lutnick",
+    "Officer charged with murder in death of Alex Pretti. And, takeaways from G20"
+   ],
+   [
+    "American Wire News",
+    "16 Dec",
+    "https://americanwirenews.com/alex-pretti-shooting-takes-major-legal-turn-as-federal-officer-is-charged-with-murder/",
+    "Alex Pretti shooting takes major legal turn as federal officer is charged with murder"
+   ],
+   [
+    "Reason",
+    "16 Dec",
+    "https://reason.com/2026/12/16/murder-charges-against-the-agent-who-killed-alex-pretti-refute-the-governments-lies-about-the-shooting/",
+    "Murder Charges Against the Agent Who Killed Alex Pretti Refute the Government's Lies About the Shooting"
+   ],
+   [
+    "The New American",
+    "16 Dec",
+    "https://thenewamerican.com/us/crime/murder-charges-filed-against-agent-who-shot-alex-pretti-during-anti-ice-protest/",
+    "Murder Charges Filed Against Agent Who Shot Alex Pretti During Anti-ICE Protest"
+   ],
+   [
+    "The Federalist",
+    "16 Dec",
+    "https://thefederalist.com/2026/12/16/dems-after-turning-cities-into-war-zones-over-immigration-why-would-trump-do-this/?utm_source=rss&utm_medium=rss&utm_campaign=dems-after-turning-cities-into-war-zones-over-immigration-why-would-trump-do-this",
+    "Dems, After Turning Cities Into War Zones Over Immigration: Why Would Trump Do This?"
+   ],
+   [
+    "The Atlantic",
+    "16 Dec",
+    "https://www.theatlantic.com/ideas/2026/12/minnesota-alex-pretti-prosecution/689798/?utm_source=feed",
+    "The Federal Government Tried to Avoid This Prosecution"
+   ],
+   [
+    "Mother Jones",
+    "16 Dec",
+    "https://www.motherjones.com/politics/2026/12/dhs-ice-cbp-mullin-memo-investigate-killings-force-incidents/",
+    "DHS Claims Sole Authority to Investigate Its Own Killings"
+   ],
+   [
+    "WFLD - Fox 32 - Chicago",
+    "17 Dec",
+    "https://www.fox32chicago.com/news/alex-pretti-case-minnesota-renews-calls-charges-chicagos-marimar-martinez-shooting",
+    "Alex Pretti case in Minnesota renews calls for charges in Chicago's Marimar Martinez shooting"
+   ],
+   [
+    "Powerline",
+    "17 Dec",
+    "https://www.powerlineblog.com/archives/2026/12/observations-on-the-pretti-prosecution.php",
+    "Observations on the Pretti Prosecution"
+   ],
+   [
+    "The Hill",
+    "17 Dec",
+    "https://thehill.com/homenews/state-watch/6287269-jesus-ochoa-border-patrol-officer-alex-pretti-shooting-likely-hiding-texas/",
+    "Immigration officer in fatal Alex Pretti shooting likely in hiding, former US marshal says"
+   ],
+   [
+    "WFLA - Tampa Bay",
+    "17 Dec",
+    "https://www.wfla.com/news/national/immigration-officer-in-fatal-alex-pretti-shooting-likely-in-hiding-former-us-marshal-says/",
+    "Immigration officer in fatal Alex Pretti shooting likely in hiding, former US marshal says"
+   ],
+   [
+    "KSTP-TV",
+    "17 Dec",
+    "https://kstp.com/kstp-news/top-news/will-border-patrol-agent-charged-with-murder-of-alex-pretti-turn-himself-in-minnesota-officials-to-try/",
+    "Will Border Patrol agent charged with murder of Alex Pretti turn himself in? Minnesota officials to try."
+   ],
+   [
+    "NBC News",
+    "18 Dec",
+    "https://www.nbcnews.com/video/texas-gov-elect-gina-hinojosa-criticizes-expedited-training-for-ice-agents-275495493648",
+    "Texas Gov.-elect Gina Hinojosa criticizes ‘expedited’ training for ICE agents"
+   ]
+  ],
+  "claudes-quick-write-feature-lets-dictate-almost": [
+   [
+    "ZDNET",
+    "17 Dec",
+    "https://www.zdnet.com/innovation/claude-quick-write-dictation-email-voice/",
+    "Claude’s new ‘quick write’ feature lets you dictate text in almost any app – how to try it"
+   ],
+   [
+    "TechCrunch",
+    "17 Dec",
+    "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/",
+    "Claude will now let you trigger tasks and write emails by voice"
+   ],
+   [
+    "CNBC",
+    "17 Dec",
+    "https://www.cnbc.com/2026/12/17/anthropic-claude-quick-write-voice-mode.html",
+    "Anthropic announces new voice features, days after OpenAI's buzzy Skydive launch"
+   ],
+   [
+    "9to5Mac",
+    "17 Dec",
+    "https://9to5mac.com/2026/12/17/claude-dictation-mac-live-translation-iphone/",
+    "Claude can now clean up your dictation in almost any Mac app"
+   ],
+   [
+    "Engadget",
+    "17 Dec",
+    "https://www.engadget.com/2349667/anthropic-adds-live-translation-and-more-voice-controls-to-its-ai-chatbot/",
+    "Anthropic adds live translation and more voice controls to its AI chatbot"
+   ],
+   [
+    "The Decoder",
+    "17 Dec",
+    "https://the-decoder.com/claudes-new-quick-write-feature-lets-you-dictate-into-almost-any-desktop-app/",
+    "Claude's new Quick Write feature lets you dictate into almost any desktop app"
+   ],
+   [
+    "Digital Trends",
+    "17 Dec",
+    "https://www.digitaltrends.com/computing/claude-gets-quick-write-letting-users-dictate-directly-into-almost-any-desktop-app/",
+    "Claude gets Quick Write, letting users dictate directly into almost any desktop app"
+   ],
+   [
+    "CNET",
+    "17 Dec",
+    "https://www.cnet.com/tech/services-and-software/anthropic-adds-new-voice-writing-and-task-execution-tools-to-claude/",
+    "Anthropic Adds New Voice, Writing and Task Execution Tools to Claude"
+   ],
+   [
+    "MacRumors",
+    "18 Dec",
+    "https://www.macrumors.com/2026/12/17/anthropic-claude-quick-write/",
+    "Anthropic's Claude Gains Quick Write Dictation and Live Translation"
+   ],
+   [
+    "The Straits Times",
+    "18 Dec",
+    "https://www.straitstimes.com/world/united-states/anthropic-rolls-out-dictation-tool-for-desktop-expands-language-support",
+    "Anthropic rolls out dictation tool for desktop, expands language support"
+   ],
+   [
+    "SiliconANGLE",
+    "18 Dec",
+    "https://siliconangle.com/2026/12/17/anthropics-claude-gets-dictation-support-with-quick-write/",
+    "Anthropic’s Claude gets dictation support with Quick Write"
+   ]
+  ],
+  "apple-micron-join-hands-8-5-billion": [
+   [
+    "9to5Mac",
+    "16 Dec",
+    "https://9to5mac.com/2026/12/16/apple-5g-modem-memory-micron-virginia/",
+    "Apple’s $8.5 billion Micron deal will bring a first to US chip manufacturing"
+   ],
+   [
+    "MarketBeat",
+    "16 Dec",
+    "https://www.marketbeat.com/articles/apples-85-billion-bet-on-micron-could-help-rewrite-the-memory-chip-cycle/",
+    "Apple's $8.5 Billion Bet on Micron Could Help Rewrite the Memory Chip Cycle"
+   ],
+   [
+    "Tom's Hardware",
+    "16 Dec",
+    "https://www.tomshardware.com/pc-components/dram/apple-to-procure-american-made-memory-from-micron-starting-in-2028-and-beyond-2030-companies-announce-usd8-5-billion-deal",
+    "Apple to procure American-made memory from Micron starting in 2028 and beyond 2030"
+   ],
+   [
+    "Investors Business Daily",
+    "16 Dec",
+    "https://www.investors.com/news/technology/micron-stock-mu-apple-supply-deal-memory-chips/",
+    "Micron Stock Jumps On $8.5 Billion Apple Supply Deal"
+   ],
+   [
+    "Livemint",
+    "16 Dec",
+    "https://www.livemint.com/companies/news/apple-micron-join-hands-in-8-5-billion-deal-to-make-advanced-memory-chips-in-us-amid-trumps-manufacturing-push-11797443692070.html",
+    "Apple, Micron join hands in $8.5 billion deal to make advanced memory chips in US amid Trump's manufacturing push"
+   ],
+   [
+    "The Information",
+    "16 Dec",
+    "https://www.theinformation.com/briefings/apple-commits-8-5-billion-u-s-made-micron-memory",
+    "Apple Commits $8.5 Billion to U.S.-Made Micron Memory"
+   ],
+   [
+    "SiliconANGLE",
+    "17 Dec",
+    "https://siliconangle.com/2026/12/16/apple-inks-8-5b-deal-with-micron-to-buy-its-american-made-memory-chips/",
+    "Apple inks $8.5B deal with Micron to buy its American-made memory chips"
+   ],
+   [
+    "The Express Tribune",
+    "17 Dec",
+    "https://tribune.com.pk/story/2646077/micron-deepens-us-chipmaking-push-with-25-billion-new-york-investment",
+    "Micron deepens US chipmaking push with $25 billion New York investment"
+   ],
+   [
+    "Hindustan Times",
+    "17 Dec",
+    "https://www.hindustantimes.com/world-news/us-news/micron-to-invest-25-billion-in-new-york-chip-facility-create-18-000-jobs-including-3-000-direct-jobs-101797520938481.html",
+    "Micron to invest $25 billion in New York chip facility, create 18,000 jobs including 3,000 direct jobs"
+   ],
+   [
+    "Ars Technica",
+    "17 Dec",
+    "https://arstechnica.com/gadgets/2026/12/apple-and-micron-announce-8-5-billion-deal-for-american-made-memory/",
+    "Apple and Micron announce $8.5 billion deal for American-made memory"
+   ]
+  ],
+  "trump-fires-tammy-bruce-un-post": [
+   [
+    "The Hill",
+    "17 Dec",
+    "https://thehill.com/homenews/administration/6287793-tammy-bruce-departs-trump-administration-united-nations-post/",
+    "Tammy Bruce exits deputy UN post"
+   ],
+   [
+    "The Straits Times",
+    "17 Dec",
+    "https://www.straitstimes.com/world/united-states/trump-fires-deputy-un-ambassador-tammy-bruce-amid-reports-of-turmoil-official-says",
+    "Trump fires Tammy Bruce as his deputy UN ambassador, official says, following turmoil"
+   ],
+   [
+    "Hindustan Times",
+    "17 Dec",
+    "https://www.hindustantimes.com/world-news/us-news/trump-fires-tammy-bruce-as-deputy-un-ambassador-she-says-ill-tell-my-story-101797526591721.html",
+    "Trump fires Tammy Bruce as deputy UN ambassador; she says, 'I'll tell my story'"
+   ],
+   [
+    "Axios",
+    "17 Dec",
+    "https://www.axios.com/2026/12/17/trump-fires-tammy-bruce-un",
+    "Trump fires Tammy Bruce from her UN post"
+   ],
+   [
+    "Political Wire",
+    "17 Dec",
+    "https://politicalwire.com/2026/12/17/trump-fires-tammy-bruce-from-her-un-post/",
+    "Trump Fires Tammy Bruce From Her UN Post"
+   ],
+   [
+    "Hot Air",
+    "17 Dec",
+    "https://hotair.com/tree-hugging-sister/2026/12/17/tammy-bruce-out-at-the-un-n3822012",
+    "Tammy Bruce Out at the UN"
+   ],
+   [
+    "Daily Mail",
+    "17 Dec",
+    "https://www.dailymail.com/news/article-16374277/trump-tammy-bruce-chaotic-bid-mike-waltz.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+    "Trump FIRES ex-Fox News star Tammy Bruce after chaotic bid for top UN job as it emerges 'paranoid' antics toward staff and pet names led to her spectacular demise"
+   ],
+   [
+    "Citizen Free Press",
+    "18 Dec",
+    "https://citizenfreepress.com/breaking/tammy-bruce-fired-by-trump/",
+    "Tammy Bruce fired by Trump."
+   ]
+  ]
+ },
+ "META": {
+  "editionId": "2026-12-18",
+  "dateLabel": "Friday 18 December 2026",
+  "range": "16–19 Dec",
+  "rangeLong": "16–19 December 2026",
+  "lastRun": "18 Dec 2026, 06:06",
+  "digest": [
+   "House overrides Trump's last-minute veto of Epstein files bill (Conservative Review)",
+   "Burnham to replace House of Lords with senate of the nations and regions (Politics.co.uk)",
+   "TikTok fined record $2 billion by EU over harmful addictive designs (Rappler)",
+   "NYC Council passes Delivery Protection Act, regulating last mile deliveries (WNYW - Fox 5 -New York)"
+  ],
+  "generated": "automatic",
+  "articlePolicy": "source-based-v1",
+  "writer": "local-qwen"
+ },
+ "LEGACY_IDS": {}
+}
