@@ -316,30 +316,178 @@ window.DAYBREAK = {
  ],
  "STORIES": [
   {
-   "id": "smart-people-saying-howard-lutnicks-senate-grilling",
-   "topic": "tech",
-   "source": "Fast Company",
-   "time": "17 Dec",
-   "url": "https://www.fastcompany.com/91659218/whos-to-blame-for-the-nvidia-scandal-according-to-howard-lutnick-its-not-howard-lutnick?partner=rss&amp;utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=rss+fastcompany&amp;utm_content=rss",
-   "headline": "Who’s to blame for the Nvidia scandal? According to Howard Lutnick, it’s not Howard Lutnick",
-   "summary": "During a three-hour hearing, senators from both parties accused Lutnick of failing to stop Nvidia chips from reaching China and demanded his resignation.",
+   "id": "france-deploys-70-000-police-cost-living",
+   "topic": "world",
+   "source": "CityNews Toronto",
+   "time": "19 Dec",
+   "url": "https://toronto.citynews.ca/2026/12/19/small-crowds-in-france-defy-bans-on-cost-of-living-protests-as-70000-police-are-deployed/",
+   "headline": "France deploys 70,000 police as cost-of-living protests resume amid government bans",
+   "summary": "French authorities deployed 70,000 police officers to ban demonstrations and disperse small crowds in major cities after labor unions, students, and activists called for protests over rising living costs.",
    "points": [],
-   "publishedLabel": "17 Dec 2026",
+   "publishedLabel": "19 Dec 2026",
    "article": [
-    "During a three-hour hearing, senators from both parties accused Lutnick of failing to stop Nvidia chips from reaching China and demanded his resignation. Lutnick dismissed allegations of inaction as 'fake news,' accused the committee of unfair treatment, and blamed top Trump administration officials, including the president, for the oversight failures.",
-    "Howard Lutnick, a close Trump ally, was grilled by senators over potential conflicts of interest involving his firm and Nvidia chip exports to China. Senators questioned why Megaspeed, a Singaporean company accused of smuggling chips to China, wasn’t added to a government trade blacklist earlier. Lutnick largely shifted responsibility for the decision to U.S. trade representatives, avoiding direct accountability."
+    "French authorities deployed 70,000 police officers to ban demonstrations and disperse small crowds in major cities after labor unions, students, and activists called for protests over rising living costs. Despite the ban, small groups gathered in defiance, with turnout significantly lower than in previous nationwide protests. Police used tear gas to break up protests in Paris, Marseille, Lyon, Bordeaux, Rennes, and Montpellier.",
+    "France is reinforcing security amid new protests, fearing a repeat of the riots and looting that occurred during the Christmas shopping rush two months ago. Interior Minister Laurent Nuñez confirmed 70,000 officers would be deployed nationwide, criticizing protest organizers for adopting an 'insurrectionist' stance amid growing public discontent."
    ],
    "articleStatus": "ready",
    "articleOrigin": "generated",
-   "articleUpdatedAt": "2026-12-19T17:13:43+00:00",
+   "articleUpdatedAt": "2026-12-19T21:36:13+00:00",
    "articleSources": [
     {
-     "name": "Fast Company",
-     "url": "https://www.fastcompany.com/91659218/whos-to-blame-for-the-nvidia-scandal-according-to-howard-lutnick-its-not-howard-lutnick?partner=rss&amp;utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=rss+fastcompany&amp;utm_content=rss"
+     "name": "CityNews Toronto",
+     "url": "https://toronto.citynews.ca/2026/12/19/small-crowds-in-france-defy-bans-on-cost-of-living-protests-as-70000-police-are-deployed/"
     },
     {
-     "name": "The Guardian",
-     "url": "https://www.theguardian.com/us-news/2026/dec/17/howard-lutnick-senate-questioning-family-ties-nvidia"
+     "name": "Dawn",
+     "url": "https://www.dawn.com/news/2052326/france-faces-fresh-protests-amid-christmas-shopping-rush"
+    }
+   ],
+   "location": {
+    "label": "Paris, France",
+    "shortLabel": "Paris",
+    "lat": 48.8566,
+    "lng": 2.3522
+   },
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b26a38a8488-1797694346.jpg?resize=1920%2C1440",
+   "imageAlt": "French police arrest hundreds as cost-of-living protests sweep country",
+   "imageCredit": "Al Jazeera English"
+  },
+  {
+   "id": "secretary-marco-rubio-announces-potential-deportation-somali",
+   "topic": "world",
+   "source": "KSTP-TV",
+   "time": "19 Dec",
+   "url": "https://kstp.com/kstp-news/top-news/rubio-determines-somali-refugees-without-permanent-residence-can-be-deported/",
+   "headline": "Secretary Marco Rubio announces potential deportation of Somali refugees without permanent residence status",
+   "summary": "Rubio's decision, announced Friday, allows Homeland Security to initiate removal proceedings for Somali refugees who haven't obtained lawful permanent resident status.",
+   "points": [],
+   "publishedLabel": "19 Dec 2026",
+   "article": [
+    "Rubio's decision, announced Friday, allows Homeland Security to initiate removal proceedings for Somali refugees who haven't obtained lawful permanent resident status. The State Department noted over 150,000 Somalis have been admitted since 1991, with about 4,400 still lacking green card eligibility.",
+    "CBS News reports that Rubio has identified thousands of Somalis without permanent residence as a national security threat and may face deportation. Fox News reports that Somali refugees who have not integrated into American society face removal under Rubio’s new policy."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-19T21:39:32+00:00",
+   "articleSources": [
+    {
+     "name": "KSTP-TV",
+     "url": "https://kstp.com/kstp-news/top-news/rubio-determines-somali-refugees-without-permanent-residence-can-be-deported/"
+    },
+    {
+     "name": "Political Wire",
+     "url": "https://politicalwire.com/2026/12/18/rubio-clears-way-to-deport-somali-refugees/"
+    }
+   ],
+   "location": {
+    "label": "Washington, D.C., USA",
+    "shortLabel": "Washington, D.C.",
+    "lat": 38.9072,
+    "lng": -77.0369
+   },
+   "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/d5f1/live/c31d2760-fb71-11f1-ac4f-8f30bb2726a5.jpg",
+   "imageAlt": "US Secretary of State Marco Rubio raises his hand while speaking in a blue suit and red tie in front of a blue background.",
+   "imageCredit": "BBC News"
+  },
+  {
+   "id": "questions-andy-burnham-must-answer-lords-reform",
+   "topic": "uk",
+   "source": "Institute for Government",
+   "time": "18 Dec",
+   "url": "https://www.instituteforgovernment.org.uk/comment/andy-burnham-lords-reform",
+   "headline": "Three questions Andy Burnham must answer on Lords reform",
+   "summary": "The proposed Senate of the Nations and Regions would give each region a permanent voice, with membership derived from votes in the next general election.",
+   "points": [],
+   "publishedLabel": "18 Dec 2026",
+   "article": [
+    "The proposed Senate of the Nations and Regions would give each region a permanent voice, with membership derived from votes in the next general election.",
+    "Burnham revealed in his 10-year plan that he intends to legislate to abolish the unelected House of Lords during this parliamentary term. Buckingham Palace has responded with an unusual objection, raising concerns about the implications for the UK’s constitutional framework. The House of Lords, currently the second chamber of UK Parliament, is independent of the Commons and is being reimagined under Burnham’s reform proposal."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-19T21:23:19+00:00",
+   "articleSources": [
+    {
+     "name": "Institute for Government",
+     "url": "https://www.instituteforgovernment.org.uk/comment/andy-burnham-lords-reform"
+    },
+    {
+     "name": "HuffPost UK",
+     "url": "https://www.huffingtonpost.co.uk/entry/andy-burnham-abolish-lords-king-charles_uk_6b24d627e4b01f3795684d12"
+    }
+   ],
+   "location": {
+    "label": "Windsor, Berkshire, UK",
+    "shortLabel": "Windsor",
+    "lat": 51.4839,
+    "lng": -0.6044
+   },
+   "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/4f0d/live/09dbbd00-fb05-11f1-83aa-1be806eb3ef7.jpg",
+   "imageAlt": "File photo shows an overhead view of Lords dressed in red and white robes interacting during the state opening of parliament in 2017.",
+   "imageCredit": "BBC News"
+  },
+  {
+   "id": "massie-pushes-shameless-epstein-file-speculation-melania",
+   "topic": "world",
+   "source": "Washington Examiner",
+   "time": "19 Dec",
+   "url": "https://www.washingtonexaminer.com/news/white-house/4840737/melania-trump-demand-massie-apologize-epstein-files-embarrassing/",
+   "headline": "Melania Trump demands Massie apologize for saying Epstein files contain ‘embarrassing’ details about first lad",
+   "summary": "Melania Trump challenged Rep. Thomas Massie to provide evidence for his claims, calling them false and accusing him of using her for political gain.",
+   "points": [],
+   "publishedLabel": "19 Dec 2026",
+   "article": [
+    "Melania Trump challenged Rep. Thomas Massie to provide evidence for his claims, calling them false and accusing him of using her for political gain. She stated, 'Your accusations and innuendo are lies, Massie,' and emphasized her public statements on the matter for months. She urged Massie to cite a specific passage from his millions of pages of documents to prove his claims about her.",
+    "Massie’s claims were labeled 'baseless lies,' with Melania demanding a specific passage from the files to substantiate his allegations."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-19T21:41:16+00:00",
+   "articleSources": [
+    {
+     "name": "Washington Examiner",
+     "url": "https://www.washingtonexaminer.com/news/white-house/4840737/melania-trump-demand-massie-apologize-epstein-files-embarrassing/"
+    },
+    {
+     "name": "KFGO - 790 AM - Fargo",
+     "url": "https://kfgo.com/2026/12/19/melania-trump-accuses-republican-lawmaker-of-baseless-lies-about-epstein-files/"
+    }
+   ],
+   "location": {
+    "label": "Washington, D.C., USA",
+    "shortLabel": "Washington, D.C.",
+    "lat": 38.9072,
+    "lng": -77.0369
+   },
+   "image": "https://americanwirenews.com/wp-content/uploads/2026/12/sg-flotus-massie-split-1200-x-628.jpg",
+   "imageAlt": "Massie pushes shameless Epstein-file speculation about Melania Trump",
+   "imageCredit": "American Wire News"
+  },
+  {
+   "id": "nearly-13m-raised-slain-nyc-chef-jacky",
+   "topic": "world",
+   "source": "BizPac Review",
+   "time": "19 Dec",
+   "url": "https://www.bizpacreview.com/2026/12/19/nearly-13m-raised-for-slain-nyc-chef-jacky-liangs-family-in-gofundmes-biggest-2026-drive-1671922/",
+   "headline": "Nearly $13M raised for slain NYC chef Jacky Liang’s family in GoFundMe’s biggest 2026 drive",
+   "summary": "Chef Jacky Liang was buried, and the GoFundMe campaign set up to support his family became the largest of the year.",
+   "points": [],
+   "publishedLabel": "19 Dec 2026",
+   "article": [
+    "Chef Jacky Liang was buried, and the GoFundMe campaign set up to support his family became the largest of the year. The violent subway attack that killed Liang on Thanksgiving morning sparked national outrage and renewed discussions about anti-Asian violence in the U.S. The GoFundMe was paused on December 12 but resumed ahead of the funeral on the 18th, initiated by cousin Jiming 'Jimmy' Wu.",
+    "Over the weekend, more than 70 protests took place across the U.S. to honor chef Liang Jiecai, also known as 'Jacky,' and highlight anti-Asian hate and violence. Liang, attacked on the day before Thanksgiving by three teens on a Brooklyn subway platform, died in the hospital on December 4. The attack and its aftermath went viral on Chinese social media, where surveillance footage and images of the assault were widely shared."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-19T21:43:18+00:00",
+   "articleSources": [
+    {
+     "name": "BizPac Review",
+     "url": "https://www.bizpacreview.com/2026/12/19/nearly-13m-raised-for-slain-nyc-chef-jacky-liangs-family-in-gofundmes-biggest-2026-drive-1671922/"
+    },
+    {
+     "name": "China Digital Times",
+     "url": "https://chinadigitaltimes.net/2026/12/translations-on-the-death-of-new-york-city-chef-jacky-liang-jiecai-if-you-can-act-take-action-if-you-can-speak-speak-out/"
     }
    ],
    "location": {
@@ -348,72 +496,35 @@ window.DAYBREAK = {
     "lat": 39.9042,
     "lng": 116.4074
    },
-   "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/2f1a/live/0af01aa0-f7cd-11f1-9602-df1e2a6c7f07.jpg",
-   "imageAlt": "Howard Lutnick looks towards his right and speaks while standing outside on a grey day, wearing a navy suit and tie.",
-   "imageCredit": "BBC News"
-  },
-  {
-   "id": "trump-threatens-withdraw-u-troops-south-korea",
-   "topic": "world",
-   "source": "Fox News",
-   "time": "19 Dec",
-   "url": "https://www.foxnews.com/world/trump-threatens-pull-us-troops-south-korea-trade-military-costs",
-   "headline": "Trump threatens to withdraw U.S. troops from South Korea over trade surplus and military costs",
-   "summary": "President Donald Trump threatened to pull U.S. troops from South Korea unless Seoul reduces its trade surplus and pays more for military protection.",
-   "points": [],
-   "publishedLabel": "19 Dec 2026",
-   "article": [
-    "President Donald Trump threatened to pull U.S. troops from South Korea unless Seoul reduces its trade surplus and pays more for military protection. At a Mar-a-Lago meeting, Trump warned that U.S. troops would be withdrawn if no agreement is reached on trade and military costs with South Korea. Trump reiterated that if no deal is reached, the U.S. would have to withdraw its troops from the Korean Peninsula.",
-    "Trump escalated pressure on South Korea by threatening troop withdrawal unless Seoul eliminates its trade surplus and pays more for U.S. military protection during talks at Mar-a-Lago."
-   ],
-   "articleStatus": "ready",
-   "articleOrigin": "generated",
-   "articleUpdatedAt": "2026-12-19T17:25:47+00:00",
-   "articleSources": [
-    {
-     "name": "Fox News",
-     "url": "https://www.foxnews.com/world/trump-threatens-pull-us-troops-south-korea-trade-military-costs"
-    },
-    {
-     "name": "South China Morning Post",
-     "url": "https://www.scmp.com/news/asia/east-asia/article/3378696/trump-ties-future-us-troops-south-korea-trade-deficit"
-    }
-   ],
-   "location": {
-    "label": "Seoul, South Korea",
-    "shortLabel": "Seoul",
-    "lat": 37.5665,
-    "lng": 126.978
-   },
-   "image": "https://static.foxnews.com/foxnews.com/content/uploads/2026/12/donald-trump-south-korea-troop-withdrawal-1.jpg",
-   "imageAlt": "Trump threatens to pull US troops from South Korea over trade deficit",
+   "image": "https://static.foxnews.com/foxnews.com/content/uploads/2026/12/bts-tonight-show-1.jpg",
+   "imageAlt": "BTS pays tribute to slain chef Jacky Liang after Brooklyn subway attack",
    "imageCredit": "Fox News"
   },
   {
    "id": "romanian-president-blames-russia-drone-strikes-ships",
    "topic": "world",
-   "source": "KFGO - 790 AM - Fargo",
+   "source": "Al-Monitor",
    "time": "19 Dec",
-   "url": "https://kfgo.com/2026/12/19/romanian-president-blames-russia-for-drone-strikes-on-ships-in-the-black-sea/",
-   "headline": "Romanian president blames Russia for drone strikes on ships in the Black Sea",
-   "summary": "Romanian President Nicusor Dan stated on Saturday that Russia was 'without a doubt' responsible for drone attacks on three merchant ships in or near Romanian waters in the Black Sea.",
+   "url": "https://www.al-monitor.com/originals/2026/12/romanian-president-blames-russia-drone-strikes-ships-black-sea",
+   "headline": "Three ships hit by drones off Romania’s Black Sea coast",
+   "summary": "Romanian President Nicusor Dan confirmed on Saturday that Russia was responsible for drone attacks on three merchant ships in or near Romanian waters in the Black Sea.",
    "points": [],
    "publishedLabel": "19 Dec 2026",
    "article": [
-    "Romanian President Nicusor Dan stated on Saturday that Russia was 'without a doubt' responsible for drone attacks on three merchant ships in or near Romanian waters in the Black Sea. Fires from the drone strikes were extinguished, with all ship crews unharmed except one sailor injured on the vessel hit 1 nautical mile outside Romanian waters, where the captain was missing. President Dan confirmed during a security briefing that the drones used in Friday’s attacks on ships were Russian and launched from the Crimean Peninsula.",
-    "The attacks are part of a growing pattern, with two ships hit within Romanian waters. All fires were put out and crews unharmed, though one sailor was injured and the captain missing on the vessel struck 1 nautical mile beyond national waters."
+    "Romanian President Nicusor Dan confirmed on Saturday that Russia was responsible for drone attacks on three merchant ships in or near Romanian waters in the Black Sea.",
+    "Three commercial ships were attacked by drones in the Black Sea near Romania’s coast on Friday, with Romania’s Foreign Ministry calling it a 'new irresponsible escalation' and President Dan stating there is no doubt it was Russian aggression. The attacks included two separate incidents: one where a drone struck a Panama-flagged ship and another drone exploded near a Romanian search-and-rescue vessel, and a second incident near Sulina involving drones hitting the Queen B II and GMA Sultan."
    ],
    "articleStatus": "ready",
    "articleOrigin": "generated",
-   "articleUpdatedAt": "2026-12-19T17:27:52+00:00",
+   "articleUpdatedAt": "2026-12-19T21:44:48+00:00",
    "articleSources": [
-    {
-     "name": "KFGO - 790 AM - Fargo",
-     "url": "https://kfgo.com/2026/12/19/romanian-president-blames-russia-for-drone-strikes-on-ships-in-the-black-sea/"
-    },
     {
      "name": "Al-Monitor",
      "url": "https://www.al-monitor.com/originals/2026/12/romanian-president-blames-russia-drone-strikes-ships-black-sea"
+    },
+    {
+     "name": "Politico Europe",
+     "url": "https://www.politico.eu/article/three-ships-hit-by-drones-black-sea-coast-romania/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
     }
    ],
    "location": {
@@ -427,209 +538,30 @@ window.DAYBREAK = {
    "imageCredit": "BBC News"
   },
   {
-   "id": "people-die-derry-house-fire-others-hospitalized",
-   "topic": "uk",
-   "source": "The Guardian",
-   "time": "19 Dec",
-   "url": "https://www.theguardian.com/uk-news/2026/dec/19/three-die-in-derry-house-fire",
-   "headline": "Three people die in Derry house fire as two others hospitalized for smoke inhalation",
-   "summary": "Three people died in a house fire in Derry's Creggan area, with two others hospitalized for smoke inhalation after the blaze.",
-   "points": [],
-   "publishedLabel": "19 Dec 2026",
-   "article": [
-    "Three people died in a house fire in Derry's Creggan area, with two others hospitalized for smoke inhalation after the blaze. Over 30 firefighters responded to a major house fire in Derry early Saturday, with two men and a woman confirmed dead on site. Police confirmed three adults died and two others were treated in hospital for smoke inhalation following a house fire in Derry.",
-    "Three people died in a house fire in County Derry overnight, confirmed by the PSNI."
-   ],
-   "articleStatus": "ready",
-   "articleOrigin": "generated",
-   "articleUpdatedAt": "2026-12-19T17:19:18+00:00",
-   "articleSources": [
-    {
-     "name": "The Guardian",
-     "url": "https://www.theguardian.com/uk-news/2026/dec/19/three-die-in-derry-house-fire"
-    },
-    {
-     "name": "The Sun",
-     "url": "https://www.thesun.co.uk/news/41443414/three-dead-derry-house-fire/"
-    }
-   ],
-   "location": {
-    "label": "Belfast, Northern Ireland",
-    "shortLabel": "Belfast",
-    "lat": 54.5973,
-    "lng": -5.9301
-   },
-   "image": "https://i.guim.co.uk/img/media/393299996d74341c1d21fcd86943d2585a9c1d45/762_0_5258_4207/master/5258.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=cc220351c88b28cea695b6af434fc7b0",
-   "imageAlt": "Three people die in Derry house fire as two others hospitalized for smoke inhalation",
-   "imageCredit": "The Guardian"
-  },
-  {
-   "id": "hamas-accuses-israels-eisenkot-blatant-disregard-gaza",
-   "topic": "world",
-   "source": "France 24",
-   "time": "19 Dec",
-   "url": "https://www.france24.com/en/middle-east/20261219-hamas-accuses-israel-s-eisenkot-of-blatant-disregard-for-gaza-ceasefire",
-   "headline": "Hamas accuses Israel's Eisenkot of 'blatant disregard' for Gaza ceasefire",
-   "summary": "A senior Hamas official accused Israel of breaking its ceasefire commitments after Prime Minister Gadi Eisenkot stated Israeli troops would remain in Gaza for a very long time.",
-   "points": [],
-   "publishedLabel": "19 Dec 2026",
-   "article": [
-    "A senior Hamas official accused Israel of breaking its ceasefire commitments after Prime Minister Gadi Eisenkot stated Israeli troops would remain in Gaza for a very long time. Hamas claims Israel violated the October 2025 ceasefire, which requires Hamas disarmament alongside a phased Israeli withdrawal from Palestinian territory.",
-    "Eisenkot, a former military leader, has adopted a firm stance on Hamas while advancing a U.S.-led peace initiative, drawing criticism from former Prime Minister Benjamin Netanyahu. During a border tour, Eisenkot praised the military achievements of the force he once commanded but noted that strategic objectives remain unmet."
-   ],
-   "articleStatus": "ready",
-   "articleOrigin": "generated",
-   "articleUpdatedAt": "2026-12-19T17:31:28+00:00",
-   "articleSources": [
-    {
-     "name": "France 24",
-     "url": "https://www.france24.com/en/middle-east/20261219-hamas-accuses-israel-s-eisenkot-of-blatant-disregard-for-gaza-ceasefire"
-    },
-    {
-     "name": "Al-Monitor",
-     "url": "https://www.al-monitor.com/originals/2026/12/eisenkot-says-israel-wont-leave-gaza-foreseeable-future"
-    }
-   ],
-   "location": {
-    "label": "Jerusalem, Israel",
-    "shortLabel": "Israel",
-    "lat": 31.7683,
-    "lng": 35.2137
-   },
-   "image": "https://www.rte.ie/images/00258bd7-1600.jpg",
-   "imageAlt": "Hamas accuses Israel's Eisenkot of 'blatant disregard' for Gaza ceasefire",
-   "imageCredit": "RTÉ News"
-  },
-  {
-   "id": "nvidia-board-reveals-reasons-reinstating-jensen-huang",
-   "topic": "tech",
-   "source": "Slashdot",
-   "time": "19 Dec",
-   "url": "https://yro.slashdot.org/story/26/12/19/018254/nvidias-board-tells-congress-it-had-to-bring-jensen-huang-back?utm_source=rss1.0mainlinkanon&utm_medium=feed",
-   "headline": "Nvidia Board Reveals Reasons for Reinstating Jensen Huang as CEO",
-   "summary": "Nvidia's board cited a lack of viable alternatives and concerns over the company's future as reasons for bringing back Jensen Huang as CEO.",
-   "points": [],
-   "publishedLabel": "19 Dec 2026",
-   "article": [
-    "Nvidia's board cited a lack of viable alternatives and concerns over the company's future as reasons for bringing back Jensen Huang as CEO. The board confirmed to The New York Times that it had engaged with Trump administration officials during its decision-making process.",
-    "Between Huang’s resignation and reinstatement, Nvidia board members communicated with Trump administration officials, including Jay Clayton and Scott Bessent. The board emphasized Huang’s strategic importance to Nvidia’s market position and business success in its letter to Senator Cory Booker. Nvidia evaluated feedback from Huang, employees, management, investors, and partners before making its CEO decision. Despite considering other candidates, the board concluded Huang was the best choice for leading the company and serving shareholders."
-   ],
-   "articleStatus": "ready",
-   "articleOrigin": "generated",
-   "articleUpdatedAt": "2026-12-19T17:17:27+00:00",
-   "articleSources": [
-    {
-     "name": "Slashdot",
-     "url": "https://yro.slashdot.org/story/26/12/19/018254/nvidias-board-tells-congress-it-had-to-bring-jensen-huang-back?utm_source=rss1.0mainlinkanon&utm_medium=feed"
-    },
-    {
-     "name": "CityNews Toronto",
-     "url": "https://toronto.citynews.ca/2026/12/18/nvidia-shares-some-details-and-faces-more-questions-on-jensen-huangs-reinstatement-as-ceo/"
-    }
-   ],
-   "location": {
-    "label": "Beijing, China",
-    "shortLabel": "Beijing",
-    "lat": 39.9042,
-    "lng": 116.4074
-   },
-   "image": "https://images.euronews.com/articles/stories/10/04/04/42/1200x675_cmsv2_d193e52a-1a5f-5e65-b032-b8c918e3803e-10040442.jpg",
-   "imageAlt": "Nvidia shares jump nearly 12% as Lutnick says CEO Jensen Huang should not face charges",
-   "imageCredit": "Euronews"
-  },
-  {
-   "id": "chief-visits-eastern-congo-urge-truce-ebola",
-   "topic": "world",
-   "source": "Washington's Top News (WTOP)",
-   "time": "19 Dec",
-   "url": "https://wtop.com/world/2026/12/who-chief-arrives-in-eastern-congo-to-push-for-truce-as-violence-hampers-ebola-response/",
-   "headline": "WHO chief arrives in eastern Congo to urge truce amid Ebola outbreak",
-   "summary": "The WHO head stated that Ebola is under control in peaceful areas of Congo but continues in conflict zones.",
-   "points": [],
-   "publishedLabel": "19 Dec 2026",
-   "article": [
-    "The WHO head stated that Ebola is under control in peaceful areas of Congo but continues in conflict zones. Tedros Adhanom Ghebreyesus, upon arriving in Bunia, urged all parties to halt fighting and allow health workers access to affected regions. He emphasized that peace is essential for effectively ending the Ebola outbreak, as without it, recovery efforts face major obstacles. Tedros previously called on the U.N. Security Council to establish truces lasting at least six months.",
-    "The DRC is facing its second-largest Ebola outbreak on record, with over 13,000 confirmed cases and more than 6,500 deaths, and no vaccine approved for the strain. Epidemiologist Geoff Bennett spoke with Anne Rimoin, a long-time expert in Congo, about the escalating Ebola crisis."
-   ],
-   "articleStatus": "ready",
-   "articleOrigin": "generated",
-   "articleUpdatedAt": "2026-12-19T17:34:09+00:00",
-   "articleSources": [
-    {
-     "name": "Washington's Top News (WTOP)",
-     "url": "https://wtop.com/world/2026/12/who-chief-arrives-in-eastern-congo-to-push-for-truce-as-violence-hampers-ebola-response/"
-    },
-    {
-     "name": "PBS NewsHour",
-     "url": "https://www.pbs.org/newshour/show/congo-races-to-contain-ebola-as-outbreak-nears-city-of-17-million"
-    }
-   ],
-   "image": "https://endtimeheadlines.org/wp-content/uploads/2026/12/ETH-Ebola-Kinshasa-1280x720-1.jpg",
-   "imageAlt": "WHO chief visits eastern Congo to urge truce as Ebola outbreak worsens amid security threats",
-   "imageCredit": "End Time Headlines"
-  },
-  {
-   "id": "japan-issues-long-megaquake-advisory-earthquake-off",
-   "topic": "world",
-   "source": "South China Morning Post",
-   "time": "19 Dec",
-   "url": "https://www.scmp.com/news/asia/east-asia/article/3378690/japan-issues-week-long-megaquake-advisory-after-earthquake-hokkaido",
-   "headline": "Japan issues week-long ‘megaquake’ advisory after earthquake off Hokkaido",
-   "summary": "A powerful offshore earthquake of magnitude 7.4 hit near Hokkaido on Friday, with no tsunami threat reported by Japan’s meteorological agency.",
-   "points": [],
-   "publishedLabel": "19 Dec 2026",
-   "article": [
-    "A powerful offshore earthquake of magnitude 7.4 hit near Hokkaido on Friday, with no tsunami threat reported by Japan’s meteorological agency. The Japan Meteorological Agency issued a week-long 'megaquake' alert for Hokkaido and six other northeastern prefectures, advising residents to remain cautious.",
-    "Japan issued a week-long 'megaquake' warning after a 7.4-magnitude quake struck off Hokkaido’s coast on Friday night, sparking initial tsunami concerns. The Japan Meteorological Agency issued a rare 'megaquake' alert for Hokkaido and northeastern regions, urging residents to stay vigilant for about a week. The 'megaquake' warning spans 182 municipalities across seven districts, with authorities urging residents to review emergency plans and prepare for evacuation."
-   ],
-   "articleStatus": "ready",
-   "articleOrigin": "generated",
-   "articleUpdatedAt": "2026-12-19T17:34:53+00:00",
-   "articleSources": [
-    {
-     "name": "South China Morning Post",
-     "url": "https://www.scmp.com/news/asia/east-asia/article/3378690/japan-issues-week-long-megaquake-advisory-after-earthquake-hokkaido"
-    },
-    {
-     "name": "GB News",
-     "url": "https://www.gbnews.com/news/japan-earthquake-urgent-megaquake-warning-issued-millions"
-    }
-   ],
-   "location": {
-    "label": "Tokyo, Japan",
-    "shortLabel": "Tokyo",
-    "lat": 35.6762,
-    "lng": 139.6503
-   },
-   "image": "https://images.euronews.com/articles/stories/10/04/09/48/1200x675_cmsv2_0e82de00-1514-534f-a16c-5210ed17770b-10040948.jpg",
-   "imageAlt": "Magnitude 7.2 earthquake strikes off northern Japan",
-   "imageCredit": "Euronews"
-  },
-  {
    "id": "elizabeth-holmes-seeks-overturn-fraud-conviction-citing",
    "topic": "business",
-   "source": "Slashdot",
+   "source": "KDFW - Fox 4 - Dallas-Fort Worth",
    "time": "18 Dec",
-   "url": "https://yro.slashdot.org/story/26/12/18/1717207/elizabeth-holmes-seeks-to-overturn-theranos-fraud-conviction?utm_source=rss1.0mainlinkanon&utm_medium=feed",
-   "headline": "Elizabeth Holmes seeks to overturn her fraud conviction, citing access to 28 million clinical files",
-   "summary": "Holmes' attorneys argue that clinical lab records reveal Theranos' blood-testing technology may have been accurate, challenging claims of intentional deception.",
+   "url": "https://www.fox4news.com/news/theranos-founder-elizabeth-holmes-asks-court-throw-out-conviction-cites-28-million-files-data",
+   "headline": "Theranos founder Elizabeth Holmes asks court to throw out conviction, cites 28 million files of data",
+   "summary": "Elizabeth Holmes is appealing her conviction, arguing that newly reviewed company records show Theranos' blood-testing technology could have been accurate.",
    "points": [],
    "publishedLabel": "18 Dec 2026",
    "article": [
-    "Holmes' attorneys argue that clinical lab records reveal Theranos' blood-testing technology may have been accurate, challenging claims of intentional deception.",
-    "Elizabeth Holmes is pushing again to overturn her conviction, asserting that newly reviewed company records show Theranos' blood-testing technology could have worked properly. Her legal team has filed a motion asking the court to dismiss her conviction for conspiracy and wire fraud or grant an evidentiary hearing. Lawyers claim they obtained over 28 million files, including patient records and lab results, which they describe as critical to her defense."
+    "Elizabeth Holmes is appealing her conviction, arguing that newly reviewed company records show Theranos' blood-testing technology could have been accurate. Holmes' legal team filed a motion in court on Thursday requesting the dismissal of her fraud conviction or an evidentiary hearing. Her attorneys claim they obtained over 28 million files, including patient records and test results, which they say support her defense. An initial review of some files suggests Theranos' testing methods may have produced reliable results, challenging the fraud allegations.",
+    "Prosecutors are accused of hiding evidence that Holmes' defense team says is central to proving her innocence. The defense claims they accessed more than 28 million digital files through an unknown third party, including lab records and patient test data."
    ],
    "articleStatus": "ready",
    "articleOrigin": "generated",
-   "articleUpdatedAt": "2026-12-19T17:14:33+00:00",
+   "articleUpdatedAt": "2026-12-19T21:24:56+00:00",
    "articleSources": [
-    {
-     "name": "Slashdot",
-     "url": "https://yro.slashdot.org/story/26/12/18/1717207/elizabeth-holmes-seeks-to-overturn-theranos-fraud-conviction?utm_source=rss1.0mainlinkanon&utm_medium=feed"
-    },
     {
      "name": "KDFW - Fox 4 - Dallas-Fort Worth",
      "url": "https://www.fox4news.com/news/theranos-founder-elizabeth-holmes-asks-court-throw-out-conviction-cites-28-million-files-data"
+    },
+    {
+     "name": "HuffPost UK",
+     "url": "https://www.huffingtonpost.co.uk/entry/elizabeth-holmes-fraud-tharanos-evidence_uk_6b250baae4b01f3795686b94"
     }
    ],
    "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/67e9/live/3f1e8540-fab7-11f1-911a-e113cdce18ed.jpg",
@@ -637,41 +569,41 @@ window.DAYBREAK = {
    "imageCredit": "BBC News"
   },
   {
-   "id": "senate-investigate-trump-led-u-war-iran",
+   "id": "trump-threatens-withdraw-u-troops-south-korea",
    "topic": "world",
-   "source": "The Express Tribune",
-   "time": "18 Dec",
-   "url": "https://tribune.com.pk/story/2646344/hormuz-shipping-comes-under-at-least-200-attacks-since-iran-war",
-   "headline": "US Senate to investigate how Trump led the U.S. into war with Iran",
-   "summary": "Senator Chris Coons, newly appointed chair of the Senate Foreign Relations Committee, said he plans to investigate how President Trump brought the U.S. into conflict with Iran.",
+   "source": "Fox News",
+   "time": "19 Dec",
+   "url": "https://www.foxnews.com/world/trump-threatens-pull-us-troops-south-korea-trade-military-costs",
+   "headline": "Trump threatens to withdraw U.S. troops from South Korea over trade surplus and military costs",
+   "summary": "President Donald Trump threatened to pull U.S. troops from South Korea unless Seoul reduces its trade surplus and pays more for military protection.",
    "points": [],
-   "publishedLabel": "18 Dec 2026",
+   "publishedLabel": "19 Dec 2026",
    "article": [
-    "Senator Chris Coons, newly appointed chair of the Senate Foreign Relations Committee, said he plans to investigate how President Trump brought the U.S. into conflict with Iran. Coons highlighted that during his campaign, he heard from families that rising prices of gas and groceries were blamed on the Iran war and Trump’s tariffs. Coons described the election as a foreign policy issue, emphasizing public concern over the war in Iran.",
-    "Senator Chris Coons, the new chair of the Senate Foreign Relations Committee, said he intends to examine how President Trump escalated U.S. involvement in the Iran conflict. During his campaign, Coons reported that many families attributed higher costs of gas and groceries to the Iran war and Trump’s tariff policies."
+    "President Donald Trump threatened to pull U.S. troops from South Korea unless Seoul reduces its trade surplus and pays more for military protection. At a Mar-a-Lago meeting, Trump warned that U.S. troops would be withdrawn if no agreement is reached with South Korean President Lee Jae Myung.",
+    "Trump pressured South Korean President Lee Jae Myung over the trade imbalance and cost of U.S. troop presence, with both sides agreeing to continue consultations. Trump warned that U.S. troops could be withdrawn from South Korea if Seoul fails to address the trade surplus and pay more for military protection. South Korea’s national security adviser noted that trade imbalance was a key focus during the meeting between the two leaders."
    ],
    "articleStatus": "ready",
    "articleOrigin": "generated",
-   "articleUpdatedAt": "2026-12-19T17:35:29+00:00",
+   "articleUpdatedAt": "2026-12-19T21:46:58+00:00",
    "articleSources": [
     {
-     "name": "The Express Tribune",
-     "url": "https://tribune.com.pk/story/2646344/hormuz-shipping-comes-under-at-least-200-attacks-since-iran-war"
+     "name": "Fox News",
+     "url": "https://www.foxnews.com/world/trump-threatens-pull-us-troops-south-korea-trade-military-costs"
     },
     {
-     "name": "Al-Monitor",
-     "url": "https://www.al-monitor.com/originals/2026/12/exclusive-us-senate-will-probe-how-trump-took-us-war-iran-senior-lawmaker-says"
+     "name": "Dawn",
+     "url": "https://www.dawn.com/news/2052333/trump-threatens-to-pull-troops-from-south-korea-presses-seoul-on-trade-gap"
     }
    ],
    "location": {
-    "label": "Tehran, Iran",
-    "shortLabel": "Iran",
-    "lat": 35.6892,
-    "lng": 51.389
+    "label": "Seoul, South Korea",
+    "shortLabel": "Seoul",
+    "lat": 37.5665,
+    "lng": 126.978
    },
-   "image": "https://image.cnbcfm.com/api/v1/image/106871103-16189416092021-04-20t175158z_1747947539_rc2tzm9iid53_rtrmadp_0_usa-senate-voting-rights.jpeg?v=1618941682&w=1920&h=1080",
-   "imageAlt": "US Senate to investigate how Trump led the U.S. into war with Iran",
-   "imageCredit": "CNBC"
+   "image": "https://static.foxnews.com/foxnews.com/content/uploads/2026/12/donald-trump-south-korea-troop-withdrawal-1.jpg",
+   "imageAlt": "Trump threatens to pull US troops from South Korea over trade deficit",
+   "imageCredit": "Fox News"
   },
   {
    "id": "nyc-passes-mamdani-backed-delivery-bill-expected",
@@ -689,7 +621,7 @@ window.DAYBREAK = {
    ],
    "articleStatus": "ready",
    "articleOrigin": "generated",
-   "articleUpdatedAt": "2026-12-19T17:37:50+00:00",
+   "articleUpdatedAt": "2026-12-19T21:49:05+00:00",
    "articleSources": [
     {
      "name": "American Wire News",
@@ -706,74 +638,35 @@ window.DAYBREAK = {
     "lat": 37.4419,
     "lng": -122.143
    },
-   "featured": false,
    "image": "https://i.guim.co.uk/img/media/3afb89cdfa4b7a5387c91c21642e40dede179a97/500_0_5000_4000/master/5000.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=02f2abca44695cdcfaf23f720b5478b7",
    "imageAlt": "NYC passes Mamdani-backed delivery bill expected to hike Amazon orders by $5",
    "imageCredit": "The Guardian"
   },
   {
-   "id": "house-ethics-committee-refers-rep-cory-mills",
+   "id": "second-google-engineer-resigned-publicly-ai-concerns",
    "topic": "world",
-   "source": "Axios",
-   "time": "18 Dec",
-   "url": "https://www.axios.com/2026/12/18/cory-mills-house-ethics-doj-misconduct",
-   "headline": "House Ethics refers Cory Mills to DOJ after sweeping misconduct probe",
-   "summary": "Mills, who lost his primary in August, may face criminal charges after leaving Congress in January.",
+   "source": "End Time Headlines",
+   "time": "19 Dec",
+   "url": "https://endtimeheadlines.org/2026/12/a-second-google-engineer-has-just-resigned-publicly-amid-ai-concerns/",
+   "headline": "A Second GOOGLE engineer has just resigned publicly amid AI concerns",
+   "summary": "A second Google engineer has resigned due to concerns over AI safety, as reported by the Associated Press.",
    "points": [],
-   "publishedLabel": "18 Dec 2026",
+   "publishedLabel": "19 Dec 2026",
    "article": [
-    "Mills, who lost his primary in August, may face criminal charges after leaving Congress in January. Investigators identified a broad range of misconduct across Mills' congressional career, campaigns, and personal life.",
-    "The committee referred Cory Mills to the Department of Justice for possible prosecution. The subcommittee found Mills repeatedly obstructed the investigation by delaying interviews, changing his story, and refusing to provide records. Since Mills lost his election and will no longer be under committee jurisdiction, the report was published and he was referred to the DOJ to ensure accountability."
+    "A second Google engineer has resigned due to concerns over AI safety, as reported by the Associated Press. Neel Nanda, who led Google’s interpretability team for three years, publicly stated on Friday that AI safety and interpretability are not progressing fast enough.",
+    "Neel Nanda, a senior AI researcher at Google DeepMind, resigned on Friday, citing concerns that AI development is outpacing safety measures. In a series of posts on X, Nanda argued that current AI safety and interpretability techniques are unlikely to keep up with rapidly advancing AI systems. Nanda emphasized in a 19-post thread that AI is advancing too quickly and that urgent action is needed to slow development and improve safety. Although typically optimistic about technology, Nanda noted that progress depends on error correction, which is currently not keeping pace with AI’s rapid evolution."
    ],
    "articleStatus": "ready",
    "articleOrigin": "generated",
-   "articleUpdatedAt": "2026-12-19T17:39:35+00:00",
+   "articleUpdatedAt": "2026-12-19T21:50:48+00:00",
    "articleSources": [
     {
-     "name": "Axios",
-     "url": "https://www.axios.com/2026/12/18/cory-mills-house-ethics-doj-misconduct"
+     "name": "End Time Headlines",
+     "url": "https://endtimeheadlines.org/2026/12/a-second-google-engineer-has-just-resigned-publicly-amid-ai-concerns/"
     },
     {
-     "name": "WOFL Fox 35 Orlando",
-     "url": "https://www.fox35orlando.com/news/house-ethics-committee-refers-rep-cory-mills-department-justice"
-    }
-   ],
-   "location": {
-    "label": "Washington, D.C., USA",
-    "shortLabel": "Washington, D.C.",
-    "lat": 38.9072,
-    "lng": -77.0369
-   },
-   "featured": false,
-   "image": "https://i.dailymail.com/1s/2026/12/19/01/113178679-0-image-m-5_1797644396143.jpg",
-   "imageAlt": "House Ethics Committee refers Rep. Cory Mills to Department of Justice for prosecution",
-   "imageCredit": "Daily Mail"
-  },
-  {
-   "id": "chatgpt-voice-gets-video-gpt-1-2",
-   "topic": "tech",
-   "source": "MacRumors",
-   "time": "18 Dec",
-   "url": "https://www.macrumors.com/2026/12/18/chatgpt-voice-live-video/",
-   "headline": "ChatGPT Voice Gets Live Video With New GPT-Live-1.2 Model",
-   "summary": "OpenAI has launched GPT-Live-1.2, a new voice model that can listen, speak, and process live video simultaneously.",
-   "points": [],
-   "publishedLabel": "18 Dec 2026",
-   "article": [
-    "OpenAI has launched GPT-Live-1.2, a new voice model that can listen, speak, and process live video simultaneously. Users can stream live video from their iPhone camera or share their screen during voice chats, enabling real-time interaction and feedback. Pointing a camera at furniture during assembly allows the model to provide instant, step-by-step guidance as tasks progress. During voice conversations, the model continuously analyzes both speech and video frames from the camera or shared screen.",
-    "GPT-Live-1.2 introduces 15 new voices and enhanced speech recognition, enabling real-time video, audio, and text processing for Plus, Pro, Business, and Enterprise users. GPT-Live-1.2 replaces the earlier Live Voice model, allowing ChatGPT to simultaneously see, hear, and respond using smartphone camera input. The model now processes video, speech, and text in real time, offering visual feedback and step-by-step guidance for daily tasks. After visiting IKEA, users can point their camera at furniture to receive live updates during assembly, or translate street signs abroad by showing them to the model."
-   ],
-   "articleStatus": "ready",
-   "articleOrigin": "generated",
-   "articleUpdatedAt": "2026-12-19T17:26:37+00:00",
-   "articleSources": [
-    {
-     "name": "MacRumors",
-     "url": "https://www.macrumors.com/2026/12/18/chatgpt-voice-live-video/"
-    },
-    {
-     "name": "TechRadar",
-     "url": "https://www.techradar.com/ai-platforms-assistants/chatgpt/chatgpt-just-got-a-new-voice-model-that-can-see-listen-and-speak-all-at-the-same-time-on-ios-and-android"
+     "name": "Dawn",
+     "url": "https://www.dawn.com/news/2052362/google-deepmind-ai-safety-researcher-resigns-warns-ai-development-is-moving-too-fast"
     }
    ],
    "location": {
@@ -782,198 +675,197 @@ window.DAYBREAK = {
     "lat": 37.4419,
     "lng": -122.143
    },
-   "image": "https://techcrunch.com/wp-content/uploads/2026/12/GPT-Live-translation.jpeg?resize=1200,675",
-   "imageAlt": "ChatGPT Voice Gets Live Video With New GPT-Live-1.2 Model",
-   "imageCredit": "TechCrunch"
-  },
-  {
-   "id": "research-questions-whether-star-bethlehem-real-astronomical",
-   "topic": "science",
-   "source": "Phys.org",
-   "time": "17 Dec",
-   "url": "https://phys.org/news/2026-12-star-bethlehem-real.html",
-   "headline": "New research questions whether the Star of Bethlehem was a real astronomical object",
-   "summary": "A study in npj Heritage Science suggests the Star of Bethlehem described in Matthew may not align with natural celestial movements.",
-   "points": [],
-   "publishedLabel": "17 Dec 2026",
-   "article": [
-    "A study in npj Heritage Science suggests the Star of Bethlehem described in Matthew may not align with natural celestial movements. Analysis of ancient Greek texts and astronomical modeling indicates the biblical star might be a narrative device, not a real astronomical event.",
-    "The biblical account of the Star of Bethlehem fails to match the observed movements of natural celestial bodies, according to the study. MIT physicist Aaron M. Adair analyzed ancient Greek texts and modeled astronomical objects to conclude the Star of Bethlehem likely wasn't a real celestial phenomenon."
-   ],
-   "articleStatus": "ready",
-   "articleOrigin": "generated",
-   "articleUpdatedAt": "2026-12-19T17:16:45+00:00",
-   "articleSources": [
-    {
-     "name": "Phys.org",
-     "url": "https://phys.org/news/2026-12-star-bethlehem-real.html"
-    },
-    {
-     "name": "Space.com",
-     "url": "https://www.space.com/astronomy/stars/the-star-of-bethlehem-may-not-have-been-a-star-at-all-or-any-other-cosmic-object"
-    }
-   ],
-   "location": {
-    "label": "Boston, Massachusetts, USA",
-    "shortLabel": "Boston",
-    "lat": 42.3601,
-    "lng": -71.0589
-   },
-   "image": "https://i.dailymail.com/1s/2026/12/17/10/113144689-0-image-m-75_1797504858771.jpg",
-   "imageAlt": "New research questions whether the Star of Bethlehem was a real astronomical object",
+   "image": "https://i.dailymail.com/1s/2026/12/19/17/113184925-0-image-m-10_1797702794703.jpg",
+   "imageAlt": "A Second GOOGLE engineer has just resigned publicly amid AI concerns",
    "imageCredit": "Daily Mail"
   },
   {
-   "id": "german-states-approve-review-possible-ban-far",
-   "topic": "world",
-   "source": "Politico Europe",
+   "id": "smart-people-saying-howard-lutnicks-senate-grilling",
+   "topic": "tech",
+   "source": "Slashdot",
    "time": "18 Dec",
-   "url": "https://www.politico.eu/article/german-states-approve-step-toward-a-possible-ban-of-far-right-afd-intensifying-long-running-debate/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
-   "headline": "German states approve review into possible ban of far-right AfD party",
-   "summary": "Berlin’s upper legislative house voted to establish a review into whether grounds exist for banning the far-right Alternative for Germany party.",
+   "url": "https://yro.slashdot.org/story/26/12/18/1759235/lutnick-rejects-blame-for-nvidia-chip-smuggling-to-china-in-fiery-hearing?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+   "headline": "Lutnick Rejects Blame For Nvidia Chip Smuggling to China In Fiery Hearing",
+   "summary": "Lutnick blamed other Trump administration officials, supported a Justice Department probe into Nvidia CEO Jensen Huang, and claimed former Megaspeed chief Alice Huang—linked to an affair with Huang—would face imminent U.S. indictment.",
    "points": [],
    "publishedLabel": "18 Dec 2026",
    "article": [
-    "Berlin’s upper legislative house voted to establish a review into whether grounds exist for banning the far-right Alternative for Germany party. Germany’s 16 states, including those with far-right leadership, voted to examine constitutional grounds for banning the AfD following its first state-level victory since the Nazi era. The decision to assess a potential ban is expected to reignite debate over whether restricting the AfD would strengthen or weaken the party. Rhineland-Palatinate’s premier emphasized that a resilient democracy must safeguard political discourse while also protecting itself from extremism.",
-    "The Bundesrat, representing Germany’s states, voted in favor of examining the party’s radicalization and anti-constitutional behavior, with two states abstaining and others, including Saxony-Anhalt and Bavaria, opposing the motion."
+    "Lutnick blamed other Trump administration officials, supported a Justice Department probe into Nvidia CEO Jensen Huang, and claimed former Megaspeed chief Alice Huang—linked to an affair with Huang—would face imminent U.S. indictment. Lutnick stated Alice Huang, former Megaspeed head and former lover of Nvidia CEO Jensen Huang, would be formally charged in the U.S. soon, though Attorney General Todd Blanche confirmed no such charges were pending.",
+    "Sen. Raphael Warnock questioned Lutnick about Treasury Secretary Scott Bessent’s claim that multiple agencies had sought to block Megaspeed for months, asserting Commerce had control over the process. Lutnick rejected the claim, stating he was not responsible for the delay, noting that while Commerce holds authority, the End-Use Review Committee ultimately makes decisions. Lutnick said the initial request to the committee was made on September 9 and maintained that the process was handled properly."
    ],
    "articleStatus": "ready",
    "articleOrigin": "generated",
-   "articleUpdatedAt": "2026-12-19T17:45:29+00:00",
+   "articleUpdatedAt": "2026-12-19T21:27:57+00:00",
    "articleSources": [
     {
-     "name": "Politico Europe",
-     "url": "https://www.politico.eu/article/german-states-approve-step-toward-a-possible-ban-of-far-right-afd-intensifying-long-running-debate/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
+     "name": "Slashdot",
+     "url": "https://yro.slashdot.org/story/26/12/18/1759235/lutnick-rejects-blame-for-nvidia-chip-smuggling-to-china-in-fiery-hearing?utm_source=rss1.0mainlinkanon&utm_medium=feed"
     },
     {
-     "name": "The Guardian",
-     "url": "https://www.theguardian.com/world/2026/dec/18/german-states-working-group-ban-the-afd"
+     "name": "WAGA - Fox 5 - Atlanta",
+     "url": "https://www.fox5atlanta.com/news/lutnick-grilled-sen-warnock-over-nvidia-chips-china"
     }
    ],
    "location": {
-    "label": "Berlin, Germany",
-    "shortLabel": "Germany",
-    "lat": 52.52,
-    "lng": 13.405
+    "label": "Windsor, Berkshire, UK",
+    "shortLabel": "Windsor",
+    "lat": 51.4839,
+    "lng": -0.6044
    },
-   "featured": false,
-   "image": "https://i.guim.co.uk/img/media/4f833fd5985f4fdd763358fc8a102b7bb986886c/359_0_3333_2666/master/3333.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=981cc5fb19d3fcc1a83c669d2a28d59f",
-   "imageAlt": "German states approve review into possible ban of far-right AfD party",
-   "imageCredit": "The Guardian"
-  },
-  {
-   "id": "rotherham-grooming-gangs-forced-child-victims-dig",
-   "topic": "uk",
-   "source": "GB News",
-   "time": "19 Dec",
-   "url": "https://www.gbnews.com/news/grooming-gangs-rotherham-child-victims-dig-graves-inquiry-told",
-   "headline": "Rotherham grooming gangs forced child victims to 'dig their own graves', inquiry told",
-   "summary": "The whistleblower provided The Times journalist Andrew Norfolk with information about grooming gangs in Rotherham, as the inquiry was told.",
-   "points": [],
-   "publishedLabel": "19 Dec 2026",
-   "article": [
-    "The whistleblower provided The Times journalist Andrew Norfolk with information about grooming gangs in Rotherham, as the inquiry was told. In 1997, as a youth worker at Risky Business, the whistleblower reported that children in care homes were gang-raped and tortured by men in Rotherham.",
-    "The Rotherham child sexual exploitation scandal, involving the grooming and trafficking of around 1,400 children, was among the first to gain public attention. She claimed police and local officials attempted to silence her and harassed her while she campaigned to reveal the abuse."
-   ],
-   "articleStatus": "ready",
-   "articleOrigin": "generated",
-   "articleUpdatedAt": "2026-12-19T17:47:00+00:00",
-   "articleSources": [
-    {
-     "name": "GB News",
-     "url": "https://www.gbnews.com/news/grooming-gangs-rotherham-child-victims-dig-graves-inquiry-told"
-    },
-    {
-     "name": "Channel 4 News",
-     "url": "https://www.channel4.com/news/rotherham-whistleblower-accuses-police-of-trying-to-silence-her"
-    }
-   ],
-   "location": {
-    "label": "Bradford, West Yorkshire, UK",
-    "shortLabel": "Bradford",
-    "lat": 53.796,
-    "lng": -1.7594
-   },
-   "featured": false,
-   "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/8fcc/live/32b3aaf0-fb35-11f1-876a-434c2f79affa.jpg",
-   "imageAlt": "A girl in a hoody puts her head in her hands. She sits on a park bench in a hoody",
+   "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/2f1a/live/0af01aa0-f7cd-11f1-9602-df1e2a6c7f07.jpg",
+   "imageAlt": "Howard Lutnick looks towards his right and speaks while standing outside on a grey day, wearing a navy suit and tie.",
    "imageCredit": "BBC News"
   },
   {
-   "id": "massie-pushes-shameless-epstein-file-speculation-melania",
+   "id": "flooding-hampers-rescue-mine-indias-west-bengal",
    "topic": "world",
-   "source": "American Wire News",
+   "source": "Dawn",
    "time": "19 Dec",
-   "url": "https://americanwirenews.com/massie-pushes-shameless-epstein-file-speculation-about-melania-trump/",
-   "headline": "Massie pushes shameless Epstein-file speculation about Melania Trump",
-   "summary": "Outgoing Rep. Thomas Massie (R-Ky.) is promoting speculation that First Lady Melania Trump is being protected from the Epstein files.",
+   "url": "https://www.dawn.com/news/2052335/flooding-hampers-rescue-at-mine-in-indias-west-bengal-after-deadly-blast",
+   "headline": "Flooding hampers rescue at mine in India's West Bengal after deadly blast",
+   "summary": "Severe waterlogging hindered rescue operations at an Indian coal mine following a deadly blast that killed 42 workers a week prior, with officials stating survival hopes were minimal.",
    "points": [],
    "publishedLabel": "19 Dec 2026",
    "article": [
-    "Outgoing Rep. Thomas Massie (R-Ky.) is promoting speculation that First Lady Melania Trump is being protected from the Epstein files. Massie's Epstein Files Transparency Act was vetoed by President Trump as unconstitutional, but overridden by Congress in a rare bipartisan show of support. Massie raised concerns about Melania Trump during a podcast appearance, suggesting she fears what’s in the Epstein files. Massie claims President Trump is hiding the Epstein files to shield First Lady Melania Trump from exposure.",
-    "The Epstein Files Transparency Act was vetoed by President Trump, labeled unconstitutional, but overridden by Congress in a surprising bipartisan move. Massie brought up Melania Trump on a podcast, implying she is afraid of the content in the Epstein files. Massie told Theo Von he believes the president is hiding the Epstein files to protect Melania Trump."
+    "Severe waterlogging hindered rescue operations at an Indian coal mine following a deadly blast that killed 42 workers a week prior, with officials stating survival hopes were minimal. Rescuers have recovered 34 bodies from the mine site, according to the state-owned Eastern Coalfields Limited near Asansol. Rising water levels inside the mine are severely complicating rescue missions, as confirmed by Prabir Mukherjee, a leading rescue team member.",
+    "Hope for surviving miners is diminishing as waterlogging, toxic gases, and damaged mine infrastructure continue to impede rescue efforts a week after a blast that killed 42. More than a dozen workers remain missing after the Sunday explosion, with teams facing lethal gases like methane and carbon monoxide in the mine’s final sections."
    ],
    "articleStatus": "ready",
    "articleOrigin": "generated",
-   "articleUpdatedAt": "2026-12-19T17:47:45+00:00",
+   "articleUpdatedAt": "2026-12-19T21:52:51+00:00",
    "articleSources": [
     {
-     "name": "American Wire News",
-     "url": "https://americanwirenews.com/massie-pushes-shameless-epstein-file-speculation-about-melania-trump/"
+     "name": "Dawn",
+     "url": "https://www.dawn.com/news/2052335/flooding-hampers-rescue-at-mine-in-indias-west-bengal-after-deadly-blast"
     },
     {
-     "name": "BizPac Review",
-     "url": "https://www.bizpacreview.com/2026/12/19/massie-pushes-shameless-epstein-file-speculation-about-melania-trump-1671852/"
+     "name": "South China Morning Post",
+     "url": "https://www.scmp.com/news/asia/south-asia/article/3378700/hopes-fade-missing-indian-miners-after-blast-kills-42"
     }
    ],
    "location": {
-    "label": "Washington, D.C., USA",
-    "shortLabel": "Washington, D.C.",
-    "lat": 38.9072,
-    "lng": -77.0369
+    "label": "New Delhi, India",
+    "shortLabel": "India",
+    "lat": 28.6139,
+    "lng": 77.209
    },
    "featured": false,
-   "image": "https://americanwirenews.com/wp-content/uploads/2026/12/sg-flotus-massie-split-1200-x-628.jpg",
-   "imageAlt": "Massie pushes shameless Epstein-file speculation about Melania Trump",
-   "imageCredit": "American Wire News"
+   "image": "https://i.guim.co.uk/img/media/6f5cb54ce242c18c718a4720987d2b3427595f34/842_0_7200_5760/master/7200.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=ba7de2a679f1f6999080ace12434189d",
+   "imageAlt": "Flooding hampers rescue at mine in India's West Bengal after deadly blast",
+   "imageCredit": "The Guardian"
   },
   {
-   "id": "judge-restores-thomas-castellanos-eligibility-before-texas",
+   "id": "senate-investigate-trump-led-u-war-iran",
    "topic": "world",
-   "source": "KDFW - Fox 4 - Dallas-Fort Worth",
-   "time": "17 Dec",
-   "url": "https://www.fox4news.com/news/castellanos-asks-texas-judge-restore-eligibility-before-cfp-game",
-   "headline": "Judge restores Thomas Castellanos' eligibility before Texas Tech's CFP game",
-   "summary": "A Texas judge granted Thomas Castellanos a temporary restraining order, restoring his eligibility for Texas Tech’s CFP game against Miami.",
+   "source": "The Express Tribune",
+   "time": "18 Dec",
+   "url": "https://tribune.com.pk/story/2646344/hormuz-shipping-comes-under-at-least-200-attacks-since-iran-war",
+   "headline": "US Senate to investigate how Trump led the U.S. into war with Iran",
+   "summary": "Senator Chris Coons, newly appointed chair of the Senate Foreign Relations Committee, said he plans to investigate how President Trump brought the U.S. into conflict with Iran.",
    "points": [],
-   "publishedLabel": "17 Dec 2026",
+   "publishedLabel": "18 Dec 2026",
    "article": [
-    "A Texas judge granted Thomas Castellanos a temporary restraining order, restoring his eligibility for Texas Tech’s CFP game against Miami. Judge John Grace in Lubbock County issued a temporary restraining order against the NCAA, reinstating Thomas Castellanos’ eligibility for the playoff game. The decision also permits Texas Tech to play any remaining games this season and halts the NCAA’s restitution rule.",
-    "After a new temporary restraining order against the NCAA, Castellanso regained eligibility, as the NCAA’s emergency motion was denied by the Seventh Court of Appeals. This marks a recent effort to block Castellanos’ eligibility, following the dismissal of his Kentucky lawsuit appeal on Tuesday. The ruling enables Castellanos to play in the CFP first round and potentially the quarterfinal against Utah if Texas Tech defeats Miami."
+    "Senator Chris Coons, newly appointed chair of the Senate Foreign Relations Committee, said he plans to investigate how President Trump brought the U.S. into conflict with Iran. Coons highlighted that during his campaign, he heard from families that rising prices of gas and groceries were blamed on the Iran war and Trump’s tariffs. Coons described the election as a foreign policy issue, emphasizing public concern over the war in Iran.",
+    "Senator Chris Coons, the new chair of the Senate Foreign Relations Committee, said he intends to examine how President Trump escalated U.S. involvement in the Iran conflict. During his campaign, Coons reported that many families attributed higher costs of gas and groceries to the Iran war and Trump’s tariff policies."
    ],
    "articleStatus": "ready",
    "articleOrigin": "generated",
-   "articleUpdatedAt": "2026-12-19T17:49:07+00:00",
+   "articleUpdatedAt": "2026-12-19T21:56:08+00:00",
    "articleSources": [
     {
-     "name": "KDFW - Fox 4 - Dallas-Fort Worth",
-     "url": "https://www.fox4news.com/news/castellanos-asks-texas-judge-restore-eligibility-before-cfp-game"
+     "name": "The Express Tribune",
+     "url": "https://tribune.com.pk/story/2646344/hormuz-shipping-comes-under-at-least-200-attacks-since-iran-war"
     },
     {
-     "name": "Dallas Express",
-     "url": "https://dallasexpress.com/sports/texas-tech-at-miami-playoff-preview-is-qb-thomas-castellanos-playing/"
+     "name": "Al-Monitor",
+     "url": "https://www.al-monitor.com/originals/2026/12/exclusive-us-senate-will-probe-how-trump-took-us-war-iran-senior-lawmaker-says"
     }
    ],
    "location": {
-    "label": "Austin, Texas, USA",
-    "shortLabel": "Texas",
-    "lat": 30.2672,
-    "lng": -97.7431
+    "label": "Tehran, Iran",
+    "shortLabel": "Iran",
+    "lat": 35.6892,
+    "lng": 51.389
    },
    "featured": false,
-   "image": "https://dallasexpress.com/wp-content/uploads/2026/12/texas-tech-thomas-castellanos-miami-cfp.jpg",
-   "imageAlt": "Judge restores Thomas Castellanos' eligibility before Texas Tech's CFP game",
-   "imageCredit": "Dallas Express"
+   "image": "https://image.cnbcfm.com/api/v1/image/106871103-16189416092021-04-20t175158z_1747947539_rc2tzm9iid53_rtrmadp_0_usa-senate-voting-rights.jpeg?v=1618941682&w=1920&h=1080",
+   "imageAlt": "US Senate to investigate how Trump led the U.S. into war with Iran",
+   "imageCredit": "CNBC"
+  },
+  {
+   "id": "watch-vance-speak-tpusas-americafest-2028-speculation",
+   "topic": "world",
+   "source": "Washington Examiner",
+   "time": "19 Dec",
+   "url": "https://www.washingtonexaminer.com/news/white-house/4840687/watch-live-vance-speak-tpusa-americafest/",
+   "headline": "WATCH LIVE: Vance to speak at TPUSA’s ‘AmericaFest’ amid 2028 speculation",
+   "summary": "Vice President JD Vance is scheduled to speak at Turning Point USA’s AmericaFest event on Saturday at 2 p.m. in Phoenix, Arizona.",
+   "points": [],
+   "publishedLabel": "19 Dec 2026",
+   "article": [
+    "Vice President JD Vance is scheduled to speak at Turning Point USA’s AmericaFest event on Saturday at 2 p.m. in Phoenix, Arizona. Rumors persist that Vance is preparing to run for president in 2028, adding to growing speculation about his political future.",
+    "JD Vance will deliver a speech at Turning Point USA’s annual convention on Saturday, signaling potential messaging for a future presidential campaign. Following Republican losses in the November midterms, Vance has urged party reform, emphasizing economic issues while maintaining alignment with President Trump. Vance has been shaping his presidential message through appearances at a Christian college in Alabama, corporate events in Miami, and media appearances in The Wall Street Journal and on Fox News. Speculation is rising that the 2028 Republican primary may feature a contest between Vance and Secretary of State Marco Rubio, who has declined to comment on a potential run."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-19T21:57:43+00:00",
+   "articleSources": [
+    {
+     "name": "Washington Examiner",
+     "url": "https://www.washingtonexaminer.com/news/white-house/4840687/watch-live-vance-speak-tpusa-americafest/"
+    },
+    {
+     "name": "MyNorthwest",
+     "url": "https://mynorthwest.com/national/vance-is-taking-center-stage-at-the-turning-point-conference-as-he-considers-a-run-for-president/4314002"
+    }
+   ],
+   "location": {
+    "label": "New York, USA",
+    "shortLabel": "New York",
+    "lat": 40.7128,
+    "lng": -74.006
+   },
+   "featured": false,
+   "image": "https://mynorthwest.com/wp-content/uploads/2026/12/G2__Summit_Doral_9646_.jpg",
+   "imageAlt": "Vance is taking center stage at the Turning Point conference as he considers a run for president",
+   "imageCredit": "MyNorthwest"
+  },
+  {
+   "id": "anthropic-expands-claude-safeguards-ai-research",
+   "topic": "tech",
+   "source": "The Express Tribune",
+   "time": "19 Dec",
+   "url": "https://tribune.com.pk/story/2646393/anthropic-expands-claude-safeguards-on-ai-research",
+   "headline": "Anthropic expands Claude safeguards on AI research",
+   "summary": "Anthropic announced on Friday it is expanding safeguards for Claude, blocking pretraining research in its next Opus model to prevent rapid, hard-to-control AI advances.",
+   "points": [],
+   "publishedLabel": "19 Dec 2026",
+   "article": [
+    "Anthropic announced on Friday it is expanding safeguards for Claude, blocking pretraining research in its next Opus model to prevent rapid, hard-to-control AI advances. Claude will now refuse requests related to pretraining, including training data, tokenisers, model architectures, optimisers, and scaling across all model sizes. The company aims to ensure new models do not surpass the capabilities of Claude Opus 5.5 in pretraining research.",
+    "Sam McCandlish, Anthropic’s co-founder, acknowledged the decision would not be popular but proceeded with it anyway."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-19T21:37:47+00:00",
+   "articleSources": [
+    {
+     "name": "The Express Tribune",
+     "url": "https://tribune.com.pk/story/2646393/anthropic-expands-claude-safeguards-on-ai-research"
+    },
+    {
+     "name": "Business Insider",
+     "url": "https://www.businessinsider.com/anthropic-claude-ai-safety-backlash-distillation-china-model-training-2026-12"
+    }
+   ],
+   "location": {
+    "label": "San Francisco Bay Area, USA",
+    "shortLabel": "California",
+    "lat": 37.4419,
+    "lng": -122.143
+   },
+   "image": "https://image.cnbcfm.com/api/v1/image/108555135-1795092824759-gettyimages-2305806149-vcg111683332385.jpeg?v=1795092838&w=1920&h=1080",
+   "imageAlt": "Anthropic expands Claude safeguards on AI research",
+   "imageCredit": "CNBC"
   }
  ],
  "OUTLETS": {
@@ -1344,7 +1236,8 @@ window.DAYBREAK = {
   "Modern Retail": "NR",
   "News - Cryptonews": "C",
   "The Korea Times": "LL",
-  "UKHSA": "P"
+  "UKHSA": "P",
+  "China Digital Times": "LR"
  },
  "QUESTIONABLE": [
   "Breitbart",
@@ -1356,214 +1249,898 @@ window.DAYBREAK = {
   "The Federalist"
  ],
  "COVERAGE": {
-  "nvidia-board-reveals-reasons-reinstating-jensen-huang": [
-   [
-    "New York Observer",
-    "17 Dec",
-    "https://observer.com/2026/12/jensen-huangs-plan-would-bar-regional-cloud-firms-from-reselling-nvidia-servers/",
-    "Jensen Huang’s Plan Would Bar Regional Cloud Firms From Reselling Nvidia Servers"
-   ],
-   [
-    "TechCrunch",
-    "17 Dec",
-    "https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/",
-    "Lutnick stands by embattled Nvidia CEO Jensen Huang"
-   ],
-   [
-    "Euronews",
-    "18 Dec",
-    "https://www.euronews.com/2026/12/18/nvidia-shares-jump-nearly-12-as-lutnick-says-ceo-jensen-huang-shouldnt-face-charges",
-    "Nvidia shares jump nearly 12% as Lutnick says CEO Jensen Huang should not face charges"
-   ],
-   [
-    "The Next Web",
-    "18 Dec",
-    "https://thenextweb.com/news/nvidia-board-letter-booker-bessent-huang-nyt",
-    "Nvidia’s board spoke to Bessent a day after Huang quit, NYT reports"
-   ],
-   [
-    "Tom's Hardware",
-    "18 Dec",
-    "https://www.tomshardware.com/tech-industry/big-tech/nvidia-reinstated-jensen-huang-because-it-was-worried-about-the-companys-future-a-letter-to-congress-shows-it-had-no-other-replacement",
-    "Nvidia's board tells Congress it spoke with Trump admin a day after Jensen Huang resigned"
-   ],
+  "questions-andy-burnham-must-answer-lords-reform": [
    [
     "The New York Times",
+    "17 Dec",
+    "https://www.nytimes.com/2026/12/17/world/europe/burnham-uk-abolish-house-of-lords.html",
+    "UK Leader Burnham Vows to Abolish House of Lords and Replace With Elected Senate"
+   ],
+   [
+    "7NEWS",
     "18 Dec",
-    "https://www.nytimes.com/2026/12/18/technology/nvidia-board-congress-letter-jensen-huang.html",
-    "Nvidia’s Board Tells Congress It Had to Bring Jensen Huang Back"
+    "https://7news.com.au/politics/world-politics/king-charles-intervenes-as-uk-prime-minister-plans-to-ditch-house-of-lords-for-senate-c-23316024",
+    "King Charles intervenes as UK Prime Minister plans to ditch House of Lords for Senate"
    ],
    [
-    "RedState",
+    "HuffPost UK",
     "18 Dec",
-    "https://redstate.com/terichristoph/2026/12/18/now-we-know-who-in-trumps-inner-circle-talked-to-nvidia-n2210626",
-    "We Now Know Who in Trump's Inner Circle Talked to Nvidia About Jensen Huang"
+    "https://www.huffingtonpost.co.uk/entry/andy-burnham-abolish-lords-king-charles_uk_6b24d627e4b01f3795684d12",
+    "What You Need To Know About Burnham's Plan To Abolish The House Of Lords – And The Row Around It"
    ],
    [
-    "CityNews Toronto",
+    "Daily Mirror",
     "18 Dec",
-    "https://toronto.citynews.ca/2026/12/18/nvidia-shares-some-details-and-faces-more-questions-on-jensen-huangs-reinstatement-as-ceo/",
-    "Nvidia shares some details and faces more questions on Jensen Huang’s reinstatement as CEO"
+    "https://www.mirror.co.uk/news/politics/house-lords-scrap-king-burnham-37990620",
+    "Andy Burnham insists King not upset over radical plan to axe outdated House of Lords"
    ],
    [
-    "KUSI-TV",
+    "The Pour Over",
     "18 Dec",
-    "https://fox5sandiego.com/news/business/ap-business/ap-nvidia-shares-some-details-and-faces-more-questions-on-jensen-huangs-reinstatement-as-ceo/",
-    "Nvidia shares some details and faces more questions on Jensen Huang's reinstatement as CEO"
+    "https://thepourover.org/lords-a-leaping/",
+    "Lords a-Leaping"
    ],
    [
-    "Hindustan Times",
+    "Guido Fawkes",
     "18 Dec",
-    "https://www.hindustantimes.com/world-news/us-news/alice-huang-spotted-in-shanghai-as-she-attempts-to-rebuild-business-after-nvidia-jensen-huang-affair-row-report-101797634586628.html",
-    "Alice Huang spotted in Shanghai as she attempts to rebuild business after Jensen Huang affair row: Report"
+    "https://order-order.com/2026/12/18/tories-say-burnhams-dumb-lords-abolition-plan-will-cause-gridlock/",
+    "Tories Say Burnham’s “Dumb” Lords Abolition Plan Will Cause Gridlock"
    ],
    [
-    "NBC News",
-    "19 Dec",
-    "https://www.nbcnews.com/politics/congress/nvidia-offers-new-details-white-house-pressure-campaign-reinstate-ceo-rcna615421",
-    "Nvidia offers new details of White House pressure campaign to reinstate CEO Jensen Huang"
-   ],
-   [
-    "CBS News",
-    "19 Dec",
-    "https://www.cbsnews.com/news/nvidia-board-jensen-huang-rehired-talks-trump-administration/",
-    "Nvidia board offers Congress new details on why Huang was rehired"
-   ],
-   [
-    "Slashdot",
-    "19 Dec",
-    "https://yro.slashdot.org/story/26/12/19/018254/nvidias-board-tells-congress-it-had-to-bring-jensen-huang-back?utm_source=rss1.0mainlinkanon&utm_medium=feed",
-    "Nvidia's Board Tells Congress It Had To Bring Jensen Huang Back"
-   ]
-  ],
-  "people-die-derry-house-fire-others-hospitalized": [
-   [
-    "WANE - Fort Wayne News",
+    "NPR",
     "18 Dec",
-    "https://www.wane.com/top-stories/firefighter-injured-while-battling-house-fire-on-fort-waynes-southeast-side/",
-    "Firefighter injured while battling house fire on Fort Wayne's southeast side"
+    "https://www.npr.org/2026/12/18/nx-s1-6083932/british-prime-minister-proposes-abolishing-house-of-lords",
+    "Britain's prime minister proposes abolishing the unelected House of Lords"
    ],
    [
-    "Sky News",
-    "19 Dec",
-    "https://news.sky.com/story/three-die-in-house-fire-in-londonderry-northern-ireland-13621949",
-    "Three killed and two others escape from house fire in Londonderry"
+    "Daily Mail",
+    "18 Dec",
+    "https://www.dailymail.com/news/article-16378545/What-House-Lords-Prime-Minister-proposing-change-it.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+    "What is the House of Lords and how is the Prime Minister proposing to change it?"
    ],
    [
-    "Belfast Live",
-    "19 Dec",
-    "https://www.belfastlive.co.uk/news/northern-ireland/37-firefighters-called-serious-house-35078143",
-    "37 firefighters called to serious house fire in Derry"
+    "Institute for Government",
+    "18 Dec",
+    "https://www.instituteforgovernment.org.uk/comment/andy-burnham-lords-reform",
+    "Three questions Andy Burnham must answer on Lords reform"
    ],
    [
-    "Irish Mirror",
-    "19 Dec",
-    "https://www.irishmirror.ie/news/irish-news/37-fire-rescue-operators-called-37994467",
-    "37 Fire and Rescue operators called to serious house fire in Derry"
+    "The Week UK",
+    "18 Dec",
+    "https://theweek.com/politics/is-burnhams-plan-to-abolish-the-lords-a-lost-cause",
+    "Is Burnham’s plan to abolish the Lords a ‘lost cause’?"
+   ],
+   [
+    "The Hindu",
+    "18 Dec",
+    "https://www.thehindu.com/news/international/uk-pm-burnham-details-plan-to-reduce-house-of-lords-by-at-least-half/article71831893.ece",
+    "U.K. PM Burnham details plan to reduce House of Lords by 'at least half'"
+   ],
+   [
+    "The Conversation UK",
+    "18 Dec",
+    "https://theconversation.com/replacing-the-house-of-lords-with-an-elected-senate-could-undermine-burnhams-new-politics-299411",
+    "Replacing the House of Lords with an elected senate could undermine Burnham’s ‘new politics’"
+   ],
+   [
+    "The Guardian",
+    "18 Dec",
+    "https://www.theguardian.com/politics/2026/dec/18/king-charles-lords-intervention-andy-burnham",
+    "Did Charles think he was being bounced? Unpicking the palace’s Lords intervention"
+   ],
+   [
+    "BBC News",
+    "18 Dec",
+    "https://www.bbc.co.uk/news/articles/cqn0d03ywprro?at_medium=RSS&at_campaign=rss",
+    "Burnham seems determined to scrap the Lords - but can he deliver?"
+   ],
+   [
+    "i News",
+    "18 Dec",
+    "https://inews.co.uk/news/palace-privately-warned-no10-of-kings-anger-over-lords-plan-4992421",
+    "Palace privately warned No 10 of King’s anger over Lords plan"
+   ],
+   [
+    "Channel 4 News",
+    "18 Dec",
+    "https://www.channel4.com/news/why-burnhams-plan-to-abolish-the-house-of-lords-is-becoming-a-headache",
+    "Why Burnham’s plan to abolish the House of Lords is becoming a headache"
    ],
    [
     "RTÉ News",
     "19 Dec",
-    "https://www.rte.ie/news/ulster/2026/1219/1603481-derry-fire/",
-    "Three people killed following house fire in Derry"
+    "https://www.rte.ie/news/uk/2026/1219/1603460-burnham-king-lords/",
+    "UK PM says leaks against Charles must stop amid Lords row"
    ],
    [
-    "Belfast Telegraph",
+    "Sky News",
     "19 Dec",
-    "https://www.belfasttelegraph.co.uk/news/northern-ireland/three-dead-following-house-fire-in-londonderry/a/166511153.html",
-    "Three dead following house fire in Londonderry"
-   ],
-   [
-    "The Journal",
-    "19 Dec",
-    "https://www.thejournal.ie/three-deaths-house-fire-derry-7264417-Dec2026/",
-    "Three people die in house fire in Derry"
-   ],
-   [
-    "Wales Online",
-    "19 Dec",
-    "https://www.walesonline.co.uk/news/uk-news/three-dead-two-hospital-after-35078519",
-    "Three dead and two in hospital after Londonderry house fire"
-   ],
-   [
-    "The Sun",
-    "19 Dec",
-    "https://www.thesun.co.uk/news/41443414/three-dead-derry-house-fire/",
-    "Two men & woman killed in ‘heartbreaking’ Derry house fire as two more adults rushed to hospital & ‘city in total shock’"
-   ],
-   [
-    "Irish Independent",
-    "19 Dec",
-    "https://www.independent.ie/irish-news/absolutely-devastating-shock-as-three-dead-after-overnight-house-fire-in-derry/a/166513344.html",
-    "‘Absolutely devastating’: Shock as three dead after overnight house fire in Derry"
-   ],
-   [
-    "The Guardian",
-    "19 Dec",
-    "https://www.theguardian.com/uk-news/2026/dec/19/three-die-in-derry-house-fire",
-    "Three die in Derry house fire"
+    "https://news.sky.com/story/burnham-defends-plans-to-abolish-house-of-lords-as-rift-with-palace-denied-13625580",
+    "Burnham defends plans to abolish House of Lords - as 'rift' with palace denied"
    ],
    [
     "Evening Standard",
     "19 Dec",
-    "https://www.standard.co.uk/news/uk/londonderry-police-service-of-northern-ireland-dup-press-association-b1309629.html",
-    "Three dead following house fire in Londonderry"
+    "https://www.standard.co.uk/news/politics/andy-burnham-britain-buckingham-palace-house-of-lords-prime-minister-b1309610.html",
+    "Burnham locked in dispute with the King over abolishing House of Lords"
+   ],
+   [
+    "Investing.com",
+    "19 Dec",
+    "https://www.investing.com/news/economy-news/andy-burnham-pushes-to-replace-house-of-lords-with-senate-5096529",
+    "Andy Burnham pushes to replace House of Lords with senate"
+   ],
+   [
+    "Daily Express",
+    "19 Dec",
+    "https://www.express.co.uk/news/politics/2275587/kemi-badenoch-demands-andy-burnham",
+    "Kemi Badenoch demands Andy Burnham sack Labour insider briefing against King Charles"
+   ],
+   [
+    "The Sun",
+    "19 Dec",
+    "https://www.thesun.co.uk/news/41456819/andy-burnham-grovels-king-charles-house-of-lords/",
+    "Humiliated Burnham forced to condemn attack on King after his own Govt slammed Charles for questioning plan to axe Lords"
+   ],
+   [
+    "Manchester Evening News",
+    "19 Dec",
+    "https://www.manchestereveningnews.co.uk/news/uk-news/andy-burnham-warns-house-lords-35080160",
+    "Andy Burnham warns House of Lords briefings against King must ‘stop immediately’"
+   ]
+  ],
+  "france-deploys-70-000-police-cost-living": [
+   [
+    "The Straits Times",
+    "19 Dec",
+    "https://www.straitstimes.com/world/europe/france-faces-fresh-protests-amid-christmas-shopping-rush",
+    "France faces fresh protests amid Christmas shopping rush"
+   ],
+   [
+    "Dawn",
+    "19 Dec",
+    "https://www.dawn.com/news/2052326/france-faces-fresh-protests-amid-christmas-shopping-rush",
+    "France faces fresh protests amid Christmas shopping rush"
+   ],
+   [
+    "The Local France",
+    "19 Dec",
+    "https://www.thelocal.fr/20261219/france-faces-fresh-protests-amid-christmas-shopping-rush",
+    "LATEST: France deploys mass police presence for new protests in Christmas rush"
+   ],
+   [
+    "RTÉ News",
+    "19 Dec",
+    "https://www.rte.ie/news/world/2026/1219/1603476-france-protests/",
+    "Hundreds arrested at cost of living protests in France"
+   ],
+   [
+    "France 24",
+    "19 Dec",
+    "https://www.france24.com/en/french-protests-70-000-officers-deployed-amid-fears-of-violence",
+    "French protests: 70,000 officers deployed amid fears of violence"
+   ],
+   [
+    "CityNews Toronto",
+    "19 Dec",
+    "https://toronto.citynews.ca/2026/12/19/small-crowds-in-france-defy-bans-on-cost-of-living-protests-as-70000-police-are-deployed/",
+    "Small crowds in France defy bans on cost of living protests as 70,000 police are deployed"
+   ],
+   [
+    "CityNews Edmonton",
+    "19 Dec",
+    "https://edmonton.citynews.ca/2026/12/19/small-crowds-in-france-defy-bans-on-cost-of-living-protests-as-70000-police-are-deployed/",
+    "Small crowds in France defy bans on cost of living protests as 70,000 police are deployed"
+   ],
+   [
+    "CityNews Halifax",
+    "19 Dec",
+    "https://halifax.citynews.ca/2026/12/19/small-crowds-in-france-defy-bans-on-cost-of-living-protests-as-70000-police-are-deployed/",
+    "Small crowds in France defy bans on cost of living protests as 70,000 police are deployed"
+   ],
+   [
+    "CityNews Vancouver",
+    "19 Dec",
+    "https://vancouver.citynews.ca/2026/12/19/small-crowds-in-france-defy-bans-on-cost-of-living-protests-as-70000-police-are-deployed/",
+    "Small crowds in France defy bans on cost of living protests as 70,000 police are deployed"
+   ],
+   [
+    "CityNews - Winnipeg",
+    "19 Dec",
+    "https://winnipeg.citynews.ca/2026/12/19/small-crowds-in-france-defy-bans-on-cost-of-living-protests-as-70000-police-are-deployed/",
+    "Small crowds in France defy bans on cost of living protests as 70,000 police are deployed"
+   ],
+   [
+    "CityNews Montreal",
+    "19 Dec",
+    "https://montreal.citynews.ca/2026/12/19/small-crowds-in-france-defy-bans-on-cost-of-living-protests-as-70000-police-are-deployed/",
+    "Small crowds in France defy bans on cost of living protests as 70,000 police are deployed"
+   ],
+   [
+    "CityNews Kitchener",
+    "19 Dec",
+    "https://kitchener.citynews.ca/2026/12/19/small-crowds-in-france-defy-bans-on-cost-of-living-protests-as-70000-police-are-deployed/",
+    "Small crowds in France defy bans on cost of living protests as 70,000 police are deployed"
+   ],
+   [
+    "CityNews Ottawa",
+    "19 Dec",
+    "https://ottawa.citynews.ca/2026/12/19/small-crowds-in-france-defy-bans-on-cost-of-living-protests-as-70000-police-are-deployed/",
+    "Small crowds in France defy bans on cost of living protests as 70,000 police are deployed"
+   ],
+   [
+    "CityNews Calgary",
+    "19 Dec",
+    "https://calgary.citynews.ca/2026/12/19/small-crowds-in-france-defy-bans-on-cost-of-living-protests-as-70000-police-are-deployed/",
+    "Small crowds in France defy bans on cost of living protests as 70,000 police are deployed"
+   ],
+   [
+    "Belfast Telegraph",
+    "19 Dec",
+    "https://www.belfasttelegraph.co.uk/news/world-news/crowds-in-france-defy-bans-on-cost-of-living-protests-as-70000-police-deployed/a/166513108.html",
+    "Crowds in France defy bans on cost of living protests as 70,000 police deployed"
+   ],
+   [
+    "Al Jazeera English",
+    "19 Dec",
+    "https://www.aljazeera.com/news/2026/12/19/france-deploys-police-nationwide-ahead-of-cost-of-living-protests?traffic_source=rss",
+    "French police arrest hundreds as cost-of-living protests sweep country"
+   ],
+   [
+    "NDTV",
+    "19 Dec",
+    "https://www.ndtv.com/world-news/france-deploys-70-000-police-amid-new-renewed-protests-over-cost-of-living-12487560#publisher=newsstand",
+    "France Deploys 70,000 Police Amid New Renewed Protests Over Cost Of Living"
+   ],
+   [
+    "Irish Mirror",
+    "19 Dec",
+    "https://www.irishmirror.ie/news/world-news/france-deploys-70000-police-restricts-37995027",
+    "France deploys 70,000 police and restricts protests amid cost of living crisis"
+   ],
+   [
+    "Breitbart",
+    "19 Dec",
+    "https://www.breitbart.com/europe/2026/12/19/france-deploys-70000-police-amid-threat-of-leftist-riots/",
+    "France Deploys 70,000 Police, Hundreds of Leftist Rioters Arrested"
+   ],
+   [
+    "The West Australian",
+    "19 Dec",
+    "https://thewest.com.au/politics/france-deploys-70000-police-ahead-of-more-protests-c-23322448",
+    "France deploys 70,000 police ahead of more protests"
+   ],
+   [
+    "Hindustan Times",
+    "19 Dec",
+    "https://www.hindustantimes.com/world-news/france-deploys-70-000-police-and-imposes-restrictions-on-cost-of-living-protests-101797699406352.html",
+    "France deploys 70,000 police and imposes restrictions on cost of living protests"
+   ],
+   [
+    "Sky News",
+    "19 Dec",
+    "https://news.sky.com/story/hundreds-arrested-as-protesters-take-to-streets-of-france-for-cost-of-living-demonstrations-13625889",
+    "Hundreds arrested in French cost-of-living protests"
+   ],
+   [
+    "The Journal",
+    "19 Dec",
+    "https://www.thejournal.ie/france-cost-of-living-protests-7264506-Dec2026/",
+    "Hundreds arrested in France as 70,000 police officers deployed"
+   ],
+   [
+    "Investing.com",
+    "19 Dec",
+    "https://www.investing.com/news/stock-market-news/french-cities-ramp-updefences-on-concern-new-unrest-could-disrupt-christmas-shopping-5096454",
+    "Police arrest hundreds as anti-government protests erupt across France amid Christmas rush"
+   ],
+   [
+    "Washington's Top News (WTOP)",
+    "19 Dec",
+    "https://wtop.com/world/2026/12/france-deploys-70000-police-and-imposes-restrictions-ahead-of-cost-of-living-protests/",
+    "Small crowds in France defy bans on cost of living protests as 70,000 police are deployed"
+   ]
+  ],
+  "anthropic-expands-claude-safeguards-ai-research": [
+   [
+    "Hacker News",
+    "19 Dec",
+    "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+    "Expanding our safeguards on AI research"
+   ],
+   [
+    "The Straits Times",
+    "19 Dec",
+    "https://www.straitstimes.com/world/united-states/anthropic-expands-claude-safeguards-on-ai-research",
+    "Anthropic expands Claude safeguards on AI research"
+   ],
+   [
+    "CNBC",
+    "19 Dec",
+    "https://www.cnbc.com/2026/12/19/anthropic-expands-claude-safeguards-on-ai-research.html",
+    "Anthropic expands Claude safeguards on AI research"
+   ],
+   [
+    "The Express Tribune",
+    "19 Dec",
+    "https://tribune.com.pk/story/2646393/anthropic-expands-claude-safeguards-on-ai-research",
+    "Anthropic expands Claude safeguards on AI research"
+   ],
+   [
+    "The Decoder",
+    "19 Dec",
+    "https://the-decoder.com/anthropic-to-block-claude-users-from-ai-pretraining-research-while-exempting-its-own-labs/",
+    "Anthropic to block Claude users from AI pretraining research while exempting its own labs"
+   ],
+   [
+    "Seeking Alpha",
+    "19 Dec",
+    "https://seekingalpha.com/news/4684845-anthropic-boosting-safeguards-using-claude-ai-research?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+    "Anthropic boosting safeguards for using Claude in AI research"
+   ],
+   [
+    "Business Insider",
+    "19 Dec",
+    "https://www.businessinsider.com/anthropic-claude-ai-safety-backlash-distillation-china-model-training-2026-12",
+    "A new tech backlash is erupting over Anthropic’s latest Claude safeguards: 'Very bad decision'"
+   ]
+  ],
+  "secretary-marco-rubio-announces-potential-deportation-somali": [
+   [
+    "KSTP-TV",
+    "19 Dec",
+    "https://kstp.com/kstp-news/top-news/rubio-determines-somali-refugees-without-permanent-residence-can-be-deported/",
+    "Rubio determines Somali refugees without permanent residence can be deported"
+   ],
+   [
+    "MyNorthwest",
+    "19 Dec",
+    "https://mynorthwest.com/national/rubio-determines-somali-refugees-without-permanent-residence-can-be-deported/4313830",
+    "Rubio determines Somali refugees without permanent residence can be deported"
+   ],
+   [
+    "PBS NewsHour",
+    "19 Dec",
+    "https://www.pbs.org/newshour/politics/somali-refugees-without-permanent-residence-can-be-deported-rubio-determines",
+    "Somali refugees without permanent residence can be deported, Rubio determines"
+   ],
+   [
+    "ABC News (US)",
+    "19 Dec",
+    "https://abcnews.com/US/wireStory/rubio-determines-somali-refugees-permanent-residence-deported-139050659",
+    "Rubio determines Somali refugees without permanent residence can be deported"
+   ],
+   [
+    "Hindustan Times",
+    "19 Dec",
+    "https://www.hindustantimes.com/world-news/us-news/marco-rubio-clears-path-for-deportation-of-somali-refugees-without-us-permanent-residency-101797643352322.html",
+    "Marco Rubio clears path for deportation of Somali refugees without US permanent residency"
+   ],
+   [
+    "Breitbart",
+    "19 Dec",
+    "https://www.breitbart.com/immigration/2026/12/18/rubio-somali-refugees-deportation-green-cards/",
+    "Rubio Clears Way to Deport 4,400 Somali Refugees Without Green Cards"
+   ],
+   [
+    "Powerline",
+    "19 Dec",
+    "https://www.powerlineblog.com/archives/2026/12/rubio-orders-deportation-of-somali-noncitizens.php",
+    "Rubio orders deportation of Somali noncitizens"
+   ],
+   [
+    "Twitchy",
+    "19 Dec",
+    "https://twitchy.com/justmindy/2026/12/18/somali-refugees-marco-rubio-n2435532",
+    "Rubio Just Cleared Deporting Thousands of Somalis—Turns Out “Impossible to Screen” Is Problematic"
    ],
    [
     "Daily Mail",
     "19 Dec",
-    "https://www.dailymail.com/news/article-16381917/Three-killed-two-rushed-hospital-house-fire-Londonderry.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-    "Three killed and two rushed to hospital after house fire in Londonderry"
+    "https://www.dailymail.com/news/article-16381427/Rubio-says-thousands-Somali-refugees-deported-150-000-admitted-US.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+    "Rubio says thousands of Somali refugees should be deported after 150,000 admitted to the US"
+   ],
+   [
+    "Citizen Free Press",
+    "19 Dec",
+    "https://citizenfreepress.com/breaking/samrt-move-rubio-sayonara-to-somalis/",
+    "Smart move, Rubio — Sayonara to Somalis."
+   ],
+   [
+    "The Straits Times",
+    "19 Dec",
+    "https://www.straitstimes.com/world/rubio-lays-groundwork-to-deport-somali-refugees-from-us",
+    "Rubio lays groundwork to deport Somali refugees from US"
+   ],
+   [
+    "Political Wire",
+    "19 Dec",
+    "https://politicalwire.com/2026/12/18/rubio-clears-way-to-deport-somali-refugees/",
+    "Rubio Clears Way to Deport Somali Refugees"
+   ],
+   [
+    "Middle East Eye",
+    "19 Dec",
+    "https://www.middleeasteye.net/live-blog/live-blog-update/somali-refugees-without-permanent-resident-status-face-deportation",
+    "Somali refugees without permanent resident status face deportation"
    ],
    [
     "BBC News",
     "19 Dec",
-    "https://www.bbc.co.uk/news/articles/cqly4y6nd0rzo?at_medium=RSS&at_campaign=rss",
-    "Three dead in overnight house fire in Londonderry"
+    "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&at_campaign=rss",
+    "US says thousands of Somali refugees could be deported"
+   ],
+   [
+    "The Hill",
+    "19 Dec",
+    "https://thehill.com/homenews/administration/6292565-trump-ends-somali-protections/",
+    "Rubio: Somali refugees lacking permanent residency eligible for deportation"
+   ],
+   [
+    "American Wire News",
+    "19 Dec",
+    "https://americanwirenews.com/rubio-clears-way-for-deportation-of-somalis-whove-failed-to-obtain-permanent-status/",
+    "Rubio clears way for deportation of Somalis who’ve failed to obtain permanent status"
+   ],
+   [
+    "BizPac Review",
+    "19 Dec",
+    "https://www.bizpacreview.com/2026/12/19/rubio-clears-way-for-deportation-of-somalis-whove-failed-to-obtain-permanent-status-1671865/",
+    "Rubio clears way for deportation of Somalis who’ve failed to obtain permanent status"
+   ],
+   [
+    "Washington Post",
+    "19 Dec",
+    "https://www.washingtonpost.com/politics/2026/12/19/trump-administration-paves-way-deport-more-than-4000-somali-refugees/",
+    "Trump administration paves way to deport more than 4,000 Somali refugees"
+   ],
+   [
+    "The Post Millennial",
+    "19 Dec",
+    "https://thepostmillennial.com/news/dems-cry-racism-as-rubio-moves-to-deport-thousands-of-somali-refugees-who-failed-to-integrate",
+    "Dems cry racism as Rubio moves to deport thousands of Somali refugees who failed to ‘integrate into American society’"
+   ],
+   [
+    "The Guardian",
+    "19 Dec",
+    "https://www.theguardian.com/us-news/2026/dec/19/somali-refugee-deportations-rubio-state-department",
+    "Rubio says Somali refugees in US without permanent residence status can be deported"
+   ],
+   [
+    "France 24",
+    "19 Dec",
+    "https://www.france24.com/en/us-says-somali-refugees-without-permanent-residence-can-be-deported",
+    "US says Somali refugees without permanent residence can be deported"
+   ],
+   [
+    "Legal Insurrection",
+    "19 Dec",
+    "https://legalinsurrection.com/2026/12/rubio-clears-way-to-deport-thousands-of-somali-refugees/?utm_source=rss&utm_medium=rss&utm_campaign=rubio-clears-way-to-deport-thousands-of-somali-refugees",
+    "Rubio Clears Way to Deport Thousands of Somali Refugees"
+   ],
+   [
+    "Channel 4 News",
+    "19 Dec",
+    "https://www.channel4.com/news/us-orders-deportation-of-somali-refugees-without-permanent-residency",
+    "US orders deportation of Somali refugees without permanent residency"
+   ],
+   [
+    "CBS News",
+    "19 Dec",
+    "https://www.cbsnews.com/news/marco-rubio-determines-somali-refugees-without-permanent-residence-national-security-risk-deported/",
+    "Rubio says Somalis without permanent residence can be deported"
+   ],
+   [
+    "Washington Examiner",
+    "19 Dec",
+    "https://www.washingtonexaminer.com/policy/immigration/4840706/rubio-dhs-remove-somali-refugee-not-permanent-us-resident/",
+    "Rubio clears way for deportation of all Somali refugees who have not become permanent US residents"
    ]
   ],
-  "chatgpt-voice-gets-video-gpt-1-2": [
+  "nearly-13m-raised-slain-nyc-chef-jacky": [
    [
-    "TechCrunch",
+    "The Federalist",
     "18 Dec",
-    "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
-    "OpenAI adds live video chat to ChatGPT"
+    "https://thefederalist.com/2026/12/18/jacky-liangs-murder-deserves-a-racial-reckoning/?utm_source=rss&utm_medium=rss&utm_campaign=jacky-liangs-murder-deserves-a-racial-reckoning",
+    "Jacky Liang’s Murder Deserves A Racial Reckoning"
    ],
    [
-    "TechRadar",
+    "Citizen Free Press",
     "18 Dec",
-    "https://www.techradar.com/ai-platforms-assistants/chatgpt/chatgpt-just-got-a-new-voice-model-that-can-see-listen-and-speak-all-at-the-same-time-on-ios-and-android",
-    "ChatGPT just got a new voice model that can see, listen, and speak"
+    "https://citizenfreepress.com/breaking/watch-live-funeral-service-for-jacky-liang/",
+    "Watch Live | Funeral service for Jacky Liang."
    ],
    [
-    "9to5Mac",
+    "American Wire News",
     "18 Dec",
-    "https://9to5mac.com/2026/12/18/chatgpt-voice-iphone-gpt-live-video-screen-sharing/",
-    "ChatGPT Voice gets two iPhone features that were missing from GPT-Live at launch"
+    "https://americanwirenews.com/aoc-may-look-at-attending-jacky-liangs-funeral-if-logistics-allow/",
+    "AOC ‘may look at’ attending Jacky Liang’s funeral – if ‘logistics’ allow"
    ],
    [
-    "Slashdot",
+    "China Digital Times",
     "18 Dec",
-    "https://slashdot.org/story/26/12/18/1945244/openais-new-gpt-live-12-model-listens-speaks-and-sees-all-at-once?utm_source=rss1.0mainlinkanon&utm_medium=feed",
-    "OpenAI's New GPT-Live-1.2 Model Listens, Speaks and Sees 'All At Once'"
+    "https://chinadigitaltimes.net/2026/12/translations-on-the-death-of-new-york-city-chef-jacky-liang-jiecai-if-you-can-act-take-action-if-you-can-speak-speak-out/",
+    "Translations on the Death of New York City Chef “Jacky” Liang Jiecai: “If You Can Act, Take Action; If You Can Speak, Speak Out.”"
    ],
    [
-    "Android Authority",
+    "WANE - Fort Wayne News",
     "18 Dec",
-    "https://www.androidauthority.com/chatgpt-gpt-live-1-2-full-duplex-video-3748446/",
-    "ChatGPT’s new voice model can see, listen, and talk to you at the same time"
+    "https://www.wane.com/top-stories/mourners-gather-to-honor-slain-chef-jacky-liang-at-brooklyn-funeral-speakers-to-address-public/",
+    "'We are all Jacky': New York City gathers to mourn and remember chef Jacky Liang"
    ],
    [
-    "MacRumors",
+    "Jewish News Syndicate",
     "18 Dec",
-    "https://www.macrumors.com/2026/12/18/chatgpt-voice-live-video/",
-    "ChatGPT Voice Gets Live Video With New GPT-Live-1.2 Model"
+    "https://www.jns.org/news/u-s-news/jewish-nyc-students-show-solidarity-with-chinese-americans-after-jacky-liang-killing",
+    "Jewish NYC students show solidarity with Chinese Americans after Jacky Liang killing"
+   ],
+   [
+    "The Guardian US",
+    "18 Dec",
+    "https://www.theguardian.com/us-news/video/2026/dec/18/new-york-officials-pay-tribute-at-funeral-held-for-jacky-liang-video",
+    "New York officials pay tribute at funeral held for Jacky Liang – video"
+   ],
+   [
+    "WFLA - Tampa Bay",
+    "18 Dec",
+    "https://www.wfla.com/news/national/mourners-gather-to-honor-slain-chef-jacky-liang-at-brooklyn-funeral-speakers-to-address-public/",
+    "'We are all Jacky': New York City gathers to mourn and remember chef Jacky Liang"
+   ],
+   [
+    "WGN News",
+    "18 Dec",
+    "https://wgntv.com/news/we-are-all-jacky-new-york-city-gathers-to-mourn-and-remember-chef-jacky-liang/",
+    "'We are all Jacky': New York City gathers to mourn and remember chef Jacky Liang"
+   ],
+   [
+    "The Journal",
+    "18 Dec",
+    "https://www.thejournal.ie/jacky-liang-funeral-new-york-7264232-Dec2026/",
+    "Mourners say goodbye to Chinese chef who was beaten to death in New York subway station"
+   ],
+   [
+    "Las Vegas Review Journal",
+    "19 Dec",
+    "https://www.reviewjournal.com/news/nation-and-world/chinese-chef-fatally-beaten-in-nyc-subway-mourned-as-family-man-striving-for-american-dream-3928938/",
+    "Chinese chef fatally beaten in NYC subway mourned as family man striving for American dream"
+   ],
+   [
+    "The Hindu",
+    "19 Dec",
+    "https://www.thehindu.com/news/international/mourners-say-goodbye-to-chinese-chef-killed-in-new-york-subway-station/article71834423.ece",
+    "Mourners say goodbye to Chinese chef killed in New York subway station"
+   ],
+   [
+    "Fox News",
+    "19 Dec",
+    "https://www.foxnews.com/world/k-pop-superstars-bts-mourn-slain-nyc-chef-outrage-subway-beating-goes-global",
+    "K-pop superstars BTS mourn slain NYC chef as outrage over subway beating goes global"
+   ],
+   [
+    "BizPac Review",
+    "19 Dec",
+    "https://www.bizpacreview.com/2026/12/19/nearly-13m-raised-for-slain-nyc-chef-jacky-liangs-family-in-gofundmes-biggest-2026-drive-1671922/",
+    "Nearly $13M raised for slain NYC chef Jacky Liang’s family in GoFundMe’s biggest 2026 drive"
+   ],
+   [
+    "Daily Mail",
+    "19 Dec",
+    "https://www.dailymail.com/news/article-16382023/NYC-teen-arrests-skyrocket-Jacky-Liang.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+    "Teen arrests skyrocket to highest level in years in woke NYC as country reels from chef murder on subway"
+   ],
+   [
+    "Taipei Times",
+    "20 Dec",
+    "https://www.taipeitimes.com/News/world/archives/2026/12/20/2003869799",
+    "Family, officials mourn Chinese chef killed in NYC subway"
+   ]
+  ],
+  "second-google-engineer-resigned-publicly-ai-concerns": [
+   [
+    "Hindustan Times",
+    "19 Dec",
+    "https://www.hindustantimes.com/world-news/researcher-neel-nanda-quits-role-at-google-deepmind-with-a-warning-against-ai-chernobyl-101797639188894.html",
+    "'Going too fast': Google engineer resigns publicly amid AI concerns"
+   ],
+   [
+    "Livemint",
+    "19 Dec",
+    "https://www.livemint.com/companies/second-google-engineer-resigns-publicly-amid-ai-concerns-11797645453062.html",
+    "Second Google engineer resigns publicly amid AI concerns"
+   ],
+   [
+    "The Straits Times",
+    "19 Dec",
+    "https://www.straitstimes.com/world/united-states/second-google-engineer-resigns-publicly-amid-ai-concerns",
+    "Second Google engineer resigns publicly amid AI concerns"
+   ],
+   [
+    "The Decoder",
+    "19 Dec",
+    "https://the-decoder.com/google-deepmind-safety-researcher-steps-down-warns-we-could-lose-control-of-ai/",
+    "Google Deepmind safety researcher steps down, warns we could lose control of AI"
+   ],
+   [
+    "The Globe and Mail",
+    "19 Dec",
+    "https://www.theglobeandmail.com/business/article-google-engineer-resigns-ai-safety-concerns/",
+    "Second Google engineer publicly resigns over AI safety concerns"
+   ],
+   [
+    "Dawn",
+    "19 Dec",
+    "https://www.dawn.com/news/2052362/google-deepmind-ai-safety-researcher-resigns-warns-ai-development-is-moving-too-fast",
+    "Google DeepMind AI safety researcher resigns, warns AI development is moving too fast"
+   ],
+   [
+    "ABC7chicago.com",
+    "19 Dec",
+    "https://abc7chicago.com/post/google-ai-news-neel-nanda-engineer-resigns-amid-artificial-intelligence-concerns-following-jeff-klingners-departure/20178676/",
+    "Second Google engineer resigns publicly amid AI concerns"
+   ],
+   [
+    "Citizen Free Press",
+    "19 Dec",
+    "https://citizenfreepress.com/breaking/google-ai-engineer-resigns-and-releases-public-statement/",
+    "Google AI engineer resigns and releases public statement."
+   ],
+   [
+    "End Time Headlines",
+    "19 Dec",
+    "https://endtimeheadlines.org/2026/12/a-second-google-engineer-has-just-resigned-publicly-amid-ai-concerns/",
+    "A Second GOOGLE engineer has just resigned publicly amid AI concerns"
+   ],
+   [
+    "Irish Examiner",
+    "19 Dec",
+    "https://www.irishexaminer.com/world/arid-41952577.html",
+    "Second Google engineer resigns publicly amid AI concerns"
+   ],
+   [
+    "Daily Mail",
+    "19 Dec",
+    "https://www.dailymail.com/news/article-16382029/Google-engineer-haunting-warning-quits-AI-fears.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+    "Google engineer issues haunting warning as he quits over AI fears: 'I don't know how much time we have left'"
+   ]
+  ],
+  "flooding-hampers-rescue-mine-indias-west-bengal": [
+   [
+    "The Guardian",
+    "18 Dec",
+    "https://www.theguardian.com/world/2026/dec/18/india-coal-mine-blast-explosion-dozens-killed-toxic-gases-rescue-mission",
+    "India coalmine explosion kills 42 as toxic gases impede rescue mission"
+   ],
+   [
+    "Sky News",
+    "18 Dec",
+    "https://news.sky.com/story/india-mine-explosion-deaths-rise-to-42-as-hopes-fade-of-finding-survivors-13625199",
+    "India mine explosion deaths rise as hopes fade of finding survivors"
+   ],
+   [
+    "Daily Maverick",
+    "18 Dec",
+    "https://www.dailymaverick.co.za/article/2026-12-18-india-coal-mine-blast-kills-42-few-hopes-left-for-trapped-workers/",
+    "India coal mine blast kills 42, few hopes left for trapped workers"
+   ],
+   [
+    "Euronews",
+    "18 Dec",
+    "https://www.euronews.com/2026/12/18/death-toll-at-indian-coal-mine-blast-rises-to-42-as-rescue-efforts-temporarily-pause",
+    "Death toll at Indian coal mine blast rises to 42 as rescue efforts temporarily pause"
+   ],
+   [
+    "South China Morning Post",
+    "19 Dec",
+    "https://www.scmp.com/news/asia/south-asia/article/3378700/hopes-fade-missing-indian-miners-after-blast-kills-42",
+    "Hopes fade for missing Indian miners after blast kills 42"
+   ],
+   [
+    "RTÉ News",
+    "19 Dec",
+    "https://www.rte.ie/news/world/2026/1219/1603480-india-mine-blast/",
+    "Flooding hampers rescue at India mine after deadly blast"
+   ],
+   [
+    "Dawn",
+    "19 Dec",
+    "https://www.dawn.com/news/2052335/flooding-hampers-rescue-at-mine-in-indias-west-bengal-after-deadly-blast",
+    "Flooding hampers rescue at mine in India's West Bengal after deadly blast"
    ],
    [
     "India Today",
     "19 Dec",
-    "https://www.indiatoday.in/technology/news/story/openai-launches-gpt-live-12-lets-users-show-chatgpt-what-they-see-through-live-video-3064790-2026-12-19?utm_source=rss",
-    "OpenAI launches GPT-Live-1.2, lets users show ChatGPT what they see through live video"
+    "https://www.indiatoday.in/newsmo/short-videos/what-went-wrong-at-the-bengal-mine-investigation-reveals-lapses-3064957-2026-12-19?utm_source=rss",
+    "What went wrong at the Bengal mine? Investigation reveals lapses"
+   ],
+   [
+    "Economic Times",
+    "19 Dec",
+    "https://economictimes.indiatimes.com/news/india/bengal-mine-blast-six-arrested-including-private-firm-md-search-on-for-four-more-accused-says-cm-suvendu-adhikari/articleshow/136878696.cms",
+    "Bengal mine blast: 6 arrested, search on for 4 more"
+   ],
+   [
+    "The West Australian",
+    "19 Dec",
+    "https://thewest.com.au/news/disaster-and-emergency/grief-anger-mount-as-india-mine-blast-deaths-reach-50-c-23322395",
+    "Grief, anger mount as India mine blast deaths reach 50"
+   ]
+  ],
+  "watch-vance-speak-tpusas-americafest-2028-speculation": [
+   [
+    "Political Wire",
+    "19 Dec",
+    "https://politicalwire.com/2026/12/18/vance-tests-populist-themes-with-an-eye-on-2028/",
+    "Vance Tests Populist Themes with an Eye On 2028"
+   ],
+   [
+    "The Straits Times",
+    "19 Dec",
+    "https://www.straitstimes.com/world/vance-tests-2028-message-with-young-conservatives-after-republican-midterm-losses",
+    "Vance tests 2028 message with young conservatives after Republican midterm losses"
+   ],
+   [
+    "MyNorthwest",
+    "19 Dec",
+    "https://mynorthwest.com/national/vance-is-taking-center-stage-at-the-turning-point-conference-as-he-considers-a-run-for-president/4314002",
+    "Vance is taking center stage at the Turning Point conference as he considers a run for president"
+   ],
+   [
+    "Washington Examiner",
+    "19 Dec",
+    "https://www.washingtonexaminer.com/news/white-house/4840687/watch-live-vance-speak-tpusa-americafest/",
+    "WATCH LIVE: Vance to speak at TPUSA’s ‘AmericaFest’ amid 2028 speculation"
+   ],
+   [
+    "Hindustan Times",
+    "19 Dec",
+    "https://www.hindustantimes.com/world-news/us-news/jd-vance-reacts-angrily-after-protestors-disrupt-his-keynote-address-at-tpusa-event-in-phoenix-watch-101797709733607.html",
+    "JD Vance reacts angrily after protesters boo his keynote address at TPUSA event in Phoenix- watch"
+   ],
+   [
+    "PBS NewsHour",
+    "19 Dec",
+    "https://www.pbs.org/newshour/politics/watch-vance-speaks-at-turning-point-usas-americafest-conference-in-phoenix",
+    "WATCH: Vance speaks at Turning Point USA's AmericaFest conference in Phoenix"
+   ],
+   [
+    "Washington's Top News (WTOP)",
+    "19 Dec",
+    "https://wtop.com/national/2026/12/photos-from-americafest-turning-point-usas-annual-gathering-in-phoenix/",
+    "Photos from AmericaFest, Turning Point USA’s annual gathering in Phoenix"
+   ]
+  ],
+  "massie-pushes-shameless-epstein-file-speculation-melania": [
+   [
+    "Citizen Free Press",
+    "18 Dec",
+    "https://citizenfreepress.com/breaking/only-melania-looks-happy/",
+    "Only Melania looks happy."
+   ],
+   [
+    "Hindustan Times",
+    "19 Dec",
+    "https://www.hindustantimes.com/world-news/us-news/rep-thomas-massie-claims-donald-trump-vetoed-jeffrey-epstein-files-bill-to-protect-melania-there-s-something-really-embarrassing-watch-video-101797660843793.html",
+    "Rep. Thomas Massie claims Trump vetoed Epstein files bill to protect Melania: ‘There’s something really embarrassing'"
+   ],
+   [
+    "American Wire News",
+    "19 Dec",
+    "https://americanwirenews.com/massie-pushes-shameless-epstein-file-speculation-about-melania-trump/",
+    "Massie pushes shameless Epstein-file speculation about Melania Trump"
+   ],
+   [
+    "BizPac Review",
+    "19 Dec",
+    "https://www.bizpacreview.com/2026/12/19/massie-pushes-shameless-epstein-file-speculation-about-melania-trump-1671852/",
+    "Massie pushes shameless Epstein-file speculation about Melania Trump"
+   ],
+   [
+    "Daily Mirror",
+    "19 Dec",
+    "https://www.mirror.co.uk/news/us-news/melania-trump-epstein-files-massie-37994965",
+    "Melania Trump issues furious statement over 'embarrassing' Epstein files claims"
+   ],
+   [
+    "The Sun",
+    "19 Dec",
+    "https://www.thesun.co.uk/news/41457038/melania-trump-slams-epstein-files-claims-demands-apology/",
+    "Melania Trump issues blistering response to claims about Epstein files in rare public outburst as she demands apology"
+   ],
+   [
+    "The US Sun",
+    "19 Dec",
+    "https://www.the-sun.com/news/17471966/melania-trump-slams-epstein-files-claims-demands-apology/",
+    "Melania Trump issues blistering response to claims about Epstein files in rare public outburst as she demands apology"
+   ],
+   [
+    "Political Wire",
+    "19 Dec",
+    "https://politicalwire.com/2026/12/19/massie-says-trump-is-shielding-melania/",
+    "Massie Says Trump Is Shielding Melania"
+   ],
+   [
+    "Twitchy",
+    "19 Dec",
+    "https://twitchy.com/justmindy/2026/12/19/melania-fires-back-at-massie-n2435552",
+    "Melania Trump Just DESTROYED Thomas Massie: ‘Quote One Passage or Apologize for Your Lies’"
+   ],
+   [
+    "Daily Mail",
+    "19 Dec",
+    "https://www.dailymail.com/news/article-16382431/melania-trump-epstein-files-thomas-massie.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+    "'Apologize for using me': Melania Trump unleashes an unprecedented outburst over Epstein files"
+   ],
+   [
+    "Off The Press",
+    "19 Dec",
+    "https://offthepress.com/r/195844?c=rss",
+    "Melania Trump rips KY Rep. Massie over Epstein files claim"
+   ],
+   [
+    "KFGO - 790 AM - Fargo",
+    "19 Dec",
+    "https://kfgo.com/2026/12/19/melania-trump-accuses-republican-lawmaker-of-baseless-lies-about-epstein-files/",
+    "Melania Trump accuses Republican lawmaker of ‘baseless lies’ about Epstein files"
+   ],
+   [
+    "RedState",
+    "19 Dec",
+    "https://redstate.com/nick-arama/2026/12/19/melania-dunks-massie-into-next-week-after-he-makes-nasty-implications-about-epstein-n2210654",
+    "Melania Mic Drops Massie Into Next Week After He Makes Nasty Implications About Her and Epstein"
+   ],
+   [
+    "Hello Magazine",
+    "19 Dec",
+    "https://www.hellomagazine.com/us/942038/elania-trump-demands-apology-in-furious-statement-over-epstein-files/",
+    "First Lady Melania Trump makes unprecedented statement over Epstein files"
+   ],
+   [
+    "Times of India",
+    "19 Dec",
+    "https://timesofindia.indiatimes.com/world/us/melania-trump-demands-apology-from-thomas-massie-after-he-claims-epstein-files-may-contain-embarrassing-information-about-her-using-me-as-a-pawn-in-your-sophomoric-political-game/articleshow/136884933.cms",
+    "Melania Trump demands apology from Thomas Massie after he claims Epstein files may contain ‘embarrassing’ information about her: 'Using me as a pawn in your sophomoric political game'"
+   ],
+   [
+    "The Hindu",
+    "19 Dec",
+    "https://www.thehindu.com/news/international/melania-trump-accuses-republican-lawmaker-of-baseless-lies-about-epstein-files/article71836337.ece",
+    "Melania Trump accuses Republican lawmaker of 'baseless lies' about Epstein files"
+   ],
+   [
+    "Investing.com",
+    "19 Dec",
+    "https://www.investing.com/news/economy-news/melania-trump-hits-back-at-massie-over-epstein-files-claims-demands-proof-5096563",
+    "Melania Trump hits back at Massie over Epstein files claims, demands proof"
+   ],
+   [
+    "BBC News",
+    "19 Dec",
+    "https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo?at_medium=RSS&at_campaign=rss",
+    "First Lady Melania Trump calls anti-Trump Republican's Epstein allegations 'lies'"
+   ],
+   [
+    "Washington Examiner",
+    "19 Dec",
+    "https://www.washingtonexaminer.com/news/white-house/4840737/melania-trump-demand-massie-apologize-epstein-files-embarrassing/",
+    "Melania Trump demands Massie apologize for saying Epstein files contain ‘embarrassing’ details about first lady"
+   ],
+   [
+    "Metro",
+    "19 Dec",
+    "https://metro.co.uk/2026/12/19/melania-trump-issues-furious-response-republicans-epstein-lies-rare-outburst-29857120/",
+    "Melania Trump issues furious response to Republican’s Epstein ‘lies’ with rare outburst"
+   ],
+   [
+    "The Straits Times",
+    "19 Dec",
+    "https://www.straitstimes.com/world/united-states/melania-trump-accuses-republican-lawmaker-of-baseless-lies-about-epstein-files",
+    "Melania Trump accuses Republican lawmaker of ‘baseless lies’ about Epstein files"
+   ],
+   [
+    "India Today",
+    "19 Dec",
+    "https://www.indiatoday.in/world/story/melania-trump-calls-republican-thomas-massies-epstein-files-claims-baseless-lies-3065110-2026-12-20?utm_source=rss",
+    "Melania Trump calls Republican lawmaker's Epstein files claims 'baseless lies'"
    ]
   ],
   "romanian-president-blames-russia-drone-strikes-ships": [
@@ -1598,12 +2175,6 @@ window.DAYBREAK = {
     "Three ships hit by drones off Romania’s Black Sea coast"
    ],
    [
-    "KFGO - 790 AM - Fargo",
-    "19 Dec",
-    "https://kfgo.com/2026/12/19/romanian-president-blames-russia-for-drone-strikes-on-ships-in-the-black-sea/",
-    "Romanian president blames Russia for drone strikes on ships in the Black Sea"
-   ],
-   [
     "Euractiv",
     "19 Dec",
     "https://www.rapporteur.com/news/romania-accuses-russia-over-black-sea-drone-attacks-on-ships/",
@@ -1628,22 +2199,10 @@ window.DAYBREAK = {
     "NATO fighter jets scrambled as Romania blames Russia for Black Sea drone attacks"
    ],
    [
-    "BBC News",
-    "19 Dec",
-    "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
-    "Romania accuses Russia of attacking three cargo ships in Nato country's waters"
-   ],
-   [
     "RTÉ News",
     "19 Dec",
     "https://www.rte.ie/news/world/2026/1219/1603506-romania-russia-drones/",
     "Romania blames Russia for strikes on ships in Black Sea"
-   ],
-   [
-    "The Jerusalem Post",
-    "19 Dec",
-    "https://www.jpost.com/international/article-918697",
-    "Romanian president blames Russia for drone strikes on ships in the Black Sea"
    ],
    [
     "The Hindu",
@@ -1656,598 +2215,24 @@ window.DAYBREAK = {
     "19 Dec",
     "https://www.channelnewsasia.com/world/romania-accuses-russia-black-sea-attack-6727316",
     "Romania accuses Russia over Black Sea drone attacks on ships"
-   ]
-  ],
-  "hamas-accuses-israels-eisenkot-blatant-disregard-gaza": [
-   [
-    "Haaretz",
-    "18 Dec",
-    "https://www.haaretz.com/israel-news/israel-politics/2026-12-18/ty-article/.premium/eisenkot-vows-to-disarm-hamas-within-18-months-condemns-violence-against-arabs/000001a2-8918-deb3-adbe-cddd2e840000",
-    "Eisenkot vows to disarm Hamas in 18 months, sees no imminent IDF exit from Gaza"
-   ],
-   [
-    "Jewish News Syndicate",
-    "18 Dec",
-    "https://www.jns.org/news/israel-news/eisenkot-vows-to-complete-mission-of-destroying-hamas",
-    "Eisenkot vows to ‘complete mission’ of destroying Hamas"
-   ],
-   [
-    "RTÉ News",
-    "18 Dec",
-    "https://www.rte.ie/news/middle-east/2026/1218/1603414-israel-gaza/",
-    "Israel won't leave Gaza for 'foreseeable future' - PM"
-   ],
-   [
-    "The Hindu",
-    "18 Dec",
-    "https://www.thehindu.com/news/international/eisenkot-says-israel-wont-leave-gaza-for-foreseeable-future/article71832249.ece",
-    "Eisenkot says Israel won't leave Gaza for 'foreseeable future'"
-   ],
-   [
-    "The West Australian",
-    "18 Dec",
-    "https://thewest.com.au/news/conflict/gaza-strip-operation-to-continue-for-long-time-new-pm-c-23319962",
-    "Two killed as PM vows no quick end to Gaza operation"
-   ],
-   [
-    "The Jerusalem Post",
-    "18 Dec",
-    "https://www.jpost.com/middle-east/article-918666",
-    "Inside the Israeli-backed militias working with Israel to rid Gaza of Hamas"
-   ],
-   [
-    "Al-Monitor",
-    "18 Dec",
-    "https://www.al-monitor.com/originals/2026/12/eisenkot-says-israel-wont-leave-gaza-foreseeable-future",
-    "Eisenkot says Israel won't leave Gaza for 'foreseeable future'"
-   ],
-   [
-    "Hindustan Times",
-    "19 Dec",
-    "https://www.hindustantimes.com/world-news/dismantling-of-hamas-islamic-jihad-not-yet-achieved-israel-pm-gadi-eisenkot-101797642647088.html",
-    "‘Dismantling of Hamas, Islamic Jihad not yet achieved’: Israel PM Gadi Eisenkot"
-   ],
-   [
-    "CNA",
-    "19 Dec",
-    "https://www.channelnewsasia.com/world/hamas-eisenkot-gaza-israel-ceasefire-blatant-disregard-6727071",
-    "Hamas accuses Eisenkot of 'blatant disregard' for Gaza ceasefire"
-   ],
-   [
-    "The Straits Times",
-    "19 Dec",
-    "https://www.straitstimes.com/world/middle-east/hamas-accuses-israel-pm-gadi-eisenkot-of-blatant-disregard-for-gaza-ceasefire",
-    "Hamas accuses Israel PM Gadi Eisenkot of ‘blatant disregard’ for Gaza ceasefire"
-   ],
-   [
-    "France 24",
-    "19 Dec",
-    "https://www.france24.com/en/middle-east/20261219-hamas-accuses-israel-s-eisenkot-of-blatant-disregard-for-gaza-ceasefire",
-    "Hamas accuses Israel's Eisenkot of 'blatant disregard' for Gaza ceasefire"
-   ],
-   [
-    "Taipei Times",
-    "20 Dec",
-    "https://www.taipeitimes.com/News/front/archives/2026/12/20/2003869777",
-    "Israel to not leave Gaza anytime soon: Eisenkot"
-   ]
-  ],
-  "japan-issues-long-megaquake-advisory-earthquake-off": [
-   [
-    "Hindustan Times",
-    "18 Dec",
-    "https://www.hindustantimes.com/world-news/72-magnitude-shakes-eastern-hokkaido-japans-weather-agency-says-101797600179882.html",
-    "7.2 magnitude earthquake shakes eastern Hokkaido, Japan's weather agency says"
-   ],
-   [
-    "End Time Headlines",
-    "18 Dec",
-    "https://endtimeheadlines.org/2026/12/powerful-7-2-magnitude-earthquake-strikes-off-japan-triggering-tsunami-warning/",
-    "Powerful 7.2-magnitude earthquake strikes off Japan triggering tsunami warning"
-   ],
-   [
-    "Euronews",
-    "18 Dec",
-    "https://www.euronews.com/2026/12/18/magnitude-72-earthquake-strikes-off-northern-japan",
-    "Magnitude 7.2 earthquake strikes off northern Japan"
-   ],
-   [
-    "The Hindu",
-    "18 Dec",
-    "https://www.thehindu.com/news/international/japan-warns-of-possible-major-earthquake-after-magnitude-72-quake-off-hokkaido/article71832802.ece",
-    "Japan warns of possible major earthquake after magnitude 7.2 quake off Hokkaido"
-   ],
-   [
-    "South China Morning Post",
-    "19 Dec",
-    "https://www.scmp.com/news/asia/east-asia/article/3378690/japan-issues-week-long-megaquake-advisory-after-earthquake-hokkaido",
-    "Japan issues week-long ‘megaquake’ advisory after earthquake off Hokkaido"
-   ],
-   [
-    "Daily Mail",
-    "19 Dec",
-    "https://www.dailymail.com/news/article-16379975/Tsunami-warning-7-2-magnitude-earthquake-strikes-Japan.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-    "Powerful 7.2-magnitude earthquake strikes off Japan"
-   ],
-   [
-    "NDTV",
-    "19 Dec",
-    "https://www.ndtv.com/world-news/japan-warns-of-major-earthquake-after-magnitude-7-4-quake-in-hokkaido-12485625#publisher=newsstand",
-    "Japan Warns Of Major Earthquake After Magnitude 7.4 Quake In Hokkaido"
-   ],
-   [
-    "The Sun",
-    "19 Dec",
-    "https://www.thesun.co.uk/news/41443265/megaquake-warning-tsunami-fears-japan/",
-    "Urgent ‘megaquake’ warning & tsunami fears after 7.4-magnitude earthquake as millions told to check emergency supplies"
-   ],
-   [
-    "GB News",
-    "19 Dec",
-    "https://www.gbnews.com/news/japan-earthquake-urgent-megaquake-warning-issued-millions",
-    "Urgent 'megaquake' warning issued to millions in Japan after 7.4-magnitude earthquake sparks tsunami fears"
-   ],
-   [
-    "Daily Mirror",
-    "19 Dec",
-    "https://www.mirror.co.uk/news/world-news/japan-megaquake-earthquake-tsunami-warning-37994955",
-    "Japan warns of 'megaquake' that may trigger tsunami after 7.4-magnitude tremor"
-   ]
-  ],
-  "senate-investigate-trump-led-u-war-iran": [
-   [
-    "Hindustan Times",
-    "18 Dec",
-    "https://www.hindustantimes.com/world-news/us-news/us-airman-nigel-pajakowski-took-his-own-life-after-returning-from-iran-war-told-father-were-killing-kids-report-101797609475465.html",
-    "US airman took his own life after returning from Iran war, told father 'we're killing kids': Report"
-   ],
-   [
-    "The Express Tribune",
-    "18 Dec",
-    "https://tribune.com.pk/story/2646344/hormuz-shipping-comes-under-at-least-200-attacks-since-iran-war",
-    "US Senate will probe how Trump took US to war in Iran, senior lawmaker says"
-   ],
-   [
-    "The Straits Times",
-    "19 Dec",
-    "https://www.straitstimes.com/world/europe/us-senate-will-probe-how-trump-took-us-to-war-in-iran-senior-lawmaker-says",
-    "US Senate will probe how Trump took US to war in Iran, senior lawmaker says"
-   ],
-   [
-    "Economic Times",
-    "19 Dec",
-    "https://economictimes.indiatimes.com/news/international/world-news/us-senate-will-probe-how-trump-took-us-to-war-in-iran-senior-lawmaker-says-report/articleshow/136875105.cms",
-    "US Senate to probe how Trump took US to war in Iran"
-   ],
-   [
-    "Al-Monitor",
-    "19 Dec",
-    "https://www.al-monitor.com/originals/2026/12/exclusive-us-senate-will-probe-how-trump-took-us-war-iran-senior-lawmaker-says",
-    "Exclusive-US Senate will probe how Trump took US to war in Iran, senior lawmaker says"
-   ],
-   [
-    "CNBC",
-    "19 Dec",
-    "https://www.cnbc.com/2026/12/19/trump-senate-iran-war-investigation.html",
-    "Senate will probe how Trump took U.S. to war in Iran, senior lawmaker says"
-   ],
-   [
-    "NewsNation",
-    "19 Dec",
-    "https://www.newsnationnow.com/politics/senate-democrats-investigate-trump-iran-war-chris-coons/",
-    "Senate Democrats plan investigation into Trump's decision to start Iran war"
-   ],
-   [
-    "Off The Press",
-    "19 Dec",
-    "https://offthepress.com/r/195773?c=rss",
-    "Senate Democrats to probe Trump's decision on Iran war"
-   ]
-  ],
-  "massie-pushes-shameless-epstein-file-speculation-melania": [
-   [
-    "Politico",
-    "17 Dec",
-    "https://www.politico.com/news/2026/12/17/thomas-massie-gets-the-last-laugh-01218926",
-    "Thomas Massie’s parting triumph: a final Trump humiliation"
-   ],
-   [
-    "The Hill",
-    "18 Dec",
-    "https://thehill.com/homenews/house/6289666-massie-epstein-law-laken-riley-act/",
-    "Why Massie pointed to the Laken Riley Act while defending his Epstein bill"
-   ],
-   [
-    "Hindustan Times",
-    "19 Dec",
-    "https://www.hindustantimes.com/world-news/us-news/rep-thomas-massie-claims-donald-trump-vetoed-jeffrey-epstein-files-bill-to-protect-melania-there-s-something-really-embarrassing-watch-video-101797660843793.html",
-    "Rep. Thomas Massie claims Trump vetoed Epstein files bill to protect Melania: ‘There’s something really embarrassing'"
-   ],
-   [
-    "American Wire News",
-    "19 Dec",
-    "https://americanwirenews.com/massie-pushes-shameless-epstein-file-speculation-about-melania-trump/",
-    "Massie pushes shameless Epstein-file speculation about Melania Trump"
-   ],
-   [
-    "BizPac Review",
-    "19 Dec",
-    "https://www.bizpacreview.com/2026/12/19/massie-pushes-shameless-epstein-file-speculation-about-melania-trump-1671852/",
-    "Massie pushes shameless Epstein-file speculation about Melania Trump"
-   ]
-  ],
-  "judge-restores-thomas-castellanos-eligibility-before-texas": [
-   [
-    "KDFW - Fox 4 - Dallas-Fort Worth",
-    "17 Dec",
-    "https://www.fox4news.com/news/castellanos-asks-texas-judge-restore-eligibility-before-cfp-game",
-    "Judge restores Thomas Castellanos' eligibility before Texas Tech's CFP game"
-   ],
-   [
-    "Japan Times",
-    "18 Dec",
-    "https://www.japantimes.co.jp/sports/2026/12/18/more-sports/texas-tech-castellanos-cleared/",
-    "Texas Tech QB Thomas Castellanos cleared to play in College Football Playoff"
-   ],
-   [
-    "Forbes",
-    "18 Dec",
-    "https://www.forbes.com/sites/adamzagoria/2026/12/18/texas-tech-qb-thomas-castellanos-cleared-to-play-in-cfp/",
-    "Texas Tech QB Thomas Castellanos Cleared To Play In CFP"
-   ],
-   [
-    "Winnipeg Free Press",
-    "19 Dec",
-    "https://www.winnipegfreepress.com/uncategorized/2026/12/19/a-long-strange-week-for-texas-tech-qb-thomas-castellanos-leads-him-to-miami-for-cfp-game",
-    "A long, strange week for Texas Tech QB Thomas Castellanos leads him to Miami for CFP game"
-   ],
-   [
-    "Dallas Express",
-    "19 Dec",
-    "https://dallasexpress.com/sports/texas-tech-at-miami-playoff-preview-is-qb-thomas-castellanos-playing/",
-    "Texas Tech At Miami Playoff Preview: Is QB Thomas Castellanos Playing?"
-   ]
-  ],
-  "smart-people-saying-howard-lutnicks-senate-grilling": [
-   [
-    "CNET",
-    "17 Dec",
-    "https://www.youtube.com/watch?v=a_X5wcBAinw",
-    "Nvidia AI Chip Senate Hearing: Commerce Secretary Testifies in Oversight of U.S. Export Controls"
-   ],
-   [
-    "Axios",
-    "17 Dec",
-    "https://www.axios.com/2026/12/17/nvidia-congress-commerce-howard-lutnick",
-    "Lutnick goes toe-to-toe with senators in contentious Nvidia hearing"
-   ],
-   [
-    "Mother Jones",
-    "17 Dec",
-    "https://www.motherjones.com/politics/2026/12/lutnick-is-apparently-okay-with-nvidia-policing-itself/",
-    "Lutnick Is Apparently Okay With Nvidia Policing Itself"
-   ],
-   [
-    "NPR",
-    "17 Dec",
-    "https://www.npr.org/2026/12/17/nx-s1-6078568/takeaways-lutnick-commerce-senate-nvidia",
-    "In combative Senate Banking Committee hearing, Lutnick defends his approach to Nvidia"
-   ],
-   [
-    "Political Wire",
-    "17 Dec",
-    "https://politicalwire.com/2026/12/17/lutnick-bombs/",
-    "Lutnick Bombs"
-   ],
-   [
-    "CNBC",
-    "17 Dec",
-    "https://www.cnbc.com/2026/12/17/howard-lutnick-testimony-live-updates.html",
-    "Lutnick defends Commerce's pace on restricting chip sales to Megaspeed: Live updates"
-   ],
-   [
-    "The Guardian",
-    "17 Dec",
-    "https://www.theguardian.com/us-news/2026/dec/17/howard-lutnick-senate-questioning-family-ties-nvidia",
-    "US commerce secretary faces furious bipartisan grilling over Nvidia chips in China"
-   ],
-   [
-    "The New York Times",
-    "17 Dec",
-    "https://www.nytimes.com/2026/12/17/technology/lutnick-blame-bessent-nvidia-chips.html",
-    "Lutnick Blames Bessent and Everyone but Himself for Nvidia Chips Sold to China"
-   ],
-   [
-    "The Guardian US",
-    "17 Dec",
-    "https://www.theguardian.com/us-news/video/2026/dec/17/key-moments-from-howard-lutnicks-defensive-senate-hearing-video",
-    "Key moments from Howard Lutnick's defensive Senate hearing – video"
-   ],
-   [
-    "Wired",
-    "17 Dec",
-    "https://www.wired.com/story/howard-lutnick-tells-senators-the-nvidia-scandal-is-everyones-fault-but-his-own/",
-    "Howard Lutnick Tells Senators the Nvidia Scandal Is Everyone’s Fault but His Own"
-   ],
-   [
-    "TechCrunch",
-    "17 Dec",
-    "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/",
-    "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China"
-   ],
-   [
-    "Tom's Hardware",
-    "17 Dec",
-    "https://www.tomshardware.com/tech-industry/policy/lutnick-says-smuggled-nvidia-chips-went-from-dell-and-supermicro-to-china-commerce-secretary-tells-senators-that-chips-likely-did-not-go-directly-from-nvidia-to-megaspeed",
-    "Lutnick says smuggled Nvidia chips went from Dell and Supermicro to China"
-   ],
-   [
-    "Financial Times",
-    "17 Dec",
-    "https://www.ft.com/content/76c7daff-165c-48a3-9091-5a840f5c0579?syn-25a6b1a6=1",
-    "Lutnick blames Bessent and other Trump officials over Nvidia scandal"
-   ],
-   [
-    "Fast Company",
-    "17 Dec",
-    "https://www.fastcompany.com/91659218/whos-to-blame-for-the-nvidia-scandal-according-to-howard-lutnick-its-not-howard-lutnick?partner=rss&amp;utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=rss+fastcompany&amp;utm_content=rss",
-    "Who’s to blame for the Nvidia scandal? According to Howard Lutnick, it’s not Howard Lutnick"
-   ],
-   [
-    "Washington Post",
-    "17 Dec",
-    "https://www.washingtonpost.com/business/2026/12/17/lutnick-defend-role-nvidia-scandal/",
-    "Lutnick lays blame over Nvidia scandal elsewhere as senators demand answers"
-   ],
-   [
-    "The Atlantic",
-    "17 Dec",
-    "https://www.theatlantic.com/national-security/2026/12/howard-lutnick-senate-hearing-commerce/689822/?utm_source=feed",
-    "Howard Lutnick Might Have Just Saved His Job"
-   ],
-   [
-    "France 24",
-    "17 Dec",
-    "https://www.france24.com/en/tv-shows/business/20261217-lutnick-grilled-in-us-senate-over-nvidia-scandal",
-    "Lutnick grilled in US Senate over Nvidia scandal"
-   ],
-   [
-    "The Wall Street Journal",
-    "17 Dec",
-    "https://www.wsj.com/politics/policy/defiant-lutnick-dodges-blame-in-senate-showdown-over-nvidia-chips-34a5e424?mod=pls_whats_news_us_business_f",
-    "Defiant Lutnick Dodges Blame in Senate Showdown over Nvidia Chips"
-   ],
-   [
-    "BBC News",
-    "17 Dec",
-    "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss",
-    "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing"
-   ],
-   [
-    "The Hill",
-    "17 Dec",
-    "https://thehill.com/homenews/administration/6289629-senate-hears-lutnick-nvidia-chip-smuggling/",
-    "Lutnick deflected blame for Nvidia’s chip scandal. Here is who he said was responsible"
-   ],
-   [
-    "The Bulwark",
-    "18 Dec",
-    "https://www.thebulwark.com/p/howard-lutnick-throws-the-entire",
-    "Howard Lutnick Throws the Entire Trump Cabinet Under the Bus (w/ Sam Stein)"
-   ],
-   [
-    "SiliconANGLE",
-    "18 Dec",
-    "https://siliconangle.com/2026/12/17/lawmakers-press-howard-lutnick-over-failures-to-prevent-nvidia-chip-smuggling-calling-for-his-resignation/",
-    "Lawmakers press Howard Lutnick on failures to prevent Nvidia chip smuggling, calling for his resignation"
-   ],
-   [
-    "RTÉ News",
-    "18 Dec",
-    "https://www.rte.ie/news/business/2026/1218/1603338-lutnick-deflects-blame-for-nvidia-scandal/",
-    "US Commerce Secretary Lutnick deflects blame for Nvidia"
-   ],
-   [
-    "Naked Capitalism",
-    "18 Dec",
-    "https://www.nakedcapitalism.com/2026/12/commerce-secretary-howard-lutnick-flails-about-in-senate-hearing-as-kennedy-warren-and-others-call-for-resignation.html",
-    "Commerce Secretary Howard Lutnick Flails About in Senate Hearing as Kennedy, Warren and Others Call for Resignation"
-   ],
-   [
-    "WAGA - Fox 5 - Atlanta",
-    "18 Dec",
-    "https://www.fox5atlanta.com/news/lutnick-grilled-sen-warnock-over-nvidia-chips-china",
-    "Lutnick grilled by Sen. Warnock over Nvidia chips and China"
-   ],
-   [
-    "BizPac Review",
-    "18 Dec",
-    "https://www.bizpacreview.com/2026/12/18/megyn-kelly-says-nvidia-chip-fight-pits-lutnick-against-bessent-inside-trump-cabinet-1671785/",
-    "Megyn Kelly says Nvidia chip fight pits Lutnick against Bessent inside Trump cabinet"
-   ],
-   [
-    "Bloomberg",
-    "18 Dec",
-    "https://www.bloomberg.com/news/articles/2026-12-18/trump-brings-bessent-lutnick-in-for-unity-meeting-amid-feud",
-    "Trump Brings Bessent, Lutnick in for ‘Unity’ Meeting Amid Feud"
-   ],
-   [
-    "CBS News",
-    "19 Dec",
-    "https://www.cbsnews.com/video/trump-tries-to-settle-spat-between-lutnick-bessent-over-nvidia-scandal/",
-    "Trump tries to settle spat between Lutnick, Bessent over Nvidia scandal"
-   ],
-   [
-    "Hindustan Times",
-    "19 Dec",
-    "https://www.hindustantimes.com/world-news/us-news/treasury-secretary-scott-bessent-infuriated-after-commerce-secretary-howard-lutnick-blames-him-for-nvidia-scandal-heads-to-maralago-101797645772166.html",
-    "Bessent infuriated after Lutnick blames him for Nvidia scandal; heads to Mar-a-Lago"
-   ]
-  ],
-  "trump-threatens-withdraw-u-troops-south-korea": [
-   [
-    "CityNews Toronto",
-    "18 Dec",
-    "https://toronto.citynews.ca/2026/12/18/trump-threatens-to-pull-us-troops-from-south-korea-unless-the-two-countries-reach-a-deal-on-trade/",
-    "Trump says he’ll meet next year with Kim Jong Un while threatening to pull troops from South Korea"
-   ],
-   [
-    "Yonhap",
-    "18 Dec",
-    "https://en.yna.co.kr/view/AEN20261219001400315",
-    "(URGENT) Trump calls trade with S. Korea 'unfair,' says Seoul needs to pay more for defense"
-   ],
-   [
-    "The Hindu",
-    "18 Dec",
-    "https://www.thehindu.com/news/international/trump-threatens-to-pull-us-troops-from-south-korea-unless-two-countries-reach-deal-on-trade/article71832965.ece",
-    "Trump threatens to pull U.S. troops from South Korea unless two countries reach deal on trade"
-   ],
-   [
-    "The Straits Times",
-    "18 Dec",
-    "https://www.straitstimes.com/world/united-states/trump-threatens-to-pull-troops-from-south-korea-unless-seoul-pays-more",
-    "Trump presses South Korea on trade gap, troop costs at summit"
-   ],
-   [
-    "PBS NewsHour",
-    "18 Dec",
-    "https://www.pbs.org/newshour/politics/trump-threatens-to-pull-u-s-troops-from-south-korea-unless-deal-on-trade-is-reached",
-    "Trump says he'll meet next year with Kim Jong Un while threatening to pull troops from South Korea"
-   ],
-   [
-    "Hindustan Times",
-    "18 Dec",
-    "https://www.hindustantimes.com/world-news/us-news/trump-warns-he-could-withdraw-us-troops-from-south-korea-if-no-trade-defense-deal-is-reached-101797633052951.html",
-    "Trump warns he could withdraw US troops from South Korea if no trade, defense deal is reached"
-   ],
-   [
-    "Bloomberg",
-    "18 Dec",
-    "https://www.bloomberg.com/news/articles/2026-12-18/trump-threatens-to-withdraw-troops-from-korea-over-trade-deficit",
-    "Trump Threatens to Withdraw Troops From Korea Over Trade Deficit"
-   ],
-   [
-    "ABC7chicago.com",
-    "19 Dec",
-    "https://abc7.com/post/north-korea-news-president-trump-says-hell-meet-year-kim-jong-threatening-pull-us-troops-south/20176843/",
-    "Trump says he'll meet next year with Kim Jong Un while threatening to pull troops from South Korea"
-   ],
-   [
-    "The Guardian",
-    "19 Dec",
-    "https://www.theguardian.com/world/2026/dec/19/trump-tells-south-korean-president-us-troops-will-be-pulled-unless-trade-deficit-reduced",
-    "Trump tells South Korean president US troops will be pulled unless trade deficit reduced"
-   ],
-   [
-    "Investing.com",
-    "19 Dec",
-    "https://www.investing.com/news/economy-news/trump-warns-of-troop-withdrawal-if-south-korea-fails-to-reach-trade-deal-5096130",
-    "Trump warns of troop withdrawal if South Korea fails to reach trade deal"
-   ],
-   [
-    "Japan Times",
-    "19 Dec",
-    "https://www.japantimes.co.jp/news/2026/12/19/asia-pacific/politics/trump-us-troops-south-korea/",
-    "Trump threatens to pull U.S. troops from South Korea over trade deficit"
    ],
    [
     "Fox News",
     "19 Dec",
-    "https://www.foxnews.com/world/trump-threatens-pull-us-troops-south-korea-trade-military-costs",
-    "Trump threatens to pull US troops from South Korea over trade and military costs"
+    "https://www.foxnews.com/world/romanian-president-blames-russia-black-sea-drone-strikes-warns-wider-war-europe",
+    "Romanian president blames Russia for Black Sea drone strikes, warns of wider war against Europe"
    ],
    [
-    "South China Morning Post",
+    "ABC News (US)",
     "19 Dec",
-    "https://www.scmp.com/news/asia/east-asia/article/3378696/trump-ties-future-us-troops-south-korea-trade-deficit",
-    "Trump ties future of US troops in South Korea to trade deficit"
+    "https://abcnews.com/International/wireStory/romanian-president-blames-russia-drone-attacks-3-ships-139059914",
+    "Romanian president blames Russia for drone attacks on 3 ships in Black Sea"
    ],
    [
-    "The Journal",
+    "Daily Mail",
     "19 Dec",
-    "https://www.thejournal.ie/trump-south-korea-troop-threat-7264331-Dec2026/",
-    "Trump threatens to pull troops from South Korea unless trade deal agreed"
-   ],
-   [
-    "CNBC",
-    "19 Dec",
-    "https://www.cnbc.com/2026/12/19/trump-presses-south-korea-on-trade-gap-troop-costs-at-summit.html",
-    "Trump presses South Korea on trade gap, troop costs at summit"
-   ],
-   [
-    "Euronews",
-    "19 Dec",
-    "https://www.euronews.com/2026/12/19/trump-threatens-to-withdraw-us-troops-from-south-korea-over-trade-and-defence-costs",
-    "Trump threatens to withdraw US troops from South Korea over trade and defence costs"
-   ],
-   [
-    "End Time Headlines",
-    "19 Dec",
-    "https://endtimeheadlines.org/2026/12/trump-threatens-to-pull-us-troops-from-south-korea-over-trade-and-military-costs/",
-    "Trump threatens to pull US troops from South Korea over trade and military costs"
-   ],
-   [
-    "Military.com",
-    "19 Dec",
-    "https://www.military.com/video/trump-threatens-to-pull-us-troops-from-south-korea-unless-trade-deal-is-reached",
-    "Trump Threatens to Pull US Troops from South Korea Unless Trade Deal Is Reached"
-   ]
-  ],
-  "chief-visits-eastern-congo-urge-truce-ebola": [
-   [
-    "End Time Headlines",
-    "17 Dec",
-    "https://endtimeheadlines.org/2026/12/ebola-outbreak-advances-toward-megacity-of-17-million-as-officials-race-to-contain-spread/",
-    "Ebola Outbreak Advances Toward Megacity Of 17 MILLION As Officials Race to Contain Spread"
-   ],
-   [
-    "The New York Times",
-    "17 Dec",
-    "https://www.nytimes.com/2026/12/17/world/africa/ebola-outbreak-congo-kinshasa.html",
-    "Ebola Outbreak in Congo Threatens Major City as Nightmare Scenario Looms"
-   ],
-   [
-    "Medical Xpress",
-    "18 Dec",
-    "https://medicalxpress.com/news/2026-12-ebola-survey-drc-reveals-people.html",
-    "Ebola survey in DRC reveals what people know and who they trust with their lives"
-   ],
-   [
-    "The Hindu",
-    "18 Dec",
-    "https://www.thehindu.com/news/international/who-chief-arrives-in-congo-to-push-for-truce-among-rebels-disrupting-ebola-response/article71830497.ece",
-    "WHO chief arrives in Congo to push for truce among rebels disrupting Ebola response"
-   ],
-   [
-    "PBS NewsHour",
-    "18 Dec",
-    "https://www.pbs.org/newshour/show/congo-races-to-contain-ebola-as-outbreak-nears-city-of-17-million",
-    "Congo races to contain Ebola as outbreak nears city of 17 million"
-   ],
-   [
-    "Bloomberg",
-    "19 Dec",
-    "https://www.bloomberg.com/news/articles/2026-12-19/imf-boosts-congo-loan-programs-by-530-million-to-fight-ebola",
-    "IMF Boosts Congo Loan Programs by $530 Million to Fight Ebola"
-   ],
-   [
-    "The West Australian",
-    "19 Dec",
-    "https://thewest.com.au/news/health/who-chief-seeks-truce-as-ebola-outbreak-worsens-c-23322071",
-    "WHO chief seeks truce as Ebola outbreak worsens"
-   ],
-   [
-    "Washington's Top News (WTOP)",
-    "19 Dec",
-    "https://wtop.com/world/2026/12/who-chief-arrives-in-eastern-congo-to-push-for-truce-as-violence-hampers-ebola-response/",
-    "WHO chief arrives in eastern Congo to push for truce as violence hampers Ebola response"
-   ],
-   [
-    "Toledo Blade",
-    "19 Dec",
-    "https://www.toledoblade.com/news/medical/2026/12/19/who-chief-arrives-in-eastern-congo-to-push-for-truce-as-violence-hampers-ebola-response/stories/20261219084",
-    "WHO chief arrives in eastern Congo to push for truce as violence hampers Ebola response"
+    "https://www.dailymail.com/news/article-16382673/Romanian-shoots-Russian-drone-Black-Sea.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+    "Romanian fighter jet shoots down Russian drone over Black Sea"
    ]
   ],
   "elizabeth-holmes-seeks-overturn-fraud-conviction-citing": [
@@ -2294,12 +2279,6 @@ window.DAYBREAK = {
     "Elizabeth Holmes launches new bid for prison release"
    ],
    [
-    "WFLA - Tampa Bay",
-    "18 Dec",
-    "https://www.wfla.com/news/national/elizabeth-holmes-seeks-prison-release-by-alleging-the-jury-didnt-see-everything-related-to-her-case/",
-    "Elizabeth Holmes seeks prison release by alleging the jury didn’t see everything related to her case"
-   ],
-   [
     "The Globe and Mail",
     "18 Dec",
     "https://www.theglobeandmail.com/world/article-theranos-founder-elizabeth-holmes-seeks-prison-release/",
@@ -2330,16 +2309,102 @@ window.DAYBREAK = {
     "Elizabeth Holmes’ latest attempt to get out of prison comes down to this ‘critical data’"
    ],
    [
-    "Daily Caller",
+    "Citizen Free Press",
     "18 Dec",
-    "https://dailycaller.com/2026/12/18/elizabeth-holmes-department-justice-fraud-theranos",
-    "Elizabeth Holmes Claims To Have Receipts That Feds Railroaded Her In Fraud Conviction"
+    "https://citizenfreepress.com/breaking/elizabeth-holmes-files-motion-to-vacate-conviction/",
+    "Elizabeth Holmes files motion to vacate conviction."
    ],
    [
-    "Slashdot",
+    "We Got This Covered",
+    "19 Dec",
+    "https://wegotthiscovered.com/news/elizabeth-holmes-lawyers-say-prosecutors-called-theranos-data-lost-or-even-destroyed-but-28-million-files-were-sitting-on-a-cloud-platform/",
+    "Elizabeth Holmes’ lawyers say prosecutors called Theranos’ data ‘lost, or even destroyed,’ but 28 million files were sitting on a cloud platform"
+   ]
+  ],
+  "trump-threatens-withdraw-u-troops-south-korea": [
+   [
+    "The Hindu",
     "18 Dec",
-    "https://yro.slashdot.org/story/26/12/18/1717207/elizabeth-holmes-seeks-to-overturn-theranos-fraud-conviction?utm_source=rss1.0mainlinkanon&utm_medium=feed",
-    "Elizabeth Holmes Seeks To Overturn Theranos Fraud Conviction"
+    "https://www.thehindu.com/news/international/trump-threatens-to-pull-us-troops-from-south-korea-unless-two-countries-reach-deal-on-trade/article71832965.ece",
+    "Trump threatens to pull U.S. troops from South Korea unless two countries reach deal on trade"
+   ],
+   [
+    "The Straits Times",
+    "18 Dec",
+    "https://www.straitstimes.com/world/united-states/trump-threatens-to-pull-troops-from-south-korea-unless-seoul-pays-more",
+    "Trump presses South Korea on trade gap, troop costs at summit"
+   ],
+   [
+    "Hindustan Times",
+    "18 Dec",
+    "https://www.hindustantimes.com/world-news/us-news/trump-warns-he-could-withdraw-us-troops-from-south-korea-if-no-trade-defense-deal-is-reached-101797633052951.html",
+    "Trump warns he could withdraw US troops from South Korea if no trade, defense deal is reached"
+   ],
+   [
+    "Bloomberg",
+    "18 Dec",
+    "https://www.bloomberg.com/news/articles/2026-12-18/trump-threatens-to-withdraw-troops-from-korea-over-trade-deficit",
+    "Trump Threatens to Withdraw Troops From Korea Over Trade Deficit"
+   ],
+   [
+    "The Guardian",
+    "19 Dec",
+    "https://www.theguardian.com/world/2026/dec/19/trump-tells-south-korean-president-us-troops-will-be-pulled-unless-trade-deficit-reduced",
+    "Trump tells South Korean president US troops will be pulled unless trade deficit reduced"
+   ],
+   [
+    "Japan Times",
+    "19 Dec",
+    "https://www.japantimes.co.jp/news/2026/12/19/asia-pacific/politics/trump-us-troops-south-korea/",
+    "Trump threatens to pull U.S. troops from South Korea over trade deficit"
+   ],
+   [
+    "Fox News",
+    "19 Dec",
+    "https://www.foxnews.com/world/trump-threatens-pull-us-troops-south-korea-trade-military-costs",
+    "Trump threatens to pull US troops from South Korea over trade and military costs"
+   ],
+   [
+    "South China Morning Post",
+    "19 Dec",
+    "https://www.scmp.com/news/asia/east-asia/article/3378696/trump-ties-future-us-troops-south-korea-trade-deficit",
+    "Trump ties future of US troops in South Korea to trade deficit"
+   ],
+   [
+    "Dawn",
+    "19 Dec",
+    "https://www.dawn.com/news/2052333/trump-threatens-to-pull-troops-from-south-korea-presses-seoul-on-trade-gap",
+    "Trump threatens to pull troops from South Korea, presses Seoul on trade gap"
+   ],
+   [
+    "The Journal",
+    "19 Dec",
+    "https://www.thejournal.ie/trump-south-korea-troop-threat-7264331-Dec2026/",
+    "Trump threatens to pull troops from South Korea unless trade deal agreed"
+   ],
+   [
+    "CNBC",
+    "19 Dec",
+    "https://www.cnbc.com/2026/12/19/trump-presses-south-korea-on-trade-gap-troop-costs-at-summit.html",
+    "Trump presses South Korea on trade gap, troop costs at summit"
+   ],
+   [
+    "Euronews",
+    "19 Dec",
+    "https://www.euronews.com/2026/12/19/trump-threatens-to-withdraw-us-troops-from-south-korea-over-trade-and-defence-costs",
+    "Trump threatens to withdraw US troops from South Korea over trade and defence costs"
+   ],
+   [
+    "End Time Headlines",
+    "19 Dec",
+    "https://endtimeheadlines.org/2026/12/trump-threatens-to-pull-us-troops-from-south-korea-over-trade-and-military-costs/",
+    "Trump threatens to pull US troops from South Korea over trade and military costs"
+   ],
+   [
+    "Military.com",
+    "19 Dec",
+    "https://www.military.com/video/trump-threatens-to-pull-us-troops-from-south-korea-unless-trade-deal-is-reached",
+    "Trump Threatens to Pull US Troops from South Korea Unless Trade Deal Is Reached"
    ]
   ],
   "nyc-passes-mamdani-backed-delivery-bill-expected": [
@@ -2410,180 +2475,164 @@ window.DAYBREAK = {
     "NYC law, which Amazon says will cost customers, has many New Yorkers concerned, including Jews"
    ],
    [
-    "WPIX 11",
+    "NewsNation",
     "19 Dec",
-    "https://pix11.com/news/politics/pixonpolitics/delivery-safety-act-what-is-means-for-amazon-their-workers-in-nyc/",
-    "'Delivery Safety Act': what is means for Amazon, their workers in NYC"
+    "https://www.newsnationnow.com/business/nyc-delivery-protection-act-law-amazon-ups/",
+    "Amazon warns NYC delivery law could cost 5,000 jobs, add $5 per order"
    ]
   ],
-  "house-ethics-committee-refers-rep-cory-mills": [
+  "smart-people-saying-howard-lutnicks-senate-grilling": [
    [
-    "Politico",
+    "Washington Post",
     "17 Dec",
-    "https://www.politico.com/live-updates/2026/12/17/congress/house-ethics-andy-ogles-campaign-finance-01218835",
-    "Ethics Committee refers Ogles to DOJ in campaign finance probe"
+    "https://www.washingtonpost.com/business/2026/12/17/lutnick-defend-role-nvidia-scandal/",
+    "Lutnick lays blame over Nvidia scandal elsewhere as senators demand answers"
    ],
    [
-    "ABC News (US)",
-    "18 Dec",
-    "https://abcnews.com/Politics/house-ethics-committee-sends-criminal-referral-substantial-evidence/story?id=139022221",
-    "House Ethics Committee sends criminal referral to DOJ from Rep. Ogles investigation"
-   ],
-   [
-    "Political Wire",
-    "18 Dec",
-    "https://politicalwire.com/2026/12/17/andy-ogles-faces-criminal-referral-after-taking-the-fifth/",
-    "Andy Ogles Faces Criminal Referral After Taking the Fifth"
-   ],
-   [
-    "The Hill",
-    "18 Dec",
-    "https://thehill.com/homenews/house/6289877-ogles-ethics-doj-referral/",
-    "House Ethics panel refers Ogles to DOJ for ‘misreporting’ campaign finances"
-   ],
-   [
-    "Axios",
-    "18 Dec",
-    "https://www.axios.com/2026/12/18/cory-mills-house-ethics-doj-misconduct",
-    "House Ethics refers Cory Mills to DOJ after sweeping misconduct probe"
-   ],
-   [
-    "WOFL Fox 35 Orlando",
-    "19 Dec",
-    "https://www.fox35orlando.com/news/house-ethics-committee-refers-rep-cory-mills-department-justice",
-    "House Ethics Committee refers Rep. Cory Mills to Department of Justice for prosecution"
-   ],
-   [
-    "The Bulwark",
-    "19 Dec",
-    "https://www.thebulwark.com/p/the-sickening-details-of-cory-mills",
-    "The Sickening Details of Cory Mills’ Relationship With a Staffer’s Daughter"
-   ],
-   [
-    "Hindustan Times",
-    "19 Dec",
-    "https://www.hindustantimes.com/world-news/us-news/house-ethics-refers-gop-rep-cory-mills-for-criminal-probe-over-450-000-in-cash-deposits-101797643831610.html",
-    "House Ethics refers GOP Rep. Cory Mills for criminal probe over $450,000 in cash deposits"
-   ],
-   [
-    "Daily Mail",
-    "19 Dec",
-    "https://www.dailymail.com/news/article-16381393/House-Ethics-Committee-refers-GOP-Rep-Cory-Mills-criminal-probe-450-000-unexplained-cash-deposits.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-    "House Ethics Committee refers GOP Rep Cory Mills for criminal probe over $450,000 in unexplained cash deposits"
-   ]
-  ],
-  "research-questions-whether-star-bethlehem-real-astronomical": [
-   [
-    "404 Media",
+    "The Atlantic",
     "17 Dec",
-    "https://www.404media.co/christmas-story-astronomical-objects-study/",
-    "A Physicist Investigated the Christmas Story by Simulating Millions of Astronomical Objects. This Is What He Found."
+    "https://www.theatlantic.com/national-security/2026/12/howard-lutnick-senate-hearing-commerce/689822/?utm_source=feed",
+    "Howard Lutnick Might Have Just Saved His Job"
    ],
    [
-    "Phys.org",
+    "France 24",
     "17 Dec",
-    "https://phys.org/news/2026-12-star-bethlehem-real.html",
-    "The Star of Bethlehem may not have been a real star"
-   ],
-   [
-    "Live Science",
-    "17 Dec",
-    "https://www.livescience.com/space/biblical-star-of-bethlehem-couldnt-have-been-a-real-object-physicist-claims-but-not-everyone-is-convinced",
-    "Astronomer searches for true source of biblical 'Star of Bethlehem' in study of 1.5 billion orbits"
-   ],
-   [
-    "Daily Mail",
-    "18 Dec",
-    "https://www.dailymail.com/sciencetech/article-16376435/Star-Bethlehem-NOT-real-Description-Bible.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-    "The Star of Bethlehem was NOT a real object: Description in the Bible does not match the movements of any natural celestial structure, scientists say"
-   ],
-   [
-    "Space.com",
-    "18 Dec",
-    "https://www.space.com/astronomy/stars/the-star-of-bethlehem-may-not-have-been-a-star-at-all-or-any-other-cosmic-object",
-    "The Star of Bethlehem may not have been a star at all — or any other cosmic object"
-   ],
-   [
-    "End Time Headlines",
-    "19 Dec",
-    "https://endtimeheadlines.org/2026/12/star-of-bethlehem-in-the-bible-does-not-match-the-movements-of-any-natural-celestial-structure/",
-    "Star of Bethlehem in the Bible does not match the movements of any natural celestial structure"
-   ]
-  ],
-  "german-states-approve-review-possible-ban-far": [
-   [
-    "Politico Europe",
-    "18 Dec",
-    "https://www.politico.eu/article/german-states-approve-step-toward-a-possible-ban-of-far-right-afd-intensifying-long-running-debate/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
-    "German states approve step toward possible ban of far-right AfD"
-   ],
-   [
-    "The Guardian",
-    "18 Dec",
-    "https://www.theguardian.com/world/2026/dec/18/german-states-working-group-ban-the-afd",
-    "German states appoint working group to examine possible AfD ban"
-   ],
-   [
-    "Sky News",
-    "18 Dec",
-    "https://news.sky.com/story/german-states-back-motion-which-could-lead-to-ban-of-far-right-afd-party-13625362",
-    "German states back motion which could lead to ban of far-right AfD party"
+    "https://www.france24.com/en/tv-shows/business/20261217-lutnick-grilled-in-us-senate-over-nvidia-scandal",
+    "Lutnick grilled in US Senate over Nvidia scandal"
    ],
    [
     "The New York Times",
-    "18 Dec",
-    "https://www.nytimes.com/2026/12/18/world/europe/germany-afd-far-right.html",
-    "German States Vote to Explore a Ban on the Far-Right AfD Party"
+    "17 Dec",
+    "https://www.nytimes.com/2026/12/17/technology/lutnick-testimony-nvidia-chip-sales-china.html",
+    "Lutnick Obfuscates Over Ways Megaspeed Was Blocked From Chips"
    ],
    [
-    "Haaretz",
+    "The Wall Street Journal",
+    "17 Dec",
+    "https://www.wsj.com/politics/policy/defiant-lutnick-dodges-blame-in-senate-showdown-over-nvidia-chips-34a5e424?mod=pls_whats_news_us_business_f",
+    "Defiant Lutnick Dodges Blame in Senate Showdown over Nvidia Chips"
+   ],
+   [
+    "BBC News",
+    "17 Dec",
+    "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss",
+    "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing"
+   ],
+   [
+    "The Hill",
+    "17 Dec",
+    "https://thehill.com/homenews/administration/6289629-senate-hears-lutnick-nvidia-chip-smuggling/",
+    "Lutnick deflected blame for Nvidia’s chip scandal. Here is who he said was responsible"
+   ],
+   [
+    "The Bulwark",
     "18 Dec",
-    "https://www.haaretz.com/world-news/europe/2026-12-18/ty-article/german-upper-house-backs-review-that-could-lead-to-afd-ban/000001a2-8a86-de99-a1bb-8effe7dd0000",
-    "German upper house backs review that could lead to AfD ban"
+    "https://www.thebulwark.com/p/howard-lutnick-throws-the-entire",
+    "Howard Lutnick Throws the Entire Trump Cabinet Under the Bus (w/ Sam Stein)"
+   ],
+   [
+    "SiliconANGLE",
+    "18 Dec",
+    "https://siliconangle.com/2026/12/17/lawmakers-press-howard-lutnick-over-failures-to-prevent-nvidia-chip-smuggling-calling-for-his-resignation/",
+    "Lawmakers press Howard Lutnick on failures to prevent Nvidia chip smuggling, calling for his resignation"
+   ],
+   [
+    "RTÉ News",
+    "18 Dec",
+    "https://www.rte.ie/news/business/2026/1218/1603338-lutnick-deflects-blame-for-nvidia-scandal/",
+    "US Commerce Secretary Lutnick deflects blame for Nvidia"
+   ],
+   [
+    "Decrypt",
+    "18 Dec",
+    "https://decrypt.co/385359/lutnick-expects-indictment-very-soon-for-alice-huang-woman-at-center-of-nvidia-scandal",
+    "Lutnick Expects Indictment 'Very Soon' for Alice Huang, Woman at Center of Nvidia Scandal"
+   ],
+   [
+    "Naked Capitalism",
+    "18 Dec",
+    "https://www.nakedcapitalism.com/2026/12/commerce-secretary-howard-lutnick-flails-about-in-senate-hearing-as-kennedy-warren-and-others-call-for-resignation.html",
+    "Commerce Secretary Howard Lutnick Flails About in Senate Hearing as Kennedy, Warren and Others Call for Resignation"
+   ],
+   [
+    "Tom's Hardware",
+    "18 Dec",
+    "https://www.tomshardware.com/tech-industry/policy/senate-summons-nvidia-board-members-and-general-counsel-in-chip-smuggling-probe-bis-boss-jeffrey-kessler-also-called-to-give-testimony",
+    "Senate calls on Nvidia board members and general counsel to testify in China AI chip smuggling probe"
+   ],
+   [
+    "WAGA - Fox 5 - Atlanta",
+    "18 Dec",
+    "https://www.fox5atlanta.com/news/lutnick-grilled-sen-warnock-over-nvidia-chips-china",
+    "Lutnick grilled by Sen. Warnock over Nvidia chips and China"
+   ],
+   [
+    "Fox News",
+    "18 Dec",
+    "https://www.foxnews.com/tech/fox-news-ai-newsletter-residents-told-stock-key-supplies",
+    "Fox News AI Newsletter: Residents told to stock up on key supplies"
+   ],
+   [
+    "Slashdot",
+    "18 Dec",
+    "https://yro.slashdot.org/story/26/12/18/1759235/lutnick-rejects-blame-for-nvidia-chip-smuggling-to-china-in-fiery-hearing?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+    "Lutnick Rejects Blame For Nvidia Chip Smuggling to China In Fiery Hearing"
+   ],
+   [
+    "CNBC",
+    "18 Dec",
+    "https://www.cnbc.com/2026/12/18/howard-lutnick-kalshi-odds-senate-hearing.html",
+    "Prediction market odds of Lutnick leaving Commerce fall after Senate hearing"
+   ]
+  ],
+  "senate-investigate-trump-led-u-war-iran": [
+   [
+    "The Express Tribune",
+    "18 Dec",
+    "https://tribune.com.pk/story/2646344/hormuz-shipping-comes-under-at-least-200-attacks-since-iran-war",
+    "US Senate will probe how Trump took US to war in Iran, senior lawmaker says"
    ],
    [
     "The Straits Times",
     "19 Dec",
-    "https://www.straitstimes.com/world/europe/german-states-vote-to-explore-a-ban-on-the-far-right-afd-party",
-    "German states vote to explore a ban on the far-right AfD party"
-   ]
-  ],
-  "rotherham-grooming-gangs-forced-child-victims-dig": [
+    "https://www.straitstimes.com/world/europe/us-senate-will-probe-how-trump-took-us-to-war-in-iran-senior-lawmaker-says",
+    "US Senate will probe how Trump took US to war in Iran, senior lawmaker says"
+   ],
    [
-    "Daily Mail",
-    "18 Dec",
-    "https://www.dailymail.com/news/article-16378629/Young-girl-captive-drugged-daily-grooming-gang-inquiry.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-    "Young girl was 'held captive and drugged daily by grooming gang for three or four years', inquiry hears"
+    "Economic Times",
+    "19 Dec",
+    "https://economictimes.indiatimes.com/news/international/world-news/us-senate-will-probe-how-trump-took-us-to-war-in-iran-senior-lawmaker-says-report/articleshow/136875105.cms",
+    "US Senate to probe how Trump took US to war in Iran"
+   ],
+   [
+    "Al-Monitor",
+    "19 Dec",
+    "https://www.al-monitor.com/originals/2026/12/exclusive-us-senate-will-probe-how-trump-took-us-war-iran-senior-lawmaker-says",
+    "Exclusive-US Senate will probe how Trump took US to war in Iran, senior lawmaker says"
+   ],
+   [
+    "CNBC",
+    "19 Dec",
+    "https://www.cnbc.com/2026/12/19/trump-senate-iran-war-investigation.html",
+    "Senate will probe how Trump took U.S. to war in Iran, senior lawmaker says"
    ],
    [
     "Hindustan Times",
-    "18 Dec",
-    "https://www.hindustantimes.com/world-news/held-captive-raped-repeatedly-grooming-gang-survivors-recount-years-of-abuse-at-uk-inquiry-101797595214423.html",
-    "‘Held captive, raped repeatedly’: Grooming gang survivors recount years of abuse at UK inquiry"
-   ],
-   [
-    "Yorkshire Post",
-    "18 Dec",
-    "https://www.yorkshirepost.co.uk/news/survivor-testimony-crucial-to-grooming-gangs-response-the-yorkshire-post-says-9516221",
-    "Survivor testimony crucial to grooming gangs response - The Yorkshire Post says"
-   ],
-   [
-    "Channel 4 News",
-    "18 Dec",
-    "https://www.channel4.com/news/rotherham-whistleblower-accuses-police-of-trying-to-silence-her",
-    "Rotherham whistleblower accuses police of trying to silence her"
-   ],
-   [
-    "New Statesman",
     "19 Dec",
-    "https://www.newstatesman.com/politics/uk-politics/2026/12/the-shadow-hanging-over-the-grooming-gangs-inquiry",
-    "The shadow hanging over the grooming gangs inquiry"
+    "https://www.hindustantimes.com/world-news/us-news/us-senate-will-probe-into-trumps-decision-to-enter-iran-war-says-senior-lawmaker-101797685373318.html",
+    "US Senate will probe into Trump's decision to enter Iran war, says senior lawmaker"
    ],
    [
-    "GB News",
+    "NewsNation",
     "19 Dec",
-    "https://www.gbnews.com/news/grooming-gangs-rotherham-child-victims-dig-graves-inquiry-told",
-    "Rotherham grooming gangs forced child victims to 'dig their own graves', inquiry told"
+    "https://www.newsnationnow.com/politics/senate-democrats-investigate-trump-iran-war-chris-coons/",
+    "Senate Democrats plan investigation into Trump's decision to start Iran war"
+   ],
+   [
+    "NDTV",
+    "19 Dec",
+    "https://www.ndtv.com/world-news/us-senate-to-probe-how-donald-trump-got-into-war-with-iran-report-12488581#publisher=newsstand",
+    "US Senate To Probe How Trump Got Into War With Iran: Report"
    ]
   ]
  },
@@ -2592,12 +2641,12 @@ window.DAYBREAK = {
   "dateLabel": "Saturday 19 December 2026",
   "range": "17–20 Dec",
   "rangeLong": "17–20 December 2026",
-  "lastRun": "19 Dec 2026, 17:49",
+  "lastRun": "19 Dec 2026, 21:59",
   "digest": [
-   "Who’s to blame for the Nvidia scandal? According to Howard Lutnick, it’s not Howard Lutnick (Fast Company)",
-   "Trump threatens to withdraw U.S. troops from South Korea over trade surplus and military costs (Fox News)",
-   "Romanian president blames Russia for drone strikes on ships in the Black Sea (KFGO - 790 AM - Fargo)",
-   "Three people die in Derry house fire as two others hospitalized for smoke inhalation (The Guardian)"
+   "France deploys 70,000 police as cost-of-living protests resume amid government bans (CityNews Toronto)",
+   "Secretary Marco Rubio announces potential deportation of Somali refugees without permanent residence status (KSTP-TV)",
+   "Three questions Andy Burnham must answer on Lords reform (Institute for Government)",
+   "Melania Trump demands Massie apologize for saying Epstein files contain ‘embarrassing’ details about first lad (Washington Examiner)"
   ],
   "generated": "automatic",
   "articlePolicy": "source-based-v1",
