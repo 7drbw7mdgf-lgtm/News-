@@ -1,0 +1,3067 @@
+{
+ "TOPICS": [
+  {
+   "id": "uk",
+   "label": "UK"
+  },
+  {
+   "id": "world",
+   "label": "World"
+  },
+  {
+   "id": "science",
+   "label": "Science"
+  },
+  {
+   "id": "tech",
+   "label": "Tech"
+  },
+  {
+   "id": "business",
+   "label": "Business"
+  },
+  {
+   "id": "finance",
+   "label": "Finance"
+  }
+ ],
+ "CATS": {
+  "uk": {
+   "label": "UK news",
+   "topic": "uk"
+  },
+  "world": {
+   "label": "World news",
+   "topic": "world"
+  },
+  "science": {
+   "label": "Science",
+   "topic": "science"
+  },
+  "tech": {
+   "label": "Tech",
+   "topic": "tech"
+  },
+  "business": {
+   "label": "Business",
+   "topic": "business"
+  }
+ },
+ "CATALOG": [
+  [
+   "telegraph",
+   "The Telegraph",
+   "uk",
+   true
+  ],
+  [
+   "bbc",
+   "BBC News",
+   "uk",
+   false
+  ],
+  [
+   "guardian",
+   "The Guardian",
+   "uk",
+   false
+  ],
+  [
+   "times",
+   "The Times",
+   "uk",
+   true
+  ],
+  [
+   "independent",
+   "The Independent",
+   "uk",
+   false
+  ],
+  [
+   "sky",
+   "Sky News",
+   "uk",
+   false
+  ],
+  [
+   "reuters",
+   "Reuters",
+   "world",
+   false
+  ],
+  [
+   "ap",
+   "Associated Press",
+   "world",
+   false
+  ],
+  [
+   "nyt",
+   "The New York Times",
+   "world",
+   true
+  ],
+  [
+   "politico",
+   "Politico Europe",
+   "world",
+   false
+  ],
+  [
+   "economist",
+   "The Economist",
+   "business",
+   true
+  ],
+  [
+   "ft",
+   "Financial Times",
+   "business",
+   true
+  ],
+  [
+   "bloomberg",
+   "Bloomberg",
+   "business",
+   true
+  ],
+  [
+   "wsj",
+   "The Wall Street Journal",
+   "business",
+   true
+  ],
+  [
+   "newscientist",
+   "New Scientist",
+   "science",
+   true
+  ],
+  [
+   "naturenews",
+   "Nature News",
+   "science",
+   false
+  ],
+  [
+   "stat",
+   "STAT",
+   "science",
+   false
+  ],
+  [
+   "ars",
+   "Ars Technica",
+   "tech",
+   false
+  ],
+  [
+   "verge",
+   "The Verge",
+   "tech",
+   false
+  ],
+  [
+   "wired",
+   "Wired",
+   "tech",
+   true
+  ]
+ ],
+ "LEAN": {
+  "L": [
+   "Left",
+   "Left"
+  ],
+  "LL": [
+   "Lean left",
+   "Left-Center"
+  ],
+  "C": [
+   "Centre",
+   "Least Biased"
+  ],
+  "LR": [
+   "Lean right",
+   "Right-Center"
+  ],
+  "R": [
+   "Right",
+   "Right"
+  ],
+  "S": [
+   "Science",
+   "Pro-Science (not rated left–right)"
+  ],
+  "P": [
+   "Primary",
+   "Primary source, not a news outlet"
+  ],
+  "NR": [
+   "Unrated",
+   "No Media Bias/Fact Check rating found"
+  ],
+  "NC": [
+   "Unchecked",
+   "Rating not looked up yet"
+  ]
+ },
+ "FOLLOWED": [
+  {
+   "name": "BBC News",
+   "topic": "uk"
+  },
+  {
+   "name": "The Guardian",
+   "topic": "uk"
+  },
+  {
+   "name": "Sky News",
+   "topic": "uk"
+  },
+  {
+   "name": "The Telegraph",
+   "topic": "uk"
+  },
+  {
+   "name": "Daily Mail",
+   "topic": "uk"
+  },
+  {
+   "name": "ITV News",
+   "topic": "uk"
+  },
+  {
+   "name": "RTÉ News",
+   "topic": "uk"
+  },
+  {
+   "name": "Financial Times",
+   "topic": "finance"
+  },
+  {
+   "name": "The Economist",
+   "topic": "finance"
+  },
+  {
+   "name": "CNBC",
+   "topic": "finance"
+  },
+  {
+   "name": "City AM",
+   "topic": "finance"
+  },
+  {
+   "name": "The New York Times",
+   "topic": "world"
+  },
+  {
+   "name": "NPR",
+   "topic": "world"
+  },
+  {
+   "name": "Fox News",
+   "topic": "world"
+  },
+  {
+   "name": "Al Jazeera English",
+   "topic": "world"
+  },
+  {
+   "name": "France 24",
+   "topic": "world"
+  },
+  {
+   "name": "DW News",
+   "topic": "world"
+  },
+  {
+   "name": "Politico Europe",
+   "topic": "world"
+  },
+  {
+   "name": "Euronews",
+   "topic": "world"
+  },
+  {
+   "name": "South China Morning Post",
+   "topic": "world"
+  },
+  {
+   "name": "Nature News",
+   "topic": "science"
+  },
+  {
+   "name": "New Scientist",
+   "topic": "science"
+  },
+  {
+   "name": "ScienceDaily",
+   "topic": "science"
+  },
+  {
+   "name": "TechCrunch",
+   "topic": "tech"
+  },
+  {
+   "name": "The Verge",
+   "topic": "tech"
+  },
+  {
+   "name": "Ars Technica",
+   "topic": "tech"
+  }
+ ],
+ "STORIES": [
+  {
+   "id": "smart-people-saying-howard-lutnicks-senate-grilling",
+   "topic": "tech",
+   "source": "Slashdot",
+   "time": "18 Dec",
+   "url": "https://yro.slashdot.org/story/26/12/18/1759235/lutnick-rejects-blame-for-nvidia-chip-smuggling-to-china-in-fiery-hearing?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+   "headline": "Lutnick Rejects Blame For Nvidia Chip Smuggling to China In Fiery Hearing",
+   "summary": "Commerce Secretary Howard Lutnick faced bipartisan criticism in a Senate hearing for delaying the blacklist of Megaspeed, a Singaporean firm suspected of smuggling Nvidia AI chips to China.",
+   "points": [],
+   "publishedLabel": "18 Dec 2026",
+   "article": [
+    "Commerce Secretary Howard Lutnick faced bipartisan criticism in a Senate hearing for delaying the blacklist of Megaspeed, a Singaporean firm suspected of smuggling Nvidia AI chips to China. Lutnick blamed other Trump administration officials, supported a Justice Department probe into Nvidia CEO Jensen Huang, and claimed former Megaspeed chief Alice Huang—linked to an affair with Huang—would soon face formal U.S. charges. Lut's assertion that Alice Huang would be indicted 'very soon' was met with no confirmation from Attorney General Todd Blanche, who stated no such charges were known or pending. The top U.S. prosecutor clarified that no such charges existed and that any action would depend on the ongoing status of a potential investigation.",
+    "Howard Lutnick began his Senate testimony with a confident, friendly greeting to committee members, signaling early optimism about his role in chip export oversight. Lutnick dismissed allegations of inaction as 'fake news,' complained of unfair treatment, and shifted responsibility to other top administration officials, including the president. Critics remained unconvinced, holding him accountable for lapses in overseeing U.S. chip export controls amid the ongoing Nvidia chip smuggling controversy."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-19T05:18:48+00:00",
+   "articleSources": [
+    {
+     "name": "Slashdot",
+     "url": "https://yro.slashdot.org/story/26/12/18/1759235/lutnick-rejects-blame-for-nvidia-chip-smuggling-to-china-in-fiery-hearing?utm_source=rss1.0mainlinkanon&utm_medium=feed"
+    },
+    {
+     "name": "Fast Company",
+     "url": "https://www.fastcompany.com/91659218/whos-to-blame-for-the-nvidia-scandal-according-to-howard-lutnick-its-not-howard-lutnick?partner=rss&amp;utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=rss+fastcompany&amp;utm_content=rss"
+    }
+   ],
+   "location": {
+    "label": "Beijing, China",
+    "shortLabel": "Beijing",
+    "lat": 39.9042,
+    "lng": 116.4074
+   },
+   "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/2f1a/live/0af01aa0-f7cd-11f1-9602-df1e2a6c7f07.jpg",
+   "imageAlt": "Howard Lutnick looks towards his right and speaks while standing outside on a grey day, wearing a navy suit and tie.",
+   "imageCredit": "BBC News"
+  },
+  {
+   "id": "king-charles-expresses-concern-burnhams-plan-scrap",
+   "topic": "uk",
+   "source": "HuffPost UK",
+   "time": "17 Dec",
+   "url": "https://www.huffingtonpost.co.uk/entry/king-charles-concern-burnham-scrap-lords_uk_6b23f87fe4b0be1abaf178ae",
+   "headline": "King Charles Expresses Concern Over Burnham's Plan To Scrap House Of Lords",
+   "summary": "Buckingham Palace has indicated it is discussing constitutional reform with the government, raising questions about preserving the Lords’ experience and scrutiny.",
+   "points": [],
+   "publishedLabel": "17 Dec 2026",
+   "article": [
+    "Buckingham Palace has indicated it is discussing constitutional reform with the government, raising questions about preserving the Lords’ experience and scrutiny. A royal spokesperson asked how the House of Lords’ strengths, such as legislative expertise, would be protected in any reform.",
+    "In a 10-year plan presented to the House of Commons, Burnham said he wants every vote to count for the entire parliament, not just one chamber. The government’s 'Hope for Britain' plan states it cannot allow the House of Lords to continue into the 2030s, proposing a new senate based on next election votes. The new senate will be formed from votes cast for MPs in the next general election, marking a first-time scenario where voters elect both Houses of Parliament."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-19T05:17:42+00:00",
+   "articleSources": [
+    {
+     "name": "HuffPost UK",
+     "url": "https://www.huffingtonpost.co.uk/entry/king-charles-concern-burnham-scrap-lords_uk_6b23f87fe4b0be1abaf178ae"
+    },
+    {
+     "name": "Politics.co.uk",
+     "url": "https://www.politics.co.uk/2026/12/burnham-to-replace-house-of-lords-with-senate-of-the-nations-and-regions/"
+    }
+   ],
+   "location": {
+    "label": "Brussels, Belgium",
+    "shortLabel": "Brussels",
+    "lat": 50.8503,
+    "lng": 4.3517
+   },
+   "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/5cc2/live/d69890a0-fa26-11f1-857b-116d6e26972c.jpg",
+   "imageAlt": "Andy Burnham in an open necked blue shirt and dark suit jacket, holding notes for the speech he is making at an industrial venue",
+   "imageCredit": "BBC News"
+  },
+  {
+   "id": "nyc-passes-mamdani-backed-delivery-bill-expected",
+   "topic": "world",
+   "source": "American Wire News",
+   "time": "18 Dec",
+   "url": "https://americanwirenews.com/nyc-passes-mamdani-backed-delivery-bill-expected-to-hike-amazon-orders-by-5/",
+   "headline": "NYC passes Mamdani-backed delivery bill expected to hike Amazon orders by $5",
+   "summary": "The union-backed Delivery Protection Act, approved 41-8 by the City Council, imposes new rules on third-party delivery drivers and will be signed by Mayor Zohran Mamdani, who supports it.",
+   "points": [],
+   "publishedLabel": "18 Dec 2026",
+   "article": [
+    "The union-backed Delivery Protection Act, approved 41-8 by the City Council, imposes new rules on third-party delivery drivers and will be signed by Mayor Zohran Mamdani, who supports it.",
+    "New York City’s Delivery Protection Act restricts Amazon’s control over third-party delivery firms used for package delivery in the city. The City Council passed the bill targeting Amazon’s use of subcontracted drivers, a day after CEO Andy Jassy stated the company would likely move its delivery operations out of the city."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-19T05:24:18+00:00",
+   "articleSources": [
+    {
+     "name": "American Wire News",
+     "url": "https://americanwirenews.com/nyc-passes-mamdani-backed-delivery-bill-expected-to-hike-amazon-orders-by-5/"
+    },
+    {
+     "name": "GeekWire",
+     "url": "https://www.geekwire.com/2026/andy-jassy-says-amazon-will-likely-move-delivery-operations-out-of-nyc-if-bill-passes/"
+    }
+   ],
+   "location": {
+    "label": "Seattle, Washington, USA",
+    "shortLabel": "Seattle",
+    "lat": 47.6062,
+    "lng": -122.3321
+   },
+   "image": "https://i.guim.co.uk/img/media/3afb89cdfa4b7a5387c91c21642e40dede179a97/500_0_5000_4000/master/5000.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=02f2abca44695cdcfaf23f720b5478b7",
+   "imageAlt": "NYC passes Mamdani-backed delivery bill expected to hike Amazon orders by $5",
+   "imageCredit": "The Guardian"
+  },
+  {
+   "id": "five-takeaways-burnhams-10-plan",
+   "topic": "uk",
+   "source": "The Week UK",
+   "time": "17 Dec",
+   "url": "https://theweek.com/politics/five-takeaways-from-burnhams-10-year-plan",
+   "headline": "Five takeaways from Burnham’s 10-year plan",
+   "summary": "Andy Burnham released a 200-page 10-year plan aimed at ending trickle-down economics and restoring public control.",
+   "points": [],
+   "publishedLabel": "17 Dec 2026",
+   "article": [
+    "Andy Burnham released a 200-page 10-year plan aimed at ending trickle-down economics and restoring public control. The plan addresses UK-EU relations, AI, and social care, with some proposals facing criticism in the Commons and potential electoral challenges.",
+    "Burnham’s 10-year plan acknowledges climate change as a national security threat and commits to addressing it through climate resilience and planning reforms. Launched on 17 December, the plan includes measures to lower energy costs by reducing gas reliance, cutting transport expenses, and promoting nature-based solutions. It proposes ending new carbon capture and storage projects in favor of energy-efficient council homes and limiting environmental regulation of infrastructure. Despite recognizing climate threats, the plan lacks substantial new policies to reduce greenhouse gas emissions."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-19T05:20:39+00:00",
+   "articleSources": [
+    {
+     "name": "The Week UK",
+     "url": "https://theweek.com/politics/five-takeaways-from-burnhams-10-year-plan"
+    },
+    {
+     "name": "Carbon Brief",
+     "url": "https://www.carbonbrief.org/qa-what-andy-burnhams-uk-10-year-plan-means-for-climate-energy-and-nature"
+    }
+   ],
+   "location": {
+    "label": "London, UK",
+    "shortLabel": "London",
+    "lat": 51.5072,
+    "lng": -0.1276
+   },
+   "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/0bcb/live/bfe4c920-fa47-11f1-9e1b-4d8e13ed65dd.jpg",
+   "imageAlt": "Scaffolding around a partially built yellow brick house.",
+   "imageCredit": "BBC News"
+  },
+  {
+   "id": "trump-threatens-withdraw-u-troops-south-korea",
+   "topic": "world",
+   "source": "Fox News",
+   "time": "19 Dec",
+   "url": "https://www.foxnews.com/world/trump-threatens-pull-us-troops-south-korea-trade-military-costs",
+   "headline": "Trump threatens to withdraw U.S. troops from South Korea over trade and military costs",
+   "summary": "President Donald Trump warned that U.S. troops could be withdrawn from South Korea unless Seoul reduces its trade surplus and pays more for military protection.",
+   "points": [],
+   "publishedLabel": "19 Dec 2026",
+   "article": [
+    "President Donald Trump warned that U.S. troops could be withdrawn from South Korea unless Seoul reduces its trade surplus and pays more for military protection. At a Mar-a-Lago meeting with President Lee Jae Myung, Trump stated U.S. forces might be pulled from Korea if no trade or military cost agreement is reached. Trump emphasized the U.S. cannot allow a $90 billion trade deficit and insisted on compensation for military protection from South Korea. If no agreement is reached, Trump said the U.S. would have to withdraw its troops from the Korean Peninsula.",
+    "Trump warned Friday that U.S. troops could be pulled from South Korea if a trade and military cost deal isn't reached, citing a $90 billion U.S. trade deficit with South Korea during a summit at Mar-a-Lago. Trump claimed South Korea has received military protection for free over the years while maintaining a large trade surplus, prompting his push for a new agreement. He argued that the U.S. cannot continue funding South Korea's defense amid a significant trade deficit. Trump stated that South Korea has effectively received free military protection and has run massive deficits for the U.S."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-19T05:31:23+00:00",
+   "articleSources": [
+    {
+     "name": "Fox News",
+     "url": "https://www.foxnews.com/world/trump-threatens-pull-us-troops-south-korea-trade-military-costs"
+    },
+    {
+     "name": "The Korea Times",
+     "url": "https://www.koreatimes.co.kr/southkorea/politics/20261219/trump-threatens-to-pull-us-troops-from-korea-if-no-trade-deal-is-reached?utm_source=rss"
+    }
+   ],
+   "location": {
+    "label": "Seoul, South Korea",
+    "shortLabel": "Seoul",
+    "lat": 37.5665,
+    "lng": 126.978
+   },
+   "image": "https://static.foxnews.com/foxnews.com/content/uploads/2026/12/donald-trump-south-korea-troop-withdrawal-1.jpg",
+   "imageAlt": "Trump threatens to pull US troops from South Korea over trade deficit",
+   "imageCredit": "Fox News"
+  },
+  {
+   "id": "eisenkot-states-israel-withdraw-gaza-foreseeable-future",
+   "topic": "world",
+   "source": "Al-Monitor",
+   "time": "18 Dec",
+   "url": "https://www.al-monitor.com/originals/2026/12/eisenkot-says-israel-wont-leave-gaza-foreseeable-future",
+   "headline": "Eisenkot states Israel will not withdraw from Gaza for foreseeable future",
+   "summary": "Eisenkot, a former military leader, reaffirmed a hard stance on Hamas amid efforts to pursue a U.S.-led peace initiative, facing criticism from former Prime Minister Benjamin Netanyahu.",
+   "points": [],
+   "publishedLabel": "18 Dec 2026",
+   "article": [
+    "Eisenkot, a former military leader, reaffirmed a hard stance on Hamas amid efforts to pursue a U.S.-led peace initiative, facing criticism from former Prime Minister Benjamin Netanyahu.",
+    "Eisenkot stated on Friday that Israeli forces will not leave Gaza for a 'very long time' as the war has not yet succeeded in defeating Hamas, despite over three years of conflict. As part of a U.S.-led peace effort, Eisenkot has maintained a firm position on Hamas, drawing criticism from his predecessor Benjamin Netanyahu."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-19T05:31:57+00:00",
+   "articleSources": [
+    {
+     "name": "Al-Monitor",
+     "url": "https://www.al-monitor.com/originals/2026/12/eisenkot-says-israel-wont-leave-gaza-foreseeable-future"
+    },
+    {
+     "name": "Dawn",
+     "url": "https://www.dawn.com/news/2052174/eisenkot-says-israel-will-not-leave-gaza-for-foreseeable-future"
+    }
+   ],
+   "location": {
+    "label": "Jerusalem, Israel",
+    "shortLabel": "Israel",
+    "lat": 31.7683,
+    "lng": 35.2137
+   },
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/AP26146678092185-1795322791.jpg?resize=1920%2C1440",
+   "imageAlt": "Israeli military to remain in Gaza ‘a very long time’: Eisenkot",
+   "imageCredit": "Al Jazeera English"
+  },
+  {
+   "id": "secretary-marco-rubio-announces-potential-deportation-somali",
+   "topic": "world",
+   "source": "Political Wire",
+   "time": "19 Dec",
+   "url": "https://politicalwire.com/2026/12/18/rubio-clears-way-to-deport-somali-refugees/",
+   "headline": "Secretary Marco Rubio announces potential deportation of Somali refugees without permanent residence status",
+   "summary": "Secretary of State Marco Rubio has identified thousands of Somalis without permanent residence as a national security threat and may deport them, according to CBS News.",
+   "points": [],
+   "publishedLabel": "19 Dec 2026",
+   "article": [
+    "Secretary of State Marco Rubio has identified thousands of Somalis without permanent residence as a national security threat and may deport them, according to CBS News. Fox News reports that Somali refugees who have not integrated into American society face removal under a new order by Rubio.",
+    "The State Department confirmed Rubio made the decision Friday, enabling DHS to initiate removal proceedings for Somali refugees lacking lawful permanent resident status. Rubio’s decision states that Somali refugees without Green Cards present serious foreign policy risks, citing a persistent terrorist threat from Somalia’s territory where terrorists plan and operate from safe havens."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-19T05:32:22+00:00",
+   "articleSources": [
+    {
+     "name": "Political Wire",
+     "url": "https://politicalwire.com/2026/12/18/rubio-clears-way-to-deport-somali-refugees/"
+    },
+    {
+     "name": "MyNorthwest",
+     "url": "https://mynorthwest.com/national/rubio-determines-somali-refugees-without-permanent-residence-can-be-deported/4313830"
+    }
+   ],
+   "location": {
+    "label": "Washington, D.C., USA",
+    "shortLabel": "Washington, D.C.",
+    "lat": 38.9072,
+    "lng": -77.0369
+   },
+   "featured": false,
+   "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/09/c66afaea-3bf4-406f-add7-974536446934/thumbnail/1200x630/b1e7aaf5080b44806239f8cd5915a5c7/cbsn-fusion-rubio-takes-questions-after-year-end-remarks-thumbnail.jpg",
+   "imageAlt": "Secretary Marco Rubio announces potential deportation of Somali refugees without permanent residence status",
+   "imageCredit": "CBS News"
+  },
+  {
+   "id": "eu-slaps-tiktok-record-2-billion-fine",
+   "topic": "tech",
+   "source": "South China Morning Post",
+   "time": "17 Dec",
+   "url": "https://www.scmp.com/tech/big-tech/article/3378518/eu-slaps-tiktok-record-us2-billion-fine-over-alleged-addictive-design",
+   "headline": "EU slaps TikTok with record US$2 billion fine over alleged ‘addictive design’",
+   "summary": "The European Commission has fined TikTok €1.91 billion (US$2.04 billion) for alleged addictive features and inadequate user well-being assessments, with the company planning to appeal.",
+   "points": [],
+   "publishedLabel": "17 Dec 2026",
+   "article": [
+    "The European Commission has fined TikTok €1.91 billion (US$2.04 billion) for alleged addictive features and inadequate user well-being assessments, with the company planning to appeal. TikTok violated the Digital Services Act by failing to address risks from infinite scroll, autoplay, and other design elements that promote compulsive use, Brussels stated in a Thursday announcement.",
+    "The Commission referenced research linking 'addiction-like' usage to mental health issues such as loneliness, low self-esteem, and anxiety symptoms, though the scientific evidence remains inconclusive. Henna Virkkunen, the EU's top tech official, described TikTok's design as resembling a slot machine accessible to minors around the clock."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-19T05:23:42+00:00",
+   "articleSources": [
+    {
+     "name": "South China Morning Post",
+     "url": "https://www.scmp.com/tech/big-tech/article/3378518/eu-slaps-tiktok-record-us2-billion-fine-over-alleged-addictive-design"
+    },
+    {
+     "name": "Reason",
+     "url": "https://reason.com/2026/12/18/the-e-u-fines-tiktok-2-billion-for-being-too-addictive/"
+    }
+   ],
+   "location": {
+    "label": "Brussels, Belgium",
+    "shortLabel": "Brussels",
+    "lat": 50.8503,
+    "lng": 4.3517
+   },
+   "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/6a40/live/f452a7a0-fa19-11f1-83aa-1be806eb3ef7.jpg",
+   "imageAlt": "A hand holds a phone with the TikTok app showing on it against a yellow background",
+   "imageCredit": "BBC News"
+  },
+  {
+   "id": "breaking-down-poignant-ending-dune-part",
+   "topic": "world",
+   "source": "Time",
+   "time": "18 Dec",
+   "url": "https://time.com/article/2026/12/18/dune-part-three-ending-explained/",
+   "headline": "Breaking Down the Poignant Ending of Dune: Part Three",
+   "summary": "Zendaya plays Chani in Dune: Part Three, a film with spoilers warning from Warner Bros.",
+   "points": [],
+   "publishedLabel": "18 Dec 2026",
+   "article": [
+    "Zendaya plays Chani in Dune: Part Three, a film with spoilers warning from Warner Bros. Dune: Part Three, the final chapter of Denis Villeneuve's sci-fi saga, premiered in theaters nearly three years after Part Two's success. The film, based on Frank Herbert's Dune Messiah with major changes, jumps 19 years ahead to show Paul (Timothée Chalamet) as a paranoid, tyrannical ruler haunted by the 61 billion deaths from the war he led. Villeneue subverts the messiah trope, highlighting the dangers of absolute power and the corruption of charismatic leadership in Paul's final journey.",
+    "Dune: Part Three officially released on December 18, marking the end of the three-part cinematic saga."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-19T05:32:46+00:00",
+   "articleSources": [
+    {
+     "name": "Time",
+     "url": "https://time.com/article/2026/12/18/dune-part-three-ending-explained/"
+    },
+    {
+     "name": "E! News",
+     "url": "https://www.eonline.com/news/1438853/dune-part-three-ending-explained-does-paul-atreides-die?cmpid=rss-syndicate-genericrss-us-top_stories"
+    }
+   ],
+   "featured": false,
+   "image": "https://media.wired.com/photos/6b184c57aa20b95254e31068/191:100/w_1280,c_limit/Dune-is-Best-Kind-of-Fan-Fiction-Culture.jpg",
+   "imageAlt": "Breaking Down the Poignant Ending of Dune: Part Three",
+   "imageCredit": "Wired"
+  },
+  {
+   "id": "trump-indicates-possible-meeting-kim-jong-un",
+   "topic": "world",
+   "source": "The Korea Times",
+   "time": "19 Dec",
+   "url": "https://www.koreatimes.co.kr/southkorea/politics/20261219/trump-says-he-may-meet-kim-jong-un-next-year?utm_source=rss",
+   "headline": "Trump indicates possible meeting with Kim Jong-un next year",
+   "summary": "Trump stated he has a strong relationship with Kim Jong-un and believes a meeting will be scheduled at some point next year.",
+   "points": [],
+   "publishedLabel": "19 Dec 2026",
+   "article": [
+    "Trump stated he has a strong relationship with Kim Jong-un and believes a meeting will be scheduled at some point next year. Trump described the potential meeting as a positive development, saying it could take place at some point next year. Trump highlighted his good rapport with both Kim Jong-un and Chinese President Xi Jinping, calling it beneficial for South Korea.",
+    "President Donald Trump announced Friday that he plans to meet Kim Jong-un 'sometime next year,' marking their first face-to-face meeting in over seven years, during a summit with South Korean President Lee Jae Myung in Palm Beach, Florida. Trump made the comment while hosting Lee Jae Myung at his Florida club and noted he does not yet know the location of the meeting."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-19T05:33:09+00:00",
+   "articleSources": [
+    {
+     "name": "The Korea Times",
+     "url": "https://www.koreatimes.co.kr/southkorea/politics/20261219/trump-says-he-may-meet-kim-jong-un-next-year?utm_source=rss"
+    },
+    {
+     "name": "MyNorthwest",
+     "url": "https://mynorthwest.com/national/trump-says-a-meeting-will-be-scheduled-sometime-next-year-with-north-koreas-kim-jong-un/4313782"
+    }
+   ],
+   "location": {
+    "label": "Beijing, China",
+    "shortLabel": "Beijing",
+    "lat": 39.9042,
+    "lng": 116.4074
+   },
+   "featured": false,
+   "image": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-229230,resizemode-75,msid-136867408/news/international/world-news/trump-says-hell-meet-next-year-with-kim-jong-un-while-threatening-to-pull-troops-from-south-korea.jpg",
+   "imageAlt": "Trump indicates possible meeting with Kim Jong-un next year",
+   "imageCredit": "Economic Times"
+  },
+  {
+   "id": "ukraine-strikes-crimean-bridge-again-russian-authorities",
+   "topic": "world",
+   "source": "Politico Europe",
+   "time": "18 Dec",
+   "url": "https://www.politico.eu/article/ukraine-strikes-crimean-bridge-again-halting-traffic/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+   "headline": "Ukraine strikes Crimean Bridge again, Russian authorities say",
+   "summary": "Ukraine attacked the Crimean Bridge overnight, halting railway traffic on the crossing connecting occupied Crimea to Russia, according to Moscow’s installed governor.",
+   "points": [],
+   "publishedLabel": "18 Dec 2026",
+   "article": [
+    "Ukraine attacked the Crimean Bridge overnight, halting railway traffic on the crossing connecting occupied Crimea to Russia, according to Moscow’s installed governor. Sergei Aksyonov announced on Telegram that the enemy had struck the Crimean Bridge again, suspending traffic while emergency services operate. No details were given about the damage, and Ukrainian officials have not responded to the reported attack.",
+    "Train traffic was halted on the Kerch rail bridge after Ukrainian drones destroyed the parallel roadway last month, Moscow said. The attacks caused a temporary suspension of rail traffic, with initial reports indicating limited damage. Russia’s transport ministry confirmed rail services resumed after a brief halt, lasting only a few hours."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-19T05:33:32+00:00",
+   "articleSources": [
+    {
+     "name": "Politico Europe",
+     "url": "https://www.politico.eu/article/ukraine-strikes-crimean-bridge-again-halting-traffic/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
+    },
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/world/2026/dec/18/ukraine-fresh-drone-strike-kerch-bridge-annexed-crimea-russia"
+    }
+   ],
+   "location": {
+    "label": "Kyiv, Ukraine",
+    "shortLabel": "Ukraine",
+    "lat": 50.4501,
+    "lng": 30.5234
+   },
+   "featured": false,
+   "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/1aa6/live/9d822fb0-fab7-11f1-911a-e113cdce18ed.jpg",
+   "imageAlt": "An aerial satellite image shows a damaged section of the Kerch Bridge, which is surrounded by water. The road section of the bridge has collapsed, while the train section remains in place. Photo: 19 November 2026.",
+   "imageCredit": "BBC News"
+  },
+  {
+   "id": "japan-issues-megaquake-advisory-7-4-earthquake",
+   "topic": "world",
+   "source": "Washington's Top News (WTOP)",
+   "time": "19 Dec",
+   "url": "https://wtop.com/world/2026/12/a-quake-recording-magnitude-7-2-shakes-eastern-hokkaido-but-there-is-no-danger-of-a-tsunami-japans-weather-agency/",
+   "headline": "Japan issues 'megaquake' advisory after 7.4 earthquake off Hokkaido",
+   "summary": "A powerful offshore earthquake with a magnitude of 7.4 hit near Hokkaido on Friday, with no tsunami threat reported by Japan’s meteorological agency.",
+   "points": [],
+   "publishedLabel": "19 Dec 2026",
+   "article": [
+    "A powerful offshore earthquake with a magnitude of 7.4 hit near Hokkaido on Friday, with no tsunami threat reported by Japan’s meteorological agency. The Japan Meteorological Agency issued a 'megaquake' advisory for Hokkaido and six northeastern prefectures, advising residents to remain cautious for approximately one week. The quake occurred on Friday night off Hokkaido’s eastern coast, initially recorded at 7.2 magnitude and 40 kilometers deep near the Chishima or Kuril Trench.",
+    "A strong offshore earthquake measuring 7.4 struck near Hokkaido on Friday, with no tsunami risk confirmed by Japan’s meteorological agency. The Japan Meteorological Agency issued a 'megaquake' advisory for Hokkaido and six northeastern prefectures, urging residents to stay alert for about a week."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-19T05:34:28+00:00",
+   "articleSources": [
+    {
+     "name": "Washington's Top News (WTOP)",
+     "url": "https://wtop.com/world/2026/12/a-quake-recording-magnitude-7-2-shakes-eastern-hokkaido-but-there-is-no-danger-of-a-tsunami-japans-weather-agency/"
+    },
+    {
+     "name": "South China Morning Post",
+     "url": "https://www.scmp.com/news/asia/east-asia/article/3378690/japan-issues-week-long-megaquake-advisory-after-earthquake-hokkaido"
+    }
+   ],
+   "location": {
+    "label": "Moscow, Russia",
+    "shortLabel": "Russia",
+    "lat": 55.7558,
+    "lng": 37.6173
+   },
+   "featured": false,
+   "image": "https://images.euronews.com/articles/stories/10/04/09/48/1200x675_cmsv2_0e82de00-1514-534f-a16c-5210ed17770b-10040948.jpg",
+   "imageAlt": "Magnitude 7.2 earthquake strikes off northern Japan",
+   "imageCredit": "Euronews"
+  },
+  {
+   "id": "india-coal-mine-blast-kills-42-few",
+   "topic": "world",
+   "source": "KFGO - 790 AM - Fargo",
+   "time": "19 Dec",
+   "url": "https://kfgo.com/2026/12/18/hopes-fade-for-survivors-of-india-coal-mine-blast-with-42-dead/",
+   "headline": "India coal mine explosion kills 42; rescue efforts hampered by toxic gases",
+   "summary": "Rescuers' chances of finding survivors from a coal mine blast in eastern India are fading as teams face toxic gases and debris nearly a week after 42 workers died.",
+   "points": [],
+   "publishedLabel": "19 Dec 2026",
+   "article": [
+    "Rescuers' chances of finding survivors from a coal mine blast in eastern India are fading as teams face toxic gases and debris nearly a week after 42 workers died. Mine rescue teams are navigating a hazardous final stretch of the mine, where methane and carbon monoxide pose risks to both rescuers and trapped workers. Eastern Coalfields Ltd confirmed that rescue teams have reached areas believed to hold the remaining trapped workers.",
+    "Rescuers face up to five more days to reach the mine’s far end, with hopes of finding survivors diminishing as toxic gases continue to impede operations on the sixth day of the rescue mission. A 1.2km section of the mine passage is impassable due to carbon monoxide and methane, raising the risk of further explosions and complicating rescue efforts."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-19T05:36:30+00:00",
+   "articleSources": [
+    {
+     "name": "KFGO - 790 AM - Fargo",
+     "url": "https://kfgo.com/2026/12/18/hopes-fade-for-survivors-of-india-coal-mine-blast-with-42-dead/"
+    },
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/world/2026/dec/18/india-coal-mine-blast-explosion-dozens-killed-toxic-gases-rescue-mission"
+    }
+   ],
+   "location": {
+    "label": "New Delhi, India",
+    "shortLabel": "India",
+    "lat": 28.6139,
+    "lng": 77.209
+   },
+   "featured": false,
+   "image": "https://i.guim.co.uk/img/media/6f5cb54ce242c18c718a4720987d2b3427595f34/842_0_7200_5760/master/7200.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=ba7de2a679f1f6999080ace12434189d",
+   "imageAlt": "India coal mine blast kills 42, few hopes left for trapped workers",
+   "imageCredit": "The Guardian"
+  },
+  {
+   "id": "micron-slides-8-cyber-stocks-soar-p",
+   "topic": "finance",
+   "source": "Benzinga",
+   "time": "18 Dec",
+   "url": "https://www.benzinga.com/markets/equities/26/12/64306808/stock-market-today-micron-cybersecurity-sp500-best-two-days",
+   "headline": "Micron Slides 8%, Cyber Stocks Soar as S&P 500 Extends Rebound: Stock Market Today",
+   "summary": "Wall Street extended its rebound on Friday, with the S&P 500 on track for its best two-day gain in 2026, despite Micron's record quarter earnings.",
+   "points": [],
+   "publishedLabel": "18 Dec 2026",
+   "article": [
+    "Wall Street extended its rebound on Friday, with the S&P 500 on track for its best two-day gain in 2026, despite Micron's record quarter earnings. Investors shifted capital from memory chips to cybersecurity, software, and consumer stocks amid growing market volatility. Micron reported a $63.61 billion revenue and $39.93 adjusted earnings per share in its fiscal first quarter, both exceeding forecasts, and raised sales guidance to $68 billion. CEO Sanjay Mehrotra cited export controls, data center regulations, and financing issues as key headwinds for NAND chip demand, with gross margins expected to remain flat at 87%.",
+    "All S&P Global sectors posted gains, reflecting a general market shift toward riskier assets after Micron's earnings report. Micron's stock dropped as much as 11% during the trading day after its beat-and-raise earnings announcement, which was released after market close. Needham analyst Quinn Bolton maintained a Buy rating on Micron but lowered his 12-month target from $1,650 to $1,100, citing supply-demand imbalances and near-term headwinds."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-19T05:22:08+00:00",
+   "articleSources": [
+    {
+     "name": "Benzinga",
+     "url": "https://www.benzinga.com/markets/equities/26/12/64306808/stock-market-today-micron-cybersecurity-sp500-best-two-days"
+    },
+    {
+     "name": "Kiplinger",
+     "url": "https://www.kiplinger.com/investing/stocks/nasdaq-rises-again-while-micron-gets-mauled-stock-market-today"
+    }
+   ],
+   "location": {
+    "label": "Beijing, China",
+    "shortLabel": "Beijing",
+    "lat": 39.9042,
+    "lng": 116.4074
+   },
+   "image": "https://image.cnbcfm.com/api/v1/image/108573467-1797527051300-108573467-1797526914080-gettyimages-2305215361-TOMORROWX_SUMMIT.jpeg?v=1797584208&w=1920&h=1080",
+   "imageAlt": "Micron Slides 8%, Cyber Stocks Soar as S&P 500 Extends Rebound: Stock Market Today",
+   "imageCredit": "CNBC"
+  },
+  {
+   "id": "amazon-taps-zipline-deliver-some-ultrafast-orders",
+   "topic": "tech",
+   "source": "GeekWire",
+   "time": "18 Dec",
+   "url": "https://www.geekwire.com/2026/amazon-taps-zipline-to-deliver-some-ultrafast-orders-by-drone/",
+   "headline": "Amazon taps Zipline to deliver some ultrafast orders by drone",
+   "summary": "Amazon and Zipline have announced a partnership to deliver ultrafast orders via drone, beginning at select Amazon Now and Same-Day Delivery sites in 2027.",
+   "points": [],
+   "publishedLabel": "18 Dec 2026",
+   "article": [
+    "Amazon and Zipline have announced a partnership to deliver ultrafast orders via drone, beginning at select Amazon Now and Same-Day Delivery sites in 2027. Zipline drones will primarily serve Amazon Now locations and smaller fulfillment sites, while Prime Air continues to grow from larger distribution centers.",
+    "Zipline will operate mainly from Amazon Now sites and select Same-Day Delivery locations, which stock thousands of items for rapid delivery. This new delivery method adds to Amazon’s existing network of transportation partners, combining internal logistics with external drone technology."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-19T05:29:52+00:00",
+   "articleSources": [
+    {
+     "name": "GeekWire",
+     "url": "https://www.geekwire.com/2026/amazon-taps-zipline-to-deliver-some-ultrafast-orders-by-drone/"
+    },
+    {
+     "name": "Interesting Engineering",
+     "url": "https://interestingengineering.com/ai-robotics/amazon-zipline-autonomous-drone-delivery-2027"
+    }
+   ],
+   "location": {
+    "label": "Seattle, Washington, USA",
+    "shortLabel": "Seattle",
+    "lat": 47.6062,
+    "lng": -122.3321
+   },
+   "image": "https://image.cnbcfm.com/api/v1/image/108334882-1784051710150-gettyimages-2284079364-zipline_drones1.jpeg?v=1784051729&w=1920&h=1080",
+   "imageAlt": "Amazon taps Zipline to deliver some ultrafast orders by drone",
+   "imageCredit": "CNBC"
+  },
+  {
+   "id": "afghan-small-boat-migrants-jailed-prolonged-heinous",
+   "topic": "uk",
+   "source": "GB News",
+   "time": "18 Dec",
+   "url": "https://www.gbnews.com/news/migrant-crisis-afghan-small-boat-passengers-jailed-sex-attack-14-year-old-girl",
+   "headline": "Afghan small boat migrants jailed for 'prolonged and heinous' train sex attack on 14-year-old girl",
+   "summary": "Two Afghan nationals who arrived in the UK illegally by small boat were jailed for a 'prolonged and heinous' sex attack on a 14-year-old girl on a train.",
+   "points": [],
+   "publishedLabel": "18 Dec 2026",
+   "article": [
+    "Two Afghan nationals who arrived in the UK illegally by small boat were jailed for a 'prolonged and heinous' sex attack on a 14-year-old girl on a train. Recorder Malik KC stated the victim was a 'blindingly obvious' vulnerable child during sentencing.",
+    "Rahimi laughed when the girl mentioned her age, prompting the prosecutor to describe the interaction as inappropriate. He then sat beside her, made her sit on his lap, sexually assaulted her, and later raped her in the toilet."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-19T05:30:52+00:00",
+   "articleSources": [
+    {
+     "name": "GB News",
+     "url": "https://www.gbnews.com/news/migrant-crisis-afghan-small-boat-passengers-jailed-sex-attack-14-year-old-girl"
+    },
+    {
+     "name": "Metro",
+     "url": "https://metro.co.uk/2026/12/18/afghan-migrants-jailed-33-years-sickening-train-sex-attack-vulnerable-girl-29856573/"
+    }
+   ],
+   "location": {
+    "label": "London, UK",
+    "shortLabel": "London",
+    "lat": 51.5072,
+    "lng": -0.1276
+   },
+   "image": "https://static.standard.co.uk/2026/12/18/19/18190022-a2f63b74-a215-4ed6-911e-0b95f657c929.jpg?crop=5:3,smart&auto=webp&quality=75&width=1200",
+   "imageAlt": "Afghan small boat migrants jailed for 'prolonged and heinous' train sex attack on 14-year-old girl",
+   "imageCredit": "Evening Standard"
+  },
+  {
+   "id": "grand-theft-auto-vi-provides-boost-retail",
+   "topic": "business",
+   "source": "Retail Gazette",
+   "time": "18 Dec",
+   "url": "https://www.retailgazette.co.uk/blog/2026/12/grand-theft-auto-retail-boost/",
+   "headline": "Grand Theft Auto VI drives surge in UK retail sales ahead of Christmas",
+   "summary": "The release of Grand Theft Auto VI boosted UK retail sales in November, benefiting gaming and electronics retailers during the pre-Christmas period.",
+   "points": [],
+   "publishedLabel": "18 Dec 2026",
+   "article": [
+    "The release of Grand Theft Auto VI boosted UK retail sales in November, benefiting gaming and electronics retailers during the pre-Christmas period. Gaming retail revenue in the UK hit £142m during Grand Theft Auto VI’s launch week, a 99% increase from the prior week, per NielsenIQ data.",
+    "Retail volumes rose 0.3% in November, as consumer demand for Grand Theft Auto VI offset a decline in food sales from the Be Ready campaign. Great Britain’s retail sales increased 0.3% month-on-month in November, exceeding forecasts of a 0.2% drop, according to the ONS."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-19T05:19:13+00:00",
+   "articleSources": [
+    {
+     "name": "Retail Gazette",
+     "url": "https://www.retailgazette.co.uk/blog/2026/12/grand-theft-auto-retail-boost/"
+    },
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/business/2026/dec/18/retail-sales-expected-rise-november-great-britain-grand-theft-auto-vi"
+    }
+   ],
+   "location": {
+    "label": "Edinburgh, Scotland, UK",
+    "shortLabel": "Edinburgh",
+    "lat": 55.9533,
+    "lng": -3.1883
+   },
+   "image": "https://i.guim.co.uk/img/media/fdf1433105c683b553aae21ca9689ce2e06376f8/514_0_4729_3783/master/4729.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=636659715ee0b8799239df1208d6eec2",
+   "imageAlt": "Grand Theft Auto VI provides boost to UK retail sales ahead of Christmas",
+   "imageCredit": "The Guardian"
+  },
+  {
+   "id": "fungus-infused-wood-glows-dark",
+   "topic": "science",
+   "source": "New Scientist",
+   "time": "18 Dec",
+   "url": "https://www.newscientist.com/article/2605303-fungus-infused-wood-glows-in-the-dark/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+   "headline": "Fungus-infused wood glows in the dark",
+   "summary": "The glowing wood could enable long-lasting, zero-energy lighting for night lights, signs, or jewelry.",
+   "points": [],
+   "publishedLabel": "18 Dec 2026",
+   "article": [
+    "The glowing wood could enable long-lasting, zero-energy lighting for night lights, signs, or jewelry. Francis Schwarze from the Swiss Federal Laboratories describes the glow as highly fascinating. The fungus forms a bioluminescent mycelium network that thrives in moist conditions.",
+    "Scientists created a biohybrid wood that emits a blue-green, foxfire-like glow using a bioluminescent fungus. The glowing wood reaches peak brightness at three to four months and can remain lit for multiple years, as reported in a Dec. 18 paper in Matter & Light."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-19T05:27:06+00:00",
+   "articleSources": [
+    {
+     "name": "New Scientist",
+     "url": "https://www.newscientist.com/article/2605303-fungus-infused-wood-glows-in-the-dark/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS"
+    },
+    {
+     "name": "Phys.org",
+     "url": "https://phys.org/news/2026-12-lab-grown-foxfire-wood-years.html"
+    }
+   ],
+   "image": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI_324531457.jpg",
+   "imageAlt": "Fungus-infused wood glows in the dark",
+   "imageCredit": "New Scientist"
+  }
+ ],
+ "OUTLETS": {
+  "ITV News": "LR",
+  "RTÉ News": "C",
+  "Euronews": "LL",
+  "Times Higher Education": "NR",
+  "ScienceDaily": "S",
+  "EconoTimes": "NC",
+  "LHCb paper (arXiv)": "P",
+  "Bloomberg": "LL",
+  "TechCrunch": "LL",
+  "Latin Times": "LL",
+  "The Tech Portal": "NC",
+  "IBTimes UK": "LL",
+  "ONS (official statistics)": "P",
+  "Al Jazeera English": "LL",
+  "CNN": "LL",
+  "CBC News": "LL",
+  "PBS NewsHour": "LL",
+  "Truthout": "L",
+  "Gizmodo": "L",
+  "Archaeology Magazine": "NC",
+  "Sci.News": "NC",
+  "Axios": "LL",
+  "Reuters": "C",
+  "CBS News": "LR",
+  "CNBC": "LL",
+  "The Daily Beast": "L",
+  "Townhall": "R",
+  "City AM": "NR",
+  "Central Banking": "NC",
+  "Bank of England (speech)": "P",
+  "Ukrainska Pravda": "LL",
+  "TVP World": "NR",
+  "Euromaidan Press": "NC",
+  "Popular Science": "S",
+  "New Atlas": "S",
+  "SciTechDaily": "S",
+  "Quartz": "LL",
+  "Daily Voice": "NC",
+  "Portsmouth News": "NC",
+  "BusinessCloud": "NC",
+  "The Irish News": "LL",
+  "BMA (union statement)": "P",
+  "Phys.org": "S",
+  "Sky & Telescope": "S",
+  "IntoMobile": "NC",
+  "Tesla North": "NC",
+  "NewsBytes": "NC",
+  "Express & Star": "NR",
+  "BBC News": "LL",
+  "The Guardian": "LL",
+  "Sky News": "C",
+  "The Telegraph": "R",
+  "Daily Mail": "R",
+  "Financial Times": "C",
+  "The Economist": "C",
+  "France 24": "C",
+  "DW News": "LL",
+  "Politico Europe": "LL",
+  "NPR": "LL",
+  "The New York Times": "LL",
+  "Fox News": "R",
+  "South China Morning Post": "LL",
+  "Times of India": "LR",
+  "MercoPress": "LL",
+  "Nature News": "S",
+  "New Scientist": "S",
+  "The Verge": "LL",
+  "Ars Technica": "C",
+  "Wired": "LL",
+  "MarketWatch": "LR",
+  "ABC News Australia": "LL",
+  "Techmeme": "NR",
+  "End Time Headlines": "LR",
+  "Political Wire": "C",
+  "Hindustan Times": "LL",
+  "Investing.com": "C",
+  "7NEWS": "C",
+  "The Hill": "C",
+  "BleepingComputer": "C",
+  "WGN News": "C",
+  "WANE - Fort Wayne News": "C",
+  "WFLA - Tampa Bay": "C",
+  "NewsNation": "LR",
+  "Greek Reporter": "R",
+  "Breitbart": "R",
+  "Middle East Eye": "LL",
+  "KSTP-TV": "C",
+  "MyNorthwest": "LR",
+  "CityNews Toronto": "C",
+  "CityNews Edmonton": "C",
+  "CityNews Halifax": "C",
+  "CityNews Vancouver": "C",
+  "CityNews - Winnipeg": "C",
+  "CityNews Montreal": "C",
+  "CityNews Kitchener": "C",
+  "CityNews Ottawa": "C",
+  "CityNews Calgary": "C",
+  "Dallas Express": "R",
+  "Daily Caller": "R",
+  "WJW - Cleveland News": "C",
+  "Global News": "LL",
+  "KTLA": "C",
+  "Legal Insurrection": "R",
+  "The West Australian": "LR",
+  "NBC News": "LL",
+  "Citizen Free Press": "R",
+  "The Journal": "LL",
+  "Washington Post": "LL",
+  "RedState": "R",
+  "Washington Examiner": "LR",
+  "The Hindu": "LL",
+  "Hot Air": "R",
+  "ABC News (US)": "LL",
+  "Washington's Top News (WTOP)": "C",
+  "Scientific American": "S",
+  "Tom's Hardware": "NR",
+  "Simon Willison": "NR",
+  "Live Science": "S",
+  "The Wall Street Journal": "LR",
+  "SiliconANGLE": "NR",
+  "Decrypt": "NR",
+  "The Information": "C",
+  "Slashdot": "NR",
+  "Japan Times": "C",
+  "GB News": "R",
+  "The Decoder": "NR",
+  "The Globe and Mail": "LR",
+  "Engadget": "LL",
+  "Nottinghamshire Post": "C",
+  "Wales Online": "LL",
+  "Evening Standard": "LR",
+  "The Straits Times": "LR",
+  "Irish Mirror": "LL",
+  "E! News": "C",
+  "India Today": "LR",
+  "Sydney Morning Herald": "LL",
+  "The Age": "LL",
+  "KTTV - Fox 11 - Los Angeles": "C",
+  "KTVU Fox 2": "C",
+  "The Post Millennial": "R",
+  "KABC - Los Angeles News": "C",
+  "American Wire News": "R",
+  "BizPac Review": "R",
+  "Taipei Times": "LL",
+  "Fast Company": "LL",
+  "The Conversation UK": "C",
+  "HuffPost UK": "NR",
+  "Investors Business Daily": "R",
+  "Inc.com": "C",
+  "Slate": "L",
+  "Digital Trends": "C",
+  "Fox Business": "LR",
+  "The Citizen": "LR",
+  "Armstrong Economics": "R",
+  "Yorkshire Post": "C",
+  "Conservative Review": "R",
+  "WFLD - Fox 32 - Chicago": "C",
+  "Channel 4 News": "NR",
+  "Al-Monitor": "LL",
+  "NDTV": "LR",
+  "Military.com": "C",
+  "Euractiv": "LL",
+  "i News": "LL",
+  "CNA": "C",
+  "SOFREP": "LR",
+  "Defense One": "C",
+  "The Sun": "R",
+  "The US Sun": "R",
+  "The Express Tribune": "C",
+  "Irish Independent": "LR",
+  "Rappler": "LL",
+  "KFGO - 790 AM - Fargo": "LR",
+  "Daily Mirror": "LL",
+  "Off The Press": "R",
+  "Livemint": "C",
+  "MoneyWeek": "NR",
+  "Naked Capitalism": "LL",
+  "Jacobin": "L",
+  "Times of Malta": "C",
+  "The Local France": "LL",
+  "Dawn": "LL",
+  "Android Authority": "NR",
+  "9to5Mac": "NR",
+  "ZDNET": "C",
+  "CNET": "C",
+  "The Hacker News": "NR",
+  "Daily Express": "R",
+  "Belfast Live": "C",
+  "Metro": "LL",
+  "Belfast Telegraph": "NR",
+  "The Sun - Nigeria": "LR",
+  "Guido Fawkes": "R",
+  "The Herald": "LL",
+  "Manchester Evening News": "LL",
+  "Hello Magazine": "C",
+  "Birmingham Mail": "LL",
+  "The Week UK": "L",
+  "9to5Google": "NR",
+  "Mother Jones": "LL",
+  "MacRumors": "NR",
+  "The New American": "R",
+  "Inside Climate News": "LL",
+  "New York Observer": "LR",
+  "Space.com": "S",
+  "Eos": "NR",
+  "How-To Geek": "C",
+  "Oilprice.com": "C",
+  "Medical Xpress": "S",
+  "MarketBeat": "C",
+  "The Next Web": "LL",
+  "The Rio Times": "LR",
+  "CoinDesk": "NR",
+  "The Block": "NR",
+  "Nautilus": "S",
+  "Big Think": "C",
+  "Toledo Blade": "LR",
+  "Mexico News Daily": "LL",
+  "New York Post": "LR",
+  "The Jerusalem Post": "LR",
+  "Mongabay": "LL",
+  "RNZ": "C",
+  "US Top News and Analysis": "LL",
+  "Institute for Government": "P",
+  "Toronto Sun": "R",
+  "This is Money": "LR",
+  "Benzinga": "C",
+  "Kiplinger": "C",
+  "Haaretz": "L",
+  "Derbyshire Live": "C",
+  "DublinLive": "C",
+  "WITI - FOX 6 - Milwaukee": "C",
+  "Bristol Post": "C",
+  "WOFL Fox 35 Orlando": "C",
+  "PlymouthLive": "C",
+  "Latest Science News -- ScienceDaily": "S",
+  "ABC7 New York": "C",
+  "Cointelegraph": "NR",
+  "Forbes": "C",
+  "Freightwaves": "NR",
+  "ONS": "P",
+  "Retail Gazette": "NR",
+  "SecurityWeek": "NR",
+  "ABC7chicago.com": "C",
+  "Indian Express": "LL",
+  "Premium Times": "LL",
+  "UnHerd": "LR",
+  "Powerline": "R",
+  "Mashable": "L",
+  "PCWorld": "NR",
+  "Irish Sun": "R",
+  "Seeking Alpha": "LR",
+  "Money Crashers": "C",
+  "SomersetLive": "C",
+  "Liverpool Echo": "C",
+  "Hull Daily Mail": "C",
+  "North Wales Live": "C",
+  "Gloucestershire Live": "C",
+  "Leicester Mercury": "LR",
+  "Spiked Magazine": "R",
+  "Electrek": "LL",
+  "InsideEVs": "LL",
+  "Motley Fool UK": "NR",
+  "Economic Times": "LR",
+  "Business Insider": "LL",
+  "Resolution Foundation": "NR",
+  "VnExpress International": "NR",
+  "Scroll.in": "LL",
+  "Time": "LL",
+  "Grist": "LL",
+  "Daily Maverick": "C",
+  "Environment + Energy – The Conversation": "C",
+  "The Scotsman": "C",
+  "The Register": "C",
+  "Finextra": "C",
+  "Smithsonian Magazine": "S",
+  "Computer Weekly": "NR",
+  "Tech.eu": "NR",
+  "Page Six": "LR",
+  "WTVT - Fox 13 - Tampa Bay": "C",
+  "Interesting Engineering": "S",
+  "Newstalk ZB": "LR",
+  "Iran International": "NR",
+  "LeedsLive": "C",
+  "Pulse": "NR",
+  "Retail Dive": "C",
+  "WNYW - Fox 5 -New York": "C",
+  "Mental Floss": "C",
+  "WPIX 11": "C",
+  "Winnipeg Free Press": "C",
+  "Las Vegas Review Journal": "LR",
+  "Colorado Springs Gazette": "LR",
+  "Manchester Union leader": "LR",
+  "KUSI-TV": "C",
+  "TechRadar": "NR",
+  "WTTG - Fox 5 - DC": "C",
+  "The Federalist": "R",
+  "Twitchy": "R",
+  "Bearing Arms": "R",
+  "Fortune": "LR",
+  "Newsweek": "LR",
+  "GeekWire": "C",
+  "The Guardian US": "LL",
+  "American Council on Science and Health (ACSH)": "LR",
+  "KSAZ - Fox 10 Phoenix": "C",
+  "Stoke-On-Trent Live": "C",
+  "Universe Today": "S",
+  "Irish Examiner": "LL",
+  "The Bulwark": "LR",
+  "The Conversation": "C",
+  "Hacker News": "C",
+  "MakeUseOf": "C",
+  "Newsbusters": "R",
+  "Organiser": "R",
+  "The Record": "NR",
+  "Glasgow Live": "C",
+  "Villages-News": "LR",
+  "KDFW - Fox 4 - Dallas-Fort Worth": "C",
+  "Williamsport Sun-Gazette": "LR",
+  "Jewish News Syndicate": "LR",
+  "Independent Online": "C",
+  "GOV.UK": "P",
+  "Bangkok Post": "LR",
+  "WAGA - Fox 5 - Atlanta": "C",
+  "We Got This Covered": "C",
+  "Yonhap": "NR",
+  "B92": "R",
+  "Philippine Daily Inquirer": "LL",
+  "Denver Gazette": "LR",
+  "Nation (Kenya)": "LL",
+  "Press Gazette": "C",
+  "Christian Science Monitor": "C",
+  "Politico": "LL",
+  "Politics.co.uk": "LL",
+  "Edinburgh Live": "C",
+  "Marginal Revolution": "LR",
+  "MyLondon": "C",
+  "Carbon Brief": "S",
+  "404 Media": "LL",
+  "Visual Capitalist": "C",
+  "ScienceAlert": "S",
+  "Science News": "S",
+  "New Statesman": "L",
+  "Reason": "LR",
+  "Popular Mechanics": "S",
+  "Foreign Affairs": "C",
+  "STAT": "LL",
+  "Android Police": "NR",
+  "The New Yorker": "L",
+  "The Atlantic": "LL",
+  "WJBK - Fox 2 - Detroit": "C",
+  "The Pour Over": "LR",
+  "Novaya Gazeta Europe": "NR",
+  "ConservativeHome": "LR",
+  "NHS England": "P",
+  "Nursing Times": "NR",
+  "American Institute for Economic Research": "LR",
+  "Physics World": "NR",
+  "cybersecurity | TechCrunch": "LL",
+  "Western Standard": "R",
+  "Construction News": "NR",
+  "Wolf Street": "C",
+  "Supply Chain Dive": "C",
+  "Sifted": "NR",
+  "The Jewish Press": "LR",
+  "Modern Retail": "NR",
+  "News - Cryptonews": "C",
+  "The Korea Times": "LL"
+ },
+ "QUESTIONABLE": [
+  "Breitbart",
+  "Economic Times",
+  "Fox News",
+  "GB News",
+  "Hindustan Times",
+  "NDTV",
+  "The Federalist"
+ ],
+ "COVERAGE": {
+  "king-charles-expresses-concern-burnhams-plan-scrap": [
+   [
+    "RTÉ News",
+    "17 Dec",
+    "https://www.rte.ie/news/2026/1217/1603218-andy-burnham-plan/",
+    "Burnham sets out plan to abolish House of Lords"
+   ],
+   [
+    "City AM",
+    "17 Dec",
+    "https://www.cityam.com/burnhams-plan-abolish-the-lords-stakes-in-ai-firms-and-consider-rejoining-eu/",
+    "Burnham’s plan: Abolish the Lords, stakes in AI firms and consider rejoining EU"
+   ],
+   [
+    "Politics.co.uk",
+    "17 Dec",
+    "https://www.politics.co.uk/2026/12/burnham-to-replace-house-of-lords-with-senate-of-the-nations-and-regions/",
+    "Burnham to replace House of Lords with senate of the nations and regions"
+   ],
+   [
+    "CBS News",
+    "17 Dec",
+    "https://www.cbsnews.com/news/uk-house-of-lords-andy-burnham-plan-to-abolish-parliamentary-chamber/",
+    "U.K. leader Andy Burnham announces plan to abolish House of Lords"
+   ],
+   [
+    "The Hindu",
+    "17 Dec",
+    "https://www.thehindu.com/news/international/andy-burnham-says-uk-will-abolish-parliaments-unelected-house-of-lords/article71827156.ece",
+    "Andy Burnham says U.K. will abolish Parliament's unelected House of Lords"
+   ],
+   [
+    "Yorkshire Post",
+    "17 Dec",
+    "https://www.yorkshirepost.co.uk/news/opinion/columnists/the-prime-ministers-plans-to-replace-house-of-lords-could-backfire-9513229",
+    "The Prime Minister’s plans to replace House of Lords could backfire"
+   ],
+   [
+    "Guido Fawkes",
+    "17 Dec",
+    "https://order-order.com/2026/12/17/buckingham-palace-questions-burnhams-plan-to-scrap-house-of-lords/",
+    "Buckingham Palace Questions Burnham’s Plan to Scrap House of Lords"
+   ],
+   [
+    "The Guardian",
+    "17 Dec",
+    "https://www.theguardian.com/politics/video/2026/dec/17/andy-burnhams-plan-to-replace-house-of-lords-is-met-with-heckles-from-the-opposition-video",
+    "Andy Burnham's plan to replace House of Lords is met with heckles from the opposition – video"
+   ],
+   [
+    "HuffPost UK",
+    "17 Dec",
+    "https://www.huffingtonpost.co.uk/entry/king-charles-concern-burnham-scrap-lords_uk_6b23f87fe4b0be1abaf178ae",
+    "King Charles Expresses Concern Over Burnham's Plan To Scrap House Of Lords"
+   ],
+   [
+    "Fox News",
+    "17 Dec",
+    "https://www.foxnews.com/world/uk-prime-minister-proposes-abolishing-centuries-old-chamber-parliament",
+    "UK prime minister proposes abolishing centuries-old chamber of parliament"
+   ],
+   [
+    "i News",
+    "17 Dec",
+    "https://inews.co.uk/news/burnhams-fight-with-king-blows-big-day-4986546",
+    "Burnham’s fight with the King blows his big day"
+   ],
+   [
+    "Daily Mirror",
+    "17 Dec",
+    "https://www.mirror.co.uk/news/politics/house-of-lords-elected-burnham-37989609",
+    "Andy Burnham vows to replace House of Lords with elected Senate chamber in 10-year plan"
+   ],
+   [
+    "Washington Post",
+    "17 Dec",
+    "https://www.washingtonpost.com/world/2026/12/17/uks-burnham-seeks-replace-700-year-old-house-lords-with-elected-senate/",
+    "U.K.’s Burnham seeks to replace 700-year-old House of Lords with elected senate"
+   ],
+   [
+    "Reason",
+    "17 Dec",
+    "https://reason.com/2026/12/17/british-prime-minister-andy-burnham-wants-to-abolish-the-house-of-lords/",
+    "British Prime Minister Andy Burnham Wants To Abolish the House of Lords"
+   ],
+   [
+    "BBC News",
+    "17 Dec",
+    "https://www.bbc.co.uk/news/articles/c50mddrpy3j4o?at_medium=RSS&at_campaign=rss",
+    "House of Lords to be scrapped in Burnham's 10-year plan as Palace seeks assurances on details"
+   ],
+   [
+    "The New York Times",
+    "17 Dec",
+    "https://www.nytimes.com/2026/12/17/world/europe/what-is-house-lords-uk-burnham.html",
+    "What Is the UK’s House of Lords and Why Does Burnham Want to Abolish It?"
+   ],
+   [
+    "7NEWS",
+    "18 Dec",
+    "https://7news.com.au/politics/world-politics/king-charles-intervenes-as-uk-prime-minister-plans-to-ditch-house-of-lords-for-senate-c-23316024",
+    "King Charles intervenes as UK Prime Minister plans to ditch House of Lords for Senate"
+   ],
+   [
+    "The Scotsman",
+    "18 Dec",
+    "https://www.scotsman.com/news/opinion/columnists/why-buckingham-palace-is-right-to-be-concerned-about-house-of-lords-reform-9513946",
+    "Why Buckingham Palace is right to be concerned about House of Lords’ reform"
+   ],
+   [
+    "The Pour Over",
+    "18 Dec",
+    "https://thepourover.org/lords-a-leaping/",
+    "Lords a-Leaping"
+   ],
+   [
+    "NPR",
+    "18 Dec",
+    "https://www.npr.org/2026/12/18/nx-s1-6083932/british-prime-minister-proposes-abolishing-house-of-lords",
+    "Britain's prime minister proposes abolishing the unelected House of Lords"
+   ],
+   [
+    "Hindustan Times",
+    "18 Dec",
+    "https://www.hindustantimes.com/world-news/uk-pm-andy-burnham-outlines-plan-to-reduce-house-of-lords-by-at-least-half-101797586719418.html",
+    "UK PM Andy Burnham outlines plan to reduce House of Lords by ‘at least half’"
+   ],
+   [
+    "Daily Maverick",
+    "18 Dec",
+    "https://www.dailymaverick.co.za/article/2026-12-18-uk-pm-burnham-wants-consensual-path-to-new-400-member-senate/",
+    "UK PM Burnham wants consensual path to new 400-member Senate"
+   ],
+   [
+    "Daily Express",
+    "18 Dec",
+    "https://www.express.co.uk/news/politics/2275273/poll-should-king-charles-step-in-house-of-lords-abolition",
+    "Should King Charles step in and stop Andy Burnham abolishing the House of Lords?"
+   ],
+   [
+    "Daily Mail",
+    "18 Dec",
+    "https://www.dailymail.com/news/article-16378545/What-House-Lords-Prime-Minister-proposing-change-it.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+    "What is the House of Lords and how is the Prime Minister proposing to change it?"
+   ],
+   [
+    "The Express Tribune",
+    "18 Dec",
+    "https://tribune.com.pk/story/2646237/uk-pm-burnham-wants-consensus-on-new-senate-after-rare-intervention-by-king-charles",
+    "UK PM Burnham wants consensus on new Senate after rare intervention by King Charles"
+   ],
+   [
+    "Institute for Government",
+    "18 Dec",
+    "https://www.instituteforgovernment.org.uk/comment/andy-burnham-lords-reform",
+    "Three questions Andy Burnham must answer on Lords reform"
+   ],
+   [
+    "The Week UK",
+    "18 Dec",
+    "https://theweek.com/politics/is-burnhams-plan-to-abolish-the-lords-a-lost-cause",
+    "Is Burnham’s plan to abolish the Lords a ‘lost cause’?"
+   ],
+   [
+    "Evening Standard",
+    "18 Dec",
+    "https://www.standard.co.uk/news/politics/andy-burnham-king-abolish-house-lords-row-lucy-powell-b1309496.html",
+    "‘We’re the Government’: Cabinet minister Lucy Powell rebuffs King in row over axing House of Lords"
+   ],
+   [
+    "Times of Malta",
+    "18 Dec",
+    "https://timesofmalta.com/article/uk-pm-details-plan-reduce-house-lords-at-least-half.1138807",
+    "UK PM details plan to reduce House of Lords by 'at least half'"
+   ],
+   [
+    "The Conversation UK",
+    "18 Dec",
+    "https://theconversation.com/replacing-the-house-of-lords-with-an-elected-senate-could-undermine-burnhams-new-politics-299411",
+    "Replacing the House of Lords with an elected senate could undermine Burnham’s ‘new politics’"
+   ],
+   [
+    "Financial Times",
+    "18 Dec",
+    "https://www.ft.com/content/82152eaf-9cab-48fd-8941-088f99742fec?syn-25a6b1a6=1",
+    "Burnham acknowledges King Charles’ ‘legitimate’ concerns over plan to scrap Lords"
+   ],
+   [
+    "NDTV",
+    "18 Dec",
+    "https://www.ndtv.com/world-news/uk-pm-andy-burnham-denies-rift-with-king-charles-over-house-of-lords-abolition-12485050#publisher=newsstand",
+    "UK PM Denies Rift With King Charles Over House Of Lords Abolition"
+   ],
+   [
+    "The Sun",
+    "18 Dec",
+    "https://www.thesun.co.uk/news/41439731/king-questions-burnham-lords-plan/",
+    "King ‘felt it was his duty to publicly question’ Burnham’s plan to abolish House of Lords after highly-unusual warning"
+   ],
+   [
+    "Belfast Telegraph",
+    "19 Dec",
+    "https://www.belfasttelegraph.co.uk/news/uk/burnham-locked-in-dispute-with-the-king-over-abolishing-house-of-lords/a/166505367.html",
+    "Burnham locked in dispute with the King over abolishing House of Lords"
+   ],
+   [
+    "Dawn",
+    "19 Dec",
+    "https://www.dawn.com/news/2052275/uk-pm-details-plan-to-reduce-house-of-lords-by-at-least-half",
+    "UK PM details plan to reduce House of Lords by ‘at least half’"
+   ]
+  ],
+  "five-takeaways-burnhams-10-plan": [
+   [
+    "The Guardian",
+    "17 Dec",
+    "https://www.theguardian.com/world/2026/dec/17/thursday-briefing-britain-struggles-to-stick-to-10-year-plans-so-why-do-we-bother",
+    "Thursday briefing: Britain struggles to stick to 10-year plans, so why do we bother?"
+   ],
+   [
+    "Politics.co.uk",
+    "17 Dec",
+    "https://www.politics.co.uk/2026/12/burnhams-10-year-plan-rail-fare-cap-free-bus-travel-for-teens-and-60bn-council-homes-fund/",
+    "Burnham’s 10-year plan: rail fare cap, free bus travel for teens and £60bn council homes fund"
+   ],
+   [
+    "Sky News",
+    "17 Dec",
+    "https://news.sky.com/story/hype-or-hope-burnhams-10-year-plan-13624472",
+    "Hype or hope? Burnham's 10-year plan"
+   ],
+   [
+    "Daily Mirror",
+    "17 Dec",
+    "https://www.mirror.co.uk/news/politics/burnham-10-year-plan-policies-37986894",
+    "Andy Burnham’s 10-year plan at a glance: All the key policies from replacing House of Lords to housing"
+   ],
+   [
+    "Computer Weekly",
+    "17 Dec",
+    "https://www.computerweekly.com/news/366655927/Burnhams-plan-for-Britain-Focus-on-sovereign-chips-and-AI",
+    "Burnham’s plan for Britain: Focus on sovereign chips and AI"
+   ],
+   [
+    "The Week UK",
+    "17 Dec",
+    "https://theweek.com/politics/five-takeaways-from-burnhams-10-year-plan",
+    "Five takeaways from Burnham’s 10-year plan"
+   ],
+   [
+    "Institute for Government",
+    "17 Dec",
+    "https://www.instituteforgovernment.org.uk/ifg-news/andy-burnhams-10-year-plan-ben-paxton-times-radio",
+    "Andy Burnham 10-Year Plan – Ben Paxton, Times Radio"
+   ],
+   [
+    "Sifted",
+    "17 Dec",
+    "https://sifted.eu/articles/burnham-pushes-ai-sovereignty-in-10-year-plan-for-uk/",
+    "Burnham pushes AI sovereignty in 10-year plan for UK"
+   ],
+   [
+    "i News",
+    "17 Dec",
+    "https://inews.co.uk/news/politics/key-benefits-changes-missing-burnhams-plan-4982333",
+    "The key benefits changes missing from Burnham’s 10-year plan"
+   ],
+   [
+    "Carbon Brief",
+    "17 Dec",
+    "https://www.carbonbrief.org/qa-what-andy-burnhams-uk-10-year-plan-means-for-climate-energy-and-nature",
+    "Q&A: What Andy Burnham’s UK ‘10-year plan’ means for climate, energy and nature"
+   ],
+   [
+    "New Statesman",
+    "17 Dec",
+    "https://www.newstatesman.com/politics/2026/12/andy-burnhams-royal-rumble",
+    "Andy Burnham’s royal rumble"
+   ],
+   [
+    "BBC News",
+    "17 Dec",
+    "https://www.bbc.co.uk/news/videos/c6z0kkn8e8kmo?at_medium=RSS&at_campaign=rss",
+    "Will PM's 10-year plan build more council homes in England?"
+   ],
+   [
+    "Channel 4 News",
+    "17 Dec",
+    "https://www.channel4.com/news/hope-is-not-a-strategy-says-tory-chair-about-pms-10-year-plan",
+    "‘Hope is not a strategy’ says Tory chair about PM’s 10-year plan"
+   ],
+   [
+    "Yorkshire Post",
+    "18 Dec",
+    "https://www.yorkshirepost.co.uk/health/national-care-service-details-set-out-in-andy-burnhams-10-year-plan-9513989",
+    "National care service details set out in Andy Burnham’s 10-year plan"
+   ],
+   [
+    "PlymouthLive",
+    "18 Dec",
+    "https://www.plymouthherald.co.uk/news/plymouth-news/prime-minister-andy-burnhams-10-11285118",
+    "Prime Minister Andy Burnham’s 10-year plan 'just what Plymouth needs' but one calls it 'faff'"
+   ],
+   [
+    "Daily Mail",
+    "18 Dec",
+    "https://www.dailymail.com/news/article-16378563/From-housing-AI-buses-Andy-Burnhams-10-year-vision.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+    "From housing to AI and buses, Andy Burnham's 10-year vision"
+   ],
+   [
+    "Financial Times",
+    "18 Dec",
+    "https://www.ft.com/content/872b6dca-254b-4419-82b8-5507304642a2?syn-25a6b1a6=1",
+    "What’s in Burnham’s 10-year plan?"
+   ],
+   [
+    "Daily Express",
+    "18 Dec",
+    "https://www.express.co.uk/news/politics/2275404/burnham-plan-mentions-countryside-just-once",
+    "Andy Burnham's 200-page plan for Britain mentions the countryside just once"
+   ]
+  ],
+  "micron-slides-8-cyber-stocks-soar-p": [
+   [
+    "Citizen Free Press",
+    "17 Dec",
+    "https://citizenfreepress.com/breaking/stock-market-is-finally-bouncing-christmas-rally-live-updates/",
+    "Stock market is finally bouncing, Christmas rally, live updates."
+   ],
+   [
+    "The Wall Street Journal",
+    "18 Dec",
+    "https://www.wsj.com/finance/stocks/nikkei-rises-1-4-tracking-wall-streets-rally-3673a73c?mod=rss_markets_main",
+    "European Stock Markets Mixed With Techs Falling after Micron Earnings"
+   ],
+   [
+    "CNBC",
+    "18 Dec",
+    "https://www.cnbc.com/2026/12/18/micron-earnings-tech-stock-market.html",
+    "Micron earnings test tech-fueled stock market rally"
+   ],
+   [
+    "Bloomberg",
+    "18 Dec",
+    "https://www.bloomberg.com/news/articles/2026-12-18/us-stock-futures-slip-as-micron-outlook-tempers-ai-enthusiasm",
+    "US Stock Futures Dip as Micron Outlook Weighs on AI-Driven Rally"
+   ],
+   [
+    "Investors Business Daily",
+    "18 Dec",
+    "https://www.investors.com/how-to-invest/investors-corner/stock-market-bottom-networking-stocks-cisco-systems-arista-networks/",
+    "When The Stock Market Bottoms, Focus On The Group Leaders. Use Stock Checkup To Find Them."
+   ],
+   [
+    "The West Australian",
+    "18 Dec",
+    "https://thewest.com.au/business/markets/wall-st-gains-as-financial-shares-offset-micron-warning-c-23319839",
+    "Stocks close higher for third day, China sales decline"
+   ],
+   [
+    "Benzinga",
+    "18 Dec",
+    "https://www.benzinga.com/markets/equities/26/12/64306808/stock-market-today-micron-cybersecurity-sp500-best-two-days",
+    "Micron Slides 8%, Cyber Stocks Soar as S&P 500 Extends Rebound: Stock Market Today"
+   ],
+   [
+    "Kiplinger",
+    "18 Dec",
+    "https://www.kiplinger.com/investing/stocks/nasdaq-rises-again-while-micron-gets-mauled-stock-market-today",
+    "Nasdaq Rises Again While Micron Gets Mauled: Stock Market Today"
+   ],
+   [
+    "Investing.com",
+    "18 Dec",
+    "https://www.investing.com/news/economy-news/canadian-stocks-extend-gains-amid-hopes-for-yearend-rally-5094907",
+    "Canadian stocks close higher amid hopes for year-end rally"
+   ],
+   [
+    "CNA",
+    "18 Dec",
+    "https://www.channelnewsasia.com/business/us-stocks-close-higher-third-day-micron-weighs-chip-rally-6724531",
+    "US stocks close higher for third day but Micron weighs on chip rally"
+   ]
+  ],
+  "eu-slaps-tiktok-record-2-billion-fine": [
+   [
+    "Euractiv",
+    "17 Dec",
+    "https://www.rapporteur.com/news/eu-fines-tiktok-e1-91-billion-over-addictive-app-design/",
+    "EU fines TikTok €1.91 billion over addictive app design"
+   ],
+   [
+    "RTÉ News",
+    "17 Dec",
+    "https://www.rte.ie/news/europe/2026/1217/1603233-tiktok-fine/",
+    "TikTok fined €1.91bn by EU over harmful, addictive design"
+   ],
+   [
+    "CNBC",
+    "17 Dec",
+    "https://www.cnbc.com/2026/12/17/tiktok-eu-fine-addictive-design.html",
+    "TikTok fined $2 billion by EU over ‘harmful’ addictive app design"
+   ],
+   [
+    "Guido Fawkes",
+    "17 Dec",
+    "https://order-order.com/2026/12/17/tiktok-fined-record-e1-9-billion-by-european-commission-for-addictive-design/",
+    "TikTok Fined Record €1.9 billion By European Commission for “Addictive Design”"
+   ],
+   [
+    "Wired",
+    "17 Dec",
+    "https://www.wired.com/story/tiktok-hit-with-record-eu-fine-for-addictive-design/",
+    "TikTok Hit With Record $2 Billion Fine for Addictive Design"
+   ],
+   [
+    "The Guardian",
+    "17 Dec",
+    "https://www.theguardian.com/technology/2026/dec/17/tiktok-record-eu-fine-impact-app-social-media-european-commission",
+    "TikTok hit with record €1.9bn EU fine over impact of ‘slot machine-like’ app"
+   ],
+   [
+    "7NEWS",
+    "17 Dec",
+    "https://7news.com.au/technology/social-media/european-union-hits-tiktok-with-huge-fine-for-addictive-design-c-23314466",
+    "European Union hits TikTok with huge fine for 'addictive' design"
+   ],
+   [
+    "South China Morning Post",
+    "17 Dec",
+    "https://www.scmp.com/tech/big-tech/article/3378518/eu-slaps-tiktok-record-us2-billion-fine-over-alleged-addictive-design",
+    "EU slaps TikTok with record US$2 billion fine over alleged ‘addictive design’"
+   ],
+   [
+    "BBC News",
+    "17 Dec",
+    "https://www.bbc.co.uk/news/articles/cqe8770kw60go?at_medium=RSS&at_campaign=rss",
+    "TikTok fined €1.9bn and told to stop 'addictive features'"
+   ],
+   [
+    "The New York Times",
+    "17 Dec",
+    "https://www.nytimes.com/2026/12/17/business/tiktok-europe-fine-addictive-design.html",
+    "TikTok Fined a Record $2 Billion in Europe Over ‘Addictive Design’"
+   ],
+   [
+    "The Globe and Mail",
+    "17 Dec",
+    "https://www.theglobeandmail.com/business/article-eu-issues-record-fine-to-tiktok/",
+    "EU issues record fine to TikTok over harmful addictive designs"
+   ],
+   [
+    "Ars Technica",
+    "17 Dec",
+    "https://arstechnica.com/tech-policy/2026/12/tiktok-fined-2-billion-largest-yet-under-strict-eu-tech-law/",
+    "TikTok fined $2 billion—largest yet under strict EU tech law"
+   ],
+   [
+    "The Hill",
+    "17 Dec",
+    "https://thehill.com/policy/technology/6288573-eu-fines-tiktok-billions-addictive/",
+    "EU fines TikTok $2B over ‘addictive design’"
+   ],
+   [
+    "Channel 4 News",
+    "17 Dec",
+    "https://www.channel4.com/news/eu-fines-tiktok-e1-9billion-and-orders-it-to-remove-addictive-features",
+    "EU fines TikTok €1.9billion and orders it to remove addictive features"
+   ],
+   [
+    "NPR",
+    "17 Dec",
+    "https://www.npr.org/2026/12/17/g-s1-160040/eu-fines-tiktok",
+    "The EU fines TikTok $2 billion over its 'addictive' design"
+   ],
+   [
+    "Citizen Free Press",
+    "18 Dec",
+    "https://citizenfreepress.com/breaking/eu-fines-tiktok-2-billion-for-addictive-design/",
+    "EU fines Tiktok $2 billion for ‘addictive design.’"
+   ],
+   [
+    "The Hindu",
+    "18 Dec",
+    "https://www.thehindu.com/business/eu-fines-tiktok-19-bn-euros-over-harmful-design/article71830137.ece",
+    "EU fines TikTok 1.9 bn euros over 'harmful' design"
+   ],
+   [
+    "Reason",
+    "18 Dec",
+    "https://reason.com/2026/12/18/the-e-u-fines-tiktok-2-billion-for-being-too-addictive/",
+    "The E.U. Fines TikTok $2 Billion for Being Too Addictive"
+   ]
+  ],
+  "nyc-passes-mamdani-backed-delivery-bill-expected": [
+   [
+    "The New York Times",
+    "17 Dec",
+    "https://www.nytimes.com/2026/12/17/business/amazon-delivery-drivers-nyc-law.html",
+    "How a New Law Could Upend Speedy Amazon Deliveries in N.Y.C."
+   ],
+   [
+    "WNYW - Fox 5 -New York",
+    "17 Dec",
+    "https://www.fox5ny.com/news/amazon-5-fee-nyc-delivery-protection-act-vote",
+    "NYC Council passes Delivery Protection Act, regulating last mile deliveries"
+   ],
+   [
+    "GeekWire",
+    "17 Dec",
+    "https://www.geekwire.com/2026/andy-jassy-says-amazon-will-likely-move-delivery-operations-out-of-nyc-if-bill-passes/",
+    "NYC passes delivery bill Amazon fought, and Jassy signals company will move operations"
+   ],
+   [
+    "Livemint",
+    "17 Dec",
+    "https://www.livemint.com/companies/new-york-city-moves-to-regulate-amazon-deliveries-as-company-threatens-new-fees-11797536537565.html",
+    "New York City moves to regulate Amazon deliveries as company threatens new fees"
+   ],
+   [
+    "Financial Times",
+    "17 Dec",
+    "https://www.ft.com/content/83cd8f09-9775-43af-9fce-d1703a22faf0?syn-25a6b1a6=1",
+    "New York passes bill targeting Amazon delivery model"
+   ],
+   [
+    "Fox Business",
+    "17 Dec",
+    "https://www.foxbusiness.com/politics/nyc-council-passes-delivery-bill-targeting-amazon-warnings-extra-fees-job-losses",
+    "NYC Council passes delivery bill targeting Amazon despite warnings of extra fees, job losses"
+   ],
+   [
+    "Supply Chain Dive",
+    "17 Dec",
+    "https://www.supplychaindive.com/news/new-york-city-passes-bill-tightening-oversight-on-amazon-delivery-model/886050/",
+    "New York City passes bill tightening oversight on Amazon delivery model"
+   ],
+   [
+    "CNBC",
+    "17 Dec",
+    "https://www.cnbc.com/2026/12/17/nyc-delivery-protection-act-amazon-delivery.html",
+    "NYC Council passes delivery bill that targets Amazon’s package network"
+   ],
+   [
+    "The Hindu",
+    "17 Dec",
+    "https://www.thehindu.com/news/international/new-york-city-moves-to-regulate-amazon-deliveries-as-company-threatens-new-fees/article71828797.ece",
+    "New York City moves to regulate Amazon deliveries as company threatens new fees"
+   ],
+   [
+    "Retail Dive",
+    "17 Dec",
+    "https://www.retaildive.com/news/new-york-city-passes-bill-tightening-oversight-on-amazon-delivery-model/886254/",
+    "New York City passes bill tightening oversight on Amazon delivery model"
+   ],
+   [
+    "The Wall Street Journal",
+    "17 Dec",
+    "https://www.wsj.com/business/retail/nyc-council-passes-law-that-changes-how-amazon-delivers-packages-6c7a2b80?mod=rss_Technology",
+    "NYC Council Passes Law That Changes How Amazon Delivers Packages"
+   ],
+   [
+    "The Information",
+    "17 Dec",
+    "https://www.theinformation.com/briefings/new-york-city-council-passes-law-regulating-amazon-deliveries",
+    "New York City Council Passes Law Regulating Amazon Deliveries"
+   ],
+   [
+    "The Guardian",
+    "17 Dec",
+    "https://www.theguardian.com/us-news/2026/dec/17/nyc-amazon-delivery-bill-fees",
+    "New York City passes law to regulate Amazon deliveries in win for Mamdani"
+   ],
+   [
+    "The Verge",
+    "17 Dec",
+    "https://www.theverge.com/policy/1058863/new-york-city-delivery-protection-act-passed-amazon",
+    "NYC passes Delivery Protection Act that would limit Amazon’s third-party deliveries"
+   ],
+   [
+    "The Hill",
+    "18 Dec",
+    "https://thehill.com/opinion/campaign/6288030-democrats-push-union-delivery-act-nyc/",
+    "NYC war on Amazon will cost consumers. What happened to affordability?"
+   ],
+   [
+    "American Wire News",
+    "18 Dec",
+    "https://americanwirenews.com/nyc-passes-mamdani-backed-delivery-bill-expected-to-hike-amazon-orders-by-5/",
+    "NYC passes Mamdani-backed delivery bill expected to hike Amazon orders by $5"
+   ],
+   [
+    "BizPac Review",
+    "18 Dec",
+    "https://www.bizpacreview.com/2026/12/18/nyc-passes-mamdani-backed-delivery-bill-expected-to-hike-amazon-orders-by-5-1671728/",
+    "NYC passes Mamdani-backed delivery bill expected to hike Amazon orders by $5"
+   ],
+   [
+    "The Post Millennial",
+    "18 Dec",
+    "https://thepostmillennial.com/news/nyc-council-passes-mamdani-backed-amazon-delivery-bill-after-company-warns-of-higher-costs-for",
+    "NYC Council passes Mamdani-backed Amazon delivery bill after company warns of higher costs for customers"
+   ],
+   [
+    "Breitbart",
+    "18 Dec",
+    "https://www.breitbart.com/economy/2026/12/18/nyc-council-passes-leftist-backed-delivery-legislation-in-blow-to-amazon-small-businesses-and-consumers/",
+    "NYC Council Passes Leftist-Backed Delivery Legislation in Blow to Amazon, Small Businesses, and Consumers"
+   ],
+   [
+    "Slashdot",
+    "18 Dec",
+    "https://yro.slashdot.org/story/26/12/17/2345216/new-york-city-passes-bill-to-limit-amazons-outsourcing-of-deliveries?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+    "New York City Passes Bill To Limit Amazon's Outsourcing of Deliveries"
+   ],
+   [
+    "Conservative Review",
+    "18 Dec",
+    "https://www.conservativereview.com/mamdani-amazon-christmas-price-hike-2678777128.html",
+    "Mamdani’s Christmas gift to New York? Union-backed bill may put Amazon drivers out of a job"
+   ],
+   [
+    "Jewish News Syndicate",
+    "18 Dec",
+    "https://www.jns.org/news/u-s-news/nyc-law-which-amazon-says-will-cost-customers-has-many-new-yorkers-concerned-including-jews",
+    "NYC law, which Amazon says will cost customers, has many New Yorkers concerned, including Jews"
+   ],
+   [
+    "WPIX 11",
+    "19 Dec",
+    "https://pix11.com/news/politics/pixonpolitics/delivery-safety-act-what-is-means-for-amazon-their-workers-in-nyc/",
+    "'Delivery Safety Act': what is means for Amazon, their workers in NYC"
+   ]
+  ],
+  "fungus-infused-wood-glows-dark": [
+   [
+    "New Scientist",
+    "18 Dec",
+    "https://www.newscientist.com/article/2605303-fungus-infused-wood-glows-in-the-dark/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+    "Fungus-infused wood glows in the dark"
+   ],
+   [
+    "ScienceAlert",
+    "18 Dec",
+    "https://www.sciencealert.com/scientists-created-a-biohybrid-wood-that-glows-in-the-dark",
+    "Scientists Created a 'Biohybrid' Wood That Glows in The Dark"
+   ],
+   [
+    "Phys.org",
+    "18 Dec",
+    "https://phys.org/news/2026-12-lab-grown-foxfire-wood-years.html",
+    "Lab-grown foxfire gives wood a glow that can last for years"
+   ],
+   [
+    "Ars Technica",
+    "18 Dec",
+    "https://arstechnica.com/science/2026/12/this-green-glowing-necklace-is-made-from-bioluminescent-wood/",
+    "Foxfire is the key to this wooden necklace's green glow"
+   ]
+  ],
+  "afghan-small-boat-migrants-jailed-prolonged-heinous": [
+   [
+    "GB News",
+    "18 Dec",
+    "https://www.gbnews.com/news/migrant-crisis-afghan-small-boat-passengers-jailed-sex-attack-14-year-old-girl",
+    "Afghan small boat migrants jailed for 'prolonged and heinous' train sex attack on 14-year-old girl"
+   ],
+   [
+    "Belfast Telegraph",
+    "18 Dec",
+    "https://www.belfasttelegraph.co.uk/news/uk/afghan-nationals-jailed-for-sex-attack-on-teenage-girl-on-london-bound-train/a/166496101.html",
+    "Afghan nationals jailed for sex attack on teenage girl on London-bound train"
+   ],
+   [
+    "Daily Mirror",
+    "18 Dec",
+    "https://www.mirror.co.uk/news/uk-news/afghans-girl-train-sex-attack-37993481",
+    "Afghan nationals jailed for 'heinous' sex attack on 'exceptionally vulnerable' girl, 14, on train"
+   ],
+   [
+    "Metro",
+    "18 Dec",
+    "https://metro.co.uk/2026/12/18/afghan-migrants-jailed-33-years-sickening-train-sex-attack-vulnerable-girl-29856573/",
+    "Afghan migrants jailed for 33 years over ‘sickening’ train sex attack on vulnerable girl"
+   ],
+   [
+    "Daily Mail",
+    "18 Dec",
+    "https://www.dailymail.com/news/article-16379175/Afghan-migrants-sentenced-raping-autistic-girl-train.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+    "Two 'reprehensible' Afghan migrants who sexually assaulted autistic girl, 14, on busy commuter train jailed for total of 33 years"
+   ],
+   [
+    "Evening Standard",
+    "18 Dec",
+    "https://www.standard.co.uk/news/crime/british-transport-police-london-inner-london-crown-court-canterbury-cctv-b1309595.html",
+    "Afghan men who sexually assaulted girl, 14, on train arrived in UK by small boat"
+   ],
+   [
+    "The Post Millennial",
+    "18 Dec",
+    "https://thepostmillennial.com/news/two-afghan-nationals-sentenced-for-rape-of-14-year-old-girl-on-london-bound-train",
+    "Two Afghan nationals sentenced in UK for rape of 14-year-old girl on London-bound train"
+   ],
+   [
+    "Daily Express",
+    "18 Dec",
+    "https://www.express.co.uk/news/uk/2275492/horror-afghan-duo-jailed-33",
+    "Horror as Afghan duo jailed for 33 years after 'heinous' train sex attack on 14-year-old"
+   ]
+  ],
+  "trump-threatens-withdraw-u-troops-south-korea": [
+   [
+    "CityNews Toronto",
+    "18 Dec",
+    "https://toronto.citynews.ca/2026/12/18/trump-threatens-to-pull-us-troops-from-south-korea-unless-the-two-countries-reach-a-deal-on-trade/",
+    "Trump says he’ll meet next year with Kim Jong Un while threatening to pull troops from South Korea"
+   ],
+   [
+    "The Hindu",
+    "18 Dec",
+    "https://www.thehindu.com/news/international/trump-threatens-to-pull-us-troops-from-south-korea-unless-two-countries-reach-deal-on-trade/article71832965.ece",
+    "Trump threatens to pull U.S. troops from South Korea unless two countries reach deal on trade"
+   ],
+   [
+    "The Straits Times",
+    "18 Dec",
+    "https://www.straitstimes.com/world/united-states/trump-threatens-to-pull-troops-from-south-korea-unless-seoul-pays-more",
+    "Trump threatens to pull troops from South Korea unless Seoul pays more"
+   ],
+   [
+    "Belfast Telegraph",
+    "18 Dec",
+    "https://www.belfasttelegraph.co.uk/news/world-news/trump-threatens-to-pull-troops-from-south-korea-unless-trade-deal-agreed/a/166505054.html",
+    "Trump threatens to pull troops from South Korea unless trade deal agreed"
+   ],
+   [
+    "PBS NewsHour",
+    "18 Dec",
+    "https://www.pbs.org/newshour/politics/trump-threatens-to-pull-u-s-troops-from-south-korea-unless-deal-on-trade-is-reached",
+    "Trump threatens to pull U.S. troops from South Korea unless deal on trade is reached"
+   ],
+   [
+    "Hindustan Times",
+    "18 Dec",
+    "https://www.hindustantimes.com/world-news/us-news/trump-warns-he-could-withdraw-us-troops-from-south-korea-if-no-trade-defense-deal-is-reached-101797633052951.html",
+    "Trump warns he could withdraw US troops from South Korea if no trade, defense deal is reached"
+   ],
+   [
+    "Bloomberg",
+    "18 Dec",
+    "https://www.bloomberg.com/news/articles/2026-12-18/trump-threatens-to-withdraw-troops-from-korea-over-trade-deficit",
+    "Trump Threatens to Withdraw Troops From Korea Over Trade Deficit"
+   ],
+   [
+    "Al Jazeera English",
+    "19 Dec",
+    "https://www.aljazeera.com/video/newsfeed/2026/12/19/trump-threatens-to-pull-us-troops-in-meeting-with-south-korean-leader?traffic_source=rss",
+    "Trump threatens to pull US troops in meeting with South Korean leader"
+   ],
+   [
+    "ABC7chicago.com",
+    "19 Dec",
+    "https://abc7.com/post/north-korea-news-president-trump-says-hell-meet-year-kim-jong-threatening-pull-us-troops-south/20176843/",
+    "Trump says he'll meet next year with Kim Jong Un while threatening to pull troops from South Korea"
+   ],
+   [
+    "The Guardian",
+    "19 Dec",
+    "https://www.theguardian.com/world/2026/dec/19/trump-tells-south-korean-president-us-troops-will-be-pulled-unless-trade-deficit-reduced",
+    "Trump tells South Korean president US troops will be pulled unless trade deficit reduced"
+   ],
+   [
+    "Investing.com",
+    "19 Dec",
+    "https://www.investing.com/news/economy-news/trump-warns-of-troop-withdrawal-if-south-korea-fails-to-reach-trade-deal-5096130",
+    "Trump warns of troop withdrawal if South Korea fails to reach trade deal"
+   ],
+   [
+    "Japan Times",
+    "19 Dec",
+    "https://www.japantimes.co.jp/news/2026/12/19/asia-pacific/politics/trump-us-troops-south-korea/",
+    "Trump threatens to pull U.S. troops from South Korea over trade deficit"
+   ],
+   [
+    "Fox News",
+    "19 Dec",
+    "https://www.foxnews.com/world/trump-threatens-pull-us-troops-south-korea-trade-military-costs",
+    "Trump threatens to pull US troops from South Korea over trade and military costs"
+   ],
+   [
+    "The Korea Times",
+    "19 Dec",
+    "https://www.koreatimes.co.kr/southkorea/politics/20261219/trump-threatens-to-pull-us-troops-from-korea-if-no-trade-deal-is-reached?utm_source=rss",
+    "Trump threatens to pull US troops from Korea if no trade deal is reached"
+   ]
+  ],
+  "secretary-marco-rubio-announces-potential-deportation-somali": [
+   [
+    "MyNorthwest",
+    "19 Dec",
+    "https://mynorthwest.com/national/rubio-determines-somali-refugees-without-permanent-residence-can-be-deported/4313830",
+    "Rubio determines Somali refugees without permanent residence can be deported"
+   ],
+   [
+    "PBS NewsHour",
+    "19 Dec",
+    "https://www.pbs.org/newshour/politics/somali-refugees-without-permanent-residence-can-be-deported-rubio-determines",
+    "Somali refugees without permanent residence can be deported, Rubio determines"
+   ],
+   [
+    "ABC News (US)",
+    "19 Dec",
+    "https://abcnews.com/US/wireStory/rubio-determines-somali-refugees-permanent-residence-deported-139050659",
+    "Rubio determines Somali refugees without permanent residence can be deported"
+   ],
+   [
+    "Hindustan Times",
+    "19 Dec",
+    "https://www.hindustantimes.com/world-news/us-news/marco-rubio-clears-path-for-deportation-of-somali-refugees-without-us-permanent-residency-101797643352322.html",
+    "Marco Rubio clears path for deportation of Somali refugees without US permanent residency"
+   ],
+   [
+    "Daily Caller",
+    "19 Dec",
+    "https://dailycaller.com/2026/12/18/marco-rubio-clears-way-removal-somali-refugees-green-cards",
+    "State Dept. Clears Way To Remove Thousands Of Somalis ‘Who Have Not Integrated Into American Society’"
+   ],
+   [
+    "Off The Press",
+    "19 Dec",
+    "https://offthepress.com/r/195645?c=rss",
+    "State Dept. clears way to remove thousands of Somalis who have not integrated into American society"
+   ],
+   [
+    "Powerline",
+    "19 Dec",
+    "https://www.powerlineblog.com/archives/2026/12/rubio-orders-deportation-of-somali-noncitizens.php",
+    "Rubio orders deportation of Somali noncitizens"
+   ],
+   [
+    "Twitchy",
+    "19 Dec",
+    "https://twitchy.com/justmindy/2026/12/18/somali-refugees-marco-rubio-n2435532",
+    "Rubio Just Cleared Deporting Thousands of Somalis—Turns Out “Impossible to Screen” Is Problematic"
+   ],
+   [
+    "Daily Mail",
+    "19 Dec",
+    "https://www.dailymail.com/news/article-16381427/Rubio-says-thousands-Somali-refugees-deported-150-000-admitted-US.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+    "Rubio says thousands of Somali refugees should be deported after 150,000 admitted to the US"
+   ],
+   [
+    "Citizen Free Press",
+    "19 Dec",
+    "https://citizenfreepress.com/breaking/samrt-move-rubio-sayonara-to-somalis/",
+    "Smart move, Rubio — Sayonara to Somalis."
+   ],
+   [
+    "KFGO - 790 AM - Fargo",
+    "19 Dec",
+    "https://kfgo.com/2026/12/18/rubio-lays-groundwork-to-deport-somali-refugees-from-us/",
+    "Rubio lays groundwork to deport Somali refugees from US"
+   ],
+   [
+    "The Straits Times",
+    "19 Dec",
+    "https://www.straitstimes.com/world/rubio-lays-groundwork-to-deport-somali-refugees-from-us",
+    "Rubio lays groundwork to deport Somali refugees from US"
+   ],
+   [
+    "Political Wire",
+    "19 Dec",
+    "https://politicalwire.com/2026/12/18/rubio-clears-way-to-deport-somali-refugees/",
+    "Rubio Clears Way to Deport Somali Refugees"
+   ],
+   [
+    "CBS News",
+    "19 Dec",
+    "https://www.cbsnews.com/news/marco-rubio-determines-somali-refugees-without-permanent-residence-national-security-risk-deported/",
+    "Rubio says Somalis without permanent residence can be deported"
+   ]
+  ],
+  "breaking-down-poignant-ending-dune-part": [
+   [
+    "Wired",
+    "17 Dec",
+    "https://www.wired.com/story/dune-part-three-is-fan-fiction-and-thats-a-good-thing/",
+    "‘Dune: Part Three’ Is Fan Fiction. And That’s a Good Thing"
+   ],
+   [
+    "The Conversation UK",
+    "17 Dec",
+    "https://theconversation.com/dune-part-three-fictional-world-of-arrakis-helps-us-understand-what-allows-planets-to-support-life-298136",
+    "Dune Part Three: fictional world of Arrakis helps us understand what allows planets to support life"
+   ],
+   [
+    "Reason",
+    "17 Dec",
+    "https://reason.com/2026/12/17/dune-part-3-is-a-big-loud-mess/",
+    "Dune: Part 3 Is a Big, Loud Mess"
+   ],
+   [
+    "The Week UK",
+    "17 Dec",
+    "https://theweek.com/culture-life/film/dune-part-three-extraordinary-to-behold",
+    "Dune: Part Three – ‘extraordinary’ to behold"
+   ],
+   [
+    "Space.com",
+    "17 Dec",
+    "https://www.space.com/entertainment/space-movies-shows/dune-part-3-wraps-up-denis-villeneuves-trilogy-but-it-was-nearly-directed-by-another-famous-filmmaker",
+    "'Dune: Part 3' wraps up Denis Villeneuve's trilogy, but it was nearly directed by another famous filmmaker"
+   ],
+   [
+    "Mental Floss",
+    "17 Dec",
+    "https://www.mentalfloss.com/entertainment/movies/dune-filming-locations?utm_source=RSS",
+    "8 'Dune' Filming Locations That Look Like Another Planet"
+   ],
+   [
+    "Mashable",
+    "18 Dec",
+    "https://mashable.com/entertainment/dune-part-three-ending-explainer-why-does-paul-walk-into-the-desert",
+    "Dune: Part Three ending, explained: Why does Paul walk into the desert?"
+   ],
+   [
+    "E! News",
+    "18 Dec",
+    "https://www.eonline.com/news/1438853/dune-part-three-ending-explained-does-paul-atreides-die?cmpid=rss-syndicate-genericrss-us-top_stories",
+    "Dune: Part Three Ending Explained"
+   ],
+   [
+    "HuffPost UK",
+    "18 Dec",
+    "https://www.huffingtonpost.co.uk/entry/dune-part-three-reviews-critics-spectacular_uk_6b24f136e4b0b676eb4b9d5f",
+    "There's Good News For Anyone Planning On Seeing Dune: Part Three This Weekend"
+   ],
+   [
+    "Scientific American",
+    "18 Dec",
+    "https://www.scientificamerican.com/article/desert-exoplanets-like-arrakis-in-dune-are-more-common-than-you-might-think/",
+    "Desert exoplanets like Arrakis in Dune are more common than you might think"
+   ],
+   [
+    "Digital Trends",
+    "18 Dec",
+    "https://www.digitaltrends.com/movies/dune-part-three-cinematographer-linus-sandgren-exclusive-interview/",
+    "EXCLUSIVE: Dune: Part Three cinematographer talks filming Denis Villeneuve’s sci-fi epic"
+   ],
+   [
+    "Gizmodo",
+    "18 Dec",
+    "https://gizmodo.com/we-had-one-big-problem-with-dune-part-three-2000853593",
+    "We Had One Big Problem With ‘Dune: Part Three’"
+   ],
+   [
+    "The West Australian",
+    "18 Dec",
+    "https://thewest.com.au/entertainment/reel-talk-ben-oshea-reviews-dune-part-three-c-23301366",
+    "Reel Talk: Ben O’Shea reviews Dune: Part Three"
+   ],
+   [
+    "Popular Mechanics",
+    "18 Dec",
+    "https://www.popularmechanics.com/culture/a74732754/dune-predicted-our-ai-future/",
+    "In <i><em>Dune</em></i>, Frank Herbert Predicted Our AI Future. But the Scariest Part Isn’t the Machines—It’s Us."
+   ],
+   [
+    "Time",
+    "18 Dec",
+    "https://time.com/article/2026/12/18/dune-part-three-ending-explained/",
+    "Breaking Down the Poignant Ending of Dune: Part Three"
+   ],
+   [
+    "Forbes",
+    "18 Dec",
+    "https://www.forbes.com/sites/timlammers/2026/12/18/why-dune-part-three-will-follow-streaming-strategy-of-previous-film/",
+    "Why ‘Dune: Part Three’ Will Follow Streaming Strategy Of Previous Film"
+   ]
+  ],
+  "trump-indicates-possible-meeting-kim-jong-un": [
+   [
+    "South China Morning Post",
+    "17 Dec",
+    "https://www.scmp.com/news/china/diplomacy/article/3378261/china-seeks-stability-north-korea-after-kim-jong-ils-death-2011-scmp-archive",
+    "China seeks stability in North Korea after Kim Jong-il’s death in 2011 – SCMP archive"
+   ],
+   [
+    "Yonhap",
+    "18 Dec",
+    "https://en.yna.co.kr/view/AEN20261219000700315",
+    "(URGENT) Trump says his good relations with Kim Jong-un, Xi are 'very good' for S. Korea"
+   ],
+   [
+    "MyNorthwest",
+    "18 Dec",
+    "https://mynorthwest.com/national/trump-says-a-meeting-will-be-scheduled-sometime-next-year-with-north-koreas-kim-jong-un/4313782",
+    "Trump says a meeting will be scheduled ‘sometime next year’ with North Korea’s Kim Jong Un"
+   ],
+   [
+    "The Straits Times",
+    "18 Dec",
+    "https://www.straitstimes.com/world/united-states/trump-says-a-meeting-with-north-korean-leader-will-be-scheduled-next-year",
+    "Trump says a meeting with North Korean leader will be scheduled in 2027"
+   ],
+   [
+    "Bloomberg",
+    "18 Dec",
+    "https://www.bloomberg.com/news/articles/2026-12-18/trump-floats-potential-meeting-with-north-korea-s-kim-next-year",
+    "Trump Floats Potential Meeting With North Korea’s Kim Next Year"
+   ],
+   [
+    "Hindustan Times",
+    "18 Dec",
+    "https://www.hindustantimes.com/world-news/us-news/trump-anticipates-meeting-with-kim-jong-un-next-year-touts-their-very-good-relationship-101797631670675.html",
+    "Trump anticipates meeting with Kim Jong Un next year, touts their ‘very good relationship’"
+   ],
+   [
+    "NDTV",
+    "19 Dec",
+    "https://www.ndtv.com/world-news/donald-trump-says-hell-meet-next-year-with-kim-jong-un-12485431#publisher=newsstand",
+    "Trump Says He'll Meet Next Year With Kim Jong Un"
+   ],
+   [
+    "Political Wire",
+    "19 Dec",
+    "https://politicalwire.com/2026/12/18/trump-to-meet-with-north-koreas-kim-jong-un-in-2027/",
+    "Trump to Meet with Kim Jong Un in 2027"
+   ],
+   [
+    "CNA",
+    "19 Dec",
+    "https://www.channelnewsasia.com/world/donald-trump-kim-jong-un-meeting-6726571",
+    "Trump says a meeting with North Korean leader Kim will be arranged next year"
+   ],
+   [
+    "Economic Times",
+    "19 Dec",
+    "https://economictimes.indiatimes.com/news/international/world-news/trump-says-hell-meet-next-year-with-kim-jong-un-while-threatening-to-pull-troops-from-south-korea/articleshow/136867408.cms",
+    "Trump says he will meet Kim Jong Un next year"
+   ],
+   [
+    "Breitbart",
+    "19 Dec",
+    "https://www.breitbart.com/politics/2026/12/18/trump-kim-jong-un-summit-2027/",
+    "Trump Says Summit with North Korean Dictator Kim Jong-un Set for 2027"
+   ],
+   [
+    "Japan Times",
+    "19 Dec",
+    "https://www.japantimes.co.jp/news/2026/12/19/asia-pacific/politics/trump-north-korea-kim-next-year/",
+    "Trump says to meet North Korea’s Kim ‘sometime next year’"
+   ],
+   [
+    "The Korea Times",
+    "19 Dec",
+    "https://www.koreatimes.co.kr/southkorea/politics/20261219/trump-says-he-may-meet-kim-jong-un-next-year?utm_source=rss",
+    "Trump says he may meet Kim Jong-un next year"
+   ]
+  ],
+  "japan-issues-megaquake-advisory-7-4-earthquake": [
+   [
+    "The West Australian",
+    "18 Dec",
+    "https://thewest.com.au/news/wa/collie-earthquake-south-west-town-records-28-magnitude-earthquake-at-depth-of-5km--c-23319595",
+    "Collie earthquake: South West town records 2.8 magnitude earthquake at depth of 5km"
+   ],
+   [
+    "Hindustan Times",
+    "18 Dec",
+    "https://www.hindustantimes.com/world-news/72-magnitude-shakes-eastern-hokkaido-japans-weather-agency-says-101797600179882.html",
+    "7.2 magnitude earthquake shakes eastern Hokkaido, Japan's weather agency says"
+   ],
+   [
+    "Euronews",
+    "18 Dec",
+    "https://www.euronews.com/2026/12/18/magnitude-72-earthquake-strikes-off-northern-japan",
+    "Magnitude 7.2 earthquake strikes off northern Japan"
+   ],
+   [
+    "NDTV",
+    "18 Dec",
+    "https://www.ndtv.com/world-news/earthquake-of-magnitude-7-2-strikes-japans-hokkaido-no-danger-of-tsunami-12483655#publisher=newsstand",
+    "Earthquake Of Magnitude 7.2 Strikes Japan's Hokkaido, No Danger Of Tsunami"
+   ],
+   [
+    "Daily Mirror",
+    "18 Dec",
+    "https://www.mirror.co.uk/news/world-news/japan-earthquake-tsunami-hokkaido-russia-37992227",
+    "Tsunami alert as 7.2-mag earthquake strikes Japan's Hokkaido and Russia's Kuril Islands"
+   ],
+   [
+    "The Hindu",
+    "18 Dec",
+    "https://www.thehindu.com/news/international/japan-warns-of-possible-major-earthquake-after-magnitude-72-quake-off-hokkaido/article71832802.ece",
+    "Japan warns of possible major earthquake after magnitude 7.2 quake off Hokkaido"
+   ],
+   [
+    "KABC - Los Angeles News",
+    "18 Dec",
+    "https://abc7.com/post/japan-today-country-warns-possible-major-earthquake-magnitude-72-quake-off-hokkaido-no-tsunami-threat/20176287/",
+    "Japan warns of possible major earthquake after magnitude 7.2 quake off Hokkaido"
+   ],
+   [
+    "CNA",
+    "19 Dec",
+    "https://www.channelnewsasia.com/east-asia/japan-earthquake-hokkaido-warning-advisory-6726611",
+    "Japan warns of possible major earthquakes after magnitude 7.2 tremor off Hokkaido"
+   ],
+   [
+    "Washington's Top News (WTOP)",
+    "19 Dec",
+    "https://wtop.com/world/2026/12/a-quake-recording-magnitude-7-2-shakes-eastern-hokkaido-but-there-is-no-danger-of-a-tsunami-japans-weather-agency/",
+    "Japan warns of possible major earthquake after magnitude 7.4 quake off Hokkaido"
+   ],
+   [
+    "South China Morning Post",
+    "19 Dec",
+    "https://www.scmp.com/news/asia/east-asia/article/3378690/japan-issues-week-long-megaquake-advisory-after-earthquake-hokkaido",
+    "Japan issues week-long ‘megaquake’ advisory after earthquake off Hokkaido"
+   ],
+   [
+    "Japan Times",
+    "19 Dec",
+    "https://www.japantimes.co.jp/news/2026/12/19/japan/hokkaido-quake-december/",
+    "Huge quake advisory issued after Hokkaido temblor"
+   ]
+  ],
+  "smart-people-saying-howard-lutnicks-senate-grilling": [
+   [
+    "Politico",
+    "17 Dec",
+    "https://www.politico.com/live-updates/2026/12/17/congress/tim-scott-howard-lutnick-testimony-remarks-01217228",
+    "Scott to Lutnick: Oversight is not opposition"
+   ],
+   [
+    "NPR",
+    "17 Dec",
+    "https://www.npr.org/2026/12/17/nx-s1-6071882/commerce-howard-lutnick-senate-hearing-nvidia",
+    "Commerce Secretary Howard Lutnick testifies to Senate amid Nvidia scandal"
+   ],
+   [
+    "The Wall Street Journal",
+    "17 Dec",
+    "https://www.wsj.com/world/howard-lutnick-shelved-china-chip-curbs-even-as-warnings-piled-up-f33eebf6?mod=rss_Technology",
+    "Howard Lutnick Shelved China Chip Curbs Even as Warnings Piled Up"
+   ],
+   [
+    "Axios",
+    "17 Dec",
+    "https://www.axios.com/2026/12/17/senate-lutnick-hearing-commerce-nvidia",
+    "Senate Republicans sharpen their knives for Lutnick"
+   ],
+   [
+    "Political Wire",
+    "17 Dec",
+    "https://politicalwire.com/2026/12/17/lutnick-takes-a-turn-in-the-hot-seat/",
+    "Lutnick Takes a Turn in the Hot Seat"
+   ],
+   [
+    "Washington Post",
+    "17 Dec",
+    "https://www.washingtonpost.com/business/2026/12/17/lutnick-will-try-keep-trump-his-side/",
+    "Why Trump looms large over today’s Lutnick hearing"
+   ],
+   [
+    "CNBC",
+    "17 Dec",
+    "https://www.cnbc.com/2026/12/17/tim-scott-lutnick-chip-exports-china.html",
+    "Senate Banking chair Tim Scott to ask Lutnick if U.S. was too slow to stop advanced Nvidia chips from reaching China"
+   ],
+   [
+    "The New York Times",
+    "17 Dec",
+    "https://www.nytimes.com/2026/12/17/business/dealbook/lutnick-testimony-congress.html",
+    "Howard Lutnick in the Hot Seat"
+   ],
+   [
+    "CBS News",
+    "17 Dec",
+    "https://www.cbsnews.com/video/lutnick-in-hot-seat-for-allegedly-turning-blind-eye-to-nvidia-warnings/",
+    "Lutnick in hot seat for allegedly turning blind eye to Nvidia warnings"
+   ],
+   [
+    "Financial Times",
+    "17 Dec",
+    "https://www.ft.com/content/4a7b60ce-8637-4c85-abb7-44bde0c1fb9f?syn-25a6b1a6=1",
+    "Lutnick spars with US lawmakers in fiery hearing over Nvidia scandal"
+   ],
+   [
+    "The Globe and Mail",
+    "17 Dec",
+    "https://www.theglobeandmail.com/world/article-lutnick-testify-us-senate-nvidia-chips-china/",
+    "Lutnick shifts blame over Nvidia exports and chips being smuggled to China in Senate testimony"
+   ],
+   [
+    "PBS NewsHour",
+    "17 Dec",
+    "https://www.pbs.org/newshour/politics/live-updates-commerce-secretary-lutnick-testifies-in-senate-hearing-on-ai-chips-and-china",
+    "Live Updates: Commerce Secretary Lutnick testifies in Senate hearing on AI chips and China"
+   ],
+   [
+    "TechCrunch",
+    "17 Dec",
+    "https://techcrunch.com/2026/12/17/lutnick-testifies-on-megaspeed-delay-as-senators-ask-who-knew-what-and-when/",
+    "Lutnick testifies on Megaspeed delay as senators ask, ‘Who knew what and when?’"
+   ],
+   [
+    "Citizen Free Press",
+    "17 Dec",
+    "https://citizenfreepress.com/breaking/watch-live-howard-lutnick-somes-out-swinging/",
+    "Watch Live | Howard Lutnick comes out swinging."
+   ],
+   [
+    "Time",
+    "17 Dec",
+    "https://time.com/article/2026/12/17/howard-lutnick-senate-testimony-nvidia-chip-diversions-to-china/",
+    "'You’re Hurting Your Country': Lutnick Draws Bipartisan Fire Over Nvidia Scandal"
+   ],
+   [
+    "Investors Business Daily",
+    "17 Dec",
+    "https://www.investors.com/news/technology/nvidia-stock-commerce-secretary-decries-fake-news/",
+    "Nvidia Stock Rises As Commerce Secretary Decries 'Fake News'"
+   ],
+   [
+    "Mother Jones",
+    "17 Dec",
+    "https://www.motherjones.com/politics/2026/12/lutnick-is-apparently-okay-with-nvidia-policing-itself/",
+    "Lutnick Is Apparently Okay With Nvidia Policing Itself"
+   ],
+   [
+    "The Guardian",
+    "17 Dec",
+    "https://www.theguardian.com/us-news/2026/dec/17/howard-lutnick-senate-questioning-family-ties-nvidia",
+    "US commerce secretary faces furious bipartisan grilling over Nvidia chips in China"
+   ],
+   [
+    "The Guardian US",
+    "17 Dec",
+    "https://www.theguardian.com/us-news/video/2026/dec/17/key-moments-from-howard-lutnicks-defensive-senate-hearing-video",
+    "Key moments from Howard Lutnick's defensive Senate hearing – video"
+   ],
+   [
+    "Wired",
+    "17 Dec",
+    "https://www.wired.com/story/howard-lutnick-tells-senators-the-nvidia-scandal-is-everyones-fault-but-his-own/",
+    "Howard Lutnick Tells Senators the Nvidia Scandal Is Everyone’s Fault but His Own"
+   ],
+   [
+    "Tom's Hardware",
+    "17 Dec",
+    "https://www.tomshardware.com/tech-industry/policy/lutnick-says-smuggled-nvidia-chips-went-from-dell-and-supermicro-to-china-commerce-secretary-tells-senators-that-chips-likely-did-not-go-directly-from-nvidia-to-megaspeed",
+    "Lutnick says smuggled Nvidia chips went from Dell and Supermicro to China"
+   ],
+   [
+    "The Hill",
+    "17 Dec",
+    "https://thehill.com/policy/technology/6289067-lutnick-senate-chip-exports-hearing/",
+    "Lutnick tussles with senators in fiery hearing: 5 takeaways"
+   ],
+   [
+    "Fast Company",
+    "17 Dec",
+    "https://www.fastcompany.com/91659218/whos-to-blame-for-the-nvidia-scandal-according-to-howard-lutnick-its-not-howard-lutnick?partner=rss&amp;utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=rss+fastcompany&amp;utm_content=rss",
+    "Who’s to blame for the Nvidia scandal? According to Howard Lutnick, it’s not Howard Lutnick"
+   ],
+   [
+    "The Atlantic",
+    "17 Dec",
+    "https://www.theatlantic.com/national-security/2026/12/howard-lutnick-senate-hearing-commerce/689822/?utm_source=feed",
+    "Howard Lutnick Might Have Just Saved His Job"
+   ],
+   [
+    "France 24",
+    "17 Dec",
+    "https://www.france24.com/en/tv-shows/business/20261217-lutnick-grilled-in-us-senate-over-nvidia-scandal",
+    "Lutnick grilled in US Senate over Nvidia scandal"
+   ],
+   [
+    "BBC News",
+    "17 Dec",
+    "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss",
+    "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing"
+   ],
+   [
+    "The Bulwark",
+    "18 Dec",
+    "https://www.thebulwark.com/p/howard-lutnick-throws-the-entire",
+    "Howard Lutnick Throws the Entire Trump Cabinet Under the Bus (w/ Sam Stein)"
+   ],
+   [
+    "SiliconANGLE",
+    "18 Dec",
+    "https://siliconangle.com/2026/12/17/lawmakers-press-howard-lutnick-over-failures-to-prevent-nvidia-chip-smuggling-calling-for-his-resignation/",
+    "Lawmakers press Howard Lutnick on failures to prevent Nvidia chip smuggling, calling for his resignation"
+   ],
+   [
+    "Hindustan Times",
+    "18 Dec",
+    "https://www.hindustantimes.com/world-news/white-house-blame-game-shows-china-s-strong-hand-in-chip-export-fight-101797563801622.html",
+    "White House Blame Game Shows China’s Strong Hand in Chip Export Fight"
+   ],
+   [
+    "Mashable",
+    "18 Dec",
+    "https://mashable.com/tech/howard-lutnick-nvidia-hearing-congress-testimony",
+    "U.S. AI chips could get mandatory location tracking, says Lutnick"
+   ],
+   [
+    "RTÉ News",
+    "18 Dec",
+    "https://www.rte.ie/news/business/2026/1218/1603338-lutnick-deflects-blame-for-nvidia-scandal/",
+    "US Commerce Secretary Lutnick deflects blame for Nvidia"
+   ],
+   [
+    "Decrypt",
+    "18 Dec",
+    "https://decrypt.co/385359/lutnick-expects-indictment-very-soon-for-alice-huang-woman-at-center-of-nvidia-scandal",
+    "Lutnick Expects Indictment 'Very Soon' for Alice Huang, Woman at Center of Nvidia Scandal"
+   ],
+   [
+    "Naked Capitalism",
+    "18 Dec",
+    "https://www.nakedcapitalism.com/2026/12/commerce-secretary-howard-lutnick-flails-about-in-senate-hearing-as-kennedy-warren-and-others-call-for-resignation.html",
+    "Commerce Secretary Howard Lutnick Flails About in Senate Hearing as Kennedy, Warren and Others Call for Resignation"
+   ],
+   [
+    "WAGA - Fox 5 - Atlanta",
+    "18 Dec",
+    "https://www.fox5atlanta.com/news/lutnick-grilled-sen-warnock-over-nvidia-chips-china",
+    "Lutnick grilled by Sen. Warnock over Nvidia chips and China"
+   ],
+   [
+    "Conservative Review",
+    "18 Dec",
+    "https://www.conservativereview.com/nvidia-senate-hearing-lutnick-2678777580.html",
+    "Howard Lutnick grilled in hostile hearing over Nvidia chips allegedly smuggled into China"
+   ],
+   [
+    "Fox News",
+    "18 Dec",
+    "https://www.foxnews.com/tech/fox-news-ai-newsletter-residents-told-stock-key-supplies",
+    "Fox News AI Newsletter: Residents told to stock up on key supplies"
+   ],
+   [
+    "Slashdot",
+    "18 Dec",
+    "https://yro.slashdot.org/story/26/12/18/1759235/lutnick-rejects-blame-for-nvidia-chip-smuggling-to-china-in-fiery-hearing?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+    "Lutnick Rejects Blame For Nvidia Chip Smuggling to China In Fiery Hearing"
+   ],
+   [
+    "Bloomberg",
+    "18 Dec",
+    "https://www.bloomberg.com/news/articles/2026-12-18/trump-brings-bessent-lutnick-in-for-unity-meeting-amid-feud",
+    "Trump Brings Bessent, Lutnick in for ‘Unity’ Meeting Amid Feud"
+   ],
+   [
+    "Fortune",
+    "18 Dec",
+    "https://fortune.com/2026/12/18/howard-lutnick-commerce-department-nvidia-chipmakers-kill-switch-ai-tech-geopolitics-china/",
+    "Howard Lutnick wants Nvidia to install the equivalent of GPS in its AI chips and shut them down if they reach China"
+   ]
+  ],
+  "eisenkot-states-israel-withdraw-gaza-foreseeable-future": [
+   [
+    "The New York Times",
+    "17 Dec",
+    "https://www.nytimes.com/2026/12/16/world/hamas-gaza-israel-haiti.html",
+    "The Resurgence of Hamas"
+   ],
+   [
+    "Naked Capitalism",
+    "17 Dec",
+    "https://www.nakedcapitalism.com/2026/12/the-eisenkot-government-wont-significantly-change-the-direction-of-israel.html",
+    "The Eisenkot Government Won’t Significantly Change the Direction of Israel"
+   ],
+   [
+    "Haaretz",
+    "18 Dec",
+    "https://www.haaretz.com/israel-news/israel-politics/2026-12-18/ty-article/.premium/eisenkot-vows-to-disarm-hamas-within-18-months-condemns-violence-against-arabs/000001a2-8918-deb3-adbe-cddd2e840000",
+    "Eisenkot vows to disarm Hamas in 18 months, sees no imminent IDF exit from Gaza"
+   ],
+   [
+    "Jewish News Syndicate",
+    "18 Dec",
+    "https://www.jns.org/news/israel-news/eisenkot-vows-to-complete-mission-of-destroying-hamas",
+    "Eisenkot vows to ‘complete mission’ of destroying Hamas"
+   ],
+   [
+    "The Straits Times",
+    "18 Dec",
+    "https://www.straitstimes.com/world/middle-east/gadi-eisenkot-says-israel-wont-leave-gaza-for-foreseeable-future",
+    "New PM Gadi Eisenkot says Israel won’t leave Gaza for ‘foreseeable future’"
+   ],
+   [
+    "RTÉ News",
+    "18 Dec",
+    "https://www.rte.ie/news/middle-east/2026/1218/1603414-israel-gaza/",
+    "Israel won't leave Gaza for 'foreseeable future' - PM"
+   ],
+   [
+    "The Hindu",
+    "18 Dec",
+    "https://www.thehindu.com/news/international/eisenkot-says-israel-wont-leave-gaza-for-foreseeable-future/article71832249.ece",
+    "Eisenkot says Israel won't leave Gaza for 'foreseeable future'"
+   ],
+   [
+    "The Jerusalem Post",
+    "18 Dec",
+    "https://www.jpost.com/israel-news/politics-and-diplomacy/article-918662",
+    "Eisenkot reaffirms commitment to dismantling Hamas, addresses protests in pre-Shabbat message"
+   ],
+   [
+    "Dawn",
+    "18 Dec",
+    "https://www.dawn.com/news/2052174/eisenkot-says-israel-will-not-leave-gaza-for-foreseeable-future",
+    "Eisenkot says Israel will not leave Gaza for 'foreseeable future'"
+   ],
+   [
+    "The West Australian",
+    "18 Dec",
+    "https://thewest.com.au/news/conflict/gaza-strip-operation-to-continue-for-long-time-new-pm-c-23319962",
+    "'No end' to military operation in Gaza, Israel PM says"
+   ],
+   [
+    "Al-Monitor",
+    "18 Dec",
+    "https://www.al-monitor.com/originals/2026/12/eisenkot-says-israel-wont-leave-gaza-foreseeable-future",
+    "Eisenkot says Israel won't leave Gaza for 'foreseeable future'"
+   ],
+   [
+    "CNA",
+    "18 Dec",
+    "https://www.channelnewsasia.com/world/israel-gaza-war-hamas-eisenkot-6726461",
+    "Eisenkot says Israel won't leave Gaza for 'foreseeable future'"
+   ],
+   [
+    "Hindustan Times",
+    "19 Dec",
+    "https://www.hindustantimes.com/world-news/dismantling-of-hamas-islamic-jihad-not-yet-achieved-israel-pm-gadi-eisenkot-101797642647088.html",
+    "‘Dismantling of Hamas, Islamic Jihad not yet achieved’: Israel PM Gadi Eisenkot"
+   ],
+   [
+    "Off The Press",
+    "19 Dec",
+    "https://offthepress.com/r/195669?c=rss",
+    "Eisenkot gives Hamas four months to disarm, report says"
+   ]
+  ],
+  "ukraine-strikes-crimean-bridge-again-russian-authorities": [
+   [
+    "Euronews",
+    "18 Dec",
+    "https://www.euronews.com/2026/12/18/three-killed-in-ukrainian-strike-on-occupied-territory-as-explosions-heard-near-crimean-br",
+    "Three killed in Ukrainian strike on occupied territory as Crimean Bridge targeted again"
+   ],
+   [
+    "RTÉ News",
+    "18 Dec",
+    "https://www.rte.ie/news/ukraine/2026/1218/1603327-ukraine-russia/",
+    "Fresh Ukraine attack on Crimea bridge, 4 dead in Russia"
+   ],
+   [
+    "Politico Europe",
+    "18 Dec",
+    "https://www.politico.eu/article/ukraine-strikes-crimean-bridge-again-halting-traffic/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+    "Ukraine strikes Crimean Bridge again, Russian authorities say"
+   ],
+   [
+    "Hindustan Times",
+    "18 Dec",
+    "https://www.hindustantimes.com/world-news/ukraine-launches-another-attack-on-kerch-bridge-says-russia-appointed-official-101797586432531.html",
+    "Ukraine launches another attack on Kerch Bridge, says Russia-appointed official"
+   ],
+   [
+    "Euractiv",
+    "18 Dec",
+    "https://www.rapporteur.com/news/ukraine-hits-crimea-bridge-to-russia-with-fresh-strike/",
+    "Ukraine hits Crimea bridge to Russia with fresh strike"
+   ],
+   [
+    "The Guardian",
+    "18 Dec",
+    "https://www.theguardian.com/world/2026/dec/18/ukraine-fresh-drone-strike-kerch-bridge-annexed-crimea-russia",
+    "Ukraine attacks Kerch rail bridge linking annexed Crimea to Russia"
+   ],
+   [
+    "The Hindu",
+    "18 Dec",
+    "https://www.thehindu.com/news/international/ukraine-hits-crimea-bridge-to-russia-with-fresh-strike/article71831963.ece",
+    "Ukraine hits Crimea bridge to Russia with fresh strike"
+   ],
+   [
+    "Daily Mail",
+    "18 Dec",
+    "https://www.dailymail.com/news/article-16379283/Ukraine-strikes-Putins-3billion-Crimea-bridge-fresh-attack-weeks-missiles-destroyed-road-arch.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+    "Ukraine strikes Putin's £3billion Crimea bridge in fresh attack weeks after missiles destroyed road arch"
+   ],
+   [
+    "CBS News",
+    "18 Dec",
+    "https://www.cbsnews.com/news/ukraine-russia-crimea-kerch-bridge-moscow-strike/",
+    "Ukraine strikes bridge linking Russia to Crimea, Moscow says"
+   ],
+   [
+    "The West Australian",
+    "18 Dec",
+    "https://thewest.com.au/news/conflict/ukraine-hits-crimea-bridge-as-it-urges-extended-truce-c-23319983",
+    "Ukraine hits key bridge, urges extended truce"
+   ],
+   [
+    "Hot Air",
+    "19 Dec",
+    "https://hotair.com/john-s-2/2026/12/18/ukraine-hits-the-kerch-bridge-again-traffic-stopped-n3822068",
+    "Ukraine Hits the Kerch Bridge Again, Traffic Stopped"
+   ],
+   [
+    "BBC News",
+    "19 Dec",
+    "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
+    "Ukraine strikes Russian bridge to Crimea, Russia says"
+   ]
+  ],
+  "india-coal-mine-blast-kills-42-few": [
+   [
+    "7NEWS",
+    "17 Dec",
+    "https://7news.com.au/news/world/australian-expert-called-in-as-rescuers-face-deadly-threat-in-collapsed-mine-in-west-bengal-india-c-23313965",
+    "Australian expert called in as rescuers face deadly threat in collapsed mine in West Bengal, India"
+   ],
+   [
+    "India Today",
+    "17 Dec",
+    "https://www.indiatoday.in/india-today-insight/story/as-dead-mine-workers-are-pulled-out-why-chinakuri-rescue-is-a-race-against-time-3063509-2026-12-17?utm_source=rss",
+    "As dead mine workers are pulled out, why Chinakuri rescue is a race against time"
+   ],
+   [
+    "Euronews",
+    "17 Dec",
+    "https://www.euronews.com/2026/12/17/india-coal-mine-explosion-kills-at-least-33-as-rescuers-hunt-for-missing-workers",
+    "India coal mine explosion kills at least 33 as rescuers hunt for missing workers"
+   ],
+   [
+    "The Guardian",
+    "18 Dec",
+    "https://www.theguardian.com/world/2026/dec/18/india-coal-mine-blast-explosion-dozens-killed-toxic-gases-rescue-mission",
+    "India coalmine explosion kills 42 as toxic gases impede rescue mission"
+   ],
+   [
+    "Sky News",
+    "18 Dec",
+    "https://news.sky.com/story/india-mine-explosion-deaths-rise-to-42-as-hopes-fade-of-finding-survivors-13625199",
+    "India mine explosion deaths rise as hopes fade of finding survivors"
+   ],
+   [
+    "Daily Maverick",
+    "18 Dec",
+    "https://www.dailymaverick.co.za/article/2026-12-18-india-coal-mine-blast-kills-42-few-hopes-left-for-trapped-workers/",
+    "India coal mine blast kills 42, few hopes left for trapped workers"
+   ],
+   [
+    "Taipei Times",
+    "19 Dec",
+    "https://www.taipeitimes.com/News/world/archives/2026/12/19/2003869754",
+    "India mine blast death toll hits 42"
+   ],
+   [
+    "KFGO - 790 AM - Fargo",
+    "19 Dec",
+    "https://kfgo.com/2026/12/18/hopes-fade-for-survivors-of-india-coal-mine-blast-with-42-dead/",
+    "Hopes fade for survivors of India coal mine blast with 42 dead"
+   ],
+   [
+    "CNA",
+    "19 Dec",
+    "https://www.channelnewsasia.com/asia/india-west-bengal-coal-mine-blast-6726721",
+    "Hopes fade for survivors of India coal mine blast with 42 dead"
+   ]
+  ],
+  "amazon-taps-zipline-deliver-some-ultrafast-orders": [
+   [
+    "Fox News",
+    "18 Dec",
+    "https://www.foxnews.com/tech/amazons-drone-delivery-service-offers-relief-last-minute-shoppers-select-areas",
+    "Amazon's drone delivery service offers relief to last-minute shoppers in select areas"
+   ],
+   [
+    "Popular Science",
+    "18 Dec",
+    "https://www.popsci.com/technology/drone-delivery-air-traffic-control-safety/",
+    "Future delivery drones will need their own air-traffic control"
+   ],
+   [
+    "GeekWire",
+    "18 Dec",
+    "https://www.geekwire.com/2026/amazon-taps-zipline-to-deliver-some-ultrafast-orders-by-drone/",
+    "Amazon taps Zipline to deliver some ultrafast orders by drone"
+   ],
+   [
+    "Bloomberg",
+    "18 Dec",
+    "https://www.bloomberg.com/news/articles/2026-12-18/amazon-taps-rival-zipline-for-drone-deliveries-starting-in-2027",
+    "Amazon Taps Rival Zipline for Drone Deliveries in 2027"
+   ],
+   [
+    "CNBC",
+    "18 Dec",
+    "https://www.cnbc.com/2026/12/18/amazon-signs-deal-with-rival-zipline-to-boost-drone-deliveries.html",
+    "Amazon signs deal with rival Zipline to boost drone deliveries"
+   ],
+   [
+    "The Next Web",
+    "18 Dec",
+    "https://thenextweb.com/news/amazon-zipline-drone-delivery-amazon-now-2027",
+    "Amazon will use Zipline’s drones for 30-minute deliveries from 2027"
+   ],
+   [
+    "Inc.com",
+    "18 Dec",
+    "https://www.inc.com/lucia-auerbach/zipline-amazon-drone-rival-now-set-deliver-its-orders/91458092",
+    "Zipline Was Amazon’s Drone Rival. Now It’s Set to Deliver Its Orders"
+   ],
+   [
+    "WANE - Fort Wayne News",
+    "18 Dec",
+    "https://www.wane.com/top-stories/amazons-drone-delivery-has-taken-off-in-fort-wayne/",
+    "Amazon's drone delivery has taken off in Fort Wayne"
+   ],
+   [
+    "Interesting Engineering",
+    "18 Dec",
+    "https://interestingengineering.com/ai-robotics/amazon-zipline-autonomous-drone-delivery-2027",
+    "Amazon adds autonomous Zipline drones to its 30-minute delivery service across the US"
+   ]
+  ],
+  "grand-theft-auto-vi-provides-boost-retail": [
+   [
+    "Tom's Hardware",
+    "17 Dec",
+    "https://www.tomshardware.com/video-games/grand-theft-auto-and-ocarina-of-time-broke-video-game-records-in-november-spending-hits-usd7-13-billion-gta-vi-dethrones-avengers-endgame-as-highest-grossing-entertainment-launch-of-all-time",
+    "Grand Theft Auto and Ocarina of Time broke video game records in November, spending hits $7.13 billion"
+   ],
+   [
+    "Modern Retail",
+    "17 Dec",
+    "https://www.modernretail.co/operations/nike-finds-a-win-in-grand-theft-auto-merch-even-as-it-reports-revenue-miss/?utm_campaign=modernretaildis&utm_medium=rss&utm_source=general-rss",
+    "Nike finds a win in ‘Grand Theft Auto’ merch, even as it reports revenue miss"
+   ],
+   [
+    "Financial Times",
+    "18 Dec",
+    "https://www.ft.com/content/d1f5b15b-8c13-4bec-b45e-6bd25a439330?syn-25a6b1a6=1",
+    "‘Grand Theft Auto VI’ release helps drive unexpected rise in British retail sales"
+   ],
+   [
+    "Retail Gazette",
+    "18 Dec",
+    "https://www.retailgazette.co.uk/blog/2026/12/grand-theft-auto-retail-boost/",
+    "Grand Theft Auto VI provides boost to UK retail sales ahead of Christmas"
+   ],
+   [
+    "Yorkshire Post",
+    "18 Dec",
+    "https://www.yorkshirepost.co.uk/business/grand-theft-auto-vi-launch-puts-sparkle-into-novembers-retail-sales-figures-9514499",
+    "Grand Theft Auto VI launch 'puts sparkle into November's retail sales figures'"
+   ],
+   [
+    "The Guardian",
+    "18 Dec",
+    "https://www.theguardian.com/business/2026/dec/18/retail-sales-expected-rise-november-great-britain-grand-theft-auto-vi",
+    "Retail sales in Great Britain rise as Grand Theft Auto VI helps defy expected fall"
+   ],
+   [
+    "BBC News",
+    "18 Dec",
+    "https://www.bbc.co.uk/news/articles/ckvg22dl1nq2o?at_medium=RSS&at_campaign=rss",
+    "Huge demand for Grand Theft Auto VI drives up shop sales"
+   ],
+   [
+    "Daily Mail",
+    "18 Dec",
+    "https://www.dailymail.com/money/markets/article-16378035/Currys-misses-Grand-Theft-Auto-sales-frenzy-amid-global-shortage-games-consoles.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+    "Currys misses out on Grand Theft Auto sales frenzy amid global shortage of games consoles"
+   ],
+   [
+    "This is Money",
+    "18 Dec",
+    "https://www.thisismoney.co.uk/money/markets/article-16378035/Currys-misses-Grand-Theft-Auto-sales-frenzy-amid-global-shortage-games-consoles.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+    "Currys misses out on Grand Theft Auto sales frenzy amid global shortage of games consoles"
+   ]
+  ]
+ },
+ "META": {
+  "editionId": "2026-12-19",
+  "dateLabel": "Saturday 19 December 2026",
+  "range": "17–19 Dec",
+  "rangeLong": "17–19 December 2026",
+  "lastRun": "19 Dec 2026, 05:36",
+  "digest": [
+   "Lutnick Rejects Blame For Nvidia Chip Smuggling to China In Fiery Hearing (Slashdot)",
+   "King Charles Expresses Concern Over Burnham's Plan To Scrap House Of Lords (HuffPost UK)",
+   "NYC passes Mamdani-backed delivery bill expected to hike Amazon orders by $5 (American Wire News)",
+   "Five takeaways from Burnham’s 10-year plan (The Week UK)"
+  ],
+  "generated": "automatic",
+  "articlePolicy": "source-based-v1",
+  "writer": "local-qwen"
+ },
+ "LEGACY_IDS": {}
+}
