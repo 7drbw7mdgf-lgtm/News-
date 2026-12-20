@@ -315,30 +315,141 @@
  ],
  "STORIES": [
   {
+   "id": "senate-passes-landmark-college-sports-bill-sending",
+   "topic": "world",
+   "source": "KSTP-TV",
+   "time": "20 Dec",
+   "url": "https://kstp.com/kstp-news/top-news/congress-approves-sweeping-overhaul-of-college-sports-sending-it-to-trump/",
+   "headline": "Senate passes landmark college sports bill, sending it to Trump",
+   "summary": "The Senate approved a sweeping overhaul of college sports, establishing national rules on athlete compensation and transfers.",
+   "points": [],
+   "publishedLabel": "20 Dec 2026",
+   "article": [
+    "The Senate approved a sweeping overhaul of college sports, establishing national rules on athlete compensation and transfers. The bill received a 71-27 vote, sending it to President Donald Trump for signature. Lawmakers raced to finalize the legislation before the holiday break, overcoming opposition with final push. Sen. Ted Cruz, alongside Sen. Maria Cantwell, championed the bill during its Senate passage.",
+    "The Senate passed the Protect College Sports Act, aiming to regulate the expanding commercial influence of college athletics. The vote was 71-27 in favor, granting the NCAA broad antitrust immunity from legal challenges over rule enforcement."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-20T21:44:43+00:00",
+   "articleSources": [
+    {
+     "name": "KSTP-TV",
+     "url": "https://kstp.com/kstp-news/top-news/congress-approves-sweeping-overhaul-of-college-sports-sending-it-to-trump/"
+    },
+    {
+     "name": "The Hill",
+     "url": "https://thehill.com/homenews/senate/6291615-senate-passes-protect-college-sports-act/"
+    }
+   ],
+   "location": {
+    "label": "Washington, D.C., USA",
+    "shortLabel": "Washington, D.C.",
+    "lat": 38.9072,
+    "lng": -77.0369
+   },
+   "image": "https://cdn.abcotvs.com/dip/images/20181845_AP26354125165327.jpg?w=1600",
+   "imageAlt": "Senate passes landmark college sports bill, sending it to Trump",
+   "imageCredit": "ABC7 New York"
+  },
+  {
+   "id": "chips-export-controls-pass-senate-head-house",
+   "topic": "world",
+   "source": "Manchester Union leader",
+   "time": "20 Dec",
+   "url": "https://www.unionleader.com/news/nation-world/chips-export-controls-pass-senate-head-to-house-for-votes-d7693425",
+   "headline": "Chips export controls pass Senate, head to House for votes",
+   "summary": "The U.S. Senate has passed new export control legislation targeting advanced AI chips and equipment to limit China’s access, following the Nvidia controversy.",
+   "points": [],
+   "publishedLabel": "20 Dec 2026",
+   "article": [
+    "The U.S. Senate has passed new export control legislation targeting advanced AI chips and equipment to limit China’s access, following the Nvidia controversy. The legislation, negotiated overnight and passed unanimously, has not yet been officially released to the public. Senator Jim Banks announced on X that the Senate passed the most stringent export control package ever, including his Overwatch bill, to prevent top chips from reaching China.",
+    "Following the Nvidia scandal, U.S. senators passed three export control bills to restrict chip exports, potentially triggering China’s retaliation and escalating trade tensions. The new restrictions have sparked concerns among U.S. allies who may face unintended consequences from the proposed export limits. The legislation now awaits approval by the House of Representatives, with a vote expected on Monday, though the outcome remains uncertain."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-20T21:48:03+00:00",
+   "articleSources": [
+    {
+     "name": "Manchester Union leader",
+     "url": "https://www.unionleader.com/news/nation-world/chips-export-controls-pass-senate-head-to-house-for-votes-d7693425"
+    },
+    {
+     "name": "South China Morning Post",
+     "url": "https://www.scmp.com/news/world/united-states-canada/article/3378776/us-senate-passes-chip-export-restrictions-wake-nvidia-scandal"
+    }
+   ],
+   "location": {
+    "label": "Beijing, China",
+    "shortLabel": "Beijing",
+    "lat": 39.9042,
+    "lng": 116.4074
+   },
+   "image": "https://image.cnbcfm.com/api/v1/image/108573833-17975416462026-12-17t210639z_249033300_rc2w9paovus2_rtrmadp_0_usa-trump-epstein.jpeg?v=1797541697&w=1920&h=1080",
+   "imageAlt": "Chips export controls pass Senate, head to House for votes",
+   "imageCredit": "CNBC"
+  },
+  {
+   "id": "defense-bill-fails-despite-six-decade-streak",
+   "topic": "world",
+   "source": "Colorado Springs Gazette",
+   "time": "20 Dec",
+   "url": "https://gazette.com/2026/12/20/defense-bill-fails-despite-six-decade-streak-of-passage-in-congress/",
+   "headline": "Defense bill fails despite six-decade streak of passage in Congress",
+   "summary": "The Senate failed to pass the $1 trillion defense bill, ending a 65-year tradition of annual congressional approval.",
+   "points": [],
+   "publishedLabel": "20 Dec 2026",
+   "article": [
+    "The Senate failed to pass the $1 trillion defense bill, ending a 65-year tradition of annual congressional approval. A last-minute effort to revive the defense legislation fell short, failing to secure the 60 votes needed for passage. Democrats opposed the bill, aiming to limit President Trump's military actions against Iran. The vote was 56-42, with the National Defense Authorization Act setting troop pay raises and Pentagon policy for the year.",
+    "The bill, long considered a must-pass measure, has passed every year since World War II."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-20T21:49:13+00:00",
+   "articleSources": [
+    {
+     "name": "Colorado Springs Gazette",
+     "url": "https://gazette.com/2026/12/20/defense-bill-fails-despite-six-decade-streak-of-passage-in-congress/"
+    },
+    {
+     "name": "PBS NewsHour",
+     "url": "https://www.pbs.org/newshour/politics/defense-bill-fails-to-advance-despite-a-six-decade-streak-of-passage-in-congress"
+    }
+   ],
+   "location": {
+    "label": "Kyiv, Ukraine",
+    "shortLabel": "Ukraine",
+    "lat": 50.4501,
+    "lng": 30.5234
+   },
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b282334-1797792564.jpg?resize=1920%2C1440",
+   "imageAlt": "US Senate fails to pass defence policy budget maybe breaking 65-year streak",
+   "imageCredit": "Al Jazeera English"
+  },
+  {
    "id": "burnham-condemns-government-insiders-attacking-king-lords",
    "topic": "uk",
    "source": "Metro",
    "time": "19 Dec",
    "url": "https://metro.co.uk/2026/12/19/burnham-condemns-government-insiders-attacking-king-lords-intervention-29857175/",
-   "headline": "Burnham condemns government insiders attacking King over Lords intervention",
-   "summary": "Andy Burnham has condemned unauthorised government briefings questioning public sympathy for the monarch defending unelected peers, urging immediate cessation.",
+   "headline": "Andy Burnham faces pressure to dismiss ministers attacking King Charles over House of Lords reform plans",
+   "summary": "Andy Burnham has called for immediate cessation of unauthorized briefings questioning public sympathy with the King defending unelected peers.",
    "points": [],
    "publishedLabel": "19 Dec 2026",
    "article": [
-    "Andy Burnham has condemned unauthorised government briefings questioning public sympathy for the monarch defending unelected peers, urging immediate cessation. Buckingham Palace expressed concern over the proposed Lords reform, emphasizing the need to protect the upper chamber’s existing strengths amid Burnham’s plan to replace it. A Downing Street spokesperson stated the Prime Minister condemns unauthorised briefings, insisting they reflect no official view and must stop immediately, with a Palace aide thanking Burnham for his support.",
-    "The debate over Lords reform has become the most prominent issue in both government circles and media coverage of Burnham’s Hope for Britain strategy. The proposed Senate of the Nations and Regions aims to give each region a permanent voice, with membership derived from votes in the next general election."
+    "Andy Burnham has called for immediate cessation of unauthorized briefings questioning public sympathy with the King defending unelected peers. Burnham has urged the government to sack any official who questioned whether the public would sympathize with the King defending unelected peers. Buckingham Palace expressed concern over the House of Lords reform, emphasizing the need to protect its existing structure amid proposed changes.",
+    "Andy Burnham is under pressure to fire any minister who has criticized King Charles over the proposed reform of the House of Lords. Burnham has been instructed to launch an internal probe into senior government figures involved in controversial remarks about the King and the Lords. Tory politicians have escalated the debate by involving Deputy Prime Minister Louise Haigh in the controversy over the Lords reform."
    ],
    "articleStatus": "ready",
    "articleOrigin": "generated",
-   "articleUpdatedAt": "2026-12-20T12:22:58+00:00",
+   "articleUpdatedAt": "2026-12-20T21:40:31+00:00",
    "articleSources": [
     {
      "name": "Metro",
      "url": "https://metro.co.uk/2026/12/19/burnham-condemns-government-insiders-attacking-king-lords-intervention-29857175/"
     },
     {
-     "name": "Institute for Government",
-     "url": "https://www.instituteforgovernment.org.uk/comment/andy-burnham-lords-reform"
+     "name": "The Sun",
+     "url": "https://www.thesun.co.uk/news/41461646/burnham-lords-palace-row-king-charles/"
     }
    ],
    "location": {
@@ -352,78 +463,78 @@
    "imageCredit": "Metro"
   },
   {
-   "id": "trumps-grip-republicans-weakened-epstein-veto",
+   "id": "watch-spacex-launch-starship-flight-16-megarocket",
    "topic": "world",
-   "source": "American Wire News",
-   "time": "18 Dec",
-   "url": "https://americanwirenews.com/tulsi-gabbard-backs-epstein-veto-override-calls-out-two-tier-justice/",
-   "headline": "Tulsi Gabbard backs Epstein veto override, calls out ‘two-tier’ justice",
-   "summary": "The Senate approved the override 98-1, following a 415-5 House vote, making the legislation law.",
+   "source": "Space.com",
+   "time": "19 Dec",
+   "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-launching-starship-megarockets-flight-16-on-dec-20-watch-it-live",
+   "headline": "Watch SpaceX launch its Starship Flight 16 megarocket on Dec. 21 after pad abort (livestream schedule)",
+   "summary": "The launch is rescheduled for Monday, Dec. 21, at 4 p.m. EST, pending repair of the leak.",
    "points": [],
-   "publishedLabel": "18 Dec 2026",
+   "publishedLabel": "19 Dec 2026",
    "article": [
-    "The Senate approved the override 98-1, following a 415-5 House vote, making the legislation law. Gabbard stated Epstein was a prolific pedophile and that victims and the public deserve to know the truth. She affirmed that overriding the veto was the right decision, citing transparency as essential.",
-    "Congress members from both parties voted overwhelmingly to override Trump’s veto of the bill allowing Epstein’s files to be released. Several of Epstein’s victims are filing lawsuits against the Department of Justice over the handling of the files. Marina Lacerda, a victim whose evidence contributed to the case against Epstein, expressed outrage at the veto."
+    "The launch is rescheduled for Monday, Dec. 21, at 4 p.m. EST, pending repair of the leak. SpaceX had begun fueling the Starship and Super Heavy before the abort occurred. SpaceX has until Tuesday, Dec. 22, to attempt a successful launch this year.",
+    "SpaceX plans to retry on Monday if the leak issue can be resolved quickly. Elon Musk cited multiple issues, including weather and pad glitches, as reasons for delaying the launch. Musk aims to recover both the first-stage booster and spacecraft using mechanical arms during the test flight."
    ],
    "articleStatus": "ready",
    "articleOrigin": "generated",
-   "articleUpdatedAt": "2026-12-20T12:29:30+00:00",
+   "articleUpdatedAt": "2026-12-20T21:53:41+00:00",
    "articleSources": [
     {
-     "name": "American Wire News",
-     "url": "https://americanwirenews.com/tulsi-gabbard-backs-epstein-veto-override-calls-out-two-tier-justice/"
+     "name": "Space.com",
+     "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-launching-starship-megarockets-flight-16-on-dec-20-watch-it-live"
     },
     {
-     "name": "Channel 4 News",
-     "url": "https://www.channel4.com/news/trumps-epstein-files-veto-appalling-says-survivor"
+     "name": "CityNews Vancouver",
+     "url": "https://vancouver.citynews.ca/2026/12/20/fuel-leak-halts-launch-countdown-for-spacexs-super-sized-starship/"
     }
    ],
    "location": {
-    "label": "New York, USA",
-    "shortLabel": "New York",
-    "lat": 40.7128,
-    "lng": -74.006
+    "label": "Los Angeles, California, USA",
+    "shortLabel": "Los Angeles",
+    "lat": 34.0522,
+    "lng": -118.2437
    },
-   "image": "https://static.dw.com/image/74800257_6.jpg",
-   "imageAlt": "Demonstrators hold signs in support of releasing the Epstein files near a press conference at the U.S. Capitol in Washington, D.C. on November 18, 2025",
-   "imageCredit": "DW News"
+   "image": "https://image.cnbcfm.com/api/v1/image/108551595-17946921552026-11-14t212643z_1486324575_rc2xnoaitehx_rtrmadp_0_space-spacex-starship.jpeg?v=1794692167&w=1920&h=1080",
+   "imageAlt": "Watch SpaceX launch its Starship Flight 16 megarocket on Dec. 21 after pad abort (livestream schedule)",
+   "imageCredit": "CNBC"
   },
   {
-   "id": "cyber-attack-affects-australias-home-affairs-department",
+   "id": "senate-passes-resolution-banning-sexual-relationships-between",
    "topic": "world",
-   "source": "Times of Malta",
+   "source": "MyNorthwest",
    "time": "20 Dec",
-   "url": "https://timesofmalta.com/article/cyber-attack-hits-australia-home-affairs-department.1138855",
-   "headline": "Cyber attack affects Australia's Home Affairs department and major retailers",
-   "summary": "Australia's Home Affairs department reported a cyber incident, investigating breaches that have impacted multiple organisations nationwide.",
+   "url": "https://mynorthwest.com/national/a-new-rule-bans-sexual-relations-between-us-senators-and-staff/4314253",
+   "headline": "Senate passes resolution banning sexual relationships between senators and staff",
+   "summary": "The Senate unanimously approved a rule early Sunday banning sexual relationships between senators and staff, amid efforts to modernize workplace policies after recent misconduct scandals.",
    "points": [],
    "publishedLabel": "20 Dec 2026",
    "article": [
-    "Australia's Home Affairs department reported a cyber incident, investigating breaches that have impacted multiple organisations nationwide. A wave of cyberattacks has disrupted banking, stolen data, and targeted government agencies, with the Home Affairs department among those affected.",
-    "The Home Affairs department temporarily took some online services offline amid ongoing AI-powered cyberattacks affecting businesses like Kmart and Aldi. The Department of Home Affairs issued a public apology, stating it was managing a cyber incident that disrupted only a limited number of non-core online services."
+    "The Senate unanimously approved a rule early Sunday banning sexual relationships between senators and staff, amid efforts to modernize workplace policies after recent misconduct scandals. Senators Katie Britt and Adam Schiff introduced the resolution, which was swiftly passed during an all-night session as Congress concluded its annual session. Britt stated that most Americans are unaware that current Senate rules permit senators to date staff or interns, calling the new ban a necessary step.",
+    "Sens. Katie Britt and Adam Schiff proposed the rule change, which was approved unanimously, with Schiff calling it a long-overdue addition to Senate standards."
    ],
    "articleStatus": "ready",
    "articleOrigin": "generated",
-   "articleUpdatedAt": "2026-12-20T12:30:43+00:00",
+   "articleUpdatedAt": "2026-12-20T21:54:14+00:00",
    "articleSources": [
     {
-     "name": "Times of Malta",
-     "url": "https://timesofmalta.com/article/cyber-attack-hits-australia-home-affairs-department.1138855"
+     "name": "MyNorthwest",
+     "url": "https://mynorthwest.com/national/a-new-rule-bans-sexual-relations-between-us-senators-and-staff/4314253"
     },
     {
-     "name": "The Guardian",
-     "url": "https://www.theguardian.com/australia-news/2026/dec/20/home-affairs-aldi-kmart-among-latest-affected-by-cyber-attacks-as-australia-braces-for-more"
+     "name": "The Hill",
+     "url": "https://thehill.com/homenews/senate/6293219-senate-bans-staff-relationships/"
     }
    ],
    "location": {
-    "label": "Sydney, Australia",
-    "shortLabel": "Australia",
-    "lat": -33.8688,
-    "lng": 151.2093
+    "label": "San Francisco Bay Area, USA",
+    "shortLabel": "California",
+    "lat": 37.4419,
+    "lng": -122.143
    },
-   "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/dbe6/live/4726de50-fc32-11f1-9af4-f919084a1bc2.jpg",
-   "imageAlt": "Anonymous person in the hood sitting in front of computer working with laptop and mobile phone",
-   "imageCredit": "BBC News"
+   "image": "https://www.rte.ie/images/00258d3b-1600.jpg",
+   "imageAlt": "Senate passes resolution banning sexual relationships between senators and staff",
+   "imageCredit": "RTÉ News"
   },
   {
    "id": "trump-administration-moves-send-israel-nearly-7",
@@ -432,16 +543,16 @@
    "time": "19 Dec",
    "url": "https://www.unionleader.com/news/nation-world/update-2-trump-administration-moves-to-send-israel-nearly-7-billion-in-arms-officials-say-4b8d3e00",
    "headline": "Trump administration moves to send Israel nearly $7 billion in arms, officials say",
-   "summary": "The Trump administration is pushing forward with nearly $7 billion in weapons, primarily offensive arms, for Israel, despite pushback from some senior Democratic lawmakers.",
+   "summary": "The Trump administration is pushing forward with nearly $7 billion in weapons, primarily offensive arms, for Israel, despite pushback from some senior Democrats.",
    "points": [],
    "publishedLabel": "19 Dec 2026",
    "article": [
-    "The Trump administration is pushing forward with nearly $7 billion in weapons, primarily offensive arms, for Israel, despite pushback from some senior Democratic lawmakers. The State Department confirmed Friday that the administration has informed Congress of 13 arms deals, valued at $7.775 billion, involving Israel, the UAE, El Salvador, and Georgia. The sales include vital military supplies to replenish Israel’s stockpiles after prolonged defense against Hamas, Hezbollah, and Iran-linked groups. Officials emphasized the urgency of delivering timely arms to a key U.S. security ally, noting the sales were coordinated with Congress and support U.S. defense industry interests.",
-    "A State Department spokesperson confirmed on Friday that the administration has notified Congress of 13 arms sales totaling $7.775 billion, covering Israel, the UAE, El Salvador, and Georgia."
+    "The Trump administration is pushing forward with nearly $7 billion in weapons, primarily offensive arms, for Israel, despite pushback from some senior Democrats. The State Department confirmed the administration has notified Congress of 13 arms deals, valued at $7.775 billion, involving Israel, the UAE, El Salvador, and Georgia. The sales include vital military supplies to replenish Israel’s defenses against Hamas, Hezbollah, and other Iran-linked groups. The administration emphasized urgent support for a key ally, citing self-defense needs and benefits to U.S. defense industries.",
+    "A State Department spokesperson confirmed the administration has informed Congress of 13 arms sales totaling $7.775 billion, covering Israel, the UAE, El Salvador, and Georgia."
    ],
    "articleStatus": "ready",
    "articleOrigin": "generated",
-   "articleUpdatedAt": "2026-12-20T12:31:07+00:00",
+   "articleUpdatedAt": "2026-12-20T21:55:13+00:00",
    "articleSources": [
     {
      "name": "Manchester Union leader",
@@ -463,67 +574,104 @@
    "imageCredit": "The Guardian"
   },
   {
-   "id": "nearly-13m-raised-slain-nyc-chef-jacky",
+   "id": "ships-hit-drones-off-romanias-black-sea",
    "topic": "world",
-   "source": "BizPac Review",
+   "source": "Al-Monitor",
    "time": "19 Dec",
-   "url": "https://www.bizpacreview.com/2026/12/19/nearly-13m-raised-for-slain-nyc-chef-jacky-liangs-family-in-gofundmes-biggest-2026-drive-1671922/",
-   "headline": "Nearly $13M raised for slain NYC chef Jacky Liang’s family in GoFundMe’s biggest 2026 drive",
-   "summary": "Chef Jacky Liang was buried, and the GoFundMe campaign set up to support his family became the largest fundraising effort of 2026.",
+   "url": "https://www.al-monitor.com/originals/2026/12/romanian-president-blames-russia-drone-strikes-ships-black-sea",
+   "headline": "Three ships hit by drones off Romania’s Black Sea coast",
+   "summary": "Romanian President Nicusor Dan confirmed on Saturday that Russia was responsible for drone attacks on three merchant ships in or near Romanian waters in the Black Sea.",
    "points": [],
    "publishedLabel": "19 Dec 2026",
    "article": [
-    "Chef Jacky Liang was buried, and the GoFundMe campaign set up to support his family became the largest fundraising effort of 2026. The violent subway attack that killed chef Jacky Liang on the day before Thanksgiving sparked national outrage over anti-Asian violence in the U.S. The GoFundMe was paused on December 12 but resumed ahead of the funeral on the 18th, initiated by cousin Jiming 'Jimmy' Wu.",
-    "Over the weekend, more than 70 protests took place across the U.S. to honor chef Liang Jiecai, also known as 'Jacky,' and highlight anti-Asian hate and violence. Liang, attacked on the eve of Thanksgiving by three teens on a Brooklyn subway platform, died in the hospital on December 4 from his injuries. The attack and its aftermath went viral on Chinese social media, with surveillance footage and images of the assault widely shared."
+    "Romanian President Nicusor Dan confirmed on Saturday that Russia was responsible for drone attacks on three merchant ships in or near Romanian waters in the Black Sea.",
+    "Three commercial ships were attacked by drones in the Black Sea near Romania’s coast on Friday, with Romania’s Foreign Ministry calling it a 'new irresponsible escalation' and President Dan stating there is no doubt it was Russian aggression. The attacks included two separate incidents: one where a drone struck a Panama-flagged ship and another drone exploded near a Romanian search-and-rescue vessel, and a second incident near Sulina involving drones hitting the Queen B II and GMA Sultan."
    ],
    "articleStatus": "ready",
    "articleOrigin": "generated",
-   "articleUpdatedAt": "2026-12-20T12:33:22+00:00",
+   "articleUpdatedAt": "2026-12-20T21:56:46+00:00",
    "articleSources": [
     {
-     "name": "BizPac Review",
-     "url": "https://www.bizpacreview.com/2026/12/19/nearly-13m-raised-for-slain-nyc-chef-jacky-liangs-family-in-gofundmes-biggest-2026-drive-1671922/"
+     "name": "Al-Monitor",
+     "url": "https://www.al-monitor.com/originals/2026/12/romanian-president-blames-russia-drone-strikes-ships-black-sea"
     },
     {
-     "name": "China Digital Times",
-     "url": "https://chinadigitaltimes.net/2026/12/translations-on-the-death-of-new-york-city-chef-jacky-liang-jiecai-if-you-can-act-take-action-if-you-can-speak-speak-out/"
+     "name": "Politico Europe",
+     "url": "https://www.politico.eu/article/three-ships-hit-by-drones-black-sea-coast-romania/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
     }
    ],
    "location": {
-    "label": "Beijing, China",
-    "shortLabel": "Beijing",
-    "lat": 39.9042,
-    "lng": 116.4074
+    "label": "Kyiv, Ukraine",
+    "shortLabel": "Ukraine",
+    "lat": 50.4501,
+    "lng": 30.5234
    },
-   "image": "https://static.foxnews.com/foxnews.com/content/uploads/2026/12/bts-tonight-show-1.jpg",
-   "imageAlt": "BTS pays tribute to slain chef Jacky Liang after Brooklyn subway attack",
-   "imageCredit": "Fox News"
+   "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/0da7/live/b6d4dbf0-fbbd-11f1-9370-d5018922a27d.jpg",
+   "imageAlt": "A ship sprays water to extinguish a fire on board what ARSVOM says is the Panama-flagged oil and chemical tanker ORIS SOFI",
+   "imageCredit": "BBC News"
   },
   {
-   "id": "hezbollah-stages-largest-ever-anti-government-protests",
+   "id": "cyber-attack-affects-australias-home-affairs-department",
    "topic": "world",
-   "source": "France 24",
+   "source": "The Next Web",
    "time": "20 Dec",
-   "url": "https://www.france24.com/en/middle-east/20261220-hezbollah-steps-up-beirut-protests-with-rally-near-lebanese-pm-s-office",
-   "headline": "Hezbollah stages largest ever anti-government protests as 75,000 supporters rally in Beirut",
-   "summary": "Over 75,000 Hezbollah supporters gathered in central Beirut near the prime minister's office on Sunday, marking the largest protest in nearly three weeks.",
+   "url": "https://thenextweb.com/news/cyberattacks-this-week-home-affairs-quest-1password",
+   "headline": "Australia’s Home Affairs Department Responds to Cyberattack on Online Services",
+   "summary": "The department is the latest federal body targeted in a recent wave of cyberattacks, following earlier breaches in the Attorney-General’s department.",
    "points": [],
    "publishedLabel": "20 Dec 2026",
    "article": [
-    "Over 75,000 Hezbollah supporters gathered in central Beirut near the prime minister's office on Sunday, marking the largest protest in nearly three weeks. Led by Naim Qassem, Hezbollah demands the government free suspects in an explosives case and lift its ban on military activities.",
-    "Thousands of Hezbollah supporters held their largest anti-government demonstration in weeks in Beirut on Sunday, as tensions between the group and government escalate. Vehicles from across Lebanon converged on central Beirut, forming a large crowd just hundreds of meters from government buildings. This is the biggest show of support for Hezbollah since the government referred a seized weapons shipment case to the national security court. Hezbollah claims the explosives were meant for use against Israeli forces in southern Lebanon and demands the government return them."
+    "The department is the latest federal body targeted in a recent wave of cyberattacks, following earlier breaches in the Attorney-General’s department.",
+    "Australia’s Department of Home Affairs reported on Sunday that a cyberattack had disrupted certain non-core online services, marking the latest in a series of cyber incidents nationwide. The department stated on its website that it is responding to a cyber incident impacting a limited number of non-core online services. This incident follows a series of cyber attacks on Australian institutions, with Prime Minister Anthony Albanese indicating investigations into possible ties with criminal groups. As a precaution, the home affairs department has taken several online forms and portals offline while cyber investigations continue."
    ],
    "articleStatus": "ready",
    "articleOrigin": "generated",
-   "articleUpdatedAt": "2026-12-20T12:34:34+00:00",
+   "articleUpdatedAt": "2026-12-20T21:58:06+00:00",
    "articleSources": [
     {
-     "name": "France 24",
-     "url": "https://www.france24.com/en/middle-east/20261220-hezbollah-steps-up-beirut-protests-with-rally-near-lebanese-pm-s-office"
+     "name": "The Next Web",
+     "url": "https://thenextweb.com/news/cyberattacks-this-week-home-affairs-quest-1password"
     },
     {
-     "name": "Washington's Top News (WTOP)",
-     "url": "https://wtop.com/world/2026/12/hezbollah-supporters-stream-into-beirut-in-biggest-anti-government-protest-in-weeks/"
+     "name": "The Express Tribune",
+     "url": "https://tribune.com.pk/story/2646551/australias-home-affairs-hit-by-cyber-attack-on-online-services"
+    }
+   ],
+   "location": {
+    "label": "Sydney, Australia",
+    "shortLabel": "Australia",
+    "lat": -33.8688,
+    "lng": 151.2093
+   },
+   "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/dbe6/live/4726de50-fc32-11f1-9af4-f919084a1bc2.jpg",
+   "imageAlt": "Anonymous person in the hood sitting in front of computer working with laptop and mobile phone",
+   "imageCredit": "BBC News"
+  },
+  {
+   "id": "killed-vehicle-explosion-near-irans-capital",
+   "topic": "world",
+   "source": "The Express Tribune",
+   "time": "20 Dec",
+   "url": "https://tribune.com.pk/story/2646505/four-tankers-on-fire-in-strait-of-hormuz-after-explosions-iran-state-media-says",
+   "headline": "Two killed in vehicle explosion near Iran's capital",
+   "summary": "Two people died when a pickup truck exploded in Safadasht, west of Tehran, igniting a nearby parked vehicle, according to Fars news agency.",
+   "points": [],
+   "publishedLabel": "20 Dec 2026",
+   "article": [
+    "Two people died when a pickup truck exploded in Safadasht, west of Tehran, igniting a nearby parked vehicle, according to Fars news agency. Judicial authorities have launched an investigation into the explosion, with technical teams assessing the scene for causes.",
+    "An explosion west of Tehran killed a senior tech specialist and his driver at 8:30 a.m. in Amirabad, Safadasht, with Tasnim News Agency calling it a 'security dimension' incident. Tasnim described both victims as 'martyred' without naming them, stating the full details remain under investigation."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-20T22:02:13+00:00",
+   "articleSources": [
+    {
+     "name": "The Express Tribune",
+     "url": "https://tribune.com.pk/story/2646505/four-tankers-on-fire-in-strait-of-hormuz-after-explosions-iran-state-media-says"
+    },
+    {
+     "name": "Jewish News Syndicate",
+     "url": "https://www.jns.org/news/world/irgc-linked-outlet-blast-that-killed-iranian-tech-specialist-near-tehran-had-security-dimension"
     }
    ],
    "location": {
@@ -532,77 +680,9 @@
     "lat": 31.7683,
     "lng": 35.2137
    },
-   "image": "https://images.euronews.com/articles/stories/10/04/08/73/1200x675_cmsv2_e4850552-d4f4-5aed-b6df-0d09b62bdd2d-10040873.jpg",
-   "imageAlt": "Fire breaks out near Lebanese government HQ as Hezbollah supporters protest in Beirut",
-   "imageCredit": "Euronews"
-  },
-  {
-   "id": "key-differences-between-dune-part-film-frank",
-   "topic": "science",
-   "source": "HuffPost UK",
-   "time": "20 Dec",
-   "url": "https://www.huffingtonpost.co.uk/entry/dunne-part-three-movie-vs-book-differences_uk_6b2002d0e4b0a3b641e9065a",
-   "headline": "Key Differences Between 'Dune: Part Three' Film and Frank Herbert's 'Dune: Messiah' Book",
-   "summary": "This article contains major spoilers for both the film Dune: Part Three and the book Dune: Messiah.",
-   "points": [],
-   "publishedLabel": "20 Dec 2026",
-   "article": [
-    "This article contains major spoilers for both the film Dune: Part Three and the book Dune: Messiah. The third Dune film, based on Herbert’s second Arrakis novel, is described as a 'free adaptation' of the 1969 book, as previously explained by Villeneuve. Villeneuve stated in a Time interview that the book is a 'chamber piece'.",
-    "Dune: Part Three is currently playing globally and concludes Villeneuve’s Paul Atreides-focused trilogy, yet significantly diverges from the original Dune: Messiah narrative and character development. Loyal fans will recognize many of these changes, but newcomers to the films may find certain plot points unclear without reading the source material. To achieve a more dynamic pacing, Villeneuve’s film omits or underdevelops key story elements, potentially confusing viewers unfamiliar with the book. This piece highlights only the five most significant changes from the book to the film, with contributions from new writing partner Brian K."
-   ],
-   "articleStatus": "ready",
-   "articleOrigin": "generated",
-   "articleUpdatedAt": "2026-12-20T12:25:21+00:00",
-   "articleSources": [
-    {
-     "name": "HuffPost UK",
-     "url": "https://www.huffingtonpost.co.uk/entry/dunne-part-three-movie-vs-book-differences_uk_6b2002d0e4b0a3b641e9065a"
-    },
-    {
-     "name": "Space.com",
-     "url": "https://www.space.com/entertainment/space-movies-shows/dune-part-three-vs-dune-messiah-the-5-biggest-changes-between-the-movie-and-the-book"
-    }
-   ],
-   "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/dune6-1152x648-1797341751.jpg",
-   "imageAlt": "Key Differences Between 'Dune: Part Three' Film and Frank Herbert's 'Dune: Messiah' Book",
-   "imageCredit": "Ars Technica"
-  },
-  {
-   "id": "bibles-babies-borders-bullets-hegseth-lays-vision",
-   "topic": "world",
-   "source": "Time",
-   "time": "19 Dec",
-   "url": "https://time.com/article/2026/12/19/-bibles-babies-borders-and-bullets-hegseth-lays-out-his-vision-for-america-without-mentioning-iran/",
-   "headline": "‘Bibles, Babies, Borders, and Bullets': Hegseth Lays Out His Vision for America Without Mentioning Iran",
-   "summary": "He described the 'Four Bs' as foundational elements for defending the American republic, linking them to the nation’s founding values and current challenges.",
-   "points": [],
-   "publishedLabel": "19 Dec 2026",
-   "article": [
-    "He described the 'Four Bs' as foundational elements for defending the American republic, linking them to the nation’s founding values and current challenges.",
-    "At AmericaFest 2026 in Phoenix, Secretary of War Pete Hegseth introduced a framework of 'four Bs' to defend the republic, citing the 'beginning of dysfunction' as a key concern. Hegseth’s speech at the conservative event featured a symbolic reference to 'the garden and the serpent,' concluding with a simplified list of 'Bibles, babies, borders, and bullets' as pillars of national defense. He emphasized that these principles apply to both national values and military operations within the War Department."
-   ],
-   "articleStatus": "ready",
-   "articleOrigin": "generated",
-   "articleUpdatedAt": "2026-12-20T12:36:06+00:00",
-   "articleSources": [
-    {
-     "name": "Time",
-     "url": "https://time.com/article/2026/12/19/-bibles-babies-borders-and-bullets-hegseth-lays-out-his-vision-for-america-without-mentioning-iran/"
-    },
-    {
-     "name": "American Wire News",
-     "url": "https://americanwirenews.com/four-bs-hegseth-defines-core-pillars-to-defending-america-at-amfest-2026/"
-    }
-   ],
-   "location": {
-    "label": "Tehran, Iran",
-    "shortLabel": "Iran",
-    "lat": 35.6892,
-    "lng": 51.389
-   },
-   "image": "https://americanwirenews.com/wp-content/uploads/2026/12/sg-hegseth.jpg",
-   "imageAlt": "‘Bibles, Babies, Borders, and Bullets': Hegseth Lays Out His Vision for America Without Mentioning Iran",
-   "imageCredit": "American Wire News"
+   "image": "https://img.haarets.co.il/bs/000001a2-93a3-d329-a1a6-bbabffbb0000/63/41/a5af58394986a2ae505bbbcc3891/irann.jfif?precrop=1510,878,x26,y0&width=1200&height=630&cmsprod",
+   "imageAlt": "Two killed in vehicle explosion near Iran's capital",
+   "imageCredit": "Haaretz"
   },
   {
    "id": "trump-threatens-withdraw-u-troops-south-korea",
@@ -615,12 +695,12 @@
    "points": [],
    "publishedLabel": "19 Dec 2026",
    "article": [
-    "President Donald Trump threatened to pull U.S. troops from South Korea unless Seoul reduces its trade surplus and pays more for military protection. At a Mar-a-Lago meeting, Trump warned that U.S. troops could be withdrawn if no agreement is reached on trade and military costs with South Korea. Trump stated that without a resolution, the U.S. would have to leave South Korea, stressing the urgency of reaching a trade and defense agreement.",
-    "Trump escalated pressure on South Korea by threatening troop withdrawal unless Seoul eliminates its trade surplus and bears more of the military cost."
+    "President Donald Trump threatened to pull U.S. troops from South Korea unless Seoul reduces its trade surplus and pays more for military protection. At a Mar-a-Lago meeting, Trump warned that U.S. troops could be withdrawn if no agreement is reached on trade and military costs with South Korea. Trump reiterated that without a deal, the U.S. would withdraw its troops from the Korean Peninsula, stressing the urgency of resolving the trade and defense issues.",
+    "Trump pressured South Korean President Lee Jae Myung over the trade imbalance and cost of U.S. troops, with both leaders agreeing to continue talks. Trump escalated pressure on South Korea by threatening troop withdrawal unless Seoul eliminates its trade surplus and bears more of the military cost."
    ],
    "articleStatus": "ready",
    "articleOrigin": "generated",
-   "articleUpdatedAt": "2026-12-20T12:38:15+00:00",
+   "articleUpdatedAt": "2026-12-20T22:04:04+00:00",
    "articleSources": [
     {
      "name": "Fox News",
@@ -642,218 +722,219 @@
    "imageCredit": "Fox News"
   },
   {
-   "id": "japan-issues-long-megaquake-advisory-earthquake-off",
-   "topic": "world",
-   "source": "South China Morning Post",
-   "time": "19 Dec",
-   "url": "https://www.scmp.com/news/asia/east-asia/article/3378690/japan-issues-week-long-megaquake-advisory-after-earthquake-hokkaido",
-   "headline": "Japan issues week-long ‘megaquake’ advisory after earthquake off Hokkaido",
-   "summary": "A powerful offshore earthquake measuring 7.4 struck near Hokkaido on Friday, with no tsunami threat reported by Japan’s meteorological agency.",
-   "points": [],
-   "publishedLabel": "19 Dec 2026",
-   "article": [
-    "A powerful offshore earthquake measuring 7.4 struck near Hokkaido on Friday, with no tsunami threat reported by Japan’s meteorological agency.",
-    "Japan issued a week-long 'megaquake' warning after a 7.4-magnitude quake struck off Hokkaido’s coast on Friday night, sparking initial tsunami concerns. The Japan Meteorological Agency issued a rare 'megaquake' alert for Hokkaido and northeastern regions, urging residents to stay vigilant for roughly a week. The warning spans 182 municipalities across seven districts, with authorities urging residents to review emergency plans and prepare for possible evacuation."
-   ],
-   "articleStatus": "ready",
-   "articleOrigin": "generated",
-   "articleUpdatedAt": "2026-12-20T12:39:55+00:00",
-   "articleSources": [
-    {
-     "name": "South China Morning Post",
-     "url": "https://www.scmp.com/news/asia/east-asia/article/3378690/japan-issues-week-long-megaquake-advisory-after-earthquake-hokkaido"
-    },
-    {
-     "name": "GB News",
-     "url": "https://www.gbnews.com/news/japan-earthquake-urgent-megaquake-warning-issued-millions"
-    }
-   ],
-   "location": {
-    "label": "Moscow, Russia",
-    "shortLabel": "Russia",
-    "lat": 55.7558,
-    "lng": 37.6173
-   },
-   "image": "https://endtimeheadlines.org/wp-content/uploads/2026/12/Hokkaido-Quake-Above-a-Midnight-Harbor-1024x576.png",
-   "imageAlt": "Japan issues week-long ‘megaquake’ advisory after earthquake off Hokkaido",
-   "imageCredit": "End Time Headlines"
-  },
-  {
-   "id": "minnesota-legislature-removes-easter-2027-calendar-names",
-   "topic": "world",
-   "source": "Dallas Express",
-   "time": "19 Dec",
-   "url": "https://dallasexpress.com/national/minnesota-drops-easter-from-legislative-calendar-but-names-muslim-and-jewish-holidays/",
-   "headline": "Minnesota Legislature Removes Easter from 2027 Calendar, Names Eid and Passover Breaks",
-   "summary": "The legislative break from March 19 to March 29 includes Good Friday and Easter Sunday, now referred to as a general 'Legislative break' rather than an Easter recess.",
-   "points": [],
-   "publishedLabel": "19 Dec 2026",
-   "article": [
-    "The legislative break from March 19 to March 29 includes Good Friday and Easter Sunday, now referred to as a general 'Legislative break' rather than an Easter recess.",
-    "The Democratic-led legislature has dropped Easter from the 2027 schedule, labeling the Easter period as a 'legislative break' and recognizing Eid and Passover instead. The 2027 legislative calendar no longer mentions Easter, instead designating the holiday period as a 'legislative break' and explicitly naming Eid and Passover. Republican Leader Harry Niska criticized the decision, stating that Democrats ignored Republican objections before finalizing the 2027 legislative schedule."
-   ],
-   "articleStatus": "ready",
-   "articleOrigin": "generated",
-   "articleUpdatedAt": "2026-12-20T12:40:54+00:00",
-   "articleSources": [
-    {
-     "name": "Dallas Express",
-     "url": "https://dallasexpress.com/national/minnesota-drops-easter-from-legislative-calendar-but-names-muslim-and-jewish-holidays/"
-    },
-    {
-     "name": "American Wire News",
-     "url": "https://americanwirenews.com/anti-christian-bias-minnesota-dems-remove-easter-from-2027-calendar-recognize-eid-and-passover/"
-    }
-   ],
-   "location": {
-    "label": "Rochester, Minnesota, USA",
-    "shortLabel": "Minnesota",
-    "lat": 44.0225,
-    "lng": -92.4669
-   },
-   "image": "https://americanwirenews.com/wp-content/uploads/2026/12/sg-muslimsprayer-gi-mncapital-split-1200-x-628.jpg",
-   "imageAlt": "Minnesota Legislature Removes Easter from 2027 Calendar, Names Eid and Passover Breaks",
-   "imageCredit": "American Wire News"
-  },
-  {
-   "id": "dhs-vows-prosecution-activists-projection-ice-agent",
-   "topic": "world",
-   "source": "American Wire News",
-   "time": "19 Dec",
-   "url": "https://americanwirenews.com/dhs-vows-prosecution-over-activists-projection-of-ice-agent-hanging-from-a-noose/",
-   "headline": "DHS vows prosecution over activists’ projection of ICE agent hanging from a noose",
-   "summary": "Homeland Security Secretary Markwayne Mullin condemned radical activists for projecting an animation of an ICE agent hanging from a noose on a Los Angeles detention facility.",
-   "points": [],
-   "publishedLabel": "19 Dec 2026",
-   "article": [
-    "Homeland Security Secretary Markwayne Mullin condemned radical activists for projecting an animation of an ICE agent hanging from a noose on a Los Angeles detention facility. A noose animation of an ICE officer was projected 10 stories high at the Metropolitan Detention Center, accompanied by a message reading 'EAT S*** ICE,' prompting DHS to respond. Mullin stated in a DHS press release that projecting death threats against federal law enforcement 10 stories high on a federal building is 'reprehensible' and will be prosecuted.",
-    "The protest featured a noose animation of an ICE officer and a vulgar message targeting ICE, displayed at the Metropolitan Detention Center on December 14. Mullin announced on December 18 that DHS would 'hunt down' those responsible for the display and ensure full legal prosecution."
-   ],
-   "articleStatus": "ready",
-   "articleOrigin": "generated",
-   "articleUpdatedAt": "2026-12-20T12:42:08+00:00",
-   "articleSources": [
-    {
-     "name": "American Wire News",
-     "url": "https://americanwirenews.com/dhs-vows-prosecution-over-activists-projection-of-ice-agent-hanging-from-a-noose/"
-    },
-    {
-     "name": "Dallas Express",
-     "url": "https://dallasexpress.com/national/dhs-vows-to-pursue-prosecution-over-los-angeles-projection-depicting-ice-officer-hanging/"
-    }
-   ],
-   "location": {
-    "label": "Los Angeles, California, USA",
-    "shortLabel": "Los Angeles",
-    "lat": 34.0522,
-    "lng": -118.2437
-   },
-   "featured": false,
-   "image": "https://americanwirenews.com/wp-content/uploads/2026/12/dhs-los-angeles.jpg",
-   "imageAlt": "DHS vows prosecution over activists’ projection of ICE agent hanging from a noose",
-   "imageCredit": "American Wire News"
-  },
-  {
-   "id": "amazon-taps-zipline-deliver-some-ultrafast-orders",
-   "topic": "tech",
-   "source": "GeekWire",
-   "time": "18 Dec",
-   "url": "https://www.geekwire.com/2026/amazon-taps-zipline-to-deliver-some-ultrafast-orders-by-drone/",
-   "headline": "Amazon taps Zipline to deliver some ultrafast orders by drone",
-   "summary": "Amazon and Zipline have announced a partnership to deliver ultrafast orders via drone, beginning at select Amazon Now sites in 2027.",
-   "points": [],
-   "publishedLabel": "18 Dec 2026",
-   "article": [
-    "Amazon and Zipline have announced a partnership to deliver ultrafast orders via drone, beginning at select Amazon Now sites in 2027. Some Amazon Same-Day delivery orders will be sent by drone through Zipline, with additional locations added over time. Amazon will provide more specific details about Zipline delivery locations as the launch approaches.",
-    "Amazon previously projected 1 million drone deliveries in 500 cities by end of 2026, with Prime Air packages arriving in as little as minutes. Amazon Now launched in Seattle and Philadelphia a year ago and now operates in over 300 cities across 18 states, competing with Walmart and DoorDash. The collaboration shows rivals are teaming up to scale drone delivery, with Zipline’s quieter technology helping Amazon reduce noise complaints."
-   ],
-   "articleStatus": "ready",
-   "articleOrigin": "generated",
-   "articleUpdatedAt": "2026-12-20T12:45:34+00:00",
-   "articleSources": [
-    {
-     "name": "GeekWire",
-     "url": "https://www.geekwire.com/2026/amazon-taps-zipline-to-deliver-some-ultrafast-orders-by-drone/"
-    },
-    {
-     "name": "Slashdot",
-     "url": "https://tech.slashdot.org/story/26/12/19/0444218/expanding-its-speedy-drone-delivery-service-amazon-partners-with-zipline?utm_source=rss1.0mainlinkanon&utm_medium=feed"
-    }
-   ],
-   "location": {
-    "label": "Seattle, Washington, USA",
-    "shortLabel": "Seattle",
-    "lat": 47.6062,
-    "lng": -122.3321
-   },
-   "featured": false,
-   "image": "https://image.cnbcfm.com/api/v1/image/108334882-1784051710150-gettyimages-2284079364-zipline_drones1.jpeg?v=1784051729&w=1920&h=1080",
-   "imageAlt": "Amazon taps Zipline to deliver some ultrafast orders by drone",
-   "imageCredit": "CNBC"
-  },
-  {
-   "id": "rotherham-grooming-gangs-forced-child-victims-dig",
+   "id": "woman-60-dies-horror-attack-seaside-town",
    "topic": "uk",
-   "source": "GB News",
-   "time": "19 Dec",
-   "url": "https://www.gbnews.com/news/grooming-gangs-rotherham-child-victims-dig-graves-inquiry-told",
-   "headline": "Rotherham grooming gangs forced child victims to 'dig their own graves', inquiry told",
-   "summary": "The whistleblower provided The Times journalist Andrew Norfolk with information about grooming gangs in Rotherham, as the inquiry was told.",
+   "source": "The Sun",
+   "time": "20 Dec",
+   "url": "https://www.thesun.co.uk/news/41461840/woman-dies-seaside-attack-murder-arrests/",
+   "headline": "Woman, 60, dies after horror ‘attack’ at UK seaside town – as two women arrested on suspicion of murder",
+   "summary": "A 60-year-old woman died after an alleged horror attack at a hotel bar in Penmaenmawr, North Wales, prompting police response at around 1am.",
    "points": [],
-   "publishedLabel": "19 Dec 2026",
+   "publishedLabel": "20 Dec 2026",
    "article": [
-    "The whistleblower provided The Times journalist Andrew Norfolk with information about grooming gangs in Rotherham, as the inquiry was told. In 1997, as a youth worker at Risky Business, the whistleblower reported that children in care homes were gang-raped and tortured by men in Rotherham.",
-    "The Rotherham child sexual exploitation scandal, involving the grooming and trafficking of around 1,400 children, was among the first to gain public attention. She claimed police and local officials tried to silence her and harassed her while she campaigned to reveal the abuse."
+    "A 60-year-old woman died after an alleged horror attack at a hotel bar in Penmaenmawr, North Wales, prompting police response at around 1am. The woman was taken to hospital and later pronounced dead, with two women arrested on suspicion of her murder.",
+    "The attack occurred at the Alexandra Hotel bar, with police arriving after reports of an assault in the early hours. Two women have been detained by police on suspicion of murder and remain in custody as investigations continue."
    ],
    "articleStatus": "ready",
    "articleOrigin": "generated",
-   "articleUpdatedAt": "2026-12-20T12:46:03+00:00",
+   "articleUpdatedAt": "2026-12-20T22:04:36+00:00",
    "articleSources": [
     {
-     "name": "GB News",
-     "url": "https://www.gbnews.com/news/grooming-gangs-rotherham-child-victims-dig-graves-inquiry-told"
+     "name": "The Sun",
+     "url": "https://www.thesun.co.uk/news/41461840/woman-dies-seaside-attack-murder-arrests/"
     },
     {
-     "name": "Channel 4 News",
-     "url": "https://www.channel4.com/news/rotherham-whistleblower-accuses-police-of-trying-to-silence-her"
+     "name": "GB News",
+     "url": "https://www.gbnews.com/news/wales-news-woman-dies-penmaenmawr"
     }
    ],
    "location": {
-    "label": "London, UK",
-    "shortLabel": "London",
-    "lat": 51.5072,
-    "lng": -0.1276
+    "label": "Cardiff, Wales, UK",
+    "shortLabel": "Cardiff",
+    "lat": 51.4816,
+    "lng": -3.1791
    },
    "featured": false,
-   "image": "https://fournews-assets-prod-s3-ew1-nmprod.s3.amazonaws.com/media/2026/12/7QyF4GUG_image-1920x1080.png",
-   "imageAlt": "Rotherham grooming gangs forced child victims to 'dig their own graves', inquiry told",
-   "imageCredit": "Channel 4 News"
+   "image": "https://i.dailymail.com/1s/2026/12/20/16/113196519-0-image-m-33_1797785311454.jpg",
+   "imageAlt": "Woman, 60, dies after horror ‘attack’ at UK seaside town – as two women arrested on suspicion of murder",
+   "imageCredit": "Daily Mail"
   },
   {
-   "id": "mounting-evidence-confirms-young-peoples-fears-ai",
+   "id": "israeli-forces-kill-11-hamas-accuses-eisenkot",
    "topic": "world",
-   "source": "End Time Headlines",
+   "source": "Al-Monitor",
    "time": "19 Dec",
-   "url": "https://endtimeheadlines.org/2026/12/mounting-evidence-confirms-young-peoples-fears-of-ai-taking-their-jobs/",
-   "headline": "Mounting evidence confirms young people’s fears of AI taking their jobs",
-   "summary": "Mounting evidence from multiple countries shows young people's fears about AI taking their jobs are supported by hiring data, according to a Reuters report.",
+   "url": "https://www.al-monitor.com/originals/2026/12/israeli-forces-kill-11-hamas-accuses-eisenkot-blatant-disregard-gaza-ceasefire",
+   "headline": "Israeli forces kill 11 as Hamas accuses Eisenkot of 'blatant disregard' for Gaza ceasefire",
+   "summary": "Hamas political bureau member Bassem Naim criticized Eisenkot's comments as a 'blatant disregard' for the ceasefire deal established by Trump's Board of Peace.",
    "points": [],
    "publishedLabel": "19 Dec 2026",
    "article": [
-    "Mounting evidence from multiple countries shows young people's fears about AI taking their jobs are supported by hiring data, according to a Reuters report. In India, where IT jobs once offered a clear path to prosperity for engineering and computer-science graduates, campus recruitment has sharply declined.",
-    "For decades, an IT job in India provided a reliable route to a better life. Now, many of these entry-level roles are being replaced by artificial intelligence, and remaining positions offer lower pay and longer fixed contracts with strict early exit penalties."
+    "Hamas political bureau member Bassem Naim criticized Eisenkot's comments as a 'blatant disregard' for the ceasefire deal established by Trump's Board of Peace.",
+    "Hamas accused Prime Minister Gadi Eisenkot of violating commitments made under the Gaza Board of Peace, with Bassem Naim stating that Israel's claim of a long-term military presence contradicted the agreed ceasefire. Bassem Naim claimed Eisenkot's remarks aimed to outflank Israel's right-wing factions and redirect military focus to an external enemy. Hamas reaffirmed its commitment to the US-brokered ceasefire and called for full implementation, including Gaza's reconstruction."
    ],
    "articleStatus": "ready",
    "articleOrigin": "generated",
-   "articleUpdatedAt": "2026-12-20T12:46:25+00:00",
+   "articleUpdatedAt": "2026-12-20T22:05:59+00:00",
    "articleSources": [
     {
-     "name": "End Time Headlines",
-     "url": "https://endtimeheadlines.org/2026/12/mounting-evidence-confirms-young-peoples-fears-of-ai-taking-their-jobs/"
+     "name": "Al-Monitor",
+     "url": "https://www.al-monitor.com/originals/2026/12/israeli-forces-kill-11-hamas-accuses-eisenkot-blatant-disregard-gaza-ceasefire"
     },
+    {
+     "name": "Middle East Eye",
+     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/hamas-accuses-eisenkot-violating-gaza-board-peace-commitments"
+    }
+   ],
+   "location": {
+    "label": "Jerusalem, Israel",
+    "shortLabel": "Israel",
+    "lat": 31.7683,
+    "lng": 35.2137
+   },
+   "featured": false,
+   "image": "https://www.rte.ie/images/00258c41-1600.jpg",
+   "imageAlt": "Israeli forces kill 11 as Hamas accuses Eisenkot of 'blatant disregard' for Gaza ceasefire",
+   "imageCredit": "RTÉ News"
+  },
+  {
+   "id": "pope-welcomes-christmas-initiatives-cuba-prisoner-release",
+   "topic": "world",
+   "source": "CityNews Toronto",
+   "time": "20 Dec",
+   "url": "https://toronto.citynews.ca/2026/12/20/pope-welcomes-christmas-initiatives-of-cuba-prisoner-release-and-russia-ceasefire-in-ukraine/",
+   "headline": "Pope welcomes Christmas initiatives of Cuba prisoner release and Russia ceasefire in Ukraine",
+   "summary": "Pope Leo XIV welcomed Cuba’s Christmas pardon of hundreds of prisoners and expressed hope that Russia’s announced ceasefire in Ukraine would lead to lasting peace.",
+   "points": [],
+   "publishedLabel": "20 Dec 2026",
+   "article": [
+    "Pope Leo XIV welcomed Cuba’s Christmas pardon of hundreds of prisoners and expressed hope that Russia’s announced ceasefire in Ukraine would lead to lasting peace. Leo stated he hopes the ceasefire commitments will be honored so that weapons may truly fall silent.",
+    "Pope Leo XIV welcomed a holiday truce between Russia and Ukraine and Cuba’s decision to pardon over 700 prisoners, urging global leaders to transform temporary peace into lasting resolution. The Pope expressed hope that the ceasefire commitments would be respected and that weapons would truly cease firing. He prayed that war-tired populations might find peace of mind and that faithful could celebrate liturgically without fear. The Pope prayed that the truce would pave the way for a definitive ceasefire and meaningful dialogue toward just peace. The ceasefire follows a Friday phone call between Trump and Putin."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-20T22:11:36+00:00",
+   "articleSources": [
+    {
+     "name": "CityNews Toronto",
+     "url": "https://toronto.citynews.ca/2026/12/20/pope-welcomes-christmas-initiatives-of-cuba-prisoner-release-and-russia-ceasefire-in-ukraine/"
+    },
+    {
+     "name": "Fox News",
+     "url": "https://www.foxnews.com/world/pope-welcomes-christmas-ceasefire-ukraine-cuba-prisoner-release-pre-holiday-address"
+    }
+   ],
+   "location": {
+    "label": "Kyiv, Ukraine",
+    "shortLabel": "Ukraine",
+    "lat": 50.4501,
+    "lng": 30.5234
+   },
+   "featured": false,
+   "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/2570x1446+0+0/resize/1400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fda%2Fd3%2F0af0b854425a85af190303c336bd%2Fap26354417616161.jpg",
+   "imageAlt": "Pope welcomes Christmas initiatives of Cuba prisoner release and Russia ceasefire in Ukraine",
+   "imageCredit": "NPR"
+  },
+  {
+   "id": "meta-use-muse-ai-chat-data-personalize",
+   "topic": "tech",
+   "source": "MacRumors",
+   "time": "19 Dec",
+   "url": "https://www.macrumors.com/2026/12/18/meta-muse-chats-ad-targeting/",
+   "headline": "Meta will use Muse AI chat data to personalize Facebook and Instagram ads",
+   "summary": "Meta is introducing an 'Interests' connector for Muse AI that summarizes user conversations to target ads on Facebook and Instagram.",
+   "points": [],
+   "publishedLabel": "19 Dec 2026",
+   "article": [
+    "Meta is introducing an 'Interests' connector for Muse AI that summarizes user conversations to target ads on Facebook and Instagram. New Muse users will have data sharing enabled by default, though existing users can opt out of sharing their chat preferences. Axios reported the feature details after speaking with Vishal Shah, Meta’s AI products head. Users who enable the feature will have their prior Muse chat history used to build personalized ad targeting profiles.",
+    "Meta’s Interests feature links Muse AI to Facebook and Instagram, using conversation summaries to inform ad targeting. Data sharing is enabled by default for new users, with an option to disable it; personalized ads won’t appear before March 31."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-20T21:47:26+00:00",
+   "articleSources": [
+    {
+     "name": "MacRumors",
+     "url": "https://www.macrumors.com/2026/12/18/meta-muse-chats-ad-targeting/"
+    },
+    {
+     "name": "The Decoder",
+     "url": "https://the-decoder.com/meta-turns-your-muse-ai-chats-into-personalized-instagram-and-facebook-ads/"
+    }
+   ],
+   "location": {
+    "label": "San Francisco Bay Area, USA",
+    "shortLabel": "California",
+    "lat": 37.4419,
+    "lng": -122.143
+   },
+   "image": "https://images.macrumors.com/t/zTNyvuoHmlBPSvAvKKNw7Fe_PGo=/1600x/article-new/2026/12/meta-muse.jpg",
+   "imageAlt": "Meta will use Muse AI chat data to personalize Facebook and Instagram ads",
+   "imageCredit": "MacRumors"
+  },
+  {
+   "id": "openai-faces-harsher-demands-lenders-ft",
+   "topic": "tech",
+   "source": "The Express Tribune",
+   "time": "20 Dec",
+   "url": "https://tribune.com.pk/story/2646549/openai-faces-harsher-demands-from-lenders-ft-reports",
+   "headline": "OpenAI faces harsher demands from lenders, FT reports",
+   "summary": "The new loan terms include shorter financing contracts, as reported by Reuters, though the report has not been independently verified.",
+   "points": [],
+   "publishedLabel": "20 Dec 2026",
+   "article": [
+    "The new loan terms include shorter financing contracts, as reported by Reuters, though the report has not been independently verified. An investor cited in the report said OpenAI must either prove revenue growth or sell compute capacity to meet its financial obligations. Earlier reports indicated OpenAI had approached banks to expand its credit facility ahead of its planned public offering.",
+    "Lenders are pushing OpenAI to switch from five-year to three-year loans and to repay all debt by the end of its lease period. OpenAI lacks a credit rating from a major rating agency, preventing it from accessing the bond market. The company is projected to spend approximately $85 billion in combined losses during 2026 and 2027."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-20T22:14:06+00:00",
+   "articleSources": [
     {
      "name": "The Express Tribune",
-     "url": "https://tribune.com.pk/story/2646379/young-people-fear-ai-is-taking-their-jobs-mounting-evidence-suggests-theyre-right"
+     "url": "https://tribune.com.pk/story/2646549/openai-faces-harsher-demands-from-lenders-ft-reports"
+    },
+    {
+     "name": "The Decoder",
+     "url": "https://the-decoder.com/nervous-lenders-are-reportedly-closing-the-door-on-five-year-loans-for-openai/"
+    }
+   ],
+   "location": {
+    "label": "San Francisco Bay Area, USA",
+    "shortLabel": "California",
+    "lat": 37.4419,
+    "lng": -122.143
+   },
+   "featured": false,
+   "image": "https://i.tribune.com.pk/media/images/openai1756141402-0/openai1756141402-0-640x480.webp",
+   "imageAlt": "OpenAI faces harsher demands from lenders, FT reports",
+   "imageCredit": "The Express Tribune"
+  },
+  {
+   "id": "police-courts-crack-down-frances-pre-christmas",
+   "topic": "world",
+   "source": "The Guardian",
+   "time": "19 Dec",
+   "url": "https://www.theguardian.com/world/2026/dec/19/police-courts-crack-down-on-france-pre-christmas-protests",
+   "headline": "Police and courts crack down on France’s pre-Christmas protests",
+   "summary": "French police used teargas during a Saturday protest in Paris as authorities banned a planned march and increased security at train stations.",
+   "points": [],
+   "publishedLabel": "19 Dec 2026",
+   "article": [
+    "French police used teargas during a Saturday protest in Paris as authorities banned a planned march and increased security at train stations. Nationwide, 370 protesters were arrested, with police conducting bag checks at major train stations amid heightened security before Christmas.",
+    "France arrested hundreds of protesters on Saturday as 70,000 officers were deployed to manage unrest linked to rising living costs just before Christmas. Protests over cost of living began in October, with previous demonstrations turning violent, prompting sustained police action. Police fired teargas to disperse protesters who engaged in large-scale marches and arson during the pre-Christmas unrest."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-20T22:15:38+00:00",
+   "articleSources": [
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/world/2026/dec/19/police-courts-crack-down-on-france-pre-christmas-protests"
+    },
+    {
+     "name": "Fox News",
+     "url": "https://www.foxnews.com/world/france-arrests-hundreds-protesters-70000-officers-deployed-manage-pre-christmas-unrest"
     }
    ],
    "location": {
@@ -863,116 +944,9 @@
     "lng": 2.3522
    },
    "featured": false,
-   "image": "https://endtimeheadlines.org/wp-content/uploads/2026/12/ETH-AI-Entry-Level-Jobs.jpg",
-   "imageAlt": "Mounting evidence confirms young people’s fears of AI taking their jobs",
-   "imageCredit": "End Time Headlines"
-  },
-  {
-   "id": "ohio-supreme-court-upholds-ban-gender-affirming",
-   "topic": "world",
-   "source": "PBS NewsHour",
-   "time": "19 Dec",
-   "url": "https://www.pbs.org/newshour/nation/ohio-supreme-court-upholds-state-ban-on-hormone-therapy-puberty-blockers-for-trans-youth",
-   "headline": "Ohio Supreme Court upholds ban on hormone therapy and puberty blockers for trans youth",
-   "summary": "Ohio’s House Bill 68 prohibits doctors from prescribing hormone therapy or puberty blockers to minors seeking gender transition.",
-   "points": [],
-   "publishedLabel": "19 Dec 2026",
-   "article": [
-    "Ohio’s House Bill 68 prohibits doctors from prescribing hormone therapy or puberty blockers to minors seeking gender transition. The law also bans transition surgeries for minors and excludes transgender girls and women from competing in girls’ and women’s school sports.",
-    "House Bill 68 prevents doctors from prescribing hormone therapy or puberty blockers to minors for gender transition purposes. The law bans minors from undergoing transition surgeries and prohibits transgender girls and women from participating in girls’ and women’s school sports."
-   ],
-   "articleStatus": "ready",
-   "articleOrigin": "generated",
-   "articleUpdatedAt": "2026-12-20T12:46:46+00:00",
-   "articleSources": [
-    {
-     "name": "PBS NewsHour",
-     "url": "https://www.pbs.org/newshour/nation/ohio-supreme-court-upholds-state-ban-on-hormone-therapy-puberty-blockers-for-trans-youth"
-    },
-    {
-     "name": "MyNorthwest",
-     "url": "https://mynorthwest.com/national/ohio-supreme-court-upholds-state-ban-on-hormone-therapy-and-puberty-blockers-for-trans-youth/4314073"
-    }
-   ],
-   "featured": false,
-   "image": "https://i.abcnewsfe.com/a/015a81a2-cbb4-4062-9406-109f1ea4bef8/wirestory_15dacf30564599fa7816653d9aace18c_16x9.jpg?w=1600",
-   "imageAlt": "Ohio Supreme Court upholds ban on gender-affirming care for trans minors",
-   "imageCredit": "ABC News (US)"
-  },
-  {
-   "id": "google-launches-gemini-helium-faster-efficient-model",
-   "topic": "tech",
-   "source": "Android Authority",
-   "time": "18 Dec",
-   "url": "https://www.androidauthority.com/google-introduces-gemini-helium-3748410/",
-   "headline": "Google launches Gemini Helium, a faster and more efficient model replacing Gemini Hydrogen",
-   "summary": "Google has launched Gemini Helium globally today, offering improved performance with lower latency and reduced costs compared to Gemini Hydrogen.",
-   "points": [],
-   "publishedLabel": "18 Dec 2026",
-   "article": [
-    "Google has launched Gemini Helium globally today, offering improved performance with lower latency and reduced costs compared to Gemini Hydrogen. Gemini Helium, the new AI model, is being used as the foundation for Google's Gemini Agent and is launching globally today.",
-    "Google is set to release a final AI model in late 2026, concluding a year marked by both breakthroughs and setbacks in its AI development. Gemini Helium, a lightweight AI model, is set to replace the recently launched Gemini 4 Hydrogen across Google's AI platforms. Google states that Helium offers modest improvements over Hydrogen with lower token usage and maintains the same pricing structure."
-   ],
-   "articleStatus": "ready",
-   "articleOrigin": "generated",
-   "articleUpdatedAt": "2026-12-20T12:51:04+00:00",
-   "articleSources": [
-    {
-     "name": "Android Authority",
-     "url": "https://www.androidauthority.com/google-introduces-gemini-helium-3748410/"
-    },
-    {
-     "name": "Ars Technica",
-     "url": "https://arstechnica.com/ai/2026/12/google-drops-ai-version-numbers-announces-gemini-helium-as-new-lightweight-option/"
-    }
-   ],
-   "location": {
-    "label": "San Francisco Bay Area, USA",
-    "shortLabel": "California",
-    "lat": 37.4419,
-    "lng": -122.143
-   },
-   "featured": false,
-   "image": "https://www.androidauthority.com/wp-content/uploads/2026/12/Gemini-Helium.jpg",
-   "imageAlt": "Google launches Gemini Helium, a faster and more efficient model replacing Gemini Hydrogen",
-   "imageCredit": "Android Authority"
-  },
-  {
-   "id": "stat-claude-conjectures-some-very-weird-biology",
-   "topic": "science",
-   "source": "STAT",
-   "time": "18 Dec",
-   "url": "https://www.statnews.com/2026/12/18/biotech-news-claude-conjectures-some-very-weird-biology/?utm_campaign=rss",
-   "headline": "STAT+: Claude ‘conjectures’ some very weird biology",
-   "summary": "Sign up for STAT’s biotech newsletter to stay updated on science and politics shaping the industry.",
-   "points": [],
-   "publishedLabel": "18 Dec 2026",
-   "article": [
-    "Sign up for STAT’s biotech newsletter to stay updated on science and politics shaping the industry. A new drug’s approval is highlighted in today’s update, with a focus on its unusual brand name. A past STAT video on drug naming is referenced, suggesting a connection to naming conventions in biotech. Claude ‘conjectures’ some very weird biology, as reported by STAT’s Jason Mast, following Dario Amodei’s earlier prediction of AI accelerating biological discovery.",
-    "Anthropic has released an open catalog of hundreds of potential biological discoveries generated by its AI model Claude, inviting scientific input. Scientists are invited to explore and validate these 'Claude conjectures,' with up to $100 million offered for further research. This approach to research differs from how frontier AI labs have traditionally handled mathematical discoveries. The surge of AI-generated math claims has sparked both excitement and criticism, raising concerns among mathematicians."
-   ],
-   "articleStatus": "ready",
-   "articleOrigin": "generated",
-   "articleUpdatedAt": "2026-12-20T12:28:26+00:00",
-   "articleSources": [
-    {
-     "name": "STAT",
-     "url": "https://www.statnews.com/2026/12/18/biotech-news-claude-conjectures-some-very-weird-biology/?utm_campaign=rss"
-    },
-    {
-     "name": "Ars Technica",
-     "url": "https://arstechnica.com/science/2026/12/anthropic-wants-to-solve-biology-it-needs-scientists-help/"
-    }
-   ],
-   "location": {
-    "label": "San Francisco Bay Area, USA",
-    "shortLabel": "California",
-    "lat": 37.4419,
-    "lng": -122.143
-   },
-   "image": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI_324605655.jpg",
-   "imageAlt": "STAT+: Claude ‘conjectures’ some very weird biology",
-   "imageCredit": "New Scientist"
+   "image": "https://i.guim.co.uk/img/media/d9c32eac280734e0ef363eb8db6aa159c8e71176/989_0_5200_4160/master/5200.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=77989bf98a2820f242d223ef99c8c061",
+   "imageAlt": "Police and courts crack down on France’s pre-Christmas protests",
+   "imageCredit": "The Guardian"
   }
  ],
  "OUTLETS": {
@@ -1356,61 +1330,921 @@
   "The Federalist"
  ],
  "COVERAGE": {
-  "burnham-condemns-government-insiders-attacking-king-lords": [
+  "senate-passes-landmark-college-sports-bill-sending": [
    [
-    "Institute for Government",
+    "WTVT - Fox 13 - Tampa Bay",
     "18 Dec",
-    "https://www.instituteforgovernment.org.uk/comment/andy-burnham-lords-reform",
-    "Three questions Andy Burnham must answer on Lords reform"
+    "https://www.fox13news.com/news/senate-verge-college-sports-bill-vote",
+    "College sports bill: Senate prepares weekend vote on NIL and conference reforms"
    ],
    [
-    "HuffPost UK",
-    "18 Dec",
-    "https://www.huffingtonpost.co.uk/entry/andy-burnham-house-of-lords-palace_uk_6b251d90e4b0b676eb4bc503",
-    "'Britain Can't Be A Museum State': Burnham Hits Back After Palace Row Over Abolition Of The Lords"
+    "KSTP-TV",
+    "20 Dec",
+    "https://kstp.com/kstp-news/top-news/congress-approves-sweeping-overhaul-of-college-sports-sending-it-to-trump/",
+    "Congress approves sweeping overhaul of college sports, sending it to Trump"
    ],
    [
-    "Daily Mail",
-    "18 Dec",
-    "https://www.dailymail.com/opinion/uk/article-16378537/We-constitutional-crisis-territory-ROBERT-HARDMAN.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-    "Why Burnham's plan to abolish Lords and clash with Palace means we are now very much in 'constitutional crisis' territory: ROBERT HARDMAN"
+    "MyNorthwest",
+    "20 Dec",
+    "https://mynorthwest.com/local/cantwell-college-sports-bill/4314231",
+    "Cantwell calls college sports bill a ‘quantum leap’ for athletes as Senate approves overhaul"
+   ],
+   [
+    "Politico",
+    "20 Dec",
+    "https://www.politico.com/news/2026/12/20/senate-college-sports-bill-vote-01222032",
+    "Senate sends college sports overhaul bill to Trump's desk"
+   ],
+   [
+    "The Hill",
+    "20 Dec",
+    "https://thehill.com/homenews/senate/6291615-senate-passes-protect-college-sports-act/",
+    "Senate passes landmark college sports bill, sending it to Trump"
+   ],
+   [
+    "Hindustan Times",
+    "20 Dec",
+    "https://www.hindustantimes.com/world-news/us-news/us-senate-sends-college-sports-overhaul-to-trump-101797750008529.html",
+    "US Senate sends college sports overhaul to Trump"
+   ],
+   [
+    "Bloomberg",
+    "20 Dec",
+    "https://www.bloomberg.com/news/articles/2026-12-20/senate-passes-college-sports-bill-limiting-coaches-and-players",
+    "Senate Passes College Sports Bill Limiting Coaches and Players"
+   ],
+   [
+    "WGN News",
+    "20 Dec",
+    "https://wgntv.com/sports/ap-congress-approves-sweeping-overhaul-of-college-sports-sending-it-to-trump/",
+    "Congress approves sweeping overhaul of college sports, sending it to Trump"
+   ],
+   [
+    "Political Wire",
+    "20 Dec",
+    "https://politicalwire.com/2026/12/20/senate-sends-college-sports-bill-to-the-white-house/",
+    "Senate Sends College Sports Bill to the White House"
+   ],
+   [
+    "Axios",
+    "20 Dec",
+    "https://www.axios.com/2026/12/18/congress-college-sports-bill-student-athletes",
+    "Congress approves explosive changes for college sports"
+   ],
+   [
+    "NewsNation",
+    "20 Dec",
+    "https://www.newsnationnow.com/politics/senate-passes-bill-and-authorizes-fisa/",
+    "Senate passes college sports bill, surveillance law as defense bill fails"
+   ],
+   [
+    "Citizen Free Press",
+    "20 Dec",
+    "https://citizenfreepress.com/breaking/senate-passes-college-sports-legislation-bill-heads-to-trumps-desk-to-sign/",
+    "Senate passes College Sports legislation — Headed to Trump’s desk."
+   ],
+   [
+    "ABC7chicago.com",
+    "20 Dec",
+    "https://abc7chicago.com/story/congress-approves-sweeping-overhaul-college-sports-sending-trump/20181828/",
+    "Congress approves sweeping overhaul of college sports, sending it to Trump"
+   ],
+   [
+    "ABC7 New York",
+    "20 Dec",
+    "https://abc7ny.com/story/congress-approves-sweeping-overhaul-college-sports-sending-trump/20181828/",
+    "Congress approves sweeping overhaul of college sports, sending it to Trump"
+   ],
+   [
+    "KABC - Los Angeles News",
+    "20 Dec",
+    "https://abc7.com/story/congress-approves-sweeping-overhaul-college-sports-sending-trump/20181828/",
+    "Congress approves sweeping overhaul of college sports, sending it to Trump"
+   ],
+   [
+    "WJW - Cleveland News",
+    "20 Dec",
+    "https://fox8.com/news/congress-approves-sweeping-overhaul-of-college-sports-sending-it-to-trump/",
+    "Congress approves sweeping overhaul of college sports, sending it to Trump"
+   ],
+   [
+    "WANE - Fort Wayne News",
+    "20 Dec",
+    "https://www.wane.com/sports/congress-approves-sweeping-overhaul-of-college-sports-sending-it-to-trump/",
+    "Congress approves sweeping overhaul of college sports, sending it to Trump"
+   ],
+   [
+    "PBS NewsHour",
+    "20 Dec",
+    "https://www.pbs.org/newshour/politics/congress-approves-sweeping-overhaul-of-college-sports-sending-it-to-trump",
+    "Congress approves sweeping overhaul of college sports, sending it to Trump"
+   ],
+   [
+    "Manchester Union leader",
+    "20 Dec",
+    "https://www.unionleader.com/news/nation-world/senate-passes-protect-college-sports-act-setting-stage-for-historic-ncaa-overhaul-a79da02f",
+    "Senate passes Protect College Sports Act, setting stage for historic NCAA overhaul"
+   ],
+   [
+    "Las Vegas Review Journal",
+    "20 Dec",
+    "https://www.reviewjournal.com/sports/congress-approves-sweeping-overhaul-of-college-sports-sending-it-to-trump-3929338/",
+    "Congress approves sweeping overhaul of college sports, sending it to Trump"
+   ],
+   [
+    "Breitbart",
+    "20 Dec",
+    "https://www.breitbart.com/sports/2026/12/20/senate-passes-protect-college-sports-act-sending-bill-to-president-trump/",
+    "Senate Passes Protect College Sports Act, Sending Bill to President Trump"
+   ],
+   [
+    "KTLA",
+    "20 Dec",
+    "https://ktla.com/sports/congress-approves-sweeping-overhaul-of-college-sports-sending-it-to-trump/",
+    "Congress approves sweeping overhaul of college sports, sending it to Trump"
+   ],
+   [
+    "WFLA - Tampa Bay",
+    "20 Dec",
+    "https://www.wfla.com/news/national/congress-approves-sweeping-overhaul-of-college-sports-sending-it-to-trump/",
+    "Congress approves sweeping overhaul of college sports, sending it to Trump"
+   ],
+   [
+    "CNA",
+    "20 Dec",
+    "https://www.channelnewsasia.com/world/us-congress-college-sport-pass-reform-6728201",
+    "US Congress passes sweeping reform of college sports"
+   ],
+   [
+    "Daily Caller",
+    "20 Dec",
+    "https://dailycaller.com/2026/12/20/senate-vote-advances-ted-cruz-maria-cantwell-protect-college-sports-act",
+    "Senate Advances Bill Aiming To ‘Protect’ College Sports"
+   ],
+   [
+    "Off The Press",
+    "20 Dec",
+    "https://offthepress.com/r/196134?c=rss",
+    "Senate passes bill to 'protect' college sports"
+   ]
+  ],
+  "meta-use-muse-ai-chat-data-personalize": [
+   [
+    "The Information",
+    "19 Dec",
+    "https://www.theinformation.com/briefings/meta-share-muse-data-across-apps-improve-ad-targeting",
+    "Meta to Share Muse Data Across Apps To Improve Ad Targeting"
+   ],
+   [
+    "MacRumors",
+    "19 Dec",
+    "https://www.macrumors.com/2026/12/18/meta-muse-chats-ad-targeting/",
+    "Meta to Use Muse AI Chats for Facebook and Instagram Ads"
+   ],
+   [
+    "The Hacker News",
+    "19 Dec",
+    "https://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html",
+    "Five Fake Meta Muse Apps on Apple's App Store Hijack Facebook Accounts Despite 2FA"
+   ],
+   [
+    "Digital Trends",
+    "19 Dec",
+    "https://www.digitaltrends.com/computing/metas-muse-will-soon-share-what-it-knows-about-you-with-facebook-and-instagram/",
+    "Meta’s Muse will soon share what it knows about you with Facebook and Instagram"
+   ],
+   [
+    "Inc.com",
+    "19 Dec",
+    "https://www.inc.com/jason-aten/it-only-took-25-days-for-muse-to-break-its-most-important-promise/91458351",
+    "It Only Took 25 Days for Muse to Break Its Most Important Promise"
+   ],
+   [
+    "The Decoder",
+    "20 Dec",
+    "https://the-decoder.com/meta-turns-your-muse-ai-chats-into-personalized-instagram-and-facebook-ads/",
+    "Meta turns your Muse AI chats into personalized Instagram and Facebook ads"
+   ]
+  ],
+  "chips-export-controls-pass-senate-head-house": [
+   [
+    "Politico",
+    "19 Dec",
+    "https://www.politico.com/live-updates/2026/12/18/congress/house-sets-monday-votes-on-chip-export-controls-amid-nvidia-scandal-01221774",
+    "House sets Monday votes on chip export controls amid Nvidia scandal"
+   ],
+   [
+    "Political Wire",
+    "19 Dec",
+    "https://politicalwire.com/2026/12/18/house-sets-monday-votes-on-chip-export-controls/",
+    "House Sets Monday Votes On Chip Export Controls"
+   ],
+   [
+    "The Hill",
+    "19 Dec",
+    "https://thehill.com/policy/technology/6292094-senate-pushes-chip-export-bills/",
+    "Senate makes last-ditch effort to pass chip bills"
+   ],
+   [
+    "Bloomberg",
+    "20 Dec",
+    "https://www.bloomberg.com/news/articles/2026-12-20/chips-export-controls-pass-us-senate-head-to-house-for-votes",
+    "AI Chip Export Controls Pass US Senate in Measure Aimed at China"
+   ],
+   [
+    "NDTV",
+    "20 Dec",
+    "https://www.ndtv.com/world-news/jensen-huang-alice-huang-us-senate-passes-chip-export-restriction-after-nvidia-chinese-spy-scandal-12491276#publisher=newsstand",
+    "US Senate Passes Chip Export Restriction After Nvidia Chinese Spy Scandal"
+   ],
+   [
+    "The Straits Times",
+    "20 Dec",
+    "https://www.straitstimes.com/world/united-states/us-senate-passes-chip-export-restrictions-in-wake-of-nvidia-scandal",
+    "US Senate passes chip export restrictions in wake of Nvidia scandal"
+   ],
+   [
+    "RedState",
+    "20 Dec",
+    "https://redstate.com/wardclark/2026/12/20/tom-cottons-chip-security-act-takes-aim-at-beijings-back-door-to-american-technology-n2210672",
+    "Senate Passes Tom Cotton’s Bill to Shut Beijing’s Back Door to Advanced American Chips"
+   ],
+   [
+    "Fox Business",
+    "20 Dec",
+    "https://www.foxbusiness.com/politics/senate-passes-bipartisan-ai-chip-export-controls-targeting-china-sends-package-house",
+    "Senate passes bipartisan AI chip export controls targeting China, sends package to House"
+   ],
+   [
+    "Washington Post",
+    "20 Dec",
+    "https://www.washingtonpost.com/politics/2026/12/20/senate-passes-chip-export-control-bill-wake-nvidia-controversy/",
+    "Senate passes chip export control bill in wake of Nvidia controversy"
    ],
    [
     "The Hindu",
-    "18 Dec",
-    "https://www.thehindu.com/news/international/uk-pm-burnham-details-plan-to-reduce-house-of-lords-by-at-least-half/article71831893.ece",
-    "U.K. PM Burnham details plan to reduce House of Lords by 'at least half'"
+    "20 Dec",
+    "https://www.thehindu.com/news/international/us-senate-passes-chip-export-restrictions-in-wake-of-nvidia-scandal/article71839013.ece",
+    "U.S. Senate passes chip export restrictions in wake of Nvidia scandal"
    ],
    [
-    "Spiked Magazine",
-    "18 Dec",
-    "https://www.spiked-online.com/2026/12/18/fraser-king-charles-and-andy/",
-    "Why we should be Team Andy in his spat with King Charles"
+    "Off The Press",
+    "20 Dec",
+    "https://offthepress.com/r/196086?c=rss",
+    "Senate unanimously passes chip bills amid Nvidia fallout"
    ],
    [
-    "The Conversation UK",
-    "18 Dec",
-    "https://theconversation.com/replacing-the-house-of-lords-with-an-elected-senate-could-undermine-burnhams-new-politics-299411",
-    "Replacing the House of Lords with an elected senate could undermine Burnham’s ‘new politics’"
+    "Techmeme",
+    "20 Dec",
+    "https://www.techmeme.com/261220/p14#a261220p14",
+    "The Senate passes a chip export package of the AI OVERWATCH, MATCH, and Chip Security Acts, which stalled in the defense bill; a House vote is expected Monday (Jake Conley/Yahoo Finance)"
+   ],
+   [
+    "South China Morning Post",
+    "20 Dec",
+    "https://www.scmp.com/news/world/united-states-canada/article/3378776/us-senate-passes-chip-export-restrictions-wake-nvidia-scandal",
+    "US Senate passes chip export restrictions in wake of Nvidia scandal"
+   ],
+   [
+    "Slashdot",
+    "20 Dec",
+    "https://news.slashdot.org/story/26/12/20/065252/did-us-ignore-warnings-of-systemic-industrial-scale-diversion-of-nvidia-ai-chips-to-china?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+    "Did US Ignore Warnings of 'Systemic, Industrial-scale Diversion' of Nvidia AI Chips to China?"
+   ],
+   [
+    "WANE - Fort Wayne News",
+    "20 Dec",
+    "https://www.wane.com/top-stories/banks-overwatch-act-unanimously-passed-by-senate/",
+    "Banks' Overwatch Act unanimously passed by Senate"
+   ],
+   [
+    "We Got This Covered",
+    "20 Dec",
+    "https://wegotthiscovered.com/news/state-dept-officials-in-taiwan-sound-alarms-over-nvidia-exports-to-china-then-reveal-at-least-1-2b-worth-of-smuggled-chips-tip-of-the-iceberg/",
+    "State Dept. officials in Taiwan sound alarms over Nvidia exports to China, then reveal at least $1.2B worth of smuggled chips: ‘Tip of the iceberg’"
+   ],
+   [
+    "The Next Web",
+    "20 Dec",
+    "https://thenextweb.com/news/senate-passes-chip-export-controls-overwatch-match-chip-security-act",
+    "US Senate passes AI chip export curbs, and the House may vote Monday"
+   ],
+   [
+    "Hindustan Times",
+    "20 Dec",
+    "https://www.hindustantimes.com/world-news/us-news/us-senate-passes-3-bills-to-tighten-ai-chip-exports-to-china-putting-nvidia-and-chip-sales-in-focus-101797790370906.html",
+    "US Senate passes 3 bills to tighten AI chip exports to China, putting Nvidia and chip sales in focus"
+   ],
+   [
+    "Newsweek",
+    "20 Dec",
+    "https://www.newsweek.com/senate-ai-chip-export-controls-china-house-vote-12844240",
+    "Senate Passes Sweeping AI Chip Export Controls, House Vote Next"
+   ],
+   [
+    "Manchester Union leader",
+    "20 Dec",
+    "https://www.unionleader.com/news/nation-world/chips-export-controls-pass-senate-head-to-house-for-votes-d7693425",
+    "Chips export controls pass Senate, head to House for votes"
+   ],
+   [
+    "CNBC",
+    "20 Dec",
+    "https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html",
+    "Senate approves AI chip export control bills amid Nvidia scandal, sends to House"
+   ],
+   [
+    "India Today",
+    "20 Dec",
+    "https://www.indiatoday.in/world/us-news/story/us-senate-passes-3-bills-to-tighten-china-chip-exports-in-wake-of-nvidia-scandal-3065574-2026-12-21?utm_source=rss",
+    "US Senate passes 3 bills to tighten China chip exports in wake of Nvidia scandal"
+   ],
+   [
+    "TechCrunch",
+    "20 Dec",
+    "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
+    "US Senate passes new chip export controls"
+   ]
+  ],
+  "defense-bill-fails-despite-six-decade-streak": [
+   [
+    "The Hill",
+    "19 Dec",
+    "https://thehill.com/homenews/senate/6292324-senate-skinny-ndaa-traction/",
+    "‘Skinny NDAA’ gains traction, but key senators demand vote on full $1.15T defense bill"
+   ],
+   [
+    "MyNorthwest",
+    "20 Dec",
+    "https://mynorthwest.com/national/defense-bill-fails-to-advance-despite-a-six-decade-streak-of-passage-in-congress/4314251",
+    "Defense bill fails to advance despite a six-decade streak of passage in Congress"
+   ],
+   [
+    "Politico",
+    "20 Dec",
+    "https://www.politico.com/news/2026/12/20/senate-final-votes-2026-01222122",
+    "Senate wraps up votes for the year, leaving defense bill behind"
+   ],
+   [
+    "The Straits Times",
+    "20 Dec",
+    "https://www.straitstimes.com/world/united-states/us-senate-blocks-defence-policy-bill-approves-renewal-of-key-surveillance-law",
+    "US Senate blocks defence policy Bill, approves renewal of key surveillance law"
+   ],
+   [
+    "The West Australian",
+    "20 Dec",
+    "https://thewest.com.au/politics/law-and-order/us-senate-blocks-1-trillion-defence-policy-bill-c-23324325",
+    "US Senate blocks $1 trillion defence policy bill"
+   ],
+   [
+    "Investing.com",
+    "20 Dec",
+    "https://www.investing.com/news/economy-news/us-senate-blocks-115-trillion-defense-bill-approves-surveillance-renewal-5096963",
+    "U.S. Senate blocks $1.15 trillion defense bill, approves surveillance renewal"
+   ],
+   [
+    "Political Wire",
+    "20 Dec",
+    "https://politicalwire.com/2026/12/20/defense-bill-stalls-in-senate/",
+    "Defense Bill Stalls in Senate"
+   ],
+   [
+    "Toledo Blade",
+    "20 Dec",
+    "https://www.toledoblade.com/news/nation/2026/12/20/defense-bill-fails-to-advance-despite-a-six-decade-streak-of-passage-in-congress/stories/20261220088",
+    "Defense bill fails to advance despite a six-decade streak of passage in Congress"
+   ],
+   [
+    "Colorado Springs Gazette",
+    "20 Dec",
+    "https://gazette.com/2026/12/20/defense-bill-fails-despite-six-decade-streak-of-passage-in-congress/",
+    "Defense bill fails despite six-decade streak of passage in Congress"
+   ],
+   [
+    "Ukrainska Pravda",
+    "20 Dec",
+    "https://www.pravda.com.ua/eng/news/2026/12/20/8068626/",
+    "US Senate fails to advance defence bill that includes military aid for Ukraine"
+   ],
+   [
+    "RedState",
+    "20 Dec",
+    "https://redstate.com/nick-arama/2026/12/20/dems-get-a-dangerous-win-in-blocking-the-defense-bill-doesnt-pass-for-first-time-in-65-years-n2210667",
+    "Dems Score Dangerous 'Win' As They Block Defense Bill, Threaten 65-Year Streak"
+   ],
+   [
+    "ABC News (US)",
+    "20 Dec",
+    "https://abcnews.com/Politics/sen-jack-reed-critical-issues-addressed-after-senate/story?id=139071938",
+    "Sen. Reed says 'critical issues' need to be addressed after Senate fails to pass NDAA"
+   ],
+   [
+    "PBS NewsHour",
+    "20 Dec",
+    "https://www.pbs.org/newshour/politics/defense-bill-fails-to-advance-despite-a-six-decade-streak-of-passage-in-congress",
+    "Defense bill fails to advance despite a six-decade streak of passage in Congress"
+   ],
+   [
+    "The Hindu",
+    "20 Dec",
+    "https://www.thehindu.com/news/international/defence-bill-fails-to-advance-despite-a-six-decade-streak-of-passage-in-congress/article71838950.ece",
+    "Defence bill fails to advance despite a six-decade streak of passage in Congress"
+   ],
+   [
+    "The New York Times",
+    "20 Dec",
+    "https://www.nytimes.com/2026/12/20/us/politics/senate-defense-bill-fisa-iran.html",
+    "Senate Blocks $1.15 Trillion Defense Bill, Threatening to End Six-Decade Streak"
+   ],
+   [
+    "Fortune",
+    "20 Dec",
+    "https://fortune.com/2026/12/20/pete-hegseth-pentagon-budget-congress-ndaa-defense-authorization-act-military-pay-raises-trump-battleship/",
+    "For the first time ever, Congress may fail to pass a defense bill—stalling Hegseth’s $1 trillion budget, military pay hikes, and Trump’s battleship"
+   ],
+   [
+    "Legal Insurrection",
+    "20 Dec",
+    "https://legalinsurrection.com/2026/12/senate-democrats-block-ndaa-end-65-year-streak/?utm_source=rss&utm_medium=rss&utm_campaign=senate-democrats-block-ndaa-end-65-year-streak",
+    "Senate Democrats Block NDAA, End 65-Year Streak"
+   ],
+   [
+    "Washington Examiner",
+    "20 Dec",
+    "https://www.washingtonexaminer.com/news/senate/4840965/pentagon-reluctant-meet-democrats-defense-bill-kennedy/",
+    "Pentagon was ‘reluctant’ to meet with Democrats on failed defense bill, Kennedy says"
+   ],
+   [
+    "Al Jazeera English",
+    "20 Dec",
+    "https://www.aljazeera.com/news/2026/12/20/us-senate-fails-to-pass-defence-policy-budget-maybe-breaking-65-year-streak?traffic_source=rss",
+    "US Senate fails to pass defence policy budget maybe breaking 65-year streak"
+   ],
+   [
+    "We Got This Covered",
+    "20 Dec",
+    "https://wegotthiscovered.com/news/senate-votes-56-42-against-the-1-15-trillion-defense-policy-bill-then-the-legislations-near-certain-death-in-congress-is-revealed/",
+    "Senate votes 56-42 against the $1.15 trillion defense policy bill, then the legislation’s near-certain death in Congress is revealed"
+   ],
+   [
+    "New York Post",
+    "20 Dec",
+    "https://nypost.com/2026/12/20/us-news/senate-fails-to-pass-defense-bill-breaking-65-year-streak-running-out-of-bullets/",
+    "Senate fails to pass defense bill, breaking 65-year streak as lawmakers head home for holidays: ‘Running out of bullets’"
+   ]
+  ],
+  "watch-spacex-launch-starship-flight-16-megarocket": [
+   [
+    "Space.com",
+    "19 Dec",
+    "https://www.space.com/space-exploration/launches-spacecraft/spacex-launching-starship-megarockets-flight-16-on-dec-20-watch-it-live",
+    "Watch SpaceX launch its Starship Flight 16 megarocket on Dec. 21 after pad abort (livestream schedule)"
+   ],
+   [
+    "The Hindu",
+    "20 Dec",
+    "https://www.thehindu.com/sci-tech/science/spacex-aims-again-for-double-catch-on-starship-rocket-launch/article71837404.ece",
+    "SpaceX aims again for double catch on Starship rocket launch"
+   ],
+   [
+    "Citizen Free Press",
+    "20 Dec",
+    "https://citizenfreepress.com/breaking/spacex-launch-in-next-90-minutes-watch-it-here/",
+    "SpaceX launch in next 30 minutes — watch it here."
+   ],
+   [
+    "India Today",
+    "20 Dec",
+    "https://www.indiatoday.in/science/story/spacex-starship-flight-16-live-stream-elon-musks-double-catch-bid-24-starlink-v3-satellite-deployment-3065551-2026-12-21?utm_source=rss",
+    "Elon Musk's SpaceX aborts Starship Super Heavy launch minutes before liftoff"
+   ],
+   [
+    "Seeking Alpha",
+    "20 Dec",
+    "https://seekingalpha.com/news/4684877-spacex-scrubs-starship-flight-16-after-ground-system-propellant-leak?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+    "SpaceX scrubs Starship Flight 16 after ground system propellant leak"
+   ],
+   [
+    "CNA",
+    "20 Dec",
+    "https://www.channelnewsasia.com/business/spacex-postpones-starship-test-flight-over-launchpad-issue-6728371",
+    "SpaceX postpones Starship test flight over launchpad issue"
+   ],
+   [
+    "KFGO - 790 AM - Fargo",
+    "20 Dec",
+    "https://kfgo.com/2026/12/20/spacex-postpones-starship-test-flight-over-launchpad-issue/",
+    "SpaceX postpones Starship test flight over launchpad issue"
+   ],
+   [
+    "Hindustan Times",
+    "20 Dec",
+    "https://www.hindustantimes.com/world-news/us-news/spacex-postpones-sunday-launch-of-starship-test-flight-after-ground-side-issue-101797800546503.html",
+    "SpaceX postpones Sunday launch of Starship test flight after ground-side issue"
+   ],
+   [
+    "Investing.com",
+    "20 Dec",
+    "https://www.investing.com/news/stock-market-news/spacex-postpones-starship-test-flight-over-launchpad-issue-5097251",
+    "SpaceX postpones Starship test flight over launchpad issue"
+   ],
+   [
+    "Winnipeg Free Press",
+    "20 Dec",
+    "https://www.winnipegfreepress.com/arts-and-life/life/sci-tech/2026/12/20/fuel-leak-halts-launch-countdown-for-spacexs-super-sized-starship",
+    "Fuel leak halts launch countdown for SpaceX’s super-sized Starship"
+   ],
+   [
+    "CityNews Vancouver",
+    "20 Dec",
+    "https://vancouver.citynews.ca/2026/12/20/fuel-leak-halts-launch-countdown-for-spacexs-super-sized-starship/",
+    "Fuel leak halts launch countdown for SpaceX’s super-sized Starship"
+   ],
+   [
+    "Bloomberg",
+    "20 Dec",
+    "https://www.bloomberg.com/news/articles/2026-12-20/spacex-delays-starship-flight-due-to-weather-launchpad-glitches",
+    "SpaceX Delays Starship Flight Due to Weather, Launchpad Glitches"
+   ],
+   [
+    "Washington's Top News (WTOP)",
+    "20 Dec",
+    "https://wtop.com/national/2026/12/fuel-leak-halts-launch-countdown-for-spacexs-super-sized-starship/",
+    "Fuel leak halts launch countdown for SpaceX’s super-sized Starship"
+   ],
+   [
+    "CNBC",
+    "20 Dec",
+    "https://www.cnbc.com/2026/12/20/spacex-elon-musk-starship-test-flight.html",
+    "SpaceX aborts test flight of Starship, largest rocket ever flown"
+   ]
+  ],
+  "senate-passes-resolution-banning-sexual-relationships-between": [
+   [
+    "Political Wire",
+    "19 Dec",
+    "https://politicalwire.com/2026/12/19/democrats-to-ban-sexual-relationships-with-staff/",
+    "Democrats to Ban Sexual Relationships with Staff"
+   ],
+   [
+    "MyNorthwest",
+    "20 Dec",
+    "https://mynorthwest.com/national/a-new-rule-bans-sexual-relations-between-us-senators-and-staff/4314253",
+    "A new rule bans sexual relations between US senators and staff"
+   ],
+   [
+    "The Straits Times",
+    "20 Dec",
+    "https://www.straitstimes.com/world/united-states/a-new-rule-bans-sexual-relations-between-us-senators-and-staff",
+    "A new rule bans sexual relations between US senators and staff"
+   ],
+   [
+    "The Hindu",
+    "20 Dec",
+    "https://www.thehindu.com/news/international/a-new-rule-bans-sexual-relations-between-us-senators-and-staff/article71837864.ece",
+    "A new rule bans sexual relations between U.S. senators and staff"
+   ],
+   [
+    "Hindustan Times",
+    "20 Dec",
+    "https://www.hindustantimes.com/world-news/us-news/us-senate-amends-rules-to-prohibit-senators-from-having-sexual-relations-with-staff-101797762710364.html",
+    "US Senate amends rules to prohibit senators from having sexual relations with staff"
+   ],
+   [
+    "WFLA - Tampa Bay",
+    "20 Dec",
+    "https://www.wfla.com/news/national/a-new-rule-bans-sexual-relations-between-us-senators-and-staff/",
+    "A new rule bans sexual relations between US senators and staff"
+   ],
+   [
+    "The Hill",
+    "20 Dec",
+    "https://thehill.com/homenews/senate/6293219-senate-bans-staff-relationships/",
+    "Senate passes resolution banning sexual relationships between senators, staff"
+   ],
+   [
+    "Washington Examiner",
+    "20 Dec",
+    "https://www.washingtonexaminer.com/news/senate/4840920/senate-ban-sexual-relationships-senators-staff/",
+    "Senate votes to ban sexual relationships between senators and staff"
+   ],
+   [
+    "PBS NewsHour",
+    "20 Dec",
+    "https://www.pbs.org/newshour/politics/a-new-rule-bans-sexual-relations-between-u-s-senators-and-staff",
+    "A new rule bans sexual relations between U.S. senators and staff"
+   ],
+   [
+    "RTÉ News",
+    "20 Dec",
+    "https://www.rte.ie/news/world/2026/1220/1603571-us-senate-bans-relations-senators/",
+    "US senators banned from sexual relations with staff"
+   ],
+   [
+    "Investing.com",
+    "20 Dec",
+    "https://www.investing.com/news/economy-news/us-senate-bans-sexual-relations-between-members-and-staff-5097111",
+    "US Senate bans sexual relations between members and staff"
+   ],
+   [
+    "The West Australian",
+    "20 Dec",
+    "https://thewest.com.au/politics/us-senate-bans-sexual-relations-between-members-staff-c-23324996",
+    "US Senate bans sexual relations between members, staff"
+   ],
+   [
+    "India Today",
+    "20 Dec",
+    "https://www.indiatoday.in/world/us-news/story/us-senate-bans-sexual-relationships-between-senators-and-staff-after-scandals-3065571-2026-12-21?utm_source=rss",
+    "US Senate bans sexual relationships between senators and staff after scandals"
+   ],
+   [
+    "Off The Press",
+    "20 Dec",
+    "https://offthepress.com/r/196139?c=rss",
+    "Senate passes resolution banning sexual relations between senators and staff members"
+   ]
+  ],
+  "ships-hit-drones-off-romanias-black-sea": [
+   [
+    "Politico Europe",
+    "19 Dec",
+    "https://www.politico.eu/article/three-ships-hit-by-drones-black-sea-coast-romania/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+    "Three ships hit by drones off Romania’s Black Sea coast"
+   ],
+   [
+    "Euractiv",
+    "19 Dec",
+    "https://www.rapporteur.com/news/romania-accuses-russia-over-black-sea-drone-attacks-on-ships/",
+    "EU’s Costa accuses Russia over Black Sea drone attacks"
+   ],
+   [
+    "Al-Monitor",
+    "19 Dec",
+    "https://www.al-monitor.com/originals/2026/12/romanian-president-blames-russia-drone-strikes-ships-black-sea",
+    "Romanian president blames Russia for drone strikes on ships in the Black Sea"
+   ],
+   [
+    "RTÉ News",
+    "19 Dec",
+    "https://www.rte.ie/news/world/2026/1219/1603506-romania-russia-drones/",
+    "Romania blames Russia for strikes on ships in Black Sea"
+   ],
+   [
+    "The Hindu",
+    "19 Dec",
+    "https://www.thehindu.com/news/international/romanian-president-blames-russia-for-drone-attacks-against-3-ships-in-black-sea/article71836070.ece",
+    "Romanian President blames Russia for drone attacks against 3 ships in Black Sea"
    ],
    [
     "BBC News",
-    "18 Dec",
-    "https://www.bbc.co.uk/news/articles/cqn0d03ywprro?at_medium=RSS&at_campaign=rss",
-    "Burnham seems determined to scrap the Lords - but can he deliver?"
+    "19 Dec",
+    "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
+    "Romania accuses Russia of attacking three cargo ships in Nato country's waters"
    ],
    [
-    "i News",
-    "18 Dec",
-    "https://inews.co.uk/news/palace-privately-warned-no10-of-kings-anger-over-lords-plan-4992421",
-    "Palace privately warned No 10 of King’s anger over Lords plan"
+    "Fox News",
+    "19 Dec",
+    "https://www.foxnews.com/world/romanian-president-blames-russia-black-sea-drone-strikes-warns-wider-war-europe",
+    "Romanian president blames Russia for Black Sea drone strikes, warns of wider war against Europe"
    ],
+   [
+    "The West Australian",
+    "20 Dec",
+    "https://thewest.com.au/news/conflict/romania-blames-russia-for-drone-attacks-on-three-ships-c-23323926",
+    "Romania blames Russia for drone attacks on three ships"
+   ],
+   [
+    "CBS News",
+    "20 Dec",
+    "https://www.cbsnews.com/news/romania-russia-drone-ship-f16-interception-nato-war/",
+    "Romania accuses Russia of attacking its ships, shoots down drone"
+   ],
+   [
+    "France 24",
+    "20 Dec",
+    "https://www.france24.com/en/romanian-president-blames-russia-for-drone-attacks-on-3-ships-in-black-sea",
+    "Romanian president blames Russia for drone attacks on 3 ships in Black Sea"
+   ],
+   [
+    "Daily Mail",
+    "20 Dec",
+    "https://www.dailymail.com/news/article-16382673/Romanian-shoots-Russian-drone-Black-Sea.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+    "Romania says there is 'no doubt' Russia is attacking cargo ships after three vessels targeted and as one of its fighter jets downs drone over Black Sea"
+   ],
+   [
+    "Global News",
+    "20 Dec",
+    "https://globalnews.ca/news/12200408/romania-russia-drone-attacks-reaction/",
+    "Canada, EU condemn Russia for drone strikes on 3 ships in Romanian waters"
+   ]
+  ],
+  "killed-vehicle-explosion-near-irans-capital": [
+   [
+    "The Express Tribune",
+    "20 Dec",
+    "https://tribune.com.pk/story/2646505/four-tankers-on-fire-in-strait-of-hormuz-after-explosions-iran-state-media-says",
+    "Two killed in vehicle explosion near Iran's capital"
+   ],
+   [
+    "The Jerusalem Post",
+    "20 Dec",
+    "https://www.jpost.com/middle-east/iran-news/article-918762",
+    "Iranian media alleges assassination after 'senior expert' killed in car blast near Tehran - report"
+   ],
+   [
+    "The Straits Times",
+    "20 Dec",
+    "https://www.straitstimes.com/world/middle-east/two-killed-in-vehicle-explosion-near-irans-capital",
+    "Two killed in vehicle explosion near Iran's capital"
+   ],
+   [
+    "The Hindu",
+    "20 Dec",
+    "https://www.thehindu.com/news/international/two-killed-in-vehicle-explosion-near-irans-tehran-probe-on/article71838151.ece",
+    "Two killed in vehicle explosion near Iran's Tehran; probe on"
+   ],
+   [
+    "The Sun",
+    "20 Dec",
+    "https://www.thesun.co.uk/news/41460323/car-bombs-rock-iran-dead-assassination-fears/",
+    "Car bomb rips through Iranian city leaving ‘multiple dead’ – sparking fears of assassination"
+   ],
+   [
+    "Haaretz",
+    "20 Dec",
+    "https://www.haaretz.com/middle-east-news/2026-12-20/ty-article/two-killed-in-vehicle-explosion-west-of-tehran-report-says/000001a2-93a3-d329-a1a6-bbabffbb0000",
+    "Report: Nuclear technology company expert killed in car explosion near Tehran"
+   ],
+   [
+    "Iran International",
+    "20 Dec",
+    "https://www.iranintl.com/en/202612206529",
+    "Car blast near Tehran kills tech firm manager in suspected assassination"
+   ],
+   [
+    "Jewish News Syndicate",
+    "20 Dec",
+    "https://www.jns.org/news/world/irgc-linked-outlet-blast-that-killed-iranian-tech-specialist-near-tehran-had-security-dimension",
+    "IRGC-linked outlet: Blast that killed Iranian tech specialist near Tehran had 'security dimension'"
+   ]
+  ],
+  "woman-60-dies-horror-attack-seaside-town": [
+   [
+    "Wales Online",
+    "20 Dec",
+    "https://www.walesonline.co.uk/news/wales-news/murder-investigation-launched-after-death-35081429",
+    "Murder investigation launched after death of woman in Welsh coastal town"
+   ],
+   [
+    "North Wales Live",
+    "20 Dec",
+    "https://www.dailypost.co.uk/news/north-wales-news/two-women-arrested-suspicion-murder-35081447",
+    "Two women arrested on suspicion of murder after death of woman"
+   ],
+   [
+    "The Sun",
+    "20 Dec",
+    "https://www.thesun.co.uk/news/41461840/woman-dies-seaside-attack-murder-arrests/",
+    "Woman, 60, dies after horror ‘attack’ at UK seaside town – as two women arrested on suspicion of murder"
+   ],
+   [
+    "Daily Express",
+    "20 Dec",
+    "https://www.express.co.uk/news/uk/2275744/horror-uk-seaside-town-woman-attack",
+    "Horror in UK seaside town as woman, 60, dies after ‘attack’ - two women arrested"
+   ],
+   [
+    "GB News",
+    "20 Dec",
+    "https://www.gbnews.com/news/wales-news-woman-dies-penmaenmawr",
+    "Woman dies after 'attack' in British seaside town as two arrested on murder suspicion"
+   ],
+   [
+    "Daily Mail",
+    "20 Dec",
+    "https://www.dailymail.com/news/article-16383785/woman-60-murdered-seaside-town-police-arrest-two-women.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+    "Woman, 60, 'murdered' in seaside town as police arrest two other women in connection"
+   ]
+  ],
+  "israeli-forces-kill-11-hamas-accuses-eisenkot": [
+   [
+    "Al-Monitor",
+    "19 Dec",
+    "https://www.al-monitor.com/originals/2026/12/israeli-forces-kill-11-hamas-accuses-eisenkot-blatant-disregard-gaza-ceasefire",
+    "Israeli forces kill 11 as Hamas accuses Eisenkot of 'blatant disregard' for Gaza ceasefire"
+   ],
+   [
+    "RTÉ News",
+    "19 Dec",
+    "https://www.rte.ie/news/middle-east/2026/1219/1603498-israel-gaza/",
+    "Hamas says Eisenkot has 'blatant disregard' for ceasefire"
+   ],
+   [
+    "Hindustan Times",
+    "20 Dec",
+    "https://www.hindustantimes.com/world-news/israeli-forces-kill-11-as-hamas-accuses-eisenkot-of-blatant-disregard-for-gaza-ceasefire-101797735013023.html",
+    "Israeli forces kill 11 as Hamas accuses Eisenkot of 'blatant disregard' for Gaza ceasefire"
+   ],
+   [
+    "The Straits Times",
+    "20 Dec",
+    "https://www.straitstimes.com/world/middle-east/israeli-forces-kill-11-as-hamas-accuses-eisenkot-of-blatant-disregard-for-gaza-ceasefire",
+    "Israeli forces kill 11 as Hamas accuses Eisenkot of ‘blatant disregard’ for Gaza ceasefire"
+   ],
+   [
+    "Middle East Eye",
+    "20 Dec",
+    "https://www.middleeasteye.net/live-blog/live-blog-update/hamas-accuses-eisenkot-violating-gaza-board-peace-commitments",
+    "Hamas accuses Eisenkot of violating Gaza Board of Peace commitments"
+   ],
+   [
+    "The Hindu",
+    "20 Dec",
+    "https://www.thehindu.com/news/international/hamas-accuses-eisenkot-of-blatant-disregard-for-gaza-ceasefire/article71835314.ece",
+    "Hamas accuses Eisenkot of ‘blatant disregard’ for Gaza ceasefire"
+   ],
+   [
+    "Times of Malta",
+    "20 Dec",
+    "https://timesofmalta.com/article/israel-kills-11-palestine-accuses-eisenkot-blatant-disregard-gaza.1138856",
+    "Israel kills 11 as Palestine accuses Eisenkot of 'blatant disregard' for Gaza"
+   ]
+  ],
+  "pope-welcomes-christmas-initiatives-cuba-prisoner-release": [
+   [
+    "The Straits Times",
+    "20 Dec",
+    "https://www.straitstimes.com/world/europe/pope-welcomes-christmas-ceasefires-for-ukraine-urges-just-and-lasting-peace",
+    "Pope welcomes Christmas ceasefires for Ukraine, urges 'just and lasting peace'"
+   ],
+   [
+    "CityNews Toronto",
+    "20 Dec",
+    "https://toronto.citynews.ca/2026/12/20/pope-welcomes-christmas-initiatives-of-cuba-prisoner-release-and-russia-ceasefire-in-ukraine/",
+    "Pope welcomes Christmas initiatives of Cuba prisoner release and Russia ceasefire in Ukraine"
+   ],
+   [
+    "NPR",
+    "20 Dec",
+    "https://www.npr.org/2026/12/20/g-s1-160583/pope-welcomes-christmas-initiatives-of-cuba-prisoner-release-and-ceasefire-in-ukraine",
+    "Pope welcomes Christmas initiatives of Cuba prisoner release and ceasefire in Ukraine"
+   ],
+   [
+    "Fox News",
+    "20 Dec",
+    "https://www.foxnews.com/world/pope-welcomes-christmas-ceasefire-ukraine-cuba-prisoner-release-pre-holiday-address",
+    "Pope welcomes Christmas ceasefire in Ukraine, Cuba prisoner release in pre-holiday address"
+   ]
+  ],
+  "openai-faces-harsher-demands-lenders-ft": [
+   [
+    "Financial Times",
+    "20 Dec",
+    "https://www.ft.com/content/ca2618e0-3e14-4aa2-b29b-42dc787a4a4f?syn-25a6b1a6=1",
+    "OpenAI faces harsher demands from lenders as doubts about its future grow"
+   ],
+   [
+    "The Express Tribune",
+    "20 Dec",
+    "https://tribune.com.pk/story/2646549/openai-faces-harsher-demands-from-lenders-ft-reports",
+    "OpenAI faces harsher demands from lenders, FT reports"
+   ],
+   [
+    "Hindustan Times",
+    "20 Dec",
+    "https://www.hindustantimes.com/world-news/us-news/openai-faces-stricter-loan-terms-as-lenders-raise-concerns-over-its-finances-and-600-billion-ai-spending-plans-report-101797771846481.html",
+    "OpenAI faces stricter loan terms as lenders raise concerns over its finances and $600 billion AI spending plans: Report"
+   ],
+   [
+    "The Decoder",
+    "20 Dec",
+    "https://the-decoder.com/nervous-lenders-are-reportedly-closing-the-door-on-five-year-loans-for-openai/",
+    "Nervous lenders are reportedly closing the door on five-year loans for OpenAI"
+   ]
+  ],
+  "police-courts-crack-down-frances-pre-christmas": [
    [
     "The Guardian",
-    "18 Dec",
-    "https://www.theguardian.com/politics/live/2026/dec/18/andy-burnham-house-of-lords-reform-king-charles-buckingham-palace-10-year-plan-latest-news-updates",
-    "UK politics: ‘I sent 10-year plan to the king in advance,’ says Burnham – as it happened"
+    "19 Dec",
+    "https://www.theguardian.com/world/2026/dec/19/police-courts-crack-down-on-france-pre-christmas-protests",
+    "Police and courts crack down on France’s pre-Christmas protests"
    ],
+   [
+    "Fox News",
+    "20 Dec",
+    "https://www.foxnews.com/world/france-arrests-hundreds-protesters-70000-officers-deployed-manage-pre-christmas-unrest",
+    "France arrests hundreds of protesters as 70,000 officers deployed to manage pre-Christmas unrest"
+   ],
+   [
+    "Taipei Times",
+    "21 Dec",
+    "https://www.taipeitimes.com/News/world/archives/2026/12/21/2003869853",
+    "French police crack down on pre-Christmas unrest"
+   ]
+  ],
+  "burnham-condemns-government-insiders-attacking-king-lords": [
    [
     "RTÉ News",
     "19 Dec",
@@ -1418,28 +2252,22 @@
     "UK PM says leaks against Charles must stop amid Lords row"
    ],
    [
+    "i News",
+    "19 Dec",
+    "https://inews.co.uk/news/politics/burnham-scrap-lords-unravel-insiders-4992446",
+    "Why Burnham’s plan to scrap Lords is set to unravel, according to insiders"
+   ],
+   [
+    "The Guardian",
+    "19 Dec",
+    "https://www.theguardian.com/politics/2026/dec/19/burnham-kings-comments-abolish-house-of-lords",
+    "Burnham ‘welcomes’ king’s comments on plans to abolish House of Lords"
+   ],
+   [
     "Sky News",
     "19 Dec",
     "https://news.sky.com/story/burnham-defends-plans-to-abolish-house-of-lords-as-rift-with-palace-denied-13625580",
     "PM says 'unauthorised briefings' against King over plans to scrap Lords must 'stop immediately'"
-   ],
-   [
-    "Evening Standard",
-    "19 Dec",
-    "https://www.standard.co.uk/news/politics/andy-burnham-britain-buckingham-palace-house-of-lords-prime-minister-b1309610.html",
-    "Burnham locked in dispute with the King over abolishing House of Lords"
-   ],
-   [
-    "Daily Express",
-    "19 Dec",
-    "https://www.express.co.uk/news/politics/2275587/kemi-badenoch-demands-andy-burnham",
-    "Kemi Badenoch demands Andy Burnham sack Labour insider briefing against King Charles"
-   ],
-   [
-    "Guido Fawkes",
-    "19 Dec",
-    "https://order-order.com/2026/12/19/tories-demand-leak-inquiry-after-government-briefings-viciously-attack-the-king/",
-    "Tories Demand Leak Inquiry After Government Briefings Viciously Attack the King"
    ],
    [
     "Daily Mirror",
@@ -1454,542 +2282,70 @@
     "Burnham condemns government insiders attacking King over Lords intervention"
    ],
    [
-    "Taipei Times",
+    "Evening Standard",
     "20 Dec",
-    "https://www.taipeitimes.com/News/sport/archives/2026/12/20/2003869781",
-    "Kings top"
+    "https://www.standard.co.uk/news/politics/andy-burnham-king-b1309673.html",
+    "PM condemns unauthorised briefings against King over Lords plan"
    ],
    [
-    "Financial Times",
+    "Daily Express",
     "20 Dec",
-    "https://www.ft.com/content/5fbc4104-a691-45ed-ae7e-5d66e549d841?syn-25a6b1a6=1",
-    "Burnham seeks to heal rift with King over House of Lords abolition"
+    "https://www.express.co.uk/news/politics/2275665/andy-burnham-king-house-of-lords",
+    "Andy Burnham forced to slap down extraordinary attacks on King from his own government"
+   ],
+   [
+    "HuffPost UK",
+    "20 Dec",
+    "https://www.huffingtonpost.co.uk/entry/andy-burnham-labour-backlash-house-of-lords_uk_6b277ac3e4b01efa929878ae",
+    "Andy Burnham Hit By Labour Backlash Over Plan To Axe House Of Lords"
    ],
    [
     "The Straits Times",
     "20 Dec",
     "https://www.straitstimes.com/world/europe/british-pm-burnham-demands-end-to-attacks-on-king-charles-over-house-of-lords-reform",
     "British PM Burnham demands end to attacks on King Charles over House of Lords reform"
-   ]
-  ],
-  "key-differences-between-dune-part-film-frank": [
-   [
-    "Scientific American",
-    "18 Dec",
-    "https://www.scientificamerican.com/article/desert-exoplanets-like-arrakis-in-dune-are-more-common-than-you-might-think/",
-    "Desert exoplanets like Arrakis in Dune are more common than you might think"
-   ],
-   [
-    "Popular Mechanics",
-    "18 Dec",
-    "https://www.popularmechanics.com/culture/a74732754/dune-predicted-our-ai-future/",
-    "In <i><em>Dune</em></i>, Frank Herbert Predicted Our AI Future. But the Scariest Part Isn’t the Machines—It’s Us."
-   ],
-   [
-    "Time",
-    "18 Dec",
-    "https://time.com/article/2026/12/18/dune-part-three-ending-explained/",
-    "Breaking Down the Poignant Ending of Dune: Part Three"
-   ],
-   [
-    "Space.com",
-    "18 Dec",
-    "https://www.space.com/entertainment/space-movies-shows/dune-part-three-vs-dune-messiah-the-5-biggest-changes-between-the-movie-and-the-book",
-    "'Dune: Part Three' vs 'Dune: Messiah': The 5 biggest changes between the movie and the book"
-   ],
-   [
-    "Slate",
-    "19 Dec",
-    "https://slate.com/culture/2026/12/dune-part-3-movie-zendaya-florence-pugh-anya-taylor-joy-rebecca-ferguson.html?via=rss",
-    "The <em>Dune </em>Movies Were Improved by One Big Change. <em>Part Three </em>Abandons It Completely."
-   ],
-   [
-    "Wired",
-    "19 Dec",
-    "https://www.wired.com/story/dune-ai-weapons-warfare/",
-    "The ‘Dune’ Universe Hates AI Weapons. We All Should"
-   ],
-   [
-    "Ars Technica",
-    "19 Dec",
-    "https://arstechnica.com/culture/2026/12/review-with-dune-part-iii-we-have-a-sci-fi-trilogy-for-the-ages/",
-    "Review: With Dune Part III, we have a sci-fi trilogy for the ages"
-   ],
-   [
-    "HuffPost UK",
-    "20 Dec",
-    "https://www.huffingtonpost.co.uk/entry/dunne-part-three-movie-vs-book-differences_uk_6b2002d0e4b0a3b641e9065a",
-    "11 Biggest Differences Between Dune: Part Three And The Original Book"
-   ]
-  ],
-  "stat-claude-conjectures-some-very-weird-biology": [
-   [
-    "Decrypt",
-    "18 Dec",
-    "https://decrypt.co/385368/morning-minute-anthropic-offers-100m-to-test-claudes-biology-ideas",
-    "Morning Minute: Anthropic Offers $100M to Test Claude’s Biology Ideas"
-   ],
-   [
-    "STAT",
-    "18 Dec",
-    "https://www.statnews.com/2026/12/18/biotech-news-claude-conjectures-some-very-weird-biology/?utm_campaign=rss",
-    "STAT+: Claude ‘conjectures’ some very weird biology"
-   ],
-   [
-    "Ars Technica",
-    "18 Dec",
-    "https://arstechnica.com/science/2026/12/anthropic-wants-to-solve-biology-it-needs-scientists-help/",
-    "Anthropic wants to solve biology. It needs scientists’ help."
-   ],
-   [
-    "New Scientist",
-    "18 Dec",
-    "https://www.newscientist.com/article/2605591-claude-conjectures-have-nothing-to-do-with-the-big-problems-in-biology/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
-    "Claude conjectures have nothing to do with the big problems in biology"
-   ]
-  ],
-  "cyber-attack-affects-australias-home-affairs-department": [
-   [
-    "Bloomberg",
-    "19 Dec",
-    "https://www.bloomberg.com/news/articles/2026-12-19/australia-s-home-affairs-unit-hacked-in-non-stop-wave-of-attacks",
-    "Australia’s Home Affairs Unit Hacked in Non-Stop Wave of Attacks"
-   ],
-   [
-    "The West Australian",
-    "19 Dec",
-    "https://thewest.com.au/news/govt-mp-questions-how-much-data-needs-to-be-collected-by-companies-as-deeply-disturbing-cyber-crisis-continues-aldi-latest-victim-c-23323170",
-    "Department of Home Affairs hit by ‘cyber incident’ amid retailer attacks across Australia"
    ],
    [
     "Daily Mail",
     "20 Dec",
-    "https://www.dailymail.com/news/article-16382981/department-home-affairs-cyber-incident-online-services-offline.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-    "Australia's national security department rocked by fresh cyber incident as Woolworths reveals latest Christmas stock shortage update"
+    "https://www.dailymail.com/news/article-16382485/Labours-civil-war-King-PM-ministers-Charles-Lords-abolition.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+    "Labour's civil war over King: No 10 in crisis as PM forced to slap down 'ministers' who criticised Charles for voicing concern about Lords abolition"
    ],
    [
-    "Hindustan Times",
+    "The Hindu",
     "20 Dec",
-    "https://www.hindustantimes.com/world-news/australias-department-of-home-affairs-hit-in-fresh-wave-of-cyberattacks-101797732979059.html",
-    "Australia's department of home affairs hit in fresh wave of cyberattacks"
+    "https://www.thehindu.com/news/international/uk-pm-says-briefings-against-king-over-lords-must-stop-immediately/article71837843.ece",
+    "U.K. PM says briefings against King over Lords must ‘stop immediately’"
    ],
    [
-    "CNA",
+    "Bloomberg",
     "20 Dec",
-    "https://www.channelnewsasia.com/world/cyberattack-online-services-australia-home-affairs-department-6727676",
-    "Cyberattack hits online services at Australia’s Home Affairs Department"
+    "https://www.bloomberg.com/news/articles/2026-12-20/uk-s-burnham-signals-he-may-compromise-on-house-of-lords-reform",
+    "UK’s Burnham Signals He May Compromise on House of Lords Reform"
    ],
    [
-    "Al Jazeera English",
+    "The Sun",
     "20 Dec",
-    "https://www.aljazeera.com/video/newsfeed/2026/12/20/australias-department-of-home-affairs-hit-by-cyberattack?traffic_source=rss",
-    "Australia’s Department of Home Affairs hit by cyberattack"
+    "https://www.thesun.co.uk/news/41461646/burnham-lords-palace-row-king-charles/",
+    "Andy Burnham told to FIRE any Minister caught attacking King Charles over plan to axe Lords"
    ],
    [
-    "Investing.com",
+    "GB News",
     "20 Dec",
-    "https://www.investing.com/news/economy-news/australias-home-affairs-department-hit-as-nationwide-cyberattacks-intensify-5096791",
-    "Australia’s Home Affairs department hit as nationwide cyberattacks intensify"
-   ],
-   [
-    "Sky News",
-    "20 Dec",
-    "https://news.sky.com/story/australias-department-for-national-security-hit-by-cyber-attack-13625974",
-    "Australia's department for national security hit by cyber attack"
-   ],
-   [
-    "The Guardian",
-    "20 Dec",
-    "https://www.theguardian.com/australia-news/2026/dec/20/home-affairs-aldi-kmart-among-latest-affected-by-cyber-attacks-as-australia-braces-for-more",
-    "Home affairs, Aldi, Kmart among latest affected by cyber-attacks as Australia braces for more"
+    "https://www.gbnews.com/politics/downing-street-king-charles-rift-andy-burnham-house-of-lords",
+    "Downing Street ‘not concerned’ by potential rift with King Charles"
    ],
    [
     "BBC News",
     "20 Dec",
-    "https://www.bbc.co.uk/news/articles/cqp8686d0k52o?at_medium=RSS&at_campaign=rss",
-    "Australia's Home Affairs department hit in latest wave of cyber-attacks"
+    "https://www.bbc.co.uk/news/articles/cwdr1rvyz3n7o?at_medium=RSS&at_campaign=rss",
+    "Briefings against King over Lords plan must stop, says No 10"
    ],
    [
-    "Times of Malta",
+    "Financial Times",
     "20 Dec",
-    "https://timesofmalta.com/article/cyber-attack-hits-australia-home-affairs-department.1138855",
-    "Cyber attack hits Australia's Home Affairs department"
-   ],
-   [
-    "Sydney Morning Herald",
-    "20 Dec",
-    "https://www.smh.com.au/national/hackers-hit-department-of-home-affairs-20261220-p61ntk.html?ref=rss&utm_medium=rss&utm_source=rss_feed",
-    "Hackers hit Department of Home Affairs"
-   ],
-   [
-    "The Age",
-    "20 Dec",
-    "https://www.theage.com.au/national/hackers-hit-department-of-home-affairs-20261220-p61ntk.html?ref=rss&utm_medium=rss&utm_source=rss_feed",
-    "Hackers hit Department of Home Affairs"
-   ],
-   [
-    "Euronews",
-    "20 Dec",
-    "https://www.euronews.com/2026/12/20/australias-home-affairs-department-hit-by-cyberattack",
-    "Australia's home affairs department hit by cyberattack"
-   ]
-  ],
-  "hezbollah-stages-largest-ever-anti-government-protests": [
-   [
-    "Euronews",
-    "18 Dec",
-    "https://www.euronews.com/video/2026/12/18/fire-breaks-out-near-lebanese-government-hq-as-hezbollah-supporters-protest-in-beirut",
-    "Fire breaks out near Lebanese government HQ as Hezbollah supporters protest in Beirut"
-   ],
-   [
-    "The New York Times",
-    "19 Dec",
-    "https://www.nytimes.com/video/world/middleeast/100000011333583/hezbollah-demonstrations-shut-down-beirut-streets.html",
-    "Hezbollah Demonstrations Shut Down Beirut Streets"
-   ],
-   [
-    "Hindustan Times",
-    "20 Dec",
-    "https://www.hindustantimes.com/world-news/us-news/hezbollah-supporters-set-for-show-of-force-in-major-beirut-rally-101797729541851.html",
-    "Hezbollah supporters set for show of force in major Beirut rally"
-   ],
-   [
-    "France 24",
-    "20 Dec",
-    "https://www.france24.com/en/middle-east/20261220-hezbollah-steps-up-beirut-protests-with-rally-near-lebanese-pm-s-office",
-    "Hezbollah stages largest ever anti-government protests as 75,000 supporters rally in Beirut"
-   ],
-   [
-    "Al-Monitor",
-    "20 Dec",
-    "https://www.al-monitor.com/originals/2026/12/hezbollah-gathers-show-force-major-beirut-rally",
-    "Hezbollah gathers for show of force in major Beirut rally"
-   ],
-   [
-    "Washington's Top News (WTOP)",
-    "20 Dec",
-    "https://wtop.com/world/2026/12/hezbollah-supporters-stream-into-beirut-in-biggest-anti-government-protest-in-weeks/",
-    "Hezbollah supporters stream into Beirut in biggest anti-government protest in weeks"
-   ],
-   [
-    "The West Australian",
-    "20 Dec",
-    "https://thewest.com.au/news/world/hezbollah-supporters-stage-huge-protest-in-beirut-c-23324370",
-    "Hezbollah supporters stage huge protest in Beirut"
-   ],
-   [
-    "The Straits Times",
-    "20 Dec",
-    "https://www.straitstimes.com/world/middle-east/hezbollah-stages-largest-anti-government-rally-yet-in-beirut",
-    "Hezbollah stages largest anti-government rally yet in Beirut"
-   ]
-  ],
-  "bibles-babies-borders-bullets-hegseth-lays-vision": [
-   [
-    "The Hill",
-    "18 Dec",
-    "https://thehill.com/policy/defense/6290445-hegseth-orders-military-oath-god/",
-    "Hegseth orders officials to include ‘so help me God’ in military oaths"
-   ],
-   [
-    "WGN News",
-    "18 Dec",
-    "https://wgntv.com/news/hegseth-orders-officials-to-include-so-help-me-god-in-military-oaths/",
-    "Hegseth orders officials to include 'so help me God' in military oaths"
-   ],
-   [
-    "The Hindu",
-    "19 Dec",
-    "https://www.thehindu.com/news/international/bibles-babies-borders-and-bullets-hegseths-campaign-style-speech-at-americafest/article71832823.ece",
-    "‘Bibles, babies, borders and bullets’: Hegseth’s campaign-style speech at AmericaFest"
-   ],
-   [
-    "American Wire News",
-    "19 Dec",
-    "https://americanwirenews.com/four-bs-hegseth-defines-core-pillars-to-defending-america-at-amfest-2026/",
-    "‘Four B’s’: Hegseth defines ‘core pillars’ to defending America at AmFest 2026"
-   ],
-   [
-    "BizPac Review",
-    "19 Dec",
-    "https://www.bizpacreview.com/2026/12/19/four-bs-hegseth-defines-core-pillars-to-defending-america-at-amfest-2026-1671849/",
-    "‘Four B’s’: Hegseth defines ‘core pillars’ to defending America at AmFest 2026"
-   ],
-   [
-    "Hindustan Times",
-    "19 Dec",
-    "https://www.hindustantimes.com/world-news/us-news/so-help-me-god-pete-hegseth-orders-mandatory-religious-phrase-in-us-military-oaths-sparks-free-speech-concerns-101797692964577.html",
-    "‘So help me God’: Pete Hegseth orders mandatory religious phrase in US military oaths, sparks free speech concerns"
-   ],
-   [
-    "Military.com",
-    "19 Dec",
-    "https://www.military.com/video/bibles-babies-borders-and-bullets-hegseth-s-campaign-style-speech-at-americafest",
-    "'Bibles, Babies, Borders and Bullets': Hegseth's Campaign-Style Speech at AmericaFest"
-   ],
-   [
-    "Citizen Free Press",
-    "19 Dec",
-    "https://citizenfreepress.com/breaking/pete-hegseth-speech-is-excellent/",
-    "Pete Hegseth speech is excellent."
-   ],
-   [
-    "Time",
-    "19 Dec",
-    "https://time.com/article/2026/12/19/-bibles-babies-borders-and-bullets-hegseth-lays-out-his-vision-for-america-without-mentioning-iran/",
-    "‘Bibles, Babies, Borders, and Bullets': Hegseth Lays Out His Vision for America Without Mentioning Iran"
-   ]
-  ],
-  "japan-issues-long-megaquake-advisory-earthquake-off": [
-   [
-    "End Time Headlines",
-    "18 Dec",
-    "https://endtimeheadlines.org/2026/12/powerful-7-2-magnitude-earthquake-strikes-off-japan-triggering-tsunami-warning/",
-    "Powerful 7.2-magnitude earthquake strikes off Japan triggering tsunami warning"
-   ],
-   [
-    "The Hindu",
-    "18 Dec",
-    "https://www.thehindu.com/news/international/japan-warns-of-possible-major-earthquake-after-magnitude-72-quake-off-hokkaido/article71832802.ece",
-    "Japan warns of possible major earthquake after magnitude 7.2 quake off Hokkaido"
-   ],
-   [
-    "South China Morning Post",
-    "19 Dec",
-    "https://www.scmp.com/news/asia/east-asia/article/3378690/japan-issues-week-long-megaquake-advisory-after-earthquake-hokkaido",
-    "Japan issues week-long ‘megaquake’ advisory after earthquake off Hokkaido"
-   ],
-   [
-    "GB News",
-    "19 Dec",
-    "https://www.gbnews.com/news/japan-earthquake-urgent-megaquake-warning-issued-millions",
-    "Urgent 'megaquake' warning issued to millions in Japan after 7.4-magnitude earthquake sparks tsunami fears"
-   ],
-   [
-    "Daily Mirror",
-    "20 Dec",
-    "https://www.mirror.co.uk/news/world-news/japan-earthquake-tsunami-hokkaido-russia-37992227",
-    "Tsunami alert as 7.2-mag earthquake strikes Japan's Hokkaido and Russia's Kuril Islands"
-   ]
-  ],
-  "minnesota-legislature-removes-easter-2027-calendar-names": [
-   [
-    "The Post Millennial",
-    "18 Dec",
-    "https://thepostmillennial.com/news/minnesota-adds-muslim-holiday-eid-to-official-calendar-easter-now-just-a-legislative-break",
-    "Minnesota keeps Muslim holiday Eid on official calendar—Easter now just a ‘legislative break’"
-   ],
-   [
-    "Citizen Free Press",
-    "19 Dec",
-    "https://citizenfreepress.com/breaking/minnesota-democrats-remove-easter-from-state-calendar-while-adding-ramadan/",
-    "Minnesota Democrats remove Easter from state calendar — while adding Ramadan."
-   ],
-   [
-    "American Wire News",
-    "19 Dec",
-    "https://americanwirenews.com/anti-christian-bias-minnesota-dems-remove-easter-from-2027-calendar-recognize-eid-and-passover/",
-    "Anti-Christian bias? Minnesota Dems remove Easter from 2027 calendar, recognize Eid and Passover"
-   ],
-   [
-    "BizPac Review",
-    "19 Dec",
-    "https://www.bizpacreview.com/2026/12/19/anti-christian-bias-minnesota-dems-remove-easter-from-2027-calendar-recognize-eid-and-passover-1671924/",
-    "Anti-Christian bias? Minnesota Dems remove Easter from 2027 calendar, recognize Eid and Passover"
-   ],
-   [
-    "Dallas Express",
-    "19 Dec",
-    "https://dallasexpress.com/national/minnesota-drops-easter-from-legislative-calendar-but-names-muslim-and-jewish-holidays/",
-    "Minnesota Drops ‘Easter’ From Legislative Calendar But Names Muslim And Jewish Holidays"
-   ],
-   [
-    "KSTP-TV",
-    "20 Dec",
-    "https://kstp.com/kstp-news/top-news/lawmakers-change-legislative-break-names-after-pushback/",
-    "Lawmakers change legislative break names after pushback"
-   ]
-  ],
-  "rotherham-grooming-gangs-forced-child-victims-dig": [
-   [
-    "Channel 4 News",
-    "18 Dec",
-    "https://www.channel4.com/news/rotherham-whistleblower-accuses-police-of-trying-to-silence-her",
-    "Rotherham whistleblower accuses police of trying to silence her"
-   ],
-   [
-    "New Statesman",
-    "19 Dec",
-    "https://www.newstatesman.com/politics/uk-politics/2026/12/the-shadow-hanging-over-the-grooming-gangs-inquiry",
-    "The shadow hanging over the grooming gangs inquiry"
-   ],
-   [
-    "GB News",
-    "19 Dec",
-    "https://www.gbnews.com/news/grooming-gangs-rotherham-child-victims-dig-graves-inquiry-told",
-    "Rotherham grooming gangs forced child victims to 'dig their own graves', inquiry told"
-   ],
-   [
-    "India Today",
-    "20 Dec",
-    "https://www.indiatoday.in/world/uk-news/story/grooming-gangs-held-children-gunpoint-forced-them-dig-their-own-graves-uk-whistleblower-alleges-torture-horrifying-details-3065228-2026-12-20?utm_source=rss",
-    "Made to dig own graves: Horrifying details in UK grooming gang probe"
-   ]
-  ],
-  "mounting-evidence-confirms-young-peoples-fears-ai": [
-   [
-    "The Express Tribune",
-    "19 Dec",
-    "https://tribune.com.pk/story/2646379/young-people-fear-ai-is-taking-their-jobs-mounting-evidence-suggests-theyre-right",
-    "Young people fear AI is taking their jobs. Mounting evidence suggests they're right"
-   ],
-   [
-    "End Time Headlines",
-    "19 Dec",
-    "https://endtimeheadlines.org/2026/12/mounting-evidence-confirms-young-peoples-fears-of-ai-taking-their-jobs/",
-    "Mounting evidence confirms young people’s fears of AI taking their jobs"
-   ],
-   [
-    "Japan Times",
-    "19 Dec",
-    "https://www.japantimes.co.jp/business/2026/12/20/tech/young-ai-jobs/",
-    "Young people fear AI is taking their jobs. Mounting evidence suggests they’re right."
-   ],
-   [
-    "Taipei Times",
-    "20 Dec",
-    "https://www.taipeitimes.com/News/biz/archives/2026/12/20/2003869763",
-    "Youth fear AI is taking jobs, evidence suggests they are right"
-   ]
-  ],
-  "google-launches-gemini-helium-faster-efficient-model": [
-   [
-    "9to5Mac",
-    "18 Dec",
-    "https://9to5google.com/2026/12/18/gemini-helium/",
-    "Google announces ‘Gemini Helium’ to replace one-month-old Hydrogen"
-   ],
-   [
-    "Ars Technica",
-    "18 Dec",
-    "https://arstechnica.com/ai/2026/12/google-drops-ai-version-numbers-announces-gemini-helium-as-new-lightweight-option/",
-    "Gemini Helium is available today, replacing the month-old Gemini 4 Hydrogen"
-   ],
-   [
-    "Digital Trends",
-    "18 Dec",
-    "https://www.digitaltrends.com/cool-tech/googles-new-gemini-helium-leads-its-class-on-benchmarks/",
-    "Google just launched Gemini Helium, and the value math is getting wild"
-   ],
-   [
-    "CNBC",
-    "18 Dec",
-    "https://www.cnbc.com/2026/12/18/google-gemini-helium-ai-model.html",
-    "Google launches Gemini Helium AI model that can cut coding costs"
-   ],
-   [
-    "Android Authority",
-    "18 Dec",
-    "https://www.androidauthority.com/google-introduces-gemini-helium-3748410/",
-    "Google introduces Gemini Helium, the faster and more efficient model replacing Hydrogen"
-   ],
-   [
-    "SiliconANGLE",
-    "19 Dec",
-    "https://siliconangle.com/2026/12/18/foundation-friday-google-openai-and-meta-release-new-ai-models/",
-    "Foundation Friday: Google, OpenAI and Meta release new AI models"
-   ]
-  ],
-  "trumps-grip-republicans-weakened-epstein-veto": [
-   [
-    "Political Wire",
-    "18 Dec",
-    "https://politicalwire.com/2026/12/18/new-epstein-law-immediately-tests-justice-department/",
-    "New Epstein Law Immediately Tests Justice Department"
-   ],
-   [
-    "Benzinga",
-    "18 Dec",
-    "https://www.benzinga.com/markets/prediction-markets/26/12/64289590/trump-impeachment-odds-stock-market-epstein-files-veto",
-    "Trump's Impeachment Odds Top 50% After Epstein Veto Defeat: The Last 3 Times, Stocks Did Something Surprising"
-   ],
-   [
-    "The Hill",
-    "18 Dec",
-    "https://thehill.com/homenews/administration/6290102-tulsi-gabbard-backs-override-of-trumps-epstein-veto/",
-    "Tulsi Gabbard backs override of Trump’s Epstein veto"
-   ],
-   [
-    "Legal Insurrection",
-    "18 Dec",
-    "https://legalinsurrection.com/2026/12/epstein-victims-sue-doj-following-congressional-override-of-trumps-veto/?utm_source=rss&utm_medium=rss&utm_campaign=epstein-victims-sue-doj-following-congressional-override-of-trumps-veto",
-    "Epstein Victims Sue DOJ Following Congressional Override of Trump’s Veto"
-   ],
-   [
-    "American Wire News",
-    "18 Dec",
-    "https://americanwirenews.com/tulsi-gabbard-backs-epstein-veto-override-calls-out-two-tier-justice/",
-    "Tulsi Gabbard backs Epstein veto override, calls out ‘two-tier’ justice"
-   ],
-   [
-    "DW News",
-    "18 Dec",
-    "https://www.dw.com/en/what-will-happen-to-epstein-files-after-congress-overrides-trump-veto/a-80264884?maca=en-rss-en-world-4025-xml-mrss",
-    "What will happen to Epstein files after Congress overrides Trump veto?"
-   ],
-   [
-    "Channel 4 News",
-    "18 Dec",
-    "https://www.channel4.com/news/trumps-epstein-files-veto-appalling-says-survivor",
-    "Trump’s Epstein files veto ‘appalling’ says survivor"
-   ],
-   [
-    "Reason",
-    "18 Dec",
-    "https://reason.com/volokh/2026/12/18/a-second-epstein-disclosure-law-is-on-the-books-can-it-be-enforced/",
-    "A Second Epstein Disclosure Law Is on the Books; Can It Be Enforced?"
-   ],
-   [
-    "PBS NewsHour",
-    "18 Dec",
-    "https://www.pbs.org/newshour/show/brooks-and-capehart-the-political-consequences-of-trumps-epstein-files-veto",
-    "Brooks and Capehart the political consequences of Trump's Epstein files veto"
-   ],
-   [
-    "The Citizen",
-    "19 Dec",
-    "https://www.citizen.co.za/news/news-world/trumps-grip-on-republicans-weakened-by-epstein-veto/",
-    "Trump’s grip on Republicans weakened by Epstein veto"
-   ],
-   [
-    "MercoPress",
-    "19 Dec",
-    "https://en.mercopress.com/2026/12/19/release-of-new-epstein-files-faces-long-legal-battle-despite-veto-override?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
-    "Release of new Epstein files faces long legal battle despite veto override"
-   ],
-   [
-    "Taipei Times",
-    "20 Dec",
-    "https://www.taipeitimes.com/News/world/archives/2026/12/20/2003869804",
-    "Trump’s grip on Republicans weakened by Epstein veto"
-   ],
-   [
-    "HuffPost UK",
-    "20 Dec",
-    "https://www.huffingtonpost.co.uk/entry/internet-field-day-trump-aide-epstein-veto_uk_6b276c6ee4b01efa92987008",
-    "Internet Has A Field Day With Trump Aide’s Head-Scratching Epstein Veto Explanation"
-   ],
-   [
-    "Daily Mail",
-    "20 Dec",
-    "https://www.dailymail.com/news/article-16383035/Steven-Cheung-Trump-veto-Epstein.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-    "White House communications director Steven Cheung claims Trump's veto of Epstein Bill was 'very brave' despite bipartisan disapproval"
-   ],
-   [
-    "We Got This Covered",
-    "20 Dec",
-    "https://wegotthiscovered.com/news/congress-overturns-trumps-epstein-veto-but-outgoing-white-house-communications-director-believes-the-president-did-a-very-brave-thing/",
-    "Congress overturns Trump’s Epstein veto, but outgoing White House Communications Director believes the president did ‘a very brave thing’"
+    "https://www.ft.com/content/5fbc4104-a691-45ed-ae7e-5d66e549d841?syn-25a6b1a6=1",
+    "Burnham orders inquiry to find source of briefing against King Charles"
    ]
   ],
   "trump-administration-moves-send-israel-nearly-7": [
@@ -2024,12 +2380,6 @@
     "Trump administration advances nearly $7 billion in arms sales to Israel"
    ],
    [
-    "Jewish News Syndicate",
-    "19 Dec",
-    "https://www.jns.org/news/u-s-news/washington-pushes-forward-7-billion-arms-sales-to-israel-before-eisenkot-visit",
-    "Washington pushes forward $7 billion arms sales to Israel before Eisenkot visit"
-   ],
-   [
     "The Hill",
     "19 Dec",
     "https://thehill.com/homenews/senate/6292644-shaheen-criticizes-israel-weapons-sales/",
@@ -2040,12 +2390,6 @@
     "19 Dec",
     "https://www.theguardian.com/us-news/2026/dec/19/trump-israel-weapons",
     "Trump administration reportedly moves to send Israel $7bn in offensive weapons"
-   ],
-   [
-    "Hindustan Times",
-    "19 Dec",
-    "https://www.hindustantimes.com/world-news/us-news/trump-administration-floats-7-8-billion-israel-arms-package-democrats-push-back-101797696349475.html",
-    "Trump administration floats $7.8 billion Israel arms package, Democrats push back"
    ],
    [
     "Legal Insurrection",
@@ -2060,105 +2404,99 @@
     "Trump administration moves to send Israel nearly $7 billion in arms, officials say"
    ],
    [
-    "Japan Times",
-    "19 Dec",
-    "https://www.japantimes.co.jp/news/2026/12/20/world/politics/trump-israel-us-arms-deal/",
-    "Trump administration moves to send Israel nearly $7 billion in arms"
-   ],
-   [
-    "Greek Reporter",
+    "The Express Tribune",
     "20 Dec",
-    "https://greekreporter.com/2026/12/20/us-arms-sales-israel-congress-objections/",
-    "US Advances Nearly $7 Billion in Arms Sales to Israel Despite Congressional Objections"
+    "https://tribune.com.pk/story/2646513/us-house-speaker-designate-jeffries-opposes-trump-administrations-arms-sales-to-israel",
+    "US House speaker-designate Jeffries opposes Trump administration’s arms sales to Israel"
    ],
    [
     "7NEWS",
     "20 Dec",
     "https://7news.com.au/news/world/donald-trumps-administration-moves-for-arms-worth-billions-to-be-sent-to-israel-c-23323325",
     "Donald Trump’s administration moves for arms worth billions to be sent to Israel"
+   ],
+   [
+    "Hindustan Times",
+    "20 Dec",
+    "https://www.hindustantimes.com/world-news/trump-advances-usd-7-billion-israel-arms-sale-ahead-of-meeting-with-new-pm-gadi-eisenkot-despite-democrat-objections-101797744908574.html",
+    "Trump advances $7 billion Israel arms sale ahead of meeting with new PM Gadi Eisenkot despite Democrat objections"
+   ],
+   [
+    "The New American",
+    "20 Dec",
+    "https://thenewamerican.com/us/politics/foreign-policy/trump-advances-7-billion-in-arms-transfers-to-israel-over-congressional-objections/",
+    "Trump Advances $7 Billion in Arms Transfers to Israel Over Congressional Objections"
    ]
   ],
-  "nearly-13m-raised-slain-nyc-chef-jacky": [
+  "cyber-attack-affects-australias-home-affairs-department": [
    [
-    "The Federalist",
-    "18 Dec",
-    "https://thefederalist.com/2026/12/18/jacky-liangs-murder-deserves-a-racial-reckoning/?utm_source=rss&utm_medium=rss&utm_campaign=jacky-liangs-murder-deserves-a-racial-reckoning",
-    "Jacky Liang’s Murder Deserves A Racial Reckoning"
-   ],
-   [
-    "Citizen Free Press",
-    "18 Dec",
-    "https://citizenfreepress.com/breaking/watch-live-funeral-service-for-jacky-liang/",
-    "Watch Live | Funeral service for Jacky Liang."
-   ],
-   [
-    "American Wire News",
-    "18 Dec",
-    "https://americanwirenews.com/aoc-may-look-at-attending-jacky-liangs-funeral-if-logistics-allow/",
-    "AOC ‘may look at’ attending Jacky Liang’s funeral – if ‘logistics’ allow"
-   ],
-   [
-    "China Digital Times",
-    "18 Dec",
-    "https://chinadigitaltimes.net/2026/12/translations-on-the-death-of-new-york-city-chef-jacky-liang-jiecai-if-you-can-act-take-action-if-you-can-speak-speak-out/",
-    "Translations on the Death of New York City Chef “Jacky” Liang Jiecai: “If You Can Act, Take Action; If You Can Speak, Speak Out.”"
-   ],
-   [
-    "WANE - Fort Wayne News",
-    "18 Dec",
-    "https://www.wane.com/top-stories/mourners-gather-to-honor-slain-chef-jacky-liang-at-brooklyn-funeral-speakers-to-address-public/",
-    "'We are all Jacky': New York City gathers to mourn and remember chef Jacky Liang"
-   ],
-   [
-    "The Guardian US",
-    "18 Dec",
-    "https://www.theguardian.com/us-news/video/2026/dec/18/new-york-officials-pay-tribute-at-funeral-held-for-jacky-liang-video",
-    "New York officials pay tribute at funeral held for Jacky Liang – video"
-   ],
-   [
-    "WFLA - Tampa Bay",
-    "18 Dec",
-    "https://www.wfla.com/news/national/mourners-gather-to-honor-slain-chef-jacky-liang-at-brooklyn-funeral-speakers-to-address-public/",
-    "'We are all Jacky': New York City gathers to mourn and remember chef Jacky Liang"
-   ],
-   [
-    "WGN News",
-    "18 Dec",
-    "https://wgntv.com/news/we-are-all-jacky-new-york-city-gathers-to-mourn-and-remember-chef-jacky-liang/",
-    "'We are all Jacky': New York City gathers to mourn and remember chef Jacky Liang"
-   ],
-   [
-    "The Hindu",
+    "Bloomberg",
     "19 Dec",
-    "https://www.thehindu.com/news/international/mourners-say-goodbye-to-chinese-chef-killed-in-new-york-subway-station/article71834423.ece",
-    "Mourners say goodbye to Chinese chef killed in New York subway station"
+    "https://www.bloomberg.com/news/articles/2026-12-19/australia-s-home-affairs-unit-hacked-in-non-stop-wave-of-attacks",
+    "Australia’s Home Affairs Unit Hacked in Non-Stop Wave of Attacks"
    ],
    [
-    "Fox News",
-    "19 Dec",
-    "https://www.foxnews.com/world/k-pop-superstars-bts-mourn-slain-nyc-chef-outrage-subway-beating-goes-global",
-    "K-pop superstars BTS mourn slain NYC chef as outrage over subway beating goes global"
+    "Hindustan Times",
+    "20 Dec",
+    "https://www.hindustantimes.com/world-news/australias-department-of-home-affairs-hit-in-fresh-wave-of-cyberattacks-101797732979059.html",
+    "Australia's department of home affairs hit in fresh wave of cyberattacks"
    ],
    [
-    "BizPac Review",
-    "19 Dec",
-    "https://www.bizpacreview.com/2026/12/19/nearly-13m-raised-for-slain-nyc-chef-jacky-liangs-family-in-gofundmes-biggest-2026-drive-1671922/",
-    "Nearly $13M raised for slain NYC chef Jacky Liang’s family in GoFundMe’s biggest 2026 drive"
+    "Investing.com",
+    "20 Dec",
+    "https://www.investing.com/news/economy-news/australias-home-affairs-department-hit-as-nationwide-cyberattacks-intensify-5096791",
+    "Australia’s Home Affairs department hit as nationwide cyberattacks intensify"
    ],
    [
-    "Daily Mail",
-    "19 Dec",
-    "https://www.dailymail.com/news/article-16382023/NYC-teen-arrests-skyrocket-Jacky-Liang.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-    "Teen arrests skyrocket to highest level in years in woke NYC as country reels from chef murder on subway"
+    "Sky News",
+    "20 Dec",
+    "https://news.sky.com/story/australias-department-for-national-security-hit-by-cyber-attack-13625974",
+    "Australia's department for national security hit by cyber attack"
+   ],
+   [
+    "BBC News",
+    "20 Dec",
+    "https://www.bbc.co.uk/news/articles/cqp8686d0k52o?at_medium=RSS&at_campaign=rss",
+    "Australia's Home Affairs department hit in latest wave of cyber-attacks"
+   ],
+   [
+    "Euronews",
+    "20 Dec",
+    "https://www.euronews.com/2026/12/20/australias-home-affairs-department-hit-by-cyberattack",
+    "Australia's home affairs department hit by cyberattack"
+   ],
+   [
+    "The Express Tribune",
+    "20 Dec",
+    "https://tribune.com.pk/story/2646551/australias-home-affairs-hit-by-cyber-attack-on-online-services",
+    "Australia's Home Affairs hit by cyber attack on online services"
+   ],
+   [
+    "The Next Web",
+    "20 Dec",
+    "https://thenextweb.com/news/cyberattacks-this-week-home-affairs-quest-1password",
+    "Australia’s Home Affairs is hacked as a week of cyberattacks ends"
+   ],
+   [
+    "The Globe and Mail",
+    "20 Dec",
+    "https://www.theglobeandmail.com/business/article-australia-home-affairs-cyberattack-hack/",
+    "Australia’s Department of Home Affairs responds to cyberattack on online services"
    ],
    [
     "Taipei Times",
-    "20 Dec",
-    "https://www.taipeitimes.com/News/world/archives/2026/12/20/2003869799",
-    "Family, officials mourn Chinese chef killed in NYC subway"
+    "21 Dec",
+    "https://www.taipeitimes.com/News/front/archives/2026/12/21/2003869827",
+    "Cyberattack strikes Australia’s Home Affairs department"
    ]
   ],
   "trump-threatens-withdraw-u-troops-south-korea": [
+   [
+    "Yonhap",
+    "18 Dec",
+    "https://en.yna.co.kr/view/AEN20261219001400315",
+    "(URGENT) Trump calls trade with S. Korea 'unfair,' says Seoul needs to pay more for defense"
+   ],
    [
     "The Hindu",
     "18 Dec",
@@ -2184,12 +2522,6 @@
     "Trump ties future of US troops in South Korea to trade deficit"
    ],
    [
-    "CNBC",
-    "19 Dec",
-    "https://www.cnbc.com/2026/12/19/trump-presses-south-korea-on-trade-gap-troop-costs-at-summit.html",
-    "Trump presses South Korea on trade gap, troop costs at summit"
-   ],
-   [
     "Euronews",
     "19 Dec",
     "https://www.euronews.com/2026/12/19/trump-threatens-to-withdraw-us-troops-from-south-korea-over-trade-and-defence-costs",
@@ -2202,126 +2534,24 @@
     "Trump threatens to pull US troops from South Korea over trade and military costs"
    ],
    [
-    "Military.com",
-    "19 Dec",
-    "https://www.military.com/video/trump-threatens-to-pull-us-troops-from-south-korea-unless-trade-deal-is-reached",
-    "Trump Threatens to Pull US Troops from South Korea Unless Trade Deal Is Reached"
-   ]
-  ],
-  "dhs-vows-prosecution-activists-projection-ice-agent": [
-   [
-    "Hindustan Times",
-    "19 Dec",
-    "https://www.hindustantimes.com/world-news/us-news/us-homeland-security-condemns-noose-image-targeting-ice-agents-in-los-angeles-vows-to-hunt-down-those-responsible-101797687216849.html",
-    "US Homeland Security condemns noose image targeting ICE agents in Los Angeles, vows to 'hunt down those responsible'"
-   ],
-   [
-    "American Wire News",
-    "19 Dec",
-    "https://americanwirenews.com/dhs-vows-prosecution-over-activists-projection-of-ice-agent-hanging-from-a-noose/",
-    "DHS vows prosecution over activists’ projection of ICE agent hanging from a noose"
-   ],
-   [
-    "BizPac Review",
-    "19 Dec",
-    "https://www.bizpacreview.com/2026/12/19/dhs-vows-prosecution-over-activists-projection-of-ice-agent-hanging-from-a-noose-1671915/",
-    "DHS vows prosecution over activists’ projection of ICE agent hanging from a noose"
-   ],
-   [
-    "Dallas Express",
-    "19 Dec",
-    "https://dallasexpress.com/national/dhs-vows-to-pursue-prosecution-over-los-angeles-projection-depicting-ice-officer-hanging/",
-    "DHS Vows To ‘Hunt Down’ Those Behind L.A. Projection Of Hanging ICE Officer"
-   ],
-   [
-    "Legal Insurrection",
-    "19 Dec",
-    "https://legalinsurrection.com/2026/12/anti-ice-protesters-project-image-of-agent-hanging-from-a-noose-on-building-in-los-angeles/?utm_source=rss&utm_medium=rss&utm_campaign=anti-ice-protesters-project-image-of-agent-hanging-from-a-noose-on-building-in-los-angeles",
-    "Anti-ICE Protesters Project Image of Agent Hanging From a Noose on Building in Los Angeles"
-   ],
-   [
-    "Off The Press",
+    "Al Jazeera English",
     "20 Dec",
-    "https://offthepress.com/r/195934?c=rss",
-    "Homeland Security vows to 'hunt down' agitators behind anti-ICE imagery on Los Angeles building"
-   ]
-  ],
-  "amazon-taps-zipline-deliver-some-ultrafast-orders": [
-   [
-    "Popular Science",
-    "18 Dec",
-    "https://www.popsci.com/technology/drone-delivery-air-traffic-control-safety/",
-    "Future delivery drones will need their own air-traffic control"
-   ],
-   [
-    "GeekWire",
-    "18 Dec",
-    "https://www.geekwire.com/2026/amazon-taps-zipline-to-deliver-some-ultrafast-orders-by-drone/",
-    "Amazon taps Zipline to deliver some ultrafast orders by drone"
-   ],
-   [
-    "CNBC",
-    "18 Dec",
-    "https://www.cnbc.com/2026/12/18/amazon-signs-deal-with-rival-zipline-to-boost-drone-deliveries.html",
-    "Amazon signs deal with rival Zipline to boost drone deliveries"
-   ],
-   [
-    "The Next Web",
-    "18 Dec",
-    "https://thenextweb.com/news/amazon-zipline-drone-delivery-amazon-now-2027",
-    "Amazon will use Zipline’s drones for 30-minute deliveries from 2027"
-   ],
-   [
-    "WANE - Fort Wayne News",
-    "18 Dec",
-    "https://www.wane.com/top-stories/amazons-drone-delivery-has-taken-off-in-fort-wayne/",
-    "Amazon's drone delivery has taken off in Fort Wayne"
-   ],
-   [
-    "Slashdot",
-    "19 Dec",
-    "https://tech.slashdot.org/story/26/12/19/0444218/expanding-its-speedy-drone-delivery-service-amazon-partners-with-zipline?utm_source=rss1.0mainlinkanon&utm_medium=feed",
-    "Expanding Its Speedy Drone Delivery Service, Amazon Partners With Zipline"
-   ]
-  ],
-  "ohio-supreme-court-upholds-ban-gender-affirming": [
-   [
-    "MyNorthwest",
-    "19 Dec",
-    "https://mynorthwest.com/national/ohio-supreme-court-upholds-state-ban-on-hormone-therapy-and-puberty-blockers-for-trans-youth/4314073",
-    "Ohio Supreme Court upholds state ban on hormone therapy and puberty blockers for trans youth"
-   ],
-   [
-    "WJW - Cleveland News",
-    "19 Dec",
-    "https://fox8.com/news/ohio-supreme-court-upholds-state-ban-on-hormone-therapy-and-puberty-blockers-for-trans-youth/",
-    "Ohio Supreme Court upholds state ban on hormone therapy and puberty blockers for trans youth"
-   ],
-   [
-    "PBS NewsHour",
-    "19 Dec",
-    "https://www.pbs.org/newshour/nation/ohio-supreme-court-upholds-state-ban-on-hormone-therapy-puberty-blockers-for-trans-youth",
-    "Ohio Supreme Court upholds state ban on hormone therapy, puberty blockers for trans youth"
-   ],
-   [
-    "WANE - Fort Wayne News",
-    "19 Dec",
-    "https://www.wane.com/top-stories/ohio-supreme-court-upholds-state-ban-on-hormone-therapy-and-puberty-blockers-for-trans-youth/",
-    "Ohio Supreme Court upholds state ban on hormone therapy and puberty blockers for trans youth"
+    "https://www.aljazeera.com/news/2026/12/20/whats-the-cost-of-us-troops-in-s-korea-why-trump-wants-seoul-to-pay-more?traffic_source=rss",
+    "What’s the cost of US troops in S Korea? Why Trump wants Seoul to pay more"
    ]
   ]
  },
  "META": {
   "editionId": "2026-12-20",
   "dateLabel": "Sunday 20 December 2026",
-  "range": "18–20 Dec",
-  "rangeLong": "18–20 December 2026",
-  "lastRun": "20 Dec 2026, 12:51",
+  "range": "18–21 Dec",
+  "rangeLong": "18–21 December 2026",
+  "lastRun": "20 Dec 2026, 22:17",
   "digest": [
-   "Burnham condemns government insiders attacking King over Lords intervention (Metro)",
-   "Tulsi Gabbard backs Epstein veto override, calls out ‘two-tier’ justice (American Wire News)",
-   "Cyber attack affects Australia's Home Affairs department and major retailers (Times of Malta)",
-   "Trump administration moves to send Israel nearly $7 billion in arms, officials say (Manchester Union leader)"
+   "Senate passes landmark college sports bill, sending it to Trump (KSTP-TV)",
+   "Chips export controls pass Senate, head to House for votes (Manchester Union leader)",
+   "Defense bill fails despite six-decade streak of passage in Congress (Colorado Springs Gazette)",
+   "Andy Burnham faces pressure to dismiss ministers attacking King Charles over House of Lords reform plans (Metro)"
   ],
   "generated": "automatic",
   "articlePolicy": "source-based-v1",
