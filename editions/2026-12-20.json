@@ -1,0 +1,2835 @@
+{
+ "TOPICS": [
+  {
+   "id": "uk",
+   "label": "UK"
+  },
+  {
+   "id": "world",
+   "label": "World"
+  },
+  {
+   "id": "science",
+   "label": "Science"
+  },
+  {
+   "id": "tech",
+   "label": "Tech"
+  },
+  {
+   "id": "business",
+   "label": "Business"
+  },
+  {
+   "id": "finance",
+   "label": "Finance"
+  }
+ ],
+ "CATS": {
+  "uk": {
+   "label": "UK news",
+   "topic": "uk"
+  },
+  "world": {
+   "label": "World news",
+   "topic": "world"
+  },
+  "science": {
+   "label": "Science",
+   "topic": "science"
+  },
+  "tech": {
+   "label": "Tech",
+   "topic": "tech"
+  },
+  "business": {
+   "label": "Business",
+   "topic": "business"
+  }
+ },
+ "CATALOG": [
+  [
+   "telegraph",
+   "The Telegraph",
+   "uk",
+   true
+  ],
+  [
+   "bbc",
+   "BBC News",
+   "uk",
+   false
+  ],
+  [
+   "guardian",
+   "The Guardian",
+   "uk",
+   false
+  ],
+  [
+   "times",
+   "The Times",
+   "uk",
+   true
+  ],
+  [
+   "independent",
+   "The Independent",
+   "uk",
+   false
+  ],
+  [
+   "sky",
+   "Sky News",
+   "uk",
+   false
+  ],
+  [
+   "reuters",
+   "Reuters",
+   "world",
+   false
+  ],
+  [
+   "ap",
+   "Associated Press",
+   "world",
+   false
+  ],
+  [
+   "nyt",
+   "The New York Times",
+   "world",
+   true
+  ],
+  [
+   "politico",
+   "Politico Europe",
+   "world",
+   false
+  ],
+  [
+   "economist",
+   "The Economist",
+   "business",
+   true
+  ],
+  [
+   "ft",
+   "Financial Times",
+   "business",
+   true
+  ],
+  [
+   "bloomberg",
+   "Bloomberg",
+   "business",
+   true
+  ],
+  [
+   "wsj",
+   "The Wall Street Journal",
+   "business",
+   true
+  ],
+  [
+   "newscientist",
+   "New Scientist",
+   "science",
+   true
+  ],
+  [
+   "naturenews",
+   "Nature News",
+   "science",
+   false
+  ],
+  [
+   "stat",
+   "STAT",
+   "science",
+   false
+  ],
+  [
+   "ars",
+   "Ars Technica",
+   "tech",
+   false
+  ],
+  [
+   "verge",
+   "The Verge",
+   "tech",
+   false
+  ],
+  [
+   "wired",
+   "Wired",
+   "tech",
+   true
+  ]
+ ],
+ "LEAN": {
+  "L": [
+   "Left",
+   "Left"
+  ],
+  "LL": [
+   "Lean left",
+   "Left-Center"
+  ],
+  "C": [
+   "Centre",
+   "Least Biased"
+  ],
+  "LR": [
+   "Lean right",
+   "Right-Center"
+  ],
+  "R": [
+   "Right",
+   "Right"
+  ],
+  "S": [
+   "Science",
+   "Pro-Science (not rated left–right)"
+  ],
+  "P": [
+   "Primary",
+   "Primary source, not a news outlet"
+  ],
+  "NR": [
+   "Unrated",
+   "No Media Bias/Fact Check rating found"
+  ],
+  "NC": [
+   "Unchecked",
+   "Rating not looked up yet"
+  ]
+ },
+ "FOLLOWED": [
+  {
+   "name": "BBC News",
+   "topic": "uk"
+  },
+  {
+   "name": "The Guardian",
+   "topic": "uk"
+  },
+  {
+   "name": "Sky News",
+   "topic": "uk"
+  },
+  {
+   "name": "The Telegraph",
+   "topic": "uk"
+  },
+  {
+   "name": "Daily Mail",
+   "topic": "uk"
+  },
+  {
+   "name": "ITV News",
+   "topic": "uk"
+  },
+  {
+   "name": "RTÉ News",
+   "topic": "uk"
+  },
+  {
+   "name": "Financial Times",
+   "topic": "finance"
+  },
+  {
+   "name": "The Economist",
+   "topic": "finance"
+  },
+  {
+   "name": "CNBC",
+   "topic": "finance"
+  },
+  {
+   "name": "City AM",
+   "topic": "finance"
+  },
+  {
+   "name": "The New York Times",
+   "topic": "world"
+  },
+  {
+   "name": "NPR",
+   "topic": "world"
+  },
+  {
+   "name": "Fox News",
+   "topic": "world"
+  },
+  {
+   "name": "Al Jazeera English",
+   "topic": "world"
+  },
+  {
+   "name": "France 24",
+   "topic": "world"
+  },
+  {
+   "name": "DW News",
+   "topic": "world"
+  },
+  {
+   "name": "Politico Europe",
+   "topic": "world"
+  },
+  {
+   "name": "Euronews",
+   "topic": "world"
+  },
+  {
+   "name": "South China Morning Post",
+   "topic": "world"
+  },
+  {
+   "name": "Nature News",
+   "topic": "science"
+  },
+  {
+   "name": "New Scientist",
+   "topic": "science"
+  },
+  {
+   "name": "ScienceDaily",
+   "topic": "science"
+  },
+  {
+   "name": "TechCrunch",
+   "topic": "tech"
+  },
+  {
+   "name": "The Verge",
+   "topic": "tech"
+  },
+  {
+   "name": "Ars Technica",
+   "topic": "tech"
+  }
+ ],
+ "STORIES": [
+  {
+   "id": "massie-pushes-shameless-epstein-file-speculation-melania",
+   "topic": "world",
+   "source": "Washington Examiner",
+   "time": "19 Dec",
+   "url": "https://www.washingtonexaminer.com/news/white-house/4840737/melania-trump-demand-massie-apologize-epstein-files-embarrassing/",
+   "headline": "Melania Trump demands apology from Rep. Thomas Massie over claims Epstein files contain embarrassing details a",
+   "summary": "Melania Trump challenged Rep. Thomas Massie to provide evidence for his claims, calling them false and accusing him of using her for political gain.",
+   "points": [],
+   "publishedLabel": "19 Dec 2026",
+   "article": [
+    "Melania Trump challenged Rep. Thomas Massie to provide evidence for his claims, calling them false and accusing him of using her for political gain. She stated, 'Your accusations and innuendo are lies, Massie,' and emphasized her public statements on the matter for months. She urged Massie to read her prior remarks and claimed he has millions of pages of files to verify his baseless claims.",
+    "Melania Trump responded angrily to Rep. Thomas Massie’s unfounded suggestion that Epstein files might contain something embarrassing about her. In a rare and sharp rebuke, she wrote on X that her public stance on the issue has been known for months. The controversy stems from President Trump’s refusal to release additional Epstein files, fueling speculation about undisclosed content."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-20T05:10:08+00:00",
+   "articleSources": [
+    {
+     "name": "Washington Examiner",
+     "url": "https://www.washingtonexaminer.com/news/white-house/4840737/melania-trump-demand-massie-apologize-epstein-files-embarrassing/"
+    },
+    {
+     "name": "Metro",
+     "url": "https://metro.co.uk/2026/12/19/melania-trump-issues-furious-response-republicans-epstein-lies-rare-outburst-29857120/"
+    }
+   ],
+   "location": {
+    "label": "Washington, D.C., USA",
+    "shortLabel": "Washington, D.C.",
+    "lat": 38.9072,
+    "lng": -77.0369
+   },
+   "image": "https://americanwirenews.com/wp-content/uploads/2026/12/sg-flotus-massie-split-1200-x-628.jpg",
+   "imageAlt": "Massie pushes shameless Epstein-file speculation about Melania Trump",
+   "imageCredit": "American Wire News"
+  },
+  {
+   "id": "secretary-marco-rubio-announces-potential-deportation-somali",
+   "topic": "world",
+   "source": "Political Wire",
+   "time": "19 Dec",
+   "url": "https://politicalwire.com/2026/12/18/rubio-clears-way-to-deport-somali-refugees/",
+   "headline": "Secretary Marco Rubio announces potential deportation of Somali refugees without permanent residence status",
+   "summary": "Secretary of State Marco Rubio has identified thousands of Somalis without permanent residence as a national security threat and may deport them, according to CBS News.",
+   "points": [],
+   "publishedLabel": "19 Dec 2026",
+   "article": [
+    "Secretary of State Marco Rubio has identified thousands of Somalis without permanent residence as a national security threat and may deport them, according to CBS News. Fox News reports that Somali refugees who have not integrated into American society face removal under a new order by Rubio.",
+    "The State Department confirmed Rubio made the decision Friday, enabling DHS to initiate removal proceedings for Somali refugees lacking lawful permanent resident status. The department noted that over 150,000 Somalis have been admitted since 1991, with about 4,400 not qualifying for Green Cards, though no exact number of affected individuals was provided. The State Department stated that Somali refugees without Green Cards present serious foreign policy risks, citing a persistent terrorist threat from Somalia’s territory, where terrorists use the region as a safe haven for planning and operations."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-20T05:15:34+00:00",
+   "articleSources": [
+    {
+     "name": "Political Wire",
+     "url": "https://politicalwire.com/2026/12/18/rubio-clears-way-to-deport-somali-refugees/"
+    },
+    {
+     "name": "MyNorthwest",
+     "url": "https://mynorthwest.com/national/rubio-determines-somali-refugees-without-permanent-residence-can-be-deported/4313830"
+    }
+   ],
+   "location": {
+    "label": "Washington, D.C., USA",
+    "shortLabel": "Washington, D.C.",
+    "lat": 38.9072,
+    "lng": -77.0369
+   },
+   "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/d5f1/live/c31d2760-fb71-11f1-ac4f-8f30bb2726a5.jpg",
+   "imageAlt": "US Secretary of State Marco Rubio raises his hand while speaking in a blue suit and red tie in front of a blue background.",
+   "imageCredit": "BBC News"
+  },
+  {
+   "id": "u-military-strike-eastern-pacific-leaves-survivors",
+   "topic": "world",
+   "source": "Washington's Top News (WTOP)",
+   "time": "20 Dec",
+   "url": "https://wtop.com/national/2026/12/3-people-survive-us-military-strike-on-alleged-drug-smuggling-vessel-in-eastern-pacific/",
+   "headline": "U.S. military strike in eastern Pacific leaves three survivors; separate strike in Caribbean kills four",
+   "summary": "The U.S. military killed four people in a strike on a drug-smuggling boat in the Caribbean Sea on Saturday.",
+   "points": [],
+   "publishedLabel": "20 Dec 2026",
+   "article": [
+    "The U.S. military killed four people in a strike on a drug-smuggling boat in the Caribbean Sea on Saturday. Since September 2025, U.S. military strikes targeting 'narco-terrorists' have killed at least 257 people. U.S. Southern Command confirmed both vessels were operating on known narco-trafficking routes with confirmed drug trade involvement.",
+    "The U.S. military’s latest strike in the eastern Pacific left three people alive, continuing its campaign against alleged drug traffickers in Latin America. Southern Command stated the vessel was on established narco-trafficking routes with confirmed intelligence linking it to drug smuggling. Southern Command activated the search-and-rescue system after the Friday strike, notifying the U.S. Coast Guard. The Coast Guard reported that the commercial vessel Polar Chile diverted to the area and found the three survivors in the water."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-20T05:22:18+00:00",
+   "articleSources": [
+    {
+     "name": "Washington's Top News (WTOP)",
+     "url": "https://wtop.com/national/2026/12/3-people-survive-us-military-strike-on-alleged-drug-smuggling-vessel-in-eastern-pacific/"
+    },
+    {
+     "name": "MyNorthwest",
+     "url": "https://mynorthwest.com/national/3-people-survive-us-military-strike-on-alleged-drug-smuggling-vessel-in-eastern-pacific/4314058"
+    }
+   ],
+   "location": {
+    "label": "Bogotá, Colombia",
+    "shortLabel": "Bogotá",
+    "lat": 4.711,
+    "lng": -74.0721
+   },
+   "image": "https://i.guim.co.uk/img/media/70490da989c7b82acc4fce94e7a1c942e39275ff/296_180_2394_1917/master/2394.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=0653a36210c7f86334947218da6bb18a",
+   "imageAlt": "U.S. military strike in eastern Pacific leaves three survivors; separate strike in Caribbean kills four",
+   "imageCredit": "The Guardian"
+  },
+  {
+   "id": "trumps-grip-republicans-weakened-epstein-veto",
+   "topic": "world",
+   "source": "The Citizen",
+   "time": "19 Dec",
+   "url": "https://www.citizen.co.za/news/news-world/trumps-grip-on-republicans-weakened-by-epstein-veto/",
+   "headline": "Trump’s grip on Republicans weakened by Epstein veto",
+   "summary": "The overwhelming congressional vote to override Trump’s veto on the Epstein files marks a significant weakening of his control over Republican lawmakers.",
+   "points": [],
+   "publishedLabel": "19 Dec 2026",
+   "article": [
+    "The overwhelming congressional vote to override Trump’s veto on the Epstein files marks a significant weakening of his control over Republican lawmakers. Republican Congressman Thomas Massie declared that Trump’s tight grip on the GOP is now broken after the override of his veto.",
+    "Congress members from both parties voted overwhelmingly to override Trump’s veto of the bill to release the Epstein files. Victims of Jeffrey Epstein are filing lawsuits against the Department of Justice over the handling of the files' release."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-20T05:25:05+00:00",
+   "articleSources": [
+    {
+     "name": "The Citizen",
+     "url": "https://www.citizen.co.za/news/news-world/trumps-grip-on-republicans-weakened-by-epstein-veto/"
+    },
+    {
+     "name": "Channel 4 News",
+     "url": "https://www.channel4.com/news/trumps-epstein-files-veto-appalling-says-survivor"
+    }
+   ],
+   "location": {
+    "label": "San Francisco Bay Area, USA",
+    "shortLabel": "California",
+    "lat": 37.4419,
+    "lng": -122.143
+   },
+   "image": "https://static.dw.com/image/74800257_6.jpg",
+   "imageAlt": "Demonstrators hold signs in support of releasing the Epstein files near a press conference at the U.S. Capitol in Washington, D.C. on November 18, 2025",
+   "imageCredit": "DW News"
+  },
+  {
+   "id": "france-deploys-70-000-police-cost-living",
+   "topic": "world",
+   "source": "CityNews Toronto",
+   "time": "19 Dec",
+   "url": "https://toronto.citynews.ca/2026/12/19/small-crowds-in-france-defy-bans-on-cost-of-living-protests-as-70000-police-are-deployed/",
+   "headline": "Small crowds in France defy bans on cost of living protests as 70,000 police are deployed",
+   "summary": "French authorities deployed 70,000 police officers and banned demonstrations in central city areas after labor unions, students, and activists called for protests over rising living costs.",
+   "points": [],
+   "publishedLabel": "19 Dec 2026",
+   "article": [
+    "French authorities deployed 70,000 police officers and banned demonstrations in central city areas after labor unions, students, and activists called for protests over rising living costs. Despite the ban, small crowds gathered in defiance, with turnout significantly lower than in past nationwide demonstrations.",
+    "Security measures were introduced following fears of renewed violence after the October 17 unrest, which damaged nearly 2,500 shops and raised concerns about public order during Christmas. Demonstrations were prohibited in central areas of Paris, Marseille, and Lyon. Police used tear gas to disperse small groups in Paris, Marseille, Bordeaux, Rennes, and Montpellier."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-20T05:25:55+00:00",
+   "articleSources": [
+    {
+     "name": "CityNews Toronto",
+     "url": "https://toronto.citynews.ca/2026/12/19/small-crowds-in-france-defy-bans-on-cost-of-living-protests-as-70000-police-are-deployed/"
+    },
+    {
+     "name": "Organiser",
+     "url": "https://organiser.org/2026/12/20/433582/international/france-deploys-70000-police-as-left-wing-unions-call-protests-city-centre-marches-banned-amid-christmas-unrest-fears/"
+    }
+   ],
+   "location": {
+    "label": "Paris, France",
+    "shortLabel": "Paris",
+    "lat": 48.8566,
+    "lng": 2.3522
+   },
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b26a38a8488-1797694346.jpg?resize=1920%2C1440",
+   "imageAlt": "French police arrest hundreds as cost-of-living protests sweep country",
+   "imageCredit": "Al Jazeera English"
+  },
+  {
+   "id": "trump-administration-moves-send-israel-nearly-7",
+   "topic": "world",
+   "source": "Manchester Union leader",
+   "time": "19 Dec",
+   "url": "https://www.unionleader.com/news/nation-world/update-2-trump-administration-moves-to-send-israel-nearly-7-billion-in-arms-officials-say-4b8d3e00",
+   "headline": "Trump administration moves to send Israel nearly $7 billion in arms, officials say",
+   "summary": "The Trump administration is pushing forward with nearly $7 billion in weapons, primarily offensive arms, for Israel, despite pushback from some senior Democrats.",
+   "points": [],
+   "publishedLabel": "19 Dec 2026",
+   "article": [
+    "The Trump administration is pushing forward with nearly $7 billion in weapons, primarily offensive arms, for Israel, despite pushback from some senior Democrats. The State Department confirmed the administration has notified Congress of 13 arms deals, valued at $7.775 billion, involving Israel, the UAE, El Salvador, and Georgia. The sales include vital military supplies to replenish Israel’s stockpiles after prolonged defense against Hamas, Hezbollah, and Iran-linked groups. The administration emphasized urgent support for a key ally, citing self-defense needs and benefits to the U.S. defense industry.",
+    "A State Department spokesperson confirmed the administration has informed Congress of 13 arms sales totaling $7.775 billion, covering Israel, the UAE, El Salvador, and Georgia."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-20T05:26:36+00:00",
+   "articleSources": [
+    {
+     "name": "Manchester Union leader",
+     "url": "https://www.unionleader.com/news/nation-world/update-2-trump-administration-moves-to-send-israel-nearly-7-billion-in-arms-officials-say-4b8d3e00"
+    },
+    {
+     "name": "Al-Monitor",
+     "url": "https://www.al-monitor.com/originals/2026/12/trump-administration-moves-send-israel-nearly-7-billion-arms-officials-say"
+    }
+   ],
+   "location": {
+    "label": "Jerusalem, Israel",
+    "shortLabel": "Israel",
+    "lat": 31.7683,
+    "lng": 35.2137
+   },
+   "image": "https://i.guim.co.uk/img/media/5fdc66cd43109f896849a03da286e2ec6e716999/456_0_4560_3648/master/4560.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=07b5cf6bc5f8d52dd1ce3e76e1048f60",
+   "imageAlt": "Trump administration moves to send Israel nearly $7 billion in arms, officials say",
+   "imageCredit": "The Guardian"
+  },
+  {
+   "id": "intelligence-attributes-serbian-explosives-factory-blast-russias",
+   "topic": "world",
+   "source": "Times of Malta",
+   "time": "19 Dec",
+   "url": "https://timesofmalta.com/article/us-believes-russia-behind-serbia-explosives-factory-blast-ny-times.1138854",
+   "headline": "US intelligence attributes Serbian explosives factory blast to Russia's GRU",
+   "summary": "US intelligence believes Russia's GRU was behind the blast at a Serbian explosives factory that killed 16 people last weekend.",
+   "points": [],
+   "publishedLabel": "19 Dec 2026",
+   "article": [
+    "US intelligence believes Russia's GRU was behind the blast at a Serbian explosives factory that killed 16 people last weekend.",
+    "US intelligence blames Russia's GRU for the explosions at a major Serbian TNT plant in Barič, one of Europe's largest TNT producers. The New York Times reports that US officials and a source familiar with the investigation confirmed the GRU's responsibility, though the officials remained anonymous. While Russian agents have long carried out sabotage and assassinations, their overall impact has historically been limited."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-20T05:27:46+00:00",
+   "articleSources": [
+    {
+     "name": "Times of Malta",
+     "url": "https://timesofmalta.com/article/us-believes-russia-behind-serbia-explosives-factory-blast-ny-times.1138854"
+    },
+    {
+     "name": "Ukrainska Pravda",
+     "url": "https://www.pravda.com.ua/eng/news/2026/12/19/8068537/"
+    }
+   ],
+   "location": {
+    "label": "Moscow, Russia",
+    "shortLabel": "Russia",
+    "lat": 55.7558,
+    "lng": 37.6173
+   },
+   "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/7944/live/23d48cf0-fc0e-11f1-857b-116d6e26972c.jpg",
+   "imageAlt": "Burnt out buildings situated around trees, with houses and a large factory noticable in the background",
+   "imageCredit": "BBC News"
+  },
+  {
+   "id": "nearly-13m-raised-slain-nyc-chef-jacky",
+   "topic": "world",
+   "source": "BizPac Review",
+   "time": "19 Dec",
+   "url": "https://www.bizpacreview.com/2026/12/19/nearly-13m-raised-for-slain-nyc-chef-jacky-liangs-family-in-gofundmes-biggest-2026-drive-1671922/",
+   "headline": "Nearly $13M raised for slain NYC chef Jacky Liang’s family in GoFundMe’s biggest 2026 drive",
+   "summary": "Chef Jacky Liang was buried, and the GoFundMe campaign set up to support his family became the largest of the year.",
+   "points": [],
+   "publishedLabel": "19 Dec 2026",
+   "article": [
+    "Chef Jacky Liang was buried, and the GoFundMe campaign set up to support his family became the largest of the year. The violent subway attack that killed Liang on Thanksgiving morning sparked national outrage and renewed discussions about anti-Asian violence in the U.S. The GoFundMe was paused on December 12 but resumed ahead of the funeral on the 18th, initiated by cousin Jiming 'Jimmy' Wu.",
+    "Over the weekend, more than 70 protests took place across the U.S. to honor chef Liang Jiecai, also known as 'Jacky,' and highlight anti-Asian hate and violence. Liang, attacked on the day before Thanksgiving by three teens on a Brooklyn subway platform, died in the hospital on December 4. The attack and its aftermath went viral on Chinese social media, where surveillance footage and images of the assault were widely shared."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-20T05:29:17+00:00",
+   "articleSources": [
+    {
+     "name": "BizPac Review",
+     "url": "https://www.bizpacreview.com/2026/12/19/nearly-13m-raised-for-slain-nyc-chef-jacky-liangs-family-in-gofundmes-biggest-2026-drive-1671922/"
+    },
+    {
+     "name": "China Digital Times",
+     "url": "https://chinadigitaltimes.net/2026/12/translations-on-the-death-of-new-york-city-chef-jacky-liang-jiecai-if-you-can-act-take-action-if-you-can-speak-speak-out/"
+    }
+   ],
+   "location": {
+    "label": "Beijing, China",
+    "shortLabel": "Beijing",
+    "lat": 39.9042,
+    "lng": 116.4074
+   },
+   "image": "https://static.foxnews.com/foxnews.com/content/uploads/2026/12/bts-tonight-show-1.jpg",
+   "imageAlt": "BTS pays tribute to slain chef Jacky Liang after Brooklyn subway attack",
+   "imageCredit": "Fox News"
+  },
+  {
+   "id": "senate-investigate-trump-led-u-war-iran",
+   "topic": "world",
+   "source": "The Express Tribune",
+   "time": "18 Dec",
+   "url": "https://tribune.com.pk/story/2646344/hormuz-shipping-comes-under-at-least-200-attacks-since-iran-war",
+   "headline": "US Senate to investigate how Trump led the U.S. into war with Iran",
+   "summary": "Senator Chris Coons, newly appointed chair of the Senate Foreign Relations Committee, said he plans to investigate how President Trump brought the U.S. into conflict with Iran.",
+   "points": [],
+   "publishedLabel": "18 Dec 2026",
+   "article": [
+    "Senator Chris Coons, newly appointed chair of the Senate Foreign Relations Committee, said he plans to investigate how President Trump brought the U.S. into conflict with Iran. Coons highlighted that during his campaign, he heard from families that rising prices of gas and groceries were blamed on the Iran war and Trump’s tariffs. Coons described the election as a foreign policy issue, emphasizing public concern over the war in Iran.",
+    "Senator Chris Coons, the new chair of the Senate Foreign Relations Committee, said he intends to examine how President Trump escalated U.S. involvement in the Iran conflict. During his campaign, Coons reported that many families attributed higher costs of gas and groceries to the Iran war and Trump’s tariff policies."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-20T05:29:54+00:00",
+   "articleSources": [
+    {
+     "name": "The Express Tribune",
+     "url": "https://tribune.com.pk/story/2646344/hormuz-shipping-comes-under-at-least-200-attacks-since-iran-war"
+    },
+    {
+     "name": "Al-Monitor",
+     "url": "https://www.al-monitor.com/originals/2026/12/exclusive-us-senate-will-probe-how-trump-took-us-war-iran-senior-lawmaker-says"
+    }
+   ],
+   "location": {
+    "label": "Tehran, Iran",
+    "shortLabel": "Iran",
+    "lat": 35.6892,
+    "lng": 51.389
+   },
+   "image": "https://image.cnbcfm.com/api/v1/image/106871103-16189416092021-04-20t175158z_1747947539_rc2tzm9iid53_rtrmadp_0_usa-senate-voting-rights.jpeg?v=1618941682&w=1920&h=1080",
+   "imageAlt": "US Senate to investigate how Trump led the U.S. into war with Iran",
+   "imageCredit": "CNBC"
+  },
+  {
+   "id": "trump-threatens-withdraw-u-troops-south-korea",
+   "topic": "world",
+   "source": "Fox News",
+   "time": "19 Dec",
+   "url": "https://www.foxnews.com/world/trump-threatens-pull-us-troops-south-korea-trade-military-costs",
+   "headline": "Trump threatens to withdraw U.S. troops from South Korea over trade surplus and military costs",
+   "summary": "President Donald Trump threatened to pull U.S. troops from South Korea unless Seoul reduces its trade surplus and pays more for military protection.",
+   "points": [],
+   "publishedLabel": "19 Dec 2026",
+   "article": [
+    "President Donald Trump threatened to pull U.S. troops from South Korea unless Seoul reduces its trade surplus and pays more for military protection. At a Mar-a-Lago meeting, Trump warned that U.S. troops could be withdrawn if no agreement is reached on trade and military costs with South Korea. Trump reiterated that without a deal, the U.S. would withdraw its troops from the Korean Peninsula, stressing the urgency of resolving the trade and defense issues.",
+    "Trump pressured South Korean President Lee Jae Myung over the trade imbalance and cost of U.S. troops, with both leaders agreeing to continue talks. Trump escalated pressure on South Korea by threatening troop withdrawal unless Seoul eliminates its trade surplus and bears more of the military cost."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-20T05:31:41+00:00",
+   "articleSources": [
+    {
+     "name": "Fox News",
+     "url": "https://www.foxnews.com/world/trump-threatens-pull-us-troops-south-korea-trade-military-costs"
+    },
+    {
+     "name": "South China Morning Post",
+     "url": "https://www.scmp.com/news/asia/east-asia/article/3378696/trump-ties-future-us-troops-south-korea-trade-deficit"
+    }
+   ],
+   "location": {
+    "label": "Seoul, South Korea",
+    "shortLabel": "Seoul",
+    "lat": 37.5665,
+    "lng": 126.978
+   },
+   "image": "https://static.foxnews.com/foxnews.com/content/uploads/2026/12/donald-trump-south-korea-troop-withdrawal-1.jpg",
+   "imageAlt": "Trump threatens to pull US troops from South Korea over trade deficit",
+   "imageCredit": "Fox News"
+  },
+  {
+   "id": "elizabeth-holmes-seeks-overturn-fraud-conviction-citing",
+   "topic": "world",
+   "source": "KDFW - Fox 4 - Dallas-Fort Worth",
+   "time": "18 Dec",
+   "url": "https://www.fox4news.com/news/theranos-founder-elizabeth-holmes-asks-court-throw-out-conviction-cites-28-million-files-data",
+   "headline": "Theranos founder Elizabeth Holmes asks court to throw out conviction, cites 28 million files of data",
+   "summary": "Elizabeth Holmes is appealing her conviction, arguing that newly reviewed company records show Theranos' blood-testing technology could have been accurate.",
+   "points": [],
+   "publishedLabel": "18 Dec 2026",
+   "article": [
+    "Elizabeth Holmes is appealing her conviction, arguing that newly reviewed company records show Theranos' blood-testing technology could have been accurate. Holmes' legal team filed a motion in court on Thursday requesting the dismissal of her fraud conviction or an evidentiary hearing. Her attorneys claim they obtained over 28 million files, including patient records and test results, which they say support her defense. An initial review of some files suggests Theranos' testing methods may have produced reliable results, challenging the fraud allegations.",
+    "Prosecutors are accused of hiding evidence that Holmes' defense team says is central to proving her innocence. The defense claims they accessed more than 28 million digital files through an unknown third party, including lab records and patient test data."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-20T05:32:29+00:00",
+   "articleSources": [
+    {
+     "name": "KDFW - Fox 4 - Dallas-Fort Worth",
+     "url": "https://www.fox4news.com/news/theranos-founder-elizabeth-holmes-asks-court-throw-out-conviction-cites-28-million-files-data"
+    },
+    {
+     "name": "HuffPost UK",
+     "url": "https://www.huffingtonpost.co.uk/entry/elizabeth-holmes-fraud-tharanos-evidence_uk_6b250baae4b01f3795686b94"
+    }
+   ],
+   "featured": false,
+   "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/67e9/live/3f1e8540-fab7-11f1-911a-e113cdce18ed.jpg",
+   "imageAlt": "Former Theranos CEO Elizabeth Holmes in 2023. She is wearing a black dress and silver necklace. She is looking at the camera.",
+   "imageCredit": "BBC News"
+  },
+  {
+   "id": "hamas-accuses-israels-eisenkot-blatant-disregard-gaza",
+   "topic": "world",
+   "source": "France 24",
+   "time": "19 Dec",
+   "url": "https://www.france24.com/en/middle-east/20261219-hamas-accuses-israel-s-eisenkot-of-blatant-disregard-for-gaza-ceasefire",
+   "headline": "Hamas accuses Israel's Eisenkot of 'blatant disregard' for Gaza ceasefire",
+   "summary": "A senior Hamas official accused Israel of breaking its ceasefire commitments after Prime Minister Gadi Eisenkot stated Israeli troops would remain in Gaza for a very long time.",
+   "points": [],
+   "publishedLabel": "19 Dec 2026",
+   "article": [
+    "A senior Hamas official accused Israel of breaking its ceasefire commitments after Prime Minister Gadi Eisenkot stated Israeli troops would remain in Gaza for a very long time. Hamas claims Israel violated the October 2025 ceasefire, which requires Hamas disarmament alongside a phased Israeli withdrawal from Palestinian territory.",
+    "Eisenkot, a former military leader, has adopted a firm stance on Hamas while advancing a U.S.-led peace initiative, drawing criticism from former Prime Minister Benjamin Netanyahu. During a border tour, Eisenkot praised the military achievements of the force he once commanded but noted that strategic objectives remain unmet."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-20T05:33:05+00:00",
+   "articleSources": [
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/en/middle-east/20261219-hamas-accuses-israel-s-eisenkot-of-blatant-disregard-for-gaza-ceasefire"
+    },
+    {
+     "name": "Al-Monitor",
+     "url": "https://www.al-monitor.com/originals/2026/12/eisenkot-says-israel-wont-leave-gaza-foreseeable-future"
+    }
+   ],
+   "location": {
+    "label": "Jerusalem, Israel",
+    "shortLabel": "Israel",
+    "lat": 31.7683,
+    "lng": 35.2137
+   },
+   "featured": false,
+   "image": "https://www.rte.ie/images/00258c41-1600.jpg",
+   "imageAlt": "Hamas accuses Israel's Eisenkot of 'blatant disregard' for Gaza ceasefire",
+   "imageCredit": "RTÉ News"
+  },
+  {
+   "id": "ohio-supreme-court-upholds-ban-gender-affirming",
+   "topic": "world",
+   "source": "MyNorthwest",
+   "time": "19 Dec",
+   "url": "https://mynorthwest.com/national/ohio-supreme-court-upholds-state-ban-on-hormone-therapy-and-puberty-blockers-for-trans-youth/4314073",
+   "headline": "Ohio Supreme Court upholds ban on gender-affirming care for trans minors",
+   "summary": "Ohio’s Supreme Court affirmed the state’s ban on hormone therapy and puberty blockers for transgender minors, reversing a lower court’s finding of unconstitutionality.",
+   "points": [],
+   "publishedLabel": "19 Dec 2026",
+   "article": [
+    "Ohio’s Supreme Court affirmed the state’s ban on hormone therapy and puberty blockers for transgender minors, reversing a lower court’s finding of unconstitutionality. The law also bans transition surgeries for minors and excludes transgender girls and women from girls’ and women’s school sports. A 2024 lawsuit by two trans youth and their parents prompted an appeals court to rule the ban violated constitutional rights to health care and due process.",
+    "House Bill 68 restricts doctors from prescribing hormone therapy or puberty blockers to minors for gender transition purposes. The law also bans minors from undergoing transition surgeries and prohibits transgender girls and women from competing in girls’ and women’s school sports."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-20T05:35:10+00:00",
+   "articleSources": [
+    {
+     "name": "MyNorthwest",
+     "url": "https://mynorthwest.com/national/ohio-supreme-court-upholds-state-ban-on-hormone-therapy-and-puberty-blockers-for-trans-youth/4314073"
+    },
+    {
+     "name": "PBS NewsHour",
+     "url": "https://www.pbs.org/newshour/nation/ohio-supreme-court-upholds-state-ban-on-hormone-therapy-puberty-blockers-for-trans-youth"
+    }
+   ],
+   "featured": false,
+   "image": "https://i.abcnewsfe.com/a/015a81a2-cbb4-4062-9406-109f1ea4bef8/wirestory_15dacf30564599fa7816653d9aace18c_16x9.jpg?w=1600",
+   "imageAlt": "Ohio Supreme Court upholds ban on gender-affirming care for trans minors",
+   "imageCredit": "ABC News (US)"
+  },
+  {
+   "id": "flooding-hampers-rescue-mine-indias-west-bengal",
+   "topic": "world",
+   "source": "Dawn",
+   "time": "19 Dec",
+   "url": "https://www.dawn.com/news/2052335/flooding-hampers-rescue-at-mine-in-indias-west-bengal-after-deadly-blast",
+   "headline": "Flooding hampers rescue at mine in India's West Bengal after deadly blast",
+   "summary": "Severe waterlogging hindered rescue operations at an Indian coal mine following a deadly blast that killed 42 workers a week prior, with officials stating survival hopes were minimal.",
+   "points": [],
+   "publishedLabel": "19 Dec 2026",
+   "article": [
+    "Severe waterlogging hindered rescue operations at an Indian coal mine following a deadly blast that killed 42 workers a week prior, with officials stating survival hopes were minimal. Rescuers have recovered 34 bodies from the mine site, according to the state-owned Eastern Coalfields Limited near Asansol. Rising water levels inside the mine are severely complicating rescue missions, as confirmed by Prabir Mukherjee, a leading rescue team member.",
+    "Hope for surviving miners is diminishing as waterlogging, toxic gases, and damaged mine infrastructure continue to impede rescue efforts a week after a blast that killed 42. More than a dozen workers remain missing after the Sunday explosion, with teams facing lethal gases like methane and carbon monoxide in the mine’s final sections."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-20T05:38:20+00:00",
+   "articleSources": [
+    {
+     "name": "Dawn",
+     "url": "https://www.dawn.com/news/2052335/flooding-hampers-rescue-at-mine-in-indias-west-bengal-after-deadly-blast"
+    },
+    {
+     "name": "South China Morning Post",
+     "url": "https://www.scmp.com/news/asia/south-asia/article/3378700/hopes-fade-missing-indian-miners-after-blast-kills-42"
+    }
+   ],
+   "location": {
+    "label": "New Delhi, India",
+    "shortLabel": "India",
+    "lat": 28.6139,
+    "lng": 77.209
+   },
+   "featured": false,
+   "image": "https://i.guim.co.uk/img/media/6f5cb54ce242c18c718a4720987d2b3427595f34/842_0_7200_5760/master/7200.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=ba7de2a679f1f6999080ace12434189d",
+   "imageAlt": "Flooding hampers rescue at mine in India's West Bengal after deadly blast",
+   "imageCredit": "The Guardian"
+  },
+  {
+   "id": "farm-bill-headed-trump",
+   "topic": "world",
+   "source": "Political Wire",
+   "time": "18 Dec",
+   "url": "https://politicalwire.com/2026/12/18/farm-bill-headed-to-trump/",
+   "headline": "Farm Bill Headed to Trump",
+   "summary": "The Senate passed a bipartisan farm bill on Friday, ending years of political deadlock and sending it to President Donald Trump for approval.",
+   "points": [],
+   "publishedLabel": "18 Dec 2026",
+   "article": [
+    "The Senate passed a bipartisan farm bill on Friday, ending years of political deadlock and sending it to President Donald Trump for approval. The Senate approved the farm bill 88-9, signaling a revival of bipartisan support after years of division over food aid and conservation programs.",
+    "Despite progress, it continues substantial funding for commodity crops and supports corn-based ethanol, raising environmental concerns. Senator Amy Klobuchar hailed the passage as a landmark bipartisan effort that strengthens rural communities, conservation, and E15 fuel availability."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-20T05:39:49+00:00",
+   "articleSources": [
+    {
+     "name": "Political Wire",
+     "url": "https://politicalwire.com/2026/12/18/farm-bill-headed-to-trump/"
+    },
+    {
+     "name": "Grist",
+     "url": "https://grist.org/food-and-agriculture/congress-long-awaited-farm-bill-is-filled-with-climate-tradeoffs/"
+    }
+   ],
+   "location": {
+    "label": "Washington, D.C., USA",
+    "shortLabel": "Washington, D.C.",
+    "lat": 38.9072,
+    "lng": -77.0369
+   },
+   "featured": false,
+   "image": "https://i.abcnewsfe.com/a/fcdabf92-c72b-49fe-b34b-c7df817f3dcd/wirestory_b66ccf5bf06ad3c5d432c1cedb57c8aa_16x9.jpg?w=1600",
+   "imageAlt": "Farm Bill Headed to Trump",
+   "imageCredit": "ABC News (US)"
+  },
+  {
+   "id": "amazon-taps-zipline-deliver-some-ultrafast-orders",
+   "topic": "tech",
+   "source": "GeekWire",
+   "time": "18 Dec",
+   "url": "https://www.geekwire.com/2026/amazon-taps-zipline-to-deliver-some-ultrafast-orders-by-drone/",
+   "headline": "Amazon taps Zipline to deliver some ultrafast orders by drone",
+   "summary": "Amazon and Zipline have announced a partnership to deliver ultrafast orders via drone, beginning at select Amazon Now sites in 2027.",
+   "points": [],
+   "publishedLabel": "18 Dec 2026",
+   "article": [
+    "Amazon and Zipline have announced a partnership to deliver ultrafast orders via drone, beginning at select Amazon Now sites in 2027. Some Amazon Same-Day delivery orders will be sent by drone through Zipline, with additional locations added over time. Amazon will provide more specific details about Zipline delivery locations as the launch approaches.",
+    "Amazon previously projected 1 million drone deliveries across 500 cities by the end of 2026, with some Prime Air deliveries taking as little as minutes after checkout. Amazon Now launched in Seattle and Philadelphia a year ago and now operates in over 300 cities across 18 states, competing with Walmart and DoorDash. The collaboration shows rivals are joining forces to scale drone delivery, with Zipline’s quieter technology helping Amazon reduce noise complaints in residential areas."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-20T05:19:34+00:00",
+   "articleSources": [
+    {
+     "name": "GeekWire",
+     "url": "https://www.geekwire.com/2026/amazon-taps-zipline-to-deliver-some-ultrafast-orders-by-drone/"
+    },
+    {
+     "name": "Slashdot",
+     "url": "https://tech.slashdot.org/story/26/12/19/0444218/expanding-its-speedy-drone-delivery-service-amazon-partners-with-zipline?utm_source=rss1.0mainlinkanon&utm_medium=feed"
+    }
+   ],
+   "location": {
+    "label": "Seattle, Washington, USA",
+    "shortLabel": "Seattle",
+    "lat": 47.6062,
+    "lng": -122.3321
+   },
+   "image": "https://image.cnbcfm.com/api/v1/image/108334882-1784051710150-gettyimages-2284079364-zipline_drones1.jpeg?v=1784051729&w=1920&h=1080",
+   "imageAlt": "Amazon taps Zipline to deliver some ultrafast orders by drone",
+   "imageCredit": "CNBC"
+  },
+  {
+   "id": "leaked-details-reveal-google-pixel-11a-tensor",
+   "topic": "tech",
+   "source": "The Verge",
+   "time": "18 Dec",
+   "url": "https://www.theverge.com/tech/1059042/google-pixel-11a-tensor-g6-processor-battery-life-leak",
+   "headline": "Leaked details reveal Google Pixel 11a with Tensor G6 chip, brighter display, and improved battery life",
+   "summary": "An Australian electronics retailer has reportedly leaked specifications for Google's upcoming Pixel 11a phone.",
+   "points": [],
+   "publishedLabel": "18 Dec 2026",
+   "article": [
+    "An Australian electronics retailer has reportedly leaked specifications for Google's upcoming Pixel 11a phone. The Pixel 11a will feature the new Tensor G6 processor, replacing the older Tensor G5, and promises improved performance and battery life. The Pixel 10A launched in February with the Tensor G4, and the new 11a appears to offer a significant upgrade in hardware and functionality.",
+    "An interactive display at a JB Hi-Fi store in Australia has reportedly revealed details about the upcoming Google Pixel 11a before its official launch."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-20T05:21:29+00:00",
+   "articleSources": [
+    {
+     "name": "The Verge",
+     "url": "https://www.theverge.com/tech/1059042/google-pixel-11a-tensor-g6-processor-battery-life-leak"
+    },
+    {
+     "name": "Android Authority",
+     "url": "https://www.androidauthority.com/google-pixel-11a-retail-leak-specs-3748143/"
+    }
+   ],
+   "location": {
+    "label": "Sydney, Australia",
+    "shortLabel": "Australia",
+    "lat": -33.8688,
+    "lng": 151.2093
+   },
+   "image": "https://cf-img-a-in.tosshub.com/sites/visualstory/wp/2026/12/cropped-imageITG-1797684097736.png",
+   "imageAlt": "Leaked details reveal Google Pixel 11a with Tensor G6 chip, brighter display, and improved battery life",
+   "imageCredit": "India Today"
+  },
+  {
+   "id": "dhs-vows-prosecution-activists-projection-ice-agent",
+   "topic": "world",
+   "source": "American Wire News",
+   "time": "19 Dec",
+   "url": "https://americanwirenews.com/dhs-vows-prosecution-over-activists-projection-of-ice-agent-hanging-from-a-noose/",
+   "headline": "DHS vows prosecution over activists’ projection of ICE agent hanging from a noose",
+   "summary": "Homeland Security Secretary Markwayne Mullin condemned radical activists for projecting an animation of an ICE officer hanging from a noose on a Los Angeles detention facility.",
+   "points": [],
+   "publishedLabel": "19 Dec 2026",
+   "article": [
+    "Homeland Security Secretary Markwayne Mullin condemned radical activists for projecting an animation of an ICE officer hanging from a noose on a Los Angeles detention facility. A noose projection of an ICE officer, accompanied by the message 'EAT S*** ICE,' was displayed 10 stories high at the Metropolitan Detention Center. Mullin stated in a DHS press release that projecting death threats against federal law enforcement 10 stories high on a federal building is 'reprehensible' and will be prosecuted.",
+    "The projection, which included a vulgar message targeting ICE, took place on December 14 at the Metropolitan Detention Center. Mullin announced on December 18 that DHS would 'hunt down' those responsible and pursue prosecution to the fullest extent of the law."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-20T05:42:46+00:00",
+   "articleSources": [
+    {
+     "name": "American Wire News",
+     "url": "https://americanwirenews.com/dhs-vows-prosecution-over-activists-projection-of-ice-agent-hanging-from-a-noose/"
+    },
+    {
+     "name": "Dallas Express",
+     "url": "https://dallasexpress.com/national/dhs-vows-to-pursue-prosecution-over-los-angeles-projection-depicting-ice-officer-hanging/"
+    }
+   ],
+   "location": {
+    "label": "Los Angeles, California, USA",
+    "shortLabel": "Los Angeles",
+    "lat": 34.0522,
+    "lng": -118.2437
+   },
+   "featured": false,
+   "image": "https://americanwirenews.com/wp-content/uploads/2026/12/dhs-los-angeles.jpg",
+   "imageAlt": "DHS vows prosecution over activists’ projection of ICE agent hanging from a noose",
+   "imageCredit": "American Wire News"
+  }
+ ],
+ "OUTLETS": {
+  "ITV News": "LR",
+  "RTÉ News": "C",
+  "Euronews": "LL",
+  "Times Higher Education": "NR",
+  "ScienceDaily": "S",
+  "EconoTimes": "NC",
+  "LHCb paper (arXiv)": "P",
+  "Bloomberg": "LL",
+  "TechCrunch": "LL",
+  "Latin Times": "LL",
+  "The Tech Portal": "NC",
+  "IBTimes UK": "LL",
+  "ONS (official statistics)": "P",
+  "Al Jazeera English": "LL",
+  "CNN": "LL",
+  "CBC News": "LL",
+  "PBS NewsHour": "LL",
+  "Truthout": "L",
+  "Gizmodo": "L",
+  "Archaeology Magazine": "NC",
+  "Sci.News": "NC",
+  "Axios": "LL",
+  "Reuters": "C",
+  "CBS News": "LR",
+  "CNBC": "LL",
+  "The Daily Beast": "L",
+  "Townhall": "R",
+  "City AM": "NR",
+  "Central Banking": "NC",
+  "Bank of England (speech)": "P",
+  "Ukrainska Pravda": "LL",
+  "TVP World": "NR",
+  "Euromaidan Press": "NC",
+  "Popular Science": "S",
+  "New Atlas": "S",
+  "SciTechDaily": "S",
+  "Quartz": "LL",
+  "Daily Voice": "NC",
+  "Portsmouth News": "NC",
+  "BusinessCloud": "NC",
+  "The Irish News": "LL",
+  "BMA (union statement)": "P",
+  "Phys.org": "S",
+  "Sky & Telescope": "S",
+  "IntoMobile": "NC",
+  "Tesla North": "NC",
+  "NewsBytes": "NC",
+  "Express & Star": "NR",
+  "BBC News": "LL",
+  "The Guardian": "LL",
+  "Sky News": "C",
+  "The Telegraph": "R",
+  "Daily Mail": "R",
+  "Financial Times": "C",
+  "The Economist": "C",
+  "France 24": "C",
+  "DW News": "LL",
+  "Politico Europe": "LL",
+  "NPR": "LL",
+  "The New York Times": "LL",
+  "Fox News": "R",
+  "South China Morning Post": "LL",
+  "Times of India": "LR",
+  "MercoPress": "LL",
+  "Nature News": "S",
+  "New Scientist": "S",
+  "The Verge": "LL",
+  "Ars Technica": "C",
+  "Wired": "LL",
+  "MarketWatch": "LR",
+  "ABC News Australia": "LL",
+  "Techmeme": "NR",
+  "End Time Headlines": "LR",
+  "Political Wire": "C",
+  "Hindustan Times": "LL",
+  "Investing.com": "C",
+  "7NEWS": "C",
+  "The Hill": "C",
+  "BleepingComputer": "C",
+  "WGN News": "C",
+  "WANE - Fort Wayne News": "C",
+  "WFLA - Tampa Bay": "C",
+  "NewsNation": "LR",
+  "Greek Reporter": "R",
+  "Breitbart": "R",
+  "Middle East Eye": "LL",
+  "KSTP-TV": "C",
+  "MyNorthwest": "LR",
+  "CityNews Toronto": "C",
+  "CityNews Edmonton": "C",
+  "CityNews Halifax": "C",
+  "CityNews Vancouver": "C",
+  "CityNews - Winnipeg": "C",
+  "CityNews Montreal": "C",
+  "CityNews Kitchener": "C",
+  "CityNews Ottawa": "C",
+  "CityNews Calgary": "C",
+  "Dallas Express": "R",
+  "Daily Caller": "R",
+  "WJW - Cleveland News": "C",
+  "Global News": "LL",
+  "KTLA": "C",
+  "Legal Insurrection": "R",
+  "The West Australian": "LR",
+  "NBC News": "LL",
+  "Citizen Free Press": "R",
+  "The Journal": "LL",
+  "Washington Post": "LL",
+  "RedState": "R",
+  "Washington Examiner": "LR",
+  "The Hindu": "LL",
+  "Hot Air": "R",
+  "ABC News (US)": "LL",
+  "Washington's Top News (WTOP)": "C",
+  "Scientific American": "S",
+  "Tom's Hardware": "NR",
+  "Simon Willison": "NR",
+  "Live Science": "S",
+  "The Wall Street Journal": "LR",
+  "SiliconANGLE": "NR",
+  "Decrypt": "NR",
+  "The Information": "C",
+  "Slashdot": "NR",
+  "Japan Times": "C",
+  "GB News": "R",
+  "The Decoder": "NR",
+  "The Globe and Mail": "LR",
+  "Engadget": "LL",
+  "Nottinghamshire Post": "C",
+  "Wales Online": "LL",
+  "Evening Standard": "LR",
+  "The Straits Times": "LR",
+  "Irish Mirror": "LL",
+  "E! News": "C",
+  "India Today": "LR",
+  "Sydney Morning Herald": "LL",
+  "The Age": "LL",
+  "KTTV - Fox 11 - Los Angeles": "C",
+  "KTVU Fox 2": "C",
+  "The Post Millennial": "R",
+  "KABC - Los Angeles News": "C",
+  "American Wire News": "R",
+  "BizPac Review": "R",
+  "Taipei Times": "LL",
+  "Fast Company": "LL",
+  "The Conversation UK": "C",
+  "HuffPost UK": "NR",
+  "Investors Business Daily": "R",
+  "Inc.com": "C",
+  "Slate": "L",
+  "Digital Trends": "C",
+  "Fox Business": "LR",
+  "The Citizen": "LR",
+  "Armstrong Economics": "R",
+  "Yorkshire Post": "C",
+  "Conservative Review": "R",
+  "WFLD - Fox 32 - Chicago": "C",
+  "Channel 4 News": "NR",
+  "Al-Monitor": "LL",
+  "NDTV": "LR",
+  "Military.com": "C",
+  "Euractiv": "LL",
+  "i News": "LL",
+  "CNA": "C",
+  "SOFREP": "LR",
+  "Defense One": "C",
+  "The Sun": "R",
+  "The US Sun": "R",
+  "The Express Tribune": "C",
+  "Irish Independent": "LR",
+  "Rappler": "LL",
+  "KFGO - 790 AM - Fargo": "LR",
+  "Daily Mirror": "LL",
+  "Off The Press": "R",
+  "Livemint": "C",
+  "MoneyWeek": "NR",
+  "Naked Capitalism": "LL",
+  "Jacobin": "L",
+  "Times of Malta": "C",
+  "The Local France": "LL",
+  "Dawn": "LL",
+  "Android Authority": "NR",
+  "9to5Mac": "NR",
+  "ZDNET": "C",
+  "CNET": "C",
+  "The Hacker News": "NR",
+  "Daily Express": "R",
+  "Belfast Live": "C",
+  "Metro": "LL",
+  "Belfast Telegraph": "NR",
+  "The Sun - Nigeria": "LR",
+  "Guido Fawkes": "R",
+  "The Herald": "LL",
+  "Manchester Evening News": "LL",
+  "Hello Magazine": "C",
+  "Birmingham Mail": "LL",
+  "The Week UK": "L",
+  "9to5Google": "NR",
+  "Mother Jones": "LL",
+  "MacRumors": "NR",
+  "The New American": "R",
+  "Inside Climate News": "LL",
+  "New York Observer": "LR",
+  "Space.com": "S",
+  "Eos": "NR",
+  "How-To Geek": "C",
+  "Oilprice.com": "C",
+  "Medical Xpress": "S",
+  "MarketBeat": "C",
+  "The Next Web": "LL",
+  "The Rio Times": "LR",
+  "CoinDesk": "NR",
+  "The Block": "NR",
+  "Nautilus": "S",
+  "Big Think": "C",
+  "Toledo Blade": "LR",
+  "Mexico News Daily": "LL",
+  "New York Post": "LR",
+  "The Jerusalem Post": "LR",
+  "Mongabay": "LL",
+  "RNZ": "C",
+  "US Top News and Analysis": "LL",
+  "Institute for Government": "P",
+  "Toronto Sun": "R",
+  "This is Money": "LR",
+  "Benzinga": "C",
+  "Kiplinger": "C",
+  "Haaretz": "L",
+  "Derbyshire Live": "C",
+  "DublinLive": "C",
+  "WITI - FOX 6 - Milwaukee": "C",
+  "Bristol Post": "C",
+  "WOFL Fox 35 Orlando": "C",
+  "PlymouthLive": "C",
+  "Latest Science News -- ScienceDaily": "S",
+  "ABC7 New York": "C",
+  "Cointelegraph": "NR",
+  "Forbes": "C",
+  "Freightwaves": "NR",
+  "ONS": "P",
+  "Retail Gazette": "NR",
+  "SecurityWeek": "NR",
+  "ABC7chicago.com": "C",
+  "Indian Express": "LL",
+  "Premium Times": "LL",
+  "UnHerd": "LR",
+  "Powerline": "R",
+  "Mashable": "L",
+  "PCWorld": "NR",
+  "Irish Sun": "R",
+  "Seeking Alpha": "LR",
+  "Money Crashers": "C",
+  "SomersetLive": "C",
+  "Liverpool Echo": "C",
+  "Hull Daily Mail": "C",
+  "North Wales Live": "C",
+  "Gloucestershire Live": "C",
+  "Leicester Mercury": "LR",
+  "Spiked Magazine": "R",
+  "Electrek": "LL",
+  "InsideEVs": "LL",
+  "Motley Fool UK": "NR",
+  "Economic Times": "LR",
+  "Business Insider": "LL",
+  "Resolution Foundation": "NR",
+  "VnExpress International": "NR",
+  "Scroll.in": "LL",
+  "Time": "LL",
+  "Grist": "LL",
+  "Daily Maverick": "C",
+  "Environment + Energy – The Conversation": "C",
+  "The Scotsman": "C",
+  "The Register": "C",
+  "Finextra": "C",
+  "Smithsonian Magazine": "S",
+  "Computer Weekly": "NR",
+  "Tech.eu": "NR",
+  "Page Six": "LR",
+  "WTVT - Fox 13 - Tampa Bay": "C",
+  "Interesting Engineering": "S",
+  "Newstalk ZB": "LR",
+  "Iran International": "NR",
+  "LeedsLive": "C",
+  "Pulse": "NR",
+  "Retail Dive": "C",
+  "WNYW - Fox 5 -New York": "C",
+  "Mental Floss": "C",
+  "WPIX 11": "C",
+  "Winnipeg Free Press": "C",
+  "Las Vegas Review Journal": "LR",
+  "Colorado Springs Gazette": "LR",
+  "Manchester Union leader": "LR",
+  "KUSI-TV": "C",
+  "TechRadar": "NR",
+  "WTTG - Fox 5 - DC": "C",
+  "The Federalist": "R",
+  "Twitchy": "R",
+  "Bearing Arms": "R",
+  "Fortune": "LR",
+  "Newsweek": "LR",
+  "GeekWire": "C",
+  "The Guardian US": "LL",
+  "American Council on Science and Health (ACSH)": "LR",
+  "KSAZ - Fox 10 Phoenix": "C",
+  "Stoke-On-Trent Live": "C",
+  "Universe Today": "S",
+  "Irish Examiner": "LL",
+  "The Bulwark": "LR",
+  "The Conversation": "C",
+  "Hacker News": "C",
+  "MakeUseOf": "C",
+  "Newsbusters": "R",
+  "Organiser": "R",
+  "The Record": "NR",
+  "Glasgow Live": "C",
+  "Villages-News": "LR",
+  "KDFW - Fox 4 - Dallas-Fort Worth": "C",
+  "Williamsport Sun-Gazette": "LR",
+  "Jewish News Syndicate": "LR",
+  "Independent Online": "C",
+  "GOV.UK": "P",
+  "Bangkok Post": "LR",
+  "WAGA - Fox 5 - Atlanta": "C",
+  "We Got This Covered": "C",
+  "Yonhap": "NR",
+  "B92": "R",
+  "Philippine Daily Inquirer": "LL",
+  "Denver Gazette": "LR",
+  "Nation (Kenya)": "LL",
+  "Press Gazette": "C",
+  "Christian Science Monitor": "C",
+  "Politico": "LL",
+  "Politics.co.uk": "LL",
+  "Edinburgh Live": "C",
+  "Marginal Revolution": "LR",
+  "MyLondon": "C",
+  "Carbon Brief": "S",
+  "404 Media": "LL",
+  "Visual Capitalist": "C",
+  "ScienceAlert": "S",
+  "Science News": "S",
+  "New Statesman": "L",
+  "Reason": "LR",
+  "Popular Mechanics": "S",
+  "Foreign Affairs": "C",
+  "STAT": "LL",
+  "Android Police": "NR",
+  "The New Yorker": "L",
+  "The Atlantic": "LL",
+  "WJBK - Fox 2 - Detroit": "C",
+  "The Pour Over": "LR",
+  "Novaya Gazeta Europe": "NR",
+  "ConservativeHome": "LR",
+  "NHS England": "P",
+  "Nursing Times": "NR",
+  "American Institute for Economic Research": "LR",
+  "Physics World": "NR",
+  "cybersecurity | TechCrunch": "LL",
+  "Western Standard": "R",
+  "Construction News": "NR",
+  "Wolf Street": "C",
+  "Supply Chain Dive": "C",
+  "Sifted": "NR",
+  "The Jewish Press": "LR",
+  "Modern Retail": "NR",
+  "News - Cryptonews": "C",
+  "The Korea Times": "LL",
+  "UKHSA": "P",
+  "China Digital Times": "LR"
+ },
+ "QUESTIONABLE": [
+  "Breitbart",
+  "Economic Times",
+  "Fox News",
+  "GB News",
+  "Hindustan Times",
+  "NDTV",
+  "The Federalist"
+ ],
+ "COVERAGE": {
+  "amazon-taps-zipline-deliver-some-ultrafast-orders": [
+   [
+    "Fox News",
+    "18 Dec",
+    "https://www.foxnews.com/tech/amazons-drone-delivery-service-offers-relief-last-minute-shoppers-select-areas",
+    "Amazon's drone delivery service offers relief to last-minute shoppers in select areas"
+   ],
+   [
+    "Popular Science",
+    "18 Dec",
+    "https://www.popsci.com/technology/drone-delivery-air-traffic-control-safety/",
+    "Future delivery drones will need their own air-traffic control"
+   ],
+   [
+    "GeekWire",
+    "18 Dec",
+    "https://www.geekwire.com/2026/amazon-taps-zipline-to-deliver-some-ultrafast-orders-by-drone/",
+    "Amazon taps Zipline to deliver some ultrafast orders by drone"
+   ],
+   [
+    "CNBC",
+    "18 Dec",
+    "https://www.cnbc.com/2026/12/18/amazon-signs-deal-with-rival-zipline-to-boost-drone-deliveries.html",
+    "Amazon signs deal with rival Zipline to boost drone deliveries"
+   ],
+   [
+    "The Next Web",
+    "18 Dec",
+    "https://thenextweb.com/news/amazon-zipline-drone-delivery-amazon-now-2027",
+    "Amazon will use Zipline’s drones for 30-minute deliveries from 2027"
+   ],
+   [
+    "WANE - Fort Wayne News",
+    "18 Dec",
+    "https://www.wane.com/top-stories/amazons-drone-delivery-has-taken-off-in-fort-wayne/",
+    "Amazon's drone delivery has taken off in Fort Wayne"
+   ],
+   [
+    "Slashdot",
+    "19 Dec",
+    "https://tech.slashdot.org/story/26/12/19/0444218/expanding-its-speedy-drone-delivery-service-amazon-partners-with-zipline?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+    "Expanding Its Speedy Drone Delivery Service, Amazon Partners With Zipline"
+   ]
+  ],
+  "leaked-details-reveal-google-pixel-11a-tensor": [
+   [
+    "Android Authority",
+    "18 Dec",
+    "https://www.androidauthority.com/google-pixel-11a-retail-leak-specs-3748143/",
+    "Google Pixel 11a leak reveals Tensor G6, brighter display, and better battery life"
+   ],
+   [
+    "9to5Google",
+    "18 Dec",
+    "https://9to5google.com/2026/12/18/pixel-11a-may-have-just-been-leaked-by-an-australian-electronics-store/",
+    "Pixel 11a may have just been leaked by an Australian electronics store"
+   ],
+   [
+    "The Verge",
+    "18 Dec",
+    "https://www.theverge.com/tech/1059042/google-pixel-11a-tensor-g6-processor-battery-life-leak",
+    "Leaked specs reveal a better processor and battery life for the Google Pixel 11a"
+   ],
+   [
+    "How-To Geek",
+    "19 Dec",
+    "https://www.howtogeek.com/i-bought-a-pixel-for-its-camera-but-these-4-settings-won-me-over/",
+    "I bought a Pixel for its camera, but these 4 settings won me over"
+   ],
+   [
+    "India Today",
+    "20 Dec",
+    "https://www.indiatoday.in/visualstories/technology/google-pixel-11-gets-a-big-price-cut-check-the-deal-288420-19-12-2026?utm_source=rss",
+    "Google Pixel 11 gets a big price cut: Check the deal"
+   ]
+  ],
+  "u-military-strike-eastern-pacific-leaves-survivors": [
+   [
+    "Euronews",
+    "18 Dec",
+    "https://www.euronews.com/2026/12/18/three-people-killed-in-latest-us-military-strike-on-boat-accused-of-smuggling-drugs-in-the",
+    "Three people killed in latest US military strike on boat accused of smuggling drugs in the Caribbean Sea"
+   ],
+   [
+    "The Hill",
+    "18 Dec",
+    "https://thehill.com/policy/defense/6291697-us-military-caribbean-strike/",
+    "Latest US military boat strike kills 3 in Caribbean"
+   ],
+   [
+    "CBS News",
+    "19 Dec",
+    "https://www.cbsnews.com/news/us-strike-alleged-drug-boat-near-colombia/",
+    "3 people rescued after U.S. strike on alleged drug boat near Colombia"
+   ],
+   [
+    "MyNorthwest",
+    "19 Dec",
+    "https://mynorthwest.com/national/3-people-survive-us-military-strike-on-alleged-drug-smuggling-vessel-in-eastern-pacific/4314058",
+    "3 people survive US military strike on alleged drug-smuggling vessel in eastern Pacific"
+   ],
+   [
+    "WANE - Fort Wayne News",
+    "19 Dec",
+    "https://www.wane.com/top-stories/3-people-survive-us-military-strike-on-alleged-drug-smuggling-vessel-in-eastern-pacific/",
+    "3 people survive US military strike on alleged drug-smuggling vessel in eastern Pacific"
+   ],
+   [
+    "Bloomberg",
+    "19 Dec",
+    "https://www.bloomberg.com/news/articles/2026-12-19/three-people-survive-us-strike-on-suspected-drug-smuggling-boat",
+    "Three People Survive US Strike on Suspected Drug-Smuggling Boat"
+   ],
+   [
+    "The Straits Times",
+    "19 Dec",
+    "https://www.straitstimes.com/world/three-people-survive-strike-on-drug-boat-in-pacific-us-military-says",
+    "Three people survive strike on drug boat in Pacific, US military says"
+   ],
+   [
+    "Al Jazeera English",
+    "19 Dec",
+    "https://www.aljazeera.com/news/2026/12/19/three-survivors-rescued-after-us-boat-strike-in-pacific?traffic_source=rss",
+    "Three survivors rescued after US boat strike in Pacific"
+   ],
+   [
+    "The West Australian",
+    "19 Dec",
+    "https://thewest.com.au/news/crime/three-survive-us-strike-on-drug-boat-in-pacific-c-23322769",
+    "US kills four in strike on alleged Caribbean drug boat"
+   ],
+   [
+    "Hindustan Times",
+    "19 Dec",
+    "https://www.hindustantimes.com/world-news/us-news/three-rescued-after-surviving-us-strike-on-suspected-drug-boat-in-eastern-pacific-101797711496346.html",
+    "Three rescued after surviving US strike on suspected drug boat in eastern Pacific"
+   ],
+   [
+    "Off The Press",
+    "19 Dec",
+    "https://offthepress.com/r/195888?c=rss",
+    "Three survive US military strike on drug boat, transferred to Coast Guard ship"
+   ],
+   [
+    "ABC7chicago.com",
+    "19 Dec",
+    "https://abc7chicago.com/story/3-people-survive-us-military-strike-alleged-drug-smuggling-vessel-eastern-pacific/20179591/",
+    "3 people survive US military strike on alleged drug-smuggling vessel in eastern Pacific"
+   ],
+   [
+    "ABC7 New York",
+    "19 Dec",
+    "https://abc7ny.com/story/3-people-survive-us-military-strike-alleged-drug-smuggling-vessel-eastern-pacific/20179591/",
+    "3 people survive US military strike on alleged drug-smuggling vessel in eastern Pacific"
+   ],
+   [
+    "KABC - Los Angeles News",
+    "19 Dec",
+    "https://abc7.com/story/3-people-survive-us-military-strike-alleged-drug-smuggling-vessel-eastern-pacific/20179591/",
+    "3 people survive US military strike on alleged drug-smuggling vessel in eastern Pacific"
+   ],
+   [
+    "The Hindu",
+    "19 Dec",
+    "https://www.thehindu.com/news/international/three-people-survive-strike-on-drug-boat-in-pacific-us-military-says/article71836360.ece",
+    "Three people survive strike on drug boat in Pacific, U.S. military says"
+   ],
+   [
+    "The Guardian",
+    "19 Dec",
+    "https://www.theguardian.com/us-news/2026/dec/19/us-strike-alleged-drug-vessel-survivors",
+    "US strike on alleged drug vessel in Pacific Ocean leaves three survivors"
+   ],
+   [
+    "Washington Examiner",
+    "20 Dec",
+    "https://www.washingtonexaminer.com/news/world/4840785/three-survive-strikes-alleged-drug-smuggling-boat-colombia/",
+    "Three survive US strikes on alleged drug-smuggling boat near Colombia"
+   ],
+   [
+    "KFGO - 790 AM - Fargo",
+    "20 Dec",
+    "https://kfgo.com/2026/12/19/us-strike-on-alleged-drug-boat-in-caribbean-kills-four/",
+    "US strike on alleged drug boat in Caribbean kills four"
+   ],
+   [
+    "Washington's Top News (WTOP)",
+    "20 Dec",
+    "https://wtop.com/national/2026/12/3-people-survive-us-military-strike-on-alleged-drug-smuggling-vessel-in-eastern-pacific/",
+    "US military kills 4 in strike on alleged drug boat in Caribbean while 3 survive in eastern Pacific"
+   ],
+   [
+    "KUSI-TV",
+    "20 Dec",
+    "https://fox5sandiego.com/news/politics/ap-politics/ap-3-people-survive-us-military-strike-on-alleged-drug-smuggling-vessel-in-eastern-pacific/",
+    "US military kills 4 in strike on alleged drug boat in Caribbean while 3 survive in eastern Pacific"
+   ],
+   [
+    "Military.com",
+    "20 Dec",
+    "https://www.military.com/us-military-kills-4-in-strike-on-alleged-drug-boat-in-caribbean-while-3-survive-in-eastern-pacific",
+    "US Military Kills 4 in Strike on Alleged Drug Boat in Caribbean While 3 Survive in Eastern Pacific"
+   ]
+  ],
+  "trumps-grip-republicans-weakened-epstein-veto": [
+   [
+    "Political Wire",
+    "18 Dec",
+    "https://politicalwire.com/2026/12/18/what-nvidia-and-epstein-tell-us-about-trump/",
+    "What Nvidia and Epstein Tell Us About Trump"
+   ],
+   [
+    "HuffPost UK",
+    "18 Dec",
+    "https://www.huffingtonpost.co.uk/entry/maga-prank-caller-trump-epstein_uk_6b24e9fbe4b0b676eb4b9c82",
+    "‘Hardcore MAGA’ Prankster Taunts Trump Over Epstein Files Veto"
+   ],
+   [
+    "Politico",
+    "18 Dec",
+    "https://www.politico.com/news/2026/12/18/jeffrey-epstein-files-law-lawsuit-justice-department-01220211",
+    "New Epstein law immediately tests DOJ"
+   ],
+   [
+    "The Hill",
+    "18 Dec",
+    "https://thehill.com/homenews/administration/6289604-trump-epstein-veto-political-cost/",
+    "Trump’s Epstein veto incurs steep political cost, deepens suspicions"
+   ],
+   [
+    "The Guardian US",
+    "18 Dec",
+    "https://www.theguardian.com/commentisfree/2026/dec/18/donald-trump-epstein-files-congress",
+    "Donald Trump: you can’t hide the Epstein files any more | Katie Phang"
+   ],
+   [
+    "Benzinga",
+    "18 Dec",
+    "https://www.benzinga.com/markets/prediction-markets/26/12/64289590/trump-impeachment-odds-stock-market-epstein-files-veto",
+    "Trump's Impeachment Odds Top 50% After Epstein Veto Defeat: The Last 3 Times, Stocks Did Something Surprising"
+   ],
+   [
+    "Legal Insurrection",
+    "18 Dec",
+    "https://legalinsurrection.com/2026/12/epstein-victims-sue-doj-following-congressional-override-of-trumps-veto/?utm_source=rss&utm_medium=rss&utm_campaign=epstein-victims-sue-doj-following-congressional-override-of-trumps-veto",
+    "Epstein Victims Sue DOJ Following Congressional Override of Trump’s Veto"
+   ],
+   [
+    "American Wire News",
+    "18 Dec",
+    "https://americanwirenews.com/tulsi-gabbard-backs-epstein-veto-override-calls-out-two-tier-justice/",
+    "Tulsi Gabbard backs Epstein veto override, calls out ‘two-tier’ justice"
+   ],
+   [
+    "DW News",
+    "18 Dec",
+    "https://www.dw.com/en/what-will-happen-to-epstein-files-after-congress-overrides-trump-veto/a-80264884?maca=en-rss-en-world-4025-xml-mrss",
+    "What will happen to Epstein files after Congress overrides Trump veto?"
+   ],
+   [
+    "Channel 4 News",
+    "18 Dec",
+    "https://www.channel4.com/news/trumps-epstein-files-veto-appalling-says-survivor",
+    "Trump’s Epstein files veto ‘appalling’ says survivor"
+   ],
+   [
+    "The Bulwark",
+    "18 Dec",
+    "https://www.thebulwark.com/p/jon-favreau-are-they-the-epstein",
+    "Jon Favreau: Are They the Epstein Files or the Trump Files?"
+   ],
+   [
+    "Reason",
+    "18 Dec",
+    "https://reason.com/volokh/2026/12/18/a-second-epstein-disclosure-law-is-on-the-books-can-it-be-enforced/",
+    "A Second Epstein Disclosure Law Is on the Books; Can It Be Enforced?"
+   ],
+   [
+    "ABC News (US)",
+    "19 Dec",
+    "https://abcnews.com/Politics/trump-vetoes-2nd-epstein-files-transparency-act/story?id=138991561",
+    "Congress overrides Trump veto of 2nd Epstein Files Transparency Act"
+   ],
+   [
+    "Japan Times",
+    "19 Dec",
+    "https://www.japantimes.co.jp/news/2026/12/19/world/politics/trump-republicans-weakened-epstein-veto/",
+    "Trump’s grip on Republicans weakened by Epstein veto"
+   ],
+   [
+    "The Citizen",
+    "19 Dec",
+    "https://www.citizen.co.za/news/news-world/trumps-grip-on-republicans-weakened-by-epstein-veto/",
+    "Trump’s grip on Republicans weakened by Epstein veto"
+   ],
+   [
+    "WJW - Cleveland News",
+    "19 Dec",
+    "https://fox8.com/news/trump-doj-eye-constitutional-battle-over-epstein-law/",
+    "Trump, DOJ eye constitutional battle over Epstein law"
+   ],
+   [
+    "WFLA - Tampa Bay",
+    "19 Dec",
+    "https://www.wfla.com/news/national/trump-doj-eye-constitutional-battle-over-epstein-law/",
+    "Trump, DOJ eye constitutional battle over Epstein law"
+   ],
+   [
+    "i News",
+    "19 Dec",
+    "https://inews.co.uk/news/world/trump-wanted-epstein-files-buried-see-why-4990204",
+    "Trump wanted these Epstein files buried. We’re about to see why"
+   ],
+   [
+    "MercoPress",
+    "19 Dec",
+    "https://en.mercopress.com/2026/12/19/release-of-new-epstein-files-faces-long-legal-battle-despite-veto-override?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+    "Release of new Epstein files faces long legal battle despite veto override"
+   ],
+   [
+    "Taipei Times",
+    "20 Dec",
+    "https://www.taipeitimes.com/News/world/archives/2026/12/20/2003869804",
+    "Trump’s grip on Republicans weakened by Epstein veto"
+   ]
+  ],
+  "trump-administration-moves-send-israel-nearly-7": [
+   [
+    "The Straits Times",
+    "19 Dec",
+    "https://www.straitstimes.com/world/united-states/trump-administration-moved-to-send-7-billion-in-arms-to-israel-ny-times-reports",
+    "Trump administration moves to send Israel nearly US$7 billion in arms, officials say"
+   ],
+   [
+    "Al-Monitor",
+    "19 Dec",
+    "https://www.al-monitor.com/originals/2026/12/trump-administration-moves-send-israel-nearly-7-billion-arms-officials-say",
+    "Trump administration moves to send Israel nearly $7 billion in arms, officials say"
+   ],
+   [
+    "Political Wire",
+    "19 Dec",
+    "https://politicalwire.com/2026/12/18/trump-bypasses-congress-to-send-arms-to-israel/",
+    "Trump Bypasses Congress to Send Arms to Israel"
+   ],
+   [
+    "The Hindu",
+    "19 Dec",
+    "https://www.thehindu.com/news/international/trump-administration-moved-to-send-7-billion-in-arms-to-israel-report/article71833981.ece",
+    "U.S. approves $6 billion in arms sales to Israel"
+   ],
+   [
+    "The Express Tribune",
+    "19 Dec",
+    "https://tribune.com.pk/story/2646387/us-approves-6b-arms-sale-to-israel-bypasses-congress",
+    "US approves $6b arms sale to Israel, bypasses Congress"
+   ],
+   [
+    "NDTV",
+    "19 Dec",
+    "https://www.ndtv.com/world-news/team-trump-okays-6-billion-arms-sales-to-israel-despite-us-congress-opposition-12485925#publisher=newsstand",
+    "Team Trump Okays $6 Billion Arms Sales To Israel Despite US Congress' Opposition"
+   ],
+   [
+    "Haaretz",
+    "19 Dec",
+    "https://www.haaretz.com/us-news/2026-12-19/ty-article/trump-admin-bypasses-congress-to-push-through-7-billion-in-arms-sales-to-israel/000001a2-8d5d-dbce-a3e2-ff7d5ca40000",
+    "Report: Trump admin bypasses Congress to push through $7 billion in arms sales to Israel"
+   ],
+   [
+    "Euronews",
+    "19 Dec",
+    "https://www.euronews.com/2026/12/19/trump-administration-advances-nearly-7-billion-in-arms-sales-to-israel",
+    "Trump administration advances nearly $7 billion in arms sales to Israel"
+   ],
+   [
+    "Jewish News Syndicate",
+    "19 Dec",
+    "https://www.jns.org/news/u-s-news/washington-pushes-forward-7-billion-arms-sales-to-israel-before-eisenkot-visit",
+    "Washington pushes forward $7 billion arms sales to Israel before Eisenkot visit"
+   ],
+   [
+    "The Hill",
+    "19 Dec",
+    "https://thehill.com/homenews/senate/6292644-shaheen-criticizes-israel-weapons-sales/",
+    "Shaheen condemns State Department’s over $6 billion weapons sale to Israel"
+   ],
+   [
+    "The Guardian",
+    "19 Dec",
+    "https://www.theguardian.com/us-news/2026/dec/19/trump-israel-weapons",
+    "Trump administration reportedly moves to send Israel $7bn in offensive weapons"
+   ],
+   [
+    "Hindustan Times",
+    "19 Dec",
+    "https://www.hindustantimes.com/world-news/us-news/trump-administration-floats-7-8-billion-israel-arms-package-democrats-push-back-101797696349475.html",
+    "Trump administration floats $7.8 billion Israel arms package, Democrats push back"
+   ],
+   [
+    "Legal Insurrection",
+    "19 Dec",
+    "https://legalinsurrection.com/2026/12/trump-admin-advances-7bn-arms-deal-for-israel-despite-democrat-opposition/?utm_source=rss&utm_medium=rss&utm_campaign=trump-admin-advances-7bn-arms-deal-for-israel-despite-democrat-opposition",
+    "Trump Admin Advances $7bn Arms Deal for Israel Despite Democrat Opposition"
+   ],
+   [
+    "Manchester Union leader",
+    "19 Dec",
+    "https://www.unionleader.com/news/nation-world/update-2-trump-administration-moves-to-send-israel-nearly-7-billion-in-arms-officials-say-4b8d3e00",
+    "Trump administration moves to send Israel nearly $7 billion in arms, officials say"
+   ],
+   [
+    "Japan Times",
+    "19 Dec",
+    "https://www.japantimes.co.jp/news/2026/12/20/world/politics/trump-israel-us-arms-deal/",
+    "Trump administration moves to send Israel nearly $7 billion in arms"
+   ],
+   [
+    "Greek Reporter",
+    "20 Dec",
+    "https://greekreporter.com/2026/12/20/us-arms-sales-israel-congress-objections/",
+    "US Advances Nearly $7 Billion in Arms Sales to Israel Despite Congressional Objections"
+   ],
+   [
+    "7NEWS",
+    "20 Dec",
+    "https://7news.com.au/news/world/donald-trumps-administration-moves-for-arms-worth-billions-to-be-sent-to-israel-c-23323325",
+    "Donald Trump’s administration moves for arms worth billions to be sent to Israel"
+   ]
+  ],
+  "intelligence-attributes-serbian-explosives-factory-blast-russias": [
+   [
+    "Hindustan Times",
+    "19 Dec",
+    "https://www.hindustantimes.com/world-news/us-intelligence-believes-russias-spy-agency-is-behind-serbia-explosives-factory-blast-report-101797702061176.html",
+    "US intelligence believes Russia's spy agency is behind Serbia explosives factory blast: Report"
+   ],
+   [
+    "Ukrainska Pravda",
+    "19 Dec",
+    "https://www.pravda.com.ua/eng/news/2026/12/19/8068537/",
+    "US intelligence blames Russia's GRU for detonation at Serbian explosives plant – NYT"
+   ],
+   [
+    "Investing.com",
+    "19 Dec",
+    "https://www.investing.com/news/economy-news/us-intel-links-russias-gru-to-deadly-serbia-factory-blasts--report-5096552",
+    "U.S. intel links Russia’s GRU to deadly Serbia factory blasts - report"
+   ],
+   [
+    "Times of Malta",
+    "19 Dec",
+    "https://timesofmalta.com/article/us-believes-russia-behind-serbia-explosives-factory-blast-ny-times.1138854",
+    "US believes Russia was behind Serbia explosives factory blast: NY Times"
+   ],
+   [
+    "RTÉ News",
+    "19 Dec",
+    "https://www.rte.ie/news/2026/1219/1603517-serbia-international-help-explosion/",
+    "Serbia issues call for assistance in explosion probe"
+   ],
+   [
+    "The New York Times",
+    "19 Dec",
+    "https://www.nytimes.com/2026/12/19/world/europe/serbia-factory-explosion-russia-spies-us.html",
+    "U.S. Is Said to Blame Russian Spies for Deadly Serbian Factory Explosions"
+   ],
+   [
+    "The Straits Times",
+    "19 Dec",
+    "https://www.straitstimes.com/world/europe/us-links-russias-gru-military-intelligence-to-serbia-plant-blasts-nyt-reports",
+    "US believes Russia was behind Serbia explosives factory blast: NY Times"
+   ],
+   [
+    "CNA",
+    "19 Dec",
+    "https://www.channelnewsasia.com/world/us-believes-russia-responsible-serbia-factory-blast-6727501",
+    "US believes Russia was behind Serbia explosives factory blast: New York Times"
+   ],
+   [
+    "B92",
+    "19 Dec",
+    "https://www.b92.net/english/society/295087/the-new-york-times-russian-military-intelligence-behind-explosions-in-baric/vest",
+    "The New York Times: Russian Military Intelligence behind explosions in Barič"
+   ],
+   [
+    "Fortune",
+    "19 Dec",
+    "https://fortune.com/2026/12/19/russia-hybrid-war-grey-zone-attacks-europe-nato-ukraine-invasion-prva-iskra-serbia-explosives-plant/",
+    "Russia’s ‘everywhere war’ includes over 400 incidents in Europe this year. Now the U.S. thinks it’s behind the destruction of a vital explosives plant"
+   ],
+   [
+    "Off The Press",
+    "20 Dec",
+    "https://offthepress.com/r/195921?c=rss",
+    "US intelligence: Russian spies behind deadly Serbian explosives factory blasts"
+   ],
+   [
+    "BBC News",
+    "20 Dec",
+    "https://www.bbc.co.uk/news/articles/c8r4g4v691xgo?at_medium=RSS&at_campaign=rss",
+    "Serbia seeks international help to investigate factory explosion"
+   ],
+   [
+    "NDTV",
+    "20 Dec",
+    "https://www.ndtv.com/world-news/us-intelligence-blames-russian-spy-agency-for-serbia-factory-blast-that-killed-16-report-12489072#publisher=newsstand",
+    "US Blames Russian Spy Agency For Serbia Factory Blast That Killed 16: Report"
+   ],
+   [
+    "The Hill",
+    "20 Dec",
+    "https://thehill.com/policy/international/6292978-u-s-suspects-russia-serbia-explosions/",
+    "US intelligence sees Russian involvement in Serbian factory explosion: Report"
+   ],
+   [
+    "7NEWS",
+    "20 Dec",
+    "https://7news.com.au/news/conflict/russia-to-blame-for-blast-at-serbian-explosives-factory-us-intelligence-claims-c-23323575",
+    "Russia to blame for blast at Serbian explosives factory, US intelligence claims"
+   ]
+  ],
+  "hamas-accuses-israels-eisenkot-blatant-disregard-gaza": [
+   [
+    "Haaretz",
+    "18 Dec",
+    "https://www.haaretz.com/israel-news/israel-politics/2026-12-18/ty-article/.premium/eisenkot-vows-to-disarm-hamas-within-18-months-condemns-violence-against-arabs/000001a2-8918-deb3-adbe-cddd2e840000",
+    "Eisenkot vows to disarm Hamas in 18 months, sees no imminent IDF exit from Gaza"
+   ],
+   [
+    "Al-Monitor",
+    "18 Dec",
+    "https://www.al-monitor.com/originals/2026/12/eisenkot-says-israel-wont-leave-gaza-foreseeable-future",
+    "Eisenkot says Israel won't leave Gaza for 'foreseeable future'"
+   ],
+   [
+    "Hindustan Times",
+    "19 Dec",
+    "https://www.hindustantimes.com/world-news/israel-kills-several-members-of-gaza-family-in-strike-hospital-101797676723270.html",
+    "Israel kills several members of Gaza family in strike: hospital"
+   ],
+   [
+    "The Straits Times",
+    "19 Dec",
+    "https://www.straitstimes.com/world/middle-east/hamas-accuses-israel-pm-gadi-eisenkot-of-blatant-disregard-for-gaza-ceasefire",
+    "Hamas accuses Israel PM Gadi Eisenkot of ‘blatant disregard’ for Gaza ceasefire"
+   ],
+   [
+    "France 24",
+    "19 Dec",
+    "https://www.france24.com/en/middle-east/20261219-hamas-accuses-israel-s-eisenkot-of-blatant-disregard-for-gaza-ceasefire",
+    "Hamas accuses Israel's Eisenkot of 'blatant disregard' for Gaza ceasefire"
+   ],
+   [
+    "The Hindu",
+    "19 Dec",
+    "https://www.thehindu.com/news/international/hamas-accuses-eisenkot-of-blatant-disregard-for-gaza-ceasefire/article71835314.ece",
+    "Hamas accuses Eisenkot of ‘blatant disregard’ for Gaza ceasefire"
+   ],
+   [
+    "RTÉ News",
+    "19 Dec",
+    "https://www.rte.ie/news/middle-east/2026/1219/1603498-israel-gaza/",
+    "Hamas says Eisenkot has 'blatant disregard' for ceasefire"
+   ],
+   [
+    "NDTV",
+    "19 Dec",
+    "https://www.ndtv.com/world-news/blatant-disregard-hamas-accuses-israeli-pm-of-ceasefire-violations-in-gaza-12488608#publisher=newsstand",
+    "\"Blatant Disregard\": Hamas Accuses Israeli PM Of Ceasefire Violations In Gaza"
+   ]
+  ],
+  "ohio-supreme-court-upholds-ban-gender-affirming": [
+   [
+    "MyNorthwest",
+    "19 Dec",
+    "https://mynorthwest.com/national/ohio-supreme-court-upholds-state-ban-on-hormone-therapy-and-puberty-blockers-for-trans-youth/4314073",
+    "Ohio Supreme Court upholds state ban on hormone therapy and puberty blockers for trans youth"
+   ],
+   [
+    "WJW - Cleveland News",
+    "19 Dec",
+    "https://fox8.com/news/ohio-supreme-court-upholds-state-ban-on-hormone-therapy-and-puberty-blockers-for-trans-youth/",
+    "Ohio Supreme Court upholds state ban on hormone therapy and puberty blockers for trans youth"
+   ],
+   [
+    "PBS NewsHour",
+    "19 Dec",
+    "https://www.pbs.org/newshour/nation/ohio-supreme-court-upholds-state-ban-on-hormone-therapy-puberty-blockers-for-trans-youth",
+    "Ohio Supreme Court upholds state ban on hormone therapy, puberty blockers for trans youth"
+   ],
+   [
+    "Off The Press",
+    "19 Dec",
+    "https://offthepress.com/r/195901?c=rss",
+    "Ohio high court upholds ban on puberty blockers for minors"
+   ],
+   [
+    "ABC News (US)",
+    "19 Dec",
+    "https://abcnews.com/Health/wireStory/ohio-supreme-court-upholds-state-ban-hormone-therapy-139066064",
+    "Ohio Supreme Court upholds ban on hormone therapy, puberty blockers for trans youth"
+   ],
+   [
+    "WANE - Fort Wayne News",
+    "19 Dec",
+    "https://www.wane.com/top-stories/ohio-supreme-court-upholds-state-ban-on-hormone-therapy-and-puberty-blockers-for-trans-youth/",
+    "Ohio Supreme Court upholds state ban on hormone therapy and puberty blockers for trans youth"
+   ],
+   [
+    "Washington's Top News (WTOP)",
+    "20 Dec",
+    "https://wtop.com/national/2026/12/ohio-supreme-court-upholds-state-ban-on-hormone-therapy-and-puberty-blockers-for-trans-youth/",
+    "Ohio Supreme Court upholds state ban on hormone therapy and puberty blockers for trans youth"
+   ],
+   [
+    "Washington Examiner",
+    "20 Dec",
+    "https://www.washingtonexaminer.com/policy/healthcare/4840807/ohio-supreme-court-upholds-ban-puberty-blockers-transgender-youth/",
+    "Ohio Supreme Court upholds ban on puberty blockers and hormone therapy for transgender youth"
+   ]
+  ],
+  "farm-bill-headed-trump": [
+   [
+    "The Hill",
+    "18 Dec",
+    "https://thehill.com/homenews/senate/6290229-booker-delays-farm-bill/",
+    "Booker aborts overnight speech but delays farm bill"
+   ],
+   [
+    "Washington Post",
+    "18 Dec",
+    "https://www.washingtonpost.com/business/2026/12/18/farmers-get-relief-farm-bill-passes/",
+    "Farmers poised for some relief as Congress passes first new farm bill in 8 years"
+   ],
+   [
+    "ABC News (US)",
+    "18 Dec",
+    "https://abcnews.com/US/wireStory/senate-nearing-passage-5-year-farm-bill-bolster-139038505",
+    "Senate passes 5-year farm bill to shore up food and agriculture support"
+   ],
+   [
+    "Grist",
+    "18 Dec",
+    "https://grist.org/food-and-agriculture/congress-long-awaited-farm-bill-is-filled-with-climate-tradeoffs/",
+    "Congress’ long-awaited farm bill is filled with climate trade-offs"
+   ],
+   [
+    "Political Wire",
+    "18 Dec",
+    "https://politicalwire.com/2026/12/18/farm-bill-headed-to-trump/",
+    "Farm Bill Headed to Trump"
+   ],
+   [
+    "The Rio Times",
+    "20 Dec",
+    "https://www.riotimesonline.com/bolivia-farm-tax-bill-governors/",
+    "Bolivia Bill Moves Farm Tax to Regions"
+   ]
+  ],
+  "dhs-vows-prosecution-activists-projection-ice-agent": [
+   [
+    "Hindustan Times",
+    "19 Dec",
+    "https://www.hindustantimes.com/world-news/us-news/us-homeland-security-condemns-noose-image-targeting-ice-agents-in-los-angeles-vows-to-hunt-down-those-responsible-101797687216849.html",
+    "US Homeland Security condemns noose image targeting ICE agents in Los Angeles, vows to 'hunt down those responsible'"
+   ],
+   [
+    "American Wire News",
+    "19 Dec",
+    "https://americanwirenews.com/dhs-vows-prosecution-over-activists-projection-of-ice-agent-hanging-from-a-noose/",
+    "DHS vows prosecution over activists’ projection of ICE agent hanging from a noose"
+   ],
+   [
+    "BizPac Review",
+    "19 Dec",
+    "https://www.bizpacreview.com/2026/12/19/dhs-vows-prosecution-over-activists-projection-of-ice-agent-hanging-from-a-noose-1671915/",
+    "DHS vows prosecution over activists’ projection of ICE agent hanging from a noose"
+   ],
+   [
+    "Dallas Express",
+    "19 Dec",
+    "https://dallasexpress.com/national/dhs-vows-to-pursue-prosecution-over-los-angeles-projection-depicting-ice-officer-hanging/",
+    "DHS Vows To ‘Hunt Down’ Those Behind L.A. Projection Of Hanging ICE Officer"
+   ],
+   [
+    "Legal Insurrection",
+    "19 Dec",
+    "https://legalinsurrection.com/2026/12/anti-ice-protesters-project-image-of-agent-hanging-from-a-noose-on-building-in-los-angeles/?utm_source=rss&utm_medium=rss&utm_campaign=anti-ice-protesters-project-image-of-agent-hanging-from-a-noose-on-building-in-los-angeles",
+    "Anti-ICE Protesters Project Image of Agent Hanging From a Noose on Building in Los Angeles"
+   ],
+   [
+    "Off The Press",
+    "20 Dec",
+    "https://offthepress.com/r/195934?c=rss",
+    "Homeland Security vows to 'hunt down' agitators behind anti-ICE imagery on Los Angeles building"
+   ]
+  ],
+  "massie-pushes-shameless-epstein-file-speculation-melania": [
+   [
+    "Citizen Free Press",
+    "18 Dec",
+    "https://citizenfreepress.com/breaking/only-melania-looks-happy/",
+    "Only Melania looks happy."
+   ],
+   [
+    "Hindustan Times",
+    "19 Dec",
+    "https://www.hindustantimes.com/world-news/us-news/rep-thomas-massie-claims-donald-trump-vetoed-jeffrey-epstein-files-bill-to-protect-melania-there-s-something-really-embarrassing-watch-video-101797660843793.html",
+    "Rep. Thomas Massie claims Trump vetoed Epstein files bill to protect Melania: ‘There’s something really embarrassing'"
+   ],
+   [
+    "American Wire News",
+    "19 Dec",
+    "https://americanwirenews.com/massie-pushes-shameless-epstein-file-speculation-about-melania-trump/",
+    "Massie pushes shameless Epstein-file speculation about Melania Trump"
+   ],
+   [
+    "BizPac Review",
+    "19 Dec",
+    "https://www.bizpacreview.com/2026/12/19/massie-pushes-shameless-epstein-file-speculation-about-melania-trump-1671852/",
+    "Massie pushes shameless Epstein-file speculation about Melania Trump"
+   ],
+   [
+    "Daily Mirror",
+    "19 Dec",
+    "https://www.mirror.co.uk/news/us-news/melania-trump-epstein-files-massie-37994965",
+    "Melania Trump issues furious statement over 'embarrassing' Epstein files claims"
+   ],
+   [
+    "The Sun",
+    "19 Dec",
+    "https://www.thesun.co.uk/news/41457038/melania-trump-slams-epstein-files-claims-demands-apology/",
+    "Melania Trump issues blistering response to claims about Epstein files in rare public outburst as she demands apology"
+   ],
+   [
+    "Political Wire",
+    "19 Dec",
+    "https://politicalwire.com/2026/12/19/massie-says-trump-is-shielding-melania/",
+    "Massie Says Trump Is Shielding Melania"
+   ],
+   [
+    "Twitchy",
+    "19 Dec",
+    "https://twitchy.com/justmindy/2026/12/19/melania-fires-back-at-massie-n2435552",
+    "Melania Trump Just DESTROYED Thomas Massie: ‘Quote One Passage or Apologize for Your Lies’"
+   ],
+   [
+    "Daily Mail",
+    "19 Dec",
+    "https://www.dailymail.com/news/article-16382431/melania-trump-epstein-files-thomas-massie.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+    "'Apologize for using me': Melania Trump unleashes an unprecedented outburst over Epstein files"
+   ],
+   [
+    "RedState",
+    "19 Dec",
+    "https://redstate.com/nick-arama/2026/12/19/melania-dunks-massie-into-next-week-after-he-makes-nasty-implications-about-epstein-n2210654",
+    "Melania Mic Drops Massie Into Next Week After He Makes Nasty Implications About Her and Epstein"
+   ],
+   [
+    "Times of India",
+    "19 Dec",
+    "https://timesofindia.indiatimes.com/world/us/melania-trump-demands-apology-from-thomas-massie-after-he-claims-epstein-files-may-contain-embarrassing-information-about-her-using-me-as-a-pawn-in-your-sophomoric-political-game/articleshow/136884933.cms",
+    "Melania Trump demands apology from Thomas Massie after he claims Epstein files may contain ‘embarrassing’ information about her: 'Using me as a pawn in your sophomoric political game'"
+   ],
+   [
+    "The Hindu",
+    "19 Dec",
+    "https://www.thehindu.com/news/international/melania-trump-accuses-republican-lawmaker-of-baseless-lies-about-epstein-files/article71836337.ece",
+    "Melania Trump accuses Republican lawmaker of 'baseless lies' about Epstein files"
+   ],
+   [
+    "Investing.com",
+    "19 Dec",
+    "https://www.investing.com/news/economy-news/melania-trump-hits-back-at-massie-over-epstein-files-claims-demands-proof-5096563",
+    "Melania Trump hits back at Massie over Epstein files claims, demands proof"
+   ],
+   [
+    "BBC News",
+    "19 Dec",
+    "https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo?at_medium=RSS&at_campaign=rss",
+    "First Lady Melania Trump calls Republican's Epstein allegations 'lies'"
+   ],
+   [
+    "Washington Examiner",
+    "19 Dec",
+    "https://www.washingtonexaminer.com/news/white-house/4840737/melania-trump-demand-massie-apologize-epstein-files-embarrassing/",
+    "Melania Trump demands Massie apologize for saying Epstein files contain ‘embarrassing’ details about first lady"
+   ],
+   [
+    "Metro",
+    "19 Dec",
+    "https://metro.co.uk/2026/12/19/melania-trump-issues-furious-response-republicans-epstein-lies-rare-outburst-29857120/",
+    "Melania Trump issues furious response to Republican’s Epstein ‘lies’ with rare outburst"
+   ],
+   [
+    "The Straits Times",
+    "19 Dec",
+    "https://www.straitstimes.com/world/united-states/melania-trump-accuses-republican-lawmaker-of-baseless-lies-about-epstein-files",
+    "Melania Trump accuses Republican lawmaker of ‘baseless lies’ about Epstein files"
+   ],
+   [
+    "Sky News",
+    "19 Dec",
+    "https://news.sky.com/story/melania-trump-hits-out-at-baseless-epstein-lies-from-republican-congressman-13625950",
+    "Melania Trump hits out at 'baseless' Epstein 'lies' from Republican congressman"
+   ],
+   [
+    "CNA",
+    "19 Dec",
+    "https://www.channelnewsasia.com/world/melania-trump-demand-apology-lawmaker-epstein-6727511",
+    "Melania Trump demands apology from lawmaker over Epstein comments"
+   ],
+   [
+    "The Post Millennial",
+    "19 Dec",
+    "https://thepostmillennial.com/news/melania-trump-demands-apology-from-thomas-massie-after-he-says-epstein-files-have-something",
+    "Melania Trump demands apology from Thomas Massie after he says Epstein files have ‘something embarrassing’ about her"
+   ],
+   [
+    "Breitbart",
+    "19 Dec",
+    "https://www.breitbart.com/politics/2026/12/19/melania-trump-to-massie-quote-a-single-passage-or-apologize-for-lies/",
+    "Melania Trump to Massie: 'Quote a Single Passage' or Apologize for 'Lies'"
+   ],
+   [
+    "The West Australian",
+    "19 Dec",
+    "https://thewest.com.au/news/crime/melania-trump-demands-apology-over-epstein-remarks-c-23323135",
+    "Melania Trump demands apology over Epstein remarks"
+   ],
+   [
+    "The Hill",
+    "20 Dec",
+    "https://thehill.com/homenews/administration/6292931-melania-trump-massie-epstein-files/",
+    "Melania Trump fires back at Massie over Epstein files insinuation"
+   ],
+   [
+    "RTÉ News",
+    "20 Dec",
+    "https://www.rte.ie/news/world/2026/1220/1603526-melania-comments/",
+    "Melania Trump demands apology from Republican Massie"
+   ],
+   [
+    "NDTV",
+    "20 Dec",
+    "https://www.ndtv.com/world-news/baseless-lies-melania-trump-slams-us-lawmaker-over-epstein-files-claims-12489128#publisher=newsstand",
+    "'Baseless Lies': Melania Trump Slams US Lawmaker Over Epstein Files Claims"
+   ]
+  ],
+  "secretary-marco-rubio-announces-potential-deportation-somali": [
+   [
+    "MyNorthwest",
+    "19 Dec",
+    "https://mynorthwest.com/national/rubio-determines-somali-refugees-without-permanent-residence-can-be-deported/4313830",
+    "Rubio determines Somali refugees without permanent residence can be deported"
+   ],
+   [
+    "PBS NewsHour",
+    "19 Dec",
+    "https://www.pbs.org/newshour/politics/somali-refugees-without-permanent-residence-can-be-deported-rubio-determines",
+    "Somali refugees without permanent residence can be deported, Rubio determines"
+   ],
+   [
+    "ABC News (US)",
+    "19 Dec",
+    "https://abcnews.com/US/wireStory/rubio-determines-somali-refugees-permanent-residence-deported-139050659",
+    "Rubio determines Somali refugees without permanent residence can be deported"
+   ],
+   [
+    "Hindustan Times",
+    "19 Dec",
+    "https://www.hindustantimes.com/world-news/us-news/marco-rubio-clears-path-for-deportation-of-somali-refugees-without-us-permanent-residency-101797643352322.html",
+    "Marco Rubio clears path for deportation of Somali refugees without US permanent residency"
+   ],
+   [
+    "Breitbart",
+    "19 Dec",
+    "https://www.breitbart.com/immigration/2026/12/18/rubio-somali-refugees-deportation-green-cards/",
+    "Rubio Clears Way to Deport 4,400 Somali Refugees Without Green Cards"
+   ],
+   [
+    "Powerline",
+    "19 Dec",
+    "https://www.powerlineblog.com/archives/2026/12/rubio-orders-deportation-of-somali-noncitizens.php",
+    "Rubio orders deportation of Somali noncitizens"
+   ],
+   [
+    "Twitchy",
+    "19 Dec",
+    "https://twitchy.com/justmindy/2026/12/18/somali-refugees-marco-rubio-n2435532",
+    "Rubio Just Cleared Deporting Thousands of Somalis—Turns Out “Impossible to Screen” Is Problematic"
+   ],
+   [
+    "The Straits Times",
+    "19 Dec",
+    "https://www.straitstimes.com/world/rubio-lays-groundwork-to-deport-somali-refugees-from-us",
+    "Rubio lays groundwork to deport Somali refugees from US"
+   ],
+   [
+    "Political Wire",
+    "19 Dec",
+    "https://politicalwire.com/2026/12/18/rubio-clears-way-to-deport-somali-refugees/",
+    "Rubio Clears Way to Deport Somali Refugees"
+   ],
+   [
+    "BBC News",
+    "19 Dec",
+    "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&at_campaign=rss",
+    "US says thousands of Somali refugees could be deported"
+   ],
+   [
+    "The Hill",
+    "19 Dec",
+    "https://thehill.com/homenews/administration/6292565-trump-ends-somali-protections/",
+    "Rubio: Somali refugees lacking permanent residency eligible for deportation"
+   ],
+   [
+    "American Wire News",
+    "19 Dec",
+    "https://americanwirenews.com/rubio-clears-way-for-deportation-of-somalis-whove-failed-to-obtain-permanent-status/",
+    "Rubio clears way for deportation of Somalis who’ve failed to obtain permanent status"
+   ],
+   [
+    "BizPac Review",
+    "19 Dec",
+    "https://www.bizpacreview.com/2026/12/19/rubio-clears-way-for-deportation-of-somalis-whove-failed-to-obtain-permanent-status-1671865/",
+    "Rubio clears way for deportation of Somalis who’ve failed to obtain permanent status"
+   ],
+   [
+    "Washington Post",
+    "19 Dec",
+    "https://www.washingtonpost.com/politics/2026/12/19/trump-administration-paves-way-deport-more-than-4000-somali-refugees/",
+    "Trump administration paves way to deport more than 4,000 Somali refugees"
+   ],
+   [
+    "The Post Millennial",
+    "19 Dec",
+    "https://thepostmillennial.com/news/dems-cry-racism-as-rubio-moves-to-deport-thousands-of-somali-refugees-who-failed-to-integrate",
+    "Dems cry racism as Rubio moves to deport thousands of Somali refugees who failed to ‘integrate into American society’"
+   ],
+   [
+    "The Guardian",
+    "19 Dec",
+    "https://www.theguardian.com/us-news/2026/dec/19/somali-refugee-deportations-rubio-state-department",
+    "Rubio says Somali refugees in US without permanent residence status can be deported"
+   ],
+   [
+    "France 24",
+    "19 Dec",
+    "https://www.france24.com/en/us-says-somali-refugees-without-permanent-residence-can-be-deported",
+    "US says Somali refugees without permanent residence can be deported"
+   ],
+   [
+    "Legal Insurrection",
+    "19 Dec",
+    "https://legalinsurrection.com/2026/12/rubio-clears-way-to-deport-thousands-of-somali-refugees/?utm_source=rss&utm_medium=rss&utm_campaign=rubio-clears-way-to-deport-thousands-of-somali-refugees",
+    "Rubio Clears Way to Deport Thousands of Somali Refugees"
+   ],
+   [
+    "Channel 4 News",
+    "19 Dec",
+    "https://www.channel4.com/news/us-orders-deportation-of-somali-refugees-without-permanent-residency",
+    "US orders deportation of Somali refugees without permanent residency"
+   ],
+   [
+    "CBS News",
+    "19 Dec",
+    "https://www.cbsnews.com/news/marco-rubio-determines-somali-refugees-without-permanent-residence-national-security-risk-deported/",
+    "Rubio says Somalis without permanent residence can be deported"
+   ],
+   [
+    "Washington Examiner",
+    "19 Dec",
+    "https://www.washingtonexaminer.com/policy/immigration/4840706/rubio-dhs-remove-somali-refugee-not-permanent-us-resident/",
+    "Rubio clears way for deportation of all Somali refugees who have not become permanent US residents"
+   ],
+   [
+    "Citizen Free Press",
+    "19 Dec",
+    "https://citizenfreepress.com/breaking/samrt-move-rubio-sayonara-to-somalis/",
+    "Rubio targets Somalis for deportation."
+   ],
+   [
+    "Newsweek",
+    "20 Dec",
+    "https://www.newsweek.com/map-shows-largest-somali-communities-as-trump-faces-deportation-backlash-12843554",
+    "Map Shows Largest Somali Communities as Trump Faces Deportation Backlash"
+   ]
+  ],
+  "france-deploys-70-000-police-cost-living": [
+   [
+    "CityNews Toronto",
+    "19 Dec",
+    "https://toronto.citynews.ca/2026/12/19/small-crowds-in-france-defy-bans-on-cost-of-living-protests-as-70000-police-are-deployed/",
+    "Small crowds in France defy bans on cost of living protests as 70,000 police are deployed"
+   ],
+   [
+    "CityNews Edmonton",
+    "19 Dec",
+    "https://edmonton.citynews.ca/2026/12/19/small-crowds-in-france-defy-bans-on-cost-of-living-protests-as-70000-police-are-deployed/",
+    "Small crowds in France defy bans on cost of living protests as 70,000 police are deployed"
+   ],
+   [
+    "CityNews Halifax",
+    "19 Dec",
+    "https://halifax.citynews.ca/2026/12/19/small-crowds-in-france-defy-bans-on-cost-of-living-protests-as-70000-police-are-deployed/",
+    "Small crowds in France defy bans on cost of living protests as 70,000 police are deployed"
+   ],
+   [
+    "CityNews - Winnipeg",
+    "19 Dec",
+    "https://winnipeg.citynews.ca/2026/12/19/small-crowds-in-france-defy-bans-on-cost-of-living-protests-as-70000-police-are-deployed/",
+    "Small crowds in France defy bans on cost of living protests as 70,000 police are deployed"
+   ],
+   [
+    "CityNews Montreal",
+    "19 Dec",
+    "https://montreal.citynews.ca/2026/12/19/small-crowds-in-france-defy-bans-on-cost-of-living-protests-as-70000-police-are-deployed/",
+    "Small crowds in France defy bans on cost of living protests as 70,000 police are deployed"
+   ],
+   [
+    "CityNews Kitchener",
+    "19 Dec",
+    "https://kitchener.citynews.ca/2026/12/19/small-crowds-in-france-defy-bans-on-cost-of-living-protests-as-70000-police-are-deployed/",
+    "Small crowds in France defy bans on cost of living protests as 70,000 police are deployed"
+   ],
+   [
+    "CityNews Ottawa",
+    "19 Dec",
+    "https://ottawa.citynews.ca/2026/12/19/small-crowds-in-france-defy-bans-on-cost-of-living-protests-as-70000-police-are-deployed/",
+    "Small crowds in France defy bans on cost of living protests as 70,000 police are deployed"
+   ],
+   [
+    "CityNews Calgary",
+    "19 Dec",
+    "https://calgary.citynews.ca/2026/12/19/small-crowds-in-france-defy-bans-on-cost-of-living-protests-as-70000-police-are-deployed/",
+    "Small crowds in France defy bans on cost of living protests as 70,000 police are deployed"
+   ],
+   [
+    "Belfast Telegraph",
+    "19 Dec",
+    "https://www.belfasttelegraph.co.uk/news/world-news/crowds-in-france-defy-bans-on-cost-of-living-protests-as-70000-police-deployed/a/166513108.html",
+    "Crowds in France defy bans on cost of living protests as 70,000 police deployed"
+   ],
+   [
+    "France 24",
+    "19 Dec",
+    "https://www.france24.com/en/france-deploys-police-and-imposes-restrictions-ahead-of-cost-of-living-protests",
+    "France deploys police and imposes restrictions ahead of cost of living protests"
+   ],
+   [
+    "Irish Mirror",
+    "19 Dec",
+    "https://www.irishmirror.ie/news/world-news/france-deploys-70000-police-restricts-37995027",
+    "France deploys 70,000 police and restricts protests amid cost of living crisis"
+   ],
+   [
+    "Breitbart",
+    "19 Dec",
+    "https://www.breitbart.com/europe/2026/12/19/france-deploys-70000-police-amid-threat-of-leftist-riots/",
+    "France Deploys 70,000 Police, Hundreds of Leftist Rioters Arrested"
+   ],
+   [
+    "The West Australian",
+    "19 Dec",
+    "https://thewest.com.au/politics/france-deploys-70000-police-ahead-of-more-protests-c-23322448",
+    "France deploys 70,000 police ahead of more protests"
+   ],
+   [
+    "Hindustan Times",
+    "19 Dec",
+    "https://www.hindustantimes.com/world-news/france-deploys-70-000-police-and-imposes-restrictions-on-cost-of-living-protests-101797699406352.html",
+    "France deploys 70,000 police and imposes restrictions on cost of living protests"
+   ],
+   [
+    "Christian Science Monitor",
+    "19 Dec",
+    "https://www.csmonitor.com/World/Europe/2026/1219/france-protests-police-cost-of-living?icid=rss",
+    "Small crowds defy bans on cost-of-living protests as France deploys 70,000 police"
+   ],
+   [
+    "Washington Post",
+    "19 Dec",
+    "https://www.washingtonpost.com/world/2026/12/19/france-deploys-70000-police-staunch-protests-over-high-costs/",
+    "France deploys 70,000 police to stanch protests over high costs"
+   ],
+   [
+    "NDTV",
+    "20 Dec",
+    "https://www.ndtv.com/world-news/france-deploys-70-000-police-amid-new-renewed-protests-over-cost-of-living-12487560#publisher=newsstand",
+    "France Deploys 70,000 Police Amid New Renewed Protests Over Cost Of Living"
+   ],
+   [
+    "Organiser",
+    "20 Dec",
+    "https://organiser.org/2026/12/20/433582/international/france-deploys-70000-police-as-left-wing-unions-call-protests-city-centre-marches-banned-amid-christmas-unrest-fears/",
+    "France deploys 70,000 police as left-wing unions call protests, city-centre marches banned amid Christmas unrest fears"
+   ]
+  ],
+  "nearly-13m-raised-slain-nyc-chef-jacky": [
+   [
+    "The Federalist",
+    "18 Dec",
+    "https://thefederalist.com/2026/12/18/jacky-liangs-murder-deserves-a-racial-reckoning/?utm_source=rss&utm_medium=rss&utm_campaign=jacky-liangs-murder-deserves-a-racial-reckoning",
+    "Jacky Liang’s Murder Deserves A Racial Reckoning"
+   ],
+   [
+    "Citizen Free Press",
+    "18 Dec",
+    "https://citizenfreepress.com/breaking/watch-live-funeral-service-for-jacky-liang/",
+    "Watch Live | Funeral service for Jacky Liang."
+   ],
+   [
+    "American Wire News",
+    "18 Dec",
+    "https://americanwirenews.com/aoc-may-look-at-attending-jacky-liangs-funeral-if-logistics-allow/",
+    "AOC ‘may look at’ attending Jacky Liang’s funeral – if ‘logistics’ allow"
+   ],
+   [
+    "China Digital Times",
+    "18 Dec",
+    "https://chinadigitaltimes.net/2026/12/translations-on-the-death-of-new-york-city-chef-jacky-liang-jiecai-if-you-can-act-take-action-if-you-can-speak-speak-out/",
+    "Translations on the Death of New York City Chef “Jacky” Liang Jiecai: “If You Can Act, Take Action; If You Can Speak, Speak Out.”"
+   ],
+   [
+    "WANE - Fort Wayne News",
+    "18 Dec",
+    "https://www.wane.com/top-stories/mourners-gather-to-honor-slain-chef-jacky-liang-at-brooklyn-funeral-speakers-to-address-public/",
+    "'We are all Jacky': New York City gathers to mourn and remember chef Jacky Liang"
+   ],
+   [
+    "Jewish News Syndicate",
+    "18 Dec",
+    "https://www.jns.org/news/u-s-news/jewish-nyc-students-show-solidarity-with-chinese-americans-after-jacky-liang-killing",
+    "Jewish NYC students show solidarity with Chinese Americans after Jacky Liang killing"
+   ],
+   [
+    "The Guardian US",
+    "18 Dec",
+    "https://www.theguardian.com/us-news/video/2026/dec/18/new-york-officials-pay-tribute-at-funeral-held-for-jacky-liang-video",
+    "New York officials pay tribute at funeral held for Jacky Liang – video"
+   ],
+   [
+    "WFLA - Tampa Bay",
+    "18 Dec",
+    "https://www.wfla.com/news/national/mourners-gather-to-honor-slain-chef-jacky-liang-at-brooklyn-funeral-speakers-to-address-public/",
+    "'We are all Jacky': New York City gathers to mourn and remember chef Jacky Liang"
+   ],
+   [
+    "WGN News",
+    "18 Dec",
+    "https://wgntv.com/news/we-are-all-jacky-new-york-city-gathers-to-mourn-and-remember-chef-jacky-liang/",
+    "'We are all Jacky': New York City gathers to mourn and remember chef Jacky Liang"
+   ],
+   [
+    "The Hindu",
+    "19 Dec",
+    "https://www.thehindu.com/news/international/mourners-say-goodbye-to-chinese-chef-killed-in-new-york-subway-station/article71834423.ece",
+    "Mourners say goodbye to Chinese chef killed in New York subway station"
+   ],
+   [
+    "Fox News",
+    "19 Dec",
+    "https://www.foxnews.com/world/k-pop-superstars-bts-mourn-slain-nyc-chef-outrage-subway-beating-goes-global",
+    "K-pop superstars BTS mourn slain NYC chef as outrage over subway beating goes global"
+   ],
+   [
+    "BizPac Review",
+    "19 Dec",
+    "https://www.bizpacreview.com/2026/12/19/nearly-13m-raised-for-slain-nyc-chef-jacky-liangs-family-in-gofundmes-biggest-2026-drive-1671922/",
+    "Nearly $13M raised for slain NYC chef Jacky Liang’s family in GoFundMe’s biggest 2026 drive"
+   ],
+   [
+    "Daily Mail",
+    "19 Dec",
+    "https://www.dailymail.com/news/article-16382023/NYC-teen-arrests-skyrocket-Jacky-Liang.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+    "Teen arrests skyrocket to highest level in years in woke NYC as country reels from chef murder on subway"
+   ],
+   [
+    "Taipei Times",
+    "20 Dec",
+    "https://www.taipeitimes.com/News/world/archives/2026/12/20/2003869799",
+    "Family, officials mourn Chinese chef killed in NYC subway"
+   ]
+  ],
+  "senate-investigate-trump-led-u-war-iran": [
+   [
+    "The Express Tribune",
+    "18 Dec",
+    "https://tribune.com.pk/story/2646344/hormuz-shipping-comes-under-at-least-200-attacks-since-iran-war",
+    "US Senate will probe how Trump took US to war in Iran, senior lawmaker says"
+   ],
+   [
+    "The Straits Times",
+    "19 Dec",
+    "https://www.straitstimes.com/world/europe/us-senate-will-probe-how-trump-took-us-to-war-in-iran-senior-lawmaker-says",
+    "US Senate will probe how Trump took US to war in Iran, senior lawmaker says"
+   ],
+   [
+    "Al-Monitor",
+    "19 Dec",
+    "https://www.al-monitor.com/originals/2026/12/exclusive-us-senate-will-probe-how-trump-took-us-war-iran-senior-lawmaker-says",
+    "Exclusive-US Senate will probe how Trump took US to war in Iran, senior lawmaker says"
+   ],
+   [
+    "CNBC",
+    "19 Dec",
+    "https://www.cnbc.com/2026/12/19/trump-senate-iran-war-investigation.html",
+    "Senate will probe how Trump took U.S. to war in Iran, senior lawmaker says"
+   ],
+   [
+    "Hindustan Times",
+    "19 Dec",
+    "https://www.hindustantimes.com/world-news/us-news/us-senate-will-probe-into-trumps-decision-to-enter-iran-war-says-senior-lawmaker-101797685373318.html",
+    "US Senate will probe into Trump's decision to enter Iran war, says senior lawmaker"
+   ],
+   [
+    "NewsNation",
+    "19 Dec",
+    "https://www.newsnationnow.com/politics/senate-democrats-investigate-trump-iran-war-chris-coons/",
+    "Senate Democrats plan investigation into Trump's decision to start Iran war"
+   ],
+   [
+    "NDTV",
+    "19 Dec",
+    "https://www.ndtv.com/world-news/us-senate-to-probe-how-donald-trump-got-into-war-with-iran-report-12488581#publisher=newsstand",
+    "US Senate To Probe How Trump Got Into War With Iran: Report"
+   ],
+   [
+    "Hot Air",
+    "19 Dec",
+    "https://hotair.com/headlines/2026/12/19/whither-the-iran-war-n3822041",
+    "Whither the Iran War?"
+   ],
+   [
+    "Seeking Alpha",
+    "19 Dec",
+    "https://seekingalpha.com/news/4684848-trumps-decision-start-iran-war-probed-by-senate-democrats?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+    "Trump's decision to start Iran war to be probed by Senate Democrats"
+   ],
+   [
+    "Japan Times",
+    "19 Dec",
+    "https://www.japantimes.co.jp/news/2026/12/20/world/politics/us-senate-probe-trump-iran-war/",
+    "U.S. Senate will probe how Trump took Washington to war in Iran"
+   ],
+   [
+    "Off The Press",
+    "20 Dec",
+    "https://offthepress.com/r/195924?c=rss",
+    "Senate Democrats to investigate Trump's decision to take U.S. into war with Iran"
+   ]
+  ],
+  "trump-threatens-withdraw-u-troops-south-korea": [
+   [
+    "Yonhap",
+    "18 Dec",
+    "https://en.yna.co.kr/view/AEN20261219001400315",
+    "(URGENT) Trump calls trade with S. Korea 'unfair,' says Seoul needs to pay more for defense"
+   ],
+   [
+    "The Hindu",
+    "18 Dec",
+    "https://www.thehindu.com/news/international/trump-threatens-to-pull-us-troops-from-south-korea-unless-two-countries-reach-deal-on-trade/article71832965.ece",
+    "Trump threatens to pull U.S. troops from South Korea unless two countries reach deal on trade"
+   ],
+   [
+    "The Guardian",
+    "19 Dec",
+    "https://www.theguardian.com/world/2026/dec/19/trump-tells-south-korean-president-us-troops-will-be-pulled-unless-trade-deficit-reduced",
+    "Trump tells South Korean president US troops will be pulled unless trade deficit reduced"
+   ],
+   [
+    "Japan Times",
+    "19 Dec",
+    "https://www.japantimes.co.jp/news/2026/12/19/asia-pacific/politics/trump-us-troops-south-korea/",
+    "Trump threatens to pull U.S. troops from South Korea over trade deficit"
+   ],
+   [
+    "Fox News",
+    "19 Dec",
+    "https://www.foxnews.com/world/trump-threatens-pull-us-troops-south-korea-trade-military-costs",
+    "Trump threatens to pull US troops from South Korea over trade and military costs"
+   ],
+   [
+    "South China Morning Post",
+    "19 Dec",
+    "https://www.scmp.com/news/asia/east-asia/article/3378696/trump-ties-future-us-troops-south-korea-trade-deficit",
+    "Trump ties future of US troops in South Korea to trade deficit"
+   ],
+   [
+    "The Journal",
+    "19 Dec",
+    "https://www.thejournal.ie/trump-south-korea-troop-threat-7264331-Dec2026/",
+    "Trump threatens to pull troops from South Korea unless trade deal agreed"
+   ],
+   [
+    "CNBC",
+    "19 Dec",
+    "https://www.cnbc.com/2026/12/19/trump-presses-south-korea-on-trade-gap-troop-costs-at-summit.html",
+    "Trump presses South Korea on trade gap, troop costs at summit"
+   ],
+   [
+    "Euronews",
+    "19 Dec",
+    "https://www.euronews.com/2026/12/19/trump-threatens-to-withdraw-us-troops-from-south-korea-over-trade-and-defence-costs",
+    "Trump threatens to withdraw US troops from South Korea over trade and defence costs"
+   ],
+   [
+    "Bloomberg",
+    "19 Dec",
+    "https://www.bloomberg.com/news/audio/2026-12-19/trump-threatens-to-pull-troops-from-korea-send-marines-to-cuba",
+    "Trump Threatens to Pull Troops from Korea, Send Marines to Cuba"
+   ],
+   [
+    "End Time Headlines",
+    "19 Dec",
+    "https://endtimeheadlines.org/2026/12/trump-threatens-to-pull-us-troops-from-south-korea-over-trade-and-military-costs/",
+    "Trump threatens to pull US troops from South Korea over trade and military costs"
+   ],
+   [
+    "Military.com",
+    "19 Dec",
+    "https://www.military.com/video/trump-threatens-to-pull-us-troops-from-south-korea-unless-trade-deal-is-reached",
+    "Trump Threatens to Pull US Troops from South Korea Unless Trade Deal Is Reached"
+   ]
+  ],
+  "elizabeth-holmes-seeks-overturn-fraud-conviction-citing": [
+   [
+    "BBC News",
+    "18 Dec",
+    "https://www.bbc.co.uk/news/articles/cqx2ee6evd8eo?at_medium=RSS&at_campaign=rss",
+    "Elizabeth Holmes seeks to overturn fraud conviction saying evidence was concealed"
+   ],
+   [
+    "RTÉ News",
+    "18 Dec",
+    "https://www.rte.ie/news/us/2026/1218/1603353-elizabeth-holmes/",
+    "Elizabeth Holmes moves to vacate fraud convictions"
+   ],
+   [
+    "US Top News and Analysis",
+    "18 Dec",
+    "https://www.cnbc.com/2026/12/18/elizabeth-holmes-theranos-fraud-conviction.html",
+    "Elizabeth Holmes asks to be freed from prison in new challenge to Theranos conviction"
+   ],
+   [
+    "HuffPost UK",
+    "18 Dec",
+    "https://www.huffingtonpost.co.uk/entry/elizabeth-holmes-fraud-tharanos-evidence_uk_6b250baae4b01f3795686b94",
+    "Elizabeth Holmes Seeks To Overturn Fraud Conviction Over Concealed Evidence Claims"
+   ],
+   [
+    "Sky News",
+    "18 Dec",
+    "https://news.sky.com/story/elizabeth-holmes-launches-new-bid-for-prison-release-13625289",
+    "Elizabeth Holmes launches new bid for prison release"
+   ],
+   [
+    "The Globe and Mail",
+    "18 Dec",
+    "https://www.theglobeandmail.com/world/article-theranos-founder-elizabeth-holmes-seeks-prison-release/",
+    "Theranos founder Elizabeth Holmes seeks prison release by alleging jury didn’t see everything"
+   ],
+   [
+    "KDFW - Fox 4 - Dallas-Fort Worth",
+    "18 Dec",
+    "https://www.fox4news.com/news/theranos-founder-elizabeth-holmes-asks-court-throw-out-conviction-cites-28-million-files-data",
+    "Theranos founder Elizabeth Holmes asks court to throw out conviction, cites 28 million files of data"
+   ],
+   [
+    "Washington Post",
+    "18 Dec",
+    "https://www.washingtonpost.com/nation/2026/12/18/theranos-founder-elizabeth-holmes-files-motion-vacate-conviction/",
+    "Theranos founder Elizabeth Holmes files motion to vacate conviction"
+   ],
+   [
+    "Fast Company",
+    "18 Dec",
+    "https://www.fastcompany.com/91660598/elizabeth-holmes-latest-attempt-to-get-out-of-prison-comes-down-to-this-critical-data?partner=rss&amp;utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=rss+fastcompany&amp;utm_content=rss",
+    "Elizabeth Holmes’ latest attempt to get out of prison comes down to this ‘critical data’"
+   ],
+   [
+    "Citizen Free Press",
+    "18 Dec",
+    "https://citizenfreepress.com/breaking/elizabeth-holmes-files-motion-to-vacate-conviction/",
+    "Elizabeth Holmes files motion to vacate conviction."
+   ],
+   [
+    "We Got This Covered",
+    "19 Dec",
+    "https://wegotthiscovered.com/news/elizabeth-holmes-lawyers-say-prosecutors-called-theranos-data-lost-or-even-destroyed-but-28-million-files-were-sitting-on-a-cloud-platform/",
+    "Elizabeth Holmes’ lawyers say prosecutors called Theranos’ data ‘lost, or even destroyed,’ but 28 million files were sitting on a cloud platform"
+   ]
+  ],
+  "flooding-hampers-rescue-mine-indias-west-bengal": [
+   [
+    "The Guardian",
+    "18 Dec",
+    "https://www.theguardian.com/world/2026/dec/18/india-coal-mine-blast-explosion-dozens-killed-toxic-gases-rescue-mission",
+    "India coalmine explosion kills 42 as toxic gases impede rescue mission"
+   ],
+   [
+    "Sky News",
+    "18 Dec",
+    "https://news.sky.com/story/india-mine-explosion-deaths-rise-to-42-as-hopes-fade-of-finding-survivors-13625199",
+    "India mine explosion deaths rise as hopes fade of finding survivors"
+   ],
+   [
+    "Daily Maverick",
+    "18 Dec",
+    "https://www.dailymaverick.co.za/article/2026-12-18-india-coal-mine-blast-kills-42-few-hopes-left-for-trapped-workers/",
+    "India coal mine blast kills 42, few hopes left for trapped workers"
+   ],
+   [
+    "Euronews",
+    "18 Dec",
+    "https://www.euronews.com/2026/12/18/death-toll-at-indian-coal-mine-blast-rises-to-42-as-rescue-efforts-temporarily-pause",
+    "Death toll at Indian coal mine blast rises to 42 as rescue efforts temporarily pause"
+   ],
+   [
+    "South China Morning Post",
+    "19 Dec",
+    "https://www.scmp.com/news/asia/south-asia/article/3378700/hopes-fade-missing-indian-miners-after-blast-kills-42",
+    "Hopes fade for missing Indian miners after blast kills 42"
+   ],
+   [
+    "RTÉ News",
+    "19 Dec",
+    "https://www.rte.ie/news/world/2026/1219/1603480-india-mine-blast/",
+    "Flooding hampers rescue at India mine after deadly blast"
+   ],
+   [
+    "Dawn",
+    "19 Dec",
+    "https://www.dawn.com/news/2052335/flooding-hampers-rescue-at-mine-in-indias-west-bengal-after-deadly-blast",
+    "Flooding hampers rescue at mine in India's West Bengal after deadly blast"
+   ],
+   [
+    "India Today",
+    "19 Dec",
+    "https://www.indiatoday.in/newsmo/short-videos/what-went-wrong-at-the-bengal-mine-investigation-reveals-lapses-3064957-2026-12-19?utm_source=rss",
+    "What went wrong at the Bengal mine? Investigation reveals lapses"
+   ],
+   [
+    "Economic Times",
+    "19 Dec",
+    "https://economictimes.indiatimes.com/news/india/bengal-mine-blast-six-arrested-including-private-firm-md-search-on-for-four-more-accused-says-cm-suvendu-adhikari/articleshow/136878696.cms",
+    "Bengal mine blast: 6 arrested, search on for 4 more"
+   ],
+   [
+    "The West Australian",
+    "19 Dec",
+    "https://thewest.com.au/news/disaster-and-emergency/grief-anger-mount-as-india-mine-blast-deaths-reach-50-c-23322395",
+    "Grief, anger mount as India mine blast deaths reach 50"
+   ]
+  ]
+ },
+ "META": {
+  "editionId": "2026-12-20",
+  "dateLabel": "Sunday 20 December 2026",
+  "range": "18–20 Dec",
+  "rangeLong": "18–20 December 2026",
+  "lastRun": "20 Dec 2026, 05:42",
+  "digest": [
+   "Melania Trump demands apology from Rep. Thomas Massie over claims Epstein files contain embarrassing details a (Washington Examiner)",
+   "Secretary Marco Rubio announces potential deportation of Somali refugees without permanent residence status (Political Wire)",
+   "U.S. military strike in eastern Pacific leaves three survivors; separate strike in Caribbean kills four (Washington's Top News (WTOP))",
+   "Trump’s grip on Republicans weakened by Epstein veto (The Citizen)"
+  ],
+  "generated": "automatic",
+  "articlePolicy": "source-based-v1",
+  "writer": "local-qwen"
+ },
+ "LEGACY_IDS": {}
+}
