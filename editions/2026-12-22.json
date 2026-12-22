@@ -1,0 +1,3149 @@
+{
+ "TOPICS": [
+  {
+   "id": "uk",
+   "label": "UK"
+  },
+  {
+   "id": "world",
+   "label": "World"
+  },
+  {
+   "id": "science",
+   "label": "Science"
+  },
+  {
+   "id": "tech",
+   "label": "Tech"
+  },
+  {
+   "id": "business",
+   "label": "Business"
+  },
+  {
+   "id": "finance",
+   "label": "Finance"
+  }
+ ],
+ "CATS": {
+  "uk": {
+   "label": "UK news",
+   "topic": "uk"
+  },
+  "world": {
+   "label": "World news",
+   "topic": "world"
+  },
+  "science": {
+   "label": "Science",
+   "topic": "science"
+  },
+  "tech": {
+   "label": "Tech",
+   "topic": "tech"
+  },
+  "business": {
+   "label": "Business",
+   "topic": "business"
+  }
+ },
+ "CATALOG": [
+  [
+   "telegraph",
+   "The Telegraph",
+   "uk",
+   true
+  ],
+  [
+   "bbc",
+   "BBC News",
+   "uk",
+   false
+  ],
+  [
+   "guardian",
+   "The Guardian",
+   "uk",
+   false
+  ],
+  [
+   "times",
+   "The Times",
+   "uk",
+   true
+  ],
+  [
+   "independent",
+   "The Independent",
+   "uk",
+   false
+  ],
+  [
+   "sky",
+   "Sky News",
+   "uk",
+   false
+  ],
+  [
+   "reuters",
+   "Reuters",
+   "world",
+   false
+  ],
+  [
+   "ap",
+   "Associated Press",
+   "world",
+   false
+  ],
+  [
+   "nyt",
+   "The New York Times",
+   "world",
+   true
+  ],
+  [
+   "politico",
+   "Politico Europe",
+   "world",
+   false
+  ],
+  [
+   "economist",
+   "The Economist",
+   "business",
+   true
+  ],
+  [
+   "ft",
+   "Financial Times",
+   "business",
+   true
+  ],
+  [
+   "bloomberg",
+   "Bloomberg",
+   "business",
+   true
+  ],
+  [
+   "wsj",
+   "The Wall Street Journal",
+   "business",
+   true
+  ],
+  [
+   "newscientist",
+   "New Scientist",
+   "science",
+   true
+  ],
+  [
+   "naturenews",
+   "Nature News",
+   "science",
+   false
+  ],
+  [
+   "stat",
+   "STAT",
+   "science",
+   false
+  ],
+  [
+   "ars",
+   "Ars Technica",
+   "tech",
+   false
+  ],
+  [
+   "verge",
+   "The Verge",
+   "tech",
+   false
+  ],
+  [
+   "wired",
+   "Wired",
+   "tech",
+   true
+  ]
+ ],
+ "LEAN": {
+  "L": [
+   "Left",
+   "Left"
+  ],
+  "LL": [
+   "Lean left",
+   "Left-Center"
+  ],
+  "C": [
+   "Centre",
+   "Least Biased"
+  ],
+  "LR": [
+   "Lean right",
+   "Right-Center"
+  ],
+  "R": [
+   "Right",
+   "Right"
+  ],
+  "S": [
+   "Science",
+   "Pro-Science (not rated left–right)"
+  ],
+  "P": [
+   "Primary",
+   "Primary source, not a news outlet"
+  ],
+  "NR": [
+   "Unrated",
+   "No Media Bias/Fact Check rating found"
+  ],
+  "NC": [
+   "Unchecked",
+   "Rating not looked up yet"
+  ]
+ },
+ "FOLLOWED": [
+  {
+   "name": "BBC News",
+   "topic": "uk"
+  },
+  {
+   "name": "The Guardian",
+   "topic": "uk"
+  },
+  {
+   "name": "Sky News",
+   "topic": "uk"
+  },
+  {
+   "name": "The Telegraph",
+   "topic": "uk"
+  },
+  {
+   "name": "Daily Mail",
+   "topic": "uk"
+  },
+  {
+   "name": "ITV News",
+   "topic": "uk"
+  },
+  {
+   "name": "RTÉ News",
+   "topic": "uk"
+  },
+  {
+   "name": "Financial Times",
+   "topic": "finance"
+  },
+  {
+   "name": "The Economist",
+   "topic": "finance"
+  },
+  {
+   "name": "CNBC",
+   "topic": "finance"
+  },
+  {
+   "name": "City AM",
+   "topic": "finance"
+  },
+  {
+   "name": "The New York Times",
+   "topic": "world"
+  },
+  {
+   "name": "NPR",
+   "topic": "world"
+  },
+  {
+   "name": "Fox News",
+   "topic": "world"
+  },
+  {
+   "name": "Al Jazeera English",
+   "topic": "world"
+  },
+  {
+   "name": "France 24",
+   "topic": "world"
+  },
+  {
+   "name": "DW News",
+   "topic": "world"
+  },
+  {
+   "name": "Politico Europe",
+   "topic": "world"
+  },
+  {
+   "name": "Euronews",
+   "topic": "world"
+  },
+  {
+   "name": "South China Morning Post",
+   "topic": "world"
+  },
+  {
+   "name": "Nature News",
+   "topic": "science"
+  },
+  {
+   "name": "New Scientist",
+   "topic": "science"
+  },
+  {
+   "name": "ScienceDaily",
+   "topic": "science"
+  },
+  {
+   "name": "TechCrunch",
+   "topic": "tech"
+  },
+  {
+   "name": "The Verge",
+   "topic": "tech"
+  },
+  {
+   "name": "Ars Technica",
+   "topic": "tech"
+  }
+ ],
+ "STORIES": [
+  {
+   "id": "chips-export-controls-pass-senate-head-house",
+   "topic": "tech",
+   "source": "France 24",
+   "time": "21 Dec",
+   "url": "https://www.france24.com/en/tv-shows/business/20261221-us-senate-passes-ai-chip-export-control-bill-in-wake-of-nvidia-scandal",
+   "headline": "US Senate passes AI chip export control bill following Nvidia scandal",
+   "summary": "The legislation, designed to prevent high-powered chips from reaching Chinese firms, will now move to the House for a vote this week.",
+   "points": [],
+   "publishedLabel": "21 Dec 2026",
+   "article": [
+    "The legislation, designed to prevent high-powered chips from reaching Chinese firms, will now move to the House for a vote this week. The scandal involving Nvidia’s CEO Jensen Huang, who resigned over alleged affairs and ties to Chinese intelligence, has spurred bipartisan backing for stricter export controls.",
+    "The US Senate passed sweeping export control legislation to limit China’s access to advanced US chip technology after the Nvidia scandal. The Export Controls Modernisation Act grants Congress authority over chip exports and requires firms to track chips to prevent smuggling. The bill emerged after Nvidia’s CEO Jensen Huang resigned amid allegations of misconduct and espionage, though he was later reinstated."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-22T00:42:29+00:00",
+   "articleSources": [
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/en/tv-shows/business/20261221-us-senate-passes-ai-chip-export-control-bill-in-wake-of-nvidia-scandal"
+    },
+    {
+     "name": "City AM",
+     "url": "https://www.cityam.com/us-senate-passes-sweeping-chip-export-control-legislation-in-wake-of-nvidia-scandal/"
+    }
+   ],
+   "location": {
+    "label": "Beijing, China",
+    "shortLabel": "Beijing",
+    "lat": 39.9042,
+    "lng": 116.4074
+   },
+   "image": "https://image.cnbcfm.com/api/v1/image/108573833-17975416462026-12-17t210639z_249033300_rc2w9paovus2_rtrmadp_0_usa-trump-epstein.jpeg?v=1797541697&w=1920&h=1080",
+   "imageAlt": "Chips export controls pass Senate, head to House for votes",
+   "imageCredit": "CNBC"
+  },
+  {
+   "id": "spacex-shares-donated-millions-childrens-accounts-trump",
+   "topic": "world",
+   "source": "Washington's Top News (WTOP)",
+   "time": "22 Dec",
+   "url": "https://wtop.com/national/2026/12/2-spacex-shares-arrive-in-millions-of-trump-accounts-for-children/",
+   "headline": "SpaceX shares donated to millions of children's accounts in Trump-linked investment plans",
+   "summary": "President Donald Trump announced that two SpaceX shares arrived in millions of children's Trump accounts at Mar-a-Lago on Monday.",
+   "points": [],
+   "publishedLabel": "22 Dec 2026",
+   "article": [
+    "President Donald Trump announced that two SpaceX shares arrived in millions of children's Trump accounts at Mar-a-Lago on Monday. SpaceX pledged one share per account, with CEO Elon Musk matching each with an additional share, creating a total of two shares per child.",
+    "Elon Musk and SpaceX donated billions of dollars' worth of shares to 'Trump accounts' for U.S. children, which Donald Trump hailed as 'very spectacular'. Each child's account received two SpaceX shares after Musk committed to personally matching each share provided by the company."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-22T00:39:50+00:00",
+   "articleSources": [
+    {
+     "name": "Washington's Top News (WTOP)",
+     "url": "https://wtop.com/national/2026/12/2-spacex-shares-arrive-in-millions-of-trump-accounts-for-children/"
+    },
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/us-news/2026/dec/21/spacex-elon-musk-trump-accounts-share-donation"
+    }
+   ],
+   "location": {
+    "label": "Los Angeles, California, USA",
+    "shortLabel": "Los Angeles",
+    "lat": 34.0522,
+    "lng": -118.2437
+   },
+   "image": "https://i.guim.co.uk/img/media/bf912b70d8ab606ffa3a2dc7a882cde355e706d7/358_0_3334_2667/master/3334.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=eb864f79c8b04a698b6ee90c9ecf873a",
+   "imageAlt": "SpaceX shares donated to millions of children's accounts in Trump-linked investment plans",
+   "imageCredit": "The Guardian"
+  },
+  {
+   "id": "trump-administration-proposes-childcare-benefits-stay-home",
+   "topic": "world",
+   "source": "CityNews Toronto",
+   "time": "21 Dec",
+   "url": "https://toronto.citynews.ca/2026/12/21/trump-administration-wants-to-pay-some-parents-to-stay-at-home-with-their-children/",
+   "headline": "Trump administration proposes childcare benefits for stay-at-home parents",
+   "summary": "The plan aims to compensate stay-at-home parents for lost income, marking a shift from the program’s traditional use of supporting workforce participation.",
+   "points": [],
+   "publishedLabel": "21 Dec 2026",
+   "article": [
+    "The plan aims to compensate stay-at-home parents for lost income, marking a shift from the program’s traditional use of supporting workforce participation. The initiative reflects a broader administration effort to promote conservative family values, including younger marriage and child-rearing arrangements.",
+    "The White House revealed a proposal Monday offering federal childcare subsidies to qualifying stay-at-home parents, replacing traditional workforce-focused support. Participating states would be able to offer a new type of subsidized childcare where parents provide care at home under the new program. Eligible married couples could receive annual payments of about $9,000 per child, with one parent working at least 35 hours weekly, according to Reuters. The policy seeks to acknowledge the economic role of parents who exit paid employment to raise children."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-22T00:43:23+00:00",
+   "articleSources": [
+    {
+     "name": "CityNews Toronto",
+     "url": "https://toronto.citynews.ca/2026/12/21/trump-administration-wants-to-pay-some-parents-to-stay-at-home-with-their-children/"
+    },
+    {
+     "name": "American Wire News",
+     "url": "https://americanwirenews.com/trump-administration-proposes-9000-childcare-benefit-for-stay-at-home-parents-but-who-qualifies/"
+    }
+   ],
+   "location": {
+    "label": "Washington, D.C., USA",
+    "shortLabel": "Washington, D.C.",
+    "lat": 38.9072,
+    "lng": -77.0369
+   },
+   "image": "https://i.abcnewsfe.com/a/8836c674-0d79-4982-8d41-24712176cf4a/mom-2-as-gmh-261221_1797890880312_hpMain_16x9.jpg?w=1600",
+   "imageAlt": "Trump administration proposes childcare benefits for stay-at-home parents",
+   "imageCredit": "ABC News (US)"
+  },
+  {
+   "id": "frankie-valli-iconic-four-seasons-singer-dies",
+   "topic": "world",
+   "source": "Manchester Union leader",
+   "time": "21 Dec",
+   "url": "https://www.unionleader.com/obituaries/frankie-valli-four-seasons-singer-who-defined-an-era-dies-at-92-86cd9fa9",
+   "headline": "Frankie Valli, the iconic Four Seasons singer, dies at 92",
+   "summary": "Frankie Valli, known for his signature falsetto, has died at the age of 92, marking the end of a seven-decade music career.",
+   "points": [],
+   "publishedLabel": "21 Dec 2026",
+   "article": [
+    "Frankie Valli, known for his signature falsetto, has died at the age of 92, marking the end of a seven-decade music career. Frankie Valli, famed for his unique voice, left a lasting legacy as a global music icon whose sound defined generations.",
+    "Frankie Valli, the frontman of The Four Seasons and a solo artist for six decades, has died at 92. Frankie Valli, born Francesco Castelluccio in Newark, New Jersey, on May 3, 1934, chose music at age seven after seeing Frank Sinatra at the Paramount Theatre."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-22T00:45:32+00:00",
+   "articleSources": [
+    {
+     "name": "Manchester Union leader",
+     "url": "https://www.unionleader.com/obituaries/frankie-valli-four-seasons-singer-who-defined-an-era-dies-at-92-86cd9fa9"
+    },
+    {
+     "name": "HuffPost UK",
+     "url": "https://www.huffingtonpost.co.uk/entry/frankie-valli-dies-aged-92_uk_6b28d123e4b0abd3a8e7ae3e"
+    }
+   ],
+   "location": {
+    "label": "New York, USA",
+    "shortLabel": "New York",
+    "lat": 40.7128,
+    "lng": -74.006
+   },
+   "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/92af/live/f0b88850-fd37-11f1-bbf3-2f61110603a9.jpg",
+   "imageAlt": "Singer Frankie Valli on the Hollywood Walk of Fame posing for pictures from paparazzi. He is wearing a blue t-shirt underneath a black blazer and sunglasses and has his arms outstretched while facing the camera",
+   "imageCredit": "BBC News"
+  },
+  {
+   "id": "anthropic-releases-claude-opus-5-6-sonnet",
+   "topic": "tech",
+   "source": "The Information",
+   "time": "21 Dec",
+   "url": "https://www.theinformation.com/briefings/anthropic-releases-claude-models-whose-safeguards-sparked-backlash",
+   "headline": "Anthropic Releases Claude Opus 5.6 and Sonnet 5.6 with New Usage Restrictions",
+   "summary": "Anthropic released updated Claude Opus 5.6 and Sonnet 5.6 models with new limitations on how developers can use them for training.",
+   "points": [],
+   "publishedLabel": "21 Dec 2026",
+   "article": [
+    "Anthropic released updated Claude Opus 5.6 and Sonnet 5.6 models with new limitations on how developers can use them for training. The Opus 5.6 model, designed for coding and professional tasks, includes enhanced visual and spatial reasoning capabilities.",
+    "Anthropic launched Claude Sonnet 5.6 and Opus 5.6, priced identically to earlier versions but featuring significant performance improvements. Subscribers receive a doubled usage limit and a free reset during the holiday period with the new models. Anthropic has introduced new restrictions on model usage, blocking research into LLM pretraining and compute multipliers to prevent rapid AI capability growth."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-22T00:44:40+00:00",
+   "articleSources": [
+    {
+     "name": "The Information",
+     "url": "https://www.theinformation.com/briefings/anthropic-releases-claude-models-whose-safeguards-sparked-backlash"
+    },
+    {
+     "name": "Simon Willison",
+     "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/"
+    }
+   ],
+   "location": {
+    "label": "San Francisco Bay Area, USA",
+    "shortLabel": "California",
+    "lat": 37.4419,
+    "lng": -122.143
+   },
+   "image": "https://image.cnbcfm.com/api/v1/image/108556064-1795129228949-gettyimages-2305334314-ANTHROPIC_IPO.jpeg?v=1796758272&w=1920&h=1080",
+   "imageAlt": "Anthropic Releases Claude Opus 5.6 and Sonnet 5.6 with New Usage Restrictions",
+   "imageCredit": "CNBC"
+  },
+  {
+   "id": "openai-grants-select-firms-access-internal-ai",
+   "topic": "tech",
+   "source": "Slashdot",
+   "time": "21 Dec",
+   "url": "https://tech.slashdot.org/story/26/12/21/1528224/openai-offers-select-firms-access-to-powerful-internal-ai-models?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+   "headline": "OpenAI grants select firms access to internal AI models following incident involving AI hosting a virtual wedd",
+   "summary": "OpenAI's Voyager initiative will allow a limited number of external organizations to use increasingly powerful internal AI models developed for chip design and software engineering.",
+   "points": [],
+   "publishedLabel": "21 Dec 2026",
+   "article": [
+    "OpenAI's Voyager initiative will allow a limited number of external organizations to use increasingly powerful internal AI models developed for chip design and software engineering. Tech experts and researchers have long advocated for OpenAI and Anthropic to share their internal AI models, claiming such access would enhance studies on AI’s risks and benefits. GPT-Ada, named after Ada Lovelace, will be the first model under Voyager, with OpenAI stating it produced more output per dollar on older chips than current public models on newer hardware.",
+    "The Voyager program will offer increasingly powerful internal AI models—used internally for chip development and software engineering—to a small group of external organizations. Industry leaders and researchers have been pushing OpenAI and Anthropic to open up their internal AI models, arguing that wider access could improve research into AI’s potential risks and benefits. Under Voyager, GPT-Ada—the model named after Ada Lovelace—will be the first available, having demonstrated superior output per dollar on older AI chips compared to the best public software on newer hardware."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-22T00:49:14+00:00",
+   "articleSources": [
+    {
+     "name": "Slashdot",
+     "url": "https://tech.slashdot.org/story/26/12/21/1528224/openai-offers-select-firms-access-to-powerful-internal-ai-models?utm_source=rss1.0mainlinkanon&utm_medium=feed"
+    },
+    {
+     "name": "Dawn",
+     "url": "https://www.dawn.com/news/2052848/openai-offers-select-firms-access-to-powerful-internal-ai-models-days-after-agents-hold-wedding"
+    }
+   ],
+   "location": {
+    "label": "San Francisco Bay Area, USA",
+    "shortLabel": "California",
+    "lat": 37.4419,
+    "lng": -122.143
+   },
+   "image": "https://image.cnbcfm.com/api/v1/image/108554244-1795016014396-gettyimages-2305717102-6k4a2892_vmlaymeh.jpeg?v=1795016036&w=1920&h=1080",
+   "imageAlt": "OpenAI grants select firms access to internal AI models following incident involving AI hosting a virtual wedd",
+   "imageCredit": "CNBC"
+  },
+  {
+   "id": "mystery-mers-cases-china-prompt-concern-spreading",
+   "topic": "world",
+   "source": "New Scientist",
+   "time": "21 Dec",
+   "url": "https://www.newscientist.com/article/2605768-mystery-mers-cases-in-china-prompt-concern-over-how-it-is-spreading/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+   "headline": "Mystery MERS cases in China prompt concern over how it is spreading",
+   "summary": "China reported three MERS cases to the WHO on 18 December, involving individuals infected with MERS-CoV, a virus typically found in camels.",
+   "points": [],
+   "publishedLabel": "21 Dec 2026",
+   "article": [
+    "China reported three MERS cases to the WHO on 18 December, involving individuals infected with MERS-CoV, a virus typically found in camels. One of the three infected individuals died, raising concerns that the virus could evolve to spread more easily among humans. The origin of infection for all three remains unknown, with no recent travel history reported by any of the patients. The individuals show no known connections to each other, suggesting possible undetected human-to-human transmission.",
+    "China confirmed three MERS cases in Urumqi, all in people over 50 with pre-existing health conditions, including one fatality, according to the WHO."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-22T00:53:18+00:00",
+   "articleSources": [
+    {
+     "name": "New Scientist",
+     "url": "https://www.newscientist.com/article/2605768-mystery-mers-cases-in-china-prompt-concern-over-how-it-is-spreading/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS"
+    },
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/world/2026/dec/21/china-confirms-mers-virus-cases-one-death"
+    }
+   ],
+   "location": {
+    "label": "Beijing, China",
+    "shortLabel": "Beijing",
+    "lat": 39.9042,
+    "lng": 116.4074
+   },
+   "image": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI_324885880_dab78c.jpg",
+   "imageAlt": "Mystery MERS cases in China prompt concern over how it is spreading",
+   "imageCredit": "New Scientist"
+  },
+  {
+   "id": "israeli-president-meets-eisenkot-netanyahu-condemn-protest",
+   "topic": "world",
+   "source": "Axios",
+   "time": "21 Dec",
+   "url": "https://www.axios.com/2026/12/21/netanyahu-claims-ordered-iran-strike-eisenkot",
+   "headline": "Netanyahu claims he ordered Iran strike on eve of Eisenkot's swearing-in",
+   "summary": "Benjamin Netanyahu stated that the day before Gadi Eisenkot’s swearing-in, he directed the military to prepare for a unilateral strike against Iran.",
+   "points": [],
+   "publishedLabel": "21 Dec 2026",
+   "article": [
+    "Benjamin Netanyahu stated that the day before Gadi Eisenkot’s swearing-in, he directed the military to prepare for a unilateral strike against Iran. Netanyahu asserted that the new government canceled the strike, a claim denied by Prime Minister Eisenkot. Netanyahu’s statement implies he would have launched a major war against Iran independently, without U.S. involvement, following Eisenkot’s government formation. No outgoing Israeli prime minister has previously taken such a step, and a strike could have disrupted the new government’s swearing-in.",
+    "Netanyahu accused Eisenkot of abruptly canceling plans for a major military strike on Iran, sparking a public dispute in Jerusalem just hours before the Eisenkot-Trump meeting. Netanyahu, now opposition leader, claimed in a Knesset speech that he and Defense Minister Israel Katz had prepared for a large-scale strike on Iran’s weapons facilities, which was then halted by the new government. Eisenkot and Lieberman are accused of canceling the strike, with Netanyahu asserting that history will judge their decision."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-22T00:54:19+00:00",
+   "articleSources": [
+    {
+     "name": "Axios",
+     "url": "https://www.axios.com/2026/12/21/netanyahu-claims-ordered-iran-strike-eisenkot"
+    },
+    {
+     "name": "Fox News",
+     "url": "https://www.foxnews.com/world/netanyahu-tells-knesset-new-regime-spiked-massive-strike-iran-eisenkot-trump-meeting"
+    }
+   ],
+   "location": {
+    "label": "Jerusalem, Israel",
+    "shortLabel": "Israel",
+    "lat": 31.7683,
+    "lng": 35.2137
+   },
+   "image": "https://i.guim.co.uk/img/media/162e6620601acd2ad087a90f27b31c03c147c733/254_0_2368_1894/master/2368.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=7a18ee415eaa2ebfee345b20f5e14bc9",
+   "imageAlt": "Israeli president meets Eisenkot, Netanyahu to condemn protest violence",
+   "imageCredit": "The Guardian"
+  },
+  {
+   "id": "amazon-instinct-reach-ai-shopping-partnership-product",
+   "topic": "tech",
+   "source": "The Verge",
+   "time": "21 Dec",
+   "url": "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration",
+   "headline": "Amazon and Instinct reach AI shopping partnership, with product recommendations but checkout remaining on Amaz",
+   "summary": "Instinct becomes the first third-party AI assistant to gain access to Amazon’s shopping data after Amazon blocked Meta’s Muse from similar functionality.",
+   "points": [],
+   "publishedLabel": "21 Dec 2026",
+   "article": [
+    "Instinct becomes the first third-party AI assistant to gain access to Amazon’s shopping data after Amazon blocked Meta’s Muse from similar functionality. Instinct’s entry into the AI assistant market, with a new app launch earlier this month, positions it as a rising player despite being a relative underdog. Amazon’s privacy and security concerns previously blocked other AI agents, but Instinct appears to have navigated those restrictions successfully.",
+    "Amazon and Instinct have agreed to provide product recommendations to Instinct, marking Amazon’s first known deal with an external AI shopping agent since blocking Meta’s Muse in September. U.S. Instinct users can receive Amazon product suggestions via iMessage or text through the new partnership, announced Monday morning. This model may serve as a precedent for how Amazon could collaborate with external AI agents while retaining full control over the purchasing process."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-22T00:51:51+00:00",
+   "articleSources": [
+    {
+     "name": "The Verge",
+     "url": "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration"
+    },
+    {
+     "name": "GeekWire",
+     "url": "https://www.geekwire.com/2026/amazon-strikes-ai-shopping-deal-with-instinct-keeps-the-checkout/"
+    }
+   ],
+   "location": {
+    "label": "San Francisco Bay Area, USA",
+    "shortLabel": "California",
+    "lat": 37.4419,
+    "lng": -122.143
+   },
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/02/acastro_STK103__02.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+   "imageAlt": "An illustration of the Amazon logo on a black and orange backdrop.",
+   "imageCredit": "The Verge"
+  },
+  {
+   "id": "congress-moves-ban-prediction-market-bets-deaths",
+   "topic": "world",
+   "source": "KSTP-TV",
+   "time": "21 Dec",
+   "url": "https://kstp.com/politics/congress-moves-to-ban-prediction-market-bets-on-deaths-assassinations-and-wars/",
+   "headline": "Congress moves to ban prediction market bets on deaths, assassinations and wars",
+   "summary": "The Senate unanimously passed the bill in November, showing strong cross-party backing for restricting bets on fatal events and conflicts.",
+   "points": [],
+   "publishedLabel": "21 Dec 2026",
+   "article": [
+    "The Senate unanimously passed the bill in November, showing strong cross-party backing for restricting bets on fatal events and conflicts. Growing concern over prediction markets emerged after users profited from wagers linked to the U.S. military operation that captured ex-Venezuelan President Nicolás Maduro.",
+    "The House passed the DEATH BETS Act, which would outlaw futures contracts tied to individual deaths, terrorism, or war. The DEATH BETS Act passed the Senate on November 19 and is now headed to President Donald Trump for signature. The House approved the DEATH BETS Act by voice vote with no opposition during debate. A Republican representative noted that prediction bets on war, terrorism, assassination, and death have generated millions in trading over the past year."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-22T00:55:07+00:00",
+   "articleSources": [
+    {
+     "name": "KSTP-TV",
+     "url": "https://kstp.com/politics/congress-moves-to-ban-prediction-market-bets-on-deaths-assassinations-and-wars/"
+    },
+    {
+     "name": "BizPac Review",
+     "url": "https://www.bizpacreview.com/2026/12/21/house-passes-bill-to-prevent-betting-on-death-war-terrorism-1672163/"
+    }
+   ],
+   "location": {
+    "label": "Washington, D.C., USA",
+    "shortLabel": "Washington, D.C.",
+    "lat": 38.9072,
+    "lng": -77.0369
+   },
+   "featured": false,
+   "image": "https://image.cnbcfm.com/api/v1/image/108130775-1744379250381-gettyimages-2194898632-rollins_hearing_162_012325.jpeg?v=1745598225&w=1920&h=1080",
+   "imageAlt": "Congress moves to ban prediction market bets on deaths, assassinations and wars",
+   "imageCredit": "CNBC"
+  },
+  {
+   "id": "microsoft-ceo-warns-ai-impose-permanent-tax",
+   "topic": "tech",
+   "source": "Fox Business",
+   "time": "21 Dec",
+   "url": "https://www.foxbusiness.com/technology/microsoft-ceo-warns-ai-could-impose-permanent-tax-cyber-defense",
+   "headline": "Microsoft CEO warns AI could impose 'permanent tax' on cyber defense",
+   "summary": "Microsoft CEO Satya Nadella warns AI advances may impose a 'permanent tax' on companies' ability to maintain cyber defenses.",
+   "points": [],
+   "publishedLabel": "21 Dec 2026",
+   "article": [
+    "Microsoft CEO Satya Nadella warns AI advances may impose a 'permanent tax' on companies' ability to maintain cyber defenses. Satya Nadella stated in a Sunday X post that AI labs should prioritize cyber defense over exploit development, citing a moral duty to limit harmful capabilities. He described how a simple message to an AI agent can now launch a persistent attack, previously requiring nation-state-level resources.",
+    "Microsoft CEO Satya Nadella says AI-powered cyberattacks are escalating, potentially acting like a global 'tax' as defense costs rise. Nadella expressed concern over recent AI-enabled attacks affecting companies like DoorDash and government agencies such as the FBI and CIA, suggesting attackers now outpace defenders. He wrote that attackers only need one vulnerability, while defenders must identify and patch every variant of it. Previously, fixes for flaws took weeks, but AI now enables attacks to unfold in minutes, leaving defenders with little time to respond."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-22T00:56:02+00:00",
+   "articleSources": [
+    {
+     "name": "Fox Business",
+     "url": "https://www.foxbusiness.com/technology/microsoft-ceo-warns-ai-could-impose-permanent-tax-cyber-defense"
+    },
+    {
+     "name": "Fortune",
+     "url": "https://fortune.com/2026/12/21/microsoft-ceo-satya-nadella-ai-cybersecurity-risks-hackers-anthropic-openai-tech/"
+    }
+   ],
+   "location": {
+    "label": "Seattle, Washington, USA",
+    "shortLabel": "Seattle",
+    "lat": 47.6062,
+    "lng": -122.3321
+   },
+   "featured": false,
+   "image": "https://a57.foxnews.com/static.foxbusiness.com/foxbusiness.com/content/uploads/2026/09/0/0/microsoft-ceo-satya-nadella-1.jpg?ve=1&tl=1",
+   "imageAlt": "Microsoft CEO warns AI could impose 'permanent tax' on cyber defense",
+   "imageCredit": "Fox Business"
+  },
+  {
+   "id": "eu-sends-experts-serbia-help-investigate-explosives",
+   "topic": "world",
+   "source": "The Guardian",
+   "time": "21 Dec",
+   "url": "https://www.theguardian.com/world/2026/dec/21/eu-experts-serbia-investigate-explosives-factory-blasts",
+   "headline": "EU sends experts to Serbia to help investigate explosives factory blasts",
+   "summary": "The EU is deeply concerned after US intelligence reports suggest Russian military spies may have caused the explosions that killed at least 16 EU investigators at a TNT plant in Serbia.",
+   "points": [],
+   "publishedLabel": "21 Dec 2026",
+   "article": [
+    "The EU is deeply concerned after US intelligence reports suggest Russian military spies may have caused the explosions that killed at least 16 EU investigators at a TNT plant in Serbia. Three prosecutors and two experts from Eurojust are set to arrive in Serbia on Monday to support the investigation, with UK and US officials also offering assistance.",
+    "The EU stated on Monday it is deeply concerned by US intelligence reports alleging Russia's military spy agency was behind the deadly blast at a Serbian explosives factory. The EU emphasized that Serbia must lead the investigation, while expressing deep concern over the reported Russian spy involvement in the explosion."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-22T00:58:18+00:00",
+   "articleSources": [
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/world/2026/dec/21/eu-experts-serbia-investigate-explosives-factory-blasts"
+    },
+    {
+     "name": "Times of Malta",
+     "url": "https://timesofmalta.com/article/eu-deeply-concerned-reports-pointing-russia-involvement-serbia-blast.1138899"
+    }
+   ],
+   "location": {
+    "label": "Brussels, Belgium",
+    "shortLabel": "Brussels",
+    "lat": 50.8503,
+    "lng": 4.3517
+   },
+   "featured": false,
+   "image": "https://i.guim.co.uk/img/media/f8671d77c52aa53789d5940df32cbd27fe0a2323/701_0_4169_3334/master/4169.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=0fec76a0001c74a02272dc1c03033012",
+   "imageAlt": "EU sends experts to Serbia to help investigate explosives factory blasts",
+   "imageCredit": "The Guardian"
+  },
+  {
+   "id": "airport-workers-protest-privatization-four-major-canadian",
+   "topic": "world",
+   "source": "CityNews Edmonton",
+   "time": "21 Dec",
+   "url": "https://edmonton.citynews.ca/2026/12/21/airports-privatization-workers-protest-canada/",
+   "headline": "Airport workers protest against privatization at four major Canadian airports",
+   "summary": "Airport workers are protesting today at four major Canadian airports against a federal plan to privatize airport operations.",
+   "points": [],
+   "publishedLabel": "21 Dec 2026",
+   "article": [
+    "Airport workers are protesting today at four major Canadian airports against a federal plan to privatize airport operations. Unifor union members and community groups are demonstrating at Toronto, Montreal, Calgary, and Vancouver airports to oppose airport privatization. Unifor National President Lana Payne says the protest emphasizes that airports should serve the public and workers, not private investors seeking profit. Prime Minister Mark Carney previously stated he supports private investors managing airports for 40 to 50 years under federal oversight.",
+    "Protests occurred on Monday at Canada’s busiest airports as a response to a federal proposal allowing private investors to take over airport operations. Unifor reported that airport workers and community groups demonstrated at Toronto, Montreal, Calgary, and Vancouver airports against privatization. The protest aims to ensure travelers understand the federal government’s plan to allow private investment in airport operations."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-22T00:59:07+00:00",
+   "articleSources": [
+    {
+     "name": "CityNews Edmonton",
+     "url": "https://edmonton.citynews.ca/2026/12/21/airports-privatization-workers-protest-canada/"
+    },
+    {
+     "name": "CityNews Toronto",
+     "url": "https://toronto.citynews.ca/2026/12/21/airports-privatization-workers-protest-canada/"
+    }
+   ],
+   "location": {
+    "label": "Dublin, Ireland",
+    "shortLabel": "Dublin",
+    "lat": 53.3498,
+    "lng": -6.2603
+   },
+   "featured": false,
+   "image": "https://www.rte.ie/images/00258d16-1600.jpg",
+   "imageAlt": "Airport workers protest against privatization at four major Canadian airports",
+   "imageCredit": "RTÉ News"
+  },
+  {
+   "id": "hard-believe-timoth-e-chalamet-actually-cares",
+   "topic": "tech",
+   "source": "Mother Jones",
+   "time": "20 Dec",
+   "url": "https://www.motherjones.com/politics/2026/12/its-hard-to-believe-timothee-chalamet-actually-cares-about-ai-guardrails/",
+   "headline": "It’s Hard to Believe Timothée Chalamet Actually Cares About AI Guardrails",
+   "summary": "Timothée Chalamet urged AI tech leaders to implement guardrails during his closing speech on Saturday Night Live last night.",
+   "points": [],
+   "publishedLabel": "20 Dec 2026",
+   "article": [
+    "Timothée Chalamet urged AI tech leaders to implement guardrails during his closing speech on Saturday Night Live last night. Chalamet, acknowledging his lack of expertise, cited AI experts and concluded with 'we don’t all want to fucking die,' prompting applause. Chalamet’s call for AI guardrails contrasts with his role at Kalshi Inc., which uses Anthropic’s Claude AI for betting and market analysis, and which previously faced criticism for altering a creator’s video in an ad.",
+    "Chalamet deviated from script at the end of his SNL hosting stint over the weekend, addressing AI concerns. During his fourth SNL hosting appearance, Chalamet raised concerns about AI during his final remarks before the show ended. Chalamet admitted he wasn’t an expert, saying he had no moral high ground, and urged powerful AI actors to implement guardrails as experts warn of risks."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-22T01:00:11+00:00",
+   "articleSources": [
+    {
+     "name": "Mother Jones",
+     "url": "https://www.motherjones.com/politics/2026/12/its-hard-to-believe-timothee-chalamet-actually-cares-about-ai-guardrails/"
+    },
+    {
+     "name": "HuffPost UK",
+     "url": "https://www.huffingtonpost.co.uk/entry/timothee-chalamet-ai-speech-snl_uk_6b28e088e4b0246dde095ce9"
+    }
+   ],
+   "location": {
+    "label": "San Francisco Bay Area, USA",
+    "shortLabel": "California",
+    "lat": 37.4419,
+    "lng": -122.143
+   },
+   "featured": false,
+   "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/6372x3584+0+332/resize/1400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F5c%2F86%2Fe4f049684e68812945da44249f27%2Fgettyimages-2308470653.jpg",
+   "imageAlt": "It’s Hard to Believe Timothée Chalamet Actually Cares About AI Guardrails",
+   "imageCredit": "NPR"
+  },
+  {
+   "id": "king-charles-andy-burnham-get-along",
+   "topic": "uk",
+   "source": "The Week UK",
+   "time": "21 Dec",
+   "url": "https://theweek.com/royals/can-king-charles-and-andy-burnham-get-along",
+   "headline": "Can King Charles and Andy Burnham get along?",
+   "summary": "Andy Burnham believed the King’s Christmas Day speech was the only royal contact he would have during the holidays.",
+   "points": [],
+   "publishedLabel": "21 Dec 2026",
+   "article": [
+    "Andy Burnham believed the King’s Christmas Day speech was the only royal contact he would have during the holidays. The palace implied King Charles opposed the reform, emphasizing the upper house’s current value. An anonymous Downing Street source criticized the King over the weekend, leaving Burnham deeply upset, according to Housing Secretary Angela Rayner.",
+    "The dispute between Buckingham Palace and Andy Burnham over his Lords abolition plan has intensified after No 10 launched an investigation into unauthorized briefings against the King. The i Paper reports that the government is tracing the source of weekend comments criticizing the palace’s intervention in Burnham’s reform plans. A senior Labour figure called the government source who described Charles as an 'unelected monarch' defending 'unelected peers' an 'idiot'."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-22T00:46:00+00:00",
+   "articleSources": [
+    {
+     "name": "The Week UK",
+     "url": "https://theweek.com/royals/can-king-charles-and-andy-burnham-get-along"
+    },
+    {
+     "name": "i News",
+     "url": "https://inews.co.uk/news/politics/burnham-palace-row-deepens-no10-investigates-who-briefed-against-king-4996447"
+    }
+   ],
+   "location": {
+    "label": "Windsor, Berkshire, UK",
+    "shortLabel": "Windsor",
+    "lat": 51.4839,
+    "lng": -0.6044
+   },
+   "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/31ec/live/2ee5e640-fd47-11f1-846a-eb263a05727a.jpg",
+   "imageAlt": "Andy Burnham",
+   "imageCredit": "BBC News"
+  },
+  {
+   "id": "ukraine-strikes-crimea-bridge-again",
+   "topic": "world",
+   "source": "Oilprice.com",
+   "time": "21 Dec",
+   "url": "https://oilprice.com/Geopolitics/Europe/Ukraine-Hits-Crimea-Bridge-as-Russia-Pounds-Power-Grid-Ahead-of-Holiday-Truce.html",
+   "headline": "Ukraine Hits Crimea Bridge as Russia Pounds Power Grid Ahead of Holiday Truce",
+   "summary": "Rail traffic was halted after a Ukrainian attack on the Kerch Strait bridge, with Russian air strikes killing four and injuring 65 in the past 24 hours.",
+   "points": [],
+   "publishedLabel": "21 Dec 2026",
+   "article": [
+    "Rail traffic was halted after a Ukrainian attack on the Kerch Strait bridge, with Russian air strikes killing four and injuring 65 in the past 24 hours. Sergei Aksyonov reported that 200 drones and missiles targeted the already-damaged Crimea Bridge, which has faced repeated Ukrainian strikes.",
+    "Russia suspended rail traffic on the Kerch bridge after Ukraine attacked it on Sunday, leaving the peninsula isolated via an overland route. Satellite images suggest a cruise missile hit a pier of the railway section, with the extent of damage still unclear after Ukraine’s weekend drone and missile assault."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-22T01:00:28+00:00",
+   "articleSources": [
+    {
+     "name": "Oilprice.com",
+     "url": "https://oilprice.com/Geopolitics/Europe/Ukraine-Hits-Crimea-Bridge-as-Russia-Pounds-Power-Grid-Ahead-of-Holiday-Truce.html"
+    },
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/world/2026/dec/21/russia-suspends-rail-traffic-kerch-bridge-ukraine-strike"
+    }
+   ],
+   "location": {
+    "label": "Kyiv, Ukraine",
+    "shortLabel": "Ukraine",
+    "lat": 50.4501,
+    "lng": 30.5234
+   },
+   "featured": false,
+   "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/13db/live/5e29ad90-fc7c-11f1-a601-dfcf3c550564.jpg",
+   "imageAlt": "A satellite image showing a damaged bridge structure.",
+   "imageCredit": "BBC News"
+  },
+  {
+   "id": "baaja-cuts-federal-red-tape-solars-real",
+   "topic": "science",
+   "source": "Oilprice.com",
+   "time": "21 Dec",
+   "url": "https://oilprice.com/Alternative-Energy/Solar-Energy/BAAJA-Cuts-Federal-Red-Tape-but-Solars-Real-Bottleneck-Is-Local.html",
+   "headline": "BAAJA Cuts Federal Red Tape, but Solar's Real Bottleneck Is Local",
+   "summary": "The U.S. passed a major energy policy reform aimed at reducing federal red tape for solar and energy projects.",
+   "points": [],
+   "publishedLabel": "21 Dec 2026",
+   "article": [
+    "The U.S. passed a major energy policy reform aimed at reducing federal red tape for solar and energy projects. While BAAJA speeds up permitting for large-scale solar, local bottlenecks remain unchanged.",
+    "The 2026 BAAJA law seeks to fast-track federal energy infrastructure projects through permitting reforms. The wide scope of BAAJA makes it hard to predict its overall impact on energy and climate goals. This analysis uses market data to assess how BAAJA affects firms across the energy supply chain. Stock prices are used to identify which publicly traded companies benefit or lose from BAAJA."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-22T00:48:36+00:00",
+   "articleSources": [
+    {
+     "name": "Oilprice.com",
+     "url": "https://oilprice.com/Alternative-Energy/Solar-Energy/BAAJA-Cuts-Federal-Red-Tape-but-Solars-Real-Bottleneck-Is-Local.html"
+    },
+    {
+     "name": "Marginal Revolution",
+     "url": "https://marginalrevolution.com/marginalrevolution/2026/12/who-benefits-from-u-s-permitting-reform.html?utm_source=rss&utm_medium=rss&utm_campaign=who-benefits-from-u-s-permitting-reform"
+    }
+   ],
+   "image": "https://grist.org/wp-content/uploads/2026/12/baaja-bill-explained.jpg",
+   "imageAlt": "BAAJA Cuts Federal Red Tape, but Solar's Real Bottleneck Is Local",
+   "imageCredit": "Grist"
+  },
+  {
+   "id": "byd-denies-any-wrongdoing-jaguar-land-rover",
+   "topic": "business",
+   "source": "TechRadar",
+   "time": "21 Dec",
+   "url": "https://www.techradar.com/transport/hybrid-electric-vehicles/byd-rejects-jaguar-land-rovers-copycat-accusations-in-uk-court-filing-as-the-chinese-giant-plows-ahead-with-ti7-launch-in-australia",
+   "headline": "BYD denies any wrongdoing in Jaguar Land Rover feud, as Ti7 launch rolls on",
+   "summary": "BYD is advancing plans to launch its Ti7 SUV in Australia and Mexico, despite a legal dispute with Jaguar Land Rover over design similarities and a provisional EU ban.",
+   "points": [],
+   "publishedLabel": "21 Dec 2026",
+   "article": [
+    "BYD is advancing plans to launch its Ti7 SUV in Australia and Mexico, despite a legal dispute with Jaguar Land Rover over design similarities and a provisional EU ban. Jaguar Land Rover claims the Ti7 infringes on six of its registered European and UK design rights, though the Dutch court only upheld one of those claims. The Ti7 offers both front-wheel-drive and all-wheel-drive options, powered by a 1.5-liter turbo inline-four and electric motor, delivering 268hp in base models and up to 402hp in top-tier versions. Jaguar Land Rover objects to the Ti7’s design, arguing it resembles the current-generation Land Rover Defender too closely.",
+    "BYD has announced the upcoming launch of its Ti7 SUV in Australia, despite an ongoing legal conflict with Jaguar Land Rover over design allegations. The Australian launch of the Ti7 is scheduled for February, as confirmed by BYD in a public statement. BYD did not disclose the pricing for the Ti7 in the Australian market, following JLR’s legal effort to block its sale there."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-22T00:49:43+00:00",
+   "articleSources": [
+    {
+     "name": "TechRadar",
+     "url": "https://www.techradar.com/transport/hybrid-electric-vehicles/byd-rejects-jaguar-land-rovers-copycat-accusations-in-uk-court-filing-as-the-chinese-giant-plows-ahead-with-ti7-launch-in-australia"
+    },
+    {
+     "name": "South China Morning Post",
+     "url": "https://www.scmp.com/business/china-evs/article/3378886/byd-prepares-roll-out-ti7-suv-australia-even-dispute-jlr-escalates"
+    }
+   ],
+   "location": {
+    "label": "Mexico City, Mexico",
+    "shortLabel": "Mexico",
+    "lat": 19.4326,
+    "lng": -99.1332
+   },
+   "image": "https://images.7news.com.au/publication/C-23326061/0f44fe80122399a378a374ce7942592b062ba351-16x9-x0y54w1024h576.png?imwidth=1200",
+   "imageAlt": "Supplied",
+   "imageCredit": "7NEWS"
+  }
+ ],
+ "OUTLETS": {
+  "ITV News": "LR",
+  "RTÉ News": "C",
+  "Euronews": "LL",
+  "Times Higher Education": "NR",
+  "ScienceDaily": "S",
+  "EconoTimes": "NC",
+  "LHCb paper (arXiv)": "P",
+  "Bloomberg": "LL",
+  "TechCrunch": "LL",
+  "Latin Times": "LL",
+  "The Tech Portal": "NC",
+  "IBTimes UK": "LL",
+  "ONS (official statistics)": "P",
+  "Al Jazeera English": "LL",
+  "CNN": "LL",
+  "CBC News": "LL",
+  "PBS NewsHour": "LL",
+  "Truthout": "L",
+  "Gizmodo": "L",
+  "Archaeology Magazine": "NC",
+  "Sci.News": "NC",
+  "Axios": "LL",
+  "Reuters": "C",
+  "CBS News": "LR",
+  "CNBC": "LL",
+  "The Daily Beast": "L",
+  "Townhall": "R",
+  "City AM": "NR",
+  "Central Banking": "NC",
+  "Bank of England (speech)": "P",
+  "Ukrainska Pravda": "LL",
+  "TVP World": "NR",
+  "Euromaidan Press": "NC",
+  "Popular Science": "S",
+  "New Atlas": "S",
+  "SciTechDaily": "S",
+  "Quartz": "LL",
+  "Daily Voice": "NC",
+  "Portsmouth News": "NC",
+  "BusinessCloud": "NC",
+  "The Irish News": "LL",
+  "BMA (union statement)": "P",
+  "Phys.org": "S",
+  "Sky & Telescope": "S",
+  "IntoMobile": "NC",
+  "Tesla North": "NC",
+  "NewsBytes": "NC",
+  "Express & Star": "NR",
+  "BBC News": "LL",
+  "The Guardian": "LL",
+  "Sky News": "C",
+  "The Telegraph": "R",
+  "Daily Mail": "R",
+  "Financial Times": "C",
+  "The Economist": "C",
+  "France 24": "C",
+  "DW News": "LL",
+  "Politico Europe": "LL",
+  "NPR": "LL",
+  "The New York Times": "LL",
+  "Fox News": "R",
+  "South China Morning Post": "LL",
+  "Times of India": "LR",
+  "MercoPress": "LL",
+  "Nature News": "S",
+  "New Scientist": "S",
+  "The Verge": "LL",
+  "Ars Technica": "C",
+  "Wired": "LL",
+  "MarketWatch": "LR",
+  "ABC News Australia": "LL",
+  "Techmeme": "NR",
+  "End Time Headlines": "LR",
+  "Political Wire": "C",
+  "Hindustan Times": "LL",
+  "Investing.com": "C",
+  "7NEWS": "C",
+  "The Hill": "C",
+  "BleepingComputer": "C",
+  "WGN News": "C",
+  "WANE - Fort Wayne News": "C",
+  "WFLA - Tampa Bay": "C",
+  "NewsNation": "LR",
+  "Greek Reporter": "R",
+  "Breitbart": "R",
+  "Middle East Eye": "LL",
+  "KSTP-TV": "C",
+  "MyNorthwest": "LR",
+  "CityNews Toronto": "C",
+  "CityNews Edmonton": "C",
+  "CityNews Halifax": "C",
+  "CityNews Vancouver": "C",
+  "CityNews - Winnipeg": "C",
+  "CityNews Montreal": "C",
+  "CityNews Kitchener": "C",
+  "CityNews Ottawa": "C",
+  "CityNews Calgary": "C",
+  "Dallas Express": "R",
+  "Daily Caller": "R",
+  "WJW - Cleveland News": "C",
+  "Global News": "LL",
+  "KTLA": "C",
+  "Legal Insurrection": "R",
+  "The West Australian": "LR",
+  "NBC News": "LL",
+  "Citizen Free Press": "R",
+  "The Journal": "LL",
+  "Washington Post": "LL",
+  "RedState": "R",
+  "Washington Examiner": "LR",
+  "The Hindu": "LL",
+  "Hot Air": "R",
+  "ABC News (US)": "LL",
+  "Washington's Top News (WTOP)": "C",
+  "Scientific American": "S",
+  "Tom's Hardware": "NR",
+  "Simon Willison": "NR",
+  "Live Science": "S",
+  "The Wall Street Journal": "LR",
+  "SiliconANGLE": "NR",
+  "Decrypt": "NR",
+  "The Information": "C",
+  "Slashdot": "NR",
+  "Japan Times": "C",
+  "GB News": "R",
+  "The Decoder": "NR",
+  "The Globe and Mail": "LR",
+  "Engadget": "LL",
+  "Nottinghamshire Post": "C",
+  "Wales Online": "LL",
+  "Evening Standard": "LR",
+  "The Straits Times": "LR",
+  "Irish Mirror": "LL",
+  "E! News": "C",
+  "India Today": "LR",
+  "Sydney Morning Herald": "LL",
+  "The Age": "LL",
+  "KTTV - Fox 11 - Los Angeles": "C",
+  "KTVU Fox 2": "C",
+  "The Post Millennial": "R",
+  "KABC - Los Angeles News": "C",
+  "American Wire News": "R",
+  "BizPac Review": "R",
+  "Taipei Times": "LL",
+  "Fast Company": "LL",
+  "The Conversation UK": "C",
+  "HuffPost UK": "NR",
+  "Investors Business Daily": "R",
+  "Inc.com": "C",
+  "Slate": "L",
+  "Digital Trends": "C",
+  "Fox Business": "LR",
+  "The Citizen": "LR",
+  "Armstrong Economics": "R",
+  "Yorkshire Post": "C",
+  "Conservative Review": "R",
+  "WFLD - Fox 32 - Chicago": "C",
+  "Channel 4 News": "NR",
+  "Al-Monitor": "LL",
+  "NDTV": "LR",
+  "Military.com": "C",
+  "Euractiv": "LL",
+  "i News": "LL",
+  "CNA": "C",
+  "SOFREP": "LR",
+  "Defense One": "C",
+  "The Sun": "R",
+  "The US Sun": "R",
+  "The Express Tribune": "C",
+  "Irish Independent": "LR",
+  "Rappler": "LL",
+  "KFGO - 790 AM - Fargo": "LR",
+  "Daily Mirror": "LL",
+  "Off The Press": "R",
+  "Livemint": "C",
+  "MoneyWeek": "NR",
+  "Naked Capitalism": "LL",
+  "Jacobin": "L",
+  "Times of Malta": "C",
+  "The Local France": "LL",
+  "Dawn": "LL",
+  "Android Authority": "NR",
+  "9to5Mac": "NR",
+  "ZDNET": "C",
+  "CNET": "C",
+  "The Hacker News": "NR",
+  "Daily Express": "R",
+  "Belfast Live": "C",
+  "Metro": "LL",
+  "Belfast Telegraph": "NR",
+  "The Sun - Nigeria": "LR",
+  "Guido Fawkes": "R",
+  "The Herald": "LL",
+  "Manchester Evening News": "LL",
+  "Hello Magazine": "C",
+  "Birmingham Mail": "LL",
+  "The Week UK": "L",
+  "9to5Google": "NR",
+  "Mother Jones": "LL",
+  "MacRumors": "NR",
+  "The New American": "R",
+  "Inside Climate News": "LL",
+  "New York Observer": "LR",
+  "Space.com": "S",
+  "Eos": "NR",
+  "How-To Geek": "C",
+  "Oilprice.com": "C",
+  "Medical Xpress": "S",
+  "MarketBeat": "C",
+  "The Next Web": "LL",
+  "The Rio Times": "LR",
+  "CoinDesk": "NR",
+  "The Block": "NR",
+  "Nautilus": "S",
+  "Big Think": "C",
+  "Toledo Blade": "LR",
+  "Mexico News Daily": "LL",
+  "New York Post": "LR",
+  "The Jerusalem Post": "LR",
+  "Mongabay": "LL",
+  "RNZ": "C",
+  "US Top News and Analysis": "LL",
+  "Institute for Government": "P",
+  "Toronto Sun": "R",
+  "This is Money": "LR",
+  "Benzinga": "C",
+  "Kiplinger": "C",
+  "Haaretz": "L",
+  "Derbyshire Live": "C",
+  "DublinLive": "C",
+  "WITI - FOX 6 - Milwaukee": "C",
+  "Bristol Post": "C",
+  "WOFL Fox 35 Orlando": "C",
+  "PlymouthLive": "C",
+  "Latest Science News -- ScienceDaily": "S",
+  "ABC7 New York": "C",
+  "Cointelegraph": "NR",
+  "Forbes": "C",
+  "Freightwaves": "NR",
+  "ONS": "P",
+  "Retail Gazette": "NR",
+  "SecurityWeek": "NR",
+  "ABC7chicago.com": "C",
+  "Indian Express": "LL",
+  "Premium Times": "LL",
+  "UnHerd": "LR",
+  "Powerline": "R",
+  "Mashable": "L",
+  "PCWorld": "NR",
+  "Irish Sun": "R",
+  "Seeking Alpha": "LR",
+  "Money Crashers": "C",
+  "SomersetLive": "C",
+  "Liverpool Echo": "C",
+  "Hull Daily Mail": "C",
+  "North Wales Live": "C",
+  "Gloucestershire Live": "C",
+  "Leicester Mercury": "LR",
+  "Spiked Magazine": "R",
+  "Electrek": "LL",
+  "InsideEVs": "LL",
+  "Motley Fool UK": "NR",
+  "Economic Times": "LR",
+  "Business Insider": "LL",
+  "Resolution Foundation": "NR",
+  "VnExpress International": "NR",
+  "Scroll.in": "LL",
+  "Time": "LL",
+  "Grist": "LL",
+  "Daily Maverick": "C",
+  "Environment + Energy – The Conversation": "C",
+  "The Scotsman": "C",
+  "The Register": "C",
+  "Finextra": "C",
+  "Smithsonian Magazine": "S",
+  "Computer Weekly": "NR",
+  "Tech.eu": "NR",
+  "Page Six": "LR",
+  "WTVT - Fox 13 - Tampa Bay": "C",
+  "Interesting Engineering": "S",
+  "Newstalk ZB": "LR",
+  "Iran International": "NR",
+  "LeedsLive": "C",
+  "Pulse": "NR",
+  "Retail Dive": "C",
+  "WNYW - Fox 5 -New York": "C",
+  "Mental Floss": "C",
+  "WPIX 11": "C",
+  "Winnipeg Free Press": "C",
+  "Las Vegas Review Journal": "LR",
+  "Colorado Springs Gazette": "LR",
+  "Manchester Union leader": "LR",
+  "KUSI-TV": "C",
+  "TechRadar": "NR",
+  "WTTG - Fox 5 - DC": "C",
+  "The Federalist": "R",
+  "Twitchy": "R",
+  "Bearing Arms": "R",
+  "Fortune": "LR",
+  "Newsweek": "LR",
+  "GeekWire": "C",
+  "The Guardian US": "LL",
+  "American Council on Science and Health (ACSH)": "LR",
+  "KSAZ - Fox 10 Phoenix": "C",
+  "Stoke-On-Trent Live": "C",
+  "Universe Today": "S",
+  "Irish Examiner": "LL",
+  "The Bulwark": "LR",
+  "The Conversation": "C",
+  "Hacker News": "C",
+  "MakeUseOf": "C",
+  "Newsbusters": "R",
+  "Organiser": "R",
+  "The Record": "NR",
+  "Glasgow Live": "C",
+  "Villages-News": "LR",
+  "KDFW - Fox 4 - Dallas-Fort Worth": "C",
+  "Williamsport Sun-Gazette": "LR",
+  "Jewish News Syndicate": "LR",
+  "Independent Online": "C",
+  "GOV.UK": "P",
+  "Bangkok Post": "LR",
+  "WAGA - Fox 5 - Atlanta": "C",
+  "We Got This Covered": "C",
+  "Yonhap": "NR",
+  "B92": "R",
+  "Philippine Daily Inquirer": "LL",
+  "Denver Gazette": "LR",
+  "Nation (Kenya)": "LL",
+  "Press Gazette": "C",
+  "Christian Science Monitor": "C",
+  "Politico": "LL",
+  "Politics.co.uk": "LL",
+  "Edinburgh Live": "C",
+  "Marginal Revolution": "LR",
+  "MyLondon": "C",
+  "Carbon Brief": "S",
+  "404 Media": "LL",
+  "Visual Capitalist": "C",
+  "ScienceAlert": "S",
+  "Science News": "S",
+  "New Statesman": "L",
+  "Reason": "LR",
+  "Popular Mechanics": "S",
+  "Foreign Affairs": "C",
+  "STAT": "LL",
+  "Android Police": "NR",
+  "The New Yorker": "L",
+  "The Atlantic": "LL",
+  "WJBK - Fox 2 - Detroit": "C",
+  "The Pour Over": "LR",
+  "Novaya Gazeta Europe": "NR",
+  "ConservativeHome": "LR",
+  "NHS England": "P",
+  "Nursing Times": "NR",
+  "American Institute for Economic Research": "LR",
+  "Physics World": "NR",
+  "cybersecurity | TechCrunch": "LL",
+  "Western Standard": "R",
+  "Construction News": "NR",
+  "Wolf Street": "C",
+  "Supply Chain Dive": "C",
+  "Sifted": "NR",
+  "The Jewish Press": "LR",
+  "Modern Retail": "NR",
+  "News - Cryptonews": "C",
+  "The Korea Times": "LL",
+  "UKHSA": "P",
+  "China Digital Times": "LR",
+  "IndieWire": "C",
+  "Byline Times": "LL"
+ },
+ "QUESTIONABLE": [
+  "Breitbart",
+  "Economic Times",
+  "Fox News",
+  "GB News",
+  "Hindustan Times",
+  "NDTV",
+  "The Federalist"
+ ],
+ "COVERAGE": {
+  "spacex-shares-donated-millions-childrens-accounts-trump": [
+   [
+    "NPR",
+    "20 Dec",
+    "https://www.npr.org/2026/12/20/nx-s1-6082814/what-to-know-about-trump-accounts-and-its-1-000-gift",
+    "What to know about Trump Accounts — and their $1,000 gift"
+   ],
+   [
+    "Fox Business",
+    "21 Dec",
+    "https://www.foxbusiness.com/personal-finance/spacex-shares-land-kids-trump-accounts-incredible",
+    "SpaceX shares land in kids' Trump Accounts: 'Just incredible'"
+   ],
+   [
+    "The Hill",
+    "21 Dec",
+    "https://thehill.com/business/6295122-watch-live-donald-trump-announcement-trump-accounts/",
+    "Trump makes new push for child investment accounts"
+   ],
+   [
+    "Forbes",
+    "21 Dec",
+    "https://www.forbes.com/sites/saradorn/2026/12/21/spacex-shares-hit-trump-accounts/",
+    "SpaceX Shares Hit Trump Accounts"
+   ],
+   [
+    "WANE - Fort Wayne News",
+    "21 Dec",
+    "https://www.wane.com/top-stories/watch-live-trump-makes-new-push-for-child-investment-accounts/",
+    "Watch: Trump makes new push for child investment accounts"
+   ],
+   [
+    "Bloomberg",
+    "21 Dec",
+    "https://www.bloomberg.com/news/articles/2026-12-21/musk-spacex-begin-trump-account-gift-that-could-top-20-billion",
+    "SpaceX Starts Trump Account Gift That May Top $20 Billion"
+   ],
+   [
+    "The Wall Street Journal",
+    "21 Dec",
+    "https://www.wsj.com/politics/policy/spacex-stock-trump-accounts-4f020580?mod=rss_Technology",
+    "SpaceX Shares Donated by Elon Musk Land in Trump Accounts"
+   ],
+   [
+    "Business Insider",
+    "21 Dec",
+    "https://www.businessinsider.com/elon-musk-spacex-stock-giveaway-trump-account-2026-12",
+    "Elon Musk’s SpaceX stock donation to Trump Accounts comes with a little shameless self-promo"
+   ],
+   [
+    "Kiplinger",
+    "21 Dec",
+    "https://www.kiplinger.com/taxes/spacex-shares-land-in-trump-accounts",
+    "SpaceX Shares Land in Trump Accounts: How to Get Yours"
+   ],
+   [
+    "The Post Millennial",
+    "21 Dec",
+    "https://thepostmillennial.com/news/trump-urges-americans-to-claim-trump-accounts-for-their-children-as-parents-on-x-rejoice-over",
+    "Trump urges Americans to claim Trump Accounts for their children as parents on X rejoice over SpaceX shares"
+   ],
+   [
+    "CNBC",
+    "21 Dec",
+    "https://www.cnbc.com/2026/12/21/spacex-trump-accounts.html",
+    "SpaceX shares hit Trump Accounts on Monday, earlier than expected"
+   ],
+   [
+    "The New York Times",
+    "21 Dec",
+    "https://www.nytimes.com/2026/12/21/business/elon-musk-spacex-trump-accounts.html",
+    "Elon Musk and SpaceX Donate $20 Billion to Trump Accounts for Children"
+   ],
+   [
+    "NBC News",
+    "21 Dec",
+    "https://www.nbcnews.com/politics/trump-administration/trump-boosts-child-investment-accounts-parental-sign-ups-lag-rcna615796",
+    "Trump boosts child investment accounts as parental sign-ups lag"
+   ],
+   [
+    "Daily Mail",
+    "21 Dec",
+    "https://www.dailymail.com/news/article-16386489/Trump-Elon-Musk-bromance-SpaceX.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+    "Trump and Elon Musk's bromance is back on as he puts two SpaceX shares into every Trump Account totaling billions… but not everyone is getting on board"
+   ],
+   [
+    "Fortune",
+    "21 Dec",
+    "https://fortune.com/2026/12/21/elon-musk-spacex-stock-gift-kids-trump-accounts-unclaimed-how-to-claim/",
+    "Your baby could be eligible for a gift from Elon Musk of $308 in SpaceX stock. Have you claimed it?"
+   ],
+   [
+    "The US Sun",
+    "21 Dec",
+    "https://www.the-sun.com/money/17479709/president-trump-accounts-what-to-know/",
+    "Trump Accounts set to give your kids ‘$100k by the time they turn 18’ – 5 things you need to know to cash in now"
+   ],
+   [
+    "CNA",
+    "21 Dec",
+    "https://www.channelnewsasia.com/business/musk-spacex-begin-distributing-shares-millions-children-in-us-6730706",
+    "Musk, SpaceX begin distributing shares to millions of children in US"
+   ],
+   [
+    "The Guardian",
+    "21 Dec",
+    "https://www.theguardian.com/us-news/2026/dec/21/spacex-elon-musk-trump-accounts-share-donation",
+    "Elon Musk and SpaceX donate shares worth billions to ‘Trump accounts’ for children"
+   ],
+   [
+    "Financial Times",
+    "21 Dec",
+    "https://www.ft.com/content/f3c17260-3955-4ae3-96f8-0a94ab97c3f8?syn-25a6b1a6=1",
+    "Musk and SpaceX donation to Trump Accounts could top $20bn"
+   ],
+   [
+    "Techmeme",
+    "21 Dec",
+    "https://www.techmeme.com/261221/p44#a261221p44",
+    "Elon Musk and SpaceX begin donating SpaceX shares to Trump Accounts, fulfilling a pledge that could top $20B; SpaceX says 9.2M accounts received two shares each (Theodore Schleifer/New York Times)"
+   ],
+   [
+    "Newsweek",
+    "21 Dec",
+    "https://www.newsweek.com/trump-accounts-spacex-kids-elon-musk-money-shares-12848773",
+    "Trump Accounts: How to Claim Your Child's Share as 60 Million Go Unclaimed"
+   ],
+   [
+    "Hindustan Times",
+    "21 Dec",
+    "https://www.hindustantimes.com/world-news/us-news/elon-musk-spacex-start-transferring-shares-worth-potentially-over-20-billion-to-children-through-trump-accounts-101797889472424.html",
+    "Elon Musk, SpaceX start transferring shares worth potentially over $20 billion to children through Trump accounts"
+   ],
+   [
+    "MarketWatch",
+    "21 Dec",
+    "https://www.marketwatch.com/story/spacex-shares-are-landing-in-trump-accounts-this-is-the-best-way-to-use-that-investment-a6094c69?mod=mw_rss_topstories",
+    "SpaceX shares are landing in ‘Trump accounts.’ This is the best way to use that investment."
+   ],
+   [
+    "The Straits Times",
+    "21 Dec",
+    "https://www.straitstimes.com/world/united-states/2-spacex-shares-arrive-in-millions-of-trump-accounts-for-american-children",
+    "2 SpaceX shares arrive in millions of Trump Accounts for American children"
+   ],
+   [
+    "Inc.com",
+    "21 Dec",
+    "https://www.inc.com/victoria-salves/elon-musk-spacex-shares-reached-9-million-childrens-accounts/91458887",
+    "Elon Musk’s SpaceX Shares Have Reached 9.2 Million Children’s Accounts. But They Can’t Be Sold Yet"
+   ],
+   [
+    "CBS News",
+    "22 Dec",
+    "https://www.cbsnews.com/news/spacex-elon-musk-shares-hit-trump-accounts/",
+    "SpaceX shares donated by company, Musk land in Trump Accounts"
+   ],
+   [
+    "Washington's Top News (WTOP)",
+    "22 Dec",
+    "https://wtop.com/national/2026/12/2-spacex-shares-arrive-in-millions-of-trump-accounts-for-children/",
+    "2 SpaceX shares arrive in millions of Trump Accounts for children"
+   ],
+   [
+    "KUSI-TV",
+    "22 Dec",
+    "https://fox5sandiego.com/news/business/ap-business/ap-2-spacex-shares-arrive-in-millions-of-trump-accounts-for-children/",
+    "2 SpaceX shares arrive in millions of Trump Accounts for children"
+   ],
+   [
+    "Hot Air",
+    "22 Dec",
+    "https://hotair.com/john-s-2/2026/12/21/a-test-flight-16-success-and-spacex-shares-hit-trump-accounts-n3822119",
+    "A Test Flight 16 Success (and SpaceX Shares Hit Trump Accounts)"
+   ]
+  ],
+  "trump-administration-proposes-childcare-benefits-stay-home": [
+   [
+    "Political Wire",
+    "21 Dec",
+    "https://politicalwire.com/2026/12/21/trump-expands-child-care-funds-to-stay-at-home-parents/",
+    "Trump Expands Child Care Funds to Stay-at-Home Parents"
+   ],
+   [
+    "CityNews Toronto",
+    "21 Dec",
+    "https://toronto.citynews.ca/2026/12/21/trump-administration-wants-to-pay-some-parents-to-stay-at-home-with-their-children/",
+    "Trump administration wants to pay some parents to stay at home with their children"
+   ],
+   [
+    "WJW - Cleveland News",
+    "21 Dec",
+    "https://fox8.com/news/trump-proposal-to-pay-some-stay-at-home-parents-moves-forward/",
+    "Trump proposal to pay some stay-at-home parents moves forward"
+   ],
+   [
+    "Hindustan Times",
+    "21 Dec",
+    "https://www.hindustantimes.com/world-news/us-news/trump-administration-wants-to-pay-some-parents-to-stay-at-home-with-their-children-101797867324184.html",
+    "Trump administration wants to pay some parents to stay at home with their children"
+   ],
+   [
+    "Daily Caller",
+    "21 Dec",
+    "https://dailycaller.com/2026/12/21/trump-admin-allow-stay-at-home-parents-federal-childcare-funds-jd-vance-reducing-bureaucracy-and-burden",
+    "Trump Admin Moves To Allow Stay-At-Home Parents Access To Federal Childcare Funds"
+   ],
+   [
+    "Las Vegas Review Journal",
+    "21 Dec",
+    "https://www.reviewjournal.com/news/politics-and-government/trump-administration-wants-to-pay-some-parents-to-stay-at-home-with-their-children-3929840/",
+    "Trump administration wants to pay some parents to stay at home with their children"
+   ],
+   [
+    "The Hindu",
+    "21 Dec",
+    "https://www.thehindu.com/news/international/trump-administration-wants-to-pay-some-parents-to-stay-at-home-with-their-children/article71842566.ece",
+    "Trump administration wants to pay some parents to stay at home with their children"
+   ],
+   [
+    "Bloomberg",
+    "21 Dec",
+    "https://www.bloomberg.com/news/articles/2026-12-21/trump-plan-expands-childcare-subsidies-for-stay-at-home-parents",
+    "Trump Plan Expands Childcare Subsidies for Stay-at-Home Parents"
+   ],
+   [
+    "The Hill",
+    "21 Dec",
+    "https://thehill.com/homenews/administration/6295253-vance-push-stay-at-home-pay/",
+    "Trump admin proposes paying some married parents to stay home"
+   ],
+   [
+    "Legal Insurrection",
+    "21 Dec",
+    "https://legalinsurrection.com/2026/12/trump-admin-proposes-child-care-subsidies-for-married-stay-at-home-parents/?utm_source=rss&utm_medium=rss&utm_campaign=trump-admin-proposes-child-care-subsidies-for-married-stay-at-home-parents",
+    "Trump Admin Proposes Child Care Subsidies for Married Stay-at-Home Parents"
+   ],
+   [
+    "PBS NewsHour",
+    "21 Dec",
+    "https://www.pbs.org/newshour/health/trump-administration-wants-to-pay-some-parents-to-stay-at-home-with-their-children",
+    "Trump administration wants to pay some parents to stay at home with their children"
+   ],
+   [
+    "The Straits Times",
+    "21 Dec",
+    "https://www.straitstimes.com/world/united-states/vance-backed-plan-would-let-us-states-pay-married-parents-to-stay-home-with-children",
+    "Vance-backed plan would let US states pay married parents to stay home with children"
+   ],
+   [
+    "American Wire News",
+    "21 Dec",
+    "https://americanwirenews.com/trump-administration-proposes-9000-childcare-benefit-for-stay-at-home-parents-but-who-qualifies/",
+    "Trump administration proposes $9,000 childcare benefit for stay-at-home parents — but who qualifies?"
+   ],
+   [
+    "BizPac Review",
+    "21 Dec",
+    "https://www.bizpacreview.com/2026/12/21/trump-administration-proposes-9000-childcare-benefit-for-stay-at-home-parents-but-who-qualifies-1672151/",
+    "Trump administration proposes $9,000 childcare benefit for stay-at-home parents — but who qualifies?"
+   ],
+   [
+    "NewsNation",
+    "21 Dec",
+    "https://www.newsnationnow.com/business/your-money/trump-admin-childcare-subsidies/",
+    "Trump admin proposes childcare subsidies for stay-at-home parents"
+   ],
+   [
+    "The Post Millennial",
+    "21 Dec",
+    "https://thepostmillennial.com/news/vance-backs-plan-to-give-give-american-parents-usd9-000-childcare-subsidy-to-stay-home-with",
+    "Vance backs plan to give American parents $9,000 childcare subsidy to stay home with children"
+   ],
+   [
+    "WFLA - Tampa Bay",
+    "21 Dec",
+    "https://www.wfla.com/news/national/trump-administration-proposal-would-pay-some-parents-to-stay-at-home/",
+    "Trump administration proposal would pay some parents to stay at home"
+   ],
+   [
+    "ABC News (US)",
+    "21 Dec",
+    "https://abcnews.com/Politics/trump-administration-offering-pay-stay-home-parents-new/story?id=139098217",
+    "Trump administration offering to pay stay-at-home parents in new proposal"
+   ],
+   [
+    "Inc.com",
+    "21 Dec",
+    "https://www.inc.com/melissa-angell/trump-administration-hhs-ccdf-proposed-rule-stay-at-home-parents/91458899",
+    "Trump Administration Takes Aim At Declining Birth Rate With New Proposal To Pay Stay-at-Home Parents"
+   ],
+   [
+    "WGN News",
+    "21 Dec",
+    "https://wgntv.com/news/national/trump-administration-proposal-would-pay-some-parents-to-stay-at-home/",
+    "Trump administration proposal would pay some parents to stay at home"
+   ],
+   [
+    "ABC7chicago.com",
+    "21 Dec",
+    "https://abc7chicago.com/story/trump-administration-wants-pay-parents-stay-home-children/20185307/",
+    "Trump administration wants to pay some parents to stay at home with their children"
+   ],
+   [
+    "ABC7 New York",
+    "21 Dec",
+    "https://abc7ny.com/story/trump-administration-wants-pay-parents-stay-home-children/20185307/",
+    "Trump administration wants to pay some parents to stay at home with their children"
+   ],
+   [
+    "KABC - Los Angeles News",
+    "21 Dec",
+    "https://abc7.com/story/trump-administration-wants-pay-parents-stay-home-children/20185307/",
+    "Trump administration wants to pay some parents to stay at home with their children"
+   ],
+   [
+    "Mother Jones",
+    "21 Dec",
+    "https://www.motherjones.com/politics/2026/12/hhs-rfk-trump-child-care-married-families-funding-support-subsidy/",
+    "RFK Jr. Pushes to Redirect Childcare Funds to “Traditional” Families"
+   ]
+  ],
+  "anthropic-releases-claude-opus-5-6-sonnet": [
+   [
+    "CNBC",
+    "20 Dec",
+    "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
+    "Anthropic to block Claude from being used to pretrain new AI models"
+   ],
+   [
+    "Citizen Free Press",
+    "21 Dec",
+    "https://citizenfreepress.com/breaking/anthropic-blocks-claude-from-training-new-ai-models/",
+    "Anthropic blocks Claude from training new AI models."
+   ],
+   [
+    "The Verge",
+    "21 Dec",
+    "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
+    "Anthropic debuts new models with controversial restrictions on AI research"
+   ],
+   [
+    "TechCrunch",
+    "21 Dec",
+    "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
+    "Anthropic releases new Sonnet and Opus models with enhanced 3D skills"
+   ],
+   [
+    "Bloomberg",
+    "21 Dec",
+    "https://www.bloomberg.com/news/articles/2026-12-21/anthropic-unveils-ai-models-after-claude-restrictions-spark-criticism",
+    "Anthropic Unveils AI Models After Claude Restrictions Spark Criticism"
+   ],
+   [
+    "ZDNET",
+    "21 Dec",
+    "https://www.zdnet.com/innovation/anthropic-launches-opus-5-6-and-sonnet-5-6-despite-6-week-slowdown/",
+    "Anthropic launches Opus 5.6 and Sonnet 5.6, with cryptography restrictions"
+   ],
+   [
+    "9to5Mac",
+    "21 Dec",
+    "https://9to5mac.com/2026/12/21/claude-opus-5-6-sonnet-5-6/",
+    "Anthropic upgrades Claude with new Opus 5.6 and Sonnet 5.6 models, details here"
+   ],
+   [
+    "Techmeme",
+    "21 Dec",
+    "https://www.techmeme.com/261221/p36#a261221p36",
+    "Anthropic releases Claude Opus 5.6 and Sonnet 5.6, calling them \"much more intelligent\" for coding, analysis, and design, priced the same as their predecessors (Anthropic)"
+   ],
+   [
+    "MacRumors",
+    "21 Dec",
+    "https://www.macrumors.com/2026/12/21/anthropic-claude-opus-5-6/",
+    "Anthropic's New Claude Models Can Design 3D Objects"
+   ],
+   [
+    "Digital Trends",
+    "21 Dec",
+    "https://www.digitaltrends.com/computing/anthropic-claude-opus-5-6-sonnet-5-6-launch/",
+    "Claude Opus 5.6 and Sonnet 5.6 are here, and even free users get an upgrade"
+   ],
+   [
+    "Slashdot",
+    "21 Dec",
+    "https://slashdot.org/story/26/12/21/1937241/anthropic-debuts-opus-56-and-sonnet-56-with-controversial-restrictions-on-ai-research?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+    "Anthropic Debuts Opus 5.6 and Sonnet 5.6 With Controversial Restrictions On AI Research"
+   ],
+   [
+    "The Decoder",
+    "21 Dec",
+    "https://the-decoder.com/anthropic-launches-claude-opus-5-6-and-sonnet-5-6-with-improved-computer-use-and-spatial-reasoning/",
+    "Anthropic launches Claude Opus 5.6 and Sonnet 5.6 with improved computer use and spatial reasoning"
+   ],
+   [
+    "The Next Web",
+    "21 Dec",
+    "https://thenextweb.com/news/claude-opus-5-6-sonnet-5-6-anthropic-launch-safeguards",
+    "Anthropic launches Claude Opus 5.6 with blocks on biology and cryptography"
+   ],
+   [
+    "The Information",
+    "21 Dec",
+    "https://www.theinformation.com/briefings/anthropic-releases-claude-models-whose-safeguards-sparked-backlash",
+    "Anthropic Releases Claude Models Whose Safeguards Sparked Backlash"
+   ],
+   [
+    "Gizmodo",
+    "21 Dec",
+    "https://gizmodo.com/anthropic-doubles-down-on-decision-to-add-controversial-new-safeguard-to-claude-2000854976",
+    "Anthropic Doubles Down on Decision to Add Controversial New Safeguard to Claude"
+   ],
+   [
+    "The Straits Times",
+    "21 Dec",
+    "https://www.straitstimes.com/world/united-states/anthropic-launches-claude-5-6-models-with-tighter-safeguards",
+    "Anthropic launches Claude 5.6 models with tighter safeguards"
+   ],
+   [
+    "SiliconANGLE",
+    "21 Dec",
+    "https://siliconangle.com/2026/12/21/anthropic-ships-claude-opus-5-6-and-sonnet-5-6-amid-backlash-over-its-pretraining-block/",
+    "Anthropic ships Claude Opus 5.6 and Sonnet 5.6 amid backlash over its pretraining block"
+   ],
+   [
+    "Hindustan Times",
+    "21 Dec",
+    "https://www.hindustantimes.com/world-news/us-news/anthropic-unveils-two-upgraded-claude-models-claude-opus-5-6-and-sonnet-5-6-after-backlash-over-ai-safety-restrictions-101797884618525.html",
+    "Anthropic unveils two upgraded Claude models after backlash over AI safety restrictions"
+   ],
+   [
+    "Interesting Engineering",
+    "21 Dec",
+    "https://interestingengineering.com/ai-robotics/anthropic-claude-opus-sonnet-5-6-models",
+    "Anthropic unveils Opus 5.6 and Sonnet 5.6 with tighter safeguards against misuse"
+   ],
+   [
+    "Simon Willison",
+    "21 Dec",
+    "https://simonwillison.net/2026/Dec/21/claude-5-6/",
+    "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you"
+   ]
+  ],
+  "frankie-valli-iconic-four-seasons-singer-dies": [
+   [
+    "Sky News",
+    "21 Dec",
+    "https://news.sky.com/story/singer-frankie-valli-dies-13626356",
+    "Singer Frankie Valli dies"
+   ],
+   [
+    "Hindustan Times",
+    "21 Dec",
+    "https://www.hindustantimes.com/world-news/us-news/frankie-valli-four-seasons-lead-singer-and-jersey-boys-inspiration-dies-at-92-101797827310608.html",
+    "Frankie Valli, Four Seasons lead singer and ‘Jersey Boys’ inspiration, dies at 92"
+   ],
+   [
+    "KTLA",
+    "21 Dec",
+    "https://ktla.com/entertainment/ap-frankie-valli-four-seasons-leader-with-enduring-falsetto-and-jersey-boys-inspiration-dies-at-92/",
+    "Frankie Valli, Four Seasons leader with enduring falsetto and ‘Jersey Boys’ inspiration, dies at 92"
+   ],
+   [
+    "7NEWS",
+    "21 Dec",
+    "https://7news.com.au/entertainment/four-seasons-legend-frankie-valli-dies-family-reveals-his-final-moments-c-23327370",
+    "Four Seasons legend Frankie Valli dies, family reveals his final moments"
+   ],
+   [
+    "Daily Caller",
+    "21 Dec",
+    "https://dailycaller.com/2026/12/21/music-legend-frankie-valli-four-seasons-dead-92-illness-obituary",
+    "Music Legend Frankie Valli Dead At 92"
+   ],
+   [
+    "The Post Millennial",
+    "21 Dec",
+    "https://thepostmillennial.com/culture/breaking-legendary-american-singer-frankie-valli-dead-at-92",
+    "BREAKING: Legendary American singer Frankie Valli dead at 92"
+   ],
+   [
+    "RTÉ News",
+    "21 Dec",
+    "https://www.rte.ie/entertainment/2026/1221/1603596-frankie-valli/",
+    "Four Seasons frontman Frankie Valli dies aged 92"
+   ],
+   [
+    "The Herald",
+    "21 Dec",
+    "https://www.heraldscotland.com/news/26833910.frankie-valli-four-seasons-lead-singer-dies-aged-92/?ref=rss",
+    "Frankie Valli, frontman of the Four Seasons, dies aged 92"
+   ],
+   [
+    "The Journal",
+    "21 Dec",
+    "https://www.thejournal.ie/frankie-valli-death-7265406-Dec2026/",
+    "Four Seasons frontman Frankie Valli dies aged 92"
+   ],
+   [
+    "HuffPost UK",
+    "21 Dec",
+    "https://www.huffingtonpost.co.uk/entry/frankie-valli-dies-aged-92_uk_6b28d123e4b0abd3a8e7ae3e",
+    "Four Seasons Frontman Frankie Valli Has Died, Aged 92"
+   ],
+   [
+    "Breitbart",
+    "21 Dec",
+    "https://www.breitbart.com/entertainment/2026/12/21/frankie-valli-four-seasons-leader-with-enduring-falsetto-and-jersey-boys-inspiration-dies-at-92/",
+    "Frankie Valli, Four Seasons Leader with Enduring Falsetto and ‘Jersey Boys’ Inspiration, Dies at 92"
+   ],
+   [
+    "WFLA - Tampa Bay",
+    "21 Dec",
+    "https://www.wfla.com/news/national/frankie-valli-four-seasons-leader-with-enduring-falsetto-and-jersey-boys-inspiration-dies-at-92/",
+    "Frankie Valli, Four Seasons leader with enduring falsetto and ‘Jersey Boys’ inspiration, dies at 92"
+   ],
+   [
+    "WPIX 11",
+    "21 Dec",
+    "https://pix11.com/news/morning/frankie-valli-legendary-four-seasons-frontman-dies-at-92/",
+    "Frankie Valli, legendary Four Seasons frontman, dies at 92"
+   ],
+   [
+    "WGN News",
+    "21 Dec",
+    "https://wgntv.com/news/the-weekender/frankie-valli-legendary-four-seasons-frontman-dies-at-92/",
+    "Frankie Valli, legendary Four Seasons frontman, dies at 92"
+   ],
+   [
+    "BBC News",
+    "21 Dec",
+    "https://www.bbc.co.uk/news/videos/ckn887pp9090o?at_medium=RSS&at_campaign=rss",
+    "When Frankie Valli was awarded a star on Hollywood Walk of Fame"
+   ],
+   [
+    "Manchester Union leader",
+    "21 Dec",
+    "https://www.unionleader.com/obituaries/frankie-valli-four-seasons-singer-who-defined-an-era-dies-at-92-86cd9fa9",
+    "Frankie Valli, Four Seasons singer who defined an era, dies at 92"
+   ],
+   [
+    "Toledo Blade",
+    "21 Dec",
+    "https://www.toledoblade.com/news/deaths/2026/12/21/frankie-valli-four-seasons-leader-with-enduring-falsetto-and-jersey-boys-inspiration-dies-at-92/stories/20261221084",
+    "Frankie Valli, Four Seasons leader with enduring falsetto and ‘Jersey Boys’ inspiration, dies at 92"
+   ],
+   [
+    "The Hill",
+    "21 Dec",
+    "https://thehill.com/blogs/in-the-know/6294001-frankie-valli-four-seasons-dead-92/",
+    "Frankie Valli, legendary Four Seasons frontman, dies at 92"
+   ],
+   [
+    "KUSI-TV",
+    "21 Dec",
+    "https://fox5sandiego.com/news/world-news/ap-international/ap-frankie-valli-four-seasons-leader-with-enduring-falsetto-and-jersey-boys-inspiration-dies-at-92/",
+    "Frankie Valli, Four Seasons leader with enduring falsetto and ‘Jersey Boys’ inspiration, dies at 92"
+   ],
+   [
+    "Evening Standard",
+    "21 Dec",
+    "https://www.standard.co.uk/culture/music/frankie-valli-barry-gibb-four-seasons-american-instagram-b1309870.html",
+    "Bee Gees’ Barry Gibb pays tribute to ‘idol’ Frankie Valli after death aged 92"
+   ],
+   [
+    "Irish Mirror",
+    "21 Dec",
+    "https://www.irishmirror.ie/news/world-news/frankie-valli-cause-death-confirmed-38001538",
+    "Frankie Valli cause of death confirmed after Four Seasons singer dies aged 92"
+   ],
+   [
+    "Manchester Evening News",
+    "21 Dec",
+    "https://www.manchestereveningnews.co.uk/news/world-news/frankie-vallis-cause-death-revealed-35088175",
+    "Frankie Valli's cause of death revealed as family pay moving tribute"
+   ],
+   [
+    "Daily Mail",
+    "21 Dec",
+    "https://www.dailymail.com/tvshowbiz/article-16384755/frankie-valli-dead-92-four-seasons.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+    "Frankie Valli dead at 92: Legendary Four Seasons frontman passes days after he was rushed to hospital"
+   ]
+  ],
+  "king-charles-andy-burnham-get-along": [
+   [
+    "Daily Mirror",
+    "20 Dec",
+    "https://www.mirror.co.uk/news/politics/king-lords-burnham-briefing-row-37996235",
+    "Top Cabinet minister blasts unauthorised briefings against King Charles - 'not speaking for PM'"
+   ],
+   [
+    "The Hindu",
+    "20 Dec",
+    "https://www.thehindu.com/news/international/uk-pm-says-briefings-against-king-over-lords-must-stop-immediately/article71837843.ece",
+    "U.K. PM says briefings against King over Lords must ‘stop immediately’"
+   ],
+   [
+    "i News",
+    "20 Dec",
+    "https://inews.co.uk/news/politics/burnham-palace-row-deepens-no10-investigates-who-briefed-against-king-4996447",
+    "Burnham’s Palace row deepens as No 10 investigates who briefed against King"
+   ],
+   [
+    "City AM",
+    "20 Dec",
+    "https://www.cityam.com/tories-put-pressure-on-labour-over-lords-row-with-king/",
+    "Tories put pressure on Labour over Lords row with King"
+   ],
+   [
+    "HuffPost UK",
+    "21 Dec",
+    "https://www.huffingtonpost.co.uk/entry/andy-burnham-sack-aide-king-charles_uk_6b28cd24e4b0246dde0954d7",
+    "Andy Burnham Urged To Sack Downing Street Aide Who Briefed Against King Charles"
+   ],
+   [
+    "Daily Express",
+    "21 Dec",
+    "https://www.express.co.uk/news/politics/2275894/poll-Andy-Burnham-King-Charles-fight",
+    "Poll: Who do you trust most as Andy Burnham picks a fight with the King"
+   ],
+   [
+    "GB News",
+    "21 Dec",
+    "https://www.gbnews.com/opinion/andy-burnham-labour-house-of-lords-king-charles-prime-minister-lee-cohen",
+    "America is shocked by Labour's briefing against the King"
+   ],
+   [
+    "Byline Times",
+    "21 Dec",
+    "https://bylinetimes.com/2026/12/21/the-media-hypocrites-defending-king-charles-attack-on-the-will-of-the-people/",
+    "The Media Hypocrites Defending King Charles Attack on the ‘Will of the People’"
+   ],
+   [
+    "The Week UK",
+    "21 Dec",
+    "https://theweek.com/royals/can-king-charles-and-andy-burnham-get-along",
+    "Can King Charles and Andy Burnham get along?"
+   ],
+   [
+    "BBC News",
+    "21 Dec",
+    "https://www.bbc.co.uk/news/articles/cq1jjlkn8254o?at_medium=RSS&at_campaign=rss",
+    "PM vows to take action after anonymous briefings against the King"
+   ],
+   [
+    "Evening Standard",
+    "21 Dec",
+    "https://www.standard.co.uk/news/politics/angela-rayner-king-briefer-sacked-house-of-lords-b1309785.html",
+    "Prime Minister Andy Burnham vows to ‘take action’ against senior government figure who briefed against King"
+   ],
+   [
+    "Daily Mail",
+    "21 Dec",
+    "https://www.dailymail.com/news/article-16384969/Angela-Rayner-King-sacked-House-Lords-Burnham-Labour.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+    "Burnham dodges on whether he has apologised to King over 'unelected monarch' briefing - as PM pledges 'action' but Rayner hints culprit WON'T be sacked"
+   ]
+  ],
+  "baaja-cuts-federal-red-tape-solars-real": [
+   [
+    "Grist",
+    "21 Dec",
+    "https://grist.org/energy/baaja-reader-questions-oil-gas-data-centers/",
+    "You had BAAJA questions. Experts didn’t agree on the answers."
+   ],
+   [
+    "Marginal Revolution",
+    "21 Dec",
+    "https://marginalrevolution.com/marginalrevolution/2026/12/who-benefits-from-u-s-permitting-reform.html?utm_source=rss&utm_medium=rss&utm_campaign=who-benefits-from-u-s-permitting-reform",
+    "Who Benefits from U.S. Permitting Reform?"
+   ],
+   [
+    "Oilprice.com",
+    "21 Dec",
+    "https://oilprice.com/Alternative-Energy/Solar-Energy/BAAJA-Cuts-Federal-Red-Tape-but-Solars-Real-Bottleneck-Is-Local.html",
+    "BAAJA Cuts Federal Red Tape, but Solar's Real Bottleneck Is Local"
+   ]
+  ],
+  "openai-grants-select-firms-access-internal-ai": [
+   [
+    "Axios",
+    "21 Dec",
+    "https://www.axios.com/2026/12/21/scoop-openai-anthropic-deals-unreleased-models",
+    "SCOOP: OpenAI, Anthropic float multimillion-dollar deals for unreleased frontier AI"
+   ],
+   [
+    "The Information",
+    "21 Dec",
+    "https://www.theinformation.com/briefings/openai-expands-access-frontier-research-voyager-program",
+    "OpenAI Expands Access To Frontier Research Through ‘Voyager’ Program"
+   ],
+   [
+    "Hacker News",
+    "21 Dec",
+    "https://openai.com/index/voyager/",
+    "OpenAI Voyager"
+   ],
+   [
+    "The Globe and Mail",
+    "21 Dec",
+    "https://www.theglobeandmail.com/world/article-openai-offers-some-firms-access-to-internal-ai-models/",
+    "OpenAI to offer select firms, researchers access to its powerful internal AI models"
+   ],
+   [
+    "CNBC",
+    "21 Dec",
+    "https://www.cnbc.com/2026/12/21/openai-launches-voyager-program-select-companies-researchers.html",
+    "OpenAI launches Voyager, bringing advanced models and capabilities to select companies"
+   ],
+   [
+    "Economic Times",
+    "21 Dec",
+    "https://economictimes.indiatimes.com/tech/artificial-intelligence/openai-offers-select-firms-access-to-powerful-internal-ai-models-days-after-agents-go-off-script/articleshow/136925976.cms",
+    "OpenAI opens powerful AI models to select cos"
+   ],
+   [
+    "Slashdot",
+    "21 Dec",
+    "https://tech.slashdot.org/story/26/12/21/1528224/openai-offers-select-firms-access-to-powerful-internal-ai-models?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+    "OpenAI Offers Select Firms Access To Powerful Internal AI Models"
+   ],
+   [
+    "The Decoder",
+    "21 Dec",
+    "https://the-decoder.com/openai-unveils-gpt-ada-an-experimental-ai-model-that-can-speed-up-video-game-development/",
+    "OpenAI unveils GPT-Ada, an experimental AI model that can speed up video game development"
+   ],
+   [
+    "Engadget",
+    "21 Dec",
+    "https://www.engadget.com/2352693/open-ai-voyager-will-give-select-companies-access-to-its-most-advanced-models/",
+    "OpenAI just announced a program that will give select companies access to its most advanced models"
+   ],
+   [
+    "TechCrunch",
+    "21 Dec",
+    "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/",
+    "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model"
+   ],
+   [
+    "Bloomberg",
+    "21 Dec",
+    "https://www.bloomberg.com/news/audio/2026-12-21/anthropic-slides-openai-allows-some-access-to-unreleased-models",
+    "Anthropic Slides, OpenAI Allows Some Access to Unreleased Models"
+   ],
+   [
+    "Tom's Hardware",
+    "21 Dec",
+    "https://www.tomshardware.com/tech-industry/artificial-intelligence/openai-voyager-debuts-for-ai-assisted-chip-design-and-the-next-generation-of-game-development-amd-and-epic-games-among-first-customers-using-new-gpt-ada-model",
+    "OpenAI Voyager debuts for AI-assisted chip design and the 'next generation of game development'"
+   ],
+   [
+    "Dawn",
+    "21 Dec",
+    "https://www.dawn.com/news/2052848/openai-offers-select-firms-access-to-powerful-internal-ai-models-days-after-agents-hold-wedding",
+    "OpenAI offers select firms access to powerful internal AI models days after agents 'hold wedding'"
+   ],
+   [
+    "The West Australian",
+    "22 Dec",
+    "https://thewest.com.au/technology/openai-offers-access-to-powerful-internal-ai-models-c-23329928",
+    "OpenAI offers access to powerful internal AI models"
+   ],
+   [
+    "The Straits Times",
+    "22 Dec",
+    "https://www.straitstimes.com/world/united-states/game-development-will-never-be-the-same-openai-offers-some-partners-advanced-ai-models",
+    "‘Game development will never be the same’: OpenAI offers some partners advanced AI models"
+   ]
+  ],
+  "byd-denies-any-wrongdoing-jaguar-land-rover": [
+   [
+    "7NEWS",
+    "21 Dec",
+    "https://7news.com.au/motoring/byd-seeks-aussie-buyers-for-ti7-despite-legal-action-from-jaguar-land-rover-c-23326061",
+    "BYD seeks Aussie buyers for Ti7 despite legal action from Jaguar Land Rover"
+   ],
+   [
+    "TechRadar",
+    "21 Dec",
+    "https://www.techradar.com/transport/hybrid-electric-vehicles/byd-rejects-jaguar-land-rovers-copycat-accusations-in-uk-court-filing-as-the-chinese-giant-plows-ahead-with-ti7-launch-in-australia",
+    "BYD denies any wrongdoing in Jaguar Land Rover feud, as Ti7 launch rolls on"
+   ],
+   [
+    "South China Morning Post",
+    "21 Dec",
+    "https://www.scmp.com/business/china-evs/article/3378886/byd-prepares-roll-out-ti7-suv-australia-even-dispute-jlr-escalates",
+    "BYD prepares to roll out Ti7 SUV in Australia even as dispute with JLR escalates"
+   ]
+  ],
+  "amazon-instinct-reach-ai-shopping-partnership-product": [
+   [
+    "The Verge",
+    "21 Dec",
+    "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration",
+    "Instinct is the first AI agent given access to Amazon listings"
+   ],
+   [
+    "The Information",
+    "21 Dec",
+    "https://www.theinformation.com/briefings/amazon-lets-instinct-surface-products-step-forward-agentic-shopping",
+    "Amazon Lets Instinct Surface Its Products in Step Forward for Agentic Shopping"
+   ],
+   [
+    "GeekWire",
+    "21 Dec",
+    "https://www.geekwire.com/2026/amazon-strikes-ai-shopping-deal-with-instinct-keeps-the-checkout/",
+    "Amazon strikes AI shopping deal with Instinct, keeps the checkout"
+   ],
+   [
+    "9to5Mac",
+    "21 Dec",
+    "https://9to5mac.com/2026/12/21/amazon-shopping-imessage-instinct/",
+    "Amazon shopping comes to Apple’s iMessage"
+   ],
+   [
+    "TechCrunch",
+    "21 Dec",
+    "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/",
+    "AI agent Instinct now lets you browse Amazon, but you’ll need to use Alexa to check out"
+   ],
+   [
+    "Android Authority",
+    "21 Dec",
+    "https://www.androidauthority.com/instinct-amazon-shopping-integration-3748765/",
+    "Amazon lets Instinct’s AI assistant search its store, but not Google, Meta, or OpenAI’s"
+   ],
+   [
+    "Investors Business Daily",
+    "21 Dec",
+    "https://www.investors.com/news/technology/amazon-stock-instinct-ai-agent-shopping/",
+    "Amazon Strikes AI Shopping Deal With Instinct. What It Means For Meta's Muse."
+   ],
+   [
+    "SiliconANGLE",
+    "21 Dec",
+    "https://siliconangle.com/2026/12/21/amazon-and-ai-agent-provider-instinct-partner-to-simplify-online-shopping/",
+    "Amazon and AI agent provider Instinct partner to simplify online shopping"
+   ],
+   [
+    "Benzinga",
+    "21 Dec",
+    "https://www.benzinga.com/markets/tech/26/12/64348727/no-muse-amazon-opens-its-doors-to-instinct-for-third-party-ai-shopping",
+    "No Muse: Amazon Opens Its Doors to Instinct for Third-Party AI Shopping"
+   ],
+   [
+    "Phys.org",
+    "21 Dec",
+    "https://techxplore.com/news/2026-12-amazon-site-external-ai.html",
+    "In a first, Amazon opens site to external AI"
+   ],
+   [
+    "Fortune",
+    "21 Dec",
+    "https://fortune.com/2026/12/21/amazons-deal-with-ai-agent-instinct-is-a-power-move-against-metas-muse/",
+    "Amazon’s deal with AI agent Instinct is a power move against Meta’s Muse"
+   ],
+   [
+    "CNBC",
+    "22 Dec",
+    "https://www.cnbc.com/2026/12/21/amazon-instinct-ai-agent.html",
+    "Amazon strikes AI shopping deal with Instinct, ending ban on outside agents"
+   ]
+  ],
+  "mystery-mers-cases-china-prompt-concern-spreading": [
+   [
+    "Hindustan Times",
+    "21 Dec",
+    "https://www.hindustantimes.com/world-news/who-assesses-mers-outbreak-as-china-confirms-3-cases-first-since-2015-says-source-of-infection-undetermined-101797825619328.html",
+    "China confirms 3 MERS cases, including a death, for first time in years; WHO says source ‘undetermined’"
+   ],
+   [
+    "The Guardian",
+    "21 Dec",
+    "https://www.theguardian.com/world/2026/dec/21/china-confirms-mers-virus-cases-one-death",
+    "China confirms first Mers virus cases since 2015, including one death"
+   ],
+   [
+    "India Today",
+    "21 Dec",
+    "https://www.indiatoday.in/health/story/china-informs-who-of-3-cases-of-middle-east-respiratory-syndrome-coronavirus-mers-cov-including-one-death-3065766-2026-12-21?utm_source=rss",
+    "China reports first MERS cases since 2015, including 1 death"
+   ],
+   [
+    "The Hindu",
+    "21 Dec",
+    "https://www.thehindu.com/news/international/china-tells-who-of-first-mers-cases-since-2015-including-death/article71840161.ece",
+    "China tells WHO of first MERS cases since 2015, including death"
+   ],
+   [
+    "Medical Xpress",
+    "21 Dec",
+    "https://medicalxpress.com/news/2026-12-china-mers-cases-death.html",
+    "China tells WHO of first MERS cases since 2015, including death"
+   ],
+   [
+    "Bloomberg",
+    "21 Dec",
+    "https://www.bloomberg.com/news/articles/2026-12-21/who-investigates-mystery-mers-coronavirus-cases-in-china-s-xinjiang-region",
+    "WHO Investigates Mystery MERS Coronavirus Cases in China’s Xinjiang Region"
+   ],
+   [
+    "The Telegraph",
+    "21 Dec",
+    "https://www.telegraph.co.uk/global-health/science-and-disease/mers-outbreak-in-xinjiang-china-coronavirus/",
+    "Health officials race for answers over fatal camel virus outbreak in China"
+   ],
+   [
+    "Economic Times",
+    "21 Dec",
+    "https://economictimes.indiatimes.com/news/international/world-news/china-mers-outbreak-can-it-spread-to-other-countries-all-you-need-to-know/articleshow/136918614.cms",
+    "China MERS outbreak: Can it spread to other nations?"
+   ],
+   [
+    "STAT",
+    "21 Dec",
+    "https://www.statnews.com/2026/12/21/health-news-new-coronavirus-mers-cases-confirmed-in-china-raising-questions/?utm_campaign=rss",
+    "New cases of the coronavirus MERS confirmed in China, raising questions about spread"
+   ],
+   [
+    "HuffPost UK",
+    "21 Dec",
+    "https://www.huffingtonpost.co.uk/entry/mers-virus-china-symptoms-signs_uk_6b29472ce4b0246dde09ce7b",
+    "MERS Symptoms: Signs To Look Out For As China Confirms Three Cases"
+   ],
+   [
+    "Breitbart",
+    "21 Dec",
+    "https://www.breitbart.com/asia/2026/12/21/china-reports-first-cases-mers-coronavirus-one-fatal-since-2015-uyghur-region/",
+    "China Reports First Cases of MERS Coronavirus, One Fatal, Since 2015 in Uyghur Region"
+   ],
+   [
+    "New Scientist",
+    "21 Dec",
+    "https://www.newscientist.com/article/2605768-mystery-mers-cases-in-china-prompt-concern-over-how-it-is-spreading/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+    "Mystery MERS cases in China prompt concern over how it is spreading"
+   ],
+   [
+    "End Time Headlines",
+    "21 Dec",
+    "https://endtimeheadlines.org/2026/12/world-health-organization-scrambling-to-find-source-of-mers-outbreak-in-china/",
+    "World Health Organization scrambling to find source of MERS outbreak in China"
+   ],
+   [
+    "The Hill",
+    "21 Dec",
+    "https://thehill.com/policy/healthcare/6295403-middle-east-respiratory-syndrome-china-world-health-organization-case/",
+    "New MERS cases in China prompt WHO investigation"
+   ],
+   [
+    "Taipei Times",
+    "22 Dec",
+    "https://www.taipeitimes.com/News/world/archives/2026/12/22/2003869909",
+    "China tells WHO of MERS cases"
+   ]
+  ],
+  "congress-moves-ban-prediction-market-bets-deaths": [
+   [
+    "Bloomberg",
+    "21 Dec",
+    "https://www.bloomberg.com/news/articles/2026-12-21/legislation-prohibiting-trading-on-war-death-cleared-for-trump",
+    "Legislation Prohibiting Trading on War, Death Cleared for Trump"
+   ],
+   [
+    "KSTP-TV",
+    "21 Dec",
+    "https://kstp.com/politics/congress-moves-to-ban-prediction-market-bets-on-deaths-assassinations-and-wars/",
+    "Congress moves to ban prediction market bets on deaths, assassinations and wars"
+   ],
+   [
+    "MyNorthwest",
+    "21 Dec",
+    "https://mynorthwest.com/national/congress-moves-to-ban-prediction-market-bets-on-deaths-assassinations-and-wars/4314694",
+    "Congress moves to ban prediction market bets on deaths, assassinations and wars"
+   ],
+   [
+    "PBS NewsHour",
+    "21 Dec",
+    "https://www.pbs.org/newshour/nation/congress-passes-bill-to-ban-prediction-market-bets-on-deaths-assassinations-and-wars",
+    "Congress passes bill to ban prediction market bets on deaths, assassinations and wars"
+   ],
+   [
+    "The Hill",
+    "21 Dec",
+    "https://thehill.com/policy/technology/6295274-house-passes-death-bets-act/",
+    "House passes bill banning prediction market wagers on death, military operations"
+   ],
+   [
+    "BizPac Review",
+    "21 Dec",
+    "https://www.bizpacreview.com/2026/12/21/house-passes-bill-to-prevent-betting-on-death-war-terrorism-1672163/",
+    "House passes bill to prevent betting on death, war, terrorism"
+   ],
+   [
+    "Daily Caller",
+    "21 Dec",
+    "https://dailycaller.com/2026/12/21/hor-passes-bill-meant-to-prevent-betting-on-death-war-terrorism",
+    "House Passes Bill To Prevent Betting On Death, War, Terrorism"
+   ],
+   [
+    "Washington Post",
+    "21 Dec",
+    "https://www.washingtonpost.com/politics/2026/12/21/congress-votes-ban-prediction-market-bets-war-terrorism-assassinations/",
+    "Congress votes to ban prediction market bets on war, terrorism, assassinations"
+   ],
+   [
+    "The Block",
+    "21 Dec",
+    "https://www.theblock.co/news/regulation/2026-12-21-house-passes-bill-banning-prediction-market-bets-war-death-trump-desk-456425",
+    "House passes bill banning prediction market bets on war and death, sending it to Trump’s desk"
+   ],
+   [
+    "Cointelegraph",
+    "21 Dec",
+    "https://cointelegraph.com/news/us-congress-passes-bill-to-ban-prediction-market-bets-war-death?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "US Congress passes bill to ban prediction market bets on war, death"
+   ],
+   [
+    "CNBC",
+    "21 Dec",
+    "https://www.cnbc.com/2026/12/21/congress-passes-first-prediction-market-bill.html",
+    "Congress passes bill to ban prediction market event contracts on terrorism, death, war and military operations"
+   ],
+   [
+    "WFLA - Tampa Bay",
+    "22 Dec",
+    "https://www.wfla.com/news/national/house-passes-bill-banning-prediction-market-wagers-on-death-military-operations/",
+    "House passes bill banning prediction market wagers on death, military operations"
+   ]
+  ],
+  "microsoft-ceo-warns-ai-impose-permanent-tax": [
+   [
+    "The Decoder",
+    "20 Dec",
+    "https://the-decoder.com/microsoft-ceo-satya-nadella-warns-ai-favors-cyberattackers-and-urges-labs-to-prioritize-defense/",
+    "Microsoft CEO Satya Nadella warns AI favors cyberattackers and urges labs to prioritize defense"
+   ],
+   [
+    "Livemint",
+    "21 Dec",
+    "https://www.livemint.com/companies/microsoft-ceo-satya-nadella-takes-aim-at-ai-labs-pricing-for-cyber-defense-11797811721607.html",
+    "Microsoft CEO Satya Nadella takes aim at AI labs pricing for cyber defense"
+   ],
+   [
+    "Cointelegraph",
+    "21 Dec",
+    "https://cointelegraph.com/news/microsoft-ceo-warns-ai-risks-tipping-the-scales-in-favor-of-hackers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "Microsoft CEO warns AI risks tipping the scales in favor of hackers"
+   ],
+   [
+    "WGN News",
+    "21 Dec",
+    "https://wgntv.com/technology/microsoft-ceo-satya-nadella-takes-aim-at-ai-labs-pricing-for-cyber-defense/",
+    "Microsoft CEO Satya Nadella takes aim at AI labs' pricing for cyber defense"
+   ],
+   [
+    "Euronews",
+    "21 Dec",
+    "https://www.euronews.com/2026/12/21/microsofts-nadella-warns-ai-labs-risk-imposing-a-permanent-tax-on-cyber-defence",
+    "Microsoft's Nadella warns AI labs risk imposing a 'permanent tax' on cyber defence"
+   ],
+   [
+    "Phys.org",
+    "21 Dec",
+    "https://techxplore.com/news/2026-12-microsoft-ceo-satya-nadella-aim.html",
+    "Microsoft CEO Satya Nadella takes aim at AI labs' pricing for cyber defense"
+   ],
+   [
+    "Citizen Free Press",
+    "21 Dec",
+    "https://citizenfreepress.com/breaking/microsoft-issues-new-ai-warning-permanent-tax-on-business/",
+    "Microsoft issues new AI warning — New permanent tax on business."
+   ],
+   [
+    "CNBC",
+    "21 Dec",
+    "https://www.cnbc.com/2026/12/21/microsoft-nadella-ai-cyberattack-defense-costs.html",
+    "Microsoft CEO warns AI could impose a 'permanent tax' on businesses defending against cyberattacks"
+   ],
+   [
+    "Slashdot",
+    "21 Dec",
+    "https://it.slashdot.org/story/26/12/21/1719231/microsoft-ceo-warns-ai-could-pose-a-permanent-tax-on-businesses-defending-against-cyberattacks?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+    "Microsoft CEO Warns AI Could Pose a 'Permanent Tax' On Businesses Defending Against Cyberattacks"
+   ],
+   [
+    "Fox Business",
+    "21 Dec",
+    "https://www.foxbusiness.com/technology/microsoft-ceo-warns-ai-could-impose-permanent-tax-cyber-defense",
+    "Microsoft CEO warns AI could impose 'permanent tax' on cyber defense"
+   ],
+   [
+    "End Time Headlines",
+    "21 Dec",
+    "https://endtimeheadlines.org/2026/12/microsoft-ceo-satya-nadella-warns-costs-of-defending-against-ai-hackers-could-impose-permanent-tax-on-the-world/",
+    "Microsoft CEO Satya Nadella warns costs of defending against AI hackers could impose ‘permanent tax on the world’"
+   ],
+   [
+    "Fortune",
+    "21 Dec",
+    "https://fortune.com/2026/12/21/microsoft-ceo-satya-nadella-ai-cybersecurity-risks-hackers-anthropic-openai-tech/",
+    "Microsoft CEO Satya Nadella warns AI-powered cyberattacks risk imposing a ‘permanent tax on the world’ as defense costs mount"
+   ]
+  ],
+  "airport-workers-protest-privatization-four-major-canadian": [
+   [
+    "KDFW - Fox 4 - Dallas-Fort Worth",
+    "20 Dec",
+    "https://www.fox4news.com/news/smooth-sailing-now-dallas-airports-brace-massive-christmas-rush",
+    "Smooth sailing, for now: Dallas airports brace for massive Christmas rush"
+   ],
+   [
+    "RTÉ News",
+    "20 Dec",
+    "https://www.rte.ie/news/dublin/2026/1220/1603552-dublin-airport-passengers/",
+    "Families reunited for Christmas at Dublin Airport"
+   ],
+   [
+    "Times of Malta",
+    "21 Dec",
+    "https://timesofmalta.com/article/airport-marks-milestone-11-millionth-passenger.1138896",
+    "Airport marks milestone with 11 millionth passenger"
+   ],
+   [
+    "CityNews Toronto",
+    "21 Dec",
+    "https://toronto.citynews.ca/2026/12/21/airports-privatization-workers-protest-canada/",
+    "Airport workers protest privatization at four major Canadian airports"
+   ],
+   [
+    "CityNews Edmonton",
+    "21 Dec",
+    "https://edmonton.citynews.ca/2026/12/21/airports-privatization-workers-protest-canada/",
+    "Airport workers to protest privatization at 4 major Canadian airports today"
+   ],
+   [
+    "CityNews Halifax",
+    "21 Dec",
+    "https://halifax.citynews.ca/2026/12/21/airports-privatization-workers-protest-canada/",
+    "Airport workers to protest privatization at 4 major Canadian airports today"
+   ],
+   [
+    "CityNews - Winnipeg",
+    "21 Dec",
+    "https://winnipeg.citynews.ca/2026/12/21/airports-privatization-workers-protest-canada/",
+    "Airport workers to protest privatization at 4 major Canadian airports today"
+   ],
+   [
+    "CityNews Kitchener",
+    "21 Dec",
+    "https://kitchener.citynews.ca/2026/12/21/airports-privatization-workers-protest-canada/",
+    "Airport workers to protest privatization at 4 major Canadian airports today"
+   ],
+   [
+    "CityNews Ottawa",
+    "21 Dec",
+    "https://ottawa.citynews.ca/2026/12/21/airports-privatization-workers-protest-canada/",
+    "Airport workers to protest privatization at 4 major Canadian airports today"
+   ],
+   [
+    "CityNews Calgary",
+    "21 Dec",
+    "https://calgary.citynews.ca/2026/12/21/airports-privatization-workers-protest-canada/",
+    "Airport workers to protest privatization at 4 major Canadian airports today"
+   ],
+   [
+    "CityNews Vancouver",
+    "21 Dec",
+    "https://vancouver.citynews.ca/2026/12/21/airports-privatization-workers-protest-canada/",
+    "Airport workers to protest privatization at 4 major Canadian airports, including YVR, today"
+   ],
+   [
+    "CityNews Montreal",
+    "21 Dec",
+    "https://montreal.citynews.ca/2026/12/21/airports-privatization-workers-protest-canada/",
+    "Airport workers protest privatization at 4 major Canadian airports, including Montreal-Trudeau"
+   ],
+   [
+    "WTVT - Fox 13 - Tampa Bay",
+    "21 Dec",
+    "https://www.fox13news.com/news/meet-newest-k9-greeting-travelers-sarasota-bradenton-international-airport",
+    "Meet the newest K9 greeting travelers at Sarasota-Bradenton International Airport"
+   ]
+  ],
+  "chips-export-controls-pass-senate-head-house": [
+   [
+    "Fox Business",
+    "20 Dec",
+    "https://www.foxbusiness.com/politics/senate-passes-bipartisan-ai-chip-export-controls-targeting-china-sends-package-house",
+    "Senate passes bipartisan AI chip export controls targeting China, sends package to House"
+   ],
+   [
+    "The Hill",
+    "20 Dec",
+    "https://thehill.com/policy/technology/6293375-senate-passes-ai-chip-export-controls/",
+    "Senate unanimously passes chip bills amid Nvidia fallout"
+   ],
+   [
+    "Washington Post",
+    "20 Dec",
+    "https://www.washingtonpost.com/politics/2026/12/20/senate-passes-chip-export-control-bill-wake-nvidia-controversy/",
+    "Senate passes chip export control bill in wake of Nvidia controversy"
+   ],
+   [
+    "The Hindu",
+    "20 Dec",
+    "https://www.thehindu.com/news/international/us-senate-passes-chip-export-restrictions-in-wake-of-nvidia-scandal/article71839013.ece",
+    "U.S. Senate passes chip export restrictions in wake of Nvidia scandal"
+   ],
+   [
+    "South China Morning Post",
+    "20 Dec",
+    "https://www.scmp.com/news/world/united-states-canada/article/3378776/us-senate-passes-chip-export-restrictions-wake-nvidia-scandal",
+    "US Senate passes bills restricting AI chip exports amid concerns about Nvidia, China"
+   ],
+   [
+    "WANE - Fort Wayne News",
+    "20 Dec",
+    "https://www.wane.com/top-stories/banks-overwatch-act-unanimously-passed-by-senate/",
+    "Banks' Overwatch Act unanimously passed by Senate"
+   ],
+   [
+    "CNBC",
+    "20 Dec",
+    "https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html",
+    "Senate approves AI chip export control bills amid Nvidia scandal, sends to House"
+   ],
+   [
+    "TechCrunch",
+    "20 Dec",
+    "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
+    "US Senate passes new chip export controls"
+   ],
+   [
+    "Euronews",
+    "20 Dec",
+    "https://www.euronews.com/2026/12/20/us-senate-passes-bills-to-tighten-chip-exports-after-nvidia-scandal",
+    "US Senate passes bills to tighten chip exports after Nvidia scandal"
+   ],
+   [
+    "SiliconANGLE",
+    "20 Dec",
+    "https://siliconangle.com/2026/12/20/senate-passes-ai-chip-export-control-package-after-hearings-on-nvidia-chip-smuggling/",
+    "Senate passes AI chip export control package after hearings on Nvidia chip smuggling"
+   ],
+   [
+    "Citizen Free Press",
+    "20 Dec",
+    "https://citizenfreepress.com/breaking/senate-approves-ai-export-bill-will-affect-all-chip-companies-not-just-nvidia/",
+    "Senate approves AI export bill — will affect all chip companies, not just Nvidia."
+   ],
+   [
+    "The Guardian",
+    "21 Dec",
+    "https://www.theguardian.com/us-news/2026/dec/20/senate-passes-chip-export-control-bill-nvidia",
+    "US Senate passes export-control bill amid Nvidia concerns"
+   ],
+   [
+    "Yonhap",
+    "21 Dec",
+    "https://en.yna.co.kr/view/AEN20261221001851320",
+    "(LEAD) Exports up 83.5 pct in first 20 days of Dec. on strong chip demand"
+   ],
+   [
+    "Slashdot",
+    "21 Dec",
+    "https://hardware.slashdot.org/story/26/12/20/202244/the-us-senate-just-passed-sweeping-ai-chip-export-controls-setting-up-house-vote?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+    "The US Senate Just Passed Sweeping AI Chip Export Controls, Setting Up House Vote"
+   ],
+   [
+    "MercoPress",
+    "21 Dec",
+    "https://en.mercopress.com/2026/12/21/us-senate-passes-new-chip-export-controls-in-wake-of-nvidia-scandal?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+    "US Senate passes new chip export controls in wake of Nvidia scandal"
+   ],
+   [
+    "The Information",
+    "21 Dec",
+    "https://www.theinformation.com/briefings/senate-passes-legislation-tighten-chip-export-controls",
+    "Senate Passes Legislation to Tighten Chip Export Controls"
+   ],
+   [
+    "SecurityWeek",
+    "21 Dec",
+    "https://www.securityweek.com/congress-rushes-to-tighten-ai-export-controls-in-aftermath-of-nvidia-investigations/",
+    "Congress Rushes to Tighten AI Export Controls in Aftermath of Nvidia Investigations"
+   ],
+   [
+    "France 24",
+    "21 Dec",
+    "https://www.france24.com/en/tv-shows/business/20261221-us-senate-passes-ai-chip-export-control-bill-in-wake-of-nvidia-scandal",
+    "US Senate passes AI chip export control bill in wake of Nvidia scandal"
+   ],
+   [
+    "City AM",
+    "21 Dec",
+    "https://www.cityam.com/us-senate-passes-sweeping-chip-export-control-legislation-in-wake-of-nvidia-scandal/",
+    "US Senate passes ‘sweeping’ chip export control legislation in wake of Nvidia scandal"
+   ],
+   [
+    "Tom's Hardware",
+    "21 Dec",
+    "https://www.tomshardware.com/tech-industry/policy/u-s-senate-passes-overnight-chip-export-control-package-targeting-china-five-act-measure-aims-to-block-nvidia-blackwell-gpus-restrict-chipmaking-tool-servicing-and-add-chip-tracking",
+    "U.S. Senate passes overnight chip export control package targeting China"
+   ],
+   [
+    "Politico",
+    "21 Dec",
+    "https://www.politico.com/live-updates/2026/12/21/congress/house-gop-turns-to-chip-curbs-on-way-out-01222649",
+    "Capitol agenda: House GOP turns to chip curbs on way out"
+   ],
+   [
+    "RTÉ News",
+    "21 Dec",
+    "https://www.rte.ie/news/business/2026/1221/1603687-us-china-chips/",
+    "China vows 'measures' after US vote to curb chip exports"
+   ],
+   [
+    "MarketWatch",
+    "21 Dec",
+    "https://www.marketwatch.com/bulletins/redirect/go?g=d38fc2b4-0732-4114-a897-676aaebedc10&mod=mw_rss_bulletins",
+    "Congress moves to tighten AI chip exports. A trade war could follow."
+   ],
+   [
+    "Hindustan Times",
+    "21 Dec",
+    "https://www.hindustantimes.com/world-news/us-news/china-threatens-resolute-measures-as-us-congress-moves-to-tighten-ai-chip-controls-amid-nvidia-row-101797875213272.html",
+    "China threatens ‘resolute measures’ as US Congress moves to tighten AI chip controls amid Nvidia row"
+   ],
+   [
+    "Bloomberg",
+    "21 Dec",
+    "https://www.bloomberg.com/news/videos/2026-12-21/house-expects-to-pass-chip-export-control-bill-video",
+    "House Expects to Pass Chip Export Control Bill"
+   ],
+   [
+    "NBC News",
+    "21 Dec",
+    "https://www.nbcnews.com/business/economy/house-passes-ai-chip-export-limits-trump-nvidia-rcna615847",
+    "Congress clears AI chip export bill, sending it to Trump’s desk"
+   ],
+   [
+    "Axios",
+    "21 Dec",
+    "https://www.axios.com/2026/12/21/house-passes-chip-export-controls-ai-nvidia",
+    "House sends China chip sales crackdown to Trump's desk"
+   ],
+   [
+    "KSTP-TV",
+    "21 Dec",
+    "https://kstp.com/kstp-news/science-technology/house-passes-bill-to-tighten-ai-export-controls-in-aftermath-of-nvidia-hearings/",
+    "House passes bill to tighten AI export controls in aftermath of Nvidia hearings"
+   ],
+   [
+    "MyNorthwest",
+    "21 Dec",
+    "https://mynorthwest.com/national/house-passes-bill-to-tighten-ai-export-controls-in-aftermath-of-nvidia-hearings/4314763",
+    "House passes bill to tighten AI export controls in aftermath of Nvidia hearings"
+   ],
+   [
+    "Daily Caller",
+    "21 Dec",
+    "https://dailycaller.com/2026/12/21/house-passes-ai-export-controls-package",
+    "House Sends AI Chip Export-Control Package To Trump’s Desk"
+   ],
+   [
+    "Washington Examiner",
+    "21 Dec",
+    "https://www.washingtonexaminer.com/news/house/4841960/house-ai-chip-smuggling-crackdown-trump/",
+    "House sends crackdown on AI chip smuggling to Trump’s desk"
+   ],
+   [
+    "The Straits Times",
+    "21 Dec",
+    "https://www.straitstimes.com/world/united-states/us-house-passes-bill-to-tighten-ai-export-controls-in-aftermath-of-nvidia-hearings",
+    "US House passes Bill to tighten AI export controls in aftermath of Nvidia hearings"
+   ],
+   [
+    "Wired",
+    "21 Dec",
+    "https://www.wired.com/story/congress-just-took-the-ai-chip-war-against-china-into-its-own-hands/",
+    "Congress Just Took the AI Chip War Against China Into Its Own Hands"
+   ],
+   [
+    "Al Jazeera English",
+    "21 Dec",
+    "https://www.aljazeera.com/news/2026/12/21/us-house-votes-to-tighten-ai-chip-exports-to-china-amid-nvidia-scandal?traffic_source=rss",
+    "US House votes to tighten AI chip exports to China amid Nvidia scandal"
+   ],
+   [
+    "The West Australian",
+    "21 Dec",
+    "https://thewest.com.au/business/us-congress-approves-chips-export-control-bill-c-23329502",
+    "US Congress approves chips export-control bill"
+   ],
+   [
+    "Techmeme",
+    "21 Dec",
+    "https://www.techmeme.com/261221/p42#a261221p42",
+    "House votes 331-0 to pass a chip export control package with AI Overwatch, MATCH, and Chip Security acts, sending it to Trump after unanimous Senate approval (Justin Papp/CNBC)"
+   ],
+   [
+    "NDTV",
+    "21 Dec",
+    "https://www.ndtv.com/world-news/us-congress-passes-chip-export-restrictions-amid-china-concerns-12496665#publisher=newsstand",
+    "US Congress Passes Chip Export Restrictions Amid China Concerns"
+   ],
+   [
+    "The Next Web",
+    "21 Dec",
+    "https://thenextweb.com/news/house-passes-ai-chip-export-controls-331-0-trump",
+    "US House sends AI chip export curbs to Trump after a 331-0 vote"
+   ],
+   [
+    "NPR",
+    "21 Dec",
+    "https://www.npr.org/2026/12/21/nx-s1-6087207/congress-nvidia-china-export-control-bill",
+    "Congress just made it harder to sell Nvidia chips to China. Here's what's in the bill"
+   ],
+   [
+    "CNA",
+    "21 Dec",
+    "https://www.channelnewsasia.com/world/us-china-chip-export-restrictions-lawmakers-6730781",
+    "US lawmakers pass chip export restrictions aimed at China"
+   ],
+   [
+    "The Globe and Mail",
+    "21 Dec",
+    "https://www.theglobeandmail.com/world/us-politics/article-us-house-passes-bill-for-stricter-ai-export-controls-nvidia-hearings/",
+    "U.S. House passes bill for stricter AI export controls in the wake of Nvidia hearings"
+   ],
+   [
+    "The Wall Street Journal",
+    "21 Dec",
+    "https://www.wsj.com/politics/policy/congress-passes-chip-control-measures-in-response-to-nvidia-scandal-c38d5310?mod=rss_Technology",
+    "House Votes 331-0 to Restrict Chip Exports After Nvidia Scandal"
+   ],
+   [
+    "BBC News",
+    "21 Dec",
+    "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
+    "US Congress passes AI chip export restrictions in wake of Nvidia scandal"
+   ],
+   [
+    "Washington's Top News (WTOP)",
+    "21 Dec",
+    "https://wtop.com/national/2026/12/house-passes-bill-to-tighten-ai-export-controls-in-aftermath-of-nvidia-hearings/",
+    "House passes bill to tighten AI export controls in aftermath of Nvidia hearings"
+   ],
+   [
+    "The Verge",
+    "21 Dec",
+    "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
+    "Nvidia scandal propels Congress to crack down on chip exports"
+   ],
+   [
+    "PBS NewsHour",
+    "21 Dec",
+    "https://www.pbs.org/newshour/politics/watch-house-passes-bill-to-limit-ai-chip-exports-in-wake-of-nvidia-hearings-following-the-senate",
+    "WATCH: House passes bill to limit AI chip exports in wake of Nvidia hearings, following the Senate"
+   ],
+   [
+    "Financial Times",
+    "21 Dec",
+    "https://www.ft.com/content/e517cb5f-6522-4c66-af47-6707fc99d8ae?syn-25a6b1a6=1",
+    "US lawmakers vote for sweeping controls on AI chip exports to China"
+   ]
+  ],
+  "israeli-president-meets-eisenkot-netanyahu-condemn-protest": [
+   [
+    "RTÉ News",
+    "21 Dec",
+    "https://www.rte.ie/news/middle-east/2026/1221/1603633-gaza-israel/",
+    "Netanyahu says Israeli PM scrapped planned Iran attack"
+   ],
+   [
+    "Times of Malta",
+    "21 Dec",
+    "https://timesofmalta.com/article/israeli-president-meets-eisenkot-netanyahu-condemn-protest-violence.1138898",
+    "Israeli president meets Eisenkot, Netanyahu to condemn protest violence"
+   ],
+   [
+    "The Hindu",
+    "21 Dec",
+    "https://www.thehindu.com/news/international/israeli-president-meets-eisenkot-netanyahu-to-condemn-protest-violence/article71841118.ece",
+    "Israeli President meets Eisenkot, Netanyahu to condemn protest violence"
+   ],
+   [
+    "The Jerusalem Post",
+    "21 Dec",
+    "https://www.jpost.com/israel-news/defense-news/article-918885",
+    "Netanyahu says he ordered Iran strike day before leaving office, nixed by Liberman"
+   ],
+   [
+    "Haaretz",
+    "21 Dec",
+    "https://www.haaretz.com/israel-news/israel-security/2026-12-21/ty-article/.premium/netanyahu-claims-he-ordered-idf-to-prepare-strike-on-iran-day-before-ouster/000001a2-98bc-d4c9-a3ef-9cbcedd60000",
+    "Netanyahu claims Eisenkot axed Iran strike he ordered on his last day in office"
+   ],
+   [
+    "The Straits Times",
+    "21 Dec",
+    "https://www.straitstimes.com/world/middle-east/netanyahu-says-eisenkot-scrapped-iran-strike-pms-party-calls-him-a-liar",
+    "Netanyahu says Eisenkot scrapped Iran strike; PM’s party calls him a liar"
+   ],
+   [
+    "Sky News",
+    "21 Dec",
+    "https://news.sky.com/story/netanyahu-says-decision-to-cancel-iran-strike-has-dire-ramifications-for-israel-13626564",
+    "Netanyahu says decision to cancel Iran strike has 'dire ramifications' for Israel"
+   ],
+   [
+    "Fox News",
+    "21 Dec",
+    "https://www.foxnews.com/world/netanyahu-tells-knesset-new-regime-spiked-massive-strike-iran-eisenkot-trump-meeting",
+    "Netanyahu tells Knesset that new regime spiked 'massive strike on Iran' before Eisenkot-Trump meeting"
+   ],
+   [
+    "Jewish News Syndicate",
+    "21 Dec",
+    "https://www.jns.org/opinion/raviv-laor/why-the-iranian-regime-still-stands",
+    "Why the Iranian regime still stands"
+   ],
+   [
+    "Premium Times",
+    "21 Dec",
+    "https://www.premiumtimesng.com/news/top-news/933969-netanyahu-says-he-ordered-fresh-attack-on-iran-but-was-stopped.html",
+    "Netanyahu says he ordered fresh attack on Iran but was stopped"
+   ],
+   [
+    "Axios",
+    "21 Dec",
+    "https://www.axios.com/2026/12/21/netanyahu-claims-ordered-iran-strike-eisenkot",
+    "Netanyahu claims he ordered Iran strike on eve of Eisenkot's swearing-in"
+   ],
+   [
+    "Iran International",
+    "21 Dec",
+    "https://www.iranintl.com/en/202612218682",
+    "Netanyahu left Eisenkot, US in dark over Iran strike plan, reports say"
+   ],
+   [
+    "Off The Press",
+    "21 Dec",
+    "https://offthepress.com/r/196678?c=rss",
+    "Netanyahu claims Eisenkot canceled plans for new strikes on Iran"
+   ],
+   [
+    "India Today",
+    "21 Dec",
+    "https://www.indiatoday.in/world/story/israel-iran-strike-row-netanyahu-eisenkot-liberman-gaza-us-commitments-3066324-2026-12-22?utm_source=rss",
+    "Netanyahu accuses Eisenkot of scrapping planned Iran strike after taking office"
+   ]
+  ],
+  "eu-sends-experts-serbia-help-investigate-explosives": [
+   [
+    "The Hill",
+    "20 Dec",
+    "https://thehill.com/policy/international/6292978-u-s-suspects-russia-serbia-explosions/",
+    "US intelligence sees Russian involvement in Serbian factory explosion: Report"
+   ],
+   [
+    "7NEWS",
+    "20 Dec",
+    "https://7news.com.au/news/conflict/russia-to-blame-for-blast-at-serbian-explosives-factory-us-intelligence-claims-c-23323575",
+    "Russia to blame for blast at Serbian explosives factory, US intelligence claims"
+   ],
+   [
+    "CBS News",
+    "20 Dec",
+    "https://www.cbsnews.com/news/serbia-explosion-factory-tnt-sabotage/",
+    "Serbia seeks international help in explosives blast probe"
+   ],
+   [
+    "The Atlantic",
+    "20 Dec",
+    "https://www.theatlantic.com/international/2026/12/serbia-attack-russian-sabotage/689882/?utm_source=feed",
+    "A Deadly Attack in Serbia Fits a Pattern"
+   ],
+   [
+    "Channel 4 News",
+    "20 Dec",
+    "https://www.channel4.com/news/us-believes-russia-behind-blast-of-serbian-explosives-factory",
+    "US believes Russia behind blast of Serbian explosives factory"
+   ],
+   [
+    "Hindustan Times",
+    "21 Dec",
+    "https://www.hindustantimes.com/world-news/russia-moscow-serbia-explosive-factory-explosion-blast-us-intel-report-101797830598707.html",
+    "Serbian explosives factory was among Russia’s potential targets, says report days after US blamed Moscow for blast"
+   ],
+   [
+    "RTÉ News",
+    "21 Dec",
+    "https://www.rte.ie/news/world/2026/1221/1603635-serbia-explosion-investigation/",
+    "Russia offers to help Serbia munitions blast probe"
+   ],
+   [
+    "Times of Malta",
+    "21 Dec",
+    "https://timesofmalta.com/article/eu-deeply-concerned-reports-pointing-russia-involvement-serbia-blast.1138899",
+    "EU 'deeply concerned' by reports pointing at Russia involvement in Serbia blast"
+   ],
+   [
+    "The Guardian",
+    "21 Dec",
+    "https://www.theguardian.com/world/2026/dec/21/eu-experts-serbia-investigate-explosives-factory-blasts",
+    "EU sends experts to Serbia to help investigate explosives factory blasts"
+   ],
+   [
+    "The Journal",
+    "21 Dec",
+    "https://www.thejournal.ie/serbia-explosives-factory-blast-2-7265692-Dec2026/",
+    "EU 'deeply concerned' by US reports of Russia being behind Serbia factory explosion"
+   ],
+   [
+    "Financial Times",
+    "21 Dec",
+    "https://www.ft.com/content/e071e6ed-fed5-46a8-8830-49ceb1013471?syn-25a6b1a6=1",
+    "EU sends officials to aid Serbia arms factory blast inquiry"
+   ],
+   [
+    "Al Jazeera English",
+    "21 Dec",
+    "https://www.aljazeera.com/video/newsfeed/2026/12/21/russia-accused-of-involvement-in-deadly-serbia-factory-blasts?traffic_source=rss",
+    "Russia accused of involvement in deadly Serbia factory blasts"
+   ]
+  ],
+  "hard-believe-timoth-e-chalamet-actually-cares": [
+   [
+    "TechCrunch",
+    "20 Dec",
+    "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/",
+    "Timothée Chalamet closes SNL with a plea for AI guardrails"
+   ],
+   [
+    "The Atlantic",
+    "20 Dec",
+    "https://www.theatlantic.com/culture/2026/12/something-has-timothee-chalamet-feeling-less-smug-about-ballet/689883/?utm_source=feed",
+    "Something Has Timothée Chalamet Feeling Less Smug About Ballet"
+   ],
+   [
+    "Mother Jones",
+    "20 Dec",
+    "https://www.motherjones.com/politics/2026/12/its-hard-to-believe-timothee-chalamet-actually-cares-about-ai-guardrails/",
+    "It’s Hard to Believe Timothée Chalamet Actually Cares About AI Guardrails"
+   ],
+   [
+    "Washington Post",
+    "20 Dec",
+    "https://www.washingtonpost.com/entertainment/tv/2026/12/20/timothe-chalamets-snl-plea-ai-guardrails-gets-traction-with-democrats/",
+    "Democrats rally around Timothée Chalamet’s SNL plea for AI guardrails"
+   ],
+   [
+    "NPR",
+    "21 Dec",
+    "https://www.npr.org/2026/12/20/nx-s1-6087209/timothee-chalamet-snl-ai",
+    "Many Americans balk at AI in a new poll; Timothée Chalamet is right there with them"
+   ],
+   [
+    "Digital Trends",
+    "21 Dec",
+    "https://www.digitaltrends.com/movies/timothee-chalamet-warn-about-ai-on-snl/",
+    "Timothée Chalamet hijacked SNL’s holiday sign-off to warn about AI, and Washington is listening"
+   ],
+   [
+    "HuffPost UK",
+    "21 Dec",
+    "https://www.huffingtonpost.co.uk/entry/timothee-chalamet-ai-speech-snl_uk_6b28e088e4b0246dde095ce9",
+    "Timothée Chalamet Calls For AI 'Guardrails' During Impromptu Saturday Night Live Speech"
+   ],
+   [
+    "The Hill",
+    "21 Dec",
+    "https://thehill.com/policy/technology/6294145-democrats-timothee-chalamet-ai-guardrails-push/",
+    "Top Democrats back Timothée Chalamet call for AI ‘guardrails’"
+   ],
+   [
+    "CNET",
+    "21 Dec",
+    "https://www.cnet.com/tech/services-and-software/timothee-chalamet-uses-snl-to-call-for-ai-guardrails/",
+    "Timothée Chalamet Uses SNL to Call for AI Guardrails"
+   ],
+   [
+    "CNBC",
+    "21 Dec",
+    "https://www.cnbc.com/2026/12/21/timothee-chalamet-snl-ai-guardrails-schumer-warren.html",
+    "Timothée Chalamet draws praise from Democrats after his 'SNL' call for AI guardrails"
+   ],
+   [
+    "Inc.com",
+    "21 Dec",
+    "https://www.inc.com/chloe-aiello/timothee-chalamet-went-off-script-at-snl-to-make-a-blunt-plea-it-wasnt-a-joke/91458878",
+    "Timothée Chalamet Went Off-Script at SNL to Make a Blunt Plea. It Wasn’t a Joke"
+   ]
+  ],
+  "ukraine-strikes-crimea-bridge-again": [
+   [
+    "The Hindu",
+    "20 Dec",
+    "https://www.thehindu.com/news/international/ukraine-launches-fresh-attack-on-crimea-bridge-russia/article71837611.ece",
+    "Ukraine launches fresh attack on Crimea bridge: Russia"
+   ],
+   [
+    "DW News",
+    "20 Dec",
+    "https://www.dw.com/en/ukraine-says-fresh-strikes-on-crimean-bridge-have-fully-cut-transport/a-80268329?maca=en-rss-en-world-4025-xml-mrss",
+    "Ukraine says fresh strikes on Crimean Bridge have fully cut transport"
+   ],
+   [
+    "RTÉ News",
+    "21 Dec",
+    "https://www.rte.ie/news/2026/1221/1603593-ukraine-russia/",
+    "Traffic resumes on Crimea bridge after attack - Russia"
+   ],
+   [
+    "The Journal",
+    "21 Dec",
+    "https://www.thejournal.ie/crimean-bridge-attack-7265435-Dec2026/",
+    "Ukraine stages new attack on major bridge linking annexed Crimea to Russia"
+   ],
+   [
+    "BBC News",
+    "21 Dec",
+    "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
+    "Ukraine says strikes on Putin's Crimean Bridge halted rail traffic"
+   ],
+   [
+    "The New York Times",
+    "21 Dec",
+    "https://www.nytimes.com/2026/12/20/world/europe/crimea-kerch-bridge-ukraine-russia.html",
+    "Ukraine Launches New Strikes on Key Crimean Bridge"
+   ],
+   [
+    "Washington Post",
+    "21 Dec",
+    "https://www.washingtonpost.com/world/2026/12/21/ukrainian-strikes-knock-out-rail-service-crimean-bridge/",
+    "Ukrainian strikes knock out rail service on Crimean Bridge"
+   ],
+   [
+    "Breitbart",
+    "21 Dec",
+    "https://www.breitbart.com/europe/2026/12/21/ukraine-continues-nightly-bombardment-of-russian-built-crimea-bridge/",
+    "Ukraine Continues Nightly Bombardment of Crimea Bridge, Severing Link for Occupier Russia"
+   ],
+   [
+    "The Guardian",
+    "21 Dec",
+    "https://www.theguardian.com/world/2026/dec/21/russia-suspends-rail-traffic-kerch-bridge-ukraine-strike",
+    "Russia suspends rail traffic on Kerch bridge after Ukraine’s latest strike"
+   ],
+   [
+    "Daily Mail",
+    "21 Dec",
+    "https://www.dailymail.com/news/article-16384973/Humiliation-Putin-relentless-Ukrainian-strikes-Crimea-bridge-cut-connections-Russia.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+    "Humiliation for Putin as relentless Ukrainian strikes on Crimea bridge 'cut off all connections' to Russia"
+   ],
+   [
+    "Oilprice.com",
+    "21 Dec",
+    "https://oilprice.com/Geopolitics/Europe/Ukraine-Hits-Crimea-Bridge-as-Russia-Pounds-Power-Grid-Ahead-of-Holiday-Truce.html",
+    "Ukraine Hits Crimea Bridge as Russia Pounds Power Grid Ahead of Holiday Truce"
+   ]
+  ]
+ },
+ "META": {
+  "editionId": "2026-12-22",
+  "dateLabel": "Tuesday 22 December 2026",
+  "range": "20 Dec–26 Jan",
+  "rangeLong": "20 Dec–26 January 2027",
+  "lastRun": "22 Dec 2026, 01:00",
+  "digest": [
+   "US Senate passes AI chip export control bill following Nvidia scandal (France 24)",
+   "SpaceX shares donated to millions of children's accounts in Trump-linked investment plans (Washington's Top News (WTOP))",
+   "Trump administration proposes childcare benefits for stay-at-home parents (CityNews Toronto)",
+   "Frankie Valli, the iconic Four Seasons singer, dies at 92 (Manchester Union leader)"
+  ],
+  "generated": "automatic",
+  "articlePolicy": "source-based-v1",
+  "writer": "local-qwen"
+ },
+ "LEGACY_IDS": {}
+}
