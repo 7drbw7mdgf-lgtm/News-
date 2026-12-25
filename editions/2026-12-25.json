@@ -317,28 +317,28 @@
   {
    "id": "russia-ukraine-accuse-each-other-violating-christmas",
    "topic": "world",
-   "source": "Washington's Top News (WTOP)",
+   "source": "CityNews Toronto",
    "time": "25 Dec",
-   "url": "https://wtop.com/world/2026/12/a-us-brokered-christmas-truce-begins-between-russia-and-ukraine/",
-   "headline": "Russia and Ukraine accuse each other of violating a Christmas ceasefire",
-   "summary": "Russia and Ukraine accused each other on Thursday of breaking a two-day Christmas ceasefire, with Zelenskyy noting Moscow delayed long-range strikes after a deadly attack hours before the truce began.",
+   "url": "https://toronto.citynews.ca/2026/12/25/russian-attack-kills-2-as-moscow-and-kyiv-trade-accusations-of-christmas-truce-violations/",
+   "headline": "Ukraine and Russia accuse each other of ceasefire violations during Christmas truce",
+   "summary": "A tentative agreement for two more 48-hour ceasefires during the holidays signals progress in White House-led talks between Ukraine and Russia.",
    "points": [],
    "publishedLabel": "25 Dec 2026",
    "article": [
-    "Russia and Ukraine accused each other on Thursday of breaking a two-day Christmas ceasefire, with Zelenskyy noting Moscow delayed long-range strikes after a deadly attack hours before the truce began. A U.S.-brokered ceasefire began at 11:01 p.m. Wednesday after Russian missiles and drones killed 17 and wounded many, forcing the closure of a major Kyiv bridge. Despite the temporary peace, both sides expressed little confidence that the truce would last beyond the two days.",
-    "The ceasefire, set to end on Friday, December 25, remains fragile as both sides remain suspicious, with U.S. President Donald Trump stating he expects full compliance from both parties."
+    "A tentative agreement for two more 48-hour ceasefires during the holidays signals progress in White House-led talks between Ukraine and Russia. Ukrainian President Zelenskyy said Russia used drones, artillery, and small arms along the front line, but noted Moscow avoided long-range strikes.",
+    "Zelenskry said the battlefield remained mostly calm, but civilians were killed in Russian attacks on front-line areas, without specifying casualty numbers. Russia’s violations included first-person-view drones and shelling, but Moscow did not conduct missile strikes, bombings, or large-scale drone attacks. Russia’s Defence Ministry claimed strict ceasefire adherence, reporting 346 Ukrainian violations, though the incidents were not described."
    ],
    "articleStatus": "ready",
    "articleOrigin": "generated",
-   "articleUpdatedAt": "2026-12-25T06:04:50+00:00",
+   "articleUpdatedAt": "2026-12-25T13:52:04+00:00",
    "articleSources": [
     {
-     "name": "Washington's Top News (WTOP)",
-     "url": "https://wtop.com/world/2026/12/a-us-brokered-christmas-truce-begins-between-russia-and-ukraine/"
+     "name": "CityNews Toronto",
+     "url": "https://toronto.citynews.ca/2026/12/25/russian-attack-kills-2-as-moscow-and-kyiv-trade-accusations-of-christmas-truce-violations/"
     },
     {
-     "name": "France 24",
-     "url": "https://www.france24.com/en/video/20261224-ukraine-christmas-ceasefire-begins-after-deadly-russian-attacks"
+     "name": "Dawn",
+     "url": "https://www.dawn.com/news/2053605/ukraine-russia-accuse-each-other-of-violations-as-christmas-truce-begins"
     }
    ],
    "location": {
@@ -352,8 +352,45 @@
    "imageCredit": "BBC News"
   },
   {
-   "id": "openais-altman-warns-ai-reached-turning-point",
+   "id": "trump-sign-bill-restricting-chinas-access-advanced",
    "topic": "world",
+   "source": "CityNews Edmonton",
+   "time": "24 Dec",
+   "url": "https://edmonton.citynews.ca/2026/12/24/trump-says-he-will-sign-a-bill-curbing-chinas-access-to-advanced-us-computing-chips/",
+   "headline": "Trump says he will sign bill restricting China’s access to advanced U.S. computing chips",
+   "summary": "Trump confirmed to NBC News he will sign the bipartisan bill passed by Congress, noting it may cause issues but that he will not veto it.",
+   "points": [],
+   "publishedLabel": "24 Dec 2026",
+   "article": [
+    "Trump confirmed to NBC News he will sign the bipartisan bill passed by Congress, noting it may cause issues but that he will not veto it. Trump has not yet acted on the legislation, which gained momentum after reports that Nvidia’s AI chips were shipped to China, raising concerns about U.S. technological dominance. Trump made the remarks during a conversation about a trade truce extension with China, agreed upon in late 2025 and set to last through July 2027.",
+    "Trump said he will sign legislation restricting China’s access to advanced computing chips, with the president retaining discretion on which chips to sell abroad. Trump said he will sign the bill, stating he will review it before Christmas, and emphasized that key details remain under presidential authority. At Mar-a-Lago, Trump said he wants to protect leading-edge chips while selling others globally, reflecting his cautious approach to the legislation. The bill, passed unanimously by Congress, reflects a key test of Trump’s China policy as he seeks to maintain stable trade relations with Beijing."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-25T13:54:43+00:00",
+   "articleSources": [
+    {
+     "name": "CityNews Edmonton",
+     "url": "https://edmonton.citynews.ca/2026/12/24/trump-says-he-will-sign-a-bill-curbing-chinas-access-to-advanced-us-computing-chips/"
+    },
+    {
+     "name": "CityNews Toronto",
+     "url": "https://toronto.citynews.ca/2026/12/24/trump-says-he-will-sign-a-bill-curbing-chinas-access-to-advanced-us-computing-chips/"
+    }
+   ],
+   "location": {
+    "label": "Beijing, China",
+    "shortLabel": "Beijing",
+    "lat": 39.9042,
+    "lng": 116.4074
+   },
+   "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/e9b7/live/60f9b700-006d-11f2-857b-116d6e26972c.jpg",
+   "imageAlt": "Donald Trump is pictured speaking in front of an American flag, wearing a blue suit and red tie.",
+   "imageCredit": "BBC News"
+  },
+  {
+   "id": "openais-altman-warns-ai-reached-turning-point",
+   "topic": "tech",
    "source": "CityNews Toronto",
    "time": "24 Dec",
    "url": "https://toronto.citynews.ca/2026/12/24/openais-altman-warns-ai-has-reached-a-turning-point-urges-stronger-federal-oversight/",
@@ -362,12 +399,12 @@
    "points": [],
    "publishedLabel": "24 Dec 2026",
    "article": [
-    "OpenAI CEO Sam Altman urges stronger federal oversight of AI, noting that current models now outperform humans in key areas. Altman warns AI has reached a critical turning point, stressing the need for federal government action as models surpass human performance in some domains. In a Wednesday post, Altman states that AI has achieved a qualitative shift, surpassing humans in certain ways and calling for federal regulation.",
-    "Sam Altman, CEO of OpenAI, continues urging comprehensive federal oversight of AI, citing that the technology now outperforms humans in some key areas. Altman emphasizes that AI has entered a pivotal phase, with growing concerns about its rapid development and competitive pressures from China. Altman wrote that AI models are now smarter than people in important ways, calling for federal attention and proposing a dedicated regulatory agency. He argues that the public and industry need clear federal guidance as AI approaches superintelligence."
+    "OpenAI CEO Sam Altman urges stronger federal oversight of AI, noting that current models now outperform humans in key areas. Altman warns AI has reached a critical turning point, stressing the need for federal government action as models surpass human performance in some domains. In a Wednesday post, Altman states that AI models are now smarter than people in important ways, calling for federal attention and a dedicated regulatory agency.",
+    "OpenAI CEO Sam Altman continues to advocate for comprehensive federal oversight of AI, citing that the technology now outperforms humans in certain key areas. Altman's push for stronger government regulation comes amid growing industry concerns over AI's rapid development and competition with Chinese firms."
    ],
    "articleStatus": "ready",
    "articleOrigin": "generated",
-   "articleUpdatedAt": "2026-12-25T06:13:12+00:00",
+   "articleUpdatedAt": "2026-12-25T13:53:28+00:00",
    "articleSources": [
     {
      "name": "CityNews Toronto",
@@ -389,104 +426,30 @@
    "imageCredit": "The Guardian"
   },
   {
-   "id": "dutch-court-bans-sales-meta-glasses-netherlands",
-   "topic": "world",
-   "source": "KSTP-TV",
-   "time": "24 Dec",
-   "url": "https://kstp.com/ap-top-news/dutch-court-bans-sales-of-meta-glasses-in-the-netherlands-over-privacy-concerns/",
-   "headline": "Dutch court bans sale of Meta smart glasses over privacy concerns",
-   "summary": "A Dutch court ordered an immediate ban on Meta Ray-Ban smart glasses in the Netherlands, citing risks of large-scale privacy breaches from built-in cameras.",
-   "points": [],
-   "publishedLabel": "24 Dec 2026",
-   "article": [
-    "A Dutch court ordered an immediate ban on Meta Ray-Ban smart glasses in the Netherlands, citing risks of large-scale privacy breaches from built-in cameras. The court found that wearing Meta glasses may make people feel they are constantly being watched, undermining personal privacy and spontaneity. Meta is banned from selling the glasses and using recordings of Dutch residents for AI training, with daily fines of 100,000 euros starting January.",
-    "Privacy advocates celebrate the ruling, calling it a victory as it prevents people from living without inhibition due to the potential for covert surveillance."
-   ],
-   "articleStatus": "ready",
-   "articleOrigin": "generated",
-   "articleUpdatedAt": "2026-12-25T06:15:05+00:00",
-   "articleSources": [
-    {
-     "name": "KSTP-TV",
-     "url": "https://kstp.com/ap-top-news/dutch-court-bans-sales-of-meta-glasses-in-the-netherlands-over-privacy-concerns/"
-    },
-    {
-     "name": "The Guardian",
-     "url": "https://www.theguardian.com/technology/2026/dec/24/netherlands-dutch-court-bans-meta-smart-glasses-sales-privacy-concerns"
-    }
-   ],
-   "location": {
-    "label": "The Hague, Netherlands",
-    "shortLabel": "The Hague",
-    "lat": 52.08,
-    "lng": 4.31
-   },
-   "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/7a21/live/09aacc20-ff9e-11f1-857b-116d6e26972c.jpg",
-   "imageAlt": "Close up of a pair of Meta Ray bans with yellow lenses on display in a brightly lit and modern store with a price tag on the shelf and a shop assistant seen in the background",
-   "imageCredit": "BBC News"
-  },
-  {
-   "id": "trump-assess-military-action-cuba-within-weeks",
-   "topic": "world",
-   "source": "Times of Malta",
-   "time": "24 Dec",
-   "url": "https://timesofmalta.com/article/trump-decide-within-weeks-possible-cuba-military-action.1139064",
-   "headline": "Trump indicates possible military action against Cuba within weeks",
-   "summary": "US President Donald Trump said he will decide within the next couple of weeks whether to launch military operations against Cuba.",
-   "points": [],
-   "publishedLabel": "24 Dec 2026",
-   "article": [
-    "US President Donald Trump said he will decide within the next couple of weeks whether to launch military operations against Cuba. Trump told NBC News on Christmas Eve that the U.S. does not know if military action is needed, but will determine this over the next few weeks.",
-    "Trump said during a Christmas Eve phone call with NBC News that the U.S. does not know if Cuba is making weapons, but will figure it out over the next couple of weeks. Trump called Cuba a 'failed state' that must change, asking whether it will change now or wait five more years."
-   ],
-   "articleStatus": "ready",
-   "articleOrigin": "generated",
-   "articleUpdatedAt": "2026-12-25T06:19:22+00:00",
-   "articleSources": [
-    {
-     "name": "Times of Malta",
-     "url": "https://timesofmalta.com/article/trump-decide-within-weeks-possible-cuba-military-action.1139064"
-    },
-    {
-     "name": "Washington Examiner",
-     "url": "https://www.washingtonexaminer.com/policy/defense/4844511/trump-plans-figure-out-need-military-action-cuba-next-few-weeks/"
-    }
-   ],
-   "location": {
-    "label": "Washington, D.C., USA",
-    "shortLabel": "Washington, D.C.",
-    "lat": 38.9072,
-    "lng": -77.0369
-   },
-   "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/4a51/live/dfe32f30-ff3a-11f1-83aa-1be806eb3ef7.jpg",
-   "imageAlt": "Split screen. Left, military helicopter. Right, Ione Wells.",
-   "imageCredit": "BBC News"
-  },
-  {
    "id": "nasa-astronauts-attempt-christmas-eve-spacewalk-repair",
    "topic": "world",
-   "source": "Slashdot",
-   "time": "23 Dec",
-   "url": "https://science.slashdot.org/story/26/12/23/0549201/nasa-plans-christmas-eve-spacewalk-to-repair-critical-iss-cooling-system?utm_source=rss1.0mainlinkanon&utm_medium=feed",
-   "headline": "NASA astronauts perform Christmas Eve spacewalk to repair ISS cooling pump",
-   "summary": "Astronauts Anil Menon and Joshua Kutryk will require at least two, possibly three, spacewalks to install a 780-pound replacement pump and restore system redundancy.",
+   "source": "Dawn",
+   "time": "25 Dec",
+   "url": "https://www.dawn.com/news/2053702/astronauts-conduct-6-hour-spacewalk-in-bid-to-repair-critical-space-station-cooling-system",
+   "headline": "Astronauts complete 6-hour spacewalk to repair ISS cooling system",
+   "summary": "Two astronauts, one American and one Canadian, completed a six-hour spacewalk on Thursday to repair a faulty air-conditioning unit on the International Space Station.",
    "points": [],
-   "publishedLabel": "23 Dec 2026",
+   "publishedLabel": "25 Dec 2026",
    "article": [
-    "Astronauts Anil Menon and Joshua Kutryk will require at least two, possibly three, spacewalks to install a 780-pound replacement pump and restore system redundancy. Past pump failures in 2010 and 2013 also required spacewalks; the Christmas Eve mission marks the 287th spacewalk since the ISS began assembly in 1998.",
-    "The astronauts spent six hours and twenty minutes preparing the failed pump for replacement during their spacewalk. They were hindered by a stuck clamp that prevented them from disconnecting an ammonia coolant line."
+    "Two astronauts, one American and one Canadian, completed a six-hour spacewalk on Thursday to repair a faulty air-conditioning unit on the International Space Station. NASA astronaut Anil Menon and Canadian Space Agency astronaut Joshua Kutryk removed two of four fluid lines from a failed cooling pump during their spacewalk. A stuck clamp blocked the astronauts from disconnecting the last two fluid lines, which must be removed before replacing the faulty pump.",
+    "Two astronauts, one from the US and one from Canada, finished a six-hour-plus spacewalk on Thursday to fix a critical air-conditioning unit on the ISS. A stuck clamp prevented the astronauts from disconnecting the remaining two lines, which must be removed before the pump can be replaced."
    ],
    "articleStatus": "ready",
    "articleOrigin": "generated",
-   "articleUpdatedAt": "2026-12-25T06:20:07+00:00",
+   "articleUpdatedAt": "2026-12-25T14:01:23+00:00",
    "articleSources": [
     {
-     "name": "Slashdot",
-     "url": "https://science.slashdot.org/story/26/12/23/0549201/nasa-plans-christmas-eve-spacewalk-to-repair-critical-iss-cooling-system?utm_source=rss1.0mainlinkanon&utm_medium=feed"
+     "name": "Dawn",
+     "url": "https://www.dawn.com/news/2053702/astronauts-conduct-6-hour-spacewalk-in-bid-to-repair-critical-space-station-cooling-system"
     },
     {
-     "name": "Interesting Engineering",
-     "url": "https://interestingengineering.com/space/nasa-astronauts-iss-pump-replacement-spacewalk"
+     "name": "The Express Tribune",
+     "url": "https://tribune.com.pk/story/2647381/astronauts-conduct-6-hour-spacewalk-in-bid-to-repair-critical-space-station-cooling-system"
     }
    ],
    "location": {
@@ -500,67 +463,141 @@
    "imageCredit": "BBC News"
   },
   {
-   "id": "storms-threaten-holiday-travel-dfw-airport-records",
+   "id": "bangladesh-residents-fear-violence-ex-pm-sheikh",
    "topic": "world",
-   "source": "Washington Examiner",
-   "time": "24 Dec",
-   "url": "https://www.washingtonexaminer.com/policy/infrastructure/4844481/holiday-travel-flights-delayed-cancelled-christmas-eve/",
-   "headline": "Travelers face holiday headaches as thousands of flights delayed and canceled on Christmas Eve",
-   "summary": "Thousands of flights across the U.S. were canceled or delayed on Christmas Eve due to winter storms hitting major East Coast hubs.",
-   "points": [],
-   "publishedLabel": "24 Dec 2026",
-   "article": [
-    "Thousands of flights across the U.S. were canceled or delayed on Christmas Eve due to winter storms hitting major East Coast hubs. New York and Boston experienced heavy rain and strong winds on Thursday, grounding or delaying over 1,500 flights at key airports. An additional 615 flights were canceled, according to FlightAware, with this year’s disruptions slightly less than last year’s over 6,000 flight issues.",
-    "On the busiest travel day, Wednesday, more than 10,000 flights were delayed nationwide and 400 canceled. On Thursday, FlightAware recorded over 7,000 flight delays and 700 cancellations, continuing the disruption seen earlier in the holiday week."
-   ],
-   "articleStatus": "ready",
-   "articleOrigin": "generated",
-   "articleUpdatedAt": "2026-12-25T06:23:36+00:00",
-   "articleSources": [
-    {
-     "name": "Washington Examiner",
-     "url": "https://www.washingtonexaminer.com/policy/infrastructure/4844481/holiday-travel-flights-delayed-cancelled-christmas-eve/"
-    },
-    {
-     "name": "Washington's Top News (WTOP)",
-     "url": "https://wtop.com/national/2026/12/christmas-eve-travelers-can-expect-heavy-rain-and-snow-across-the-eastern-us/"
-    }
-   ],
-   "location": {
-    "label": "Chicago, Illinois, USA",
-    "shortLabel": "Chicago",
-    "lat": 41.8781,
-    "lng": -87.6298
-   },
-   "image": "https://i.dailymail.com/1s/2026/12/23/15/113251061-0-image-a-25_1798039351947.jpg",
-   "imageAlt": "Storms threaten holiday travel at DFW Airport as it records busiest day of the season",
-   "imageCredit": "Daily Mail"
-  },
-  {
-   "id": "israeli-pm-eisenkot-speaks-top-democrats-jeffries",
-   "topic": "world",
-   "source": "KFGO - 790 AM - Fargo",
+   "source": "Dawn",
    "time": "25 Dec",
-   "url": "https://kfgo.com/2026/12/24/israeli-pm-eisenkot-speaks-with-top-democrats-jeffries-schumer-to-reset-ties/",
-   "headline": "Israeli PM Eisenkot speaks with top Democrats Jeffries, Schumer to reset ties",
-   "summary": "U.S. Democratic leaders Hakeem Jeffries and Chuck Schumer spoke with new Israeli Prime Minister Gadi Eisenkot to reset relations ahead of Congress taking control.",
+   "url": "https://www.dawn.com/news/2053706/bangladesh-residents-fear-new-violence-as-ex-pm-sheikh-hasina-vows-return",
+   "headline": "Bangladesh residents fear new violence as ex-PM Sheikh Hasina vows return",
+   "summary": "Residents in a Bangladesh border district fear renewed violence as ex-PM Sheikh Hasina announces her return after two years in Indian exile.",
    "points": [],
    "publishedLabel": "25 Dec 2026",
    "article": [
-    "U.S. Democratic leaders Hakeem Jeffries and Chuck Schumer spoke with new Israeli Prime Minister Gadi Eisenkot to reset relations ahead of Congress taking control. Eisenkot met with incoming House Speaker Hakeem Jeffries and Senate leader Chuck Schumer to discuss conditions in the West Bank and Gaza, according to Democratic spokespersons. Eisenkot stressed his commitment to securing broad American support for Israel, a key topic in Democratic primary debates before the November midterm elections. Progressive Democrats have criticized U.S. support for Israel over actions in Gaza, Lebanon, and Iran, contributing to declining Democratic backing for the ally.",
-    "Top U.S. Democrats, including Hakeem Jeffries and Chuck Schumer, spoke with new Israeli Prime Minister Gadi Eisenkot as he seeks to reestablish ties before Congress takes control. Jeffries and Schumer discussed the situation in the Israeli-occupied West Bank and Gaza during their calls with Eisenkot, as confirmed by Democratic spokespersons."
+    "Residents in a Bangladesh border district fear renewed violence as ex-PM Sheikh Hasina announces her return after two years in Indian exile. Hasina’s aide Abu Obaidha Arin confirmed she plans to return on Saturday through the Benapole-Petrapole land crossing, despite facing a death sentence.",
+    "Fugitive former PM Sheikh Hasina will return to Bangladesh on Saturday via the India-Bangladesh land border, her aide says, despite a death sentence for crimes against humanity. Abu Obaidha Arin revealed on Wednesday that Hasina has expressed determination to return home through the Benapole-Petrapole crossing, despite facing a death sentence."
    ],
    "articleStatus": "ready",
    "articleOrigin": "generated",
-   "articleUpdatedAt": "2026-12-25T06:27:47+00:00",
+   "articleUpdatedAt": "2026-12-25T14:02:36+00:00",
    "articleSources": [
     {
-     "name": "KFGO - 790 AM - Fargo",
-     "url": "https://kfgo.com/2026/12/24/israeli-pm-eisenkot-speaks-with-top-democrats-jeffries-schumer-to-reset-ties/"
+     "name": "Dawn",
+     "url": "https://www.dawn.com/news/2053706/bangladesh-residents-fear-new-violence-as-ex-pm-sheikh-hasina-vows-return"
+    },
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/world/2026/dec/24/ousted-bangladesh-pm-sheikh-hasina-to-return-home"
+    }
+   ],
+   "location": {
+    "label": "New Delhi, India",
+    "shortLabel": "India",
+    "lat": 28.6139,
+    "lng": 77.209
+   },
+   "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/1b35/live/49e77fc0-feb5-11f1-9254-ef00a0bb8b1e.jpg",
+   "imageAlt": "Sheikh Hasina wearing black-framed glasses and a pale green floral sari draped over the head speaks into two microphones, raising one hand with fingers spread.",
+   "imageCredit": "BBC News"
+  },
+  {
+   "id": "judge-blocks-deportations-somali-refugees",
+   "topic": "world",
+   "source": "Political Wire",
+   "time": "23 Dec",
+   "url": "https://politicalwire.com/2026/12/23/judge-blocks-deportations-of-somali-refugees/",
+   "headline": "Judge Blocks Deportations of Somali Refugees",
+   "summary": "U.S. District Judge Myong Joun issued a temporary pause on Wednesday, following a lawsuit by immigrant and refugee rights groups over a State Department directive allowing the removal of about 4,400 Somali refugees.",
+   "points": [],
+   "publishedLabel": "23 Dec 2026",
+   "article": [
+    "U.S. District Judge Myong Joun issued a temporary pause on Wednesday, following a lawsuit by immigrant and refugee rights groups over a State Department directive allowing the removal of about 4,400 Somali refugees.",
+    "Judge Myong Joun ruled against the State Department’s claim that Somali refugees posed 'serious foreign policy consequences,' halting deportations pending legal review. Judge Myong Joun, a Biden appointee, issued a temporary injunction to preserve the status quo until January 8, as the legal challenge to the deportation policy proceeds. Ghita Schwarz of the International Refugee Assistance Project praised the ruling, calling it a response to a 'baseless attack' on Somali refugees, while DOJ officials objected to the court's action without prior government hearing."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-25T14:03:24+00:00",
+   "articleSources": [
+    {
+     "name": "Political Wire",
+     "url": "https://politicalwire.com/2026/12/23/judge-blocks-deportations-of-somali-refugees/"
+    },
+    {
+     "name": "Dawn",
+     "url": "https://www.dawn.com/news/2053598/us-judge-temporarily-blocks-trumps-effort-to-deport-somali-refugees"
+    }
+   ],
+   "location": {
+    "label": "Boston, Massachusetts, USA",
+    "shortLabel": "Boston",
+    "lat": 42.3601,
+    "lng": -71.0589
+   },
+   "image": "https://i.guim.co.uk/img/media/1c8d8e8a167f874b2bfc0b461e5ff9d4e62268f5/750_743_3572_2857/master/3572.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=eef18bcbb164893eac4e4fa1373d3d9c",
+   "imageAlt": "Judge Blocks Deportations of Somali Refugees",
+   "imageCredit": "The Guardian"
+  },
+  {
+   "id": "records-warmest-christmas-morning-ever-temperatures-reaching",
+   "topic": "uk",
+   "source": "GB News",
+   "time": "25 Dec",
+   "url": "https://www.gbnews.com/weather/uk-weather-christmas-day-warmest-record",
+   "headline": "UK records warmest Christmas Day morning ever with temperatures reaching 12.8C",
+   "summary": "A new provisional minimum temperature record was set overnight, with temperatures remaining above 12.8C, marking the warmest Christmas Day on record.",
+   "points": [],
+   "publishedLabel": "25 Dec 2026",
+   "article": [
+    "A new provisional minimum temperature record was set overnight, with temperatures remaining above 12.8C, marking the warmest Christmas Day on record. The lowest temperature of the day was recorded at Abergwyngregyn in North Wales, surpassing the previous record of 12.4C set in East Malling, Kent, and Exeter in 2023. The Met Office confirmed the record, stating: 'A new UK Christmas Day record has been set.'",
+    "The UK has set a new Christmas Day temperature record, with the mildest Christmas Day ever, before a yellow weather warning for rain was issued."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-25T13:55:09+00:00",
+   "articleSources": [
+    {
+     "name": "GB News",
+     "url": "https://www.gbnews.com/weather/uk-weather-christmas-day-warmest-record"
+    },
+    {
+     "name": "The Sun",
+     "url": "https://www.thesun.co.uk/news/41503324/uk-breaks-christmas-temperature-record/"
+    }
+   ],
+   "location": {
+    "label": "Belfast, Northern Ireland",
+    "shortLabel": "Belfast",
+    "lat": 54.5973,
+    "lng": -5.9301
+   },
+   "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/5f69/live/59ef0750-ff80-11f1-b462-6bbda1ac84cb.jpg",
+   "imageAlt": "Weather presenter pointing at a UK weather map",
+   "imageCredit": "BBC News"
+  },
+  {
+   "id": "hezbollah-suspends-anti-government-protests-christmas",
+   "topic": "world",
+   "source": "Jewish News Syndicate",
+   "time": "25 Dec",
+   "url": "https://www.jns.org/news/world/hezbollah-suspends-anti-government-protests-for-christmas",
+   "headline": "Hezbollah suspends anti-government protests for Christmas",
+   "summary": "Hezbollah announced it would halt its anti-government protests on Christmas Eve and Christmas Day to avoid disrupting Christian celebrations in Lebanon.",
+   "points": [],
+   "publishedLabel": "25 Dec 2026",
+   "article": [
+    "Hezbollah announced it would halt its anti-government protests on Christmas Eve and Christmas Day to avoid disrupting Christian celebrations in Lebanon. Hezbollah suspended its daily protests against government actions banning its military operations and weapon smuggling prosecutions, citing holiday concerns. A Christmas tree in downtown Beirut was set on fire before protests began, though Hezbollah denied involvement.",
+    "Hezbollah confirmed on Thursday it would suspend protests on December 24 and 25, amid fears the demonstrations would interfere with Christmas festivities in Lebanon. The Iran-backed Shi'ite group paused its daily protests over military bans and weapon smuggling charges, as holiday tensions mounted."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-25T14:03:42+00:00",
+   "articleSources": [
+    {
+     "name": "Jewish News Syndicate",
+     "url": "https://www.jns.org/news/world/hezbollah-suspends-anti-government-protests-for-christmas"
     },
     {
      "name": "Al-Monitor",
-     "url": "https://www.al-monitor.com/originals/2026/12/israeli-pm-eisenkot-speaks-top-democrats-jeffries-schumer-reset-ties"
+     "url": "https://www.al-monitor.com/originals/2026/12/hezbollah-suspends-lebanon-protests-christmas-holiday"
     }
    ],
    "location": {
@@ -569,9 +606,9 @@
     "lat": 31.7683,
     "lng": 35.2137
    },
-   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b2dd64b5a39-1798166091.jpg?resize=1920%2C1440",
-   "imageAlt": "Eisenkot talks with top US Democrats, seeks ‘broad’ support for Israel",
-   "imageCredit": "Al Jazeera English"
+   "image": "https://www.rte.ie/images/0025923a-1600.jpg",
+   "imageAlt": "Hezbollah suspends anti-government protests for Christmas",
+   "imageCredit": "RTÉ News"
   },
   {
    "id": "christmas-2026-heres-whats-open-closed-christmas",
@@ -589,7 +626,7 @@
    ],
    "articleStatus": "ready",
    "articleOrigin": "generated",
-   "articleUpdatedAt": "2026-12-25T06:28:16+00:00",
+   "articleUpdatedAt": "2026-12-25T14:03:59+00:00",
    "articleSources": [
     {
      "name": "WNYW - Fox 5 -New York",
@@ -600,239 +637,126 @@
      "url": "https://ktla.com/news/stores-open-closed-christmas-2026/"
     }
    ],
-   "location": {
-    "label": "London, UK",
-    "shortLabel": "London",
-    "lat": 51.5072,
-    "lng": -0.1276
-   },
    "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/23/0815d8f7-3dac-46d7-813b-ea201a22894d/thumbnail/1200x630/164aed309d5d3344d87651a5f1942196/gettyimages-2310420084.jpg",
    "imageAlt": "Christmas 2026: Here’s what's open and closed on Christmas Eve and Christmas Day",
-   "imageCredit": "CBS News"
-  },
-  {
-   "id": "military-support-immigration-enforcement-planes-national-guard",
-   "topic": "world",
-   "source": "MyNorthwest",
-   "time": "24 Dec",
-   "url": "https://mynorthwest.com/national/us-military-will-support-immigration-enforcement-with-planes-and-national-guard-troops-memos-say/4315857",
-   "headline": "US military will support immigration enforcement with planes and National Guard troops, memos say",
-   "summary": "A 2026 memorandum shows the Pentagon granted the Department of Homeland Security access to military planes and troops, signaling a deeper integration between military and immigration enforcement operations.",
-   "points": [],
-   "publishedLabel": "24 Dec 2026",
-   "article": [
-    "A 2026 memorandum shows the Pentagon granted the Department of Homeland Security access to military planes and troops, signaling a deeper integration between military and immigration enforcement operations. A September deal authorized up to 5,000 National Guard troops to assist with administrative and processing tasks at ICE facilities, according to an AP-secured memo.",
-    "Defense Secretary Pete Hegseth has reportedly approved 800 flight mission hours for ICE deportation flights from the U.S. next year, as revealed in an internal Pentagon memo. An internal Pentagon memo from Monday confirms military leadership approved 800 flight hours for aviation support of ICE deportation operations, marking a controversial expansion of military involvement in immigration enforcement."
-   ],
-   "articleStatus": "ready",
-   "articleOrigin": "generated",
-   "articleUpdatedAt": "2026-12-25T06:28:58+00:00",
-   "articleSources": [
-    {
-     "name": "MyNorthwest",
-     "url": "https://mynorthwest.com/national/us-military-will-support-immigration-enforcement-with-planes-and-national-guard-troops-memos-say/4315857"
-    },
-    {
-     "name": "The Guardian",
-     "url": "https://www.theguardian.com/us-news/2026/dec/24/hegseth-pentagon-support-for-ice-deportation-flights"
-    }
-   ],
-   "location": {
-    "label": "Washington, D.C., USA",
-    "shortLabel": "Washington, D.C.",
-    "lat": 38.9072,
-    "lng": -77.0369
-   },
-   "image": "https://i.guim.co.uk/img/media/3b65f122c5e856a40b84727f1cae8d4063c5dac6/520_0_3659_2929/master/3659.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=f68eea18c3ae70301c1ae1600e8433c3",
-   "imageAlt": "US military will support immigration enforcement with planes and National Guard troops, memos say",
-   "imageCredit": "The Guardian"
-  },
-  {
-   "id": "teenage-pedestrian-dies-being-hit-marked-police",
-   "topic": "uk",
-   "source": "The Guardian",
-   "time": "24 Dec",
-   "url": "https://www.theguardian.com/uk-news/2026/dec/24/pedestrian-18-dies-after-being-hit-by-marked-police-car-in-south-london",
-   "headline": "Teenage pedestrian dies after being hit by marked police car in south London",
-   "summary": "At approximately 6pm on 23 December, a marked police car collided with a pedestrian on Hayes Lane in Bromley while responding to an emergency call.",
-   "points": [],
-   "publishedLabel": "24 Dec 2026",
-   "article": [
-    "At approximately 6pm on 23 December, a marked police car collided with a pedestrian on Hayes Lane in Bromley while responding to an emergency call.",
-    "An 18-year-old pedestrian died after being hit by a police car, with the IOPC launching an investigation hours before Christmas Eve. Around 6.06pm on 23 December, a marked police vehicle collided with a pedestrian on Hayes Lane in Bromley while responding to an emergency call. The IOPC confirmed the police vehicle had its lights and sirens on at the time of the collision. Emergency first aid was provided by officers before paramedics from the London Ambulance Service arrived."
-   ],
-   "articleStatus": "ready",
-   "articleOrigin": "generated",
-   "articleUpdatedAt": "2026-12-25T06:09:34+00:00",
-   "articleSources": [
-    {
-     "name": "The Guardian",
-     "url": "https://www.theguardian.com/uk-news/2026/dec/24/pedestrian-18-dies-after-being-hit-by-marked-police-car-in-south-london"
-    },
-    {
-     "name": "GB News",
-     "url": "https://www.gbnews.com/news/london-news-teenage-pedestrian-dies-hit-metropolitan-police-car"
-    }
-   ],
+   "imageCredit": "CBS News",
    "location": {
     "label": "London, UK",
     "shortLabel": "London",
     "lat": 51.5072,
     "lng": -0.1276
-   },
-   "image": "https://i.guim.co.uk/img/media/3e47c0983d66f5e5a1cb6196ad0e2de0480efded/583_0_4640_3712/master/4640.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=c2cb0176030b49563e40a8d3d2db430a",
-   "imageAlt": "Teenage pedestrian dies after being hit by marked police car in south London",
-   "imageCredit": "The Guardian"
+   }
   },
   {
-   "id": "u-intelligence-finds-nvidia-chips-iranian-drones",
-   "topic": "world",
-   "source": "Slashdot",
+   "id": "look-biggest-supermoon-2026-dazzle-sa-skies",
+   "topic": "science",
+   "source": "The Citizen",
    "time": "24 Dec",
-   "url": "https://hardware.slashdot.org/story/26/12/23/2141247/nvidia-chips-found-in-iranian-drone-that-attacked-us-soldiers-report-says?utm_source=rss1.0mainlinkanon&utm_medium=feed",
-   "headline": "U.S. Intelligence Finds Nvidia Chips in Iranian Drones Used in Attacks on U.S. Forces",
-   "summary": "Iranian drones attacked U.S. forces over the past six months, with U.S. defense officials stating that the country's access to advanced chips indicates a need for stricter controls.",
+   "url": "https://www.citizen.co.za/lifestyle/technology/biggest-supermoon-2026-dazzle-sa-skies-tonight/",
+   "headline": "Look up! Biggest supermoon of 2026 to dazzle SA skies on Christmas Eve",
+   "summary": "South Africans will witness a rare supermoon on Christmas Eve 2026, appearing larger and brighter than a typical full moon.",
    "points": [],
    "publishedLabel": "24 Dec 2026",
    "article": [
-    "Iranian drones attacked U.S. forces over the past six months, with U.S. defense officials stating that the country's access to advanced chips indicates a need for stricter controls. Defense officials say Iran's acquisition of sensitive, military-grade components like Nvidia chips requires reclassification as controlled items. Intelligence assessments indicate that middlemen networks transported the chips to Iran via China and Southeast Asia, primarily through Malaysia.",
-    "The New York Times reports that Nvidia chips were discovered in the drones, despite the U.S. having banned chip sales to Iran since 1995. U.S. defense officials and allies traced the chips to middlemen networks that moved them through China and Southeast Asia this year."
+    "South Africans will witness a rare supermoon on Christmas Eve 2026, appearing larger and brighter than a typical full moon. A supermoon occurs when a full moon aligns with perigee, the point in its orbit closest to Earth. On Christmas Eve, the moon will be approximately 356,740 km from Earth, significantly nearer than its average 384,400 km distance.",
+    "This full moon will be the closest to Earth since January 2018, making it the biggest supermoon in nearly a decade. Supermoons happen when a full moon occurs at perigee, the point in its orbit when it is nearest Earth. The event will make the moon appear larger and brighter, and its timing on Christmas Eve adds to the festive appeal for skywatchers."
    ],
    "articleStatus": "ready",
    "articleOrigin": "generated",
-   "articleUpdatedAt": "2026-12-25T06:30:30+00:00",
+   "articleUpdatedAt": "2026-12-25T13:52:55+00:00",
    "articleSources": [
     {
-     "name": "Slashdot",
-     "url": "https://hardware.slashdot.org/story/26/12/23/2141247/nvidia-chips-found-in-iranian-drone-that-attacked-us-soldiers-report-says?utm_source=rss1.0mainlinkanon&utm_medium=feed"
+     "name": "The Citizen",
+     "url": "https://www.citizen.co.za/lifestyle/technology/biggest-supermoon-2026-dazzle-sa-skies-tonight/"
     },
     {
-     "name": "Political Wire",
-     "url": "https://politicalwire.com/2026/12/23/u-s-chips-powered-iranian-drones/"
+     "name": "HuffPost UK",
+     "url": "https://www.huffingtonpost.co.uk/entry/christmas-eve-full-moon-supermoon_uk_6b2ce273e4b0a3316b85e2eb"
     }
    ],
    "location": {
-    "label": "Tehran, Iran",
-    "shortLabel": "Iran",
-    "lat": 35.6892,
-    "lng": 51.389
+    "label": "Edinburgh, Scotland, UK",
+    "shortLabel": "Edinburgh",
+    "lat": 55.9533,
+    "lng": -3.1883
    },
-   "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/22/13b0ef89-85b1-471c-843a-6dc36ac64b04/thumbnail/1200x630/37a9c1f210875a2ed50a3a9004324a21/gettyimages-2244329701.jpg",
-   "imageAlt": "U.S. Intelligence Finds Nvidia Chips in Iranian Drones Used in Attacks on U.S. Forces",
-   "imageCredit": "CBS News"
+   "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/f229/live/dbc7a030-fefd-11f1-9fa6-cf13276c3d88.jpg",
+   "imageAlt": "Zoom lens shot of a plane flying past the supermoon taken from Heathrow Airport.",
+   "imageCredit": "BBC News"
   },
   {
-   "id": "ex-defence-secretary-ben-wallace-bizarrely-charged",
-   "topic": "uk",
-   "source": "The Sun",
-   "time": "24 Dec",
-   "url": "https://www.thesun.co.uk/news/41502066/ben-wallace-charged-terrorism-russia/",
-   "headline": "Ex-defence secretary Ben Wallace is bizarrely charged with terrorism by Russian court",
-   "summary": "Vladimir Putin has charged former British defence secretary Ben Wallace with terrorism, claiming it is an attempt to intimidate the West.",
-   "points": [],
-   "publishedLabel": "24 Dec 2026",
-   "article": [
-    "Vladimir Putin has charged former British defence secretary Ben Wallace with terrorism, claiming it is an attempt to intimidate the West. Russia is prosecuting Ben Wallace, a former Tory MP, over his support for Ukraine and criticism of Russia's invasion.",
-    "Sir Ben Wallace is being tried in absentia by Russia on terrorism charges. The trial stems from Wallace's comments on Crimea, which he calls a desperate Russian effort to escalate a losing conflict. Wallace told The Telegraph that Putin responded to his calls to make Crimea unviable as a tactic to push for peace."
-   ],
-   "articleStatus": "ready",
-   "articleOrigin": "generated",
-   "articleUpdatedAt": "2026-12-25T06:15:37+00:00",
-   "articleSources": [
-    {
-     "name": "The Sun",
-     "url": "https://www.thesun.co.uk/news/41502066/ben-wallace-charged-terrorism-russia/"
-    },
-    {
-     "name": "GB News",
-     "url": "https://www.gbnews.com/politics/vladimir-putin-charges-defence-secretary-sir-ben-wallace-terrorism"
-    }
-   ],
-   "location": {
-    "label": "Kyiv, Ukraine",
-    "shortLabel": "Ukraine",
-    "lat": 50.4501,
-    "lng": 30.5234
-   },
-   "image": "https://i.guim.co.uk/img/media/f4f14aa547902e966e8635984e44ba5c3e34edbb/543_40_1921_1537/master/1921.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=7e7773648f90d918eede3627d1bc5019",
-   "imageAlt": "Ex-defence secretary Ben Wallace is bizarrely charged with terrorism by Russian court",
-   "imageCredit": "The Guardian"
-  },
-  {
-   "id": "john-ratcliffe-threatens-destroy-bill-pulte",
-   "topic": "world",
-   "source": "Political Wire",
-   "time": "24 Dec",
-   "url": "https://politicalwire.com/2026/12/23/john-ratcliffe-threatens-to-destroy-bill-pulte/",
-   "headline": "John Ratcliffe Threatens to ‘Destroy’ Bill Pulte",
-   "summary": "CIA Director John Ratcliffe allegedly threatened to 'destroy' Bill Pulte at Mar-a-Lago after the housing chief criticized him to President Trump.",
-   "points": [],
-   "publishedLabel": "24 Dec 2026",
-   "article": [
-    "CIA Director John Ratcliffe allegedly threatened to 'destroy' Bill Pulte at Mar-a-Lago after the housing chief criticized him to President Trump. A witness and two sources confirmed a heated exchange between Ratcliffe and Pulte, with Pulte appearing visibly distressed and attempting to defend himself.",
-    "Ratcliffe reportedly confronted Pulte at Mar-a-Lago, threatening to 'destroy' him after Pulte made negative remarks about him to President Trump. Five individuals familiar with the incident, including two with firsthand knowledge, confirmed the tense exchange between the two officials at Mar-a-Lago on Tuesday. According to a source, Ratcliffe entered the room where Pulte was speaking with Joseph Abruzzo, interrupting the conversation amid a gathering of high-level officials."
-   ],
-   "articleStatus": "ready",
-   "articleOrigin": "generated",
-   "articleUpdatedAt": "2026-12-25T06:34:13+00:00",
-   "articleSources": [
-    {
-     "name": "Political Wire",
-     "url": "https://politicalwire.com/2026/12/23/john-ratcliffe-threatens-to-destroy-bill-pulte/"
-    },
-    {
-     "name": "BizPac Review",
-     "url": "https://www.bizpacreview.com/2026/12/24/i-will-destroy-you-cia-chief-ratcliffe-pokes-bill-pulte-in-the-chest-in-mar-a-lago-showdown-1672661/"
-    }
-   ],
-   "location": {
-    "label": "Washington, D.C., USA",
-    "shortLabel": "Washington, D.C.",
-    "lat": 38.9072,
-    "lng": -77.0369
-   },
-   "featured": false,
-   "image": "https://i.dailymail.com/1s/2026/12/24/18/113271527-0-image-m-16_1798137464426.jpg",
-   "imageAlt": "John Ratcliffe Threatens to ‘Destroy’ Bill Pulte",
-   "imageCredit": "Daily Mail"
-  },
-  {
-   "id": "tankers-collide-off-koreas-southwestern-coast-causing",
-   "topic": "world",
-   "source": "The Korea Times",
+   "id": "south-korea-suspected-ai-hack-exposing-data",
+   "topic": "tech",
+   "source": "The Express Tribune",
    "time": "25 Dec",
-   "url": "https://www.koreatimes.co.kr/southkorea/society/20261225/2-tankers-collide-off-s-koreas-southwestern-coast-causing-oil-spill?utm_source=rss",
-   "headline": "Two tankers collide off Korea's southwestern coast, causing oil spill",
-   "summary": "Two tankers collided off Jindo in southwestern Korea on Friday, spilling bunker fuel into the sea according to officials.",
+   "url": "https://tribune.com.pk/story/2647388/south-korea-says-suspected-ai-hack-exposes-data-of-860000-travellers",
+   "headline": "South Korea reports suspected AI hack exposing data of 860,000 travellers",
+   "summary": "South Korea's customs agency revealed a suspected AI-powered hack that compromised the personal data of around 860,000 travellers through its online declaration system.",
    "points": [],
    "publishedLabel": "25 Dec 2026",
    "article": [
-    "Two tankers collided off Jindo in southwestern Korea on Friday, spilling bunker fuel into the sea according to officials. The chemical tanker had 17 crew members and the petroleum tanker 18, all unharmed in the collision, officials reported. Both vessels have dropped anchor; a fuel tank on the product tanker’s port side ruptured, releasing heavy fuel oil into the sea.",
-    "Strong winds and high waves hindered South Korea’s oil spill response on Friday after two tankers collided off the southwest coast, with authorities still uncertain about the volume of oil leaked."
+    "South Korea's customs agency revealed a suspected AI-powered hack that compromised the personal data of around 860,000 travellers through its online declaration system. The breach occurred amid a surge of cyberattacks in South Korea, which have targeted financial institutions, the state utility, and the justice ministry in recent months. Korea Customs Service identified unusual access on Tuesday and swiftly implemented emergency security steps to contain the threat. The investigation is ongoing, with potentially exposed data including names, dates of birth, first three passport digits, customs declarations, family member counts, and crew status.",
+    "The Korea Customs Service detected suspicious activity on Tuesday and immediately activated emergency security protocols to halt the breach."
    ],
    "articleStatus": "ready",
    "articleOrigin": "generated",
-   "articleUpdatedAt": "2026-12-25T06:35:29+00:00",
+   "articleUpdatedAt": "2026-12-25T13:56:48+00:00",
    "articleSources": [
     {
-     "name": "The Korea Times",
-     "url": "https://www.koreatimes.co.kr/southkorea/society/20261225/2-tankers-collide-off-s-koreas-southwestern-coast-causing-oil-spill?utm_source=rss"
+     "name": "The Express Tribune",
+     "url": "https://tribune.com.pk/story/2647388/south-korea-says-suspected-ai-hack-exposes-data-of-860000-travellers"
     },
     {
-     "name": "KFGO - 790 AM - Fargo",
-     "url": "https://kfgo.com/2026/12/24/south-korea-battles-oil-spill-in-rough-seas-after-tankers-collide/"
+     "name": "South China Morning Post",
+     "url": "https://www.scmp.com/news/asia/east-asia/article/3379330/south-korea-flags-suspected-ai-hack-exposed-data-860000-travellers"
     }
    ],
    "location": {
-    "label": "New Delhi, India",
-    "shortLabel": "India",
-    "lat": 28.6139,
-    "lng": 77.209
+    "label": "Seoul, South Korea",
+    "shortLabel": "Seoul",
+    "lat": 37.5665,
+    "lng": 126.978
    },
-   "featured": false,
-   "image": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-159866,resizemode-75,msid-137016740/nri/latest-updates/two-indian-seafarers-missing-after-oil-tanker-hit-by-projectile-off-oman-3-injured.jpg",
-   "imageAlt": "Two tankers collide off Korea's southwestern coast, causing oil spill",
-   "imageCredit": "Economic Times"
+   "image": "https://nypost.com/wp-content/uploads/sites/2/2026/12/153044392.jpg?quality=75&strip=all&w=1200",
+   "imageAlt": "South Korea reports suspected AI hack exposing data of 860,000 travellers",
+   "imageCredit": "Off The Press"
+  },
+  {
+   "id": "israeli-pm-eisenkot-speaks-top-democrats-jeffries",
+   "topic": "world",
+   "source": "The Express Tribune",
+   "time": "25 Dec",
+   "url": "https://tribune.com.pk/story/2647362/israeli-pm-eisenkot-speaks-with-top-democrats-jeffries-schumer-to-reset-ties",
+   "headline": "Israeli PM Eisenkot speaks with top Democrats Jeffries, Schumer to reset ties",
+   "summary": "Top U.S. Democrats, including Hakeem Jeffries and Chuck Schumer, spoke with new Israeli Prime Minister Gadi Eisenkot to reset relations ahead of Congress taking control.",
+   "points": [],
+   "publishedLabel": "25 Dec 2026",
+   "article": [
+    "Top U.S. Democrats, including Hakeem Jeffries and Chuck Schumer, spoke with new Israeli Prime Minister Gadi Eisenkot to reset relations ahead of Congress taking control. Incoming House Speaker Hakeem Jeffries and Senate leader Chuck Schumer discussed conditions in the West Bank and Gaza during their calls with Eisenkot, according to Democratic spokespersons. Eisenkot’s office confirmed he stressed his commitment to securing broad American support for Israel during his conversation with U.S. Democratic leaders. Rep. Hakeem Jeffries posted on X that Eisenkot thanked the U.S. for its long-standing support and reaffirmed his intent to maintain strong ties with America.",
+    "U.S. Democrats, including Hakeem Jeffries and Chuck Schumer, spoke with Israeli Prime Minister Gadi Eisenkot on Thursday as he seeks to rebuild ties with the Democratic Party before Congress takes control. Jeffries and Schumer discussed the situation in Israeli-occupied West Bank and Gaza during their calls with Eisenkot, as reported by Democratic leadership spokespersons."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-25T14:08:20+00:00",
+   "articleSources": [
+    {
+     "name": "The Express Tribune",
+     "url": "https://tribune.com.pk/story/2647362/israeli-pm-eisenkot-speaks-with-top-democrats-jeffries-schumer-to-reset-ties"
+    },
+    {
+     "name": "Al-Monitor",
+     "url": "https://www.al-monitor.com/originals/2026/12/israeli-pm-eisenkot-speaks-top-democrats-jeffries-schumer-reset-ties"
+    }
+   ],
+   "location": {
+    "label": "Jerusalem, Israel",
+    "shortLabel": "Israel",
+    "lat": 31.7683,
+    "lng": 35.2137
+   },
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b2dd64b5a39-1798166091.jpg?resize=1920%2C1440",
+   "imageAlt": "Eisenkot talks with top US Democrats, seeks ‘broad’ support for Israel",
+   "imageCredit": "Al Jazeera English"
   },
   {
    "id": "judge-orders-ice-reveal-locations-detainees-final",
@@ -845,12 +769,12 @@
    "points": [],
    "publishedLabel": "24 Dec 2026",
    "article": [
-    "A federal judge in Massachusetts blocked ICE’s unannounced policy shift that removed detainees with final deportation orders from the online locator system. The court order remains in effect as the legal challenge progresses through the federal judiciary. Legal advocates argued the policy hindered access to detainees, violating the constitutional right to challenge deportation orders.",
-    "ICE abruptly ceased reporting detainee locations in September, prompting a judge to order the agency to disclose where those subject to final removal are being held. Judge Allison D. Burroughs ordered the government to stop the unannounced policy that made it harder for lawyers and family members to locate detained individuals."
+    "A federal judge in Massachusetts blocked ICE’s unannounced policy shift that removed detainees with final deportation orders from the online locator system. The court order remains in effect as the legal challenge progresses through the federal judiciary. Legal advocates argued the policy hindered access to detainees for lawyers and family, violating constitutional rights to challenge deportation orders.",
+    "ICE abruptly ceased reporting detainee locations in September, prompting a judge to order the agency to disclose where those subject to final removal are being held. Judge Allison D. Burroughs ordered the government to stop the unannounced policy that made it harder for legal representatives and family members to locate detained individuals."
    ],
    "articleStatus": "ready",
    "articleOrigin": "generated",
-   "articleUpdatedAt": "2026-12-25T06:37:53+00:00",
+   "articleUpdatedAt": "2026-12-25T14:09:32+00:00",
    "articleSources": [
     {
      "name": "MyNorthwest",
@@ -871,6 +795,190 @@
    "image": "https://i.abcnewsfe.com/a/dbd41fac-059a-4e20-bd33-aa98e74a438c/ice-agent-ap-jef-261224_1798142186767_hpMain_16x9.jpg?w=1600",
    "imageAlt": "Judge orders ICE to reveal locations of detainees with final deportation orders",
    "imageCredit": "ABC News (US)"
+  },
+  {
+   "id": "teenage-pedestrian-dies-being-hit-marked-police",
+   "topic": "uk",
+   "source": "The Guardian",
+   "time": "24 Dec",
+   "url": "https://www.theguardian.com/uk-news/2026/dec/24/pedestrian-18-dies-after-being-hit-by-marked-police-car-in-south-london",
+   "headline": "Pedestrian, 18, dies after being hit by marked police car in south London",
+   "summary": "Around 6pm on 23 December, a marked police vehicle responding to an emergency collided with a pedestrian on Hayes Lane in Bromley, south London.",
+   "points": [],
+   "publishedLabel": "24 Dec 2026",
+   "article": [
+    "Around 6pm on 23 December, a marked police vehicle responding to an emergency collided with a pedestrian on Hayes Lane in Bromley, south London.",
+    "A teenager was struck and killed by a police car on Hayes Lane in Bromley, south London, just hours before Christmas Eve. The Independent Office for Police Conduct confirmed the police car had its lights and sirens on at the time of the incident. The victim received emergency treatment from officers and paramedics but died at the scene."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-25T14:10:49+00:00",
+   "articleSources": [
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/uk-news/2026/dec/24/pedestrian-18-dies-after-being-hit-by-marked-police-car-in-south-london"
+    },
+    {
+     "name": "Metro",
+     "url": "https://metro.co.uk/2026/12/24/teenager-18-hit-killed-police-car-hours-christmas-eve-29863103/"
+    }
+   ],
+   "location": {
+    "label": "London, UK",
+    "shortLabel": "London",
+    "lat": 51.5072,
+    "lng": -0.1276
+   },
+   "featured": false,
+   "image": "https://i.guim.co.uk/img/media/3e47c0983d66f5e5a1cb6196ad0e2de0480efded/583_0_4640_3712/master/4640.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=c2cb0176030b49563e40a8d3d2db430a",
+   "imageAlt": "Teenage pedestrian dies after being hit by marked police car in south London",
+   "imageCredit": "The Guardian"
+  },
+  {
+   "id": "dictionaries-name-ai-related-terms-words-2026",
+   "topic": "world",
+   "source": "Washington Examiner",
+   "time": "25 Dec",
+   "url": "https://www.washingtonexaminer.com/policy/technology/4840501/2026-words-of-the-year-ai-anxiety/",
+   "headline": "Dictionaries name AI-related terms as 'words of the year' in 2026, reflecting public anxiety about artificial ",
+   "summary": "Americans in 2026 expressed growing anxiety over AI-generated misinformation, job displacement, and questions about authority.",
+   "points": [],
+   "publishedLabel": "25 Dec 2026",
+   "article": [
+    "Americans in 2026 expressed growing anxiety over AI-generated misinformation, job displacement, and questions about authority. Oxford coined 'slopaganda,' Cambridge 'human,' and Merriam-Webster 'agency' to capture fears about AI's influence, control, and human relevance. Dictionary.com and Collins introduced 'maxxing' and 'mogging' as youth slang reflecting online pressure to optimize and outperform. Despite increased AI usage, public concern about AI intensified in 2026, with Time magazine naming an AI company head as Person of the Year.",
+    "The New York Times described the words of the year as a symbolic 'tarot pull' indicating the direction of the future. The selection of 'slopaganda,' 'agency,' and 'human' by major dictionaries signals global unease about AI’s impact on humanity in 2027. Peter Sokolowski of Merriam-Webster noted a widespread cultural anxiety about AI, with 'agency' highlighting fears of losing control and the meaning of being human."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-25T14:11:21+00:00",
+   "articleSources": [
+    {
+     "name": "Washington Examiner",
+     "url": "https://www.washingtonexaminer.com/policy/technology/4840501/2026-words-of-the-year-ai-anxiety/"
+    },
+    {
+     "name": "The Week UK",
+     "url": "https://theweek.com/tech/in-the-age-of-ai-will-2027-be-the-year-of-the-human"
+    }
+   ],
+   "location": {
+    "label": "New York, USA",
+    "shortLabel": "New York",
+    "lat": 40.7128,
+    "lng": -74.006
+   },
+   "featured": false,
+   "image": "https://media.townhall.com/cdn/hodl/2026/357/2adf0247-1d9d-4dc3-b92d-3639b661c1eb-1200x630.jpeg",
+   "imageAlt": "Dictionaries name AI-related terms as 'words of the year' in 2026, reflecting public anxiety about artificial ",
+   "imageCredit": "Hot Air"
+  },
+  {
+   "id": "john-ratcliffe-threatens-destroy-bill-pulte",
+   "topic": "world",
+   "source": "BizPac Review",
+   "time": "24 Dec",
+   "url": "https://www.bizpacreview.com/2026/12/24/i-will-destroy-you-cia-chief-ratcliffe-pokes-bill-pulte-in-the-chest-in-mar-a-lago-showdown-1672661/",
+   "headline": "CIA Director John Ratcliffe threatens to 'destroy' Bill Pulte at Mar-a-Lago",
+   "summary": "An alleged tense confrontation occurred at President Trump’s Mar-a-Lago estate between CIA Director John Ratcliffe and Federal Housing Director Bill Pulte.",
+   "points": [],
+   "publishedLabel": "24 Dec 2026",
+   "article": [
+    "An alleged tense confrontation occurred at President Trump’s Mar-a-Lago estate between CIA Director John Ratcliffe and Federal Housing Director Bill Pulte. Politico, citing five anonymous sources, claims the incident took place Tuesday at Mar-a-Lago, with two having firsthand knowledge and three hearing it secondhand.",
+    "The New York Post reports that Ratcliffe had a heated exchange with Pulte at Mar-a-Lago on Tuesday night, accusing him of disparaging the president and threatening to 'destroy' him. A witness and two sources confirmed the confrontation, describing Pulte as visibly flustered and attempting to defend himself."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-25T14:13:09+00:00",
+   "articleSources": [
+    {
+     "name": "BizPac Review",
+     "url": "https://www.bizpacreview.com/2026/12/24/i-will-destroy-you-cia-chief-ratcliffe-pokes-bill-pulte-in-the-chest-in-mar-a-lago-showdown-1672661/"
+    },
+    {
+     "name": "Political Wire",
+     "url": "https://politicalwire.com/2026/12/23/john-ratcliffe-threatens-to-destroy-bill-pulte/"
+    }
+   ],
+   "location": {
+    "label": "New York, USA",
+    "shortLabel": "New York",
+    "lat": 40.7128,
+    "lng": -74.006
+   },
+   "featured": false,
+   "image": "https://i.dailymail.com/1s/2026/12/24/18/113271527-0-image-m-16_1798137464426.jpg",
+   "imageAlt": "John Ratcliffe Threatens to ‘Destroy’ Bill Pulte",
+   "imageCredit": "Daily Mail"
+  },
+  {
+   "id": "catherine-pollards-appointment-caretaker-secretary-general-leaves",
+   "topic": "world",
+   "source": "The Conversation UK",
+   "time": "24 Dec",
+   "url": "https://theconversation.com/where-catherine-pollards-appointment-as-caretaker-secretary-general-leaves-the-un-299549",
+   "headline": "Where Catherine Pollard’s appointment as caretaker secretary-general leaves the UN",
+   "summary": "The United Nations has appointed Catherine Pollard of Guyana as caretaker secretary-general after months of deadlock over replacing António Guterres.",
+   "points": [],
+   "publishedLabel": "24 Dec 2026",
+   "article": [
+    "The United Nations has appointed Catherine Pollard of Guyana as caretaker secretary-general after months of deadlock over replacing António Guterres. Security Council members failed to agree on a candidate after 11 rounds of informal straw polls since July. A December 16 poll showed no progress, with the US and Russia reportedly voting against Rebeca Grynspan of Costa Rica.",
+    "The UN has appointed the first woman to lead the organization temporarily as the permanent secretary-general remains unselected. Pollard will lead the UN during the ongoing search for a permanent successor to António Guterres, with no consideration for her as the next permanent leader. Pollard’s appointment followed prolonged member-state disagreements over a new UN chief, ending months of deadlock."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-25T14:16:36+00:00",
+   "articleSources": [
+    {
+     "name": "The Conversation UK",
+     "url": "https://theconversation.com/where-catherine-pollards-appointment-as-caretaker-secretary-general-leaves-the-un-299549"
+    },
+    {
+     "name": "Fox News",
+     "url": "https://www.foxnews.com/world/un-appoints-first-woman-lead-global-body-months-deadlock-leave-permanent-leadership-limbo"
+    }
+   ],
+   "location": {
+    "label": "Moscow, Russia",
+    "shortLabel": "Russia",
+    "lat": 55.7558,
+    "lng": 37.6173
+   },
+   "featured": false,
+   "image": "https://images.euronews.com/articles/stories/10/04/68/29/1200x675_cmsv2_7baef04e-062c-5b59-923f-368157d16082-10046829.jpg",
+   "imageAlt": "UN appoints Catherine Pollard as interim secretary-general",
+   "imageCredit": "Euronews"
+  },
+  {
+   "id": "roku-promoting-fox-streaming-services-home-screen",
+   "topic": "tech",
+   "source": "Slashdot",
+   "time": "23 Dec",
+   "url": "https://entertainment.slashdot.org/story/26/12/23/2045246/rokus-home-screen-is-now-recommending-fox-streaming-services?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+   "headline": "Roku is promoting Fox streaming services on its home screen following the $22 billion acquisition",
+   "summary": "Roku users are now seeing free trials for Fox Nation and Fox One in its 'Top Picks for You' recommendations after Fox's $22 billion acquisition in November.",
+   "points": [],
+   "publishedLabel": "23 Dec 2026",
+   "article": [
+    "Roku users are now seeing free trials for Fox Nation and Fox One in its 'Top Picks for You' recommendations after Fox's $22 billion acquisition in November. Users report that Fox-owned services like Fox Nation and Fox One are appearing prominently in Roku’s personalized home screen recommendations.",
+    "The promotion follows Fox’s $22 billion acquisition of Roku, and users can hide recommendations in Settings—though some report the option is missing. When Fox announced its $22 billion purchase of Roku in June, analysts predicted increased visibility of Fox content on Roku’s home screen. Just over a month after the acquisition, several Roku users have noticed Fox streaming services appearing in their top recommendations."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-25T14:17:29+00:00",
+   "articleSources": [
+    {
+     "name": "Slashdot",
+     "url": "https://entertainment.slashdot.org/story/26/12/23/2045246/rokus-home-screen-is-now-recommending-fox-streaming-services?utm_source=rss1.0mainlinkanon&utm_medium=feed"
+    },
+    {
+     "name": "Android Authority",
+     "url": "https://www.androidauthority.com/roku-home-screen-promoting-fox-3749859/"
+    }
+   ],
+   "featured": false,
+   "image": "https://cdn.arstechnica.net/wp-content/uploads/2024/03/Roku-TV-1152x648.jpg",
+   "imageAlt": "A promotional image for a Roku TV.",
+   "imageCredit": "Ars Technica"
   }
  ],
  "OUTLETS": {
@@ -1260,363 +1368,789 @@
   "The Federalist"
  ],
  "COVERAGE": {
-  "teenage-pedestrian-dies-being-hit-marked-police": [
+  "look-biggest-supermoon-2026-dazzle-sa-skies": [
    [
-    "Evening Standard",
-    "24 Dec",
-    "https://www.standard.co.uk/news/crime/woman-killed-hit-and-run-south-london-met-police-croydon-shakera-donegan-b1310177.html",
-    "First picture of woman killed in hit-and-run crash in south London as police hunt driver"
+    "Phys.org",
+    "23 Dec",
+    "https://phys.org/news/2026-12-supermoon-year.html",
+    "How to watch the last supermoon of the year"
    ],
    [
-    "Daily Mirror",
-    "24 Dec",
-    "https://www.mirror.co.uk/news/uk-news/police-car-kills-man-bromley-38011700",
-    "Teenager dies after being hit by police car hours before Christmas Eve"
+    "PBS NewsHour",
+    "23 Dec",
+    "https://www.pbs.org/newshour/science/tonight-is-the-last-supermoon-of-the-year-heres-how-to-see-it",
+    "Tonight is the last supermoon of the year. Here's how to see it"
    ],
    [
-    "The Sun",
-    "24 Dec",
-    "https://www.thesun.co.uk/news/41501887/teen-pedestrian-dies-police-car-crash/",
-    "Tragedy as pedestrian, 18, dies after being struck by police car responding to emergency call with blue lights"
+    "RTÉ News",
+    "23 Dec",
+    "https://www.rte.ie/news/2026/1223/1603963-supermoon-ireland/",
+    "Christmas Eve supermoon lights up night sky"
+   ],
+   [
+    "Bristol Post",
+    "23 Dec",
+    "https://www.bristolpost.co.uk/news/uk-world-news/biggest-brightest-supermoon-shine-across-11292018",
+    "Biggest and brightest supermoon to shine across Christmas Eve skies"
    ],
    [
     "BBC News",
     "24 Dec",
-    "https://www.bbc.co.uk/news/articles/c9zrr70p0dxvo?at_medium=RSS&at_campaign=rss",
-    "Man, 18, dies after being hit by police car"
+    "https://www.bbc.co.uk/news/articles/c84gg2ew9rdgo?at_medium=RSS&at_campaign=rss",
+    "Final and biggest supermoon of 2026 brightens night sky around the world"
    ],
    [
-    "Metro",
+    "7NEWS",
     "24 Dec",
-    "https://metro.co.uk/2026/12/24/teenager-18-hit-killed-police-car-hours-christmas-eve-29863103/",
-    "Teenager, 18, hit and killed by police car hours before Christmas Eve"
+    "https://7news.com.au/news/first-christmas-eve-supermoon-since-1787-heres-when-you-can-see-the-rare-event-in-every-australian-state-c-23338839",
+    "First Christmas Eve supermoon since 1787: Here’s when you can see the rare event in every Australian state"
    ],
    [
-    "The Guardian",
+    "Edinburgh Live",
     "24 Dec",
-    "https://www.theguardian.com/uk-news/2026/dec/24/pedestrian-18-dies-after-being-hit-by-marked-police-car-in-south-london",
-    "Pedestrian, 18, dies after being hit by marked police car in south London"
+    "https://www.edinburghlive.co.uk/news/edinburgh-news/edinburgh-residents-can-still-catch-35099828",
+    "Edinburgh residents can still catch a glimpse of brightest supermoon in 20 years"
    ],
    [
-    "Manchester Evening News",
+    "The Herald",
     "24 Dec",
-    "https://www.manchestereveningnews.co.uk/news/uk-news/teenage-pedestrian-dies-after-being-35104460",
-    "Teenage pedestrian dies after being hit by police car hours before Christmas Eve"
+    "https://www.heraldscotland.com/news/26845193.uks-biggest-supermoon-2026-arrives-christmas-eve/?ref=rss",
+    "Christmas Eve set for biggest full moon of 2026 as stargazers urged to look up"
+   ],
+   [
+    "The Citizen",
+    "24 Dec",
+    "https://www.citizen.co.za/lifestyle/technology/biggest-supermoon-2026-dazzle-sa-skies-tonight/",
+    "Look up! Biggest supermoon of 2026 to dazzle SA skies on Christmas Eve"
+   ],
+   [
+    "HuffPost UK",
+    "24 Dec",
+    "https://www.huffingtonpost.co.uk/entry/christmas-eve-full-moon-supermoon_uk_6b2ce273e4b0a3316b85e2eb",
+    "The Biggest Supermoon In Almost 10 Years Is Coming – When To See It"
+   ],
+   [
+    "Space.com",
+    "24 Dec",
+    "https://www.space.com/stargazing/biggest-supermoon-of-2026-dazzles-skywatchers-as-decembers-full-cold-moon-lights-up-the-night-photos",
+    "Biggest supermoon of 2026 dazzles skywatchers as December's full Cold Moon lights up the night (photos)"
    ],
    [
     "Daily Mail",
     "24 Dec",
-    "https://www.dailymail.com/news/article-16393331/Teenager-killed-police-car-emergency-London.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-    "Teenager, 18, is killed after being hit by a police car 'rushing to an emergency' in London"
+    "https://www.dailymail.com/sciencetech/article-16391415/final-supermoon-peak-evening-brightest.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+    "Look up tonight! The final supermoon of the year will peak this evening - and it's the biggest and brightest one since 2018"
    ],
    [
-    "GB News",
+    "VnExpress International",
     "25 Dec",
-    "https://www.gbnews.com/news/london-news-teenage-pedestrian-dies-hit-metropolitan-police-car",
-    "Teenage pedestrian dies after being hit by Metropolitan Police car"
+    "https://e.vnexpress.net/photo/environment/supermoon-lights-up-vietnams-skies-on-christmas-eve-5159972.html",
+    "Supermoon lights up Vietnam's skies on Christmas Eve"
    ]
   ],
-  "ex-defence-secretary-ben-wallace-bizarrely-charged": [
-   [
-    "Sky News",
-    "24 Dec",
-    "https://news.sky.com/story/sir-ben-wallace-says-he-was-summoned-to-appear-in-a-russian-court-today-on-terrorism-charges-13627177",
-    "Former defence secretary says he was summoned to appear in a Russian court on terrorism charges"
-   ],
-   [
-    "The Guardian",
-    "24 Dec",
-    "https://www.theguardian.com/uk-news/2026/dec/24/russia-summons-former-uk-defence-secretary-ben-wallace-to-military-court",
-    "Russia summons former UK defence secretary Ben Wallace to military court"
-   ],
-   [
-    "Daily Mirror",
-    "24 Dec",
-    "https://www.mirror.co.uk/news/politics/vladimir-putin-ben-wallace-terrorism-38009852",
-    "Putin blasted as ex-UK minister summoned to Russian court on terrorism charge"
-   ],
-   [
-    "GB News",
-    "24 Dec",
-    "https://www.gbnews.com/politics/vladimir-putin-charges-defence-secretary-sir-ben-wallace-terrorism",
-    "Vladimir Putin 'charges former defence secretary Sir Ben Wallace with terrorism'"
-   ],
-   [
-    "Financial Times",
-    "24 Dec",
-    "https://www.ft.com/content/900c0e89-e095-4477-be4b-9501f0d013c0?syn-25a6b1a6=1",
-    "Ben Wallace charged with terrorism by Russian military court"
-   ],
-   [
-    "Daily Mail",
-    "24 Dec",
-    "https://www.dailymail.com/news/article-16392143/Former-defence-secretary-Ben-Wallace-charged-terrorism-Russia.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-    "Former defence secretary Sir Ben Wallace 'is charged with terrorism by Russia'"
-   ],
-   [
-    "The Sun",
-    "24 Dec",
-    "https://www.thesun.co.uk/news/41502066/ben-wallace-charged-terrorism-russia/",
-    "Ex-defence secretary Ben Wallace is bizarrely charged with terrorism by Russian court"
-   ],
-   [
-    "The US Sun",
-    "24 Dec",
-    "https://www.the-sun.com/news/17494323/ben-wallace-charged-terrorism-russia/",
-    "Ex-defence secretary Ben Wallace is bizarrely charged with terrorism by Russian court"
-   ]
-  ],
-  "israeli-pm-eisenkot-speaks-top-democrats-jeffries": [
-   [
-    "The Hill",
-    "24 Dec",
-    "https://thehill.com/homenews/house/6301609-jeffries-slams-trump-weapons-transfer/",
-    "Jeffries speaks with Israel’s Eisenkot following criticism of weapons transfers"
-   ],
-   [
-    "Haaretz",
-    "24 Dec",
-    "https://www.haaretz.com/us-news/2026-12-24/ty-article/.premium/eisenkot-speaks-with-house-democratic-leader-jeffries-amid-rift-over-israel/000001a2-a9a9-df37-aff6-bbbb072a0000",
-    "Eisenkot speaks with Democratic leaders Jeffries, Schumer amid rift over Israel"
-   ],
-   [
-    "Jewish News Syndicate",
-    "24 Dec",
-    "https://www.jns.org/news/u-s-news/jeffries-eisenkot-discuss-gaza-hamas-in-first-phone-call",
-    "Jeffries, Eisenkot discuss Gaza, Hamas in first phone call"
-   ],
-   [
-    "The Jerusalem Post",
-    "24 Dec",
-    "https://www.jpost.com/israel-news/article-919332",
-    "After Trump meeting, Eisenkot, Lapid speak with Jeffries, Schumer to rebuild ties with US Democrats"
-   ],
-   [
-    "KFGO - 790 AM - Fargo",
-    "25 Dec",
-    "https://kfgo.com/2026/12/24/israeli-pm-eisenkot-speaks-with-top-democrats-jeffries-schumer-to-reset-ties/",
-    "Israeli PM Eisenkot speaks with top Democrats Jeffries, Schumer to reset ties"
-   ],
-   [
-    "The Straits Times",
-    "25 Dec",
-    "https://www.straitstimes.com/world/united-states/israeli-pm-eisenkot-speaks-with-top-democrats-jeffries-schumer-to-reset-ties",
-    "Israeli PM Eisenkot speaks with top Democrats Jeffries, Schumer to reset ties"
-   ],
-   [
-    "Al Jazeera English",
-    "25 Dec",
-    "https://www.aljazeera.com/news/2026/12/25/eisenkot-talks-with-top-us-democrats-seeks-broad-support-for-israel?traffic_source=rss",
-    "Eisenkot talks with top US Democrats, seeks ‘broad’ support for Israel"
-   ],
-   [
-    "Al-Monitor",
-    "25 Dec",
-    "https://www.al-monitor.com/originals/2026/12/israeli-pm-eisenkot-speaks-top-democrats-jeffries-schumer-reset-ties",
-    "Israeli PM Eisenkot speaks with top Democrats Jeffries, Schumer to reset ties"
-   ],
-   [
-    "CNBC",
-    "25 Dec",
-    "https://www.cnbc.com/2026/12/25/israeli-pm-eisenkot-speaks-with-top-democrats-jeffries-schumer-to-reset-ties.html",
-    "Israeli PM Eisenkot speaks with top Democrats Jeffries, Schumer to reset ties"
-   ]
-  ],
-  "military-support-immigration-enforcement-planes-national-guard": [
-   [
-    "KSTP-TV",
-    "24 Dec",
-    "https://kstp.com/politics/us-military-will-support-immigration-enforcement-with-planes-and-national-guard-troops-memos-say/",
-    "US military will support immigration enforcement with planes and National Guard troops, memos say"
-   ],
-   [
-    "MyNorthwest",
-    "24 Dec",
-    "https://mynorthwest.com/national/us-military-will-support-immigration-enforcement-with-planes-and-national-guard-troops-memos-say/4315857",
-    "US military will support immigration enforcement with planes and National Guard troops, memos say"
-   ],
-   [
-    "Hindustan Times",
-    "24 Dec",
-    "https://www.hindustantimes.com/world-news/us-news/us-military-will-support-immigration-enforcement-with-planes-and-national-guard-troops-memos-say-101798143486650.html",
-    "US military will support immigration enforcement with planes and National Guard troops, memos say"
-   ],
-   [
-    "KUSI-TV",
-    "24 Dec",
-    "https://fox5sandiego.com/news/politics/ap-politics/ap-us-military-will-support-immigration-enforcement-with-planes-and-national-guard-troops-memos-say/",
-    "US military will support immigration enforcement with planes and National Guard troops, memos say"
-   ],
-   [
-    "PBS NewsHour",
-    "24 Dec",
-    "https://www.pbs.org/newshour/nation/u-s-military-will-support-immigration-enforcement-with-planes-and-national-guard-troops-ap-reports",
-    "U.S. military will support immigration enforcement with planes and National Guard troops, AP reports"
-   ],
-   [
-    "Military.com",
-    "24 Dec",
-    "https://www.military.com/us-military-will-support-immigration-enforcement-with-planes-and-national-guard-troops-memos-say",
-    "US Military Will Support Immigration Enforcement With Planes and National Guard Troops, Memos Say"
-   ],
-   [
-    "The Guardian",
-    "24 Dec",
-    "https://www.theguardian.com/us-news/2026/dec/24/hegseth-pentagon-support-for-ice-deportation-flights",
-    "Hegseth reportedly approves Pentagon support for ICE deportation flights"
-   ],
-   [
-    "Williamsport Sun-Gazette",
-    "25 Dec",
-    "https://www.sungazette.com/uncategorized/2026/12/us-military-will-support-immigration-enforcement-with-planes-and-national-guard-troops-memos-say/",
-    "US military will support immigration enforcement with planes and National Guard troops, memos say"
-   ]
-  ],
-  "u-intelligence-finds-nvidia-chips-iranian-drones": [
+  "trump-sign-bill-restricting-chinas-access-advanced": [
    [
     "Citizen Free Press",
     "23 Dec",
-    "https://citizenfreepress.com/breaking/nvidia-chips-found-inside-iranian-drones-used-to-attack-u-s-soldiers/",
-    "Nvidia chips found inside Iranian drones used to attack U.S. soldiers."
+    "https://citizenfreepress.com/breaking/breaking-trump-says-chip-bill-would-cause-major-trade-war/",
+    "BREAKING | Trump says chip bill would cause (major) trade war."
    ],
    [
-    "CBS News",
+    "Investors Business Daily",
     "23 Dec",
-    "https://www.cbsnews.com/news/china-pursuit-nvidia-chips-corporate-filings-reveal/",
-    "China's pursuit of Nvidia chips hid in plain sight, filings reveal"
-   ],
-   [
-    "Haaretz",
-    "23 Dec",
-    "https://www.haaretz.com/middle-east-news/2026-12-23/ty-article/.premium/iran-reportedly-used-nvidia-chips-to-attack-u-s-targets/000001a2-a2fa-da91-afeb-eaffc6b50000",
-    "Iran reportedly used Nvidia chips to attack U.S. targets"
-   ],
-   [
-    "BizPac Review",
-    "23 Dec",
-    "https://www.bizpacreview.com/2026/12/23/nvidia-chips-reportedly-found-in-iranian-drones-that-targeted-american-troops-in-middle-east-1672552/",
-    "Nvidia chips reportedly found in Iranian drones that targeted American troops in Middle East"
+    "https://www.investors.com/news/technology/chip-stocks-trump-opposition-ai-chips-export-bill/",
+    "Trump Signals Opposition To AI Chips Bill, Warns Of China Trade War"
    ],
    [
     "Political Wire",
     "23 Dec",
-    "https://politicalwire.com/2026/12/23/u-s-chips-powered-iranian-drones/",
-    "U.S. Chips Powered Iranian Drones"
+    "https://politicalwire.com/2026/12/23/trump-warns-china-chip-curbs-could-force-trade-war/",
+    "Trump Warns China Chip Curbs Could Force Trade War"
+   ],
+   [
+    "CNBC",
+    "23 Dec",
+    "https://www.cnbc.com/2026/12/22/trump-ai-chip-export-controls-bill-china-nvidia.html",
+    "Trump leaves open whether he’ll sign AI chip export control bill"
+   ],
+   [
+    "Slashdot",
+    "23 Dec",
+    "https://yro.slashdot.org/story/26/12/23/214231/trump-warns-bill-restricting-chip-exports-to-china-risks-large-scale-trade-war?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+    "Trump Warns Bill Restricting Chip Exports to China Risks 'Large-Scale Trade War'"
    ],
    [
     "The Hill",
     "23 Dec",
-    "https://thehill.com/policy/international/6300015-iranian-drones-used-nvidia-ai-chips/",
-    "Iranian drones targeting US forces in Middle East contained Nvidia chips: Report"
+    "https://thehill.com/newsletters/technology/6300511-trump-caught-in-chip-fight/",
+    "Trump caught in chip fight"
    ],
    [
-    "Slashdot",
+    "Bloomberg",
     "24 Dec",
-    "https://hardware.slashdot.org/story/26/12/23/2141247/nvidia-chips-found-in-iranian-drone-that-attacked-us-soldiers-report-says?utm_source=rss1.0mainlinkanon&utm_medium=feed",
-    "Nvidia Chips Found in Iranian Drone That Attacked US Soldiers, Report Says"
+    "https://www.bloomberg.com/news/articles/2026-12-24/rare-earth-stocks-retreat-after-us-china-trade-truce-extension",
+    "Rare-Earth Stocks Rebound as Trump Vows to Sign Chip Curbs Bill"
    ],
    [
-    "NewsNation",
+    "The Information",
     "24 Dec",
-    "https://www.newsnationnow.com/politics/iranian-drones-targeting-us-forces-contained-nvidia-chips-report/",
-    "Iranian drones targeting US forces contained Nvidia chips: Report"
+    "https://www.theinformation.com/briefings/president-trump-says-will-sign-ai-export-control-bills",
+    "President Trump Says He Will Sign AI Export Control Bills"
    ],
    [
-    "The Jerusalem Post",
+    "Techmeme",
     "24 Dec",
-    "https://www.jpost.com/international/article-919334",
-    "Trump downplays discovery of Nvidia chips in Iranian drones, renews threat against Tehran"
-   ]
-  ],
-  "tankers-collide-off-koreas-southwestern-coast-causing": [
-   [
-    "Economic Times",
-    "24 Dec",
-    "https://economictimes.indiatimes.com/nri/latest-updates/two-indian-seafarers-missing-after-oil-tanker-hit-by-projectile-off-oman-3-injured/articleshow/137016740.cms",
-    "Oman tanker attack leaves 2 Indian sailors missing"
-   ],
-   [
-    "NDTV",
-    "24 Dec",
-    "https://www.ndtv.com/world-news/2-indian-sailors-missing-after-projectile-strike-on-tanker-in-gulf-of-oman-12509292#publisher=newsstand",
-    "2 Indian Sailors Missing After Projectile Strike On Tanker In Gulf of Oman"
-   ],
-   [
-    "The Straits Times",
-    "24 Dec",
-    "https://www.straitstimes.com/world/middle-east/two-indian-sailors-missing-after-tanker-struck-off-oman",
-    "Two Indian sailors missing after tanker struck off Oman"
-   ],
-   [
-    "Yonhap",
-    "25 Dec",
-    "https://en.yna.co.kr/view/AEN20261225001200315",
-    "2 tankers collide off S. Korea's southwestern coast, causing oil spill"
-   ],
-   [
-    "KFGO - 790 AM - Fargo",
-    "25 Dec",
-    "https://kfgo.com/2026/12/24/south-korea-battles-oil-spill-in-rough-seas-after-tankers-collide/",
-    "South Korea battles oil spill in rough seas after tankers collide"
-   ],
-   [
-    "The Korea Times",
-    "25 Dec",
-    "https://www.koreatimes.co.kr/southkorea/society/20261225/2-tankers-collide-off-s-koreas-southwestern-coast-causing-oil-spill?utm_source=rss",
-    "2 tankers collide off Korea's southwestern coast, causing oil spill"
-   ]
-  ],
-  "judge-orders-ice-reveal-locations-detainees-final": [
-   [
-    "ABC News (US)",
-    "24 Dec",
-    "https://abcnews.com/US/administration-restore-names-ice-detainees-disappeared-database-judge/story?id=139172571",
-    "Administration must restore names of ICE detainees that 'disappeared' from database"
-   ],
-   [
-    "MyNorthwest",
-    "24 Dec",
-    "https://mynorthwest.com/national/a-judge-orders-ice-to-restore-detainee-locations-after-immigrants-disappeared-from-online-tracker/4315875",
-    "A judge orders ICE to restore detainee locations after immigrants ‘disappeared’ from online tracker"
+    "https://www.techmeme.com/261224/p21#a261224p21",
+    "President Trump says he will sign the chip export controls bill that Congress passed unanimously, despite his view that it \"can cause lots of problems\" (NBC News)"
    ],
    [
     "Hindustan Times",
     "24 Dec",
-    "https://www.hindustantimes.com/world-news/us-news/a-judge-orders-ice-to-restore-detainee-locations-after-immigrants-disappeared-from-online-tracker-101798148224579.html",
-    "A judge orders ICE to restore detainee locations after immigrants 'disappeared' from online tracker"
+    "https://www.hindustantimes.com/world-news/us-news/trump-to-sign-bill-tightening-export-restrictions-on-advanced-american-chips-101798140368721.html",
+    "Trump to sign bill tightening export restrictions on advanced American chips"
    ],
    [
     "PBS NewsHour",
     "24 Dec",
-    "https://www.pbs.org/newshour/nation/judge-orders-ice-to-restore-detainee-locations-after-immigrants-vanished-from-online-tracker",
-    "Judge orders ICE to restore detainee locations after immigrants vanished from online tracker"
+    "https://www.pbs.org/newshour/politics/trump-says-hell-sign-chips-export-bill-after-announcing-extension-of-trade-truce-with-china",
+    "Trump says he'll sign chips export bill after announcing extension of trade truce with China"
    ],
    [
-    "The Guardian US",
+    "Forbes",
+    "24 Dec",
+    "https://www.forbes.com/sites/saradorn/2026/12/24/trump-reportedly-will-sign-ai-chip-control-bill-despite-reservations-as-congress-plans-much-more-action/",
+    "Trump Reportedly Will Sign AI Chip Control Bill Despite Reservations—As Congress Plans Much More Action"
+   ],
+   [
+    "The West Australian",
+    "24 Dec",
+    "https://thewest.com.au/politics/trump-to-sign-china-ai-chip-bill-despite-misgivings-c-23340064",
+    "Trump to sign China AI chip bill despite misgivings"
+   ],
+   [
+    "The Straits Times",
+    "24 Dec",
+    "https://www.straitstimes.com/world/united-states/trump-says-will-not-veto-us-chip-export-control-bill-reports-nbc-news",
+    "Trump to sign Bill restricting China’s access to AI chips; Beijing threatens retaliation"
+   ],
+   [
+    "MyNorthwest",
+    "24 Dec",
+    "https://mynorthwest.com/national/trump-says-he-will-sign-a-bill-curbing-chinas-access-to-advanced-us-computing-chips/4315898",
+    "Trump says he will sign a bill curbing China’s access to advanced US computing chips"
+   ],
+   [
+    "CityNews Toronto",
+    "24 Dec",
+    "https://toronto.citynews.ca/2026/12/24/trump-says-he-will-sign-a-bill-curbing-chinas-access-to-advanced-us-computing-chips/",
+    "Trump says he will sign a bill curbing China’s access to advanced US computing chips"
+   ],
+   [
+    "CityNews Edmonton",
+    "24 Dec",
+    "https://edmonton.citynews.ca/2026/12/24/trump-says-he-will-sign-a-bill-curbing-chinas-access-to-advanced-us-computing-chips/",
+    "Trump says he will sign a bill curbing China’s access to advanced US computing chips"
+   ],
+   [
+    "CityNews Halifax",
+    "24 Dec",
+    "https://halifax.citynews.ca/2026/12/24/trump-says-he-will-sign-a-bill-curbing-chinas-access-to-advanced-us-computing-chips/",
+    "Trump says he will sign a bill curbing China’s access to advanced US computing chips"
+   ],
+   [
+    "CityNews Vancouver",
+    "24 Dec",
+    "https://vancouver.citynews.ca/2026/12/24/trump-says-he-will-sign-a-bill-curbing-chinas-access-to-advanced-us-computing-chips/",
+    "Trump says he will sign a bill curbing China’s access to advanced US computing chips"
+   ],
+   [
+    "CityNews - Winnipeg",
+    "24 Dec",
+    "https://winnipeg.citynews.ca/2026/12/24/trump-says-he-will-sign-a-bill-curbing-chinas-access-to-advanced-us-computing-chips/",
+    "Trump says he will sign a bill curbing China’s access to advanced US computing chips"
+   ],
+   [
+    "CityNews Montreal",
+    "24 Dec",
+    "https://montreal.citynews.ca/2026/12/24/trump-says-he-will-sign-a-bill-curbing-chinas-access-to-advanced-us-computing-chips/",
+    "Trump says he will sign a bill curbing China’s access to advanced US computing chips"
+   ],
+   [
+    "CityNews Kitchener",
+    "24 Dec",
+    "https://kitchener.citynews.ca/2026/12/24/trump-says-he-will-sign-a-bill-curbing-chinas-access-to-advanced-us-computing-chips/",
+    "Trump says he will sign a bill curbing China’s access to advanced US computing chips"
+   ],
+   [
+    "CityNews Ottawa",
+    "24 Dec",
+    "https://ottawa.citynews.ca/2026/12/24/trump-says-he-will-sign-a-bill-curbing-chinas-access-to-advanced-us-computing-chips/",
+    "Trump says he will sign a bill curbing China’s access to advanced US computing chips"
+   ],
+   [
+    "CityNews Calgary",
+    "24 Dec",
+    "https://calgary.citynews.ca/2026/12/24/trump-says-he-will-sign-a-bill-curbing-chinas-access-to-advanced-us-computing-chips/",
+    "Trump says he will sign a bill curbing China’s access to advanced US computing chips"
+   ],
+   [
+    "NDTV",
+    "24 Dec",
+    "https://www.ndtv.com/world-news/donald-trump-wont-veto-us-chip-export-control-bill-report-12510449#publisher=newsstand",
+    "Trump Says He Will Not Veto US Chip Export Control Bill"
+   ],
+   [
+    "SiliconANGLE",
+    "24 Dec",
+    "https://siliconangle.com/2026/12/24/trump-says-he-will-sign-chip-focused-export-controls-modernization-act/",
+    "Trump says he will sign chip-focused Export Controls Modernization Act"
+   ],
+   [
+    "The Guardian",
     "25 Dec",
-    "https://www.theguardian.com/us-news/2026/dec/24/ice-detainee-location-final-removal",
-    "ICE must disclose location of detainees subject to final removal, judge rules"
+    "https://www.theguardian.com/us-news/2026/dec/24/trump-china-chip-crackdown-cuba-military",
+    "Trump says he will approve crackdown on Chinese access to advanced AI chips"
+   ],
+   [
+    "The Express Tribune",
+    "25 Dec",
+    "https://tribune.com.pk/story/2647360/trump-to-sign-bill-restricting-chinas-access-to-ai-chips-beijing-threatens-retaliation",
+    "Trump to sign bill restricting China's access to AI chips; Beijing threatens retaliation"
+   ],
+   [
+    "CBS News",
+    "25 Dec",
+    "https://www.cbsnews.com/news/trump-says-he-will-sign-export-controls-bill-into-law/",
+    "Trump says he will sign export controls bill into law"
+   ],
+   [
+    "Investing.com",
+    "25 Dec",
+    "https://www.investing.com/news/stock-market-news/what-has-trump-said-on-bill-passed-by-congress-to-restrict-chinas-access-to-ai-chips-5104063",
+    "What has Trump said on bill passed by Congress to restrict China’s access to AI chips?"
+   ],
+   [
+    "Dawn",
+    "25 Dec",
+    "https://www.dawn.com/news/2053698/trump-to-sign-bill-restricting-chinas-access-to-ai-chips-beijing-threatens-retaliation",
+    "Trump to sign bill restricting China's access to AI chips; Beijing threatens retaliation"
+   ],
+   [
+    "Japan Times",
+    "25 Dec",
+    "https://www.japantimes.co.jp/business/2026/12/25/trump-china-ai-chips-bill/",
+    "Trump to sign bill restricting China’s access to AI chips as Beijing threatens retaliation"
+   ],
+   [
+    "Fox Business",
+    "25 Dec",
+    "https://www.foxbusiness.com/politics/trump-ai-chip-export-bill-china-retaliation",
+    "Trump plans to sign sweeping AI chip export bill as China threatens countermeasures"
+   ],
+   [
+    "Al Jazeera English",
+    "25 Dec",
+    "https://www.aljazeera.com/news/2026/12/25/trump-set-to-sign-bill-seeking-ai-chip-curbs-on-china-what-we-know?traffic_source=rss",
+    "Trump set to sign bill seeking AI chip curbs on China: What we know"
+   ],
+   [
+    "Nation (Kenya)",
+    "25 Dec",
+    "https://nation.africa/kenya/news/world/trump-to-sign-bill-restricting-china-s-access-to-ai-chips-beijing-threatens-retaliation-11260786",
+    "Trump to sign Bill restricting China's access to AI chips, Beijing threatens retaliation"
+   ],
+   [
+    "Economic Times",
+    "25 Dec",
+    "https://economictimes.indiatimes.com/news/international/business/china-urges-trump-to-block-us-chip-bill-warns-of-resolute-countermeasures/articleshow/137038593.cms",
+    "China threatens to hit back over US chip curbs"
+   ],
+   [
+    "NPR",
+    "25 Dec",
+    "https://www.npr.org/2026/12/25/g-s1-161111/trump-us-china-computing-chips",
+    "Trump says he will sign a bill curbing China's access to advanced U.S. computing chips"
+   ],
+   [
+    "The Hindu",
+    "25 Dec",
+    "https://www.thehindu.com/news/international/china-urges-trump-to-block-us-chip-bill-warns-of-resolute-countermeasures/article71856250.ece",
+    "China urges Trump to block U.S. chip Bill, warns of 'resolute' countermeasures"
+   ],
+   [
+    "NBC News",
+    "25 Dec",
+    "https://www.today.com/video/trump-says-he-ll-sign-bill-tightening-controls-on-ai-chip-exports-275883589776",
+    "Trump Says He'll Sign Bipartisan Bill Curbing Exports of AI Chips"
+   ],
+   [
+    "Tom's Hardware",
+    "25 Dec",
+    "https://www.tomshardware.com/tech-industry/policy/trump-to-sign-sweeping-ai-chip-and-tool-export-bill-despite-economic-warnings-calls-it-unnecessary-as-china-threatens-resolute-countermeasures",
+    "Trump to sign sweeping AI chip and tool export bill despite economic warnings"
+   ],
+   [
+    "BBC News",
+    "25 Dec",
+    "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
+    "China threatens reprisals as Trump says he'll sign chip controls law"
    ]
   ],
-  "russia-ukraine-accuse-each-other-violating-christmas": [
+  "records-warmest-christmas-morning-ever-temperatures-reaching": [
    [
-    "Euractiv",
-    "23 Dec",
-    "https://www.rapporteur.com/news/zelenskyy-slams-russian-attacks-hours-before-christmas-ceasefire/",
-    "Zelenskyy slams Russian attacks hours before Christmas ceasefire"
+    "BBC News",
+    "24 Dec",
+    "https://www.bbc.co.uk/news/videos/c3wyy5175qjro?at_medium=RSS&at_campaign=rss",
+    "UK could see one of its warmest Christmas Days on record"
    ],
    [
-    "DW News",
+    "Evening Standard",
+    "24 Dec",
+    "https://www.standard.co.uk/news/london/christmas-day-weather-london-met-office-b1310170.html",
+    "Christmas Day set to be one of the warmest on record in London"
+   ],
+   [
+    "Belfast Telegraph",
+    "25 Dec",
+    "https://www.belfasttelegraph.co.uk/weather/northern-ireland-christmas-day-temperature-record-broken/a/166739960.html",
+    "Northern Ireland Christmas Day temperature record broken"
+   ],
+   [
+    "Daily Mirror",
+    "25 Dec",
+    "https://www.mirror.co.uk/news/uk-news/christmas-day-weather-record-broken-38012437",
+    "Christmas Day weather record broken as UK records its highest minimum temperature"
+   ],
+   [
+    "The Herald",
+    "25 Dec",
+    "https://www.heraldscotland.com/news/26847389.new-uk-record-minimum-temperature-reached-christmas-day/?ref=rss",
+    "New UK record minimum temperature reached on Christmas Day"
+   ],
+   [
+    "Manchester Evening News",
+    "25 Dec",
+    "https://www.manchestereveningnews.co.uk/news/uk-news/uk-breaks-christmas-day-temperature-35104669",
+    "UK breaks Christmas Day temperature record as mercury hits 12.8C"
+   ],
+   [
+    "Nottinghamshire Post",
+    "25 Dec",
+    "https://www.nottinghampost.com/news/uk-world-news/christmas-day-temperature-record-smashed-11293022",
+    "Christmas Day temperature record smashed as UK enjoys unusually mild weather"
+   ],
+   [
+    "The Sun",
+    "25 Dec",
+    "https://www.thesun.co.uk/news/41503324/uk-breaks-christmas-temperature-record/",
+    "UK sets new Christmas Day temperature record after warmest night ever – before Boxing Day showers hit"
+   ],
+   [
+    "Belfast Live",
+    "25 Dec",
+    "https://www.belfastlive.co.uk/news/northern-ireland/northern-irish-christmas-day-temperature-35104737",
+    "Northern Irish Christmas Day temperature record broken in Co Down"
+   ],
+   [
+    "Liverpool Echo",
+    "25 Dec",
+    "https://www.liverpoolecho.co.uk/news/uk-world-news/record-temperatures-point-warmest-christmas-35104776",
+    "Record temperatures point to warmest Christmas Day ever"
+   ],
+   [
+    "GB News",
+    "25 Dec",
+    "https://www.gbnews.com/weather/uk-weather-christmas-day-warmest-record",
+    "UK records warmest Christmas Day morning ever as temperatures climb to 12.8C"
+   ],
+   [
+    "Daily Mail",
+    "25 Dec",
+    "https://www.dailymail.com/news/article-16393905/UK-records-mildest-Christmas-Day-morning-temperatures-reach-12-8C.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+    "UK records warmest Christmas Day morning ever as temperatures reach 12.8C"
+   ]
+  ],
+  "south-korea-suspected-ai-hack-exposing-data": [
+   [
+    "The Express Tribune",
+    "25 Dec",
+    "https://tribune.com.pk/story/2647388/south-korea-says-suspected-ai-hack-exposes-data-of-860000-travellers",
+    "South Korea says suspected AI hack exposes data of 860,000 travellers"
+   ],
+   [
+    "Yonhap",
+    "25 Dec",
+    "https://en.yna.co.kr/view/AEN20261225002400315",
+    "(URGENT) Data of 860,000 people believed leaked in AI-assisted hack of S. Korea's customs declaration website for travelers"
+   ],
+   [
+    "South China Morning Post",
+    "25 Dec",
+    "https://www.scmp.com/news/asia/east-asia/article/3379330/south-korea-flags-suspected-ai-hack-exposed-data-860000-travellers",
+    "South Korea flags suspected AI hack that exposed data of 860,000 travellers"
+   ],
+   [
+    "Off The Press",
+    "25 Dec",
+    "https://offthepress.com/r/198390?c=rss",
+    "South Korea says suspected AI hack exposes data of 860,000 travelers"
+   ],
+   [
+    "Investing.com",
+    "25 Dec",
+    "https://www.investing.com/news/economy-news/south-korea-customs-says-suspected-ai-hack-leaked-personal-data-5104080",
+    "South Korea customs says suspected AI hack leaked personal data"
+   ],
+   [
+    "Techmeme",
+    "25 Dec",
+    "https://www.techmeme.com/261225/p5#a261225p5",
+    "Korea Customs Service says a suspected AI-powered hack breached its online traveler declaration system, exposing personal data of an estimated 860K people (Reuters)"
+   ],
+   [
+    "The Next Web",
+    "25 Dec",
+    "https://thenextweb.com/news/south-korea-customs-hack-ai-860000-travellers",
+    "Suspected AI hack of South Korea customs site may expose 860,000 travellers"
+   ],
+   [
+    "Digital Trends",
+    "25 Dec",
+    "https://www.digitaltrends.com/computing/korea-customs-service-hacked-by-ai/",
+    "South Korea blames a suspected AI hack for leaking 860,000 travelers’ customs data"
+   ]
+  ],
+  "bangladesh-residents-fear-violence-ex-pm-sheikh": [
+   [
+    "India Today",
     "23 Dec",
-    "https://www.dw.com/en/could-russia-ukraine-christmas-truce-lead-to-a-longer-ceasefire/a-80281193?maca=en-rss-en-world-4025-xml-mrss",
-    "Could Russia-Ukraine Christmas truce lead to a longer ceasefire?"
+    "https://www.indiatoday.in/fact-check/story/sheikh-hasina-bangladesh-return-viral-videos-old-ai-generated-fact-check-3067669-2026-12-23?utm_source=rss",
+    "No one knows when Hasina will return home. But these videos don't show that"
+   ],
+   [
+    "South China Morning Post",
+    "23 Dec",
+    "https://www.scmp.com/news/asia/south-asia/article/3379177/ex-pm-hasina-return-bangladesh-saturday-aide-says",
+    "Ex-PM Hasina to return to Bangladesh on Saturday, aide says"
+   ],
+   [
+    "The Guardian",
+    "24 Dec",
+    "https://www.theguardian.com/world/2026/dec/24/ousted-bangladesh-pm-sheikh-hasina-to-return-home",
+    "Ousted Bangladesh PM Sheikh Hasina plans to return home on Saturday, her aide says"
+   ],
+   [
+    "The Hindu",
+    "24 Dec",
+    "https://www.thehindu.com/news/international/amid-talks-of-her-return-a-look-back-at-hasinas-first-homecoming-in-1981/article71849996.ece",
+    "Amid talks of her return, a look back at Sheikh Hasina’s first homecoming in 1981"
+   ],
+   [
+    "Hindustan Times",
+    "24 Dec",
+    "https://www.hindustantimes.com/world-news/bnp-leaders-dismiss-sheikh-hasina-s-return-plan-warn-of-arrest-if-she-enters-bangladesh-101798104984194.html",
+    "Dhaka prepared to arrest Sheikh Hasina: BNP's fresh warning as ousted PM plans Bangladesh return"
+   ],
+   [
+    "BBC News",
+    "24 Dec",
+    "https://www.bbc.co.uk/news/articles/crn44yd9q1d5o?at_medium=RSS&at_campaign=rss",
+    "Why Sheikh Hasina's vow to return is dividing Bangladesh"
+   ],
+   [
+    "The New York Times",
+    "24 Dec",
+    "https://www.nytimes.com/2026/12/24/world/asia/bangladesh-exiled-sheikh-hasina.html",
+    "Bangladesh Tightens Security After Sheikh Hasina, Exiled Former Leader, Vows to Return"
+   ],
+   [
+    "Economic Times",
+    "24 Dec",
+    "https://economictimes.indiatimes.com/news/international/world-news/sheikh-hasinas-bangladesh-return-fraught-with-danger-rahman-govt-unlikely-to-issue-travel-papers-to-awami-leaders/articleshow/137025462.cms",
+    "Dhaka locks doors, rails as Hasina eyes risky return"
+   ],
+   [
+    "NDTV",
+    "25 Dec",
+    "https://www.ndtv.com/world-news/sheikh-hasina-knows-dhakas-homecoming-playbook-she-did-it-in-1981-2007-12507434#publisher=newsstand",
+    "Sheikh Hasina Knows Dhaka Homecoming Playbook. She Did It In 1981, 2007"
+   ],
+   [
+    "Dawn",
+    "25 Dec",
+    "https://www.dawn.com/news/2053706/bangladesh-residents-fear-new-violence-as-ex-pm-sheikh-hasina-vows-return",
+    "Bangladesh residents fear new violence as ex-PM Sheikh Hasina vows return"
+   ],
+   [
+    "France 24",
+    "25 Dec",
+    "https://www.france24.com/en/asia-pacific/20261225-ousted-pm-sheikh-hasina-plans-to-return-to-bangladesh-by-saturday-despite-death-sentence",
+    "What to know as ex-PM Hasina defies death sentence to plan return to Bangladesh"
+   ],
+   [
+    "Times of India",
+    "25 Dec",
+    "https://timesofindia.indiatimes.com/india/this-is-laughable-hasina-aide-accuses-dhaka-of-holding-travel-passes/articleshow/137037723.cms",
+    "'This is laughable': Hasina aide accuses Dhaka of holding travel passes"
+   ],
+   [
+    "Al Jazeera English",
+    "25 Dec",
+    "https://www.aljazeera.com/news/2026/12/25/sandbags-and-diplomacy-bangladesh-on-alert-for-possible-hasina-return?traffic_source=rss",
+    "Sandbags and diplomacy: Bangladesh on alert for possible Hasina return"
+   ],
+   [
+    "Organiser",
+    "25 Dec",
+    "https://organiser.org/2026/12/25/434575/international/sheikh-hasina-eyes-return-via-jessore-awami-league-mobilisation-bnp-crackdown-mega-political-showdown-in-bangladesh/",
+    "Sheikh Hasina Eyes Return via Jessore: Awami League mobilisation, BNP crackdown & mega political showdown in Bangladesh"
+   ]
+  ],
+  "judge-blocks-deportations-somali-refugees": [
+   [
+    "The Hill",
+    "23 Dec",
+    "https://thehill.com/regulation/court-battles/6299843-judge-blocks-somali-deportation-policy/",
+    "Federal judge pauses Trump administration’s plan to deport Somali refugees"
+   ],
+   [
+    "Political Wire",
+    "23 Dec",
+    "https://politicalwire.com/2026/12/23/judge-blocks-deportations-of-somali-refugees/",
+    "Judge Blocks Deportations of Somali Refugees"
+   ],
+   [
+    "The Post Millennial",
+    "23 Dec",
+    "https://thepostmillennial.com/news/breaking-federal-judge-blocks-trump-admin-from-plan-to-deport-somali-refugees",
+    "BREAKING: Biden judge BLOCKS Trump admin from plan to deport Somali refugees"
+   ],
+   [
+    "The Guardian",
+    "23 Dec",
+    "https://www.theguardian.com/us-news/2026/dec/23/judge-blocks-somali-refugee-deportations-trump",
+    "Trump administration blocked from deporting Somali immigrants admitted as refugees"
+   ],
+   [
+    "Reason",
+    "23 Dec",
+    "https://reason.com/2026/12/23/trump-is-trying-to-deport-somali-refugees-for-a-problem-his-administration-created/",
+    "Trump Is Trying To Deport Somali Refugees for a Problem His Administration Created"
+   ],
+   [
+    "Newsbusters",
+    "24 Dec",
+    "https://www.newsbusters.org/blogs/nb/siena-do/2026/12/23/cnn-posits-somali-deportations-just-about-political-payback",
+    "CNN Posits Somali Deportations ‘Just About Political Payback’"
+   ],
+   [
+    "Breitbart",
+    "24 Dec",
+    "https://www.breitbart.com/politics/2026/12/23/biden-judge-blocks-state-department-from-deporting-4400-somali-refugees/",
+    "Biden Judge Blocks State Department from Deporting 4,400 Somali Refugees"
+   ],
+   [
+    "American Wire News",
+    "24 Dec",
+    "https://americanwirenews.com/stephen-miller-responds-to-biden-appointed-judge-pausing-deportations-of-about-4400-somali-refugees-until-jan-8/",
+    "Stephen Miller responds to Biden-appointed judge pausing deportations of about 4,400 Somali refugees until Jan. 8"
+   ],
+   [
+    "BizPac Review",
+    "24 Dec",
+    "https://www.bizpacreview.com/2026/12/24/insider-slugga-somalis-begone-maybe-not-1672591/",
+    "INSIDER Slugga: Somalis Begone? Maybe not"
+   ],
+   [
+    "Legal Insurrection",
+    "24 Dec",
+    "https://legalinsurrection.com/2026/12/biden-judge-blocks-deportation-of-4400-somali-refugees/?utm_source=rss&utm_medium=rss&utm_campaign=biden-judge-blocks-deportation-of-4400-somali-refugees",
+    "Biden Judge Blocks Deportation of 4,400 Somali Refugees"
+   ],
+   [
+    "Taipei Times",
+    "25 Dec",
+    "https://www.taipeitimes.com/News/world/archives/2026/12/25/2003870089",
+    "Judge temporarily blocks Trump deportation order"
+   ],
+   [
+    "Dawn",
+    "25 Dec",
+    "https://www.dawn.com/news/2053598/us-judge-temporarily-blocks-trumps-effort-to-deport-somali-refugees",
+    "US judge temporarily blocks Trump’s effort to deport Somali refugees"
+   ],
+   [
+    "Al Jazeera English",
+    "25 Dec",
+    "https://www.aljazeera.com/video/newsfeed/2026/12/25/somali-refugees-can-seek-other-relief-options-against-deportation-says-u?traffic_source=rss",
+    "‘Somali refugees can seek other relief options against deportation,’ says U"
+   ]
+  ],
+  "hezbollah-suspends-anti-government-protests-christmas": [
+   [
+    "Washington Post",
+    "23 Dec",
+    "https://www.washingtonpost.com/world/2026/12/23/beirut-christmas-tree-goes-up-flames-during-protests/",
+    "Beirut’s Christmas tree goes up in flames during protests"
+   ],
+   [
+    "The New York Times",
+    "23 Dec",
+    "https://www.nytimes.com/2026/12/23/world/middleeast/lebanon-beirut-protests-hezbollah.html",
+    "Protests Bring Beirut to Near Standstill as Hezbollah Supporters Escalate Government Standoff"
+   ],
+   [
+    "The Straits Times",
+    "24 Dec",
+    "https://www.straitstimes.com/world/middle-east/hezbollah-suspends-lebanon-protests-for-christmas-holiday",
+    "Hezbollah suspends Lebanon protests for Christmas holiday"
+   ],
+   [
+    "RTÉ News",
+    "24 Dec",
+    "https://www.rte.ie/news/world/2026/1224/1603993-hezbollah-lebanon/",
+    "Hezbollah suspends Lebanon protests for Christmas"
+   ],
+   [
+    "Hindustan Times",
+    "24 Dec",
+    "https://www.hindustantimes.com/world-news/hezbollah-suspends-beirut-protests-for-christmas-warns-of-resumption-101798103129526.html",
+    "Hezbollah suspends Beirut protests for Christmas, warns of resumption"
+   ],
+   [
+    "Al-Monitor",
+    "24 Dec",
+    "https://www.al-monitor.com/originals/2026/12/hezbollah-suspends-lebanon-protests-christmas-holiday",
+    "Hezbollah suspends Lebanon protests for Christmas holiday"
+   ],
+   [
+    "Haaretz",
+    "24 Dec",
+    "https://www.haaretz.com/middle-east-news/lebanonnews/2026-12-24/ty-article/hezbollah-suspends-lebanon-protests-for-christmas-amid-sectarian-tensions/000001a2-a740-dba8-a5f6-afda0f740000",
+    "Hezbollah suspends Lebanon protests for Christmas amid sectarian tensions"
+   ],
+   [
+    "Breitbart",
+    "24 Dec",
+    "https://www.breitbart.com/middle-east/2026/12/24/hezbollah-suspends-protests-against-lebanese-government-christmas/",
+    "Hezbollah Suspends Protests Against Lebanese Government for Christmas"
+   ],
+   [
+    "Citizen Free Press",
+    "24 Dec",
+    "https://citizenfreepress.com/breaking/beirut-christmas-tree-set-on-fire-by-hezbollah/",
+    "Beirut Christmas tree set on fire by Hezbollah."
+   ],
+   [
+    "The Hindu",
+    "24 Dec",
+    "https://www.thehindu.com/opinion/editorial/lebanon-on-the-brink-on-the-protests-by-hezbollah/article71852946.ece",
+    "Lebanon on the brink: On the protests by Hezbollah"
    ],
    [
     "Fox News",
-    "23 Dec",
-    "https://www.foxnews.com/world/russian-missiles-kill-civilians-ukraine-hours-before-holiday-ceasefire",
-    "Russian missiles kill civilians in Ukraine hours before holiday ceasefire"
+    "24 Dec",
+    "https://www.foxnews.com/world/beirut-replaces-burned-christmas-tree-hezbollah-pauses-protests-disarmament-standoff",
+    "Beirut replaces burned Christmas tree as Hezbollah pauses protests over disarmament standoff"
    ],
+   [
+    "Jewish News Syndicate",
+    "25 Dec",
+    "https://www.jns.org/news/world/hezbollah-suspends-anti-government-protests-for-christmas",
+    "Hezbollah suspends anti-government protests for Christmas"
+   ]
+  ],
+  "dictionaries-name-ai-related-terms-words-2026": [
+   [
+    "Financial Times",
+    "24 Dec",
+    "https://www.ft.com/content/e37611e0-16ec-4afe-8c3c-d532fcb3b45a?syn-25a6b1a6=1",
+    "Year in a word: Lower-value human capital"
+   ],
+   [
+    "The Week UK",
+    "24 Dec",
+    "https://theweek.com/tech/in-the-age-of-ai-will-2027-be-the-year-of-the-human",
+    "In the age of AI, will 2027 be the year of the human?"
+   ],
+   [
+    "Hot Air",
+    "24 Dec",
+    "https://hotair.com/ed-morrissey/2026/12/24/thursdays-final-word-n3822225",
+    "Thursday's Final Word"
+   ],
+   [
+    "Washington Examiner",
+    "25 Dec",
+    "https://www.washingtonexaminer.com/policy/technology/4840501/2026-words-of-the-year-ai-anxiety/",
+    "Slopaganda, human, and agency: The 2026 words of the year are all about AI anxiety"
+   ],
+   [
+    "The Jerusalem Post",
+    "25 Dec",
+    "https://www.jpost.com/opinion/article-919285",
+    "My Word: Lost for words in 2026 - opinion"
+   ]
+  ],
+  "catherine-pollards-appointment-caretaker-secretary-general-leaves": [
+   [
+    "The New Yorker",
+    "23 Dec",
+    "https://www.newyorker.com/news/global-notes/the-fight-to-pick-a-new-united-nations-secretary-general",
+    "The Fight to Pick a New United Nations Secretary-General"
+   ],
+   [
+    "Euronews",
+    "23 Dec",
+    "https://www.euronews.com/2026/12/23/un-appoints-catherine-pollard-as-interim-secretary-general",
+    "UN appoints Catherine Pollard as interim secretary-general"
+   ],
+   [
+    "Fox News",
+    "24 Dec",
+    "https://www.foxnews.com/world/un-appoints-first-woman-lead-global-body-months-deadlock-leave-permanent-leadership-limbo",
+    "UN appoints first woman to lead global body after months of deadlock leave permanent leadership in limbo"
+   ],
+   [
+    "The Conversation UK",
+    "24 Dec",
+    "https://theconversation.com/where-catherine-pollards-appointment-as-caretaker-secretary-general-leaves-the-un-299549",
+    "Where Catherine Pollard’s appointment as caretaker secretary-general leaves the UN"
+   ],
+   [
+    "PBS NewsHour",
+    "24 Dec",
+    "https://www.pbs.org/newshour/world/united-nations-approves-caretaker-secretary-general-after-failing-to-pick-a-leader-for-the-first-time-since-1961",
+    "United Nations approves caretaker secretary-general after failing to pick a leader for the first time since 1961"
+   ]
+  ],
+  "roku-promoting-fox-streaming-services-home-screen": [
+   [
+    "Ars Technica",
+    "23 Dec",
+    "https://arstechnica.com/gadgets/2026/12/rokus-home-screen-is-recommending-fox-apps-following-acquisition/",
+    "Roku's home screen is recommending Fox apps following acquisition"
+   ],
+   [
+    "Slashdot",
+    "23 Dec",
+    "https://entertainment.slashdot.org/story/26/12/23/2045246/rokus-home-screen-is-now-recommending-fox-streaming-services?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+    "Roku's Home Screen Is Now Recommending Fox Streaming Services"
+   ],
+   [
+    "Android Authority",
+    "23 Dec",
+    "https://www.androidauthority.com/roku-home-screen-promoting-fox-3749859/",
+    "Roku is pushing Fox streaming apps hard on home screen after $22 billion acquistion"
+   ],
+   [
+    "How-To Geek",
+    "25 Dec",
+    "https://www.howtogeek.com/roku-changes-to-make-right-now-for-a-better-streaming-experience/",
+    "5 Roku changes to make right now for a better streaming experience"
+   ]
+  ],
+  "russia-ukraine-accuse-each-other-violating-christmas": [
    [
     "Washington Post",
     "23 Dec",
@@ -1654,16 +2188,10 @@
     "Russia, Ukraine Hold Truce as Kremlin Downplays Longer Pause"
    ],
    [
-    "The Journal",
+    "Euronews",
     "23 Dec",
-    "https://www.thejournal.ie/russian-strikes-on-kyiv-2-7268540-Dec2026/",
-    "Christmas truce begins after day of heavy Russian strikes on Ukraine"
-   ],
-   [
-    "The Straits Times",
-    "23 Dec",
-    "https://www.straitstimes.com/world/europe/russian-missile-attacks-on-ukraine-kill-at-least-20-people-hours-before-christmas-ceasefire",
-    "Russian missile attacks on Ukraine kill at least 20 people, hours before Christmas ceasefire"
+    "https://www.euronews.com/video/2026/12/23/ukraine-firefighters-battle-blaze-at-icrc-offices-in-kyiv-after-russian-attack",
+    "Ukraine: Firefighters battle blaze at ICRC offices in Kyiv after Russian attack"
    ],
    [
     "Sky News",
@@ -1682,6 +2210,12 @@
     "24 Dec",
     "https://www.cbsnews.com/video/ukraine-russia-christmas-ceasefire-takes-effect-despite-deadly-parting-shot-russia/",
     "Ukraine-Russia Christmas ceasefire takes effect, despite deadly parting shot from Russia"
+   ],
+   [
+    "Fox News",
+    "24 Dec",
+    "https://www.foxnews.com/world/trump-says-russia-ukraine-christmas-ceasefire-in-effect-now-calls-step-forward-toward-peace",
+    "Trump says Russia-Ukraine Christmas ceasefire is 'in effect NOW,' calls it 'step forward toward PEACE'"
    ],
    [
     "RTÉ News",
@@ -1720,28 +2254,22 @@
     "Russia Attacks Ukraine Ahead of Christmas Truce"
    ],
    [
+    "Euractiv",
+    "24 Dec",
+    "https://www.rapporteur.com/news/european-leaders-call-for-two-week-christmas-truce-in-ukraine/",
+    "European leaders call for two-week Christmas truce in Ukraine"
+   ],
+   [
     "Hindustan Times",
     "24 Dec",
     "https://www.hindustantimes.com/world-news/russia-and-ukraine-begin-rare-holiday-truce-as-peace-remains-elusive-101798105296037.html",
     "Russia and Ukraine begin rare holiday truce as peace remains elusive"
    ],
    [
-    "France 24",
-    "24 Dec",
-    "https://www.france24.com/en/video/20261224-ukraine-christmas-ceasefire-begins-after-deadly-russian-attacks",
-    "Ukraine: Christmas ceasefire begins after deadly Russian attacks"
-   ],
-   [
     "NPR",
     "24 Dec",
     "https://www.npr.org/2026/12/24/g-s1-161032/up-first-newsletter-holiday-travel-disruptions-economy-ukraine-russia-ceasefires",
     "Holiday travel faces major chaos. And, temporary ceasefire begins in Ukraine, Russia"
-   ],
-   [
-    "Evening Standard",
-    "24 Dec",
-    "https://www.standard.co.uk/news/politics/ukraine-volodymyr-zelensky-donald-trump-european-andy-burnham-b1310134.html",
-    "Ukraine Christmas ceasefire chance for lasting peace, say European leaders"
    ],
    [
     "Breitbart",
@@ -1756,16 +2284,10 @@
     "European powers call to extend Ukraine Christmas truce"
    ],
    [
-    "Ukrainska Pravda",
+    "The Journal",
     "24 Dec",
-    "https://www.pravda.com.ua/eng/news/2026/12/24/8069304/",
-    "Ukraine's General Staff records over 100 ceasefire violations by Russia"
-   ],
-   [
-    "The Sun",
-    "24 Dec",
-    "https://www.thesun.co.uk/news/41500088/putin-accused-killing-civilians-ukraine-attacks/",
-    "Putin accused of killing civilians as tyrant launches fresh attacks on Ukraine within hours of Trump’s Xmas ceasefire"
+    "https://www.thejournal.ie/ukraine-christmas-ceasefire-attacks-7268763-Dec2026/",
+    "Ukraine ceasefire ‘violated by Russia’ amid hope of peace for Christmas season"
    ],
    [
     "Financial Times",
@@ -1783,7 +2305,7 @@
     "The West Australian",
     "24 Dec",
     "https://thewest.com.au/news/conflict/russia-ukraine-accuse-each-other-of-violating-truce-c-23339839",
-    "Ukraine, Russia trade blame as Christmas truce begins"
+    "Ukraine, Russia trade blame amid Christmas truce"
    ],
    [
     "Daily Mail",
@@ -1792,10 +2314,22 @@
     "Ukraine and Russia are both accused of violating Christmas ceasefire within hours of it commencing"
    ],
    [
+    "France 24",
+    "24 Dec",
+    "https://www.france24.com/en/video/20261224-ukraine-and-russia-trade-blame-over-violations-as-christmas-truce-begins",
+    "Ukraine and Russia trade blame over violations as Christmas truce begins"
+   ],
+   [
     "Citizen Free Press",
     "24 Dec",
     "https://citizenfreepress.com/breaking/russia-ukraine-ceasefire-begins/",
     "Russia Ukraine ceasefire begins."
+   ],
+   [
+    "The Straits Times",
+    "24 Dec",
+    "https://www.straitstimes.com/world/europe/ukraine-and-russia-trade-blame-over-violations-as-christmas-truce-begins",
+    "Ukraine and Russia trade blame over violations as Christmas truce begins"
    ],
    [
     "Daily Caller",
@@ -1816,28 +2350,10 @@
     "Trump brokers Christmas truce in Ukraine"
    ],
    [
-    "CNA",
+    "Evening Standard",
     "24 Dec",
-    "https://www.channelnewsasia.com/world/ukraine-and-russia-trade-blame-over-violations-christmas-truce-begins-6736511",
-    "Ukraine and Russia trade blame over violations as Christmas truce begins"
-   ],
-   [
-    "Daily Mirror",
-    "25 Dec",
-    "https://www.mirror.co.uk/news/world-news/russia-violates-ukraine-christmas-ceasefire-38012038",
-    "Russia 'violates' Ukraine Christmas ceasefire as Zelensky reveals deaths and injuries"
-   ],
-   [
-    "Japan Times",
-    "25 Dec",
-    "https://www.japantimes.co.jp/news/2026/12/25/world/ukraine-russia-christmas-truce/",
-    "Ukraine and Russia trade blame over violations as Christmas truce begins"
-   ],
-   [
-    "Washington's Top News (WTOP)",
-    "25 Dec",
-    "https://wtop.com/world/2026/12/a-us-brokered-christmas-truce-begins-between-russia-and-ukraine/",
-    "Russia and Ukraine accuse each other of violating Christmas ceasefire"
+    "https://www.standard.co.uk/news/politics/ukraine-andy-burnham-european-volodymyr-zelensky-ben-wallace-b1310158.html",
+    "Ukraine ceasefire ‘violated by Russia’ amid hope of peace for Christmas season"
    ],
    [
     "WGN News",
@@ -1850,12 +2366,6 @@
     "25 Dec",
     "https://www.dawn.com/news/2053605/ukraine-russia-accuse-each-other-of-violations-as-christmas-truce-begins",
     "Ukraine, Russia accuse each other of violations as Christmas truce begins"
-   ],
-   [
-    "Al Jazeera English",
-    "25 Dec",
-    "https://www.aljazeera.com/video/newsfeed/2026/12/25/25-12-clip-trump-russia-ukraineceasefire?traffic_source=rss",
-    "Trump welcomes Russia-Ukraine Christmas ceasefire"
    ],
    [
     "ABC7chicago.com",
@@ -1876,22 +2386,88 @@
     "Ukraine, Russia both allege Christmas ceasefire violations as truce begins"
    ],
    [
+    "Al Jazeera English",
+    "25 Dec",
+    "https://www.aljazeera.com/news/2026/12/25/russia-launches-blitz-on-ukraine-before-ceasefire-insists-it-is-winning?traffic_source=rss",
+    "Russia launches blitz on Ukraine before ceasefire, insists it is winning"
+   ],
+   [
     "Sydney Morning Herald",
     "25 Dec",
-    "https://www.smh.com.au/world/europe/pope-leo-prays-for-peace-of-christmas-as-ukraine-russia-truce-mostly-holds-20261225-p61os6.html?ref=rss&utm_medium=rss&utm_source=rss_feed",
-    "Pope Leo prays for ‘peace of Christmas’ as Ukraine-Russia truce mostly holds"
+    "https://www.smh.com.au/world/fragile-ceasefire-between-russia-and-ukraine-appears-to-hold-20261225-p61osj.html?ref=rss&utm_medium=rss&utm_source=rss_feed",
+    "Fragile ceasefire between Russia and Ukraine appears to hold"
    ],
    [
     "The Age",
     "25 Dec",
-    "https://www.theage.com.au/world/europe/pope-leo-prays-for-peace-of-christmas-as-ukraine-russia-truce-mostly-holds-20261225-p61os6.html?ref=rss&utm_medium=rss&utm_source=rss_feed",
-    "Pope Leo prays for ‘peace of Christmas’ as Ukraine-Russia truce mostly holds"
+    "https://www.theage.com.au/world/fragile-ceasefire-between-russia-and-ukraine-appears-to-hold-20261225-p61osj.html?ref=rss&utm_medium=rss&utm_source=rss_feed",
+    "Fragile ceasefire between Russia and Ukraine appears to hold"
+   ],
+   [
+    "Winnipeg Free Press",
+    "25 Dec",
+    "https://www.winnipegfreepress.com/world/2026/12/25/russian-attack-kills-2-as-moscow-and-kyiv-trade-accusations-of-christmas-truce-violations",
+    "Russian attack kills 2 as Moscow and Kyiv trade accusations of Christmas truce violations"
+   ],
+   [
+    "CityNews Toronto",
+    "25 Dec",
+    "https://toronto.citynews.ca/2026/12/25/russian-attack-kills-2-as-moscow-and-kyiv-trade-accusations-of-christmas-truce-violations/",
+    "Russian attack kills 2 as Moscow and Kyiv trade accusations of Christmas truce violations"
+   ],
+   [
+    "CityNews Vancouver",
+    "25 Dec",
+    "https://vancouver.citynews.ca/2026/12/25/russian-attack-kills-2-as-moscow-and-kyiv-trade-accusations-of-christmas-truce-violations/",
+    "Russian attack kills 2 as Moscow and Kyiv trade accusations of Christmas truce violations"
+   ],
+   [
+    "CityNews - Winnipeg",
+    "25 Dec",
+    "https://winnipeg.citynews.ca/2026/12/25/russian-attack-kills-2-as-moscow-and-kyiv-trade-accusations-of-christmas-truce-violations/",
+    "Russian attack kills 2 as Moscow and Kyiv trade accusations of Christmas truce violations"
+   ],
+   [
+    "CityNews Kitchener",
+    "25 Dec",
+    "https://kitchener.citynews.ca/2026/12/25/russian-attack-kills-2-as-moscow-and-kyiv-trade-accusations-of-christmas-truce-violations/",
+    "Russian attack kills 2 as Moscow and Kyiv trade accusations of Christmas truce violations"
+   ],
+   [
+    "CityNews Calgary",
+    "25 Dec",
+    "https://calgary.citynews.ca/2026/12/25/russian-attack-kills-2-as-moscow-and-kyiv-trade-accusations-of-christmas-truce-violations/",
+    "Russian attack kills 2 as Moscow and Kyiv trade accusations of Christmas truce violations"
+   ],
+   [
+    "Belfast Telegraph",
+    "25 Dec",
+    "https://www.belfasttelegraph.co.uk/news/world-news/russian-attack-kills-two-as-moscow-and-kyiv-accuse-each-other-of-violating-truce/a/166740022.html",
+    "Russian attack kills two as Moscow and Kyiv accuse each other of violating truce"
+   ],
+   [
+    "Irish Independent",
+    "25 Dec",
+    "https://www.independent.ie/world-news/russian-attack-kills-2-as-moscow-and-kyiv-trade-accusations-of-christmas-truce-violations/a/166740362.html",
+    "Russian attack kills 2 as Moscow and Kyiv trade accusations of Christmas truce violations"
+   ],
+   [
+    "Investing.com",
+    "25 Dec",
+    "https://www.investing.com/news/commodities-news/several-people-injured-in-strikes-on-ukraines-zaporizhzhia-authorities-say-5104074",
+    "Russia and Ukraine swap accusations over Christmas ceasefire"
    ],
    [
     "BBC News",
     "25 Dec",
     "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss",
-    "Pope prays for 'peace of Christmas' as Ukraine and Russia truce holds"
+    "Russia and Ukraine Christmas truce holds but Kremlin resists calls to extend it"
+   ],
+   [
+    "Washington's Top News (WTOP)",
+    "25 Dec",
+    "https://wtop.com/world/2026/12/russian-attack-kills-2-as-moscow-and-kyiv-trade-accusations-of-christmas-truce-violations/",
+    "Russian attack kills 2 as Moscow and Kyiv trade accusations of Christmas truce violations"
    ]
   ],
   "openais-altman-warns-ai-reached-turning-point": [
@@ -1932,12 +2508,6 @@
     "OpenAI CEO Says AI Has Reached a Turning Point Requiring Federal Intervention"
    ],
    [
-    "The Express Tribune",
-    "24 Dec",
-    "https://tribune.com.pk/story/2647219/openai-ceo-calls-for-federal-agency-to-regulate-most-powerful-ai-systems",
-    "OpenAI CEO calls for federal agency to regulate most powerful AI systems"
-   ],
-   [
     "The Decoder",
     "24 Dec",
     "https://the-decoder.com/openai-is-pushing-for-a-federal-agency-to-oversee-the-worlds-most-powerful-ai/",
@@ -1950,10 +2520,16 @@
     "AI is getting smarter than people, Sam Altman warns. His pitch: a new regulator."
    ],
    [
-    "Business Insider",
+    "Slate",
     "24 Dec",
-    "https://www.businessinsider.com/openai-sam-altman-ai-federal-regulation-singularity-trump-dario-amodei-2026-12",
-    "Sam Altman says AI models ‘are now smarter than people’ and calls for ‘clear direction’ from the federal government"
+    "https://slate.com/culture/2026/12/artificial-openai-movie-intelligence-sam-altman-elon-musk.html?via=rss",
+    "Only One New Movie Captures the Delicious Truth About Tech Gurus Like Elon Musk and Sam Altman."
+   ],
+   [
+    "Citizen Free Press",
+    "24 Dec",
+    "https://citizenfreepress.com/breaking/altman-wants-brand-new-federal-agency-for-ai-where-he-writes-the-rules/",
+    "Altman wants brand new federal agency for AI, where he writes the rules."
    ],
    [
     "CityNews Toronto",
@@ -1986,21 +2562,9 @@
     "OpenAI’s Altman warns AI has reached a turning point, urges stronger federal oversight"
    ],
    [
-    "CityNews Kitchener",
-    "24 Dec",
-    "https://kitchener.citynews.ca/2026/12/24/openais-altman-warns-ai-has-reached-a-turning-point-urges-stronger-federal-oversight/",
-    "OpenAI’s Altman warns AI has reached a turning point, urges stronger federal oversight"
-   ],
-   [
     "CityNews Ottawa",
     "24 Dec",
     "https://ottawa.citynews.ca/2026/12/24/openais-altman-warns-ai-has-reached-a-turning-point-urges-stronger-federal-oversight/",
-    "OpenAI’s Altman warns AI has reached a turning point, urges stronger federal oversight"
-   ],
-   [
-    "CityNews Calgary",
-    "24 Dec",
-    "https://calgary.citynews.ca/2026/12/24/openais-altman-warns-ai-has-reached-a-turning-point-urges-stronger-federal-oversight/",
     "OpenAI’s Altman warns AI has reached a turning point, urges stronger federal oversight"
    ],
    [
@@ -2028,22 +2592,10 @@
     "OpenAI's Altman warns AI has reached a turning point, urges stronger federal oversight"
    ],
    [
-    "WJW - Cleveland News",
+    "The Wall Street Journal",
     "24 Dec",
-    "https://fox8.com/news/openais-altman-warns-ai-has-reached-a-turning-point-urges-stronger-federal-oversight/",
-    "OpenAI's Altman warns AI has reached a turning point, urges stronger federal oversight"
-   ],
-   [
-    "ABC7chicago.com",
-    "24 Dec",
-    "https://abc7.com/post/openais-altman-warns-ai-has-reached-turning-point-urges-stronger-federal-oversight/20193715/",
-    "OpenAI's Altman warns AI has reached a turning point, urges stronger federal oversight"
-   ],
-   [
-    "Washington's Top News (WTOP)",
-    "25 Dec",
-    "https://wtop.com/national/2026/12/openais-altman-warns-ai-has-reached-a-turning-point-urges-stronger-federal-oversight/",
-    "OpenAI’s Altman warns AI has reached a turning point, urges stronger federal oversight"
+    "https://www.wsj.com/tech/ai/artificial-offers-real-drama-b556833c?mod=rss_Technology",
+    "‘Artificial’ Review: Real Drama With Sam Altman and OpenAI”"
    ],
    [
     "Williamsport Sun-Gazette",
@@ -2062,312 +2614,38 @@
     "25 Dec",
     "https://www.thehindu.com/news/international/openais-altman-warns-ai-reached-turning-point-urges-stronger-federal-oversight/article71855650.ece",
     "OpenAI's Altman warns AI reached turning point, urges stronger federal oversight"
-   ]
-  ],
-  "dutch-court-bans-sales-meta-glasses-netherlands": [
-   [
-    "The Verge",
-    "23 Dec",
-    "https://www.theverge.com/tech/1061155/meta-glasslighting-privacy-bystander-facial-audio-redaction-smart-glasses",
-    "Meta is glasslighting me on smart glasses privacy"
    ],
    [
-    "Investors Business Daily",
-    "23 Dec",
-    "https://www.investors.com/news/technology/apple-stock-2027-preview-ai-advancements-siri-smart-glasses/",
-    "Apple Eyes AI Advancements, Smart Glasses In 2027"
-   ],
-   [
-    "RTÉ News",
-    "24 Dec",
-    "https://www.rte.ie/news/2026/1224/1603985-meta-dutch-ban/",
-    "Dutch court orders Meta to halt sales of smart glasses"
-   ],
-   [
-    "Hacker News",
-    "24 Dec",
-    "https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/",
-    "Dutch court orders Meta to halt sales of smart glasses in the Netherlands"
-   ],
-   [
-    "The West Australian",
-    "24 Dec",
-    "https://thewest.com.au/technology/dutch-court-orders-meta-to-halt-sales-of-smart-glasses-c-23339785",
-    "Dutch court orders Meta to halt sales of smart glasses"
-   ],
-   [
-    "KSTP-TV",
-    "24 Dec",
-    "https://kstp.com/ap-top-news/dutch-court-bans-sales-of-meta-glasses-in-the-netherlands-over-privacy-concerns/",
-    "Dutch court bans sales of Meta glasses in the Netherlands over privacy concerns"
-   ],
-   [
-    "MacRumors",
-    "24 Dec",
-    "https://www.macrumors.com/2026/12/24/dutch-court-halts-sales-meta-ray-ban-oakley/",
-    "Dutch Court Halts Sales of Meta Ray-Ban and Oakley Glasses"
-   ],
-   [
-    "Techmeme",
-    "24 Dec",
-    "https://www.techmeme.com/261224/p16#a261224p16",
-    "A Dutch court orders Meta to immediately halt sales of its smart glasses in the Netherlands, citing covert filming and privacy risks, or face €100K/day fines (Toby Sterling/Reuters)"
-   ],
-   [
-    "Engadget",
-    "24 Dec",
-    "https://www.engadget.com/2356193/the-netherlands-bans-sales-of-metas-smart-glasses-over-privacy-concerns/",
-    "The Netherlands bans sales of Meta's smart glasses over privacy concerns"
-   ],
-   [
-    "Bloomberg",
-    "24 Dec",
-    "https://www.bloomberg.com/news/articles/2026-12-24/meta-smart-glasses-banned-in-netherlands-over-privacy-concerns-my1k4dgu",
-    "Meta Smart Glasses Banned in Netherlands on Privacy Concerns"
-   ],
-   [
-    "The Straits Times",
-    "24 Dec",
-    "https://www.straitstimes.com/world/europe/dutch-court-orders-meta-to-halt-sales-of-smart-glasses-in-the-netherlands",
-    "Meta ordered to halt sales of smart glasses in the Netherlands"
-   ],
-   [
-    "9to5Mac",
-    "24 Dec",
-    "https://9to5mac.com/2026/12/24/smart-glasses-backlash-continues-with-ban-ahead-of-apple-glasses-launch/",
-    "Smart glasses backlash continues, with ban ahead of Apple Glasses launch"
-   ],
-   [
-    "Euractiv",
-    "24 Dec",
-    "https://www.rapporteur.com/news/dutch-court-bans-meta-smart-glasses-over-privacy-concerns/",
-    "Dutch court bans Meta smart glasses over privacy concerns"
-   ],
-   [
-    "TechCrunch",
-    "24 Dec",
-    "https://techcrunch.com/2026/12/24/dutch-court-bans-sale-of-meta-pervert-glasses-citing-public-privacy-risks/",
-    "Dutch court bans sale of Meta ‘pervert glasses,’ citing public privacy risks"
-   ],
-   [
-    "The Guardian",
-    "24 Dec",
-    "https://www.theguardian.com/technology/2026/dec/24/netherlands-dutch-court-bans-meta-smart-glasses-sales-privacy-concerns",
-    "Dutch court bans sale of Meta smart glasses over personal privacy concerns"
-   ],
-   [
-    "CNBC",
-    "24 Dec",
-    "https://www.cnbc.com/2026/12/24/dutch-court-meta-halt-sales-smart-glasses-netherlands.html",
-    "Meta ordered to halt sales of smart glasses in the Netherlands"
-   ],
-   [
-    "The Wall Street Journal",
-    "24 Dec",
-    "https://www.wsj.com/tech/meta-to-appeal-dutch-ban-on-smartglasses-sale-d8ea6c95?mod=pls_whats_news_us_business_f",
-    "Meta to Appeal Dutch Ban on Smartglasses Sale"
-   ],
-   [
-    "Citizen Free Press",
-    "24 Dec",
-    "https://citizenfreepress.com/breaking/zuckerberg-ordered-to-stop-selling-pervert-glasses-in-netherlands/",
-    "Zuckerberg pervert glasses banned in Netherlands."
-   ],
-   [
-    "BBC News",
-    "24 Dec",
-    "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
-    "Sale of Meta smart glasses banned in Netherlands"
-   ],
-   [
-    "Breitbart",
-    "24 Dec",
-    "https://www.breitbart.com/europe/2026/12/24/dutch-court-bans-sale-of-meta-glasses-over-privacy-concerns/",
-    "Dutch Court Bans Sale of Meta Glasses over Privacy Concerns"
-   ],
-   [
-    "PBS NewsHour",
-    "24 Dec",
-    "https://www.pbs.org/newshour/world/dutch-court-orders-immediate-ban-on-sale-of-meta-glasses-in-the-netherlands-over-privacy-concerns",
-    "Dutch court orders immediate ban on sale of Meta glasses in the Netherlands over privacy concerns"
-   ],
-   [
-    "ABC7chicago.com",
-    "24 Dec",
-    "https://abc7chicago.com/story/dutch-court-bans-meta-ray-ban-smart-glasses-netherlands-privacy-concerns/20193914/",
-    "Dutch court bans Meta Ray-Ban smart glasses in Netherlands over privacy concerns"
-   ],
-   [
-    "ABC7 New York",
-    "24 Dec",
-    "https://abc7ny.com/story/dutch-court-bans-meta-ray-ban-smart-glasses-netherlands-privacy-concerns/20193914/",
-    "Dutch court bans Meta Ray-Ban smart glasses in Netherlands over privacy concerns"
-   ],
-   [
-    "KABC - Los Angeles News",
-    "24 Dec",
-    "https://abc7.com/story/dutch-court-bans-meta-ray-ban-smart-glasses-netherlands-privacy-concerns/20193914/",
-    "Dutch court bans Meta Ray-Ban smart glasses in Netherlands over privacy concerns"
-   ],
-   [
-    "Digital Trends",
-    "24 Dec",
-    "https://www.digitaltrends.com/wearables/ray-ban-meta-smart-glasses-sales-ban-netherlands/",
-    "Meta’s ‘creep glasses’ just got hit with a nationwide sales ban in the Netherlands"
-   ],
-   [
-    "Independent Online",
+    "Business Insider",
     "25 Dec",
-    "https://iol.co.za/news/world/2026-12-25-netherlands-bans-meta-smart-glasses-threatening-r19-million-a-day-fines/",
-    "Netherlands bans Meta smart glasses, threatening R1.9 million-a-day fines"
+    "https://www.businessinsider.com/real-people-artificial-film-sam-altman-mira-murati-brockman-said-2026-12",
+    "Here’s what the real people portrayed in the new Sam Altman movie have said about it"
    ],
    [
-    "Williamsport Sun-Gazette",
+    "The New York Times",
     "25 Dec",
-    "https://www.sungazette.com/news/international-news-apwire/2026/12/dutch-court-bans-sales-of-meta-glasses-in-the-netherlands-over-privacy-concerns/",
-    "Dutch court bans sales of Meta glasses in the Netherlands over privacy concerns"
-   ]
-  ],
-  "trump-assess-military-action-cuba-within-weeks": [
-   [
-    "Political Wire",
-    "23 Dec",
-    "https://politicalwire.com/2026/12/23/trump-downplays-immediate-cuba-operation/",
-    "Trump Downplays Immediate Cuba Operation"
+    "https://www.nytimes.com/2026/12/25/movies/artificial-movie-cast-character-guide.html",
+    "‘Artificial’ Movie Cast Guide: Who Plays Sam Altman and More"
    ],
    [
-    "ABC News (US)",
-    "23 Dec",
-    "https://abcnews.com/Politics/republican-senator-congress-authorize-military-action-cuba-amid/story?id=139148685",
-    "Republican senator says Congress would have to authorize military action against Cuba"
-   ],
-   [
-    "End Time Headlines",
-    "23 Dec",
-    "https://endtimeheadlines.org/2026/12/u-s-steps-up-planning-for-possible-military-strikes-against-cuba/",
-    "U.S. Steps Up Planning for Possible Military Strikes Against Cuba"
-   ],
-   [
-    "The Hill",
-    "23 Dec",
-    "https://thehill.com/policy/defense/6300698-pentagon-deliberates-cuba-military-options/",
-    "Pentagon deliberates Cuba military options as signs of action multiply"
-   ],
-   [
-    "WFLA - Tampa Bay",
-    "24 Dec",
-    "https://www.wfla.com/news/battleground-florida/cuban-american-democrat-republican-at-odds-over-potential-action-in-cuba/",
-    "Cuban American Democrat, Republican at odds over potential action in Cuba"
-   ],
-   [
-    "The Wall Street Journal",
-    "24 Dec",
-    "https://www.wsj.com/world/trump-weighs-military-force-in-cuba-as-top-advisers-warn-of-risks-bda5339d?mod=pls_whats_news_us_business_f",
-    "Trump Weighs Military Force in Cuba as Top Advisers Warn of Risks"
-   ],
-   [
-    "Newsbusters",
-    "24 Dec",
-    "https://www.newsbusters.org/blogs/nb/steve-malzberg/2026/12/24/cnn-ignores-national-security-threat-posed-cuba-during-coverage",
-    "CNN Ignores National Security Threat Posed By Cuba During Coverage Of Possible Military Action"
-   ],
-   [
-    "The Straits Times",
-    "24 Dec",
-    "https://www.straitstimes.com/world/cuba-on-edge-as-rumors-of-potential-u-s-military-action-rattle-island",
-    "Cuba on edge as rumours of potential US military action rattle island"
-   ],
-   [
-    "American Wire News",
-    "24 Dec",
-    "https://americanwirenews.com/pentagon-reportedly-weighs-cuba-military-options-as-hundreds-of-marines-head-to-guantanamo-bay/",
-    "Pentagon reportedly weighs Cuba military options as hundreds of Marines head to Guantanamo Bay"
-   ],
-   [
-    "Economic Times",
-    "24 Dec",
-    "https://economictimes.indiatimes.com/news/international/world-news/trump-to-attack-cuba-pentagon-weighs-military-options-as-cuban-military-prepares-for-possible-us-strikes-amid-rising-tensions/articleshow/137021388.cms",
-    "Trump to attack Cuba soon?"
-   ],
-   [
-    "Financial Times",
-    "24 Dec",
-    "https://www.ft.com/content/dac1d333-9042-486a-9dfe-6a31e3aacdf1?syn-25a6b1a6=1",
-    "Democrats say they will oppose any US military action in Cuba"
-   ],
-   [
-    "Hindustan Times",
-    "24 Dec",
-    "https://www.hindustantimes.com/world-news/us-news/excia-director-warns-trump-administration-against-a-potential-us-military-operation-in-cuba-101798128566646.html",
-    "Ex-CIA Director warns Trump administration against a potential US military operation in Cuba"
-   ],
-   [
-    "BBC News",
-    "24 Dec",
-    "https://www.bbc.co.uk/news/videos/ckedd9l0edl9o?at_medium=RSS&at_campaign=rss",
-    "Why talk of US military action against Cuba is growing"
-   ],
-   [
-    "NDTV",
-    "24 Dec",
-    "https://www.ndtv.com/world-news/trump-says-hell-decide-on-cuba-military-action-in-next-couple-of-weeks-12510436#publisher=newsstand",
-    "Trump Says He'll Decide On Cuba Military Action In \"Next Couple Of Weeks\""
-   ],
-   [
-    "Times of Malta",
-    "24 Dec",
-    "https://timesofmalta.com/article/trump-decide-within-weeks-possible-cuba-military-action.1139064",
-    "Trump to decide 'within weeks' on possible Cuba military action"
-   ],
-   [
-    "France 24",
-    "24 Dec",
-    "https://www.france24.com/en/americas/20261224-trump-says-weighing-whether-cuba-military-action-necessary",
-    "Trump says weighing whether Cuba military action necessary"
-   ],
-   [
-    "B92",
-    "24 Dec",
-    "https://www.b92.net/english/world/296556/donald-trump-announces-decision-on-military-intervention-in-cuba-within-weeks/vest",
-    "Military intervention looms; Decision expected within weeks"
-   ],
-   [
-    "Washington Examiner",
-    "24 Dec",
-    "https://www.washingtonexaminer.com/policy/defense/4844511/trump-plans-figure-out-need-military-action-cuba-next-few-weeks/",
-    "Trump plans to ‘figure out’ need for military action against Cuba over next few weeks"
-   ],
-   [
-    "Japan Times",
+    "WGN News",
     "25 Dec",
-    "https://www.japantimes.co.jp/news/2026/12/25/world/trump-cuba-weakened-state/",
-    "Trump says Rubio speaking to Cuba, describes country as in ‘a very weakened state’"
-   ],
-   [
-    "CNA",
-    "25 Dec",
-    "https://www.channelnewsasia.com/world/donald-trump-weighing-cuba-military-action-necessary-nbc-6736626",
-    "Trump says weighing whether Cuba military action necessary: NBC"
-   ],
-   [
-    "The Hindu",
-    "25 Dec",
-    "https://www.thehindu.com/news/international/trump-says-weighing-whether-cuba-military-action-necessary-reports/article71855502.ece",
-    "Trump says weighing whether Cuba military action necessary: reports"
+    "https://wgntv.com/technology/openais-altman-warns-ai-has-reached-a-turning-point-urges-stronger-federal-oversight/",
+    "OpenAI's Altman warns AI has reached a turning point, urges stronger federal oversight"
    ]
   ],
   "nasa-astronauts-attempt-christmas-eve-spacewalk-repair": [
-   [
-    "Slashdot",
-    "23 Dec",
-    "https://science.slashdot.org/story/26/12/23/0549201/nasa-plans-christmas-eve-spacewalk-to-repair-critical-iss-cooling-system?utm_source=rss1.0mainlinkanon&utm_medium=feed",
-    "NASA Plans Christmas Eve Spacewalk To Repair Critical ISS Cooling System"
-   ],
    [
     "Popular Science",
     "23 Dec",
     "https://www.popsci.com/science/nasa-iss-repair-livestream-christmas-eve/",
     "NASA will livestream ISS repairs this Christmas Eve"
+   ],
+   [
+    "The Next Web",
+    "23 Dec",
+    "https://thenextweb.com/news/christmas-eve-spacewalk-space-station-cooling-loop-repair",
+    "Stuck clamp stalls space station cooling repair on Christmas Eve"
    ],
    [
     "Legal Insurrection",
@@ -2397,7 +2675,7 @@
     "Phys.org",
     "24 Dec",
     "https://phys.org/news/2026-12-astronauts-christmas-eve-spacewalk-iss.html",
-    "Astronauts make Christmas Eve spacewalk to replace ISS cooling pump"
+    "Astronauts take Christmas Eve spacewalk to replace ISS cooling pump"
    ],
    [
     "ABC News (US)",
@@ -2442,24 +2720,6 @@
     "Astronauts repair critical ISS failure on Christmas Eve — and there’s video."
    ],
    [
-    "Al Jazeera English",
-    "25 Dec",
-    "https://www.aljazeera.com/video/newsfeed/2026/12/25/25-12-clip-christmasinspace?traffic_source=rss",
-    "A Christmas message from the International Space Station"
-   ],
-   [
-    "CNA",
-    "25 Dec",
-    "https://www.channelnewsasia.com/business/astronauts-conduct-6-hour-spacewalk-in-bid-repair-critical-space-station-cooling-system-6736661",
-    "Astronauts conduct 6 hour spacewalk in bid to repair critical space station cooling system"
-   ],
-   [
-    "Interesting Engineering",
-    "25 Dec",
-    "https://interestingengineering.com/space/nasa-astronauts-iss-pump-replacement-spacewalk",
-    "NASA astronauts struggle with stuck clamp during spacewalk to replace failed ISS pump"
-   ],
-   [
     "Off The Press",
     "25 Dec",
     "https://offthepress.com/r/198360?c=rss",
@@ -2470,101 +2730,27 @@
     "25 Dec",
     "https://www.ndtv.com/world-news/indian-origin-astronaut-anil-menon-joshua-kutryk-6-hour-spacewalk-international-space-station-repair-12510621#publisher=newsstand",
     "Indian-Origin Astronaut's 6-Hour Spacewalk For Critical Space Station Repair"
-   ]
-  ],
-  "storms-threaten-holiday-travel-dfw-airport-records": [
-   [
-    "NPR",
-    "23 Dec",
-    "https://www.npr.org/2026/12/23/nx-s1-6088896/holiday-travel-flight-delays-cancellations-winter-storm-tips",
-    "Did your holiday flight get delayed or canceled? Here's what to do first"
    ],
    [
-    "KDFW - Fox 4 - Dallas-Fort Worth",
-    "23 Dec",
-    "https://www.fox4news.com/news/dfw-airport-sees-261000-passengers-busiest-holiday-travel-day-storms-threaten-flights",
-    "DFW Airport sees 261,000 passengers on busiest holiday travel day as storms threaten flights"
-   ],
-   [
-    "Mashable",
-    "23 Dec",
-    "https://mashable.com/tech/flightaware-flighty-flight-tracking-status-cancellations-christmas-2026",
-    "Tracking a flight? FlightAware and other tools for checking flight status, cancellations"
-   ],
-   [
-    "WTVT - Fox 13 - Tampa Bay",
-    "23 Dec",
-    "https://www.fox13news.com/news/holiday-travel-delays-hit-tampa-international-airport-storms-rattle-midwest-hubs",
-    "Holiday travel delays hit Bay Area airports as storms rattle Midwest hubs"
-   ],
-   [
-    "KSAZ - Fox 10 Phoenix",
-    "24 Dec",
-    "https://www.fox10phoenix.com/news/phoenix-sky-harbor-sees-busy-holiday-travel-day-faa-projects-305000-flights-week",
-    "Phoenix Sky Harbor sees busy holiday travel day as FAA projects 305,000 flights this week"
-   ],
-   [
-    "WTTG - Fox 5 - DC",
-    "24 Dec",
-    "https://www.fox5dc.com/news/storms-fatal-crash-flight-delays-hit-dmv-during-one-busiest-holiday-travel-days",
-    "Storms, fatal crash and flight delays hit DMV during one of the busiest holiday travel days"
-   ],
-   [
-    "WFLD - Fox 32 - Chicago",
-    "24 Dec",
-    "https://www.fox32chicago.com/news/more-than-790-flights-delayed-chicago-ohare-ahead-christmas-eve",
-    "More than 790 flights delayed at Chicago O'Hare ahead of Christmas Eve"
-   ],
-   [
-    "WAGA - Fox 5 - Atlanta",
-    "24 Dec",
-    "https://www.fox5atlanta.com/news/more-than-800-flights-delayed-atlanta-airport-busy-christmas-rush",
-    "More than 800 flights delayed at Atlanta airport on busy Christmas rush"
-   ],
-   [
-    "NewsNation",
-    "24 Dec",
-    "https://www.newsnationnow.com/travel/holiday-travel-tracker-2026/",
-    "Christmas Eve travel disrupted as storms delay thousands of flights"
-   ],
-   [
-    "WANE - Fort Wayne News",
-    "24 Dec",
-    "https://www.wane.com/home-for-the-holidays/the-weather-outside-is-frightful-christmas-eve-travelers-face-delayed-flights-and-flooded-roads/",
-    "The weather outside is frightful: Christmas Eve travelers face delayed flights and flooded roads"
-   ],
-   [
-    "Hindustan Times",
-    "24 Dec",
-    "https://www.hindustantimes.com/world-news/us-news/over-3-600-us-flights-delayed-500-cancelled-as-christmas-eve-storm-brings-heavy-rain-winds-and-flooding-101798139751088.html",
-    "Over 3,600 US flights delayed, 500 cancelled as Christmas Eve storm brings heavy rain, winds and flooding"
-   ],
-   [
-    "Forbes",
-    "24 Dec",
-    "https://www.forbes.com/sites/alisondurkee/2026/12/24/christmas-eve-travel-over-5000-flights-delayed-as-storms-hit-northeast/",
-    "Christmas Eve Travel: Over 5,000 Flights Delayed As Storms Hit Northeast"
-   ],
-   [
-    "Washington Examiner",
-    "24 Dec",
-    "https://www.washingtonexaminer.com/policy/infrastructure/4844481/holiday-travel-flights-delayed-cancelled-christmas-eve/",
-    "Travelers face holiday headaches as thousands of flights delayed and canceled on Christmas Eve"
-   ],
-   [
-    "Washington's Top News (WTOP)",
+    "The Express Tribune",
     "25 Dec",
-    "https://wtop.com/national/2026/12/christmas-eve-travelers-can-expect-heavy-rain-and-snow-across-the-eastern-us/",
-    "The weather outside is frightful: Christmas Eve travelers face delayed flights and flooded roads"
+    "https://tribune.com.pk/story/2647381/astronauts-conduct-6-hour-spacewalk-in-bid-to-repair-critical-space-station-cooling-system",
+    "Astronauts conduct 6 hour spacewalk in bid to repair critical space station cooling system"
+   ],
+   [
+    "Dawn",
+    "25 Dec",
+    "https://www.dawn.com/news/2053702/astronauts-conduct-6-hour-spacewalk-in-bid-to-repair-critical-space-station-cooling-system",
+    "Astronauts conduct 6-hour spacewalk in bid to repair critical space station cooling system"
+   ],
+   [
+    "RTÉ News",
+    "25 Dec",
+    "https://www.rte.ie/news/world/2026/1225/1604029-iss-spacewalk/",
+    "Astronauts in spacewalk to repair critical ISS systems"
    ]
   ],
   "christmas-2026-heres-whats-open-closed-christmas": [
-   [
-    "PlymouthLive",
-    "23 Dec",
-    "https://www.plymouthherald.co.uk/news/uk-world-news/aldi-confirms-plan-customers-all-11290712",
-    "Aldi confirms plan to customers as 'all UK stores closed on Saturday'"
-   ],
    [
     "Economic Times",
     "23 Dec",
@@ -2602,16 +2788,10 @@
     "Chick-fil-A’s Christmas hours: Open Christmas Eve, closed Christmas Day"
    ],
    [
-    "Toledo Blade",
+    "Hot Air",
     "24 Dec",
-    "https://www.toledoblade.com/business/retail/2026/12/24/stores-open-closed-christmas-day/stories/20261224105",
-    "Here’s what stores are open, and which ones are closed, on Christmas Day"
-   ],
-   [
-    "WJW - Cleveland News",
-    "24 Dec",
-    "https://fox8.com/news/heres-what-stores-are-open-and-which-ones-are-closed-on-christmas-day/",
-    "Here’s what stores are open, and which ones are closed, on Christmas Day"
+    "https://hotair.com/john-s-2/2026/12/24/whats-the-point-n3822234",
+    "What's the Point?"
    ],
    [
     "Las Vegas Review Journal",
@@ -2636,6 +2816,138 @@
     "24 Dec",
     "https://fox5sandiego.com/news/local-news/san-diego/san-diego-christmas-grocery-hours/",
     "What's open on Christmas Day in San Diego? Here's a look at holiday store hours"
+   ],
+   [
+    "WJW - Cleveland News",
+    "25 Dec",
+    "https://fox8.com/news/heres-what-stores-are-open-and-which-ones-are-closed-on-christmas-day/",
+    "What stores are open on Christmas Day?"
+   ]
+  ],
+  "israeli-pm-eisenkot-speaks-top-democrats-jeffries": [
+   [
+    "The Hill",
+    "24 Dec",
+    "https://thehill.com/homenews/house/6301609-jeffries-slams-trump-weapons-transfer/",
+    "Jeffries speaks with Israel’s Eisenkot following criticism of weapons transfers"
+   ],
+   [
+    "Haaretz",
+    "24 Dec",
+    "https://www.haaretz.com/us-news/2026-12-24/ty-article/.premium/eisenkot-speaks-with-house-democratic-leader-jeffries-amid-rift-over-israel/000001a2-a9a9-df37-aff6-bbbb072a0000",
+    "Eisenkot speaks with Democratic leaders Jeffries, Schumer amid rift over Israel"
+   ],
+   [
+    "The Jerusalem Post",
+    "24 Dec",
+    "https://www.jpost.com/israel-news/article-919332",
+    "After Trump meeting, Eisenkot, Lapid speak with Jeffries, Schumer to rebuild ties with US Democrats"
+   ],
+   [
+    "The Express Tribune",
+    "25 Dec",
+    "https://tribune.com.pk/story/2647362/israeli-pm-eisenkot-speaks-with-top-democrats-jeffries-schumer-to-reset-ties",
+    "Israeli PM Eisenkot speaks with top Democrats Jeffries, Schumer to reset ties"
+   ],
+   [
+    "The Straits Times",
+    "25 Dec",
+    "https://www.straitstimes.com/world/united-states/israeli-pm-eisenkot-speaks-with-top-democrats-jeffries-schumer-to-reset-ties",
+    "Israeli PM Eisenkot speaks with top Democrats Jeffries, Schumer to reset ties"
+   ],
+   [
+    "Al-Monitor",
+    "25 Dec",
+    "https://www.al-monitor.com/originals/2026/12/israeli-pm-eisenkot-speaks-top-democrats-jeffries-schumer-reset-ties",
+    "Israeli PM Eisenkot speaks with top Democrats Jeffries, Schumer to reset ties"
+   ],
+   [
+    "CNBC",
+    "25 Dec",
+    "https://www.cnbc.com/2026/12/25/israeli-pm-eisenkot-speaks-with-top-democrats-jeffries-schumer-to-reset-ties.html",
+    "Israeli PM Eisenkot speaks with top Democrats Jeffries, Schumer to reset ties"
+   ]
+  ],
+  "judge-orders-ice-reveal-locations-detainees-final": [
+   [
+    "ABC News (US)",
+    "24 Dec",
+    "https://abcnews.com/US/administration-restore-names-ice-detainees-disappeared-database-judge/story?id=139172571",
+    "Administration must restore names of ICE detainees that 'disappeared' from database"
+   ],
+   [
+    "MyNorthwest",
+    "24 Dec",
+    "https://mynorthwest.com/national/a-judge-orders-ice-to-restore-detainee-locations-after-immigrants-disappeared-from-online-tracker/4315875",
+    "A judge orders ICE to restore detainee locations after immigrants ‘disappeared’ from online tracker"
+   ],
+   [
+    "Hindustan Times",
+    "24 Dec",
+    "https://www.hindustantimes.com/world-news/us-news/a-judge-orders-ice-to-restore-detainee-locations-after-immigrants-disappeared-from-online-tracker-101798148224579.html",
+    "A judge orders ICE to restore detainee locations after immigrants 'disappeared' from online tracker"
+   ],
+   [
+    "PBS NewsHour",
+    "24 Dec",
+    "https://www.pbs.org/newshour/nation/judge-orders-ice-to-restore-detainee-locations-after-immigrants-vanished-from-online-tracker",
+    "Judge orders ICE to restore detainee locations after immigrants vanished from online tracker"
+   ],
+   [
+    "The Guardian US",
+    "25 Dec",
+    "https://www.theguardian.com/us-news/2026/dec/24/ice-detainee-location-final-removal",
+    "ICE must disclose location of detainees subject to final removal, judge rules"
+   ],
+   [
+    "Times of India",
+    "25 Dec",
+    "https://timesofindia.indiatimes.com/world/us/us-judge-orders-ice-to-reveal-locations-of-thousands-of-detained-immigrants/articleshow/137039463.cms",
+    "US judge orders ICE to reveal locations of thousands of detained immigrants"
+   ]
+  ],
+  "teenage-pedestrian-dies-being-hit-marked-police": [
+   [
+    "Evening Standard",
+    "24 Dec",
+    "https://www.standard.co.uk/news/crime/woman-killed-hit-and-run-south-london-met-police-croydon-shakera-donegan-b1310177.html",
+    "First picture of woman killed in hit-and-run crash in south London as police hunt driver"
+   ],
+   [
+    "The Sun",
+    "24 Dec",
+    "https://www.thesun.co.uk/news/41501887/teen-pedestrian-dies-police-car-crash/",
+    "Tragedy as pedestrian, 18, dies after being struck by police car responding to emergency call with blue lights"
+   ],
+   [
+    "BBC News",
+    "24 Dec",
+    "https://www.bbc.co.uk/news/articles/c9zrr70p0dxvo?at_medium=RSS&at_campaign=rss",
+    "Man, 18, dies after being hit by police car"
+   ],
+   [
+    "Metro",
+    "24 Dec",
+    "https://metro.co.uk/2026/12/24/teenager-18-hit-killed-police-car-hours-christmas-eve-29863103/",
+    "Teenager, 18, hit and killed by police car hours before Christmas Eve"
+   ],
+   [
+    "The Guardian",
+    "24 Dec",
+    "https://www.theguardian.com/uk-news/2026/dec/24/pedestrian-18-dies-after-being-hit-by-marked-police-car-in-south-london",
+    "Pedestrian, 18, dies after being hit by marked police car in south London"
+   ],
+   [
+    "Daily Mail",
+    "24 Dec",
+    "https://www.dailymail.com/news/article-16393331/Teenager-killed-police-car-emergency-London.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+    "Teenager, 18, is killed after being hit by a police car 'rushing to an emergency' in London"
+   ],
+   [
+    "GB News",
+    "25 Dec",
+    "https://www.gbnews.com/news/london-news-teenage-pedestrian-dies-hit-metropolitan-police-car",
+    "Teenage pedestrian dies after being hit by Metropolitan Police car"
    ]
   ],
   "john-ratcliffe-threatens-destroy-bill-pulte": [
@@ -2656,12 +2968,6 @@
     "24 Dec",
     "https://thehill.com/homenews/administration/6301286-ratcliffe-pulte-mar-a-lago-confrontation/",
     "Ratcliffe, Pulte clashed in heated Mar-a-Lago encounter over security clearance: Report"
-   ],
-   [
-    "RedState",
-    "24 Dec",
-    "https://redstate.com/wardclark/2026/12/24/report-john-ratcliffe-has-some-rather-unclassified-words-for-bill-pulte-n2210841",
-    "Report: John Ratcliffe Has Some Rather Unclassified Words for Bill Pulte"
    ],
    [
     "BizPac Review",
@@ -2694,12 +3000,12 @@
   "dateLabel": "Friday 25 December 2026",
   "range": "23–25 Dec",
   "rangeLong": "23–25 December 2026",
-  "lastRun": "25 Dec 2026, 06:42",
+  "lastRun": "25 Dec 2026, 14:17",
   "digest": [
-   "Russia and Ukraine accuse each other of violating a Christmas ceasefire (Washington's Top News (WTOP))",
+   "Ukraine and Russia accuse each other of ceasefire violations during Christmas truce (CityNews Toronto)",
+   "Trump says he will sign bill restricting China’s access to advanced U.S. computing chips (CityNews Edmonton)",
    "OpenAI CEO Sam Altman calls for federal AI oversight, citing a turning point in AI development (CityNews Toronto)",
-   "Dutch court bans sale of Meta smart glasses over privacy concerns (KSTP-TV)",
-   "Trump indicates possible military action against Cuba within weeks (Times of Malta)"
+   "Astronauts complete 6-hour spacewalk to repair ISS cooling system (Dawn)"
   ],
   "generated": "automatic",
   "articlePolicy": "source-based-v1",
