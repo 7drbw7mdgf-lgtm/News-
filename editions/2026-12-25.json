@@ -1,0 +1,2709 @@
+{
+ "TOPICS": [
+  {
+   "id": "uk",
+   "label": "UK"
+  },
+  {
+   "id": "world",
+   "label": "World"
+  },
+  {
+   "id": "science",
+   "label": "Science"
+  },
+  {
+   "id": "tech",
+   "label": "Tech"
+  },
+  {
+   "id": "business",
+   "label": "Business"
+  },
+  {
+   "id": "finance",
+   "label": "Finance"
+  }
+ ],
+ "CATS": {
+  "uk": {
+   "label": "UK news",
+   "topic": "uk"
+  },
+  "world": {
+   "label": "World news",
+   "topic": "world"
+  },
+  "science": {
+   "label": "Science",
+   "topic": "science"
+  },
+  "tech": {
+   "label": "Tech",
+   "topic": "tech"
+  },
+  "business": {
+   "label": "Business",
+   "topic": "business"
+  }
+ },
+ "CATALOG": [
+  [
+   "telegraph",
+   "The Telegraph",
+   "uk",
+   true
+  ],
+  [
+   "bbc",
+   "BBC News",
+   "uk",
+   false
+  ],
+  [
+   "guardian",
+   "The Guardian",
+   "uk",
+   false
+  ],
+  [
+   "times",
+   "The Times",
+   "uk",
+   true
+  ],
+  [
+   "independent",
+   "The Independent",
+   "uk",
+   false
+  ],
+  [
+   "sky",
+   "Sky News",
+   "uk",
+   false
+  ],
+  [
+   "reuters",
+   "Reuters",
+   "world",
+   false
+  ],
+  [
+   "ap",
+   "Associated Press",
+   "world",
+   false
+  ],
+  [
+   "nyt",
+   "The New York Times",
+   "world",
+   true
+  ],
+  [
+   "politico",
+   "Politico Europe",
+   "world",
+   false
+  ],
+  [
+   "economist",
+   "The Economist",
+   "business",
+   true
+  ],
+  [
+   "ft",
+   "Financial Times",
+   "business",
+   true
+  ],
+  [
+   "bloomberg",
+   "Bloomberg",
+   "business",
+   true
+  ],
+  [
+   "wsj",
+   "The Wall Street Journal",
+   "business",
+   true
+  ],
+  [
+   "newscientist",
+   "New Scientist",
+   "science",
+   true
+  ],
+  [
+   "naturenews",
+   "Nature News",
+   "science",
+   false
+  ],
+  [
+   "stat",
+   "STAT",
+   "science",
+   false
+  ],
+  [
+   "ars",
+   "Ars Technica",
+   "tech",
+   false
+  ],
+  [
+   "verge",
+   "The Verge",
+   "tech",
+   false
+  ],
+  [
+   "wired",
+   "Wired",
+   "tech",
+   true
+  ]
+ ],
+ "LEAN": {
+  "L": [
+   "Left",
+   "Left"
+  ],
+  "LL": [
+   "Lean left",
+   "Left-Center"
+  ],
+  "C": [
+   "Centre",
+   "Least Biased"
+  ],
+  "LR": [
+   "Lean right",
+   "Right-Center"
+  ],
+  "R": [
+   "Right",
+   "Right"
+  ],
+  "S": [
+   "Science",
+   "Pro-Science (not rated left–right)"
+  ],
+  "P": [
+   "Primary",
+   "Primary source, not a news outlet"
+  ],
+  "NR": [
+   "Unrated",
+   "No Media Bias/Fact Check rating found"
+  ],
+  "NC": [
+   "Unchecked",
+   "Rating not looked up yet"
+  ]
+ },
+ "FOLLOWED": [
+  {
+   "name": "BBC News",
+   "topic": "uk"
+  },
+  {
+   "name": "The Guardian",
+   "topic": "uk"
+  },
+  {
+   "name": "Sky News",
+   "topic": "uk"
+  },
+  {
+   "name": "The Telegraph",
+   "topic": "uk"
+  },
+  {
+   "name": "Daily Mail",
+   "topic": "uk"
+  },
+  {
+   "name": "ITV News",
+   "topic": "uk"
+  },
+  {
+   "name": "RTÉ News",
+   "topic": "uk"
+  },
+  {
+   "name": "Financial Times",
+   "topic": "finance"
+  },
+  {
+   "name": "The Economist",
+   "topic": "finance"
+  },
+  {
+   "name": "CNBC",
+   "topic": "finance"
+  },
+  {
+   "name": "City AM",
+   "topic": "finance"
+  },
+  {
+   "name": "The New York Times",
+   "topic": "world"
+  },
+  {
+   "name": "NPR",
+   "topic": "world"
+  },
+  {
+   "name": "Fox News",
+   "topic": "world"
+  },
+  {
+   "name": "Al Jazeera English",
+   "topic": "world"
+  },
+  {
+   "name": "France 24",
+   "topic": "world"
+  },
+  {
+   "name": "DW News",
+   "topic": "world"
+  },
+  {
+   "name": "Politico Europe",
+   "topic": "world"
+  },
+  {
+   "name": "Euronews",
+   "topic": "world"
+  },
+  {
+   "name": "South China Morning Post",
+   "topic": "world"
+  },
+  {
+   "name": "Nature News",
+   "topic": "science"
+  },
+  {
+   "name": "New Scientist",
+   "topic": "science"
+  },
+  {
+   "name": "ScienceDaily",
+   "topic": "science"
+  },
+  {
+   "name": "TechCrunch",
+   "topic": "tech"
+  },
+  {
+   "name": "The Verge",
+   "topic": "tech"
+  },
+  {
+   "name": "Ars Technica",
+   "topic": "tech"
+  }
+ ],
+ "STORIES": [
+  {
+   "id": "russia-ukraine-accuse-each-other-violating-christmas",
+   "topic": "world",
+   "source": "Washington's Top News (WTOP)",
+   "time": "25 Dec",
+   "url": "https://wtop.com/world/2026/12/a-us-brokered-christmas-truce-begins-between-russia-and-ukraine/",
+   "headline": "Russia and Ukraine accuse each other of violating a Christmas ceasefire",
+   "summary": "Russia and Ukraine accused each other on Thursday of breaking a two-day Christmas ceasefire, with Zelenskyy noting Moscow delayed long-range strikes after a deadly attack hours before the truce began.",
+   "points": [],
+   "publishedLabel": "25 Dec 2026",
+   "article": [
+    "Russia and Ukraine accused each other on Thursday of breaking a two-day Christmas ceasefire, with Zelenskyy noting Moscow delayed long-range strikes after a deadly attack hours before the truce began. A U.S.-brokered ceasefire began at 11:01 p.m. Wednesday after Russian missiles and drones killed 17 and wounded many, forcing the closure of a major Kyiv bridge. Despite the temporary peace, both sides expressed little confidence that the truce would last beyond the two days.",
+    "The ceasefire, set to end on Friday, December 25, remains fragile as both sides remain suspicious, with U.S. President Donald Trump stating he expects full compliance from both parties."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-25T06:04:50+00:00",
+   "articleSources": [
+    {
+     "name": "Washington's Top News (WTOP)",
+     "url": "https://wtop.com/world/2026/12/a-us-brokered-christmas-truce-begins-between-russia-and-ukraine/"
+    },
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/en/video/20261224-ukraine-christmas-ceasefire-begins-after-deadly-russian-attacks"
+    }
+   ],
+   "location": {
+    "label": "Kyiv, Ukraine",
+    "shortLabel": "Ukraine",
+    "lat": 50.4501,
+    "lng": 30.5234
+   },
+   "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/1971/live/d78ccb80-ff93-11f1-b462-6bbda1ac84cb.jpg",
+   "imageAlt": "Christmas tree in centre of the image. It is daylight and there are trees and bulidings in the background. There is an anti-drone net protecting the christmas tree, and in front of it is a barrier with Christmas lights -",
+   "imageCredit": "BBC News"
+  },
+  {
+   "id": "openais-altman-warns-ai-reached-turning-point",
+   "topic": "world",
+   "source": "CityNews Toronto",
+   "time": "24 Dec",
+   "url": "https://toronto.citynews.ca/2026/12/24/openais-altman-warns-ai-has-reached-a-turning-point-urges-stronger-federal-oversight/",
+   "headline": "OpenAI CEO Sam Altman calls for federal AI oversight, citing a turning point in AI development",
+   "summary": "OpenAI CEO Sam Altman urges stronger federal oversight of AI, noting that current models now outperform humans in key areas.",
+   "points": [],
+   "publishedLabel": "24 Dec 2026",
+   "article": [
+    "OpenAI CEO Sam Altman urges stronger federal oversight of AI, noting that current models now outperform humans in key areas. Altman warns AI has reached a critical turning point, stressing the need for federal government action as models surpass human performance in some domains. In a Wednesday post, Altman states that AI has achieved a qualitative shift, surpassing humans in certain ways and calling for federal regulation.",
+    "Sam Altman, CEO of OpenAI, continues urging comprehensive federal oversight of AI, citing that the technology now outperforms humans in some key areas. Altman emphasizes that AI has entered a pivotal phase, with growing concerns about its rapid development and competitive pressures from China. Altman wrote that AI models are now smarter than people in important ways, calling for federal attention and proposing a dedicated regulatory agency. He argues that the public and industry need clear federal guidance as AI approaches superintelligence."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-25T06:13:12+00:00",
+   "articleSources": [
+    {
+     "name": "CityNews Toronto",
+     "url": "https://toronto.citynews.ca/2026/12/24/openais-altman-warns-ai-has-reached-a-turning-point-urges-stronger-federal-oversight/"
+    },
+    {
+     "name": "Williamsport Sun-Gazette",
+     "url": "https://www.sungazette.com/news/top-news/2026/12/openais-altman-warns-ai-has-reached-a-turning-point-urges-stronger-federal-oversight/"
+    }
+   ],
+   "location": {
+    "label": "Beijing, China",
+    "shortLabel": "Beijing",
+    "lat": 39.9042,
+    "lng": 116.4074
+   },
+   "image": "https://i.guim.co.uk/img/media/97f89192062554a4812c3bfcbeac347468d29f74/446_0_4461_3569/master/4461.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=51ac2ef10885d008455d86bc8c7845a7",
+   "imageAlt": "OpenAI’s Altman warns AI has reached a turning point, urges stronger federal oversight",
+   "imageCredit": "The Guardian"
+  },
+  {
+   "id": "dutch-court-bans-sales-meta-glasses-netherlands",
+   "topic": "world",
+   "source": "KSTP-TV",
+   "time": "24 Dec",
+   "url": "https://kstp.com/ap-top-news/dutch-court-bans-sales-of-meta-glasses-in-the-netherlands-over-privacy-concerns/",
+   "headline": "Dutch court bans sale of Meta smart glasses over privacy concerns",
+   "summary": "A Dutch court ordered an immediate ban on Meta Ray-Ban smart glasses in the Netherlands, citing risks of large-scale privacy breaches from built-in cameras.",
+   "points": [],
+   "publishedLabel": "24 Dec 2026",
+   "article": [
+    "A Dutch court ordered an immediate ban on Meta Ray-Ban smart glasses in the Netherlands, citing risks of large-scale privacy breaches from built-in cameras. The court found that wearing Meta glasses may make people feel they are constantly being watched, undermining personal privacy and spontaneity. Meta is banned from selling the glasses and using recordings of Dutch residents for AI training, with daily fines of 100,000 euros starting January.",
+    "Privacy advocates celebrate the ruling, calling it a victory as it prevents people from living without inhibition due to the potential for covert surveillance."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-25T06:15:05+00:00",
+   "articleSources": [
+    {
+     "name": "KSTP-TV",
+     "url": "https://kstp.com/ap-top-news/dutch-court-bans-sales-of-meta-glasses-in-the-netherlands-over-privacy-concerns/"
+    },
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/technology/2026/dec/24/netherlands-dutch-court-bans-meta-smart-glasses-sales-privacy-concerns"
+    }
+   ],
+   "location": {
+    "label": "The Hague, Netherlands",
+    "shortLabel": "The Hague",
+    "lat": 52.08,
+    "lng": 4.31
+   },
+   "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/7a21/live/09aacc20-ff9e-11f1-857b-116d6e26972c.jpg",
+   "imageAlt": "Close up of a pair of Meta Ray bans with yellow lenses on display in a brightly lit and modern store with a price tag on the shelf and a shop assistant seen in the background",
+   "imageCredit": "BBC News"
+  },
+  {
+   "id": "trump-assess-military-action-cuba-within-weeks",
+   "topic": "world",
+   "source": "Times of Malta",
+   "time": "24 Dec",
+   "url": "https://timesofmalta.com/article/trump-decide-within-weeks-possible-cuba-military-action.1139064",
+   "headline": "Trump indicates possible military action against Cuba within weeks",
+   "summary": "US President Donald Trump said he will decide within the next couple of weeks whether to launch military operations against Cuba.",
+   "points": [],
+   "publishedLabel": "24 Dec 2026",
+   "article": [
+    "US President Donald Trump said he will decide within the next couple of weeks whether to launch military operations against Cuba. Trump told NBC News on Christmas Eve that the U.S. does not know if military action is needed, but will determine this over the next few weeks.",
+    "Trump said during a Christmas Eve phone call with NBC News that the U.S. does not know if Cuba is making weapons, but will figure it out over the next couple of weeks. Trump called Cuba a 'failed state' that must change, asking whether it will change now or wait five more years."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-25T06:19:22+00:00",
+   "articleSources": [
+    {
+     "name": "Times of Malta",
+     "url": "https://timesofmalta.com/article/trump-decide-within-weeks-possible-cuba-military-action.1139064"
+    },
+    {
+     "name": "Washington Examiner",
+     "url": "https://www.washingtonexaminer.com/policy/defense/4844511/trump-plans-figure-out-need-military-action-cuba-next-few-weeks/"
+    }
+   ],
+   "location": {
+    "label": "Washington, D.C., USA",
+    "shortLabel": "Washington, D.C.",
+    "lat": 38.9072,
+    "lng": -77.0369
+   },
+   "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/4a51/live/dfe32f30-ff3a-11f1-83aa-1be806eb3ef7.jpg",
+   "imageAlt": "Split screen. Left, military helicopter. Right, Ione Wells.",
+   "imageCredit": "BBC News"
+  },
+  {
+   "id": "nasa-astronauts-attempt-christmas-eve-spacewalk-repair",
+   "topic": "world",
+   "source": "Slashdot",
+   "time": "23 Dec",
+   "url": "https://science.slashdot.org/story/26/12/23/0549201/nasa-plans-christmas-eve-spacewalk-to-repair-critical-iss-cooling-system?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+   "headline": "NASA astronauts perform Christmas Eve spacewalk to repair ISS cooling pump",
+   "summary": "Astronauts Anil Menon and Joshua Kutryk will require at least two, possibly three, spacewalks to install a 780-pound replacement pump and restore system redundancy.",
+   "points": [],
+   "publishedLabel": "23 Dec 2026",
+   "article": [
+    "Astronauts Anil Menon and Joshua Kutryk will require at least two, possibly three, spacewalks to install a 780-pound replacement pump and restore system redundancy. Past pump failures in 2010 and 2013 also required spacewalks; the Christmas Eve mission marks the 287th spacewalk since the ISS began assembly in 1998.",
+    "The astronauts spent six hours and twenty minutes preparing the failed pump for replacement during their spacewalk. They were hindered by a stuck clamp that prevented them from disconnecting an ammonia coolant line."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-25T06:20:07+00:00",
+   "articleSources": [
+    {
+     "name": "Slashdot",
+     "url": "https://science.slashdot.org/story/26/12/23/0549201/nasa-plans-christmas-eve-spacewalk-to-repair-critical-iss-cooling-system?utm_source=rss1.0mainlinkanon&utm_medium=feed"
+    },
+    {
+     "name": "Interesting Engineering",
+     "url": "https://interestingengineering.com/space/nasa-astronauts-iss-pump-replacement-spacewalk"
+    }
+   ],
+   "location": {
+    "label": "Austin, Texas, USA",
+    "shortLabel": "Texas",
+    "lat": 30.2672,
+    "lng": -97.7431
+   },
+   "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/c6f8/live/525d6c80-ffd4-11f1-857b-116d6e26972c.jpg",
+   "imageAlt": "Earth is seen from outer space aboard the International Space Sation where and astronaut holds a tool to make repairs on the orbiting lab,",
+   "imageCredit": "BBC News"
+  },
+  {
+   "id": "storms-threaten-holiday-travel-dfw-airport-records",
+   "topic": "world",
+   "source": "Washington Examiner",
+   "time": "24 Dec",
+   "url": "https://www.washingtonexaminer.com/policy/infrastructure/4844481/holiday-travel-flights-delayed-cancelled-christmas-eve/",
+   "headline": "Travelers face holiday headaches as thousands of flights delayed and canceled on Christmas Eve",
+   "summary": "Thousands of flights across the U.S. were canceled or delayed on Christmas Eve due to winter storms hitting major East Coast hubs.",
+   "points": [],
+   "publishedLabel": "24 Dec 2026",
+   "article": [
+    "Thousands of flights across the U.S. were canceled or delayed on Christmas Eve due to winter storms hitting major East Coast hubs. New York and Boston experienced heavy rain and strong winds on Thursday, grounding or delaying over 1,500 flights at key airports. An additional 615 flights were canceled, according to FlightAware, with this year’s disruptions slightly less than last year’s over 6,000 flight issues.",
+    "On the busiest travel day, Wednesday, more than 10,000 flights were delayed nationwide and 400 canceled. On Thursday, FlightAware recorded over 7,000 flight delays and 700 cancellations, continuing the disruption seen earlier in the holiday week."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-25T06:23:36+00:00",
+   "articleSources": [
+    {
+     "name": "Washington Examiner",
+     "url": "https://www.washingtonexaminer.com/policy/infrastructure/4844481/holiday-travel-flights-delayed-cancelled-christmas-eve/"
+    },
+    {
+     "name": "Washington's Top News (WTOP)",
+     "url": "https://wtop.com/national/2026/12/christmas-eve-travelers-can-expect-heavy-rain-and-snow-across-the-eastern-us/"
+    }
+   ],
+   "location": {
+    "label": "Chicago, Illinois, USA",
+    "shortLabel": "Chicago",
+    "lat": 41.8781,
+    "lng": -87.6298
+   },
+   "image": "https://i.dailymail.com/1s/2026/12/23/15/113251061-0-image-a-25_1798039351947.jpg",
+   "imageAlt": "Storms threaten holiday travel at DFW Airport as it records busiest day of the season",
+   "imageCredit": "Daily Mail"
+  },
+  {
+   "id": "israeli-pm-eisenkot-speaks-top-democrats-jeffries",
+   "topic": "world",
+   "source": "KFGO - 790 AM - Fargo",
+   "time": "25 Dec",
+   "url": "https://kfgo.com/2026/12/24/israeli-pm-eisenkot-speaks-with-top-democrats-jeffries-schumer-to-reset-ties/",
+   "headline": "Israeli PM Eisenkot speaks with top Democrats Jeffries, Schumer to reset ties",
+   "summary": "U.S. Democratic leaders Hakeem Jeffries and Chuck Schumer spoke with new Israeli Prime Minister Gadi Eisenkot to reset relations ahead of Congress taking control.",
+   "points": [],
+   "publishedLabel": "25 Dec 2026",
+   "article": [
+    "U.S. Democratic leaders Hakeem Jeffries and Chuck Schumer spoke with new Israeli Prime Minister Gadi Eisenkot to reset relations ahead of Congress taking control. Eisenkot met with incoming House Speaker Hakeem Jeffries and Senate leader Chuck Schumer to discuss conditions in the West Bank and Gaza, according to Democratic spokespersons. Eisenkot stressed his commitment to securing broad American support for Israel, a key topic in Democratic primary debates before the November midterm elections. Progressive Democrats have criticized U.S. support for Israel over actions in Gaza, Lebanon, and Iran, contributing to declining Democratic backing for the ally.",
+    "Top U.S. Democrats, including Hakeem Jeffries and Chuck Schumer, spoke with new Israeli Prime Minister Gadi Eisenkot as he seeks to reestablish ties before Congress takes control. Jeffries and Schumer discussed the situation in the Israeli-occupied West Bank and Gaza during their calls with Eisenkot, as confirmed by Democratic spokespersons."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-25T06:27:47+00:00",
+   "articleSources": [
+    {
+     "name": "KFGO - 790 AM - Fargo",
+     "url": "https://kfgo.com/2026/12/24/israeli-pm-eisenkot-speaks-with-top-democrats-jeffries-schumer-to-reset-ties/"
+    },
+    {
+     "name": "Al-Monitor",
+     "url": "https://www.al-monitor.com/originals/2026/12/israeli-pm-eisenkot-speaks-top-democrats-jeffries-schumer-reset-ties"
+    }
+   ],
+   "location": {
+    "label": "Jerusalem, Israel",
+    "shortLabel": "Israel",
+    "lat": 31.7683,
+    "lng": 35.2137
+   },
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b2dd64b5a39-1798166091.jpg?resize=1920%2C1440",
+   "imageAlt": "Eisenkot talks with top US Democrats, seeks ‘broad’ support for Israel",
+   "imageCredit": "Al Jazeera English"
+  },
+  {
+   "id": "christmas-2026-heres-whats-open-closed-christmas",
+   "topic": "world",
+   "source": "WNYW - Fox 5 -New York",
+   "time": "24 Dec",
+   "url": "https://www.fox5ny.com/news/christmas-2026-whats-open-closed-holiday-hours-ny-nj-ct",
+   "headline": "Christmas 2026: What's open and closed on Christmas Eve and Christmas Day",
+   "summary": "With Christmas on Friday, Dec. 25, shoppers may need last-minute runs for holiday essentials.",
+   "points": [],
+   "publishedLabel": "24 Dec 2026",
+   "article": [
+    "With Christmas on Friday, Dec. 25, shoppers may need last-minute runs for holiday essentials. Certain businesses are closed on Christmas Eve and Christmas Day, while others have variable hours across the Tri-State area. Grocery and convenience stores remain open on Christmas Eve, with Albertsons operating on varying hours; most stores open on Christmas Day, though some offer limited hours.",
+    "Most stores remain open on Christmas Eve but close early for last-minute shoppers. Some retailers, including CVS, Walgreens, and select Albertsons locations, are expected to stay open on Christmas Day."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-25T06:28:16+00:00",
+   "articleSources": [
+    {
+     "name": "WNYW - Fox 5 -New York",
+     "url": "https://www.fox5ny.com/news/christmas-2026-whats-open-closed-holiday-hours-ny-nj-ct"
+    },
+    {
+     "name": "KTLA",
+     "url": "https://ktla.com/news/stores-open-closed-christmas-2026/"
+    }
+   ],
+   "location": {
+    "label": "London, UK",
+    "shortLabel": "London",
+    "lat": 51.5072,
+    "lng": -0.1276
+   },
+   "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/23/0815d8f7-3dac-46d7-813b-ea201a22894d/thumbnail/1200x630/164aed309d5d3344d87651a5f1942196/gettyimages-2310420084.jpg",
+   "imageAlt": "Christmas 2026: Here’s what's open and closed on Christmas Eve and Christmas Day",
+   "imageCredit": "CBS News"
+  },
+  {
+   "id": "military-support-immigration-enforcement-planes-national-guard",
+   "topic": "world",
+   "source": "MyNorthwest",
+   "time": "24 Dec",
+   "url": "https://mynorthwest.com/national/us-military-will-support-immigration-enforcement-with-planes-and-national-guard-troops-memos-say/4315857",
+   "headline": "US military will support immigration enforcement with planes and National Guard troops, memos say",
+   "summary": "A 2026 memorandum shows the Pentagon granted the Department of Homeland Security access to military planes and troops, signaling a deeper integration between military and immigration enforcement operations.",
+   "points": [],
+   "publishedLabel": "24 Dec 2026",
+   "article": [
+    "A 2026 memorandum shows the Pentagon granted the Department of Homeland Security access to military planes and troops, signaling a deeper integration between military and immigration enforcement operations. A September deal authorized up to 5,000 National Guard troops to assist with administrative and processing tasks at ICE facilities, according to an AP-secured memo.",
+    "Defense Secretary Pete Hegseth has reportedly approved 800 flight mission hours for ICE deportation flights from the U.S. next year, as revealed in an internal Pentagon memo. An internal Pentagon memo from Monday confirms military leadership approved 800 flight hours for aviation support of ICE deportation operations, marking a controversial expansion of military involvement in immigration enforcement."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-25T06:28:58+00:00",
+   "articleSources": [
+    {
+     "name": "MyNorthwest",
+     "url": "https://mynorthwest.com/national/us-military-will-support-immigration-enforcement-with-planes-and-national-guard-troops-memos-say/4315857"
+    },
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/us-news/2026/dec/24/hegseth-pentagon-support-for-ice-deportation-flights"
+    }
+   ],
+   "location": {
+    "label": "Washington, D.C., USA",
+    "shortLabel": "Washington, D.C.",
+    "lat": 38.9072,
+    "lng": -77.0369
+   },
+   "image": "https://i.guim.co.uk/img/media/3b65f122c5e856a40b84727f1cae8d4063c5dac6/520_0_3659_2929/master/3659.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=f68eea18c3ae70301c1ae1600e8433c3",
+   "imageAlt": "US military will support immigration enforcement with planes and National Guard troops, memos say",
+   "imageCredit": "The Guardian"
+  },
+  {
+   "id": "teenage-pedestrian-dies-being-hit-marked-police",
+   "topic": "uk",
+   "source": "The Guardian",
+   "time": "24 Dec",
+   "url": "https://www.theguardian.com/uk-news/2026/dec/24/pedestrian-18-dies-after-being-hit-by-marked-police-car-in-south-london",
+   "headline": "Teenage pedestrian dies after being hit by marked police car in south London",
+   "summary": "At approximately 6pm on 23 December, a marked police car collided with a pedestrian on Hayes Lane in Bromley while responding to an emergency call.",
+   "points": [],
+   "publishedLabel": "24 Dec 2026",
+   "article": [
+    "At approximately 6pm on 23 December, a marked police car collided with a pedestrian on Hayes Lane in Bromley while responding to an emergency call.",
+    "An 18-year-old pedestrian died after being hit by a police car, with the IOPC launching an investigation hours before Christmas Eve. Around 6.06pm on 23 December, a marked police vehicle collided with a pedestrian on Hayes Lane in Bromley while responding to an emergency call. The IOPC confirmed the police vehicle had its lights and sirens on at the time of the collision. Emergency first aid was provided by officers before paramedics from the London Ambulance Service arrived."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-25T06:09:34+00:00",
+   "articleSources": [
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/uk-news/2026/dec/24/pedestrian-18-dies-after-being-hit-by-marked-police-car-in-south-london"
+    },
+    {
+     "name": "GB News",
+     "url": "https://www.gbnews.com/news/london-news-teenage-pedestrian-dies-hit-metropolitan-police-car"
+    }
+   ],
+   "location": {
+    "label": "London, UK",
+    "shortLabel": "London",
+    "lat": 51.5072,
+    "lng": -0.1276
+   },
+   "image": "https://i.guim.co.uk/img/media/3e47c0983d66f5e5a1cb6196ad0e2de0480efded/583_0_4640_3712/master/4640.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=c2cb0176030b49563e40a8d3d2db430a",
+   "imageAlt": "Teenage pedestrian dies after being hit by marked police car in south London",
+   "imageCredit": "The Guardian"
+  },
+  {
+   "id": "u-intelligence-finds-nvidia-chips-iranian-drones",
+   "topic": "world",
+   "source": "Slashdot",
+   "time": "24 Dec",
+   "url": "https://hardware.slashdot.org/story/26/12/23/2141247/nvidia-chips-found-in-iranian-drone-that-attacked-us-soldiers-report-says?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+   "headline": "U.S. Intelligence Finds Nvidia Chips in Iranian Drones Used in Attacks on U.S. Forces",
+   "summary": "Iranian drones attacked U.S. forces over the past six months, with U.S. defense officials stating that the country's access to advanced chips indicates a need for stricter controls.",
+   "points": [],
+   "publishedLabel": "24 Dec 2026",
+   "article": [
+    "Iranian drones attacked U.S. forces over the past six months, with U.S. defense officials stating that the country's access to advanced chips indicates a need for stricter controls. Defense officials say Iran's acquisition of sensitive, military-grade components like Nvidia chips requires reclassification as controlled items. Intelligence assessments indicate that middlemen networks transported the chips to Iran via China and Southeast Asia, primarily through Malaysia.",
+    "The New York Times reports that Nvidia chips were discovered in the drones, despite the U.S. having banned chip sales to Iran since 1995. U.S. defense officials and allies traced the chips to middlemen networks that moved them through China and Southeast Asia this year."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-25T06:30:30+00:00",
+   "articleSources": [
+    {
+     "name": "Slashdot",
+     "url": "https://hardware.slashdot.org/story/26/12/23/2141247/nvidia-chips-found-in-iranian-drone-that-attacked-us-soldiers-report-says?utm_source=rss1.0mainlinkanon&utm_medium=feed"
+    },
+    {
+     "name": "Political Wire",
+     "url": "https://politicalwire.com/2026/12/23/u-s-chips-powered-iranian-drones/"
+    }
+   ],
+   "location": {
+    "label": "Tehran, Iran",
+    "shortLabel": "Iran",
+    "lat": 35.6892,
+    "lng": 51.389
+   },
+   "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/22/13b0ef89-85b1-471c-843a-6dc36ac64b04/thumbnail/1200x630/37a9c1f210875a2ed50a3a9004324a21/gettyimages-2244329701.jpg",
+   "imageAlt": "U.S. Intelligence Finds Nvidia Chips in Iranian Drones Used in Attacks on U.S. Forces",
+   "imageCredit": "CBS News"
+  },
+  {
+   "id": "ex-defence-secretary-ben-wallace-bizarrely-charged",
+   "topic": "uk",
+   "source": "The Sun",
+   "time": "24 Dec",
+   "url": "https://www.thesun.co.uk/news/41502066/ben-wallace-charged-terrorism-russia/",
+   "headline": "Ex-defence secretary Ben Wallace is bizarrely charged with terrorism by Russian court",
+   "summary": "Vladimir Putin has charged former British defence secretary Ben Wallace with terrorism, claiming it is an attempt to intimidate the West.",
+   "points": [],
+   "publishedLabel": "24 Dec 2026",
+   "article": [
+    "Vladimir Putin has charged former British defence secretary Ben Wallace with terrorism, claiming it is an attempt to intimidate the West. Russia is prosecuting Ben Wallace, a former Tory MP, over his support for Ukraine and criticism of Russia's invasion.",
+    "Sir Ben Wallace is being tried in absentia by Russia on terrorism charges. The trial stems from Wallace's comments on Crimea, which he calls a desperate Russian effort to escalate a losing conflict. Wallace told The Telegraph that Putin responded to his calls to make Crimea unviable as a tactic to push for peace."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-25T06:15:37+00:00",
+   "articleSources": [
+    {
+     "name": "The Sun",
+     "url": "https://www.thesun.co.uk/news/41502066/ben-wallace-charged-terrorism-russia/"
+    },
+    {
+     "name": "GB News",
+     "url": "https://www.gbnews.com/politics/vladimir-putin-charges-defence-secretary-sir-ben-wallace-terrorism"
+    }
+   ],
+   "location": {
+    "label": "Kyiv, Ukraine",
+    "shortLabel": "Ukraine",
+    "lat": 50.4501,
+    "lng": 30.5234
+   },
+   "image": "https://i.guim.co.uk/img/media/f4f14aa547902e966e8635984e44ba5c3e34edbb/543_40_1921_1537/master/1921.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=7e7773648f90d918eede3627d1bc5019",
+   "imageAlt": "Ex-defence secretary Ben Wallace is bizarrely charged with terrorism by Russian court",
+   "imageCredit": "The Guardian"
+  },
+  {
+   "id": "john-ratcliffe-threatens-destroy-bill-pulte",
+   "topic": "world",
+   "source": "Political Wire",
+   "time": "24 Dec",
+   "url": "https://politicalwire.com/2026/12/23/john-ratcliffe-threatens-to-destroy-bill-pulte/",
+   "headline": "John Ratcliffe Threatens to ‘Destroy’ Bill Pulte",
+   "summary": "CIA Director John Ratcliffe allegedly threatened to 'destroy' Bill Pulte at Mar-a-Lago after the housing chief criticized him to President Trump.",
+   "points": [],
+   "publishedLabel": "24 Dec 2026",
+   "article": [
+    "CIA Director John Ratcliffe allegedly threatened to 'destroy' Bill Pulte at Mar-a-Lago after the housing chief criticized him to President Trump. A witness and two sources confirmed a heated exchange between Ratcliffe and Pulte, with Pulte appearing visibly distressed and attempting to defend himself.",
+    "Ratcliffe reportedly confronted Pulte at Mar-a-Lago, threatening to 'destroy' him after Pulte made negative remarks about him to President Trump. Five individuals familiar with the incident, including two with firsthand knowledge, confirmed the tense exchange between the two officials at Mar-a-Lago on Tuesday. According to a source, Ratcliffe entered the room where Pulte was speaking with Joseph Abruzzo, interrupting the conversation amid a gathering of high-level officials."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-25T06:34:13+00:00",
+   "articleSources": [
+    {
+     "name": "Political Wire",
+     "url": "https://politicalwire.com/2026/12/23/john-ratcliffe-threatens-to-destroy-bill-pulte/"
+    },
+    {
+     "name": "BizPac Review",
+     "url": "https://www.bizpacreview.com/2026/12/24/i-will-destroy-you-cia-chief-ratcliffe-pokes-bill-pulte-in-the-chest-in-mar-a-lago-showdown-1672661/"
+    }
+   ],
+   "location": {
+    "label": "Washington, D.C., USA",
+    "shortLabel": "Washington, D.C.",
+    "lat": 38.9072,
+    "lng": -77.0369
+   },
+   "featured": false,
+   "image": "https://i.dailymail.com/1s/2026/12/24/18/113271527-0-image-m-16_1798137464426.jpg",
+   "imageAlt": "John Ratcliffe Threatens to ‘Destroy’ Bill Pulte",
+   "imageCredit": "Daily Mail"
+  },
+  {
+   "id": "tankers-collide-off-koreas-southwestern-coast-causing",
+   "topic": "world",
+   "source": "The Korea Times",
+   "time": "25 Dec",
+   "url": "https://www.koreatimes.co.kr/southkorea/society/20261225/2-tankers-collide-off-s-koreas-southwestern-coast-causing-oil-spill?utm_source=rss",
+   "headline": "Two tankers collide off Korea's southwestern coast, causing oil spill",
+   "summary": "Two tankers collided off Jindo in southwestern Korea on Friday, spilling bunker fuel into the sea according to officials.",
+   "points": [],
+   "publishedLabel": "25 Dec 2026",
+   "article": [
+    "Two tankers collided off Jindo in southwestern Korea on Friday, spilling bunker fuel into the sea according to officials. The chemical tanker had 17 crew members and the petroleum tanker 18, all unharmed in the collision, officials reported. Both vessels have dropped anchor; a fuel tank on the product tanker’s port side ruptured, releasing heavy fuel oil into the sea.",
+    "Strong winds and high waves hindered South Korea’s oil spill response on Friday after two tankers collided off the southwest coast, with authorities still uncertain about the volume of oil leaked."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-25T06:35:29+00:00",
+   "articleSources": [
+    {
+     "name": "The Korea Times",
+     "url": "https://www.koreatimes.co.kr/southkorea/society/20261225/2-tankers-collide-off-s-koreas-southwestern-coast-causing-oil-spill?utm_source=rss"
+    },
+    {
+     "name": "KFGO - 790 AM - Fargo",
+     "url": "https://kfgo.com/2026/12/24/south-korea-battles-oil-spill-in-rough-seas-after-tankers-collide/"
+    }
+   ],
+   "location": {
+    "label": "New Delhi, India",
+    "shortLabel": "India",
+    "lat": 28.6139,
+    "lng": 77.209
+   },
+   "featured": false,
+   "image": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-159866,resizemode-75,msid-137016740/nri/latest-updates/two-indian-seafarers-missing-after-oil-tanker-hit-by-projectile-off-oman-3-injured.jpg",
+   "imageAlt": "Two tankers collide off Korea's southwestern coast, causing oil spill",
+   "imageCredit": "Economic Times"
+  },
+  {
+   "id": "judge-orders-ice-reveal-locations-detainees-final",
+   "topic": "world",
+   "source": "MyNorthwest",
+   "time": "24 Dec",
+   "url": "https://mynorthwest.com/national/a-judge-orders-ice-to-restore-detainee-locations-after-immigrants-disappeared-from-online-tracker/4315875",
+   "headline": "Judge orders ICE to reveal locations of detainees with final deportation orders",
+   "summary": "A federal judge in Massachusetts blocked ICE’s unannounced policy shift that removed detainees with final deportation orders from the online locator system.",
+   "points": [],
+   "publishedLabel": "24 Dec 2026",
+   "article": [
+    "A federal judge in Massachusetts blocked ICE’s unannounced policy shift that removed detainees with final deportation orders from the online locator system. The court order remains in effect as the legal challenge progresses through the federal judiciary. Legal advocates argued the policy hindered access to detainees, violating the constitutional right to challenge deportation orders.",
+    "ICE abruptly ceased reporting detainee locations in September, prompting a judge to order the agency to disclose where those subject to final removal are being held. Judge Allison D. Burroughs ordered the government to stop the unannounced policy that made it harder for lawyers and family members to locate detained individuals."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-25T06:37:53+00:00",
+   "articleSources": [
+    {
+     "name": "MyNorthwest",
+     "url": "https://mynorthwest.com/national/a-judge-orders-ice-to-restore-detainee-locations-after-immigrants-disappeared-from-online-tracker/4315875"
+    },
+    {
+     "name": "The Guardian US",
+     "url": "https://www.theguardian.com/us-news/2026/dec/24/ice-detainee-location-final-removal"
+    }
+   ],
+   "location": {
+    "label": "Boston, Massachusetts, USA",
+    "shortLabel": "Boston",
+    "lat": 42.3601,
+    "lng": -71.0589
+   },
+   "featured": false,
+   "image": "https://i.abcnewsfe.com/a/dbd41fac-059a-4e20-bd33-aa98e74a438c/ice-agent-ap-jef-261224_1798142186767_hpMain_16x9.jpg?w=1600",
+   "imageAlt": "Judge orders ICE to reveal locations of detainees with final deportation orders",
+   "imageCredit": "ABC News (US)"
+  }
+ ],
+ "OUTLETS": {
+  "ITV News": "LR",
+  "RTÉ News": "C",
+  "Euronews": "LL",
+  "Times Higher Education": "NR",
+  "ScienceDaily": "S",
+  "EconoTimes": "NC",
+  "LHCb paper (arXiv)": "P",
+  "Bloomberg": "LL",
+  "TechCrunch": "LL",
+  "Latin Times": "LL",
+  "The Tech Portal": "NC",
+  "IBTimes UK": "LL",
+  "ONS (official statistics)": "P",
+  "Al Jazeera English": "LL",
+  "CNN": "LL",
+  "CBC News": "LL",
+  "PBS NewsHour": "LL",
+  "Truthout": "L",
+  "Gizmodo": "L",
+  "Archaeology Magazine": "NC",
+  "Sci.News": "NC",
+  "Axios": "LL",
+  "Reuters": "C",
+  "CBS News": "LR",
+  "CNBC": "LL",
+  "The Daily Beast": "L",
+  "Townhall": "R",
+  "City AM": "NR",
+  "Central Banking": "NC",
+  "Bank of England (speech)": "P",
+  "Ukrainska Pravda": "LL",
+  "TVP World": "NR",
+  "Euromaidan Press": "NC",
+  "Popular Science": "S",
+  "New Atlas": "S",
+  "SciTechDaily": "S",
+  "Quartz": "LL",
+  "Daily Voice": "NC",
+  "Portsmouth News": "NC",
+  "BusinessCloud": "NC",
+  "The Irish News": "LL",
+  "BMA (union statement)": "P",
+  "Phys.org": "S",
+  "Sky & Telescope": "S",
+  "IntoMobile": "NC",
+  "Tesla North": "NC",
+  "NewsBytes": "NC",
+  "Express & Star": "NR",
+  "BBC News": "LL",
+  "The Guardian": "LL",
+  "Sky News": "C",
+  "The Telegraph": "R",
+  "Daily Mail": "R",
+  "Financial Times": "C",
+  "The Economist": "C",
+  "France 24": "C",
+  "DW News": "LL",
+  "Politico Europe": "LL",
+  "NPR": "LL",
+  "The New York Times": "LL",
+  "Fox News": "R",
+  "South China Morning Post": "LL",
+  "Times of India": "LR",
+  "MercoPress": "LL",
+  "Nature News": "S",
+  "New Scientist": "S",
+  "The Verge": "LL",
+  "Ars Technica": "C",
+  "Wired": "LL",
+  "MarketWatch": "LR",
+  "ABC News Australia": "LL",
+  "Techmeme": "NR",
+  "End Time Headlines": "LR",
+  "Political Wire": "C",
+  "Hindustan Times": "LL",
+  "Investing.com": "C",
+  "7NEWS": "C",
+  "The Hill": "C",
+  "BleepingComputer": "C",
+  "WGN News": "C",
+  "WANE - Fort Wayne News": "C",
+  "WFLA - Tampa Bay": "C",
+  "NewsNation": "LR",
+  "Greek Reporter": "R",
+  "Breitbart": "R",
+  "Middle East Eye": "LL",
+  "KSTP-TV": "C",
+  "MyNorthwest": "LR",
+  "CityNews Toronto": "C",
+  "CityNews Edmonton": "C",
+  "CityNews Halifax": "C",
+  "CityNews Vancouver": "C",
+  "CityNews - Winnipeg": "C",
+  "CityNews Montreal": "C",
+  "CityNews Kitchener": "C",
+  "CityNews Ottawa": "C",
+  "CityNews Calgary": "C",
+  "Dallas Express": "R",
+  "Daily Caller": "R",
+  "WJW - Cleveland News": "C",
+  "Global News": "LL",
+  "KTLA": "C",
+  "Legal Insurrection": "R",
+  "The West Australian": "LR",
+  "NBC News": "LL",
+  "Citizen Free Press": "R",
+  "The Journal": "LL",
+  "Washington Post": "LL",
+  "RedState": "R",
+  "Washington Examiner": "LR",
+  "The Hindu": "LL",
+  "Hot Air": "R",
+  "ABC News (US)": "LL",
+  "Washington's Top News (WTOP)": "C",
+  "Scientific American": "S",
+  "Tom's Hardware": "NR",
+  "Simon Willison": "NR",
+  "Live Science": "S",
+  "The Wall Street Journal": "LR",
+  "SiliconANGLE": "NR",
+  "Decrypt": "NR",
+  "The Information": "C",
+  "Slashdot": "NR",
+  "Japan Times": "C",
+  "GB News": "R",
+  "The Decoder": "NR",
+  "The Globe and Mail": "LR",
+  "Engadget": "LL",
+  "Nottinghamshire Post": "C",
+  "Wales Online": "LL",
+  "Evening Standard": "LR",
+  "The Straits Times": "LR",
+  "Irish Mirror": "LL",
+  "E! News": "C",
+  "India Today": "LR",
+  "Sydney Morning Herald": "LL",
+  "The Age": "LL",
+  "KTTV - Fox 11 - Los Angeles": "C",
+  "KTVU Fox 2": "C",
+  "The Post Millennial": "R",
+  "KABC - Los Angeles News": "C",
+  "American Wire News": "R",
+  "BizPac Review": "R",
+  "Taipei Times": "LL",
+  "Fast Company": "LL",
+  "The Conversation UK": "C",
+  "HuffPost UK": "NR",
+  "Investors Business Daily": "R",
+  "Inc.com": "C",
+  "Slate": "L",
+  "Digital Trends": "C",
+  "Fox Business": "LR",
+  "The Citizen": "LR",
+  "Armstrong Economics": "R",
+  "Yorkshire Post": "C",
+  "Conservative Review": "R",
+  "WFLD - Fox 32 - Chicago": "C",
+  "Channel 4 News": "NR",
+  "Al-Monitor": "LL",
+  "NDTV": "LR",
+  "Military.com": "C",
+  "Euractiv": "LL",
+  "i News": "LL",
+  "CNA": "C",
+  "SOFREP": "LR",
+  "Defense One": "C",
+  "The Sun": "R",
+  "The US Sun": "R",
+  "The Express Tribune": "C",
+  "Irish Independent": "LR",
+  "Rappler": "LL",
+  "KFGO - 790 AM - Fargo": "LR",
+  "Daily Mirror": "LL",
+  "Off The Press": "R",
+  "Livemint": "C",
+  "MoneyWeek": "NR",
+  "Naked Capitalism": "LL",
+  "Jacobin": "L",
+  "Times of Malta": "C",
+  "The Local France": "LL",
+  "Dawn": "LL",
+  "Android Authority": "NR",
+  "9to5Mac": "NR",
+  "ZDNET": "C",
+  "CNET": "C",
+  "The Hacker News": "NR",
+  "Daily Express": "R",
+  "Belfast Live": "C",
+  "Metro": "LL",
+  "Belfast Telegraph": "NR",
+  "The Sun - Nigeria": "LR",
+  "Guido Fawkes": "R",
+  "The Herald": "LL",
+  "Manchester Evening News": "LL",
+  "Hello Magazine": "C",
+  "Birmingham Mail": "LL",
+  "The Week UK": "L",
+  "9to5Google": "NR",
+  "Mother Jones": "LL",
+  "MacRumors": "NR",
+  "The New American": "R",
+  "Inside Climate News": "LL",
+  "New York Observer": "LR",
+  "Space.com": "S",
+  "Eos": "NR",
+  "How-To Geek": "C",
+  "Oilprice.com": "C",
+  "Medical Xpress": "S",
+  "MarketBeat": "C",
+  "The Next Web": "LL",
+  "The Rio Times": "LR",
+  "CoinDesk": "NR",
+  "The Block": "NR",
+  "Nautilus": "S",
+  "Big Think": "C",
+  "Toledo Blade": "LR",
+  "Mexico News Daily": "LL",
+  "New York Post": "LR",
+  "The Jerusalem Post": "LR",
+  "Mongabay": "LL",
+  "RNZ": "C",
+  "US Top News and Analysis": "LL",
+  "Institute for Government": "P",
+  "Toronto Sun": "R",
+  "This is Money": "LR",
+  "Benzinga": "C",
+  "Kiplinger": "C",
+  "Haaretz": "L",
+  "Derbyshire Live": "C",
+  "DublinLive": "C",
+  "WITI - FOX 6 - Milwaukee": "C",
+  "Bristol Post": "C",
+  "WOFL Fox 35 Orlando": "C",
+  "PlymouthLive": "C",
+  "Latest Science News -- ScienceDaily": "S",
+  "ABC7 New York": "C",
+  "Cointelegraph": "NR",
+  "Forbes": "C",
+  "Freightwaves": "NR",
+  "ONS": "P",
+  "Retail Gazette": "NR",
+  "SecurityWeek": "NR",
+  "ABC7chicago.com": "C",
+  "Indian Express": "LL",
+  "Premium Times": "LL",
+  "UnHerd": "LR",
+  "Powerline": "R",
+  "Mashable": "L",
+  "PCWorld": "NR",
+  "Irish Sun": "R",
+  "Seeking Alpha": "LR",
+  "Money Crashers": "C",
+  "SomersetLive": "C",
+  "Liverpool Echo": "C",
+  "Hull Daily Mail": "C",
+  "North Wales Live": "C",
+  "Gloucestershire Live": "C",
+  "Leicester Mercury": "LR",
+  "Spiked Magazine": "R",
+  "Electrek": "LL",
+  "InsideEVs": "LL",
+  "Motley Fool UK": "NR",
+  "Economic Times": "LR",
+  "Business Insider": "LL",
+  "Resolution Foundation": "NR",
+  "VnExpress International": "NR",
+  "Scroll.in": "LL",
+  "Time": "LL",
+  "Grist": "LL",
+  "Daily Maverick": "C",
+  "Environment + Energy – The Conversation": "C",
+  "The Scotsman": "C",
+  "The Register": "C",
+  "Finextra": "C",
+  "Smithsonian Magazine": "S",
+  "Computer Weekly": "NR",
+  "Tech.eu": "NR",
+  "Page Six": "LR",
+  "WTVT - Fox 13 - Tampa Bay": "C",
+  "Interesting Engineering": "S",
+  "Newstalk ZB": "LR",
+  "Iran International": "NR",
+  "LeedsLive": "C",
+  "Pulse": "NR",
+  "Retail Dive": "C",
+  "WNYW - Fox 5 -New York": "C",
+  "Mental Floss": "C",
+  "WPIX 11": "C",
+  "Winnipeg Free Press": "C",
+  "Las Vegas Review Journal": "LR",
+  "Colorado Springs Gazette": "LR",
+  "Manchester Union leader": "LR",
+  "KUSI-TV": "C",
+  "TechRadar": "NR",
+  "WTTG - Fox 5 - DC": "C",
+  "The Federalist": "R",
+  "Twitchy": "R",
+  "Bearing Arms": "R",
+  "Fortune": "LR",
+  "Newsweek": "LR",
+  "GeekWire": "C",
+  "The Guardian US": "LL",
+  "American Council on Science and Health (ACSH)": "LR",
+  "KSAZ - Fox 10 Phoenix": "C",
+  "Stoke-On-Trent Live": "C",
+  "Universe Today": "S",
+  "Irish Examiner": "LL",
+  "The Bulwark": "LR",
+  "The Conversation": "C",
+  "Hacker News": "C",
+  "MakeUseOf": "C",
+  "Newsbusters": "R",
+  "Organiser": "R",
+  "The Record": "NR",
+  "Glasgow Live": "C",
+  "Villages-News": "LR",
+  "KDFW - Fox 4 - Dallas-Fort Worth": "C",
+  "Williamsport Sun-Gazette": "LR",
+  "Jewish News Syndicate": "LR",
+  "Independent Online": "C",
+  "GOV.UK": "P",
+  "Bangkok Post": "LR",
+  "WAGA - Fox 5 - Atlanta": "C",
+  "We Got This Covered": "C",
+  "Yonhap": "NR",
+  "B92": "R",
+  "Philippine Daily Inquirer": "LL",
+  "Denver Gazette": "LR",
+  "Nation (Kenya)": "LL",
+  "Press Gazette": "C",
+  "Christian Science Monitor": "C",
+  "Politico": "LL",
+  "Politics.co.uk": "LL",
+  "Edinburgh Live": "C",
+  "Marginal Revolution": "LR",
+  "MyLondon": "C",
+  "Carbon Brief": "S",
+  "404 Media": "LL",
+  "Visual Capitalist": "C",
+  "ScienceAlert": "S",
+  "Science News": "S",
+  "New Statesman": "L",
+  "Reason": "LR",
+  "Popular Mechanics": "S",
+  "Foreign Affairs": "C",
+  "STAT": "LL",
+  "Android Police": "NR",
+  "The New Yorker": "L",
+  "The Atlantic": "LL",
+  "WJBK - Fox 2 - Detroit": "C",
+  "The Pour Over": "LR",
+  "Novaya Gazeta Europe": "NR",
+  "ConservativeHome": "LR",
+  "NHS England": "P",
+  "Nursing Times": "NR",
+  "American Institute for Economic Research": "LR",
+  "Physics World": "NR",
+  "cybersecurity | TechCrunch": "LL",
+  "Western Standard": "R",
+  "Construction News": "NR",
+  "Wolf Street": "C",
+  "Supply Chain Dive": "C",
+  "Sifted": "NR",
+  "The Jewish Press": "LR",
+  "Modern Retail": "NR",
+  "News - Cryptonews": "C",
+  "The Korea Times": "LL",
+  "UKHSA": "P",
+  "China Digital Times": "LR",
+  "IndieWire": "C",
+  "Byline Times": "LL",
+  "Full Fact": "C",
+  "Krebs on Security": "NR",
+  "Gript.ie": "R",
+  "NASA": "P"
+ },
+ "QUESTIONABLE": [
+  "Breitbart",
+  "Economic Times",
+  "Fox News",
+  "GB News",
+  "Hindustan Times",
+  "NDTV",
+  "The Federalist"
+ ],
+ "COVERAGE": {
+  "teenage-pedestrian-dies-being-hit-marked-police": [
+   [
+    "Evening Standard",
+    "24 Dec",
+    "https://www.standard.co.uk/news/crime/woman-killed-hit-and-run-south-london-met-police-croydon-shakera-donegan-b1310177.html",
+    "First picture of woman killed in hit-and-run crash in south London as police hunt driver"
+   ],
+   [
+    "Daily Mirror",
+    "24 Dec",
+    "https://www.mirror.co.uk/news/uk-news/police-car-kills-man-bromley-38011700",
+    "Teenager dies after being hit by police car hours before Christmas Eve"
+   ],
+   [
+    "The Sun",
+    "24 Dec",
+    "https://www.thesun.co.uk/news/41501887/teen-pedestrian-dies-police-car-crash/",
+    "Tragedy as pedestrian, 18, dies after being struck by police car responding to emergency call with blue lights"
+   ],
+   [
+    "BBC News",
+    "24 Dec",
+    "https://www.bbc.co.uk/news/articles/c9zrr70p0dxvo?at_medium=RSS&at_campaign=rss",
+    "Man, 18, dies after being hit by police car"
+   ],
+   [
+    "Metro",
+    "24 Dec",
+    "https://metro.co.uk/2026/12/24/teenager-18-hit-killed-police-car-hours-christmas-eve-29863103/",
+    "Teenager, 18, hit and killed by police car hours before Christmas Eve"
+   ],
+   [
+    "The Guardian",
+    "24 Dec",
+    "https://www.theguardian.com/uk-news/2026/dec/24/pedestrian-18-dies-after-being-hit-by-marked-police-car-in-south-london",
+    "Pedestrian, 18, dies after being hit by marked police car in south London"
+   ],
+   [
+    "Manchester Evening News",
+    "24 Dec",
+    "https://www.manchestereveningnews.co.uk/news/uk-news/teenage-pedestrian-dies-after-being-35104460",
+    "Teenage pedestrian dies after being hit by police car hours before Christmas Eve"
+   ],
+   [
+    "Daily Mail",
+    "24 Dec",
+    "https://www.dailymail.com/news/article-16393331/Teenager-killed-police-car-emergency-London.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+    "Teenager, 18, is killed after being hit by a police car 'rushing to an emergency' in London"
+   ],
+   [
+    "GB News",
+    "25 Dec",
+    "https://www.gbnews.com/news/london-news-teenage-pedestrian-dies-hit-metropolitan-police-car",
+    "Teenage pedestrian dies after being hit by Metropolitan Police car"
+   ]
+  ],
+  "ex-defence-secretary-ben-wallace-bizarrely-charged": [
+   [
+    "Sky News",
+    "24 Dec",
+    "https://news.sky.com/story/sir-ben-wallace-says-he-was-summoned-to-appear-in-a-russian-court-today-on-terrorism-charges-13627177",
+    "Former defence secretary says he was summoned to appear in a Russian court on terrorism charges"
+   ],
+   [
+    "The Guardian",
+    "24 Dec",
+    "https://www.theguardian.com/uk-news/2026/dec/24/russia-summons-former-uk-defence-secretary-ben-wallace-to-military-court",
+    "Russia summons former UK defence secretary Ben Wallace to military court"
+   ],
+   [
+    "Daily Mirror",
+    "24 Dec",
+    "https://www.mirror.co.uk/news/politics/vladimir-putin-ben-wallace-terrorism-38009852",
+    "Putin blasted as ex-UK minister summoned to Russian court on terrorism charge"
+   ],
+   [
+    "GB News",
+    "24 Dec",
+    "https://www.gbnews.com/politics/vladimir-putin-charges-defence-secretary-sir-ben-wallace-terrorism",
+    "Vladimir Putin 'charges former defence secretary Sir Ben Wallace with terrorism'"
+   ],
+   [
+    "Financial Times",
+    "24 Dec",
+    "https://www.ft.com/content/900c0e89-e095-4477-be4b-9501f0d013c0?syn-25a6b1a6=1",
+    "Ben Wallace charged with terrorism by Russian military court"
+   ],
+   [
+    "Daily Mail",
+    "24 Dec",
+    "https://www.dailymail.com/news/article-16392143/Former-defence-secretary-Ben-Wallace-charged-terrorism-Russia.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+    "Former defence secretary Sir Ben Wallace 'is charged with terrorism by Russia'"
+   ],
+   [
+    "The Sun",
+    "24 Dec",
+    "https://www.thesun.co.uk/news/41502066/ben-wallace-charged-terrorism-russia/",
+    "Ex-defence secretary Ben Wallace is bizarrely charged with terrorism by Russian court"
+   ],
+   [
+    "The US Sun",
+    "24 Dec",
+    "https://www.the-sun.com/news/17494323/ben-wallace-charged-terrorism-russia/",
+    "Ex-defence secretary Ben Wallace is bizarrely charged with terrorism by Russian court"
+   ]
+  ],
+  "israeli-pm-eisenkot-speaks-top-democrats-jeffries": [
+   [
+    "The Hill",
+    "24 Dec",
+    "https://thehill.com/homenews/house/6301609-jeffries-slams-trump-weapons-transfer/",
+    "Jeffries speaks with Israel’s Eisenkot following criticism of weapons transfers"
+   ],
+   [
+    "Haaretz",
+    "24 Dec",
+    "https://www.haaretz.com/us-news/2026-12-24/ty-article/.premium/eisenkot-speaks-with-house-democratic-leader-jeffries-amid-rift-over-israel/000001a2-a9a9-df37-aff6-bbbb072a0000",
+    "Eisenkot speaks with Democratic leaders Jeffries, Schumer amid rift over Israel"
+   ],
+   [
+    "Jewish News Syndicate",
+    "24 Dec",
+    "https://www.jns.org/news/u-s-news/jeffries-eisenkot-discuss-gaza-hamas-in-first-phone-call",
+    "Jeffries, Eisenkot discuss Gaza, Hamas in first phone call"
+   ],
+   [
+    "The Jerusalem Post",
+    "24 Dec",
+    "https://www.jpost.com/israel-news/article-919332",
+    "After Trump meeting, Eisenkot, Lapid speak with Jeffries, Schumer to rebuild ties with US Democrats"
+   ],
+   [
+    "KFGO - 790 AM - Fargo",
+    "25 Dec",
+    "https://kfgo.com/2026/12/24/israeli-pm-eisenkot-speaks-with-top-democrats-jeffries-schumer-to-reset-ties/",
+    "Israeli PM Eisenkot speaks with top Democrats Jeffries, Schumer to reset ties"
+   ],
+   [
+    "The Straits Times",
+    "25 Dec",
+    "https://www.straitstimes.com/world/united-states/israeli-pm-eisenkot-speaks-with-top-democrats-jeffries-schumer-to-reset-ties",
+    "Israeli PM Eisenkot speaks with top Democrats Jeffries, Schumer to reset ties"
+   ],
+   [
+    "Al Jazeera English",
+    "25 Dec",
+    "https://www.aljazeera.com/news/2026/12/25/eisenkot-talks-with-top-us-democrats-seeks-broad-support-for-israel?traffic_source=rss",
+    "Eisenkot talks with top US Democrats, seeks ‘broad’ support for Israel"
+   ],
+   [
+    "Al-Monitor",
+    "25 Dec",
+    "https://www.al-monitor.com/originals/2026/12/israeli-pm-eisenkot-speaks-top-democrats-jeffries-schumer-reset-ties",
+    "Israeli PM Eisenkot speaks with top Democrats Jeffries, Schumer to reset ties"
+   ],
+   [
+    "CNBC",
+    "25 Dec",
+    "https://www.cnbc.com/2026/12/25/israeli-pm-eisenkot-speaks-with-top-democrats-jeffries-schumer-to-reset-ties.html",
+    "Israeli PM Eisenkot speaks with top Democrats Jeffries, Schumer to reset ties"
+   ]
+  ],
+  "military-support-immigration-enforcement-planes-national-guard": [
+   [
+    "KSTP-TV",
+    "24 Dec",
+    "https://kstp.com/politics/us-military-will-support-immigration-enforcement-with-planes-and-national-guard-troops-memos-say/",
+    "US military will support immigration enforcement with planes and National Guard troops, memos say"
+   ],
+   [
+    "MyNorthwest",
+    "24 Dec",
+    "https://mynorthwest.com/national/us-military-will-support-immigration-enforcement-with-planes-and-national-guard-troops-memos-say/4315857",
+    "US military will support immigration enforcement with planes and National Guard troops, memos say"
+   ],
+   [
+    "Hindustan Times",
+    "24 Dec",
+    "https://www.hindustantimes.com/world-news/us-news/us-military-will-support-immigration-enforcement-with-planes-and-national-guard-troops-memos-say-101798143486650.html",
+    "US military will support immigration enforcement with planes and National Guard troops, memos say"
+   ],
+   [
+    "KUSI-TV",
+    "24 Dec",
+    "https://fox5sandiego.com/news/politics/ap-politics/ap-us-military-will-support-immigration-enforcement-with-planes-and-national-guard-troops-memos-say/",
+    "US military will support immigration enforcement with planes and National Guard troops, memos say"
+   ],
+   [
+    "PBS NewsHour",
+    "24 Dec",
+    "https://www.pbs.org/newshour/nation/u-s-military-will-support-immigration-enforcement-with-planes-and-national-guard-troops-ap-reports",
+    "U.S. military will support immigration enforcement with planes and National Guard troops, AP reports"
+   ],
+   [
+    "Military.com",
+    "24 Dec",
+    "https://www.military.com/us-military-will-support-immigration-enforcement-with-planes-and-national-guard-troops-memos-say",
+    "US Military Will Support Immigration Enforcement With Planes and National Guard Troops, Memos Say"
+   ],
+   [
+    "The Guardian",
+    "24 Dec",
+    "https://www.theguardian.com/us-news/2026/dec/24/hegseth-pentagon-support-for-ice-deportation-flights",
+    "Hegseth reportedly approves Pentagon support for ICE deportation flights"
+   ],
+   [
+    "Williamsport Sun-Gazette",
+    "25 Dec",
+    "https://www.sungazette.com/uncategorized/2026/12/us-military-will-support-immigration-enforcement-with-planes-and-national-guard-troops-memos-say/",
+    "US military will support immigration enforcement with planes and National Guard troops, memos say"
+   ]
+  ],
+  "u-intelligence-finds-nvidia-chips-iranian-drones": [
+   [
+    "Citizen Free Press",
+    "23 Dec",
+    "https://citizenfreepress.com/breaking/nvidia-chips-found-inside-iranian-drones-used-to-attack-u-s-soldiers/",
+    "Nvidia chips found inside Iranian drones used to attack U.S. soldiers."
+   ],
+   [
+    "CBS News",
+    "23 Dec",
+    "https://www.cbsnews.com/news/china-pursuit-nvidia-chips-corporate-filings-reveal/",
+    "China's pursuit of Nvidia chips hid in plain sight, filings reveal"
+   ],
+   [
+    "Haaretz",
+    "23 Dec",
+    "https://www.haaretz.com/middle-east-news/2026-12-23/ty-article/.premium/iran-reportedly-used-nvidia-chips-to-attack-u-s-targets/000001a2-a2fa-da91-afeb-eaffc6b50000",
+    "Iran reportedly used Nvidia chips to attack U.S. targets"
+   ],
+   [
+    "BizPac Review",
+    "23 Dec",
+    "https://www.bizpacreview.com/2026/12/23/nvidia-chips-reportedly-found-in-iranian-drones-that-targeted-american-troops-in-middle-east-1672552/",
+    "Nvidia chips reportedly found in Iranian drones that targeted American troops in Middle East"
+   ],
+   [
+    "Political Wire",
+    "23 Dec",
+    "https://politicalwire.com/2026/12/23/u-s-chips-powered-iranian-drones/",
+    "U.S. Chips Powered Iranian Drones"
+   ],
+   [
+    "The Hill",
+    "23 Dec",
+    "https://thehill.com/policy/international/6300015-iranian-drones-used-nvidia-ai-chips/",
+    "Iranian drones targeting US forces in Middle East contained Nvidia chips: Report"
+   ],
+   [
+    "Slashdot",
+    "24 Dec",
+    "https://hardware.slashdot.org/story/26/12/23/2141247/nvidia-chips-found-in-iranian-drone-that-attacked-us-soldiers-report-says?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+    "Nvidia Chips Found in Iranian Drone That Attacked US Soldiers, Report Says"
+   ],
+   [
+    "NewsNation",
+    "24 Dec",
+    "https://www.newsnationnow.com/politics/iranian-drones-targeting-us-forces-contained-nvidia-chips-report/",
+    "Iranian drones targeting US forces contained Nvidia chips: Report"
+   ],
+   [
+    "The Jerusalem Post",
+    "24 Dec",
+    "https://www.jpost.com/international/article-919334",
+    "Trump downplays discovery of Nvidia chips in Iranian drones, renews threat against Tehran"
+   ]
+  ],
+  "tankers-collide-off-koreas-southwestern-coast-causing": [
+   [
+    "Economic Times",
+    "24 Dec",
+    "https://economictimes.indiatimes.com/nri/latest-updates/two-indian-seafarers-missing-after-oil-tanker-hit-by-projectile-off-oman-3-injured/articleshow/137016740.cms",
+    "Oman tanker attack leaves 2 Indian sailors missing"
+   ],
+   [
+    "NDTV",
+    "24 Dec",
+    "https://www.ndtv.com/world-news/2-indian-sailors-missing-after-projectile-strike-on-tanker-in-gulf-of-oman-12509292#publisher=newsstand",
+    "2 Indian Sailors Missing After Projectile Strike On Tanker In Gulf of Oman"
+   ],
+   [
+    "The Straits Times",
+    "24 Dec",
+    "https://www.straitstimes.com/world/middle-east/two-indian-sailors-missing-after-tanker-struck-off-oman",
+    "Two Indian sailors missing after tanker struck off Oman"
+   ],
+   [
+    "Yonhap",
+    "25 Dec",
+    "https://en.yna.co.kr/view/AEN20261225001200315",
+    "2 tankers collide off S. Korea's southwestern coast, causing oil spill"
+   ],
+   [
+    "KFGO - 790 AM - Fargo",
+    "25 Dec",
+    "https://kfgo.com/2026/12/24/south-korea-battles-oil-spill-in-rough-seas-after-tankers-collide/",
+    "South Korea battles oil spill in rough seas after tankers collide"
+   ],
+   [
+    "The Korea Times",
+    "25 Dec",
+    "https://www.koreatimes.co.kr/southkorea/society/20261225/2-tankers-collide-off-s-koreas-southwestern-coast-causing-oil-spill?utm_source=rss",
+    "2 tankers collide off Korea's southwestern coast, causing oil spill"
+   ]
+  ],
+  "judge-orders-ice-reveal-locations-detainees-final": [
+   [
+    "ABC News (US)",
+    "24 Dec",
+    "https://abcnews.com/US/administration-restore-names-ice-detainees-disappeared-database-judge/story?id=139172571",
+    "Administration must restore names of ICE detainees that 'disappeared' from database"
+   ],
+   [
+    "MyNorthwest",
+    "24 Dec",
+    "https://mynorthwest.com/national/a-judge-orders-ice-to-restore-detainee-locations-after-immigrants-disappeared-from-online-tracker/4315875",
+    "A judge orders ICE to restore detainee locations after immigrants ‘disappeared’ from online tracker"
+   ],
+   [
+    "Hindustan Times",
+    "24 Dec",
+    "https://www.hindustantimes.com/world-news/us-news/a-judge-orders-ice-to-restore-detainee-locations-after-immigrants-disappeared-from-online-tracker-101798148224579.html",
+    "A judge orders ICE to restore detainee locations after immigrants 'disappeared' from online tracker"
+   ],
+   [
+    "PBS NewsHour",
+    "24 Dec",
+    "https://www.pbs.org/newshour/nation/judge-orders-ice-to-restore-detainee-locations-after-immigrants-vanished-from-online-tracker",
+    "Judge orders ICE to restore detainee locations after immigrants vanished from online tracker"
+   ],
+   [
+    "The Guardian US",
+    "25 Dec",
+    "https://www.theguardian.com/us-news/2026/dec/24/ice-detainee-location-final-removal",
+    "ICE must disclose location of detainees subject to final removal, judge rules"
+   ]
+  ],
+  "russia-ukraine-accuse-each-other-violating-christmas": [
+   [
+    "Euractiv",
+    "23 Dec",
+    "https://www.rapporteur.com/news/zelenskyy-slams-russian-attacks-hours-before-christmas-ceasefire/",
+    "Zelenskyy slams Russian attacks hours before Christmas ceasefire"
+   ],
+   [
+    "DW News",
+    "23 Dec",
+    "https://www.dw.com/en/could-russia-ukraine-christmas-truce-lead-to-a-longer-ceasefire/a-80281193?maca=en-rss-en-world-4025-xml-mrss",
+    "Could Russia-Ukraine Christmas truce lead to a longer ceasefire?"
+   ],
+   [
+    "Fox News",
+    "23 Dec",
+    "https://www.foxnews.com/world/russian-missiles-kill-civilians-ukraine-hours-before-holiday-ceasefire",
+    "Russian missiles kill civilians in Ukraine hours before holiday ceasefire"
+   ],
+   [
+    "Washington Post",
+    "23 Dec",
+    "https://www.washingtonpost.com/world/2026/12/23/russian-drones-missiles-hit-ukraine-hours-before-holiday-ceasefire/",
+    "Russian drones, missiles hit Ukraine in hours before holiday ceasefire"
+   ],
+   [
+    "The Hindu",
+    "23 Dec",
+    "https://www.thehindu.com/news/international/russian-attacks-kill-10-in-ukraine-hours-before-christmas-truce/article71847954.ece",
+    "Russian attacks kill 17 in Ukraine hours before Christmas truce"
+   ],
+   [
+    "Time",
+    "23 Dec",
+    "https://time.com/article/2026/12/23/deadly-strikes-russia-ukraine-cease-fire/",
+    "First Russia-Ukraine Christmas Ceasefire Comes Into Force After Deadly Strikes"
+   ],
+   [
+    "Channel 4 News",
+    "23 Dec",
+    "https://www.channel4.com/news/russia-rains-missiles-on-ukraine-ahead-of-christmas-ceasefire",
+    "Russia rains missiles on Ukraine ahead of ‘Christmas ceasefire’"
+   ],
+   [
+    "Axios",
+    "23 Dec",
+    "https://www.axios.com/2026/12/23/zelensky-warned-trump-russian-attack-ceasefire",
+    "Exclusive: Zelensky says he warned Trump hours before massive Russian attack"
+   ],
+   [
+    "Bloomberg",
+    "23 Dec",
+    "https://www.bloomberg.com/news/articles/2026-12-23/russia-and-ukraine-begin-rare-holiday-truce-as-peace-remains-elusive",
+    "Russia, Ukraine Hold Truce as Kremlin Downplays Longer Pause"
+   ],
+   [
+    "The Journal",
+    "23 Dec",
+    "https://www.thejournal.ie/russian-strikes-on-kyiv-2-7268540-Dec2026/",
+    "Christmas truce begins after day of heavy Russian strikes on Ukraine"
+   ],
+   [
+    "The Straits Times",
+    "23 Dec",
+    "https://www.straitstimes.com/world/europe/russian-missile-attacks-on-ukraine-kill-at-least-20-people-hours-before-christmas-ceasefire",
+    "Russian missile attacks on Ukraine kill at least 20 people, hours before Christmas ceasefire"
+   ],
+   [
+    "Sky News",
+    "23 Dec",
+    "https://news.sky.com/story/two-day-ukraine-russia-ceasefire-begins-as-both-sides-warn-they-will-respond-to-violations-13627170",
+    "Two-day Ukraine-Russia ceasefire begins - as both sides warn they will 'respond' to violations"
+   ],
+   [
+    "PBS NewsHour",
+    "23 Dec",
+    "https://www.pbs.org/newshour/show/russia-bombards-ukraine-ahead-of-christmas-ceasefire",
+    "Russia bombards Ukraine ahead of Christmas ceasefire"
+   ],
+   [
+    "CBS News",
+    "24 Dec",
+    "https://www.cbsnews.com/video/ukraine-russia-christmas-ceasefire-takes-effect-despite-deadly-parting-shot-russia/",
+    "Ukraine-Russia Christmas ceasefire takes effect, despite deadly parting shot from Russia"
+   ],
+   [
+    "RTÉ News",
+    "24 Dec",
+    "https://www.rte.ie/news/ukraine/2026/1224/1603975-ukraine-russia/",
+    "Ukraine, Russia say truce holding despite violations"
+   ],
+   [
+    "7NEWS",
+    "24 Dec",
+    "https://7news.com.au/news/conflict/russian-missile-barrage-on-eve-of-christmas-ceasefire-kills-17-in-ukraine-c-23338429",
+    "Russian missile barrage on eve of Christmas ceasefire kills 17 in Ukraine"
+   ],
+   [
+    "Political Wire",
+    "24 Dec",
+    "https://politicalwire.com/2026/12/23/zelensky-warned-trump-hours-before-russian-attack/",
+    "Zelensky Warned Trump Hours Before Russian Attack"
+   ],
+   [
+    "The Hill",
+    "24 Dec",
+    "https://thehill.com/policy/international/6300825-trump-administration-commemorate-ceasefire/",
+    "Trump, Kushner, Witkoff commemorate start of first Russia-Ukraine holiday ceasefire"
+   ],
+   [
+    "HuffPost UK",
+    "24 Dec",
+    "https://www.huffingtonpost.co.uk/entry/trump-slammed-christmas-message-russia-bombs-ukraine_uk_6b2cc025e4b0a3316b85d01e",
+    "'Completely Delusional': Trump Slammed Over 'Merry Christmas' Message After Russia Bombs Ukraine"
+   ],
+   [
+    "The New York Times",
+    "24 Dec",
+    "https://www.nytimes.com/2026/12/23/world/europe/ukraine-kyiv-zaporizhzhia-russia-ceasefire.html",
+    "Russia Attacks Ukraine Ahead of Christmas Truce"
+   ],
+   [
+    "Hindustan Times",
+    "24 Dec",
+    "https://www.hindustantimes.com/world-news/russia-and-ukraine-begin-rare-holiday-truce-as-peace-remains-elusive-101798105296037.html",
+    "Russia and Ukraine begin rare holiday truce as peace remains elusive"
+   ],
+   [
+    "France 24",
+    "24 Dec",
+    "https://www.france24.com/en/video/20261224-ukraine-christmas-ceasefire-begins-after-deadly-russian-attacks",
+    "Ukraine: Christmas ceasefire begins after deadly Russian attacks"
+   ],
+   [
+    "NPR",
+    "24 Dec",
+    "https://www.npr.org/2026/12/24/g-s1-161032/up-first-newsletter-holiday-travel-disruptions-economy-ukraine-russia-ceasefires",
+    "Holiday travel faces major chaos. And, temporary ceasefire begins in Ukraine, Russia"
+   ],
+   [
+    "Evening Standard",
+    "24 Dec",
+    "https://www.standard.co.uk/news/politics/ukraine-volodymyr-zelensky-donald-trump-european-andy-burnham-b1310134.html",
+    "Ukraine Christmas ceasefire chance for lasting peace, say European leaders"
+   ],
+   [
+    "Breitbart",
+    "24 Dec",
+    "https://www.breitbart.com/europe/2026/12/24/ukraine-and-russia-trade-accusations-of-violating-christmas-ceasefire/",
+    "Ukraine and Russia Trade Accusations of Violating Christmas Ceasefire"
+   ],
+   [
+    "The Local France",
+    "24 Dec",
+    "https://www.thelocal.fr/20261224/european-powers-call-to-extend-ukraine-christmas-truce",
+    "European powers call to extend Ukraine Christmas truce"
+   ],
+   [
+    "Ukrainska Pravda",
+    "24 Dec",
+    "https://www.pravda.com.ua/eng/news/2026/12/24/8069304/",
+    "Ukraine's General Staff records over 100 ceasefire violations by Russia"
+   ],
+   [
+    "The Sun",
+    "24 Dec",
+    "https://www.thesun.co.uk/news/41500088/putin-accused-killing-civilians-ukraine-attacks/",
+    "Putin accused of killing civilians as tyrant launches fresh attacks on Ukraine within hours of Trump’s Xmas ceasefire"
+   ],
+   [
+    "Financial Times",
+    "24 Dec",
+    "https://www.ft.com/content/354a790d-58e5-4005-a0dc-b43c4704367c?syn-25a6b1a6=1",
+    "Russia and Ukraine largely observe holiday ceasefire"
+   ],
+   [
+    "The Guardian",
+    "24 Dec",
+    "https://www.theguardian.com/world/live/2026/dec/24/europe-ukraine-russia-christmas-ceasefire-zelenskyy-putin-latest-news-updates",
+    "Russia has violated Christmas ceasefire but most parts are ‘calm’, says Zelenskyy – as it happened"
+   ],
+   [
+    "The West Australian",
+    "24 Dec",
+    "https://thewest.com.au/news/conflict/russia-ukraine-accuse-each-other-of-violating-truce-c-23339839",
+    "Ukraine, Russia trade blame as Christmas truce begins"
+   ],
+   [
+    "Daily Mail",
+    "24 Dec",
+    "https://www.dailymail.com/news/article-16392947/Ukraine-Russia-accused-violating-Christmas-ceasefire-hours-commencing.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+    "Ukraine and Russia are both accused of violating Christmas ceasefire within hours of it commencing"
+   ],
+   [
+    "Citizen Free Press",
+    "24 Dec",
+    "https://citizenfreepress.com/breaking/russia-ukraine-ceasefire-begins/",
+    "Russia Ukraine ceasefire begins."
+   ],
+   [
+    "Daily Caller",
+    "24 Dec",
+    "https://dailycaller.com/2026/12/24/russia-ukraine-war-christmas-truce-trump",
+    "REPORT: Trump’s Christmas Truce Between Russia, Ukraine Crumbles Within Hours"
+   ],
+   [
+    "Military.com",
+    "24 Dec",
+    "https://www.military.com/russia-and-ukraine-accuse-each-other-of-violating-christmas-ceasefire",
+    "Russia and Ukraine Accuse Each Other of Violating Christmas Ceasefire"
+   ],
+   [
+    "Conservative Review",
+    "24 Dec",
+    "https://www.conservativereview.com/trump-brokers-christmas-truce-in-ukraine-2678840263.html",
+    "Trump brokers Christmas truce in Ukraine"
+   ],
+   [
+    "CNA",
+    "24 Dec",
+    "https://www.channelnewsasia.com/world/ukraine-and-russia-trade-blame-over-violations-christmas-truce-begins-6736511",
+    "Ukraine and Russia trade blame over violations as Christmas truce begins"
+   ],
+   [
+    "Daily Mirror",
+    "25 Dec",
+    "https://www.mirror.co.uk/news/world-news/russia-violates-ukraine-christmas-ceasefire-38012038",
+    "Russia 'violates' Ukraine Christmas ceasefire as Zelensky reveals deaths and injuries"
+   ],
+   [
+    "Japan Times",
+    "25 Dec",
+    "https://www.japantimes.co.jp/news/2026/12/25/world/ukraine-russia-christmas-truce/",
+    "Ukraine and Russia trade blame over violations as Christmas truce begins"
+   ],
+   [
+    "Washington's Top News (WTOP)",
+    "25 Dec",
+    "https://wtop.com/world/2026/12/a-us-brokered-christmas-truce-begins-between-russia-and-ukraine/",
+    "Russia and Ukraine accuse each other of violating Christmas ceasefire"
+   ],
+   [
+    "WGN News",
+    "25 Dec",
+    "https://wgntv.com/news/russia-ukraine-crisis/ap-a-us-brokered-christmas-truce-begins-between-russia-and-ukraine/",
+    "Russia and Ukraine accuse each other of violating Christmas ceasefire"
+   ],
+   [
+    "Dawn",
+    "25 Dec",
+    "https://www.dawn.com/news/2053605/ukraine-russia-accuse-each-other-of-violations-as-christmas-truce-begins",
+    "Ukraine, Russia accuse each other of violations as Christmas truce begins"
+   ],
+   [
+    "Al Jazeera English",
+    "25 Dec",
+    "https://www.aljazeera.com/video/newsfeed/2026/12/25/25-12-clip-trump-russia-ukraineceasefire?traffic_source=rss",
+    "Trump welcomes Russia-Ukraine Christmas ceasefire"
+   ],
+   [
+    "ABC7chicago.com",
+    "25 Dec",
+    "https://abc7chicago.com/story/ukraine-russia-both-allege-christmas-ceasefire-violations-truce-begins/20193196/",
+    "Ukraine, Russia both allege Christmas ceasefire violations as truce begins"
+   ],
+   [
+    "ABC7 New York",
+    "25 Dec",
+    "https://abc7ny.com/story/ukraine-russia-both-allege-christmas-ceasefire-violations-truce-begins/20193196/",
+    "Ukraine, Russia both allege Christmas ceasefire violations as truce begins"
+   ],
+   [
+    "KABC - Los Angeles News",
+    "25 Dec",
+    "https://abc7.com/story/ukraine-russia-both-allege-christmas-ceasefire-violations-truce-begins/20193196/",
+    "Ukraine, Russia both allege Christmas ceasefire violations as truce begins"
+   ],
+   [
+    "Sydney Morning Herald",
+    "25 Dec",
+    "https://www.smh.com.au/world/europe/pope-leo-prays-for-peace-of-christmas-as-ukraine-russia-truce-mostly-holds-20261225-p61os6.html?ref=rss&utm_medium=rss&utm_source=rss_feed",
+    "Pope Leo prays for ‘peace of Christmas’ as Ukraine-Russia truce mostly holds"
+   ],
+   [
+    "The Age",
+    "25 Dec",
+    "https://www.theage.com.au/world/europe/pope-leo-prays-for-peace-of-christmas-as-ukraine-russia-truce-mostly-holds-20261225-p61os6.html?ref=rss&utm_medium=rss&utm_source=rss_feed",
+    "Pope Leo prays for ‘peace of Christmas’ as Ukraine-Russia truce mostly holds"
+   ],
+   [
+    "BBC News",
+    "25 Dec",
+    "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss",
+    "Pope prays for 'peace of Christmas' as Ukraine and Russia truce holds"
+   ]
+  ],
+  "openais-altman-warns-ai-reached-turning-point": [
+   [
+    "The Information",
+    "23 Dec",
+    "https://www.theinformation.com/briefings/sam-altman-proposes-federal-agency-sets-limits-smart-ai-can",
+    "Sam Altman Proposes Federal Agency That Sets Limits on How Smart AI Can Be"
+   ],
+   [
+    "TechCrunch",
+    "23 Dec",
+    "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+    "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’"
+   ],
+   [
+    "SiliconANGLE",
+    "23 Dec",
+    "https://siliconangle.com/2026/12/23/sam-altman-wants-the-us-government-to-create-a-federal-agency-to-regulate-ai-systems/",
+    "OpenAI CEO Sam Altman wants US government to create federal agency to regulate AI systems"
+   ],
+   [
+    "Mashable",
+    "24 Dec",
+    "https://mashable.com/tech/altman-ai-models-smarter-than-people-calls-regulation",
+    "Altman says AI models now smarter than people in important ways, calls for regulation"
+   ],
+   [
+    "Daily Mail",
+    "24 Dec",
+    "https://www.dailymail.com/sciencetech/article-16392123/Sam-Altman-AI-smarter-humans-federal-agency.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+    "Sam Altman issues doomsday warning that AI has become smarter than humans in 'urgent moment' that requires federal intervention"
+   ],
+   [
+    "End Time Headlines",
+    "24 Dec",
+    "https://endtimeheadlines.org/2026/12/openai-ceo-says-ai-has-reached-a-turning-point-requiring-federal-intervention/",
+    "OpenAI CEO Says AI Has Reached a Turning Point Requiring Federal Intervention"
+   ],
+   [
+    "The Express Tribune",
+    "24 Dec",
+    "https://tribune.com.pk/story/2647219/openai-ceo-calls-for-federal-agency-to-regulate-most-powerful-ai-systems",
+    "OpenAI CEO calls for federal agency to regulate most powerful AI systems"
+   ],
+   [
+    "The Decoder",
+    "24 Dec",
+    "https://the-decoder.com/openai-is-pushing-for-a-federal-agency-to-oversee-the-worlds-most-powerful-ai/",
+    "OpenAI is pushing for a federal agency to oversee the world's most powerful AI"
+   ],
+   [
+    "MarketWatch",
+    "24 Dec",
+    "https://www.marketwatch.com/bulletins/redirect/go?g=5c2602c2-9158-4031-9c1a-3baf5a8b542e&mod=mw_rss_bulletins",
+    "AI is getting smarter than people, Sam Altman warns. His pitch: a new regulator."
+   ],
+   [
+    "Business Insider",
+    "24 Dec",
+    "https://www.businessinsider.com/openai-sam-altman-ai-federal-regulation-singularity-trump-dario-amodei-2026-12",
+    "Sam Altman says AI models ‘are now smarter than people’ and calls for ‘clear direction’ from the federal government"
+   ],
+   [
+    "CityNews Toronto",
+    "24 Dec",
+    "https://toronto.citynews.ca/2026/12/24/openais-altman-warns-ai-has-reached-a-turning-point-urges-stronger-federal-oversight/",
+    "OpenAI’s Altman warns AI has reached a turning point, urges stronger federal oversight"
+   ],
+   [
+    "CityNews Edmonton",
+    "24 Dec",
+    "https://edmonton.citynews.ca/2026/12/24/openais-altman-warns-ai-has-reached-a-turning-point-urges-stronger-federal-oversight/",
+    "OpenAI’s Altman warns AI has reached a turning point, urges stronger federal oversight"
+   ],
+   [
+    "CityNews Halifax",
+    "24 Dec",
+    "https://halifax.citynews.ca/2026/12/24/openais-altman-warns-ai-has-reached-a-turning-point-urges-stronger-federal-oversight/",
+    "OpenAI’s Altman warns AI has reached a turning point, urges stronger federal oversight"
+   ],
+   [
+    "CityNews - Winnipeg",
+    "24 Dec",
+    "https://winnipeg.citynews.ca/2026/12/24/openais-altman-warns-ai-has-reached-a-turning-point-urges-stronger-federal-oversight/",
+    "OpenAI’s Altman warns AI has reached a turning point, urges stronger federal oversight"
+   ],
+   [
+    "CityNews Montreal",
+    "24 Dec",
+    "https://montreal.citynews.ca/2026/12/24/openais-altman-warns-ai-has-reached-a-turning-point-urges-stronger-federal-oversight/",
+    "OpenAI’s Altman warns AI has reached a turning point, urges stronger federal oversight"
+   ],
+   [
+    "CityNews Kitchener",
+    "24 Dec",
+    "https://kitchener.citynews.ca/2026/12/24/openais-altman-warns-ai-has-reached-a-turning-point-urges-stronger-federal-oversight/",
+    "OpenAI’s Altman warns AI has reached a turning point, urges stronger federal oversight"
+   ],
+   [
+    "CityNews Ottawa",
+    "24 Dec",
+    "https://ottawa.citynews.ca/2026/12/24/openais-altman-warns-ai-has-reached-a-turning-point-urges-stronger-federal-oversight/",
+    "OpenAI’s Altman warns AI has reached a turning point, urges stronger federal oversight"
+   ],
+   [
+    "CityNews Calgary",
+    "24 Dec",
+    "https://calgary.citynews.ca/2026/12/24/openais-altman-warns-ai-has-reached-a-turning-point-urges-stronger-federal-oversight/",
+    "OpenAI’s Altman warns AI has reached a turning point, urges stronger federal oversight"
+   ],
+   [
+    "Belfast Telegraph",
+    "24 Dec",
+    "https://www.belfasttelegraph.co.uk/news/world-news/altman-warns-ai-has-reached-turning-point-that-needs-stronger-federal-oversight/a/166735036.html",
+    "Altman warns AI has reached turning point that needs stronger federal oversight"
+   ],
+   [
+    "The Guardian",
+    "24 Dec",
+    "https://www.theguardian.com/technology/2026/dec/24/openai-sam-altman-ai",
+    "‘This is an urgent moment’: OpenAI chief Sam Altman calls for greater AI oversight"
+   ],
+   [
+    "TechRadar",
+    "24 Dec",
+    "https://www.techradar.com/pro/this-is-an-urgent-moment-for-ai-openai-ceo-sam-altman-says-a-new-federal-agency-is-needed-to-help-regulate-ai-claims-security-requires-the-attention-of-the-federal-government",
+    "'This is an urgent moment for AI': OpenAI CEO Sam Altman says a new federal agency is needed to help regulate AI — claims security \"requires the attention of the federal government\""
+   ],
+   [
+    "Phys.org",
+    "24 Dec",
+    "https://techxplore.com/news/2026-12-openai-altman-ai-urges-stronger.html",
+    "OpenAI's Altman warns AI has reached a turning point, urges stronger federal oversight"
+   ],
+   [
+    "WJW - Cleveland News",
+    "24 Dec",
+    "https://fox8.com/news/openais-altman-warns-ai-has-reached-a-turning-point-urges-stronger-federal-oversight/",
+    "OpenAI's Altman warns AI has reached a turning point, urges stronger federal oversight"
+   ],
+   [
+    "ABC7chicago.com",
+    "24 Dec",
+    "https://abc7.com/post/openais-altman-warns-ai-has-reached-turning-point-urges-stronger-federal-oversight/20193715/",
+    "OpenAI's Altman warns AI has reached a turning point, urges stronger federal oversight"
+   ],
+   [
+    "Washington's Top News (WTOP)",
+    "25 Dec",
+    "https://wtop.com/national/2026/12/openais-altman-warns-ai-has-reached-a-turning-point-urges-stronger-federal-oversight/",
+    "OpenAI’s Altman warns AI has reached a turning point, urges stronger federal oversight"
+   ],
+   [
+    "Williamsport Sun-Gazette",
+    "25 Dec",
+    "https://www.sungazette.com/news/top-news/2026/12/openais-altman-warns-ai-has-reached-a-turning-point-urges-stronger-federal-oversight/",
+    "OpenAI’s Altman warns AI has reached a turning point, urges stronger federal oversight"
+   ],
+   [
+    "NDTV",
+    "25 Dec",
+    "https://www.ndtv.com/world-news/openai-sam-altman-urges-tougher-government-oversight-ai-smarter-than-people-12510642#publisher=newsstand",
+    "'AI Smarter Than People': Sam Altman Urges Tougher Government Oversight"
+   ],
+   [
+    "The Hindu",
+    "25 Dec",
+    "https://www.thehindu.com/news/international/openais-altman-warns-ai-reached-turning-point-urges-stronger-federal-oversight/article71855650.ece",
+    "OpenAI's Altman warns AI reached turning point, urges stronger federal oversight"
+   ]
+  ],
+  "dutch-court-bans-sales-meta-glasses-netherlands": [
+   [
+    "The Verge",
+    "23 Dec",
+    "https://www.theverge.com/tech/1061155/meta-glasslighting-privacy-bystander-facial-audio-redaction-smart-glasses",
+    "Meta is glasslighting me on smart glasses privacy"
+   ],
+   [
+    "Investors Business Daily",
+    "23 Dec",
+    "https://www.investors.com/news/technology/apple-stock-2027-preview-ai-advancements-siri-smart-glasses/",
+    "Apple Eyes AI Advancements, Smart Glasses In 2027"
+   ],
+   [
+    "RTÉ News",
+    "24 Dec",
+    "https://www.rte.ie/news/2026/1224/1603985-meta-dutch-ban/",
+    "Dutch court orders Meta to halt sales of smart glasses"
+   ],
+   [
+    "Hacker News",
+    "24 Dec",
+    "https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/",
+    "Dutch court orders Meta to halt sales of smart glasses in the Netherlands"
+   ],
+   [
+    "The West Australian",
+    "24 Dec",
+    "https://thewest.com.au/technology/dutch-court-orders-meta-to-halt-sales-of-smart-glasses-c-23339785",
+    "Dutch court orders Meta to halt sales of smart glasses"
+   ],
+   [
+    "KSTP-TV",
+    "24 Dec",
+    "https://kstp.com/ap-top-news/dutch-court-bans-sales-of-meta-glasses-in-the-netherlands-over-privacy-concerns/",
+    "Dutch court bans sales of Meta glasses in the Netherlands over privacy concerns"
+   ],
+   [
+    "MacRumors",
+    "24 Dec",
+    "https://www.macrumors.com/2026/12/24/dutch-court-halts-sales-meta-ray-ban-oakley/",
+    "Dutch Court Halts Sales of Meta Ray-Ban and Oakley Glasses"
+   ],
+   [
+    "Techmeme",
+    "24 Dec",
+    "https://www.techmeme.com/261224/p16#a261224p16",
+    "A Dutch court orders Meta to immediately halt sales of its smart glasses in the Netherlands, citing covert filming and privacy risks, or face €100K/day fines (Toby Sterling/Reuters)"
+   ],
+   [
+    "Engadget",
+    "24 Dec",
+    "https://www.engadget.com/2356193/the-netherlands-bans-sales-of-metas-smart-glasses-over-privacy-concerns/",
+    "The Netherlands bans sales of Meta's smart glasses over privacy concerns"
+   ],
+   [
+    "Bloomberg",
+    "24 Dec",
+    "https://www.bloomberg.com/news/articles/2026-12-24/meta-smart-glasses-banned-in-netherlands-over-privacy-concerns-my1k4dgu",
+    "Meta Smart Glasses Banned in Netherlands on Privacy Concerns"
+   ],
+   [
+    "The Straits Times",
+    "24 Dec",
+    "https://www.straitstimes.com/world/europe/dutch-court-orders-meta-to-halt-sales-of-smart-glasses-in-the-netherlands",
+    "Meta ordered to halt sales of smart glasses in the Netherlands"
+   ],
+   [
+    "9to5Mac",
+    "24 Dec",
+    "https://9to5mac.com/2026/12/24/smart-glasses-backlash-continues-with-ban-ahead-of-apple-glasses-launch/",
+    "Smart glasses backlash continues, with ban ahead of Apple Glasses launch"
+   ],
+   [
+    "Euractiv",
+    "24 Dec",
+    "https://www.rapporteur.com/news/dutch-court-bans-meta-smart-glasses-over-privacy-concerns/",
+    "Dutch court bans Meta smart glasses over privacy concerns"
+   ],
+   [
+    "TechCrunch",
+    "24 Dec",
+    "https://techcrunch.com/2026/12/24/dutch-court-bans-sale-of-meta-pervert-glasses-citing-public-privacy-risks/",
+    "Dutch court bans sale of Meta ‘pervert glasses,’ citing public privacy risks"
+   ],
+   [
+    "The Guardian",
+    "24 Dec",
+    "https://www.theguardian.com/technology/2026/dec/24/netherlands-dutch-court-bans-meta-smart-glasses-sales-privacy-concerns",
+    "Dutch court bans sale of Meta smart glasses over personal privacy concerns"
+   ],
+   [
+    "CNBC",
+    "24 Dec",
+    "https://www.cnbc.com/2026/12/24/dutch-court-meta-halt-sales-smart-glasses-netherlands.html",
+    "Meta ordered to halt sales of smart glasses in the Netherlands"
+   ],
+   [
+    "The Wall Street Journal",
+    "24 Dec",
+    "https://www.wsj.com/tech/meta-to-appeal-dutch-ban-on-smartglasses-sale-d8ea6c95?mod=pls_whats_news_us_business_f",
+    "Meta to Appeal Dutch Ban on Smartglasses Sale"
+   ],
+   [
+    "Citizen Free Press",
+    "24 Dec",
+    "https://citizenfreepress.com/breaking/zuckerberg-ordered-to-stop-selling-pervert-glasses-in-netherlands/",
+    "Zuckerberg pervert glasses banned in Netherlands."
+   ],
+   [
+    "BBC News",
+    "24 Dec",
+    "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
+    "Sale of Meta smart glasses banned in Netherlands"
+   ],
+   [
+    "Breitbart",
+    "24 Dec",
+    "https://www.breitbart.com/europe/2026/12/24/dutch-court-bans-sale-of-meta-glasses-over-privacy-concerns/",
+    "Dutch Court Bans Sale of Meta Glasses over Privacy Concerns"
+   ],
+   [
+    "PBS NewsHour",
+    "24 Dec",
+    "https://www.pbs.org/newshour/world/dutch-court-orders-immediate-ban-on-sale-of-meta-glasses-in-the-netherlands-over-privacy-concerns",
+    "Dutch court orders immediate ban on sale of Meta glasses in the Netherlands over privacy concerns"
+   ],
+   [
+    "ABC7chicago.com",
+    "24 Dec",
+    "https://abc7chicago.com/story/dutch-court-bans-meta-ray-ban-smart-glasses-netherlands-privacy-concerns/20193914/",
+    "Dutch court bans Meta Ray-Ban smart glasses in Netherlands over privacy concerns"
+   ],
+   [
+    "ABC7 New York",
+    "24 Dec",
+    "https://abc7ny.com/story/dutch-court-bans-meta-ray-ban-smart-glasses-netherlands-privacy-concerns/20193914/",
+    "Dutch court bans Meta Ray-Ban smart glasses in Netherlands over privacy concerns"
+   ],
+   [
+    "KABC - Los Angeles News",
+    "24 Dec",
+    "https://abc7.com/story/dutch-court-bans-meta-ray-ban-smart-glasses-netherlands-privacy-concerns/20193914/",
+    "Dutch court bans Meta Ray-Ban smart glasses in Netherlands over privacy concerns"
+   ],
+   [
+    "Digital Trends",
+    "24 Dec",
+    "https://www.digitaltrends.com/wearables/ray-ban-meta-smart-glasses-sales-ban-netherlands/",
+    "Meta’s ‘creep glasses’ just got hit with a nationwide sales ban in the Netherlands"
+   ],
+   [
+    "Independent Online",
+    "25 Dec",
+    "https://iol.co.za/news/world/2026-12-25-netherlands-bans-meta-smart-glasses-threatening-r19-million-a-day-fines/",
+    "Netherlands bans Meta smart glasses, threatening R1.9 million-a-day fines"
+   ],
+   [
+    "Williamsport Sun-Gazette",
+    "25 Dec",
+    "https://www.sungazette.com/news/international-news-apwire/2026/12/dutch-court-bans-sales-of-meta-glasses-in-the-netherlands-over-privacy-concerns/",
+    "Dutch court bans sales of Meta glasses in the Netherlands over privacy concerns"
+   ]
+  ],
+  "trump-assess-military-action-cuba-within-weeks": [
+   [
+    "Political Wire",
+    "23 Dec",
+    "https://politicalwire.com/2026/12/23/trump-downplays-immediate-cuba-operation/",
+    "Trump Downplays Immediate Cuba Operation"
+   ],
+   [
+    "ABC News (US)",
+    "23 Dec",
+    "https://abcnews.com/Politics/republican-senator-congress-authorize-military-action-cuba-amid/story?id=139148685",
+    "Republican senator says Congress would have to authorize military action against Cuba"
+   ],
+   [
+    "End Time Headlines",
+    "23 Dec",
+    "https://endtimeheadlines.org/2026/12/u-s-steps-up-planning-for-possible-military-strikes-against-cuba/",
+    "U.S. Steps Up Planning for Possible Military Strikes Against Cuba"
+   ],
+   [
+    "The Hill",
+    "23 Dec",
+    "https://thehill.com/policy/defense/6300698-pentagon-deliberates-cuba-military-options/",
+    "Pentagon deliberates Cuba military options as signs of action multiply"
+   ],
+   [
+    "WFLA - Tampa Bay",
+    "24 Dec",
+    "https://www.wfla.com/news/battleground-florida/cuban-american-democrat-republican-at-odds-over-potential-action-in-cuba/",
+    "Cuban American Democrat, Republican at odds over potential action in Cuba"
+   ],
+   [
+    "The Wall Street Journal",
+    "24 Dec",
+    "https://www.wsj.com/world/trump-weighs-military-force-in-cuba-as-top-advisers-warn-of-risks-bda5339d?mod=pls_whats_news_us_business_f",
+    "Trump Weighs Military Force in Cuba as Top Advisers Warn of Risks"
+   ],
+   [
+    "Newsbusters",
+    "24 Dec",
+    "https://www.newsbusters.org/blogs/nb/steve-malzberg/2026/12/24/cnn-ignores-national-security-threat-posed-cuba-during-coverage",
+    "CNN Ignores National Security Threat Posed By Cuba During Coverage Of Possible Military Action"
+   ],
+   [
+    "The Straits Times",
+    "24 Dec",
+    "https://www.straitstimes.com/world/cuba-on-edge-as-rumors-of-potential-u-s-military-action-rattle-island",
+    "Cuba on edge as rumours of potential US military action rattle island"
+   ],
+   [
+    "American Wire News",
+    "24 Dec",
+    "https://americanwirenews.com/pentagon-reportedly-weighs-cuba-military-options-as-hundreds-of-marines-head-to-guantanamo-bay/",
+    "Pentagon reportedly weighs Cuba military options as hundreds of Marines head to Guantanamo Bay"
+   ],
+   [
+    "Economic Times",
+    "24 Dec",
+    "https://economictimes.indiatimes.com/news/international/world-news/trump-to-attack-cuba-pentagon-weighs-military-options-as-cuban-military-prepares-for-possible-us-strikes-amid-rising-tensions/articleshow/137021388.cms",
+    "Trump to attack Cuba soon?"
+   ],
+   [
+    "Financial Times",
+    "24 Dec",
+    "https://www.ft.com/content/dac1d333-9042-486a-9dfe-6a31e3aacdf1?syn-25a6b1a6=1",
+    "Democrats say they will oppose any US military action in Cuba"
+   ],
+   [
+    "Hindustan Times",
+    "24 Dec",
+    "https://www.hindustantimes.com/world-news/us-news/excia-director-warns-trump-administration-against-a-potential-us-military-operation-in-cuba-101798128566646.html",
+    "Ex-CIA Director warns Trump administration against a potential US military operation in Cuba"
+   ],
+   [
+    "BBC News",
+    "24 Dec",
+    "https://www.bbc.co.uk/news/videos/ckedd9l0edl9o?at_medium=RSS&at_campaign=rss",
+    "Why talk of US military action against Cuba is growing"
+   ],
+   [
+    "NDTV",
+    "24 Dec",
+    "https://www.ndtv.com/world-news/trump-says-hell-decide-on-cuba-military-action-in-next-couple-of-weeks-12510436#publisher=newsstand",
+    "Trump Says He'll Decide On Cuba Military Action In \"Next Couple Of Weeks\""
+   ],
+   [
+    "Times of Malta",
+    "24 Dec",
+    "https://timesofmalta.com/article/trump-decide-within-weeks-possible-cuba-military-action.1139064",
+    "Trump to decide 'within weeks' on possible Cuba military action"
+   ],
+   [
+    "France 24",
+    "24 Dec",
+    "https://www.france24.com/en/americas/20261224-trump-says-weighing-whether-cuba-military-action-necessary",
+    "Trump says weighing whether Cuba military action necessary"
+   ],
+   [
+    "B92",
+    "24 Dec",
+    "https://www.b92.net/english/world/296556/donald-trump-announces-decision-on-military-intervention-in-cuba-within-weeks/vest",
+    "Military intervention looms; Decision expected within weeks"
+   ],
+   [
+    "Washington Examiner",
+    "24 Dec",
+    "https://www.washingtonexaminer.com/policy/defense/4844511/trump-plans-figure-out-need-military-action-cuba-next-few-weeks/",
+    "Trump plans to ‘figure out’ need for military action against Cuba over next few weeks"
+   ],
+   [
+    "Japan Times",
+    "25 Dec",
+    "https://www.japantimes.co.jp/news/2026/12/25/world/trump-cuba-weakened-state/",
+    "Trump says Rubio speaking to Cuba, describes country as in ‘a very weakened state’"
+   ],
+   [
+    "CNA",
+    "25 Dec",
+    "https://www.channelnewsasia.com/world/donald-trump-weighing-cuba-military-action-necessary-nbc-6736626",
+    "Trump says weighing whether Cuba military action necessary: NBC"
+   ],
+   [
+    "The Hindu",
+    "25 Dec",
+    "https://www.thehindu.com/news/international/trump-says-weighing-whether-cuba-military-action-necessary-reports/article71855502.ece",
+    "Trump says weighing whether Cuba military action necessary: reports"
+   ]
+  ],
+  "nasa-astronauts-attempt-christmas-eve-spacewalk-repair": [
+   [
+    "Slashdot",
+    "23 Dec",
+    "https://science.slashdot.org/story/26/12/23/0549201/nasa-plans-christmas-eve-spacewalk-to-repair-critical-iss-cooling-system?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+    "NASA Plans Christmas Eve Spacewalk To Repair Critical ISS Cooling System"
+   ],
+   [
+    "Popular Science",
+    "23 Dec",
+    "https://www.popsci.com/science/nasa-iss-repair-livestream-christmas-eve/",
+    "NASA will livestream ISS repairs this Christmas Eve"
+   ],
+   [
+    "Legal Insurrection",
+    "24 Dec",
+    "https://legalinsurrection.com/2026/12/nasa-schedules-christmas-eve-spacewalk-to-repair-critical-iss-cooling-system/?utm_source=rss&utm_medium=rss&utm_campaign=nasa-schedules-christmas-eve-spacewalk-to-repair-critical-iss-cooling-system",
+    "NASA Schedules Christmas Eve Spacewalk to Repair Critical ISS Cooling System"
+   ],
+   [
+    "The Globe and Mail",
+    "24 Dec",
+    "https://www.theglobeandmail.com/canada/article-canadian-astronaut-joshua-kutryk-begins-third-spacewalk/",
+    "Canadian Astronaut Joshua Kutryk completes third spacewalk"
+   ],
+   [
+    "France 24",
+    "24 Dec",
+    "https://www.france24.com/en/science/20261224-iss-astronauts-make-christmas-eve-spacewalk-to-replace-cooling-pump",
+    "ISS astronauts make Christmas Eve spacewalk to replace failed pump"
+   ],
+   [
+    "The Straits Times",
+    "24 Dec",
+    "https://www.straitstimes.com/world/united-states/astronauts-make-christmas-eve-spacewalk-to-replace-iss-cooling-pump",
+    "Astronauts take Christmas Eve spacewalk to replace ISS cooling pump"
+   ],
+   [
+    "Phys.org",
+    "24 Dec",
+    "https://phys.org/news/2026-12-astronauts-christmas-eve-spacewalk-iss.html",
+    "Astronauts make Christmas Eve spacewalk to replace ISS cooling pump"
+   ],
+   [
+    "ABC News (US)",
+    "24 Dec",
+    "https://abcnews.com/video/139170557/",
+    "WATCH: Astronauts conduct Christmas Eve spacewalk"
+   ],
+   [
+    "NewsNation",
+    "24 Dec",
+    "https://www.newsnationnow.com/space/astronauts-spacewalk-failed-cooling-system-iss/",
+    "Astronauts suit up for spacewalk to fix failed cooling system on ISS"
+   ],
+   [
+    "Washington Post",
+    "24 Dec",
+    "https://www.washingtonpost.com/world/2026/12/24/astronauts-conduct-christmas-eve-spacewalk-repair-iss/",
+    "Astronauts conduct Christmas Eve spacewalk to repair ISS"
+   ],
+   [
+    "Space.com",
+    "24 Dec",
+    "https://www.space.com/space-exploration/international-space-station/astronauts-on-christmas-eve-spacewalk-begin-iss-cooling-system-fix-but-are-thwarted-by-stuck-fluid-line",
+    "Astronauts on Christmas Eve spacewalk begin ISS cooling system fix but are thwarted by stuck fluid line"
+   ],
+   [
+    "Mashable",
+    "24 Dec",
+    "https://mashable.com/science/iss-spacewalk-stuck-clamp-cooling-pump",
+    "Two astronauts conduct surprise space station repair on Christmas Eve"
+   ],
+   [
+    "BBC News",
+    "24 Dec",
+    "https://www.bbc.co.uk/news/articles/c6999rjzyrnlo?at_medium=RSS&at_campaign=rss",
+    "Christmas Eve spacewalk disrupted by 'finicky' connector on International Space Station"
+   ],
+   [
+    "Citizen Free Press",
+    "24 Dec",
+    "https://citizenfreepress.com/breaking/astronauts-repair-critical-iss-failure-on-christmas-eve-and-theres-video/",
+    "Astronauts repair critical ISS failure on Christmas Eve — and there’s video."
+   ],
+   [
+    "Al Jazeera English",
+    "25 Dec",
+    "https://www.aljazeera.com/video/newsfeed/2026/12/25/25-12-clip-christmasinspace?traffic_source=rss",
+    "A Christmas message from the International Space Station"
+   ],
+   [
+    "CNA",
+    "25 Dec",
+    "https://www.channelnewsasia.com/business/astronauts-conduct-6-hour-spacewalk-in-bid-repair-critical-space-station-cooling-system-6736661",
+    "Astronauts conduct 6 hour spacewalk in bid to repair critical space station cooling system"
+   ],
+   [
+    "Interesting Engineering",
+    "25 Dec",
+    "https://interestingengineering.com/space/nasa-astronauts-iss-pump-replacement-spacewalk",
+    "NASA astronauts struggle with stuck clamp during spacewalk to replace failed ISS pump"
+   ],
+   [
+    "Off The Press",
+    "25 Dec",
+    "https://offthepress.com/r/198360?c=rss",
+    "Space Station astronauts encounter cooling system issue during Christmas Eve spacewalk"
+   ],
+   [
+    "NDTV",
+    "25 Dec",
+    "https://www.ndtv.com/world-news/indian-origin-astronaut-anil-menon-joshua-kutryk-6-hour-spacewalk-international-space-station-repair-12510621#publisher=newsstand",
+    "Indian-Origin Astronaut's 6-Hour Spacewalk For Critical Space Station Repair"
+   ]
+  ],
+  "storms-threaten-holiday-travel-dfw-airport-records": [
+   [
+    "NPR",
+    "23 Dec",
+    "https://www.npr.org/2026/12/23/nx-s1-6088896/holiday-travel-flight-delays-cancellations-winter-storm-tips",
+    "Did your holiday flight get delayed or canceled? Here's what to do first"
+   ],
+   [
+    "KDFW - Fox 4 - Dallas-Fort Worth",
+    "23 Dec",
+    "https://www.fox4news.com/news/dfw-airport-sees-261000-passengers-busiest-holiday-travel-day-storms-threaten-flights",
+    "DFW Airport sees 261,000 passengers on busiest holiday travel day as storms threaten flights"
+   ],
+   [
+    "Mashable",
+    "23 Dec",
+    "https://mashable.com/tech/flightaware-flighty-flight-tracking-status-cancellations-christmas-2026",
+    "Tracking a flight? FlightAware and other tools for checking flight status, cancellations"
+   ],
+   [
+    "WTVT - Fox 13 - Tampa Bay",
+    "23 Dec",
+    "https://www.fox13news.com/news/holiday-travel-delays-hit-tampa-international-airport-storms-rattle-midwest-hubs",
+    "Holiday travel delays hit Bay Area airports as storms rattle Midwest hubs"
+   ],
+   [
+    "KSAZ - Fox 10 Phoenix",
+    "24 Dec",
+    "https://www.fox10phoenix.com/news/phoenix-sky-harbor-sees-busy-holiday-travel-day-faa-projects-305000-flights-week",
+    "Phoenix Sky Harbor sees busy holiday travel day as FAA projects 305,000 flights this week"
+   ],
+   [
+    "WTTG - Fox 5 - DC",
+    "24 Dec",
+    "https://www.fox5dc.com/news/storms-fatal-crash-flight-delays-hit-dmv-during-one-busiest-holiday-travel-days",
+    "Storms, fatal crash and flight delays hit DMV during one of the busiest holiday travel days"
+   ],
+   [
+    "WFLD - Fox 32 - Chicago",
+    "24 Dec",
+    "https://www.fox32chicago.com/news/more-than-790-flights-delayed-chicago-ohare-ahead-christmas-eve",
+    "More than 790 flights delayed at Chicago O'Hare ahead of Christmas Eve"
+   ],
+   [
+    "WAGA - Fox 5 - Atlanta",
+    "24 Dec",
+    "https://www.fox5atlanta.com/news/more-than-800-flights-delayed-atlanta-airport-busy-christmas-rush",
+    "More than 800 flights delayed at Atlanta airport on busy Christmas rush"
+   ],
+   [
+    "NewsNation",
+    "24 Dec",
+    "https://www.newsnationnow.com/travel/holiday-travel-tracker-2026/",
+    "Christmas Eve travel disrupted as storms delay thousands of flights"
+   ],
+   [
+    "WANE - Fort Wayne News",
+    "24 Dec",
+    "https://www.wane.com/home-for-the-holidays/the-weather-outside-is-frightful-christmas-eve-travelers-face-delayed-flights-and-flooded-roads/",
+    "The weather outside is frightful: Christmas Eve travelers face delayed flights and flooded roads"
+   ],
+   [
+    "Hindustan Times",
+    "24 Dec",
+    "https://www.hindustantimes.com/world-news/us-news/over-3-600-us-flights-delayed-500-cancelled-as-christmas-eve-storm-brings-heavy-rain-winds-and-flooding-101798139751088.html",
+    "Over 3,600 US flights delayed, 500 cancelled as Christmas Eve storm brings heavy rain, winds and flooding"
+   ],
+   [
+    "Forbes",
+    "24 Dec",
+    "https://www.forbes.com/sites/alisondurkee/2026/12/24/christmas-eve-travel-over-5000-flights-delayed-as-storms-hit-northeast/",
+    "Christmas Eve Travel: Over 5,000 Flights Delayed As Storms Hit Northeast"
+   ],
+   [
+    "Washington Examiner",
+    "24 Dec",
+    "https://www.washingtonexaminer.com/policy/infrastructure/4844481/holiday-travel-flights-delayed-cancelled-christmas-eve/",
+    "Travelers face holiday headaches as thousands of flights delayed and canceled on Christmas Eve"
+   ],
+   [
+    "Washington's Top News (WTOP)",
+    "25 Dec",
+    "https://wtop.com/national/2026/12/christmas-eve-travelers-can-expect-heavy-rain-and-snow-across-the-eastern-us/",
+    "The weather outside is frightful: Christmas Eve travelers face delayed flights and flooded roads"
+   ]
+  ],
+  "christmas-2026-heres-whats-open-closed-christmas": [
+   [
+    "PlymouthLive",
+    "23 Dec",
+    "https://www.plymouthherald.co.uk/news/uk-world-news/aldi-confirms-plan-customers-all-11290712",
+    "Aldi confirms plan to customers as 'all UK stores closed on Saturday'"
+   ],
+   [
+    "Economic Times",
+    "23 Dec",
+    "https://economictimes.indiatimes.com/world/us/whats-open-and-closed-on-christmas-2026-walmart-target-costco-grocery-stores-restaurants-banks/articleshow/136983255.cms",
+    "What's open and closed on Christmas Day 2026?"
+   ],
+   [
+    "Citizen Free Press",
+    "23 Dec",
+    "https://citizenfreepress.com/breaking/robot-convenience-store-is-always-open/",
+    "Robot convenience store is always open."
+   ],
+   [
+    "CBS News",
+    "24 Dec",
+    "https://www.cbsnews.com/news/whats-open-closed-christmas-eve-2026/",
+    "What's open and closed on Christmas Eve?"
+   ],
+   [
+    "WNYW - Fox 5 -New York",
+    "24 Dec",
+    "https://www.fox5ny.com/news/christmas-2026-whats-open-closed-holiday-hours-ny-nj-ct",
+    "Christmas 2026: Here’s what's open and closed on Christmas Eve and Christmas Day"
+   ],
+   [
+    "KDFW - Fox 4 - Dallas-Fort Worth",
+    "24 Dec",
+    "https://www.fox4news.com/news/dallas-grocery-stores-open-christmas-eve-christmas-day-2026",
+    "Dallas grocery stores open on Christmas Eve and Christmas Day in 2026"
+   ],
+   [
+    "WAGA - Fox 5 - Atlanta",
+    "24 Dec",
+    "https://www.fox5atlanta.com/news/chick-fil-as-christmas-hours-open-christmas-eve-closed-christmas-day",
+    "Chick-fil-A’s Christmas hours: Open Christmas Eve, closed Christmas Day"
+   ],
+   [
+    "Toledo Blade",
+    "24 Dec",
+    "https://www.toledoblade.com/business/retail/2026/12/24/stores-open-closed-christmas-day/stories/20261224105",
+    "Here’s what stores are open, and which ones are closed, on Christmas Day"
+   ],
+   [
+    "WJW - Cleveland News",
+    "24 Dec",
+    "https://fox8.com/news/heres-what-stores-are-open-and-which-ones-are-closed-on-christmas-day/",
+    "Here’s what stores are open, and which ones are closed, on Christmas Day"
+   ],
+   [
+    "Las Vegas Review Journal",
+    "24 Dec",
+    "https://www.reviewjournal.com/news/nation-and-world/heres-what-stores-are-open-and-which-ones-are-closed-on-christmas-day-3931176/",
+    "Here’s what stores are open, and which ones are closed, on Christmas Day"
+   ],
+   [
+    "KTLA",
+    "24 Dec",
+    "https://ktla.com/news/stores-open-closed-christmas-2026/",
+    "What's open and closed on Christmas Day 2026"
+   ],
+   [
+    "WANE - Fort Wayne News",
+    "24 Dec",
+    "https://www.wane.com/home-for-the-holidays/heres-what-stores-are-open-and-which-ones-are-closed-on-christmas-day/",
+    "Here’s what stores are open, and which ones are closed, on Christmas"
+   ],
+   [
+    "KUSI-TV",
+    "24 Dec",
+    "https://fox5sandiego.com/news/local-news/san-diego/san-diego-christmas-grocery-hours/",
+    "What's open on Christmas Day in San Diego? Here's a look at holiday store hours"
+   ]
+  ],
+  "john-ratcliffe-threatens-destroy-bill-pulte": [
+   [
+    "Political Wire",
+    "24 Dec",
+    "https://politicalwire.com/2026/12/23/john-ratcliffe-threatens-to-destroy-bill-pulte/",
+    "John Ratcliffe Threatens to ‘Destroy’ Bill Pulte"
+   ],
+   [
+    "American Wire News",
+    "24 Dec",
+    "https://americanwirenews.com/i-will-destroy-you-chest-poking-cia-director-confronts-bill-pulte-at-mar-a-lago-over-security-clearance-dispute/",
+    "‘I will destroy you’: Chest-poking CIA Director confronts Bill Pulte at Mar-a-Lago over security clearance dispute"
+   ],
+   [
+    "The Hill",
+    "24 Dec",
+    "https://thehill.com/homenews/administration/6301286-ratcliffe-pulte-mar-a-lago-confrontation/",
+    "Ratcliffe, Pulte clashed in heated Mar-a-Lago encounter over security clearance: Report"
+   ],
+   [
+    "RedState",
+    "24 Dec",
+    "https://redstate.com/wardclark/2026/12/24/report-john-ratcliffe-has-some-rather-unclassified-words-for-bill-pulte-n2210841",
+    "Report: John Ratcliffe Has Some Rather Unclassified Words for Bill Pulte"
+   ],
+   [
+    "BizPac Review",
+    "24 Dec",
+    "https://www.bizpacreview.com/2026/12/24/i-will-destroy-you-cia-chief-ratcliffe-pokes-bill-pulte-in-the-chest-in-mar-a-lago-showdown-1672661/",
+    "‘I will destroy you’: CIA chief Ratcliffe pokes Bill Pulte in the chest in Mar-a-Lago showdown"
+   ],
+   [
+    "Breitbart",
+    "24 Dec",
+    "https://www.breitbart.com/politics/2026/12/24/report-cia-chief-ratcliffe-threatens-to-destroy-housing-chief-for-allegedly-badmouthing-him-to-trump/",
+    "Report: CIA Chief Ratcliffe Threatens to 'Destroy' Housing Chief for Allegedly Badmouthing Him to Trump"
+   ],
+   [
+    "Citizen Free Press",
+    "24 Dec",
+    "https://citizenfreepress.com/breaking/bad-blood-between-ratcliffe-and-bill-pulte/",
+    "Bad blood between Ratcliffe and Bill Pulte."
+   ],
+   [
+    "Daily Mail",
+    "24 Dec",
+    "https://www.dailymail.com/news/article-16393007/CIA-chief-Bill-Pulte-chest-Mar-Lago-showdown.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+    "CIA chief pokes Trump housing boss Bill Pulte in the chest in explosive Mar-a-Lago showdown: 'I will destroy you'"
+   ]
+  ]
+ },
+ "META": {
+  "editionId": "2026-12-25",
+  "dateLabel": "Friday 25 December 2026",
+  "range": "23–25 Dec",
+  "rangeLong": "23–25 December 2026",
+  "lastRun": "25 Dec 2026, 06:42",
+  "digest": [
+   "Russia and Ukraine accuse each other of violating a Christmas ceasefire (Washington's Top News (WTOP))",
+   "OpenAI CEO Sam Altman calls for federal AI oversight, citing a turning point in AI development (CityNews Toronto)",
+   "Dutch court bans sale of Meta smart glasses over privacy concerns (KSTP-TV)",
+   "Trump indicates possible military action against Cuba within weeks (Times of Malta)"
+  ],
+  "generated": "automatic",
+  "articlePolicy": "source-based-v1",
+  "writer": "local-qwen"
+ },
+ "LEGACY_IDS": {}
+}
