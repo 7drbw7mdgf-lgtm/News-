@@ -315,6 +315,43 @@
  ],
  "STORIES": [
   {
+   "id": "warship-spotted-off-cuba-rising-tensions-fears",
+   "topic": "world",
+   "source": "The Express Tribune",
+   "time": "26 Dec",
+   "url": "https://tribune.com.pk/story/2647488/us-warship-spotted-off-cuba-as-fears-of-military-strike-mount",
+   "headline": "US warship spotted off Cuba amid rising tensions and fears of military strike",
+   "summary": "A US Navy warship, the Hershel 'Woody' Williams, was seen off Cuba's coast by cruise ship passengers during the Christmas holiday, sparking fears of a military strike.",
+   "points": [],
+   "publishedLabel": "26 Dec 2026",
+   "article": [
+    "A US Navy warship, the Hershel 'Woody' Williams, was seen off Cuba's coast by cruise ship passengers during the Christmas holiday, sparking fears of a military strike. Tracking data confirms the vessel passed close to the cruise ship, which captured the footage, indicating its position near the Cuban coast. Reuters confirmed the ship's identity using archival images, as tensions between Washington and Havana rise ahead of Christmas.",
+    "President Trump's administration has repeatedly suggested military action against Cuba, though no details have been provided on how such an intervention would be managed. Recent US military exercises in the Caribbean have prompted Cuba to revise its defense strategies and intensify military readiness for a potential US attack."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-26T13:18:07+00:00",
+   "articleSources": [
+    {
+     "name": "The Express Tribune",
+     "url": "https://tribune.com.pk/story/2647488/us-warship-spotted-off-cuba-as-fears-of-military-strike-mount"
+    },
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/en/us-warship-spotted-off-cuban-coast"
+    }
+   ],
+   "location": {
+    "label": "Washington, D.C., USA",
+    "shortLabel": "Washington, D.C.",
+    "lat": 38.9072,
+    "lng": -77.0369
+   },
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798262159.jpg?resize=1920%2C1080&quality=80",
+   "imageAlt": "US warship spotted near Cuba as military tensions escalate",
+   "imageCredit": "Al Jazeera English"
+  },
+  {
    "id": "nasa-astronauts-attempt-christmas-eve-spacewalk-repair",
    "topic": "world",
    "source": "CityNews Edmonton",
@@ -330,7 +367,7 @@
    ],
    "articleStatus": "ready",
    "articleOrigin": "generated",
-   "articleUpdatedAt": "2026-12-26T06:09:54+00:00",
+   "articleUpdatedAt": "2026-12-26T13:19:23+00:00",
    "articleSources": [
     {
      "name": "CityNews Edmonton",
@@ -352,109 +389,183 @@
    "imageCredit": "BBC News"
   },
   {
-   "id": "stampede-christmas-charity-food-distribution-southern-nigeria",
+   "id": "winter-storms-disrupt-christmas-travel",
    "topic": "world",
-   "source": "Washington's Top News (WTOP)",
-   "time": "26 Dec",
-   "url": "https://wtop.com/world/2026/12/a-crush-at-a-christmas-charity-event-in-southern-nigeria-leaves-at-least-19-dead/",
-   "headline": "Stampede at Christmas charity food distribution in southern Nigeria leaves at least 19 dead",
-   "summary": "At least 19 people died in a stampede at a Christmas charity event in southern Nigeria, where crowds gathered to collect food in Calabar.",
+   "source": "The Hill",
+   "time": "25 Dec",
+   "url": "https://thehill.com/homenews/state-watch/6302316-winter-storms-disrupt-christmas-travel/",
+   "headline": "Winter storms disrupt Christmas travel",
+   "summary": "Winter storms hit the U.S. northeast and north, causing flight delays and cancellations on Christmas Day.",
    "points": [],
-   "publishedLabel": "26 Dec 2026",
+   "publishedLabel": "25 Dec 2026",
    "article": [
-    "At least 19 people died in a stampede at a Christmas charity event in southern Nigeria, where crowds gathered to collect food in Calabar.",
-    "A stampede during a food handout in Cross River State on Christmas Day killed at least 19 people, according to local media. Police spokesman Sunday Etiokpah Akata confirmed 19 deaths and said 12 others were injured during the incident. The police confirmed 19 individuals died, with 15 being women, three men, and one minor, in the stampede at the food distribution."
+    "Winter storms hit the U.S. northeast and north, causing flight delays and cancellations on Christmas Day. Over 11,000 flights were delayed and more than 800 canceled on Friday, according to FlightAware.",
+    "Severe storms continued to disrupt holiday travel into the long weekend, affecting both coasts as winter weather persisted. At least 150,000 homes and businesses lost power on Christmas Day, primarily in Maine, with travelers stranded and roads flooded. Cleanup operations began after high-wind storms battered the East Coast on Thursday and Friday."
    ],
    "articleStatus": "ready",
    "articleOrigin": "generated",
-   "articleUpdatedAt": "2026-12-26T06:10:32+00:00",
+   "articleUpdatedAt": "2026-12-26T13:19:50+00:00",
    "articleSources": [
     {
-     "name": "Washington's Top News (WTOP)",
-     "url": "https://wtop.com/world/2026/12/a-crush-at-a-christmas-charity-event-in-southern-nigeria-leaves-at-least-19-dead/"
+     "name": "The Hill",
+     "url": "https://thehill.com/homenews/state-watch/6302316-winter-storms-disrupt-christmas-travel/"
     },
     {
-     "name": "The Citizen",
-     "url": "https://www.citizen.co.za/news/news-world/news-africa/nigeria-food-handout-stampede-kills-19-on-christmas-day/"
+     "name": "KSTP-TV",
+     "url": "https://kstp.com/ap-top-news/ap-top-news-us-headlines/storms-are-still-disrupting-travel-as-the-holidays-provide-no-break-from-winters-grasp/"
     }
    ],
    "location": {
-    "label": "Nairobi, Kenya",
-    "shortLabel": "East Africa",
-    "lat": -1.2921,
-    "lng": 36.8219
+    "label": "New York, USA",
+    "shortLabel": "New York",
+    "lat": 40.7128,
+    "lng": -74.006
    },
-   "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/25/c8441ca6-3098-4589-bf5e-ebab57d1be1f/thumbnail/1200x630/53ee30a3105db11b18a252c3fb0eebf1/2026-12-25t202707z-1781159866-rc28fparv4w8-rtrmadp-3-nigeria-accident.jpg",
-   "imageAlt": "Stampede at Christmas charity food distribution in southern Nigeria leaves at least 19 dead",
-   "imageCredit": "CBS News"
-  },
-  {
-   "id": "ecuador-landslides-triggered-heavy-rains-kill-17",
-   "topic": "world",
-   "source": "KFGO - 790 AM - Fargo",
-   "time": "26 Dec",
-   "url": "https://kfgo.com/2026/12/25/ecuador-landslides-triggered-by-heavy-rains-kill-17/",
-   "headline": "Ecuador landslides triggered by heavy rains kill 17",
-   "summary": "At least 17 people died in landslides caused by heavy rains in northern Ecuador, according to Infrastructure Minister Roberto Luque.",
-   "points": [],
-   "publishedLabel": "26 Dec 2026",
-   "article": [
-    "At least 17 people died in landslides caused by heavy rains in northern Ecuador, according to Infrastructure Minister Roberto Luque. The landslides occurred in Esmeraldas and Atacames cantons, with no details provided about the victims. Rains starting Thursday led to flooding, home damage, and road closures in the region. Authorities used machinery to clear roads and pumps to drain water, with a temporary shelter opened in Esmeraldas and two more being set up.",
-    "Luque planned a Saturday visit to monitor relief efforts amid El Niño-related impacts."
-   ],
-   "articleStatus": "ready",
-   "articleOrigin": "generated",
-   "articleUpdatedAt": "2026-12-26T06:13:03+00:00",
-   "articleSources": [
-    {
-     "name": "KFGO - 790 AM - Fargo",
-     "url": "https://kfgo.com/2026/12/25/ecuador-landslides-triggered-by-heavy-rains-kill-17/"
-    },
-    {
-     "name": "Times of India",
-     "url": "https://timesofindia.indiatimes.com/world/rest-of-world/ecuador-battles-deadly-landslides-as-heavy-rains-kills-17-people/articleshow/137052010.cms"
-    }
-   ],
-   "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/8f17/live/7fc05ec0-00de-11f2-857b-116d6e26972c.jpg",
-   "imageAlt": "A man looks on at a collapse bridge with a river rushing underneath",
+   "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/4652/live/ac6a4980-ffe0-11f1-8be5-5f5c379dfdb9.jpg",
+   "imageAlt": "A woman, seen from behind, with a messy bun and a green T-shirt, looks at a partially submerged white car. A dog looks out the a car window next to herand the street behind them both is flooded.",
    "imageCredit": "BBC News"
   },
   {
-   "id": "openais-altman-warns-ai-reached-turning-point",
-   "topic": "tech",
-   "source": "TechRadar",
-   "time": "24 Dec",
-   "url": "https://www.techradar.com/pro/this-is-an-urgent-moment-for-ai-openai-ceo-sam-altman-says-a-new-federal-agency-is-needed-to-help-regulate-ai-claims-security-requires-the-attention-of-the-federal-government",
-   "headline": "'This is an urgent moment for AI': OpenAI CEO Sam Altman says a new federal agency is needed to help regulate ",
-   "summary": "OpenAI CEO Sam Altman urges the U.S. government to establish a new agency to regulate AI, citing that current models now outperform humans in key areas.",
+   "id": "ex-pm-sheikh-hasina-plans-return-bangladesh",
+   "topic": "world",
+   "source": "Dawn",
+   "time": "26 Dec",
+   "url": "https://www.dawn.com/news/2053919/thousands-protest-in-bangladesh-as-ousted-ex-pm-hasina-plans-return-from-exile",
+   "headline": "Ex-PM Sheikh Hasina plans return to Bangladesh from exile",
+   "summary": "Thousands of Sheikh Hasina’s supporters protested in Bangladesh on Saturday, some throwing Molotov cocktails, days before her planned return from India.",
    "points": [],
-   "publishedLabel": "24 Dec 2026",
+   "publishedLabel": "26 Dec 2026",
    "article": [
-    "OpenAI CEO Sam Altman urges the U.S. government to establish a new agency to regulate AI, citing that current models now outperform humans in key areas. In a post on X, Sam Altman states that the public and industry need clear federal guidance as AI reaches superintelligence, calling it an urgent moment. Altman argues that AI models have surpassed human intelligence in some important ways, marking a qualitative shift that demands federal government attention.",
-    "Sam Altman asserts that the U.S. would benefit from clear federal direction as AI development accelerates, noting that current models already outperform humans in certain domains. Altman’s push for stronger government oversight comes amid rising industry concerns over AI’s rapid pace, balancing safety needs with competitive pressures from Chinese firms."
+    "Thousands of Sheikh Hasina’s supporters protested in Bangladesh on Saturday, some throwing Molotov cocktails, days before her planned return from India. Hasina’s Awami League has announced her attempt to enter Bangladesh on Monday via the Benapole border crossing, urging supporters to gather in large numbers. Approximately 15,000 armed Awami League supporters, including those with machetes and Molotov cocktails, gathered in Faridpur, a key stronghold of Hasina’s. Police reported that protesters detonated Molotov cocktails, set tyres on fire, vandalized toll booths, and destroyed several establishments.",
+    "Hasina’s party has announced her planned return to Bangladesh on Monday, despite her death sentence for crimes against humanity."
    ],
    "articleStatus": "ready",
    "articleOrigin": "generated",
-   "articleUpdatedAt": "2026-12-26T06:01:51+00:00",
+   "articleUpdatedAt": "2026-12-26T13:20:21+00:00",
    "articleSources": [
     {
-     "name": "TechRadar",
-     "url": "https://www.techradar.com/pro/this-is-an-urgent-moment-for-ai-openai-ceo-sam-altman-says-a-new-federal-agency-is-needed-to-help-regulate-ai-claims-security-requires-the-attention-of-the-federal-government"
+     "name": "Dawn",
+     "url": "https://www.dawn.com/news/2053919/thousands-protest-in-bangladesh-as-ousted-ex-pm-hasina-plans-return-from-exile"
     },
     {
-     "name": "The Guardian US",
-     "url": "https://www.theguardian.com/technology/2026/dec/24/openai-sam-altman-ai"
+     "name": "France 24",
+     "url": "https://www.france24.com/en/ex-pm-hasina-plans-to-enter-bangladesh"
     }
    ],
    "location": {
-    "label": "Beijing, China",
-    "shortLabel": "Beijing",
-    "lat": 39.9042,
-    "lng": 116.4074
+    "label": "New Delhi, India",
+    "shortLabel": "India",
+    "lat": 28.6139,
+    "lng": 77.209
    },
-   "image": "https://i.guim.co.uk/img/media/97f89192062554a4812c3bfcbeac347468d29f74/446_0_4461_3569/master/4461.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=51ac2ef10885d008455d86bc8c7845a7",
-   "imageAlt": "OpenAI’s Altman warns AI has reached a turning point, urges stronger federal oversight",
-   "imageCredit": "The Guardian"
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b2f9159acff-1798279513.jpg?resize=1920%2C1440",
+   "imageAlt": "Thousands protest in Bangladesh as ousted PM Hasina plans Monday return",
+   "imageCredit": "Al Jazeera English"
+  },
+  {
+   "id": "pakistan-bans-al-jazeera-coverage-reko-diq",
+   "topic": "world",
+   "source": "KFGO - 790 AM - Fargo",
+   "time": "26 Dec",
+   "url": "https://kfgo.com/2026/12/26/pakistan-shuts-down-al-jazeera-operations-over-barrick-mine-attack-coverage/",
+   "headline": "Pakistan bans Al Jazeera over coverage of Reko Diq mine attack",
+   "summary": "Pakistan has shut down Al Jazeera's operations in the country following its reporting on the December 4 attack at the Reko Diq mine.",
+   "points": [],
+   "publishedLabel": "26 Dec 2026",
+   "article": [
+    "Pakistan has shut down Al Jazeera's operations in the country following its reporting on the December 4 attack at the Reko Diq mine. The Baloch Liberation Front claimed responsibility for the attack that killed three foreigners and five Pakistanis. On December 24, Pakistan's government revoked Al Jazeera's operating license, citing failure to meet regulatory standards. Information Minister Attaullah Tarar called Al Jazeera's depiction of attackers as 'fighters' and 'separatists' 'highly condemnable and unacceptable'.",
+    "Al Jazeera's Islamabad bureau has been closed, with journalists immediately barred from working in the country. Al Jazeera urged Pakistani authorities to immediately reverse the ban, issuing a statement on its official website."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-26T13:21:26+00:00",
+   "articleSources": [
+    {
+     "name": "KFGO - 790 AM - Fargo",
+     "url": "https://kfgo.com/2026/12/26/pakistan-shuts-down-al-jazeera-operations-over-barrick-mine-attack-coverage/"
+    },
+    {
+     "name": "Middle East Eye",
+     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/al-jazeera-condemns-pakistan-ban-serious-escalation"
+    }
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/6144/live/3b3918f0-00f2-11f2-90a9-3de1c2e05833.jpg",
+   "imageAlt": "This photograph shows the Company logo stucks on the facade of the Al Jazeera.",
+   "imageCredit": "BBC News"
+  },
+  {
+   "id": "royals-attend-christmas-service-before-king-charles",
+   "topic": "uk",
+   "source": "CityNews Edmonton",
+   "time": "25 Dec",
+   "url": "https://edmonton.citynews.ca/2026/12/24/uk-royals-will-attend-christmas-service-before-king-charles-broadcast-queen-absent-because-of-flu/",
+   "headline": "UK royals will attend Christmas service before King Charles’ broadcast; queen absent because of flu",
+   "summary": "Queen Camilla will miss the traditional Sandringham Christmas service due to a seasonal flu virus, as confirmed by Buckingham Palace.",
+   "points": [],
+   "publishedLabel": "25 Dec 2026",
+   "article": [
+    "Queen Camilla will miss the traditional Sandringham Christmas service due to a seasonal flu virus, as confirmed by Buckingham Palace. The queen expressed disappointment at missing the service but hopes to join the family for private celebrations later that day.",
+    "Camilla missed the traditional Sandringham Christmas church service due to illness, while King Charles, Prince William, Kate, and others attended. The palace confirmed Camilla is recovering from a seasonal flu virus and is disappointed to miss the service but hopes to join the family later. Camilla is recovering from a flu virus and has been advised to rest, with the palace expressing sympathy for families whose Christmas plans were disrupted."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-26T13:11:34+00:00",
+   "articleSources": [
+    {
+     "name": "CityNews Edmonton",
+     "url": "https://edmonton.citynews.ca/2026/12/24/uk-royals-will-attend-christmas-service-before-king-charles-broadcast-queen-absent-because-of-flu/"
+    },
+    {
+     "name": "Metro",
+     "url": "https://metro.co.uk/2026/12/26/queen-camilla-misses-sandringham-church-due-flu-29863391/"
+    }
+   ],
+   "location": {
+    "label": "Windsor, Berkshire, UK",
+    "shortLabel": "Windsor",
+    "lat": 51.4839,
+    "lng": -0.6044
+   },
+   "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/b061/live/37aa92e0-0061-11f2-857b-116d6e26972c.jpg",
+   "imageAlt": "King Charles, William, Prince of Wales, Kate, Princess of Wales, Prince George, Prince Louis and Princess Charlotte walk into St. Mary Magdalene church",
+   "imageCredit": "BBC News"
+  },
+  {
+   "id": "police-probe-double-killer-simon-levy-least",
+   "topic": "uk",
+   "source": "The Sun",
+   "time": "26 Dec",
+   "url": "https://www.thesun.co.uk/news/41506757/serial-predator-simon-levy-investigated-assaults/",
+   "headline": "Police probe double killer Simon Levy over at least nine additional sex attacks",
+   "summary": "Simon Levy, a double killer and serial rapist, is being investigated for nine more sexual assaults, with police believing he has been targeting women for two decades.",
+   "points": [],
+   "publishedLabel": "26 Dec 2026",
+   "article": [
+    "Simon Levy, a double killer and serial rapist, is being investigated for nine more sexual assaults, with police believing he has been targeting women for two decades. Police are urging more victims to come forward as they investigate at least nine further sex attacks involving Simon Levy, 41, who was previously jailed for life after killing two women.",
+    "Officers suspect Simon Levy may have been sexually assaulting women for up to 20 years, including before the March 2025 murder of Carmenza Valencia-Trujillo and the August 2025 killing of Sheryl Wilkins, with one attack occurring while he was on bail for London Underground assaults. Levy suffocated both Valencia-Trujillo and Wilkins in sexually motivated attacks, found in abandoned flats in south-east London and behind a car park wall in north London respectively."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-26T13:17:26+00:00",
+   "articleSources": [
+    {
+     "name": "The Sun",
+     "url": "https://www.thesun.co.uk/news/41506757/serial-predator-simon-levy-investigated-assaults/"
+    },
+    {
+     "name": "GB News",
+     "url": "https://www.gbnews.com/news/simon-levy-police-probing-double-killer"
+    }
+   ],
+   "location": {
+    "label": "London, UK",
+    "shortLabel": "London",
+    "lat": 51.5072,
+    "lng": -0.1276
+   },
+   "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/dbdd/live/3ea6cdd0-90b7-11f1-b8ee-9b3c26ad07bb.jpg",
+   "imageAlt": "Close-up custody photograph of Levy wearing a light grey sweatshirt against a plain light-coloured background. The image is tightly cropped around the head and shoulders. One eye is partially closed, and Levy is facing t",
+   "imageCredit": "BBC News"
   },
   {
    "id": "hezbollah-suspends-anti-government-protests-christmas",
@@ -462,25 +573,25 @@
    "source": "Jewish News Syndicate",
    "time": "25 Dec",
    "url": "https://www.jns.org/news/world/hezbollah-suspends-anti-government-protests-for-christmas",
-   "headline": "Hezbollah suspends anti-government protests for Christmas",
-   "summary": "Hezbollah announced it would halt its anti-government protests on Christmas Eve and Christmas Day to avoid disrupting Christian celebrations in Lebanon.",
+   "headline": "Hezbollah suspends protests ahead of Christmas amid tensions over disarmament and a burned tree",
+   "summary": "Hezbollah announced it would suspend its anti-government protests on Christmas Eve and Christmas Day to avoid disrupting Christian celebrations.",
    "points": [],
    "publishedLabel": "25 Dec 2026",
    "article": [
-    "Hezbollah announced it would halt its anti-government protests on Christmas Eve and Christmas Day to avoid disrupting Christian celebrations in Lebanon. Hezbollah suspended its daily protests against government actions banning its military operations and weapon smuggling prosecutions, citing holiday concerns. A Christmas tree in downtown Beirut was set on fire before protests began, though Hezbollah denied involvement.",
-    "Hezbollah confirmed on Thursday it would suspend protests on December 24 and 25, amid fears the demonstrations would interfere with Christmas festivities in Lebanon. The Iran-backed Shi'ite group paused its daily protests over military bans and weapon smuggling charges, as holiday tensions mounted."
+    "Hezbollah announced it would suspend its anti-government protests on Christmas Eve and Christmas Day to avoid disrupting Christian celebrations. Hezbollah has held daily protests opposing government actions that ban its military operations and prosecute alleged weapons smuggling cases. Hezbollah supporters blocked roads in Beirut and other Christian-majority areas on Wednesday before the protest suspension.",
+    "A new Christmas tree was installed in Beirut’s Martyrs’ Square on Thursday, replacing one that was burned the day before amid protests by Hezbollah supporters. Hezbollah paused its protests and roadblocks for Christmas, as the group and the Lebanese government blamed each other for the early fire on Wednesday. Prime Minister Nawaf Salam, after meeting with security and judicial officials, ordered a harsher crackdown on rioters, warning that unrest fuels long-standing instability."
    ],
    "articleStatus": "ready",
    "articleOrigin": "generated",
-   "articleUpdatedAt": "2026-12-26T06:17:24+00:00",
+   "articleUpdatedAt": "2026-12-26T13:25:31+00:00",
    "articleSources": [
     {
      "name": "Jewish News Syndicate",
      "url": "https://www.jns.org/news/world/hezbollah-suspends-anti-government-protests-for-christmas"
     },
     {
-     "name": "Al-Monitor",
-     "url": "https://www.al-monitor.com/originals/2026/12/hezbollah-suspends-lebanon-protests-christmas-holiday"
+     "name": "Fox News",
+     "url": "https://www.foxnews.com/world/beirut-replaces-burned-christmas-tree-hezbollah-pauses-protests-disarmament-standoff"
     }
    ],
    "location": {
@@ -494,41 +605,267 @@
    "imageCredit": "RTÉ News"
   },
   {
-   "id": "putin-orders-286-000-conscripts-2027-military",
+   "id": "stampede-christmas-charity-food-distribution-southern-nigeria",
    "topic": "world",
-   "source": "Fox News",
-   "time": "25 Dec",
-   "url": "https://www.foxnews.com/world/putin-orders-massive-military-draft-2027-second-largest-russian-call-up-decade-report",
-   "headline": "Putin orders 286,000 conscripts for 2027 military draft",
-   "summary": "Russian President Vladimir Putin signed a decree on Friday ordering 286,000 citizens into mandatory military service in 2027, a 10% increase from 2026.",
+   "source": "The Citizen",
+   "time": "26 Dec",
+   "url": "https://www.citizen.co.za/news/news-world/news-africa/nigeria-food-handout-stampede-kills-19-on-christmas-day/",
+   "headline": "Nigeria food handout stampede kills 19 on Christmas Day",
+   "summary": "At least 19 people died in a stampede during a food handout distribution in Cross River State on Christmas Day, according to local media.",
    "points": [],
-   "publishedLabel": "25 Dec 2026",
+   "publishedLabel": "26 Dec 2026",
    "article": [
-    "Russian President Vladimir Putin signed a decree on Friday ordering 286,000 citizens into mandatory military service in 2027, a 10% increase from 2026. The decree directs regional authorities and draft commissions to meet year-round conscription targets introduced in 2026. The announcement came on Christmas Day as signs of a U.S.-brokered truce in Ukraine began to weaken. The 286,000 conscripts represent Russia’s second-largest draft in a decade, behind only the 295,000 in 2025.",
-    "Vladimir Putin has signed a decree to draft 286,000 Russians into compulsory military service in 2027. The decree, published on Russia’s legal portal, mandates year-round conscription from January to December 2027. Citizens aged 18 to 30 not in the reserve forces will be called up under the new plan. The 2027 draft increases from 2026’s 261,000 by 25,000, or nearly 10%."
+    "At least 19 people died in a stampede during a food handout distribution in Cross River State on Christmas Day, according to local media. Police reported 15 women, three men, and one minor died as crowds gathered for food donated by Senator Asuquo Ekpenyong in Calabar, Cross River State. A police spokesman confirmed 19 deaths, with 12 others injured, during a stampede at a food distribution event in Calabar.",
+    "Dr Edu personally conveyed condolences to Senator Bassey Otu, his wife, Senator Asuquo Ekpenyong, and the people of Cross River State following the stampede. Edu described the incident as heartbreaking, noting it occurred on Christmas Day amid a planned goodwill initiative by Senator Ekpenyong. Dr Edu offered prayers and support to the families affected by the stampede and urged them to find strength during the tragedy."
    ],
    "articleStatus": "ready",
    "articleOrigin": "generated",
-   "articleUpdatedAt": "2026-12-26T06:18:11+00:00",
+   "articleUpdatedAt": "2026-12-26T13:26:17+00:00",
    "articleSources": [
     {
-     "name": "Fox News",
-     "url": "https://www.foxnews.com/world/putin-orders-massive-military-draft-2027-second-largest-russian-call-up-decade-report"
+     "name": "The Citizen",
+     "url": "https://www.citizen.co.za/news/news-world/news-africa/nigeria-food-handout-stampede-kills-19-on-christmas-day/"
     },
     {
-     "name": "Ukrainska Pravda",
-     "url": "https://www.pravda.com.ua/eng/news/2026/12/25/8069435/"
+     "name": "The Sun - Nigeria",
+     "url": "https://thesun.ng/christmas-day-tragedy-edu-mourns-calabar-stampede-victims-condoles-otu-wife-ekpenyong/"
     }
    ],
    "location": {
-    "label": "Kyiv, Ukraine",
-    "shortLabel": "Ukraine",
-    "lat": 50.4501,
-    "lng": 30.5234
+    "label": "Nairobi, Kenya",
+    "shortLabel": "East Africa",
+    "lat": -1.2921,
+    "lng": 36.8219
    },
-   "image": "https://static.foxnews.com/foxnews.com/content/uploads/2025/12/vladimir-putin-valery-gerasimov.jpg",
-   "imageAlt": "Putin signs decree drafting 286,000 conscripts for 2027 military service",
+   "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/25/c8441ca6-3098-4589-bf5e-ebab57d1be1f/thumbnail/1200x630/53ee30a3105db11b18a252c3fb0eebf1/2026-12-25t202707z-1781159866-rc28fparv4w8-rtrmadp-3-nigeria-accident.jpg",
+   "imageAlt": "Stampede at Christmas charity food distribution in southern Nigeria leaves at least 19 dead",
+   "imageCredit": "CBS News"
+  },
+  {
+   "id": "kim-jong-un-opens-ski-resort-near",
+   "topic": "world",
+   "source": "Fox News",
+   "time": "26 Dec",
+   "url": "https://www.foxnews.com/world/kim-jong-un-touts-civilized-life-new-ski-resort-opening-near-chinese-border",
+   "headline": "Kim Jong Un opens new ski resort near China border, calls it a sign of civilized life",
+   "summary": "On Christmas Eve, Kim Jong Un visited the Bukpo Taesan Ski and Cultural Resort in Samjiyon, declaring the opening a 'high level of qualification' achievement under the Workers' Party's revolutionary construction efforts.",
+   "points": [],
+   "publishedLabel": "26 Dec 2026",
+   "article": [
+    "On Christmas Eve, Kim Jong Un visited the Bukpo Taesan Ski and Cultural Resort in Samjiyon, declaring the opening a 'high level of qualification' achievement under the Workers' Party's revolutionary construction efforts. Kim expressed hope that the resort would become a model for physical training and a symbol of the DPRK's civilized lifestyle, as reported by KCNA.",
+    "Kim Jong-un attended the ski resort's grand opening with his family, marking it as a symbol of the 'level of civilized life' promised by state media on Saturday. Kim praised the Samjiyon mountain resort near China as a 'high level of qualification' success, citing it as proof of the Workers' Party's revolutionary construction policy, according to KCNA."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-26T13:26:54+00:00",
+   "articleSources": [
+    {
+     "name": "Fox News",
+     "url": "https://www.foxnews.com/world/kim-jong-un-touts-civilized-life-new-ski-resort-opening-near-chinese-border"
+    },
+    {
+     "name": "South China Morning Post",
+     "url": "https://www.scmp.com/news/asia/east-asia/article/3379374/north-koreas-kim-opens-ski-resort-hails-it-mark-civilised-life"
+    }
+   ],
+   "location": {
+    "label": "Beijing, China",
+    "shortLabel": "Beijing",
+    "lat": 39.9042,
+    "lng": 116.4074
+   },
+   "image": "https://static.foxnews.com/foxnews.com/content/uploads/2026/12/kim-jong-un-samjiyon-ski-resort-opening.jpg",
+   "imageAlt": "North Korea's Kim Jong Un opens Samjiyon ski resort with daughter Kim Ju Ae",
    "imageCredit": "Fox News"
+  },
+  {
+   "id": "iran-designates-australian-navy-terrorist-organisation-retaliation",
+   "topic": "world",
+   "source": "The Guardian",
+   "time": "26 Dec",
+   "url": "https://www.theguardian.com/australia-news/2026/dec/26/iran-designates-australian-navy-as-terrorist-organisation-in-political-retaliation-ntwnfb",
+   "headline": "Iran designates Australian navy as terrorist organisation in retaliation for IRGC label",
+   "summary": "Iran’s foreign minister stated that Australia’s move violated international law and reflects an ongoing anti-Iranian stance.",
+   "points": [],
+   "publishedLabel": "26 Dec 2026",
+   "article": [
+    "Iran’s foreign minister stated that Australia’s move violated international law and reflects an ongoing anti-Iranian stance.",
+    "Iran’s foreign ministry has labeled the Australian Navy a terrorist organisation in retaliation for Australia’s designation of the IRGC as a terrorist entity. Iran claims Australia’s labeling of the IRGC as a terrorist group violates international law and is part of a broader anti-Iranian policy. Iran’s decision is grounded in a 2019 law that imposes reciprocal measures on any country supporting the U.S. designation of the IRGC as a terrorist group."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-26T13:27:23+00:00",
+   "articleSources": [
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/australia-news/2026/dec/26/iran-designates-australian-navy-as-terrorist-organisation-in-political-retaliation-ntwnfb"
+    },
+    {
+     "name": "Middle East Eye",
+     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/iran-declares-australian-navy-terror-organisation-retaliation-irgc"
+    }
+   ],
+   "location": {
+    "label": "Tehran, Iran",
+    "shortLabel": "Iran",
+    "lat": 35.6892,
+    "lng": 51.389
+   },
+   "image": "https://i.guim.co.uk/img/media/049ead7a0d7e01c956d29a0cdff9aee6282467d6/301_0_7212_5773/master/7212.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=158592ccc33c9969c6af8486748e301b",
+   "imageAlt": "Iran designates Australian navy as terrorist organisation in retaliation for IRGC label",
+   "imageCredit": "The Guardian"
+  },
+  {
+   "id": "indonesia-denies-plans-buy-400-air-defence",
+   "topic": "world",
+   "source": "Middle East Eye",
+   "time": "26 Dec",
+   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/indonesia-denies-planning-buy-s-400-air-defence-turkey",
+   "headline": "Indonesia denies plans to buy S-400 air defence systems from Turkey",
+   "summary": "Indonesia has denied reports that it plans to purchase Russian S-400 air-defence systems from Turkey, saying no agreement exists.",
+   "points": [],
+   "publishedLabel": "26 Dec 2026",
+   "article": [
+    "Indonesia has denied reports that it plans to purchase Russian S-400 air-defence systems from Turkey, saying no agreement exists. Indonesia’s defence ministry stated that the claim of S-400 transfer from Turkey is false, confirming no such deal is underway. As of now, Indonesia has not approved any purchase of S-400 systems from Turkey, and no transfer is occurring. A Reuters report on Thursday claimed Turkey would begin transferring S-400 systems to Indonesia within hours, citing US officials.",
+    "Indonesia dismissed reports of acquiring S-400 air-defence systems from Turkey, saying the move would end a long-standing US-Turkey dispute. The Indonesian defence ministry confirmed to Reuters that the alleged transfer of S-400 systems from Turkey is untrue. No decision has been made by Indonesia to buy S-400 systems from Turkey, and no transfer is currently happening. Reuters reported Thursday that Turkey was preparing to physically deliver S-400 systems to Indonesia, citing a US source."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-26T13:28:03+00:00",
+   "articleSources": [
+    {
+     "name": "Middle East Eye",
+     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/indonesia-denies-planning-buy-s-400-air-defence-turkey"
+    },
+    {
+     "name": "The Express Tribune",
+     "url": "https://tribune.com.pk/story/2647508/indonesia-denies-planning-to-buy-s-400-air-defence-from-turkey"
+    }
+   ],
+   "location": {
+    "label": "Moscow, Russia",
+    "shortLabel": "Russia",
+    "lat": 55.7558,
+    "lng": 37.6173
+   },
+   "featured": false,
+   "image": "https://www.al-monitor.com/sites/default/files/styles/social_media_share/public/2026-12/2026-12-24T200815Z_2_LYNXMPEMBN127_RTROPTP_3_WW2-ANNIVERSARY-RUSSIA-PARADE.JPG?h=780e8245&itok=3eXNwOML",
+   "imageAlt": "Russia marks Victory Day with military parade in Moscow",
+   "imageCredit": "Al-Monitor"
+  },
+  {
+   "id": "south-korean-president-announces-nuclear-submarine-program",
+   "topic": "world",
+   "source": "The Korea Times",
+   "time": "26 Dec",
+   "url": "https://www.koreatimes.co.kr/southkorea/defense/20261226/lee-says-nuclear-powered-submarine-project-underway-us-fuel-talks-continue?utm_source=rss",
+   "headline": "South Korean president announces nuclear submarine program progress, but U.S. fuel deal still pending",
+   "summary": "Lee Jae Myung confirmed on X that Korea can build a nuclear-powered submarine using domestic technology and has initiated the development process.",
+   "points": [],
+   "publishedLabel": "26 Dec 2026",
+   "article": [
+    "Lee Jae Myung confirmed on X that Korea can build a nuclear-powered submarine using domestic technology and has initiated the development process. He noted that securing funding and advancing detailed design are the next steps, with an agreement already reached with the U.S. on fuel. President Donald Trump in October 2025 permitted Korea to use nuclear material for submarine propulsion.",
+    "South Korean President Lee Jae Myung said the country has begun preparations for its first nuclear-powered submarine, but acknowledged that securing nuclear fuel from the U.S. remains unresolved. Lee stated that because enriched uranium must be imported from the U.S., procurement procedures for nuclear fuel are currently being negotiated."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-26T13:28:40+00:00",
+   "articleSources": [
+    {
+     "name": "The Korea Times",
+     "url": "https://www.koreatimes.co.kr/southkorea/defense/20261226/lee-says-nuclear-powered-submarine-project-underway-us-fuel-talks-continue?utm_source=rss"
+    },
+    {
+     "name": "MyNorthwest",
+     "url": "https://mynorthwest.com/world/south-korean-president-says-nuclear-submarine-plan-is-advancing-but-us-fuel-deal-unresolved/4316044"
+    }
+   ],
+   "location": {
+    "label": "Tokyo, Japan",
+    "shortLabel": "Tokyo",
+    "lat": 35.6762,
+    "lng": 139.6503
+   },
+   "featured": false,
+   "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/26/581240.JPG?v=3.1",
+   "imageAlt": "South Korean president announces nuclear submarine program progress, but U.S. fuel deal still pending",
+   "imageCredit": "Japan Times"
+  },
+  {
+   "id": "iraqs-kataib-hezbollah-warns-residents-near-embassy",
+   "topic": "world",
+   "source": "Al-Monitor",
+   "time": "26 Dec",
+   "url": "https://www.al-monitor.com/originals/2026/12/iraqs-kataib-hezbollah-warns-residents-near-us-embassy-move-away",
+   "headline": "Iraq's Kataib Hezbollah warns residents near US embassy to move away",
+   "summary": "Kataib Hezbollah, an Iran-backed group, warned residents near Baghdad's US embassy to evacuate and threatened business partners of Prime Minister Ali al-Zaidi on December 26.",
+   "points": [],
+   "publishedLabel": "26 Dec 2026",
+   "article": [
+    "Kataib Hezbollah, an Iran-backed group, warned residents near Baghdad's US embassy to evacuate and threatened business partners of Prime Minister Ali al-Zaidi on December 26. Prime Minister Ali al-Zaidi is attempting to bring armed factions and their weapons under central government control.",
+    "Kataib Hezbollah, a powerful Iran-backed group, issued a warning on December 26 urging residents near Baghdad's US embassy to leave and threatening business partners of Prime Minister Ali al-Zaidi. Ali al-Zaidi has been pushing to bring armed factions and their weapons under central government authority."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-26T13:29:09+00:00",
+   "articleSources": [
+    {
+     "name": "Al-Monitor",
+     "url": "https://www.al-monitor.com/originals/2026/12/iraqs-kataib-hezbollah-warns-residents-near-us-embassy-move-away"
+    },
+    {
+     "name": "KFGO - 790 AM - Fargo",
+     "url": "https://kfgo.com/2026/12/26/iraqs-kataib-hezbollah-warns-residents-near-us-embassy-to-move-away/"
+    }
+   ],
+   "location": {
+    "label": "Tehran, Iran",
+    "shortLabel": "Iran",
+    "lat": 35.6892,
+    "lng": 51.389
+   },
+   "featured": false,
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b2a3c5015892-1797930064.jpg?resize=1920%2C1440",
+   "imageAlt": "Iraq tightens security across Baghdad as Iran-backed fighters issue threats",
+   "imageCredit": "Al Jazeera English"
+  },
+  {
+   "id": "iranian-forces-multiple-oil-tankers-hit-naval",
+   "topic": "world",
+   "source": "The Express Tribune",
+   "time": "26 Dec",
+   "url": "https://tribune.com.pk/story/2647486/iraqs-kataib-hezbollah-claims-thursday-attack-on-us-base-in-kuwait",
+   "headline": "Iranian forces report multiple oil tankers hit by naval mines in the Strait of Hormuz on Saturday",
+   "summary": "The Iranian navy stated in a statement via IRNA that a tanker entered a restricted zone in the Strait of Hormuz, triggering a fire after a mine strike.",
+   "points": [],
+   "publishedLabel": "26 Dec 2026",
+   "article": [
+    "The Iranian navy stated in a statement via IRNA that a tanker entered a restricted zone in the Strait of Hormuz, triggering a fire after a mine strike.",
+    "The IRGC Navy's Public Relations Office said the two incidents brought the total number of oil tankers hit by mines in the Strait of Hormuz to four within the past 24 hours. Mehr reported that two tankers, escorted by US military fighter jets, were attempting to smuggle oil covertly through the Strait of Hormuz when they struck mines."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-26T13:30:39+00:00",
+   "articleSources": [
+    {
+     "name": "The Express Tribune",
+     "url": "https://tribune.com.pk/story/2647486/iraqs-kataib-hezbollah-claims-thursday-attack-on-us-base-in-kuwait"
+    },
+    {
+     "name": "Middle East Eye",
+     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/two-tankers-hit-naval-mines-western-part-hormuz-irgc-says"
+    }
+   ],
+   "location": {
+    "label": "Tehran, Iran",
+    "shortLabel": "Iran",
+    "lat": 35.6892,
+    "lng": 51.389
+   },
+   "featured": false,
+   "image": "https://www.middleeasteye.net/sites/default/files/2026-12/2026-12-02T070925Z_1416132405_RC2HZOAGNC8R_RTRMADP_3_IRAN-CRISIS-OMAN-HORMUZ.JPG",
+   "imageAlt": "Iranian forces report multiple oil tankers hit by naval mines in the Strait of Hormuz on Saturday",
+   "imageCredit": "Middle East Eye"
   },
   {
    "id": "christmas-2026-heres-whats-open-closed-christmas",
@@ -546,7 +883,7 @@
    ],
    "articleStatus": "ready",
    "articleOrigin": "generated",
-   "articleUpdatedAt": "2026-12-26T06:18:41+00:00",
+   "articleUpdatedAt": "2026-12-26T13:31:53+00:00",
    "articleSources": [
     {
      "name": "WNYW - Fox 5 -New York",
@@ -557,6 +894,7 @@
      "url": "https://www.fox4news.com/news/dallas-grocery-stores-open-christmas-eve-christmas-day-2026"
     }
    ],
+   "featured": false,
    "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/23/0815d8f7-3dac-46d7-813b-ea201a22894d/thumbnail/1200x630/164aed309d5d3344d87651a5f1942196/gettyimages-2310420084.jpg",
    "imageAlt": "Christmas 2026: Here’s what's open and closed on Christmas Eve and Christmas Day",
    "imageCredit": "CBS News",
@@ -566,43 +904,6 @@
     "lat": 44.0225,
     "lng": -92.4669
    }
-  },
-  {
-   "id": "iran-vows-destroy-artificial-intelligence-infrastructure-if",
-   "topic": "world",
-   "source": "Fox News",
-   "time": "25 Dec",
-   "url": "https://www.foxnews.com/world/iran-vows-destroy-us-artificial-intelligence-infrastructure-war-resumes",
-   "headline": "Iran vows to destroy US artificial intelligence infrastructure if war resumes",
-   "summary": "At a press conference in Tehran, IRGC spokesperson Brigadier General Hossein Mohebbi stated Iran would target U.S. AI infrastructure if the U.S. launched another attack.",
-   "points": [],
-   "publishedLabel": "25 Dec 2026",
-   "article": [
-    "At a press conference in Tehran, IRGC spokesperson Brigadier General Hossein Mohebbi stated Iran would target U.S. AI infrastructure if the U.S. launched another attack. U.S.-linked AI and cloud systems in the region are primarily located in the UAE, Bahrain, Saudi Arabia, Qatar, and Israel.",
-    "Iran’s IRGC threatened to attack U.S. AI facilities in the region if the U.S. launched a new military strike against Iran. Mohebbi, speaking at a Tehran press conference, responded to U.S. threats of renewed attacks and the naval blockade imposed on Iran. He claimed the U.S.-Iran conflict has reached a deadlock, warning that a ground offensive would face 'fierce resistance'. Mohebbi warned that a potential ground invasion of Iran would result in even greater military losses, citing U.S. setbacks in Iraq and Afghanistan."
-   ],
-   "articleStatus": "ready",
-   "articleOrigin": "generated",
-   "articleUpdatedAt": "2026-12-26T06:19:25+00:00",
-   "articleSources": [
-    {
-     "name": "Fox News",
-     "url": "https://www.foxnews.com/world/iran-vows-destroy-us-artificial-intelligence-infrastructure-war-resumes"
-    },
-    {
-     "name": "The Express Tribune",
-     "url": "https://tribune.com.pk/story/2647355/iranian-army-says-it-shot-down-us-drone-near-strait-of-hormuz"
-    }
-   ],
-   "location": {
-    "label": "Jerusalem, Israel",
-    "shortLabel": "Israel",
-    "lat": 31.7683,
-    "lng": 35.2137
-   },
-   "image": "https://static.foxnews.com/foxnews.com/content/uploads/2026/12/Hossein-Mohebbi.jpg",
-   "imageAlt": "Iran's IRGC threatens to burn US AI infrastructure if strikes resume",
-   "imageCredit": "Fox News"
   },
   {
    "id": "claude-finds-likely-1968-chinese-nuclear-test",
@@ -620,7 +921,7 @@
    ],
    "articleStatus": "ready",
    "articleOrigin": "generated",
-   "articleUpdatedAt": "2026-12-26T06:06:39+00:00",
+   "articleUpdatedAt": "2026-12-26T13:38:30+00:00",
    "articleSources": [
     {
      "name": "The Next Web",
@@ -637,191 +938,10 @@
     "lat": 39.9042,
     "lng": 116.4074
    },
+   "featured": false,
    "image": "https://www.conservativereview.com/media-library/image.jpg?id=69004646&width=1200&height=600&coordinates=0%2C156%2C0%2C157",
    "imageAlt": "Claude finds a likely 1968 Chinese nuclear test in an Apollo 8 photo",
    "imageCredit": "Conservative Review"
-  },
-  {
-   "id": "judge-orders-ice-reveal-locations-detainees-final",
-   "topic": "world",
-   "source": "MyNorthwest",
-   "time": "24 Dec",
-   "url": "https://mynorthwest.com/national/a-judge-orders-ice-to-restore-detainee-locations-after-immigrants-disappeared-from-online-tracker/4315875",
-   "headline": "Judge orders ICE to reveal locations of detainees with final deportation orders",
-   "summary": "A federal judge in Massachusetts blocked ICE’s unannounced policy shift that removed detainees with final deportation orders from the online locator system.",
-   "points": [],
-   "publishedLabel": "24 Dec 2026",
-   "article": [
-    "A federal judge in Massachusetts blocked ICE’s unannounced policy shift that removed detainees with final deportation orders from the online locator system. The court order remains in effect as the legal challenge progresses through the federal judiciary. Legal advocates argued the policy hindered access to detainees for lawyers and family, violating constitutional rights to challenge deportation orders.",
-    "ICE abruptly ceased reporting detainee locations in September, prompting a judge to order the agency to disclose where those subject to final removal are being held. Judge Allison D. Burroughs ordered the government to stop the unannounced policy that made it harder for legal representatives and family members to locate detained individuals."
-   ],
-   "articleStatus": "ready",
-   "articleOrigin": "generated",
-   "articleUpdatedAt": "2026-12-26T06:19:56+00:00",
-   "articleSources": [
-    {
-     "name": "MyNorthwest",
-     "url": "https://mynorthwest.com/national/a-judge-orders-ice-to-restore-detainee-locations-after-immigrants-disappeared-from-online-tracker/4315875"
-    },
-    {
-     "name": "The Guardian US",
-     "url": "https://www.theguardian.com/us-news/2026/dec/24/ice-detainee-location-final-removal"
-    }
-   ],
-   "location": {
-    "label": "Boston, Massachusetts, USA",
-    "shortLabel": "Boston",
-    "lat": 42.3601,
-    "lng": -71.0589
-   },
-   "image": "https://i.abcnewsfe.com/a/dbd41fac-059a-4e20-bd33-aa98e74a438c/ice-agent-ap-jef-261224_1798142186767_hpMain_16x9.jpg?w=1600",
-   "imageAlt": "Judge orders ICE to reveal locations of detainees with final deportation orders",
-   "imageCredit": "ABC News (US)"
-  },
-  {
-   "id": "south-korea-suspected-ai-hack-exposing-data",
-   "topic": "tech",
-   "source": "South China Morning Post",
-   "time": "25 Dec",
-   "url": "https://www.scmp.com/news/asia/east-asia/article/3379330/south-korea-flags-suspected-ai-hack-exposed-data-860000-travellers",
-   "headline": "South Korea reports suspected AI hack exposing data of 860,000 travellers",
-   "summary": "South Korea’s customs agency said a suspected AI-powered hack breached its traveller declaration system, exposing personal data of about 860,000 people.",
-   "points": [],
-   "publishedLabel": "25 Dec 2026",
-   "article": [
-    "South Korea’s customs agency said a suspected AI-powered hack breached its traveller declaration system, exposing personal data of about 860,000 people. The Korea Customs Service detected unusual access on Tuesday and immediately implemented emergency security measures to contain the threat.",
-    "South Korea's customs agency confirmed a suspected AI-powered hack that compromised its online traveller declaration system, affecting an estimated 860,000 individuals. This incident follows a surge of cyberattacks in South Korea targeting financial institutions, the state utility, and the justice ministry over recent months. The Korea Customs Service identified abnormal access on Tuesday and swiftly activated emergency protocols to block the intrusion. Officials are still assessing the full extent of the breach and the method used; exposed data may include names, dates of birth, first three passport digits, customs declarations, number of family members, and crew status."
-   ],
-   "articleStatus": "ready",
-   "articleOrigin": "generated",
-   "articleUpdatedAt": "2026-12-26T06:23:37+00:00",
-   "articleSources": [
-    {
-     "name": "South China Morning Post",
-     "url": "https://www.scmp.com/news/asia/east-asia/article/3379330/south-korea-flags-suspected-ai-hack-exposed-data-860000-travellers"
-    },
-    {
-     "name": "The Express Tribune",
-     "url": "https://tribune.com.pk/story/2647388/south-korea-says-suspected-ai-hack-exposes-data-of-860000-travellers"
-    }
-   ],
-   "location": {
-    "label": "Seoul, South Korea",
-    "shortLabel": "Seoul",
-    "lat": 37.5665,
-    "lng": 126.978
-   },
-   "featured": false,
-   "image": "https://nypost.com/wp-content/uploads/sites/2/2026/12/153044392.jpg?quality=75&strip=all&w=1200",
-   "imageAlt": "South Korea reports suspected AI hack exposing data of 860,000 travellers",
-   "imageCredit": "Off The Press"
-  },
-  {
-   "id": "federal-judge-dismisses-lawsuit-challenging-trumps-miami",
-   "topic": "world",
-   "source": "Williamsport Sun-Gazette",
-   "time": "25 Dec",
-   "url": "https://www.sungazette.com/uncategorized/2026/12/judge-throws-out-lawsuit-challenging-donald-trumps-planned-presidential-library-tower-in-miami/",
-   "headline": "Federal judge dismisses lawsuit challenging Trump’s Miami presidential library",
-   "summary": "A federal judge ruled that local residents lack legal standing to sue over Donald Trump’s planned 47-story presidential library in Miami.",
-   "points": [],
-   "publishedLabel": "25 Dec 2026",
-   "article": [
-    "A federal judge ruled that local residents lack legal standing to sue over Donald Trump’s planned 47-story presidential library in Miami. Judge Rodolfo A. Ruiz II dismissed the lawsuit claiming Florida’s land donation to Trump’s library foundation violated constitutional principles. The judge found the lawsuit premature, citing speculative plans and hypothetical harm, not actual or imminent damage. The plaintiffs argued that transferring public land to Trump’s foundation breached the Domestic Emoluments Clause, but the court rejected this claim.",
-    "A lawsuit targeting Trump’s proposed Miami library was dismissed for failing to prove actual and imminent harm to the plaintiffs. The lawsuit, filed in May by a nonprofit, students, and residents, claimed the land transfer would unconstitutionally benefit Trump and harm traffic and property values."
-   ],
-   "articleStatus": "ready",
-   "articleOrigin": "generated",
-   "articleUpdatedAt": "2026-12-26T06:27:54+00:00",
-   "articleSources": [
-    {
-     "name": "Williamsport Sun-Gazette",
-     "url": "https://www.sungazette.com/uncategorized/2026/12/judge-throws-out-lawsuit-challenging-donald-trumps-planned-presidential-library-tower-in-miami/"
-    },
-    {
-     "name": "BizPac Review",
-     "url": "https://www.bizpacreview.com/2026/12/24/trump-scores-legal-victory-as-judge-tosses-challenge-to-miami-presidential-library-1672607/"
-    }
-   ],
-   "location": {
-    "label": "Washington, D.C., USA",
-    "shortLabel": "Washington, D.C.",
-    "lat": 38.9072,
-    "lng": -77.0369
-   },
-   "featured": false,
-   "image": "https://i.abcnewsfe.com/a/094f31f3-135f-4871-b344-17da13e29c76/wirestory_cf0760e53fa3150ac2be33a0fef4d97f_16x9.jpg?w=1600",
-   "imageAlt": "Federal judge dismisses lawsuit challenging Trump’s Miami presidential library",
-   "imageCredit": "ABC News (US)"
-  },
-  {
-   "id": "crude-oils-40-rally-set-biggest-gain",
-   "topic": "business",
-   "source": "Economic Times",
-   "time": "26 Dec",
-   "url": "https://economictimes.indiatimes.com/markets/commodities/news/crude-oils-40-rally-set-for-biggest-gain-since-2021-thanks-to-iran-war-what-experts-expect-in-2027/articleshow/137053582.cms",
-   "headline": "Crude oil's 40% rally set for biggest gain since 2021 thanks to Iran war. What experts expect in 2027?",
-   "summary": "Brent crude hit $90.80 while WTI dipped to $80.93, with both still expected to rise by over 40% annually.",
-   "points": [],
-   "publishedLabel": "26 Dec 2026",
-   "article": [
-    "Brent crude hit $90.80 while WTI dipped to $80.93, with both still expected to rise by over 40% annually. Ongoing attacks on tankers and energy sites in the Gulf and Iraq have maintained high supply uncertainty. Analysts predict Brent could exceed $100; Goldman forecasts $140 in 2027 if output remains low, while JPMorgan highlights pipeline and transfer logistics as stabilizing factors.",
-    "Oil traders reversed gains this week after tanker attacks and reported strikes on Saudi energy sites increased supply risks. By Wednesday, selling pressure emerged after Trump stated the U.S. had no immediate military plan against Iran. The pullback wiped out Tuesday’s gains in both WTI and Brent, though February WTI ended the week slightly higher."
-   ],
-   "articleStatus": "ready",
-   "articleOrigin": "generated",
-   "articleUpdatedAt": "2026-12-26T06:04:49+00:00",
-   "articleSources": [
-    {
-     "name": "Economic Times",
-     "url": "https://economictimes.indiatimes.com/markets/commodities/news/crude-oils-40-rally-set-for-biggest-gain-since-2021-thanks-to-iran-war-what-experts-expect-in-2027/articleshow/137053582.cms"
-    },
-    {
-     "name": "Oilprice.com",
-     "url": "https://oilprice.com/Energy/Oil-Prices/Oil-Gives-Back-War-Premium-After-Tanker-Attacks-Spark-Rally.html"
-    }
-   ],
-   "location": {
-    "label": "Tehran, Iran",
-    "shortLabel": "Iran",
-    "lat": 35.6892,
-    "lng": 51.389
-   },
-   "image": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-255632,resizemode-75,msid-137053582/markets/commodities/news/crude-oils-40-rally-set-for-biggest-gain-since-2021-thanks-to-iran-war-what-experts-expect-in-2027.jpg",
-   "imageAlt": "Crude oil's 40% rally set for biggest gain since 2021 thanks to Iran war. What experts expect in 2027?",
-   "imageCredit": "Economic Times"
-  },
-  {
-   "id": "communications-minister-expresses-concern-disruptions-caused-dense",
-   "topic": "world",
-   "source": "Dawn",
-   "time": "25 Dec",
-   "url": "https://www.dawn.com/news/2053729/communications-minister-expresses-concern-over-disruptions-caused-by-dense-fog-on-motorways",
-   "headline": "Communications minister expresses concern over disruptions caused by dense fog on motorways",
-   "summary": "Federal Communications Minister Abdul Aleem Khan on Friday urged citizens to avoid travel during dense fog, citing risks to safety on motorways, especially at night.",
-   "points": [],
-   "publishedLabel": "25 Dec 2026",
-   "article": [
-    "Federal Communications Minister Abdul Aleem Khan on Friday urged citizens to avoid travel during dense fog, citing risks to safety on motorways, especially at night. The minister emphasized that while weather conditions are uncontrollable, protecting public life and property remains the top priority during fog-related hazards. He stressed that temporary traffic diversion measures are essential to safeguard public safety during such foggy conditions.",
-    "Dense fog blanketed Lahore and parts of Punjab on Friday, reducing visibility to just a few meters and disrupting both road and air travel as motorway sections were closed and dozens of flights were cancelled. The minister reiterated a call for citizens to avoid unnecessary travel, especially at night, amid widespread fog affecting motorways and causing travel difficulties. The fog, which started late at night and worsened by morning, reduced visibility to about 50 meters on outer roads in Lahore and reached zero on some national highways."
-   ],
-   "articleStatus": "ready",
-   "articleOrigin": "generated",
-   "articleUpdatedAt": "2026-12-26T06:34:26+00:00",
-   "articleSources": [
-    {
-     "name": "Dawn",
-     "url": "https://www.dawn.com/news/2053729/communications-minister-expresses-concern-over-disruptions-caused-by-dense-fog-on-motorways"
-    },
-    {
-     "name": "The Express Tribune",
-     "url": "https://tribune.com.pk/story/2647460/fog-throws-travel-into-disarray-in-punjab"
-    }
-   ],
-   "featured": false,
-   "image": "https://i.dawn.com/large/2016/11/581cecf945791.jpg",
-   "imageAlt": "Communications minister expresses concern over disruptions caused by dense fog on motorways",
-   "imageCredit": "Dawn"
   },
   {
    "id": "hubble-observes-star-pulling-gas-nearby-exoplanet",
@@ -839,7 +959,7 @@
    ],
    "articleStatus": "ready",
    "articleOrigin": "generated",
-   "articleUpdatedAt": "2026-12-26T06:03:50+00:00",
+   "articleUpdatedAt": "2026-12-26T13:14:32+00:00",
    "articleSources": [
     {
      "name": "Interesting Engineering",
@@ -1248,291 +1368,829 @@
   "The Federalist"
  ],
  "COVERAGE": {
-  "crude-oils-40-rally-set-biggest-gain": [
+  "royals-attend-christmas-service-before-king-charles": [
    [
-    "Oilprice.com",
-    "24 Dec",
-    "https://oilprice.com/Energy/Oil-Prices/Oil-Gives-Back-War-Premium-After-Tanker-Attacks-Spark-Rally.html",
-    "Oil Gives Back War Premium After Tanker Attacks Spark Rally"
-   ],
-   [
-    "CNBC",
-    "24 Dec",
-    "https://www.cnbc.com/2026/12/24/oil-price-today-wti-brent-hormuz.html",
-    "Oil slips as Trump eases Iran fears, but set for big annual gain"
-   ],
-   [
-    "Economic Times",
-    "26 Dec",
-    "https://economictimes.indiatimes.com/markets/commodities/news/crude-oils-40-rally-set-for-biggest-gain-since-2021-thanks-to-iran-war-what-experts-expect-in-2027/articleshow/137053582.cms",
-    "Crude oil's 40% rally set for biggest gain since 2021 thanks to Iran war. What experts expect in 2027?"
-   ]
-  ],
-  "claude-finds-likely-1968-chinese-nuclear-test": [
-   [
-    "Conservative Review",
-    "24 Dec",
-    "https://www.conservativereview.com/in-the-beginning-apollo-8-crews-1968-christmas-eve-message-inspires-even-today-2678841312.html",
-    "‘In the beginning’: Apollo 8 crew’s 1968 Christmas Eve message inspires even today"
-   ],
-   [
-    "Techmeme",
+    "CityNews Edmonton",
     "25 Dec",
-    "https://www.techmeme.com/261225/p3#a261225p3",
-    "Anthropic's Nitarshan Rajkumar used Opus 5.6 to spot the glint of a Chinese nuclear test in a 1968 Apollo 8 photo, possibly the only such image taken from orbit (Zeyi Yang/New York Times)"
+    "https://edmonton.citynews.ca/2026/12/24/uk-royals-will-attend-christmas-service-before-king-charles-broadcast-queen-absent-because-of-flu/",
+    "UK royals will attend Christmas service before King Charles’ broadcast; queen absent because of flu"
    ],
    [
-    "Dallas Express",
+    "CityNews Ottawa",
     "25 Dec",
-    "https://dallasexpress.com/health/did-apollo-8-photograph-chinas-nuclear-blast-a-texas-paper-holds-a-clue/",
-    "Did Apollo 8 Photograph China’s Nuclear Blast? A Texas Paper Holds A Clue"
+    "https://ottawa.citynews.ca/2026/12/25/uk-royals-will-attend-christmas-service-before-king-charles-broadcast-queen-absent-because-of-flu/",
+    "UK royals will attend Christmas service before King Charles’ broadcast; queen absent because of flu"
    ],
    [
-    "The Next Web",
+    "CityNews Calgary",
     "25 Dec",
-    "https://thenextweb.com/news/apollo-8-photo-chinese-nuclear-test-1968-claude-opus",
-    "Claude finds a likely 1968 Chinese nuclear test in an Apollo 8 photo"
+    "https://calgary.citynews.ca/2026/12/24/uk-royals-will-attend-christmas-service-before-king-charles-broadcast-queen-absent-because-of-flu/",
+    "UK royals will attend Christmas service before King Charles’ broadcast; queen absent because of flu"
    ],
    [
-    "Gizmodo",
-    "26 Dec",
-    "https://gizmodo.com/did-ai-just-help-find-a-chinese-nuclear-bomb-test-in-apollo-8-photos-from-1968-2000856729",
-    "Did AI Just Help Find a Chinese Nuclear Bomb Test in Apollo 8 Photos From 1968?"
-   ]
-  ],
-  "stampede-christmas-charity-food-distribution-southern-nigeria": [
-   [
-    "The Express Tribune",
+    "Gloucestershire Live",
     "25 Dec",
-    "https://tribune.com.pk/story/2647397/crowd-crush-kills-19-in-nigeria-after-false-report-of-christmas-food-handout",
-    "Crowd crush kills 19 in Nigeria after false report of Christmas food handout"
+    "https://www.gloucestershirelive.co.uk/news/royal-news/queen-miss-christmas-day-service-11292991",
+    "Queen to miss Christmas Day service 'due to illness'"
    ],
    [
     "The Straits Times",
     "25 Dec",
-    "https://www.straitstimes.com/world/crowd-crush-kills-19-in-nigeria-after-false-report-of-christmas-food-handout",
-    "Nigeria food handout stampede kills 19 on Christmas day"
+    "https://www.straitstimes.com/world/europe/britains-queen-camilla-to-miss-christmas-church-service-as-she-recovers-from-flu",
+    "King Charles leads royal family to Christmas church service without flu-hit Camilla"
    ],
    [
-    "ABC News (US)",
+    "LeedsLive",
     "25 Dec",
-    "https://abcnews.com/International/wireStory/crush-christmas-charity-event-southern-nigeria-leaves-19-139180452",
-    "Stampede at Christmas charity event in Nigeria leaves at least 19 dead"
+    "https://www.leeds-live.co.uk/news/uk-world-news/queen-miss-sandringham-service-recovers-35104627",
+    "Queen to miss Sandringham service as she recovers from flu, Palace says"
    ],
    [
-    "Hindustan Times",
+    "ABC7chicago.com",
     "25 Dec",
-    "https://www.hindustantimes.com/world-news/stampede-at-christmas-charity-event-in-southern-nigeria-leaves-at-least-19-dead-101798216777523.html",
-    "Stampede at Christmas charity event in southern Nigeria leaves at least 19 dead"
+    "https://abc7chicago.com/post/uk-royals-arrive-christmas-service-before-king-charles-iii-broadcast-queen-camilla-is-absent-flu/20195134/",
+    "UK royals arrive for Christmas service before King Charles' broadcast; queen is absent with the flu"
    ],
    [
-    "Manchester Evening News",
+    "BBC News",
     "25 Dec",
-    "https://www.manchestereveningnews.co.uk/news/world-news/christmas-tragedy-19-dead-after-35105186",
-    "Christmas tragedy as 19 dead after stampede at charity event in Nigeria"
+    "https://www.bbc.co.uk/news/videos/c6wyyded9k8vo?at_medium=RSS&at_campaign=rss",
+    "Royals attend Christmas Day church service without Queen Camilla"
    ],
    [
-    "CBS News",
+    "E! News",
     "25 Dec",
-    "https://www.cbsnews.com/news/nigeria-stampede-christmas-charity-event-calabar/",
-    "Stampede at Christmas charity event in Nigeria kills at least 19"
+    "https://www.eonline.com/news/1439085/king-charles-wife-queen-camilla-battling-flu-cancels-christmas-appearance?cmpid=rss-syndicate-genericrss-us-top_stories",
+    "Why Queen Camilla Abruptly Pulled Out of Royal Family's Christmas Walk"
    ],
    [
-    "Off The Press",
+    "The Globe and Mail",
     "25 Dec",
-    "https://offthepress.com/r/198634?c=rss",
-    "Christmas stampede kills 19 at charity event in Nigeria"
+    "https://www.theglobeandmail.com/canada/video-king-charles-members-of-royal-family-attend-christmas-service/",
+    "King Charles, members of royal family attend Christmas service"
    ],
    [
-    "The New York Times",
+    "Euronews",
     "25 Dec",
-    "https://www.nytimes.com/2026/12/25/world/africa/nigeria-christmas-day-stampede.html",
-    "At Least 19 Killed During Christmas Day Stampede in Nigeria"
+    "https://www.euronews.com/video/2026/12/25/king-charles-iii-leads-royal-family-at-sandringham-christmas-service",
+    "King Charles III leads royal family at Sandringham Christmas service"
    ],
    [
-    "Washington's Top News (WTOP)",
+    "Evening Standard",
+    "25 Dec",
+    "https://www.standard.co.uk/news/uk/queen-camilla-sandringham-church-service-flu-b1310193.html",
+    "Royals attend Christmas Day service at Sandringham without Queen as she recovers from flu"
+   ],
+   [
+    "Metro",
     "26 Dec",
-    "https://wtop.com/world/2026/12/a-crush-at-a-christmas-charity-event-in-southern-nigeria-leaves-at-least-19-dead/",
-    "A crush at a Christmas charity event in southern Nigeria leaves at least 19 dead"
+    "https://metro.co.uk/2026/12/26/queen-camilla-misses-sandringham-church-due-flu-29863391/",
+    "Camilla misses Sandringham church due to flu"
+   ]
+  ],
+  "police-probe-double-killer-simon-levy-least": [
+   [
+    "Daily Mail",
+    "26 Dec",
+    "https://www.dailymail.com/crime-desk/article-16394301/Simon-Levy-probed-NINE-sex-attacks.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+    "Double killer Simon Levy is being probed over at least NINE more sex attacks"
    ],
    [
-    "The Hindu",
+    "GB News",
     "26 Dec",
-    "https://www.thehindu.com/news/international/stampede-at-christmas-charity-event-in-nigeria/article71858325.ece",
-    "Stampede at Christmas charity event in Nigeria leaves at least 19 dead"
+    "https://www.gbnews.com/news/simon-levy-police-probing-double-killer",
+    "Police probing double killer Simon Levy over at least nine more sex attacks"
    ],
    [
     "Daily Mirror",
     "26 Dec",
-    "https://www.mirror.co.uk/news/world-news/nigeria-christmas-stampede-19-dead-38013498",
-    "Stampede at Christmas Day charity event in Nigeria leaves 19 dead and 16 injured"
-   ],
-   [
-    "The Citizen",
-    "26 Dec",
-    "https://www.citizen.co.za/news/news-world/news-africa/nigeria-food-handout-stampede-kills-19-on-christmas-day/",
-    "Nigeria food handout stampede kills 19 on Christmas Day"
-   ],
-   [
-    "Independent Online",
-    "26 Dec",
-    "https://iol.co.za/news/world/2026-12-26-christmas-day-food-stampede-kills-19-in-nigeria-amid-soaring-living-costs-and-hunger-crisis/",
-    "Christmas Day food stampede kills 19 in Nigeria amid soaring living costs and hunger crisis"
-   ],
-   [
-    "Nation (Kenya)",
-    "26 Dec",
-    "https://nation.africa/kenya/news/africa/crowd-crush-kills-19-in-nigeria-after-false-report-of-christmas-food-handout-11261306",
-    "Crowd crush kills 19 in Nigeria after false report of Christmas food handout"
-   ]
-  ],
-  "ecuador-landslides-triggered-heavy-rains-kill-17": [
-   [
-    "KFGO - 790 AM - Fargo",
-    "26 Dec",
-    "https://kfgo.com/2026/12/25/ecuador-landslides-triggered-by-heavy-rains-kill-17/",
-    "Ecuador landslides triggered by heavy rains kill 17"
-   ],
-   [
-    "The Straits Times",
-    "26 Dec",
-    "https://www.straitstimes.com/world/ecuador-landslides-triggered-by-heavy-rains-kill-17",
-    "Ecuador landslides triggered by heavy rains kill 17"
-   ],
-   [
-    "The West Australian",
-    "26 Dec",
-    "https://thewest.com.au/news/disaster-and-emergency/ecuador-landslides-triggered-by-heavy-rains-kill-17-c-23341891",
-    "Ecuador landslides triggered by heavy rains kill 17"
-   ],
-   [
-    "Times of India",
-    "26 Dec",
-    "https://timesofindia.indiatimes.com/world/rest-of-world/ecuador-battles-deadly-landslides-as-heavy-rains-kills-17-people/articleshow/137052010.cms",
-    "Northern Ecuador Landslides: Heavy rain kills 17; rescue teams open shelters"
-   ],
-   [
-    "Al Jazeera English",
-    "26 Dec",
-    "https://www.aljazeera.com/news/2026/12/26/17-dead-in-ecuador-after-el-nino-linked-floods-and-landslides?traffic_source=rss",
-    "17 dead in Ecuador after El Nino-linked floods and landslides"
-   ],
-   [
-    "BBC News",
-    "26 Dec",
-    "https://www.bbc.co.uk/news/videos/cklyyvr00yvpo?at_medium=RSS&at_campaign=rss",
-    "Rescuers search for survivors after deadly Ecuador landslides"
-   ],
-   [
-    "RTÉ News",
-    "26 Dec",
-    "https://www.rte.ie/news/world/2026/1226/1604046-17-killed-ecuador/",
-    "17 killed after heavy rains trigger floods in Ecuador"
+    "https://www.mirror.co.uk/news/uk-news/predatory-killer-simon-levy-found-38013706",
+    "Fears double killer may be Britain’s worst sex attacker as more cases probed"
    ],
    [
     "Sky News",
     "26 Dec",
-    "https://news.sky.com/story/ecuador-landslides-triggered-by-heavy-rain-leave-17-dead-13627434",
-    "Ecuador landslides triggered by heavy rain leave 17 dead"
+    "https://news.sky.com/story/double-killer-simon-levy-a-suspect-in-nine-other-incidents-on-public-transport-police-say-13627436",
+    "Double killer Simon Levy a suspect in nine other incidents on public transport, police say"
+   ],
+   [
+    "Evening Standard",
+    "26 Dec",
+    "https://www.standard.co.uk/news/crime/tube-sex-attacker-london-simon-levy-further-crimes-b1310249.html",
+    "Is Tube sex attacker Simon Levy Britain’s worst sex offender? Double killer probed over NINE further crimes in London"
+   ],
+   [
+    "Birmingham Mail",
+    "26 Dec",
+    "https://www.birminghammail.co.uk/news/uk-news/fears-double-killer-uks-worst-35106218",
+    "Fears double killer may be UK's worst sex attacker as more cases probed"
+   ],
+   [
+    "The Sun",
+    "26 Dec",
+    "https://www.thesun.co.uk/news/41506757/serial-predator-simon-levy-investigated-assaults/",
+    "Sexual predator Simon Levy probed for NINE more assaults as cops beg victims to come forward amid fears of daily attacks"
+   ],
+   [
+    "Irish Sun",
+    "26 Dec",
+    "https://www.thesun.ie/news/18116825/serial-predator-simon-levy-investigated-assaults/",
+    "Sexual predator Simon Levy probed for NINE more assaults as cops beg victims to come forward amid fears of daily attacks"
+   ],
+   [
+    "BBC News",
+    "26 Dec",
+    "https://www.bbc.co.uk/news/articles/cj4ggx43ek5po?at_medium=RSS&at_campaign=rss",
+    "Police investigating double murderer Simon Levy over new sexual assault reports"
    ]
   ],
-  "putin-orders-286-000-conscripts-2027-military": [
+  "warship-spotted-off-cuba-rising-tensions-fears": [
    [
-    "Ukrainska Pravda",
-    "25 Dec",
-    "https://www.pravda.com.ua/eng/news/2026/12/25/8069435/",
-    "Putin signs decree to conscript 286,000 Russians for military service in 2027"
-   ],
-   [
-    "Fox News",
-    "25 Dec",
-    "https://www.foxnews.com/world/putin-orders-massive-military-draft-2027-second-largest-russian-call-up-decade-report",
-    "Putin orders massive military draft for 2027 in second-largest Russian call-up in a decade: report"
-   ],
-   [
-    "End Time Headlines",
+    "The Express Tribune",
     "26 Dec",
-    "https://endtimeheadlines.org/2026/12/putin-orders-286000-citizens-to-be-conscripted-for-mandatory-military-service-in-2027/",
-    "Putin orders 286,000 citizens to be conscripted for mandatory military service in 2027"
+    "https://tribune.com.pk/story/2647488/us-warship-spotted-off-cuba-as-fears-of-military-strike-mount",
+    "US warship spotted off Cuba as fears of military strike mount"
    ],
    [
-    "New York Post",
+    "The Straits Times",
     "26 Dec",
-    "https://nypost.com/2026/12/26/world-news/putin-orders-massive-russian-military-draft-for-2027/",
-    "Putin orders massive military draft for 2027 in second-largest Russian call-up in a decade: report"
+    "https://www.straitstimes.com/world/united-states/us-warship-spotted-off-cuba-as-fears-of-military-strike-mount",
+    "US warship spotted off Cuba as fears of military strike mount"
+   ],
+   [
+    "The Jerusalem Post",
+    "26 Dec",
+    "https://www.jpost.com/international/article-919385",
+    "US Navy warship spotted off coast of Cuba as fears of military strike mount"
+   ],
+   [
+    "The West Australian",
+    "26 Dec",
+    "https://thewest.com.au/news/conflict/us-warship-seen-off-cuba-as-fears-of-strike-mount-c-23341818",
+    "US warship seen off Cuba as fears of strike mount"
+   ],
+   [
+    "Japan Times",
+    "26 Dec",
+    "https://www.japantimes.co.jp/news/2026/12/26/world/us-warship-cuba-military-strike/",
+    "U.S. warship spotted off Cuba as fears of military strike mount"
+   ],
+   [
+    "CNA",
+    "26 Dec",
+    "https://www.channelnewsasia.com/world/us-warship-spotted-cuba-tension-6737286",
+    "US warship spotted off Cuba as fears of military strike mount"
+   ],
+   [
+    "NewsNation",
+    "26 Dec",
+    "https://www.newsnationnow.com/politics/us-warship-spotted-near-cuba-wow-this-is-crazy/",
+    "US warship spotted near Cuba: 'Wow, this is crazy'"
+   ],
+   [
+    "NDTV",
+    "26 Dec",
+    "https://www.ndtv.com/world-news/us-warship-with-helicopters-on-it-seen-off-cuba-amid-military-attack-fears-12513556#publisher=newsstand",
+    "US Warship With Helicopters On It Seen Near Cuba Amid Military Attack Fears"
    ],
    [
     "Off The Press",
     "26 Dec",
-    "https://offthepress.com/r/198695?c=rss",
-    "Putin orders 286,000 conscripts for 2027, Russia's second-largest call-up in a decade"
-   ]
-  ],
-  "federal-judge-dismisses-lawsuit-challenging-trumps-miami": [
+    "https://offthepress.com/r/198689?c=rss",
+    "US warship spotted off Cuba over Christmas amid fears of military strike"
+   ],
    [
     "The Hill",
-    "24 Dec",
-    "https://thehill.com/regulation/court-battles/6301047-judge-dismisses-trump-library-lawsuit/",
-    "Judge dismisses challenge to planned Trump library in Miami"
-   ],
-   [
-    "BizPac Review",
-    "24 Dec",
-    "https://www.bizpacreview.com/2026/12/24/trump-scores-legal-victory-as-judge-tosses-challenge-to-miami-presidential-library-1672607/",
-    "Trump scores legal victory as judge tosses challenge to Miami presidential library"
-   ],
-   [
-    "WFLA - Tampa Bay",
-    "24 Dec",
-    "https://www.wfla.com/news/florida/judge-throws-out-lawsuit-challenging-donald-trumps-planned-presidential-library-tower-in-miami/",
-    "Judge throws out lawsuit challenging Donald Trump’s planned presidential library tower in Miami"
+    "26 Dec",
+    "https://thehill.com/policy/defense/6302499-us-navy-warship-spotted-cuba/",
+    "US Navy warship spotted off the coast of Cuba"
    ],
    [
     "ABC News (US)",
-    "24 Dec",
-    "https://abcnews.com/Politics/wireStory/judge-throws-lawsuit-challenging-donald-trumps-planned-presidential-139170429",
-    "Judge tosses lawsuit challenging Trump’s planned presidential library tower in Miami"
+    "26 Dec",
+    "https://abcnews.com/International/us-warship-spotted-headed-cuba/story?id=139182986",
+    "US warship spotted headed for Cuba"
    ],
    [
-    "Citizen Free Press",
-    "24 Dec",
-    "https://citizenfreepress.com/breaking/trump-presidential-library-wins-in-court/",
-    "Trump presidential library wins in court."
+    "Investing.com",
+    "26 Dec",
+    "https://www.investing.com/news/economy-news/us-navy-warship-spotted-off-cuba-coast-amid-rising-tensions--report-5104131",
+    "U.S. Navy warship spotted off Cuba coast amid rising tensions - report"
    ],
    [
-    "Williamsport Sun-Gazette",
-    "25 Dec",
-    "https://www.sungazette.com/uncategorized/2026/12/judge-throws-out-lawsuit-challenging-donald-trumps-planned-presidential-library-tower-in-miami/",
-    "Judge throws out lawsuit challenging Donald Trump’s planned presidential library tower in Miami"
+    "Hindustan Times",
+    "26 Dec",
+    "https://www.hindustantimes.com/world-news/cuba-on-edge-after-us-warship-spotted-off-coast-rocket-launchers-set-up-snipers-deployed-101798256802580.html",
+    "Cuba on edge after US warship spotted off coast: Rocket launchers set up, snipers deployed"
+   ],
+   [
+    "Newsweek",
+    "26 Dec",
+    "https://www.newsweek.com/us-warship-spotted-off-cuba-as-trinidad-and-tobago-pulls-diplomats-12874746",
+    "US Warship Spotted Off Cuba as Trinidad and Tobago Pulls Diplomats"
+   ],
+   [
+    "The Hindu",
+    "26 Dec",
+    "https://www.thehindu.com/news/international/us-warship-spotted-off-cuba-as-fears-of-military-strike-mount/article71858402.ece",
+    "U.S. warship spotted off Cuba as fears of military strike mount"
+   ],
+   [
+    "Al Jazeera English",
+    "26 Dec",
+    "https://www.aljazeera.com/video/newsfeed/2026/12/26/26-12-clip-us-warship-cuba-military-tensions?traffic_source=rss",
+    "US warship spotted near Cuba as military tensions escalate"
+   ],
+   [
+    "ABC7chicago.com",
+    "26 Dec",
+    "https://abc7chicago.com/story/us-warship-uss-hershel-woody-williams-spotted-headed-cuba/20196598/",
+    "US warship, the USS Hershel \"Woody\" Williams, spotted headed for Cuba"
+   ],
+   [
+    "ABC7 New York",
+    "26 Dec",
+    "https://abc7ny.com/story/us-warship-uss-hershel-woody-williams-spotted-headed-cuba/20196598/",
+    "US warship, the USS Hershel \"Woody\" Williams, spotted headed for Cuba"
+   ],
+   [
+    "KABC - Los Angeles News",
+    "26 Dec",
+    "https://abc7.com/story/us-warship-uss-hershel-woody-williams-spotted-headed-cuba/20196598/",
+    "US warship, the USS Hershel \"Woody\" Williams, spotted headed for Cuba"
+   ],
+   [
+    "Daily Mail",
+    "26 Dec",
+    "https://www.dailymail.com/news/article-16394533/US-warship-Cuba-possible-military-action.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+    "US warship spotted off Cuba amid growing tensions over possible military action"
+   ],
+   [
+    "7NEWS",
+    "26 Dec",
+    "https://7news.com.au/news/conflict/cruise-passengers-film-us-warship-off-cuban-coast-stoking-fear-of-military-strike-c-23342161",
+    "Cruise passengers film US warship off Cuban coast, stoking fear of military strike"
+   ],
+   [
+    "France 24",
+    "26 Dec",
+    "https://www.france24.com/en/us-warship-spotted-off-cuban-coast",
+    "US warship spotted off Cuban coast"
+   ],
+   [
+    "GB News",
+    "26 Dec",
+    "https://www.gbnews.com/news/world/cuba-us-warship-donald-trump-military-action",
+    "US warship with helicopters spotted off Cuba after Donald Trump refused to rule out military action"
    ]
   ],
-  "communications-minister-expresses-concern-disruptions-caused-dense": [
+  "winter-storms-disrupt-christmas-travel": [
+   [
+    "WANE - Fort Wayne News",
+    "24 Dec",
+    "https://www.wane.com/home-for-the-holidays/the-weather-outside-is-frightful-christmas-eve-travelers-face-delayed-flights-and-flooded-roads/",
+    "The weather outside is frightful: Christmas Eve travelers face delayed flights and flooded roads"
+   ],
+   [
+    "Daily Mail",
+    "24 Dec",
+    "https://www.dailymail.com/sciencetech/article-16393049/winter-storm-state-emergency-power.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+    "Travel chaos erupts for millions as winter storm triggers state of emergency and three-hour flight delays"
+   ],
+   [
+    "DW News",
+    "24 Dec",
+    "https://www.dw.com/en/storms-spark-us-holiday-travel-chaos/a-80293334?maca=en-rss-en-world-4025-xml-mrss",
+    "Storms spark US holiday travel chaos"
+   ],
+   [
+    "WOFL Fox 35 Orlando",
+    "25 Dec",
+    "https://www.fox35orlando.com/news/christmas-eve-storms-disrupt-flights-nationwide-orlando-airport-extends-ground-stop",
+    "Christmas Eve storms disrupt flights nationwide as Orlando airport extends ground stop"
+   ],
+   [
+    "BBC News",
+    "25 Dec",
+    "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss",
+    "Christmas Eve storms bring flight chaos and flood warnings to US"
+   ],
+   [
+    "WAGA - Fox 5 - Atlanta",
+    "25 Dec",
+    "https://www.fox5atlanta.com/news/winter-weather-forces-flight-delays-cancelations-atlantas-airport",
+    "Winter weather forces flight delays, cancellations at Atlanta's airport"
+   ],
+   [
+    "The Hindu",
+    "25 Dec",
+    "https://www.thehindu.com/news/international/wretched-weather-in-us-prompts-holiday-travel-chaos/article71855658.ece",
+    "Wretched weather in U.S. prompts holiday travel chaos"
+   ],
+   [
+    "Times of Malta",
+    "25 Dec",
+    "https://timesofmalta.com/article/wretched-weather-us-prompts-holiday-travel-chaos.1139066",
+    "Wretched weather in US prompts holiday travel chaos"
+   ],
+   [
+    "Euronews",
+    "25 Dec",
+    "https://www.euronews.com/2026/12/25/major-winter-storm-disrupts-us-christmas-travel-as-hundereds-of-flights-cancelled",
+    "Major winter storm disrupts US Christmas travel as hundereds of flights cancelled"
+   ],
+   [
+    "RTÉ News",
+    "25 Dec",
+    "https://www.rte.ie/news/us/2026/1225/1604035-us-weather/",
+    "US storms disrupt Christmas travel plans for thousands"
+   ],
+   [
+    "Phys.org",
+    "25 Dec",
+    "https://phys.org/news/2026-12-wretched-weather-prompts-holiday-chaos.html",
+    "Wretched US weather prompts holiday travel chaos"
+   ],
+   [
+    "The Globe and Mail",
+    "25 Dec",
+    "https://www.theglobeandmail.com/canada/article-parts-of-canada-face-stormy-christmas-morning/",
+    "Thousands without power across Maritimes as Christmas morning sees storms for parts of Canada"
+   ],
+   [
+    "KSTP-TV",
+    "25 Dec",
+    "https://kstp.com/ap-top-news/ap-top-news-us-headlines/storms-are-still-disrupting-travel-as-the-holidays-provide-no-break-from-winters-grasp/",
+    "Storms are still disrupting travel as the holidays provide no break from winter’s grasp"
+   ],
+   [
+    "MyNorthwest",
+    "25 Dec",
+    "https://mynorthwest.com/national/storms-continue-interrupting-travel-as-the-holidays-provide-no-break-from-winters-grasp/4315963",
+    "Storms continue interrupting travel as the holidays provide no break from winter’s grasp"
+   ],
+   [
+    "NBC News",
+    "25 Dec",
+    "https://www.nbcnews.com/news/us-news/flights-canceled-thousands-power-storms-christmas-day-rcna616400",
+    "Hundreds of flights canceled and thousands without power as storm tears through U.S."
+   ],
+   [
+    "PBS NewsHour",
+    "25 Dec",
+    "https://www.pbs.org/newshour/nation/storms-disrupt-christmas-travel-forcing-flight-cancellations-and-leaving-many-without-power",
+    "Storms disrupt Christmas travel, forcing flight cancellations and leaving many without power"
+   ],
+   [
+    "The Straits Times",
+    "25 Dec",
+    "https://www.straitstimes.com/world/united-states/us-weather-grinch-disrupts-christmas-travel-for-many",
+    "US weather grinch disrupts Christmas travel for many"
+   ],
+   [
+    "The Hill",
+    "25 Dec",
+    "https://thehill.com/homenews/state-watch/6302316-winter-storms-disrupt-christmas-travel/",
+    "Winter storms disrupt Christmas travel"
+   ],
+   [
+    "The West Australian",
+    "25 Dec",
+    "https://thewest.com.au/news/weather/storms-cancel-flights-and-disrupt-us-christmas-travel-c-23341351",
+    "Storms cancel flights and disrupt US Christmas travel"
+   ],
+   [
+    "Time",
+    "25 Dec",
+    "https://time.com/article/2026/12/25/storm-disrupts-christmas-travel/",
+    "Cross-Country Storm Disrupts Christmas Travel—And More Bad Weather Is On the Way"
+   ],
+   [
+    "WGN News",
+    "25 Dec",
+    "https://wgntv.com/news/traffic/ap-storms-continue-interrupting-travel-as-the-holidays-provide-no-break-from-winters-grasp/",
+    "Storms are still disrupting travel as the holidays provide no break from winter's grasp"
+   ],
+   [
+    "Hindustan Times",
+    "25 Dec",
+    "https://www.hindustantimes.com/world-news/us-news/storms-are-still-disrupting-travel-as-the-holidays-provide-no-break-from-winter-s-grasp-101798234222094.html",
+    "Storms are still disrupting travel as the holidays provide no break from winter's grasp"
+   ]
+  ],
+  "ex-pm-sheikh-hasina-plans-return-bangladesh": [
+   [
+    "The New York Times",
+    "24 Dec",
+    "https://www.nytimes.com/2026/12/24/world/asia/bangladesh-exiled-sheikh-hasina.html",
+    "Bangladesh Tightens Security After Sheikh Hasina, Exiled Former Leader, Vows to Return"
+   ],
+   [
+    "The Hindu",
+    "25 Dec",
+    "https://www.thehindu.com/news/international/bangladesh-on-high-alert-as-hasinas-return-deadline-nears/article71856186.ece",
+    "Bangladesh on high alert as Hasina's return deadline nears"
+   ],
+   [
+    "Hindustan Times",
+    "25 Dec",
+    "https://www.hindustantimes.com/world-news/awami-league-leader-says-sheikh-hasina-ready-to-face-trial-but-dhaka-denying-travel-pass-this-is-laughable-101798193153113.html",
+    "Awami League leader says Sheikh Hasina ready to face trial, but Dhaka denying travel pass: ‘This is laughable’"
+   ],
+   [
+    "DW News",
+    "25 Dec",
+    "https://www.dw.com/en/bangladesh-braces-for-possible-return-of-ex-pm-sheikh-hasina/a-80295739?maca=en-rss-en-world-4025-xml-mrss",
+    "Bangladesh braces for possible return of ex-PM Sheikh Hasina"
+   ],
+   [
+    "South China Morning Post",
+    "25 Dec",
+    "https://www.scmp.com/news/asia/south-asia/article/3379366/bangladesh-ex-pm-hasina-plans-return-monday-india-her-party-says",
+    "Bangladesh ex-PM Hasina plans to return on Monday from India, her party says"
+   ],
+   [
+    "France 24",
+    "25 Dec",
+    "https://www.france24.com/en/ex-pm-hasina-plans-to-enter-bangladesh",
+    "Ex-PM Hasina plans to enter Bangladesh"
+   ],
    [
     "India Today",
     "25 Dec",
-    "https://www.indiatoday.in/trending-news/story/up-girl-adorable-request-to-baghpat-dm-for-school-holiday-amid-dense-fog-is-viral-3068593-2026-12-25?utm_source=rss",
-    "UP girl's adorable request to Baghpat DM for school holiday amid dense fog is viral"
+    "https://www.indiatoday.in/programme/news-today/video/sheikh-hasinas-return-plan-to-bangladesh-rahul-gandhis-gaddar-remark-sparks-row-3068931-2026-12-25?utm_source=rss",
+    "Sheikh Hasina's return plan to Bangladesh; Rahul Gandhi's gaddar remark sparks row"
    ],
    [
-    "Dawn",
-    "25 Dec",
-    "https://www.dawn.com/news/2053729/communications-minister-expresses-concern-over-disruptions-caused-by-dense-fog-on-motorways",
-    "Communications minister expresses concern over disruptions caused by dense fog on motorways"
+    "NDTV",
+    "26 Dec",
+    "https://www.ndtv.com/world-news/bangladesh-tightens-security-ahead-of-ousted-pm-hasinas-new-return-date-12513495#publisher=newsstand",
+    "Bangladesh Tightens Security Ahead Of Sheikh Hasina's New Return Date"
    ],
    [
     "The Express Tribune",
+    "26 Dec",
+    "https://tribune.com.pk/story/2647513/ousted-bangladeshi-pm-hasina-reaffirms-return-plan-government-dismisses-it",
+    "Ousted Bangladeshi PM Hasina reaffirms return plan, government dismisses it"
+   ],
+   [
+    "Off The Press",
+    "26 Dec",
+    "https://offthepress.com/r/198699?c=rss",
+    "Bangladesh’s ousted leader Hasina to return home as tensions rise"
+   ],
+   [
+    "Organiser",
+    "26 Dec",
+    "https://organiser.org/2026/12/26/434730/international/bangladesh-sheikh-hasina-to-return-via-benapole-on-dec-28-awami-league-supporters-flood-streets-amid-bnp-crackdown/",
+    "Bangladesh: Sheikh Hasina to return via Benapole on Dec 28; Awami League supporters flood streets amid BNP crackdown"
+   ],
+   [
+    "CNA",
+    "26 Dec",
+    "https://www.channelnewsasia.com/asia/bangladesh-protest-thousands-hasina-returns-exile-6737521",
+    "Thousands protest in Bangladesh as ousted former Prime Minister Hasina plans return from exile"
+   ],
+   [
+    "Al Jazeera English",
+    "26 Dec",
+    "https://www.aljazeera.com/news/2026/12/26/thousands-protest-in-bangladesh-as-ousted-pm-hasina-plans-monday-return?traffic_source=rss",
+    "Thousands protest in Bangladesh as ousted PM Hasina plans Monday return"
+   ],
+   [
+    "Dawn",
+    "26 Dec",
+    "https://www.dawn.com/news/2053919/thousands-protest-in-bangladesh-as-ousted-ex-pm-hasina-plans-return-from-exile",
+    "Thousands protest in Bangladesh as ousted ex-PM Hasina plans return from exile"
+   ],
+   [
+    "KFGO - 790 AM - Fargo",
+    "26 Dec",
+    "https://kfgo.com/2026/12/26/ousted-bangladeshi-pm-hasina-reaffirms-return-plan-government-dismisses-it/",
+    "Ousted Bangladeshi PM Hasina reaffirms return plan, government dismisses it"
+   ]
+  ],
+  "pakistan-bans-al-jazeera-coverage-reko-diq": [
+   [
+    "Hindustan Times",
     "25 Dec",
-    "https://tribune.com.pk/story/2647460/fog-throws-travel-into-disarray-in-punjab",
-    "Fog throws travel into disarray in Punjab"
+    "https://www.hindustantimes.com/world-news/pakistan-shuts-al-jazeera-office-after-coverage-of-militant-attack-101798215643527.html",
+    "Pakistan shuts Al Jazeera office after coverage of militant attack"
+   ],
+   [
+    "Economic Times",
+    "25 Dec",
+    "https://economictimes.indiatimes.com/news/international/world-news/pakistan-revokes-al-jazeeras-islamabad-office-permits-after-dispute-over-balochistan-attack-coverage/articleshow/137045403.cms",
+    "Pakistan pulls Al Jazeera office permits"
+   ],
+   [
+    "NDTV",
+    "25 Dec",
+    "https://www.ndtv.com/world-news/al-jazeera-slams-pakistan-ban-as-serious-escalation-12513446#publisher=newsstand",
+    "Al Jazeera Slams Pakistan Ban As \"Serious Escalation\""
+   ],
+   [
+    "France 24",
+    "25 Dec",
+    "https://www.france24.com/en/asia-pacific/20261225-al-jazeera-slams-pakistan-serious-escalation-against-press-freedom-after-operations-ban",
+    "Al Jazeera slams Pakistan's 'serious escalation' against press freedom after operations ban"
+   ],
+   [
+    "The West Australian",
+    "25 Dec",
+    "https://thewest.com.au/business/media/pakistan-closes-al-jazeera-bureau-after-attack-coverage-c-23341612",
+    "Pakistan closes Al Jazeera bureau after attack coverage"
+   ],
+   [
+    "Middle East Eye",
+    "26 Dec",
+    "https://www.middleeasteye.net/live-blog/live-blog-update/al-jazeera-condemns-pakistan-ban-serious-escalation",
+    "Al Jazeera condemns Pakistan ban as 'serious escalation'"
+   ],
+   [
+    "The Express Tribune",
+    "26 Dec",
+    "https://tribune.com.pk/story/2647501/talal-chaudhry-criticises-AJ-over-double-standards-in-coverage-of-terrorist-attacks-in-pakistan",
+    "Talal Chaudhry criticises Al Jazeera over 'double standards' in coverage of terrorist attacks in Pakistan"
+   ],
+   [
+    "BBC News",
+    "26 Dec",
+    "https://www.bbc.co.uk/news/articles/cqz00rxr929lo?at_medium=RSS&at_campaign=rss",
+    "Al Jazeera network banned from operating in Pakistan"
+   ],
+   [
+    "The New York Times",
+    "26 Dec",
+    "https://www.nytimes.com/2026/12/26/world/asia/pakistan-al-jazeera-islamabad-bureau-closed.html",
+    "Pakistan Shuts Down Al Jazeera’s Islamabad Bureau"
+   ],
+   [
+    "The Hindu",
+    "26 Dec",
+    "https://www.thehindu.com/news/international/pakistan-closes-al-jazeeras-islamabad-bureau-over-regulatory-issues/article71857593.ece",
+    "Pakistan closes Al Jazeera’s Islamabad bureau over regulatory issues"
+   ],
+   [
+    "KFGO - 790 AM - Fargo",
+    "26 Dec",
+    "https://kfgo.com/2026/12/26/pakistan-shuts-down-al-jazeera-operations-over-barrick-mine-attack-coverage/",
+    "Pakistan shuts down Al Jazeera operations over Barrick mine attack coverage"
+   ],
+   [
+    "Al-Monitor",
+    "26 Dec",
+    "https://www.al-monitor.com/originals/2026/12/pakistan-shuts-down-al-jazeera-operations-over-barrick-mine-attack-coverage",
+    "Pakistan shuts down Al Jazeera operations over Barrick mine attack coverage"
+   ],
+   [
+    "The Guardian",
+    "26 Dec",
+    "https://www.theguardian.com/world/2026/dec/26/pakistan-shuts-al-jazeeras-islamabad-bureau-after-taking-issue-with-separatist-attack-coverage",
+    "Pakistan shuts Al Jazeera’s Islamabad bureau after taking issue with separatist attack coverage"
+   ]
+  ],
+  "kim-jong-un-opens-ski-resort-near": [
+   [
+    "Yonhap",
+    "25 Dec",
+    "https://en.yna.co.kr/view/AEN20261226000200315",
+    "N. Korean leader attends opening ceremony of new ski resort"
+   ],
+   [
+    "South China Morning Post",
+    "26 Dec",
+    "https://www.scmp.com/news/asia/east-asia/article/3379374/north-koreas-kim-opens-ski-resort-hails-it-mark-civilised-life",
+    "North Korea’s Kim opens ski resort, hails it as mark of ‘civilised life’"
+   ],
+   [
+    "CNA",
+    "26 Dec",
+    "https://www.channelnewsasia.com/east-asia/north-korea-kim-jong-un-ski-resort-opening-6737256",
+    "North Korea's Kim marks ski resort opening as 'revolutionary' success"
+   ],
+   [
+    "Japan Times",
+    "26 Dec",
+    "https://www.japantimes.co.jp/news/2026/12/26/asia-pacific/north-korea-kim-opens-ski-resort/",
+    "North Korea’s Kim opens ski resort as daughter hits slopes"
+   ],
+   [
+    "Fox News",
+    "26 Dec",
+    "https://www.foxnews.com/world/kim-jong-un-touts-civilized-life-new-ski-resort-opening-near-chinese-border",
+    "Kim Jong Un touts 'civilized life' at new ski resort opening near Chinese border"
+   ],
+   [
+    "Al Jazeera English",
+    "26 Dec",
+    "https://www.aljazeera.com/news/2026/12/26/north-koreas-leader-attends-opening-of-ski-resort-with-daughter-in-tow?traffic_source=rss",
+    "North Korea’s leader attends opening of ski resort with daughter in tow"
+   ],
+   [
+    "Daily Mail",
+    "26 Dec",
+    "https://www.dailymail.com/news/article-16394399/Kim-Jong-Uns-smile-daughter-ski-slope-resort.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+    "Kim Jong Un's smile stretches ear-to-ear as he watches his daughter ski down slope at resort opening"
+   ]
+  ],
+  "iran-designates-australian-navy-terrorist-organisation-retaliation": [
+   [
+    "The Straits Times",
+    "26 Dec",
+    "https://www.straitstimes.com/world/middle-east/iran-designates-australian-navy-as-terrorist-organisation-in-reciprocal-move",
+    "Iran designates Australian navy as ‘terrorist organisation’ in reciprocal move"
+   ],
+   [
+    "The West Australian",
+    "26 Dec",
+    "https://thewest.com.au/news/conflict/iran-lists-australian-navy-as-terrorist-organisation-c-23341770",
+    "Iran lists Australian navy as 'terrorist organisation'"
+   ],
+   [
+    "The Guardian",
+    "26 Dec",
+    "https://www.theguardian.com/australia-news/2026/dec/26/iran-designates-australian-navy-as-terrorist-organisation-in-political-retaliation-ntwnfb",
+    "Iran designates Australian navy as terrorist organisation in political retaliation"
+   ],
+   [
+    "Middle East Eye",
+    "26 Dec",
+    "https://www.middleeasteye.net/live-blog/live-blog-update/iran-declares-australian-navy-terror-organisation-retaliation-irgc",
+    "Iran declares Australian navy terror organisation in retaliation for IRGC terrorist label"
+   ],
+   [
+    "7NEWS",
+    "26 Dec",
+    "https://7news.com.au/politics/defence/iran-declares-australian-navy-a-terrorist-organisation-as-war-of-words-escalates-c-23342131",
+    "Iran declares Australian Navy a ‘terrorist organisation’ as war of words escalates"
+   ],
+   [
+    "Sydney Morning Herald",
+    "26 Dec",
+    "https://www.smh.com.au/national/iran-designates-royal-australian-navy-a-terrorist-organisation-20261226-p61oum.html?ref=rss&utm_medium=rss&utm_source=rss_feed",
+    "Iran designates Royal Australian Navy a terrorist organisation"
+   ],
+   [
+    "The Age",
+    "26 Dec",
+    "https://www.theage.com.au/national/iran-designates-royal-australian-navy-a-terrorist-organisation-20261226-p61oum.html?ref=rss&utm_medium=rss&utm_source=rss_feed",
+    "Iran designates Royal Australian Navy a terrorist organisation"
+   ]
+  ],
+  "indonesia-denies-plans-buy-400-air-defence": [
+   [
+    "Al-Monitor",
+    "24 Dec",
+    "https://www.al-monitor.com/originals/2026/12/turkey-begin-transfer-russian-s-400s-indonesia-coming-hours-sources-say",
+    "Turkey to begin transfer of Russian S-400s to Indonesia in coming hours, sources say"
+   ],
+   [
+    "Jewish News Syndicate",
+    "25 Dec",
+    "https://www.jns.org/news/u-s-news/turkey-to-transfer-russian-s-400-missiles-to-indonesia-paving-way-for-f-35-deal",
+    "Turkey to transfer Russian S-400 missiles to Indonesia, paving way for F-35 deal"
+   ],
+   [
+    "The Express Tribune",
+    "26 Dec",
+    "https://tribune.com.pk/story/2647508/indonesia-denies-planning-to-buy-s-400-air-defence-from-turkey",
+    "Indonesia denies planning to buy S-400 air defence from Turkey"
+   ],
+   [
+    "KFGO - 790 AM - Fargo",
+    "26 Dec",
+    "https://kfgo.com/2026/12/26/indonesia-denies-planning-to-buy-s-400-air-defence-from-turkey/",
+    "Indonesia denies planning to buy S-400 air defence from Turkey"
+   ],
+   [
+    "Middle East Eye",
+    "26 Dec",
+    "https://www.middleeasteye.net/live-blog/live-blog-update/indonesia-denies-planning-buy-s-400-air-defence-turkey",
+    "Indonesia denies planning to buy S-400 air defence from Turkey"
+   ],
+   [
+    "CNA",
+    "26 Dec",
+    "https://www.channelnewsasia.com/asia/indonesia-denies-buying-s400-turkiye-6737431",
+    "Indonesia denies planning to buy S-400 air defence from Türkiye"
+   ],
+   [
+    "NDTV",
+    "26 Dec",
+    "https://www.ndtv.com/world-news/indonesia-rejects-plans-to-buy-russian-made-s-400-from-turkey-12514207#publisher=newsstand",
+    "Indonesia Rejects Plans To Buy Russian-Made S-400 From Turkey"
+   ]
+  ],
+  "south-korean-president-announces-nuclear-submarine-program": [
+   [
+    "South China Morning Post",
+    "25 Dec",
+    "https://www.scmp.com/week-asia/politics/article/3379284/why-japans-nuclear-submarine-push-stirs-fears-underwater-arms-race-northeast-asia",
+    "Why Japan’s nuclear submarine push stirs fears of underwater arms race in Northeast Asia"
+   ],
+   [
+    "Investing.com",
+    "26 Dec",
+    "https://www.investing.com/news/economy-news/south-korea-starts-nuclear-submarine-design-work-5104132",
+    "South Korea starts nuclear submarine design work"
+   ],
+   [
+    "Japan Times",
+    "26 Dec",
+    "https://www.japantimes.co.jp/news/2026/12/26/asia-pacific/south-korea-work-nuclear-submarine/",
+    "South Korea to begin work on nuclear-powered submarine, seeking U.S. fuel"
+   ],
+   [
+    "Yonhap",
+    "26 Dec",
+    "https://en.yna.co.kr/view/AEN20261226001400315",
+    "Lee says S. Korea began process to build nuclear-powered submarines"
+   ],
+   [
+    "MyNorthwest",
+    "26 Dec",
+    "https://mynorthwest.com/world/south-korean-president-says-nuclear-submarine-plan-is-advancing-but-us-fuel-deal-unresolved/4316044",
+    "South Korean president says nuclear submarine plan is advancing, but US fuel deal unresolved"
+   ],
+   [
+    "The Korea Times",
+    "26 Dec",
+    "https://www.koreatimes.co.kr/southkorea/defense/20261226/lee-says-nuclear-powered-submarine-project-underway-us-fuel-talks-continue?utm_source=rss",
+    "Lee says nuclear-powered submarine project underway, US fuel talks continue"
+   ]
+  ],
+  "iraqs-kataib-hezbollah-warns-residents-near-embassy": [
+   [
+    "The Jerusalem Post",
+    "26 Dec",
+    "https://www.jpost.com/middle-east/article-919397",
+    "Iraq's Kataib Hezbollah warns residents near US embassy to move away"
+   ],
+   [
+    "KFGO - 790 AM - Fargo",
+    "26 Dec",
+    "https://kfgo.com/2026/12/26/iraqs-kataib-hezbollah-warns-residents-near-us-embassy-to-move-away/",
+    "Iraq’s Kataib Hezbollah warns residents near US embassy to move away"
+   ],
+   [
+    "The Straits Times",
+    "26 Dec",
+    "https://www.straitstimes.com/world/middle-east/iraqs-kataib-hezbollah-warns-residents-near-us-embassy-to-move-away",
+    "Iraqi militia warns residents near US embassy in Baghdad to leave"
+   ],
+   [
+    "Investing.com",
+    "26 Dec",
+    "https://www.investing.com/news/commodities-news/iraqs-kataib-hezbollah-warns-residents-near-us-embassy-to-move-away-5104146",
+    "Iraq’s Kataib Hezbollah warns residents near US embassy to move away"
+   ],
+   [
+    "Al Jazeera English",
+    "26 Dec",
+    "https://www.aljazeera.com/news/2026/12/26/iraq-tightens-security-as-kataib-hezbollah-warns-people-to-avoid-us-embassy?traffic_source=rss",
+    "Iraq tightens security as Kataib Hezbollah warns people to avoid US embassy"
+   ],
+   [
+    "Al-Monitor",
+    "26 Dec",
+    "https://www.al-monitor.com/originals/2026/12/iraqs-kataib-hezbollah-warns-residents-near-us-embassy-move-away",
+    "Iraq's Kataib Hezbollah warns residents near US embassy to move away"
+   ]
+  ],
+  "iranian-forces-multiple-oil-tankers-hit-naval": [
+   [
+    "Foreign Affairs",
+    "25 Dec",
+    "https://www.foreignaffairs.com/iran/how-open-strait-hormuz",
+    "How to Open the Strait of Hormuz"
+   ],
+   [
+    "NDTV",
+    "26 Dec",
+    "https://www.ndtv.com/world-news/iran-claims-2-more-oil-tankers-explode-in-strait-of-hormuz-12513534#publisher=newsstand",
+    "Iran Claims 2 More Oil Tankers Explode In Strait Of Hormuz"
+   ],
+   [
+    "The Express Tribune",
+    "26 Dec",
+    "https://tribune.com.pk/story/2647486/iraqs-kataib-hezbollah-claims-thursday-attack-on-us-base-in-kuwait",
+    "Iran says four tankers caught fire after hitting mines near the Strait of Hormuz on Saturday"
+   ],
+   [
+    "Middle East Eye",
+    "26 Dec",
+    "https://www.middleeasteye.net/live-blog/live-blog-update/two-tankers-hit-naval-mines-western-part-hormuz-irgc-says",
+    "Two tankers hit naval mines in western part of Hormuz, IRGC says"
+   ],
+   [
+    "Investing.com",
+    "26 Dec",
+    "https://www.investing.com/news/economy-news/iran-says-third-tanker-on-fire-after-mine-strike-east-of-hormuz-5104140",
+    "Iranian military says four tankers catch fire after hitting mines near Strait"
    ]
   ],
   "nasa-astronauts-attempt-christmas-eve-spacewalk-repair": [
-   [
-    "Legal Insurrection",
-    "24 Dec",
-    "https://legalinsurrection.com/2026/12/nasa-schedules-christmas-eve-spacewalk-to-repair-critical-iss-cooling-system/?utm_source=rss&utm_medium=rss&utm_campaign=nasa-schedules-christmas-eve-spacewalk-to-repair-critical-iss-cooling-system",
-    "NASA Schedules Christmas Eve Spacewalk to Repair Critical ISS Cooling System"
-   ],
    [
     "The Globe and Mail",
     "24 Dec",
@@ -1654,87 +2312,7 @@
     "Astronauts conduct six-hour spacewalk to repair A/C unit"
    ]
   ],
-  "openais-altman-warns-ai-reached-turning-point": [
-   [
-    "MarketWatch",
-    "24 Dec",
-    "https://www.marketwatch.com/bulletins/redirect/go?g=5c2602c2-9158-4031-9c1a-3baf5a8b542e&mod=mw_rss_bulletins",
-    "AI is getting smarter than people, Sam Altman warns. His pitch: a new regulator."
-   ],
-   [
-    "Slate",
-    "24 Dec",
-    "https://slate.com/culture/2026/12/artificial-openai-movie-intelligence-sam-altman-elon-musk.html?via=rss",
-    "Only One New Movie Captures the Delicious Truth About Tech Gurus Like Elon Musk and Sam Altman."
-   ],
-   [
-    "Citizen Free Press",
-    "24 Dec",
-    "https://citizenfreepress.com/breaking/altman-wants-brand-new-federal-agency-for-ai-where-he-writes-the-rules/",
-    "Altman wants brand new federal agency for AI, where he writes the rules."
-   ],
-   [
-    "The Information",
-    "24 Dec",
-    "https://www.theinformation.com/articles/openai-proposes-ai-federal-agency-anthropics-plan-wrangle-shadow-company-ai-agents",
-    "OpenAI Proposes AI Federal Agency; Anthropic’s Plan to Wrangle ‘Shadow Company’ of AI Agents"
-   ],
-   [
-    "The Guardian US",
-    "24 Dec",
-    "https://www.theguardian.com/technology/2026/dec/24/openai-sam-altman-ai",
-    "‘This is an urgent moment’: OpenAI chief Sam Altman calls for greater AI oversight"
-   ],
-   [
-    "The Post Millennial",
-    "24 Dec",
-    "https://thepostmillennial.com/news/sam-altman-demands-federal-ai-regulator-like-europe",
-    "Sam Altman demands federal AI ‘regulator’ — like Europe"
-   ],
-   [
-    "TechRadar",
-    "24 Dec",
-    "https://www.techradar.com/pro/this-is-an-urgent-moment-for-ai-openai-ceo-sam-altman-says-a-new-federal-agency-is-needed-to-help-regulate-ai-claims-security-requires-the-attention-of-the-federal-government",
-    "'This is an urgent moment for AI': OpenAI CEO Sam Altman says a new federal agency is needed to help regulate AI — claims security \"requires the attention of the federal government\""
-   ],
-   [
-    "The Wall Street Journal",
-    "24 Dec",
-    "https://www.wsj.com/tech/ai/artificial-offers-real-drama-b556833c?mod=rss_Technology",
-    "‘Artificial’ Review: Real Drama With Sam Altman and OpenAI”"
-   ],
-   [
-    "Business Insider",
-    "25 Dec",
-    "https://www.businessinsider.com/real-people-artificial-film-sam-altman-mira-murati-brockman-said-2026-12",
-    "Here’s what the real people portrayed in the new Sam Altman movie have said about it"
-   ],
-   [
-    "The New York Times",
-    "25 Dec",
-    "https://www.nytimes.com/2026/12/25/movies/artificial-movie-cast-character-guide.html",
-    "‘Artificial’ Movie Cast Guide: Who Plays Sam Altman and More"
-   ]
-  ],
   "hezbollah-suspends-anti-government-protests-christmas": [
-   [
-    "RTÉ News",
-    "24 Dec",
-    "https://www.rte.ie/news/world/2026/1224/1603993-hezbollah-lebanon/",
-    "Hezbollah suspends Lebanon protests for Christmas"
-   ],
-   [
-    "Al-Monitor",
-    "24 Dec",
-    "https://www.al-monitor.com/originals/2026/12/hezbollah-suspends-lebanon-protests-christmas-holiday",
-    "Hezbollah suspends Lebanon protests for Christmas holiday"
-   ],
-   [
-    "Haaretz",
-    "24 Dec",
-    "https://www.haaretz.com/middle-east-news/lebanonnews/2026-12-24/ty-article/hezbollah-suspends-lebanon-protests-for-christmas-amid-sectarian-tensions/000001a2-a740-dba8-a5f6-afda0f740000",
-    "Hezbollah suspends Lebanon protests for Christmas amid sectarian tensions"
-   ],
    [
     "Breitbart",
     "24 Dec",
@@ -1764,15 +2342,77 @@
     "25 Dec",
     "https://www.jns.org/news/world/hezbollah-suspends-anti-government-protests-for-christmas",
     "Hezbollah suspends anti-government protests for Christmas"
+   ],
+   [
+    "Al Jazeera English",
+    "26 Dec",
+    "https://www.aljazeera.com/video/newsfeed/2026/12/26/hezbollah-supporters-clash-with-security-forces-in-beirut-after-christmas?traffic_source=rss",
+    "Hezbollah supporters clash with security forces in Beirut after Christmas"
+   ],
+   [
+    "The Jerusalem Post",
+    "26 Dec",
+    "https://www.jpost.com/middle-east/article-919393",
+    "Hezbollah supporters clash with security forces in Beirut following Christmas pause - report"
+   ],
+   [
+    "The Straits Times",
+    "26 Dec",
+    "https://www.straitstimes.com/world/middle-east/hezbollah-supporters-block-beirut-airport-as-anti-govt-protests-resume",
+    "Hezbollah supporters block Beirut airport as anti-govt protests resume"
+   ]
+  ],
+  "stampede-christmas-charity-food-distribution-southern-nigeria": [
+   [
+    "Hindustan Times",
+    "25 Dec",
+    "https://www.hindustantimes.com/world-news/stampede-at-christmas-charity-event-in-southern-nigeria-leaves-at-least-19-dead-101798216777523.html",
+    "Stampede at Christmas charity event in southern Nigeria leaves at least 19 dead"
+   ],
+   [
+    "CBS News",
+    "25 Dec",
+    "https://www.cbsnews.com/news/nigeria-stampede-christmas-charity-event-calabar/",
+    "Stampede at Christmas charity event in Nigeria kills at least 19"
+   ],
+   [
+    "Off The Press",
+    "25 Dec",
+    "https://offthepress.com/r/198634?c=rss",
+    "Christmas stampede kills 19 at charity event in Nigeria"
+   ],
+   [
+    "The New York Times",
+    "25 Dec",
+    "https://www.nytimes.com/2026/12/25/world/africa/nigeria-christmas-day-stampede.html",
+    "At Least 19 Killed During Christmas Day Stampede in Nigeria"
+   ],
+   [
+    "The Hindu",
+    "26 Dec",
+    "https://www.thehindu.com/news/international/stampede-at-christmas-charity-event-in-nigeria/article71858325.ece",
+    "Stampede at Christmas charity event in Nigeria leaves at least 19 dead"
+   ],
+   [
+    "The Citizen",
+    "26 Dec",
+    "https://www.citizen.co.za/news/news-world/news-africa/nigeria-food-handout-stampede-kills-19-on-christmas-day/",
+    "Nigeria food handout stampede kills 19 on Christmas Day"
+   ],
+   [
+    "Premium Times",
+    "26 Dec",
+    "https://www.premiumtimesng.com/news/top-news/934924-peter-obi-speaks-on-calabar-christmas-rice-stampede-loss-of-19-lives.html",
+    "Peter Obi speaks on Calabar Christmas rice stampede, loss of 19 lives"
+   ],
+   [
+    "The Sun - Nigeria",
+    "26 Dec",
+    "https://thesun.ng/christmas-day-tragedy-edu-mourns-calabar-stampede-victims-condoles-otu-wife-ekpenyong/",
+    "Christmas day tragedy: Edu mourns Calabar stampede victims, condoles Otu, wife, Ekpenyong"
    ]
   ],
   "christmas-2026-heres-whats-open-closed-christmas": [
-   [
-    "CBS News",
-    "24 Dec",
-    "https://www.cbsnews.com/news/whats-open-closed-christmas-eve-2026/",
-    "What's open and closed on Christmas Eve?"
-   ],
    [
     "WNYW - Fox 5 -New York",
     "24 Dec",
@@ -1804,112 +2444,36 @@
     "Here’s what stores are open, and which ones are closed, on Christmas Day"
    ],
    [
-    "WJW - Cleveland News",
-    "25 Dec",
-    "https://fox8.com/news/heres-what-stores-are-open-and-which-ones-are-closed-on-christmas-day/",
-    "What stores are open on Christmas Day?"
+    "Wales Online",
+    "26 Dec",
+    "https://www.walesonline.co.uk/news/wales-news/next-wickes-major-stores-closed-35052735",
+    "Next, Wickes and all the other major stores closed on Boxing Day 2026"
    ]
   ],
-  "iran-vows-destroy-artificial-intelligence-infrastructure-if": [
+  "claude-finds-likely-1968-chinese-nuclear-test": [
    [
-    "The Express Tribune",
-    "25 Dec",
-    "https://tribune.com.pk/story/2647355/iranian-army-says-it-shot-down-us-drone-near-strait-of-hormuz",
-    "Iran threatens to target US AI facilities in region if attacked again"
-   ],
-   [
-    "Fox News",
-    "25 Dec",
-    "https://www.foxnews.com/world/iran-vows-destroy-us-artificial-intelligence-infrastructure-war-resumes",
-    "Iran vows to destroy US artificial intelligence infrastructure if war resumes"
-   ],
-   [
-    "Hindustan Times",
-    "25 Dec",
-    "https://www.hindustantimes.com/world-news/irans-irgc-threatens-to-destroy-us-linked-ai-infrastructure-in-christmas-message-to-americans-101798229145962.html",
-    "Iran's IRGC threatens to destroy US-linked AI infrastructure in ‘Christmas message’ to Americans"
-   ],
-   [
-    "Al Jazeera English",
-    "25 Dec",
-    "https://www.aljazeera.com/news/2026/12/25/iran-threatens-us-ai-infrastructure-if-war-resumes-what-is-at-stake?traffic_source=rss",
-    "Iran threatens US AI infrastructure if war resumes. What is at stake?"
-   ],
-   [
-    "Breitbart",
-    "25 Dec",
-    "https://www.breitbart.com/national-security/2026/12/25/iiran-vows-to-destroy-u-s-super-intelligence-infrastructure-if-conflict-resumes/",
-    "Iran Vows to Destroy U.S. Super Intelligence Infrastructure if Conflict Resumes"
-   ]
-  ],
-  "judge-orders-ice-reveal-locations-detainees-final": [
-   [
-    "ABC News (US)",
+    "Conservative Review",
     "24 Dec",
-    "https://abcnews.com/US/administration-restore-names-ice-detainees-disappeared-database-judge/story?id=139172571",
-    "Administration must restore names of ICE detainees that 'disappeared' from database"
+    "https://www.conservativereview.com/in-the-beginning-apollo-8-crews-1968-christmas-eve-message-inspires-even-today-2678841312.html",
+    "‘In the beginning’: Apollo 8 crew’s 1968 Christmas Eve message inspires even today"
    ],
    [
-    "MyNorthwest",
-    "24 Dec",
-    "https://mynorthwest.com/national/a-judge-orders-ice-to-restore-detainee-locations-after-immigrants-disappeared-from-online-tracker/4315875",
-    "A judge orders ICE to restore detainee locations after immigrants ‘disappeared’ from online tracker"
+    "Dallas Express",
+    "25 Dec",
+    "https://dallasexpress.com/health/did-apollo-8-photograph-chinas-nuclear-blast-a-texas-paper-holds-a-clue/",
+    "Did Apollo 8 Photograph China’s Nuclear Blast? A Texas Paper Holds A Clue"
    ],
    [
-    "The Guardian US",
+    "The Next Web",
     "25 Dec",
-    "https://www.theguardian.com/us-news/2026/dec/24/ice-detainee-location-final-removal",
-    "ICE must disclose location of detainees subject to final removal, judge rules"
+    "https://thenextweb.com/news/apollo-8-photo-chinese-nuclear-test-1968-claude-opus",
+    "Claude finds a likely 1968 Chinese nuclear test in an Apollo 8 photo"
    ],
    [
-    "Hindustan Times",
-    "25 Dec",
-    "https://www.hindustantimes.com/world-news/us-news/ice-ordered-to-restore-detainee-locations-after-immigrants-disappeared-from-online-tracker-101798173891180.html",
-    "ICE ordered to restore detainee locations after immigrants 'disappeared' from online tracker"
-   ],
-   [
-    "Political Wire",
-    "25 Dec",
-    "https://politicalwire.com/2026/12/25/judge-orders-ice-to-stop-hiding-detainees-locations/",
-    "Judge Orders ICE to Stop Hiding Detainees’ Locations"
-   ]
-  ],
-  "south-korea-suspected-ai-hack-exposing-data": [
-   [
-    "The Express Tribune",
-    "25 Dec",
-    "https://tribune.com.pk/story/2647388/south-korea-says-suspected-ai-hack-exposes-data-of-860000-travellers",
-    "South Korea says suspected AI hack exposes data of 860,000 travellers"
-   ],
-   [
-    "Yonhap",
-    "25 Dec",
-    "https://en.yna.co.kr/view/AEN20261225002400315",
-    "(URGENT) Data of 860,000 people believed leaked in AI-assisted hack of S. Korea's customs declaration website for travelers"
-   ],
-   [
-    "South China Morning Post",
-    "25 Dec",
-    "https://www.scmp.com/news/asia/east-asia/article/3379330/south-korea-flags-suspected-ai-hack-exposed-data-860000-travellers",
-    "South Korea flags suspected AI hack that exposed data of 860,000 travellers"
-   ],
-   [
-    "Investing.com",
-    "25 Dec",
-    "https://www.investing.com/news/economy-news/south-korea-customs-says-suspected-ai-hack-leaked-personal-data-5104080",
-    "South Korea customs says suspected AI hack leaked personal data"
-   ],
-   [
-    "Techmeme",
-    "25 Dec",
-    "https://www.techmeme.com/261225/p5#a261225p5",
-    "Korea Customs Service says a suspected AI-powered hack breached its online traveler declaration system, exposing personal data of an estimated 860K people (Reuters)"
-   ],
-   [
-    "Digital Trends",
-    "25 Dec",
-    "https://www.digitaltrends.com/computing/korea-customs-service-hacked-by-ai/",
-    "South Korea blames a suspected AI hack for leaking 860,000 travelers’ customs data"
+    "Gizmodo",
+    "26 Dec",
+    "https://gizmodo.com/did-ai-just-help-find-a-chinese-nuclear-bomb-test-in-apollo-8-photos-from-1968-2000856729",
+    "Did AI Just Help Find a Chinese Nuclear Bomb Test in Apollo 8 Photos From 1968?"
    ]
   ],
   "hubble-observes-star-pulling-gas-nearby-exoplanet": [
@@ -1938,12 +2502,12 @@
   "dateLabel": "Saturday 26 December 2026",
   "range": "24–26 Dec",
   "rangeLong": "24–26 December 2026",
-  "lastRun": "26 Dec 2026, 06:34",
+  "lastRun": "26 Dec 2026, 13:38",
   "digest": [
+   "US warship spotted off Cuba amid rising tensions and fears of military strike (The Express Tribune)",
    "Canadian astronaut Joshua Kutryk to conduct fourth spacewalk Sunday (CityNews Edmonton)",
-   "Stampede at Christmas charity food distribution in southern Nigeria leaves at least 19 dead (Washington's Top News (WTOP))",
-   "Ecuador landslides triggered by heavy rains kill 17 (KFGO - 790 AM - Fargo)",
-   "'This is an urgent moment for AI': OpenAI CEO Sam Altman says a new federal agency is needed to help regulate  (TechRadar)"
+   "Winter storms disrupt Christmas travel (The Hill)",
+   "Ex-PM Sheikh Hasina plans return to Bangladesh from exile (Dawn)"
   ],
   "generated": "automatic",
   "articlePolicy": "source-based-v1",
