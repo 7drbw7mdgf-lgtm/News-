@@ -1,0 +1,1953 @@
+{
+ "TOPICS": [
+  {
+   "id": "uk",
+   "label": "UK"
+  },
+  {
+   "id": "world",
+   "label": "World"
+  },
+  {
+   "id": "science",
+   "label": "Science"
+  },
+  {
+   "id": "tech",
+   "label": "Tech"
+  },
+  {
+   "id": "business",
+   "label": "Business"
+  },
+  {
+   "id": "finance",
+   "label": "Finance"
+  }
+ ],
+ "CATS": {
+  "uk": {
+   "label": "UK news",
+   "topic": "uk"
+  },
+  "world": {
+   "label": "World news",
+   "topic": "world"
+  },
+  "science": {
+   "label": "Science",
+   "topic": "science"
+  },
+  "tech": {
+   "label": "Tech",
+   "topic": "tech"
+  },
+  "business": {
+   "label": "Business",
+   "topic": "business"
+  }
+ },
+ "CATALOG": [
+  [
+   "telegraph",
+   "The Telegraph",
+   "uk",
+   true
+  ],
+  [
+   "bbc",
+   "BBC News",
+   "uk",
+   false
+  ],
+  [
+   "guardian",
+   "The Guardian",
+   "uk",
+   false
+  ],
+  [
+   "times",
+   "The Times",
+   "uk",
+   true
+  ],
+  [
+   "independent",
+   "The Independent",
+   "uk",
+   false
+  ],
+  [
+   "sky",
+   "Sky News",
+   "uk",
+   false
+  ],
+  [
+   "reuters",
+   "Reuters",
+   "world",
+   false
+  ],
+  [
+   "ap",
+   "Associated Press",
+   "world",
+   false
+  ],
+  [
+   "nyt",
+   "The New York Times",
+   "world",
+   true
+  ],
+  [
+   "politico",
+   "Politico Europe",
+   "world",
+   false
+  ],
+  [
+   "economist",
+   "The Economist",
+   "business",
+   true
+  ],
+  [
+   "ft",
+   "Financial Times",
+   "business",
+   true
+  ],
+  [
+   "bloomberg",
+   "Bloomberg",
+   "business",
+   true
+  ],
+  [
+   "wsj",
+   "The Wall Street Journal",
+   "business",
+   true
+  ],
+  [
+   "newscientist",
+   "New Scientist",
+   "science",
+   true
+  ],
+  [
+   "naturenews",
+   "Nature News",
+   "science",
+   false
+  ],
+  [
+   "stat",
+   "STAT",
+   "science",
+   false
+  ],
+  [
+   "ars",
+   "Ars Technica",
+   "tech",
+   false
+  ],
+  [
+   "verge",
+   "The Verge",
+   "tech",
+   false
+  ],
+  [
+   "wired",
+   "Wired",
+   "tech",
+   true
+  ]
+ ],
+ "LEAN": {
+  "L": [
+   "Left",
+   "Left"
+  ],
+  "LL": [
+   "Lean left",
+   "Left-Center"
+  ],
+  "C": [
+   "Centre",
+   "Least Biased"
+  ],
+  "LR": [
+   "Lean right",
+   "Right-Center"
+  ],
+  "R": [
+   "Right",
+   "Right"
+  ],
+  "S": [
+   "Science",
+   "Pro-Science (not rated left–right)"
+  ],
+  "P": [
+   "Primary",
+   "Primary source, not a news outlet"
+  ],
+  "NR": [
+   "Unrated",
+   "No Media Bias/Fact Check rating found"
+  ],
+  "NC": [
+   "Unchecked",
+   "Rating not looked up yet"
+  ]
+ },
+ "FOLLOWED": [
+  {
+   "name": "BBC News",
+   "topic": "uk"
+  },
+  {
+   "name": "The Guardian",
+   "topic": "uk"
+  },
+  {
+   "name": "Sky News",
+   "topic": "uk"
+  },
+  {
+   "name": "The Telegraph",
+   "topic": "uk"
+  },
+  {
+   "name": "Daily Mail",
+   "topic": "uk"
+  },
+  {
+   "name": "ITV News",
+   "topic": "uk"
+  },
+  {
+   "name": "RTÉ News",
+   "topic": "uk"
+  },
+  {
+   "name": "Financial Times",
+   "topic": "finance"
+  },
+  {
+   "name": "The Economist",
+   "topic": "finance"
+  },
+  {
+   "name": "CNBC",
+   "topic": "finance"
+  },
+  {
+   "name": "City AM",
+   "topic": "finance"
+  },
+  {
+   "name": "The New York Times",
+   "topic": "world"
+  },
+  {
+   "name": "NPR",
+   "topic": "world"
+  },
+  {
+   "name": "Fox News",
+   "topic": "world"
+  },
+  {
+   "name": "Al Jazeera English",
+   "topic": "world"
+  },
+  {
+   "name": "France 24",
+   "topic": "world"
+  },
+  {
+   "name": "DW News",
+   "topic": "world"
+  },
+  {
+   "name": "Politico Europe",
+   "topic": "world"
+  },
+  {
+   "name": "Euronews",
+   "topic": "world"
+  },
+  {
+   "name": "South China Morning Post",
+   "topic": "world"
+  },
+  {
+   "name": "Nature News",
+   "topic": "science"
+  },
+  {
+   "name": "New Scientist",
+   "topic": "science"
+  },
+  {
+   "name": "ScienceDaily",
+   "topic": "science"
+  },
+  {
+   "name": "TechCrunch",
+   "topic": "tech"
+  },
+  {
+   "name": "The Verge",
+   "topic": "tech"
+  },
+  {
+   "name": "Ars Technica",
+   "topic": "tech"
+  }
+ ],
+ "STORIES": [
+  {
+   "id": "nasa-astronauts-attempt-christmas-eve-spacewalk-repair",
+   "topic": "world",
+   "source": "CityNews Edmonton",
+   "time": "25 Dec",
+   "url": "https://edmonton.citynews.ca/2026/12/25/canadian-astronaut-joshua-kutryk-to-conduct-fourth-spacewalk-sunday/",
+   "headline": "Canadian astronaut Joshua Kutryk to conduct fourth spacewalk Sunday",
+   "summary": "Canadian astronaut Joshua Kutryk is set to perform his fourth spacewalk on Sunday, following his third just three days prior.",
+   "points": [],
+   "publishedLabel": "25 Dec 2026",
+   "article": [
+    "Canadian astronaut Joshua Kutryk is set to perform his fourth spacewalk on Sunday, following his third just three days prior. Kutryk and Menon spent six-and-a-half hours outside the ISS Thursday, repairing a cooling loop that shut down unexpectedly on Monday. Kutryk now holds the Canadian record for total spacewalk time at 20 hours and 30 minutes, surpassing Dave Williams’s previous mark of 17 hours and 47 minutes.",
+    "A U.S. and Canadian astronaut team completed a six-hour spacewalk on Thursday to repair a critical cooling system on the International Space Station."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-26T06:09:54+00:00",
+   "articleSources": [
+    {
+     "name": "CityNews Edmonton",
+     "url": "https://edmonton.citynews.ca/2026/12/25/canadian-astronaut-joshua-kutryk-to-conduct-fourth-spacewalk-sunday/"
+    },
+    {
+     "name": "The Express Tribune",
+     "url": "https://tribune.com.pk/story/2647381/astronauts-conduct-6-hour-spacewalk-in-bid-to-repair-critical-space-station-cooling-system"
+    }
+   ],
+   "location": {
+    "label": "Austin, Texas, USA",
+    "shortLabel": "Texas",
+    "lat": 30.2672,
+    "lng": -97.7431
+   },
+   "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/c6f8/live/525d6c80-ffd4-11f1-857b-116d6e26972c.jpg",
+   "imageAlt": "Earth is seen from outer space aboard the International Space Sation where and astronaut holds a tool to make repairs on the orbiting lab,",
+   "imageCredit": "BBC News"
+  },
+  {
+   "id": "stampede-christmas-charity-food-distribution-southern-nigeria",
+   "topic": "world",
+   "source": "Washington's Top News (WTOP)",
+   "time": "26 Dec",
+   "url": "https://wtop.com/world/2026/12/a-crush-at-a-christmas-charity-event-in-southern-nigeria-leaves-at-least-19-dead/",
+   "headline": "Stampede at Christmas charity food distribution in southern Nigeria leaves at least 19 dead",
+   "summary": "At least 19 people died in a stampede at a Christmas charity event in southern Nigeria, where crowds gathered to collect food in Calabar.",
+   "points": [],
+   "publishedLabel": "26 Dec 2026",
+   "article": [
+    "At least 19 people died in a stampede at a Christmas charity event in southern Nigeria, where crowds gathered to collect food in Calabar.",
+    "A stampede during a food handout in Cross River State on Christmas Day killed at least 19 people, according to local media. Police spokesman Sunday Etiokpah Akata confirmed 19 deaths and said 12 others were injured during the incident. The police confirmed 19 individuals died, with 15 being women, three men, and one minor, in the stampede at the food distribution."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-26T06:10:32+00:00",
+   "articleSources": [
+    {
+     "name": "Washington's Top News (WTOP)",
+     "url": "https://wtop.com/world/2026/12/a-crush-at-a-christmas-charity-event-in-southern-nigeria-leaves-at-least-19-dead/"
+    },
+    {
+     "name": "The Citizen",
+     "url": "https://www.citizen.co.za/news/news-world/news-africa/nigeria-food-handout-stampede-kills-19-on-christmas-day/"
+    }
+   ],
+   "location": {
+    "label": "Nairobi, Kenya",
+    "shortLabel": "East Africa",
+    "lat": -1.2921,
+    "lng": 36.8219
+   },
+   "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/25/c8441ca6-3098-4589-bf5e-ebab57d1be1f/thumbnail/1200x630/53ee30a3105db11b18a252c3fb0eebf1/2026-12-25t202707z-1781159866-rc28fparv4w8-rtrmadp-3-nigeria-accident.jpg",
+   "imageAlt": "Stampede at Christmas charity food distribution in southern Nigeria leaves at least 19 dead",
+   "imageCredit": "CBS News"
+  },
+  {
+   "id": "ecuador-landslides-triggered-heavy-rains-kill-17",
+   "topic": "world",
+   "source": "KFGO - 790 AM - Fargo",
+   "time": "26 Dec",
+   "url": "https://kfgo.com/2026/12/25/ecuador-landslides-triggered-by-heavy-rains-kill-17/",
+   "headline": "Ecuador landslides triggered by heavy rains kill 17",
+   "summary": "At least 17 people died in landslides caused by heavy rains in northern Ecuador, according to Infrastructure Minister Roberto Luque.",
+   "points": [],
+   "publishedLabel": "26 Dec 2026",
+   "article": [
+    "At least 17 people died in landslides caused by heavy rains in northern Ecuador, according to Infrastructure Minister Roberto Luque. The landslides occurred in Esmeraldas and Atacames cantons, with no details provided about the victims. Rains starting Thursday led to flooding, home damage, and road closures in the region. Authorities used machinery to clear roads and pumps to drain water, with a temporary shelter opened in Esmeraldas and two more being set up.",
+    "Luque planned a Saturday visit to monitor relief efforts amid El Niño-related impacts."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-26T06:13:03+00:00",
+   "articleSources": [
+    {
+     "name": "KFGO - 790 AM - Fargo",
+     "url": "https://kfgo.com/2026/12/25/ecuador-landslides-triggered-by-heavy-rains-kill-17/"
+    },
+    {
+     "name": "Times of India",
+     "url": "https://timesofindia.indiatimes.com/world/rest-of-world/ecuador-battles-deadly-landslides-as-heavy-rains-kills-17-people/articleshow/137052010.cms"
+    }
+   ],
+   "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/8f17/live/7fc05ec0-00de-11f2-857b-116d6e26972c.jpg",
+   "imageAlt": "A man looks on at a collapse bridge with a river rushing underneath",
+   "imageCredit": "BBC News"
+  },
+  {
+   "id": "openais-altman-warns-ai-reached-turning-point",
+   "topic": "tech",
+   "source": "TechRadar",
+   "time": "24 Dec",
+   "url": "https://www.techradar.com/pro/this-is-an-urgent-moment-for-ai-openai-ceo-sam-altman-says-a-new-federal-agency-is-needed-to-help-regulate-ai-claims-security-requires-the-attention-of-the-federal-government",
+   "headline": "'This is an urgent moment for AI': OpenAI CEO Sam Altman says a new federal agency is needed to help regulate ",
+   "summary": "OpenAI CEO Sam Altman urges the U.S. government to establish a new agency to regulate AI, citing that current models now outperform humans in key areas.",
+   "points": [],
+   "publishedLabel": "24 Dec 2026",
+   "article": [
+    "OpenAI CEO Sam Altman urges the U.S. government to establish a new agency to regulate AI, citing that current models now outperform humans in key areas. In a post on X, Sam Altman states that the public and industry need clear federal guidance as AI reaches superintelligence, calling it an urgent moment. Altman argues that AI models have surpassed human intelligence in some important ways, marking a qualitative shift that demands federal government attention.",
+    "Sam Altman asserts that the U.S. would benefit from clear federal direction as AI development accelerates, noting that current models already outperform humans in certain domains. Altman’s push for stronger government oversight comes amid rising industry concerns over AI’s rapid pace, balancing safety needs with competitive pressures from Chinese firms."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-26T06:01:51+00:00",
+   "articleSources": [
+    {
+     "name": "TechRadar",
+     "url": "https://www.techradar.com/pro/this-is-an-urgent-moment-for-ai-openai-ceo-sam-altman-says-a-new-federal-agency-is-needed-to-help-regulate-ai-claims-security-requires-the-attention-of-the-federal-government"
+    },
+    {
+     "name": "The Guardian US",
+     "url": "https://www.theguardian.com/technology/2026/dec/24/openai-sam-altman-ai"
+    }
+   ],
+   "location": {
+    "label": "Beijing, China",
+    "shortLabel": "Beijing",
+    "lat": 39.9042,
+    "lng": 116.4074
+   },
+   "image": "https://i.guim.co.uk/img/media/97f89192062554a4812c3bfcbeac347468d29f74/446_0_4461_3569/master/4461.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=51ac2ef10885d008455d86bc8c7845a7",
+   "imageAlt": "OpenAI’s Altman warns AI has reached a turning point, urges stronger federal oversight",
+   "imageCredit": "The Guardian"
+  },
+  {
+   "id": "hezbollah-suspends-anti-government-protests-christmas",
+   "topic": "world",
+   "source": "Jewish News Syndicate",
+   "time": "25 Dec",
+   "url": "https://www.jns.org/news/world/hezbollah-suspends-anti-government-protests-for-christmas",
+   "headline": "Hezbollah suspends anti-government protests for Christmas",
+   "summary": "Hezbollah announced it would halt its anti-government protests on Christmas Eve and Christmas Day to avoid disrupting Christian celebrations in Lebanon.",
+   "points": [],
+   "publishedLabel": "25 Dec 2026",
+   "article": [
+    "Hezbollah announced it would halt its anti-government protests on Christmas Eve and Christmas Day to avoid disrupting Christian celebrations in Lebanon. Hezbollah suspended its daily protests against government actions banning its military operations and weapon smuggling prosecutions, citing holiday concerns. A Christmas tree in downtown Beirut was set on fire before protests began, though Hezbollah denied involvement.",
+    "Hezbollah confirmed on Thursday it would suspend protests on December 24 and 25, amid fears the demonstrations would interfere with Christmas festivities in Lebanon. The Iran-backed Shi'ite group paused its daily protests over military bans and weapon smuggling charges, as holiday tensions mounted."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-26T06:17:24+00:00",
+   "articleSources": [
+    {
+     "name": "Jewish News Syndicate",
+     "url": "https://www.jns.org/news/world/hezbollah-suspends-anti-government-protests-for-christmas"
+    },
+    {
+     "name": "Al-Monitor",
+     "url": "https://www.al-monitor.com/originals/2026/12/hezbollah-suspends-lebanon-protests-christmas-holiday"
+    }
+   ],
+   "location": {
+    "label": "Jerusalem, Israel",
+    "shortLabel": "Israel",
+    "lat": 31.7683,
+    "lng": 35.2137
+   },
+   "image": "https://www.rte.ie/images/0025923a-1600.jpg",
+   "imageAlt": "Hezbollah suspends anti-government protests for Christmas",
+   "imageCredit": "RTÉ News"
+  },
+  {
+   "id": "putin-orders-286-000-conscripts-2027-military",
+   "topic": "world",
+   "source": "Fox News",
+   "time": "25 Dec",
+   "url": "https://www.foxnews.com/world/putin-orders-massive-military-draft-2027-second-largest-russian-call-up-decade-report",
+   "headline": "Putin orders 286,000 conscripts for 2027 military draft",
+   "summary": "Russian President Vladimir Putin signed a decree on Friday ordering 286,000 citizens into mandatory military service in 2027, a 10% increase from 2026.",
+   "points": [],
+   "publishedLabel": "25 Dec 2026",
+   "article": [
+    "Russian President Vladimir Putin signed a decree on Friday ordering 286,000 citizens into mandatory military service in 2027, a 10% increase from 2026. The decree directs regional authorities and draft commissions to meet year-round conscription targets introduced in 2026. The announcement came on Christmas Day as signs of a U.S.-brokered truce in Ukraine began to weaken. The 286,000 conscripts represent Russia’s second-largest draft in a decade, behind only the 295,000 in 2025.",
+    "Vladimir Putin has signed a decree to draft 286,000 Russians into compulsory military service in 2027. The decree, published on Russia’s legal portal, mandates year-round conscription from January to December 2027. Citizens aged 18 to 30 not in the reserve forces will be called up under the new plan. The 2027 draft increases from 2026’s 261,000 by 25,000, or nearly 10%."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-26T06:18:11+00:00",
+   "articleSources": [
+    {
+     "name": "Fox News",
+     "url": "https://www.foxnews.com/world/putin-orders-massive-military-draft-2027-second-largest-russian-call-up-decade-report"
+    },
+    {
+     "name": "Ukrainska Pravda",
+     "url": "https://www.pravda.com.ua/eng/news/2026/12/25/8069435/"
+    }
+   ],
+   "location": {
+    "label": "Kyiv, Ukraine",
+    "shortLabel": "Ukraine",
+    "lat": 50.4501,
+    "lng": 30.5234
+   },
+   "image": "https://static.foxnews.com/foxnews.com/content/uploads/2025/12/vladimir-putin-valery-gerasimov.jpg",
+   "imageAlt": "Putin signs decree drafting 286,000 conscripts for 2027 military service",
+   "imageCredit": "Fox News"
+  },
+  {
+   "id": "christmas-2026-heres-whats-open-closed-christmas",
+   "topic": "world",
+   "source": "WNYW - Fox 5 -New York",
+   "time": "24 Dec",
+   "url": "https://www.fox5ny.com/news/christmas-2026-whats-open-closed-holiday-hours-ny-nj-ct",
+   "headline": "Christmas 2026: Here’s what's open and closed on Christmas Eve and Christmas Day",
+   "summary": "With Christmas on Friday, Dec. 25, shoppers may need last-minute runs for festive essentials.",
+   "points": [],
+   "publishedLabel": "24 Dec 2026",
+   "article": [
+    "With Christmas on Friday, Dec. 25, shoppers may need last-minute runs for festive essentials. Some businesses and services are closed, while others have varying hours across the Tri-State area. Grocery and convenience stores open on Christmas Eve, with Albertsons operating with varying hours; most are open on Christmas Day, though some offer limited hours.",
+    "If you need last-minute groceries or gifts, shopping options may be limited in Dallas. Most stores and restaurants close on Christmas to allow employees to spend time with family. A few stores, however, maintain Christmas hours for those who need to shop. Albertsons closes on Christmas Eve at 9 p.m. in Dallas."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-26T06:18:41+00:00",
+   "articleSources": [
+    {
+     "name": "WNYW - Fox 5 -New York",
+     "url": "https://www.fox5ny.com/news/christmas-2026-whats-open-closed-holiday-hours-ny-nj-ct"
+    },
+    {
+     "name": "KDFW - Fox 4 - Dallas-Fort Worth",
+     "url": "https://www.fox4news.com/news/dallas-grocery-stores-open-christmas-eve-christmas-day-2026"
+    }
+   ],
+   "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/23/0815d8f7-3dac-46d7-813b-ea201a22894d/thumbnail/1200x630/164aed309d5d3344d87651a5f1942196/gettyimages-2310420084.jpg",
+   "imageAlt": "Christmas 2026: Here’s what's open and closed on Christmas Eve and Christmas Day",
+   "imageCredit": "CBS News",
+   "location": {
+    "label": "Rochester, Minnesota, USA",
+    "shortLabel": "Minnesota",
+    "lat": 44.0225,
+    "lng": -92.4669
+   }
+  },
+  {
+   "id": "iran-vows-destroy-artificial-intelligence-infrastructure-if",
+   "topic": "world",
+   "source": "Fox News",
+   "time": "25 Dec",
+   "url": "https://www.foxnews.com/world/iran-vows-destroy-us-artificial-intelligence-infrastructure-war-resumes",
+   "headline": "Iran vows to destroy US artificial intelligence infrastructure if war resumes",
+   "summary": "At a press conference in Tehran, IRGC spokesperson Brigadier General Hossein Mohebbi stated Iran would target U.S. AI infrastructure if the U.S. launched another attack.",
+   "points": [],
+   "publishedLabel": "25 Dec 2026",
+   "article": [
+    "At a press conference in Tehran, IRGC spokesperson Brigadier General Hossein Mohebbi stated Iran would target U.S. AI infrastructure if the U.S. launched another attack. U.S.-linked AI and cloud systems in the region are primarily located in the UAE, Bahrain, Saudi Arabia, Qatar, and Israel.",
+    "Iran’s IRGC threatened to attack U.S. AI facilities in the region if the U.S. launched a new military strike against Iran. Mohebbi, speaking at a Tehran press conference, responded to U.S. threats of renewed attacks and the naval blockade imposed on Iran. He claimed the U.S.-Iran conflict has reached a deadlock, warning that a ground offensive would face 'fierce resistance'. Mohebbi warned that a potential ground invasion of Iran would result in even greater military losses, citing U.S. setbacks in Iraq and Afghanistan."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-26T06:19:25+00:00",
+   "articleSources": [
+    {
+     "name": "Fox News",
+     "url": "https://www.foxnews.com/world/iran-vows-destroy-us-artificial-intelligence-infrastructure-war-resumes"
+    },
+    {
+     "name": "The Express Tribune",
+     "url": "https://tribune.com.pk/story/2647355/iranian-army-says-it-shot-down-us-drone-near-strait-of-hormuz"
+    }
+   ],
+   "location": {
+    "label": "Jerusalem, Israel",
+    "shortLabel": "Israel",
+    "lat": 31.7683,
+    "lng": 35.2137
+   },
+   "image": "https://static.foxnews.com/foxnews.com/content/uploads/2026/12/Hossein-Mohebbi.jpg",
+   "imageAlt": "Iran's IRGC threatens to burn US AI infrastructure if strikes resume",
+   "imageCredit": "Fox News"
+  },
+  {
+   "id": "claude-finds-likely-1968-chinese-nuclear-test",
+   "topic": "tech",
+   "source": "The Next Web",
+   "time": "25 Dec",
+   "url": "https://thenextweb.com/news/apollo-8-photo-chinese-nuclear-test-1968-claude-opus",
+   "headline": "Claude finds a likely 1968 Chinese nuclear test in an Apollo 8 photo",
+   "summary": "An Anthropic researcher claims Claude identified a likely Chinese nuclear test in an Apollo 8 photograph from 1968.",
+   "points": [],
+   "publishedLabel": "25 Dec 2026",
+   "article": [
+    "An Anthropic researcher claims Claude identified a likely Chinese nuclear test in an Apollo 8 photograph from 1968. Nitarshan Rajkumar shared a result from Claude Opus 5.6 on X, noting the test had gone unnoticed for 58 years.",
+    "Three days after the Apollo 8 crew captured Earthrise, a theory suggests their photo may show a Chinese hydrogen bomb explosion 65,000 miles away. On December 27, 1968, a Texas newspaper featured a headline claiming 'China Detonates Nuclear Device' in a photo of the Apollo 8 astronauts. The alleged nuclear blast occurred near Lop Nur in western China at approximately 1:30 a.m."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-26T06:06:39+00:00",
+   "articleSources": [
+    {
+     "name": "The Next Web",
+     "url": "https://thenextweb.com/news/apollo-8-photo-chinese-nuclear-test-1968-claude-opus"
+    },
+    {
+     "name": "Dallas Express",
+     "url": "https://dallasexpress.com/health/did-apollo-8-photograph-chinas-nuclear-blast-a-texas-paper-holds-a-clue/"
+    }
+   ],
+   "location": {
+    "label": "Beijing, China",
+    "shortLabel": "Beijing",
+    "lat": 39.9042,
+    "lng": 116.4074
+   },
+   "image": "https://www.conservativereview.com/media-library/image.jpg?id=69004646&width=1200&height=600&coordinates=0%2C156%2C0%2C157",
+   "imageAlt": "Claude finds a likely 1968 Chinese nuclear test in an Apollo 8 photo",
+   "imageCredit": "Conservative Review"
+  },
+  {
+   "id": "judge-orders-ice-reveal-locations-detainees-final",
+   "topic": "world",
+   "source": "MyNorthwest",
+   "time": "24 Dec",
+   "url": "https://mynorthwest.com/national/a-judge-orders-ice-to-restore-detainee-locations-after-immigrants-disappeared-from-online-tracker/4315875",
+   "headline": "Judge orders ICE to reveal locations of detainees with final deportation orders",
+   "summary": "A federal judge in Massachusetts blocked ICE’s unannounced policy shift that removed detainees with final deportation orders from the online locator system.",
+   "points": [],
+   "publishedLabel": "24 Dec 2026",
+   "article": [
+    "A federal judge in Massachusetts blocked ICE’s unannounced policy shift that removed detainees with final deportation orders from the online locator system. The court order remains in effect as the legal challenge progresses through the federal judiciary. Legal advocates argued the policy hindered access to detainees for lawyers and family, violating constitutional rights to challenge deportation orders.",
+    "ICE abruptly ceased reporting detainee locations in September, prompting a judge to order the agency to disclose where those subject to final removal are being held. Judge Allison D. Burroughs ordered the government to stop the unannounced policy that made it harder for legal representatives and family members to locate detained individuals."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-26T06:19:56+00:00",
+   "articleSources": [
+    {
+     "name": "MyNorthwest",
+     "url": "https://mynorthwest.com/national/a-judge-orders-ice-to-restore-detainee-locations-after-immigrants-disappeared-from-online-tracker/4315875"
+    },
+    {
+     "name": "The Guardian US",
+     "url": "https://www.theguardian.com/us-news/2026/dec/24/ice-detainee-location-final-removal"
+    }
+   ],
+   "location": {
+    "label": "Boston, Massachusetts, USA",
+    "shortLabel": "Boston",
+    "lat": 42.3601,
+    "lng": -71.0589
+   },
+   "image": "https://i.abcnewsfe.com/a/dbd41fac-059a-4e20-bd33-aa98e74a438c/ice-agent-ap-jef-261224_1798142186767_hpMain_16x9.jpg?w=1600",
+   "imageAlt": "Judge orders ICE to reveal locations of detainees with final deportation orders",
+   "imageCredit": "ABC News (US)"
+  },
+  {
+   "id": "south-korea-suspected-ai-hack-exposing-data",
+   "topic": "tech",
+   "source": "South China Morning Post",
+   "time": "25 Dec",
+   "url": "https://www.scmp.com/news/asia/east-asia/article/3379330/south-korea-flags-suspected-ai-hack-exposed-data-860000-travellers",
+   "headline": "South Korea reports suspected AI hack exposing data of 860,000 travellers",
+   "summary": "South Korea’s customs agency said a suspected AI-powered hack breached its traveller declaration system, exposing personal data of about 860,000 people.",
+   "points": [],
+   "publishedLabel": "25 Dec 2026",
+   "article": [
+    "South Korea’s customs agency said a suspected AI-powered hack breached its traveller declaration system, exposing personal data of about 860,000 people. The Korea Customs Service detected unusual access on Tuesday and immediately implemented emergency security measures to contain the threat.",
+    "South Korea's customs agency confirmed a suspected AI-powered hack that compromised its online traveller declaration system, affecting an estimated 860,000 individuals. This incident follows a surge of cyberattacks in South Korea targeting financial institutions, the state utility, and the justice ministry over recent months. The Korea Customs Service identified abnormal access on Tuesday and swiftly activated emergency protocols to block the intrusion. Officials are still assessing the full extent of the breach and the method used; exposed data may include names, dates of birth, first three passport digits, customs declarations, number of family members, and crew status."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-26T06:23:37+00:00",
+   "articleSources": [
+    {
+     "name": "South China Morning Post",
+     "url": "https://www.scmp.com/news/asia/east-asia/article/3379330/south-korea-flags-suspected-ai-hack-exposed-data-860000-travellers"
+    },
+    {
+     "name": "The Express Tribune",
+     "url": "https://tribune.com.pk/story/2647388/south-korea-says-suspected-ai-hack-exposes-data-of-860000-travellers"
+    }
+   ],
+   "location": {
+    "label": "Seoul, South Korea",
+    "shortLabel": "Seoul",
+    "lat": 37.5665,
+    "lng": 126.978
+   },
+   "featured": false,
+   "image": "https://nypost.com/wp-content/uploads/sites/2/2026/12/153044392.jpg?quality=75&strip=all&w=1200",
+   "imageAlt": "South Korea reports suspected AI hack exposing data of 860,000 travellers",
+   "imageCredit": "Off The Press"
+  },
+  {
+   "id": "federal-judge-dismisses-lawsuit-challenging-trumps-miami",
+   "topic": "world",
+   "source": "Williamsport Sun-Gazette",
+   "time": "25 Dec",
+   "url": "https://www.sungazette.com/uncategorized/2026/12/judge-throws-out-lawsuit-challenging-donald-trumps-planned-presidential-library-tower-in-miami/",
+   "headline": "Federal judge dismisses lawsuit challenging Trump’s Miami presidential library",
+   "summary": "A federal judge ruled that local residents lack legal standing to sue over Donald Trump’s planned 47-story presidential library in Miami.",
+   "points": [],
+   "publishedLabel": "25 Dec 2026",
+   "article": [
+    "A federal judge ruled that local residents lack legal standing to sue over Donald Trump’s planned 47-story presidential library in Miami. Judge Rodolfo A. Ruiz II dismissed the lawsuit claiming Florida’s land donation to Trump’s library foundation violated constitutional principles. The judge found the lawsuit premature, citing speculative plans and hypothetical harm, not actual or imminent damage. The plaintiffs argued that transferring public land to Trump’s foundation breached the Domestic Emoluments Clause, but the court rejected this claim.",
+    "A lawsuit targeting Trump’s proposed Miami library was dismissed for failing to prove actual and imminent harm to the plaintiffs. The lawsuit, filed in May by a nonprofit, students, and residents, claimed the land transfer would unconstitutionally benefit Trump and harm traffic and property values."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-26T06:27:54+00:00",
+   "articleSources": [
+    {
+     "name": "Williamsport Sun-Gazette",
+     "url": "https://www.sungazette.com/uncategorized/2026/12/judge-throws-out-lawsuit-challenging-donald-trumps-planned-presidential-library-tower-in-miami/"
+    },
+    {
+     "name": "BizPac Review",
+     "url": "https://www.bizpacreview.com/2026/12/24/trump-scores-legal-victory-as-judge-tosses-challenge-to-miami-presidential-library-1672607/"
+    }
+   ],
+   "location": {
+    "label": "Washington, D.C., USA",
+    "shortLabel": "Washington, D.C.",
+    "lat": 38.9072,
+    "lng": -77.0369
+   },
+   "featured": false,
+   "image": "https://i.abcnewsfe.com/a/094f31f3-135f-4871-b344-17da13e29c76/wirestory_cf0760e53fa3150ac2be33a0fef4d97f_16x9.jpg?w=1600",
+   "imageAlt": "Federal judge dismisses lawsuit challenging Trump’s Miami presidential library",
+   "imageCredit": "ABC News (US)"
+  },
+  {
+   "id": "crude-oils-40-rally-set-biggest-gain",
+   "topic": "business",
+   "source": "Economic Times",
+   "time": "26 Dec",
+   "url": "https://economictimes.indiatimes.com/markets/commodities/news/crude-oils-40-rally-set-for-biggest-gain-since-2021-thanks-to-iran-war-what-experts-expect-in-2027/articleshow/137053582.cms",
+   "headline": "Crude oil's 40% rally set for biggest gain since 2021 thanks to Iran war. What experts expect in 2027?",
+   "summary": "Brent crude hit $90.80 while WTI dipped to $80.93, with both still expected to rise by over 40% annually.",
+   "points": [],
+   "publishedLabel": "26 Dec 2026",
+   "article": [
+    "Brent crude hit $90.80 while WTI dipped to $80.93, with both still expected to rise by over 40% annually. Ongoing attacks on tankers and energy sites in the Gulf and Iraq have maintained high supply uncertainty. Analysts predict Brent could exceed $100; Goldman forecasts $140 in 2027 if output remains low, while JPMorgan highlights pipeline and transfer logistics as stabilizing factors.",
+    "Oil traders reversed gains this week after tanker attacks and reported strikes on Saudi energy sites increased supply risks. By Wednesday, selling pressure emerged after Trump stated the U.S. had no immediate military plan against Iran. The pullback wiped out Tuesday’s gains in both WTI and Brent, though February WTI ended the week slightly higher."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-26T06:04:49+00:00",
+   "articleSources": [
+    {
+     "name": "Economic Times",
+     "url": "https://economictimes.indiatimes.com/markets/commodities/news/crude-oils-40-rally-set-for-biggest-gain-since-2021-thanks-to-iran-war-what-experts-expect-in-2027/articleshow/137053582.cms"
+    },
+    {
+     "name": "Oilprice.com",
+     "url": "https://oilprice.com/Energy/Oil-Prices/Oil-Gives-Back-War-Premium-After-Tanker-Attacks-Spark-Rally.html"
+    }
+   ],
+   "location": {
+    "label": "Tehran, Iran",
+    "shortLabel": "Iran",
+    "lat": 35.6892,
+    "lng": 51.389
+   },
+   "image": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-255632,resizemode-75,msid-137053582/markets/commodities/news/crude-oils-40-rally-set-for-biggest-gain-since-2021-thanks-to-iran-war-what-experts-expect-in-2027.jpg",
+   "imageAlt": "Crude oil's 40% rally set for biggest gain since 2021 thanks to Iran war. What experts expect in 2027?",
+   "imageCredit": "Economic Times"
+  },
+  {
+   "id": "communications-minister-expresses-concern-disruptions-caused-dense",
+   "topic": "world",
+   "source": "Dawn",
+   "time": "25 Dec",
+   "url": "https://www.dawn.com/news/2053729/communications-minister-expresses-concern-over-disruptions-caused-by-dense-fog-on-motorways",
+   "headline": "Communications minister expresses concern over disruptions caused by dense fog on motorways",
+   "summary": "Federal Communications Minister Abdul Aleem Khan on Friday urged citizens to avoid travel during dense fog, citing risks to safety on motorways, especially at night.",
+   "points": [],
+   "publishedLabel": "25 Dec 2026",
+   "article": [
+    "Federal Communications Minister Abdul Aleem Khan on Friday urged citizens to avoid travel during dense fog, citing risks to safety on motorways, especially at night. The minister emphasized that while weather conditions are uncontrollable, protecting public life and property remains the top priority during fog-related hazards. He stressed that temporary traffic diversion measures are essential to safeguard public safety during such foggy conditions.",
+    "Dense fog blanketed Lahore and parts of Punjab on Friday, reducing visibility to just a few meters and disrupting both road and air travel as motorway sections were closed and dozens of flights were cancelled. The minister reiterated a call for citizens to avoid unnecessary travel, especially at night, amid widespread fog affecting motorways and causing travel difficulties. The fog, which started late at night and worsened by morning, reduced visibility to about 50 meters on outer roads in Lahore and reached zero on some national highways."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-26T06:34:26+00:00",
+   "articleSources": [
+    {
+     "name": "Dawn",
+     "url": "https://www.dawn.com/news/2053729/communications-minister-expresses-concern-over-disruptions-caused-by-dense-fog-on-motorways"
+    },
+    {
+     "name": "The Express Tribune",
+     "url": "https://tribune.com.pk/story/2647460/fog-throws-travel-into-disarray-in-punjab"
+    }
+   ],
+   "featured": false,
+   "image": "https://i.dawn.com/large/2016/11/581cecf945791.jpg",
+   "imageAlt": "Communications minister expresses concern over disruptions caused by dense fog on motorways",
+   "imageCredit": "Dawn"
+  },
+  {
+   "id": "hubble-observes-star-pulling-gas-nearby-exoplanet",
+   "topic": "science",
+   "source": "Interesting Engineering",
+   "time": "25 Dec",
+   "url": "https://interestingengineering.com/space/hubble-discovers-star-pulling-gas",
+   "headline": "Hubble observes a star pulling gas from a nearby exoplanet at speeds up to 250 miles per second",
+   "summary": "This newly observed magnetic interaction may influence planetary evolution, especially during early planetary development.",
+   "points": [],
+   "publishedLabel": "25 Dec 2026",
+   "article": [
+    "This newly observed magnetic interaction may influence planetary evolution, especially during early planetary development. The Neptune-sized planet DS Tucanae A b orbits its young, Sun-like star every eight days from less than 8 million miles away.",
+    "Young stars can strip atmospheres from nearby planets and eject them into space, but Hubble has now captured one actively pulling that gas into itself and consuming it. The planet DS Tucanae Ab is a warm world roughly the size of Neptune. It completes an orbit around its star every eight days, at a distance of less than 8 million miles—less than one-fourth the distance Mercury holds from the Sun."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-26T06:03:50+00:00",
+   "articleSources": [
+    {
+     "name": "Interesting Engineering",
+     "url": "https://interestingengineering.com/space/hubble-discovers-star-pulling-gas"
+    },
+    {
+     "name": "Mashable",
+     "url": "https://mashable.com/science/hubble-first-star-siphoning-planet-atmosphere"
+    }
+   ],
+   "location": {
+    "label": "Austin, Texas, USA",
+    "shortLabel": "Texas",
+    "lat": 30.2672,
+    "lng": -97.7431
+   },
+   "image": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/Artists-concept-image-of-star-siphoning-off-a-planets-atmosphere_68cca1.jpg",
+   "imageAlt": "Hubble observes a star pulling gas from a nearby exoplanet at speeds up to 250 miles per second",
+   "imageCredit": "Interesting Engineering"
+  }
+ ],
+ "OUTLETS": {
+  "ITV News": "LR",
+  "RTÉ News": "C",
+  "Euronews": "LL",
+  "Times Higher Education": "NR",
+  "ScienceDaily": "S",
+  "EconoTimes": "NC",
+  "LHCb paper (arXiv)": "P",
+  "Bloomberg": "LL",
+  "TechCrunch": "LL",
+  "Latin Times": "LL",
+  "The Tech Portal": "NC",
+  "IBTimes UK": "LL",
+  "ONS (official statistics)": "P",
+  "Al Jazeera English": "LL",
+  "CNN": "LL",
+  "CBC News": "LL",
+  "PBS NewsHour": "LL",
+  "Truthout": "L",
+  "Gizmodo": "L",
+  "Archaeology Magazine": "NC",
+  "Sci.News": "NC",
+  "Axios": "LL",
+  "Reuters": "C",
+  "CBS News": "LR",
+  "CNBC": "LL",
+  "The Daily Beast": "L",
+  "Townhall": "R",
+  "City AM": "NR",
+  "Central Banking": "NC",
+  "Bank of England (speech)": "P",
+  "Ukrainska Pravda": "LL",
+  "TVP World": "NR",
+  "Euromaidan Press": "NC",
+  "Popular Science": "S",
+  "New Atlas": "S",
+  "SciTechDaily": "S",
+  "Quartz": "LL",
+  "Daily Voice": "NC",
+  "Portsmouth News": "NC",
+  "BusinessCloud": "NC",
+  "The Irish News": "LL",
+  "BMA (union statement)": "P",
+  "Phys.org": "S",
+  "Sky & Telescope": "S",
+  "IntoMobile": "NC",
+  "Tesla North": "NC",
+  "NewsBytes": "NC",
+  "Express & Star": "NR",
+  "BBC News": "LL",
+  "The Guardian": "LL",
+  "Sky News": "C",
+  "The Telegraph": "R",
+  "Daily Mail": "R",
+  "Financial Times": "C",
+  "The Economist": "C",
+  "France 24": "C",
+  "DW News": "LL",
+  "Politico Europe": "LL",
+  "NPR": "LL",
+  "The New York Times": "LL",
+  "Fox News": "R",
+  "South China Morning Post": "LL",
+  "Times of India": "LR",
+  "MercoPress": "LL",
+  "Nature News": "S",
+  "New Scientist": "S",
+  "The Verge": "LL",
+  "Ars Technica": "C",
+  "Wired": "LL",
+  "MarketWatch": "LR",
+  "ABC News Australia": "LL",
+  "Techmeme": "NR",
+  "End Time Headlines": "LR",
+  "Political Wire": "C",
+  "Hindustan Times": "LL",
+  "Investing.com": "C",
+  "7NEWS": "C",
+  "The Hill": "C",
+  "BleepingComputer": "C",
+  "WGN News": "C",
+  "WANE - Fort Wayne News": "C",
+  "WFLA - Tampa Bay": "C",
+  "NewsNation": "LR",
+  "Greek Reporter": "R",
+  "Breitbart": "R",
+  "Middle East Eye": "LL",
+  "KSTP-TV": "C",
+  "MyNorthwest": "LR",
+  "CityNews Toronto": "C",
+  "CityNews Edmonton": "C",
+  "CityNews Halifax": "C",
+  "CityNews Vancouver": "C",
+  "CityNews - Winnipeg": "C",
+  "CityNews Montreal": "C",
+  "CityNews Kitchener": "C",
+  "CityNews Ottawa": "C",
+  "CityNews Calgary": "C",
+  "Dallas Express": "R",
+  "Daily Caller": "R",
+  "WJW - Cleveland News": "C",
+  "Global News": "LL",
+  "KTLA": "C",
+  "Legal Insurrection": "R",
+  "The West Australian": "LR",
+  "NBC News": "LL",
+  "Citizen Free Press": "R",
+  "The Journal": "LL",
+  "Washington Post": "LL",
+  "RedState": "R",
+  "Washington Examiner": "LR",
+  "The Hindu": "LL",
+  "Hot Air": "R",
+  "ABC News (US)": "LL",
+  "Washington's Top News (WTOP)": "C",
+  "Scientific American": "S",
+  "Tom's Hardware": "NR",
+  "Simon Willison": "NR",
+  "Live Science": "S",
+  "The Wall Street Journal": "LR",
+  "SiliconANGLE": "NR",
+  "Decrypt": "NR",
+  "The Information": "C",
+  "Slashdot": "NR",
+  "Japan Times": "C",
+  "GB News": "R",
+  "The Decoder": "NR",
+  "The Globe and Mail": "LR",
+  "Engadget": "LL",
+  "Nottinghamshire Post": "C",
+  "Wales Online": "LL",
+  "Evening Standard": "LR",
+  "The Straits Times": "LR",
+  "Irish Mirror": "LL",
+  "E! News": "C",
+  "India Today": "LR",
+  "Sydney Morning Herald": "LL",
+  "The Age": "LL",
+  "KTTV - Fox 11 - Los Angeles": "C",
+  "KTVU Fox 2": "C",
+  "The Post Millennial": "R",
+  "KABC - Los Angeles News": "C",
+  "American Wire News": "R",
+  "BizPac Review": "R",
+  "Taipei Times": "LL",
+  "Fast Company": "LL",
+  "The Conversation UK": "C",
+  "HuffPost UK": "NR",
+  "Investors Business Daily": "R",
+  "Inc.com": "C",
+  "Slate": "L",
+  "Digital Trends": "C",
+  "Fox Business": "LR",
+  "The Citizen": "LR",
+  "Armstrong Economics": "R",
+  "Yorkshire Post": "C",
+  "Conservative Review": "R",
+  "WFLD - Fox 32 - Chicago": "C",
+  "Channel 4 News": "NR",
+  "Al-Monitor": "LL",
+  "NDTV": "LR",
+  "Military.com": "C",
+  "Euractiv": "LL",
+  "i News": "LL",
+  "CNA": "C",
+  "SOFREP": "LR",
+  "Defense One": "C",
+  "The Sun": "R",
+  "The US Sun": "R",
+  "The Express Tribune": "C",
+  "Irish Independent": "LR",
+  "Rappler": "LL",
+  "KFGO - 790 AM - Fargo": "LR",
+  "Daily Mirror": "LL",
+  "Off The Press": "R",
+  "Livemint": "C",
+  "MoneyWeek": "NR",
+  "Naked Capitalism": "LL",
+  "Jacobin": "L",
+  "Times of Malta": "C",
+  "The Local France": "LL",
+  "Dawn": "LL",
+  "Android Authority": "NR",
+  "9to5Mac": "NR",
+  "ZDNET": "C",
+  "CNET": "C",
+  "The Hacker News": "NR",
+  "Daily Express": "R",
+  "Belfast Live": "C",
+  "Metro": "LL",
+  "Belfast Telegraph": "NR",
+  "The Sun - Nigeria": "LR",
+  "Guido Fawkes": "R",
+  "The Herald": "LL",
+  "Manchester Evening News": "LL",
+  "Hello Magazine": "C",
+  "Birmingham Mail": "LL",
+  "The Week UK": "L",
+  "9to5Google": "NR",
+  "Mother Jones": "LL",
+  "MacRumors": "NR",
+  "The New American": "R",
+  "Inside Climate News": "LL",
+  "New York Observer": "LR",
+  "Space.com": "S",
+  "Eos": "NR",
+  "How-To Geek": "C",
+  "Oilprice.com": "C",
+  "Medical Xpress": "S",
+  "MarketBeat": "C",
+  "The Next Web": "LL",
+  "The Rio Times": "LR",
+  "CoinDesk": "NR",
+  "The Block": "NR",
+  "Nautilus": "S",
+  "Big Think": "C",
+  "Toledo Blade": "LR",
+  "Mexico News Daily": "LL",
+  "New York Post": "LR",
+  "The Jerusalem Post": "LR",
+  "Mongabay": "LL",
+  "RNZ": "C",
+  "US Top News and Analysis": "LL",
+  "Institute for Government": "P",
+  "Toronto Sun": "R",
+  "This is Money": "LR",
+  "Benzinga": "C",
+  "Kiplinger": "C",
+  "Haaretz": "L",
+  "Derbyshire Live": "C",
+  "DublinLive": "C",
+  "WITI - FOX 6 - Milwaukee": "C",
+  "Bristol Post": "C",
+  "WOFL Fox 35 Orlando": "C",
+  "PlymouthLive": "C",
+  "Latest Science News -- ScienceDaily": "S",
+  "ABC7 New York": "C",
+  "Cointelegraph": "NR",
+  "Forbes": "C",
+  "Freightwaves": "NR",
+  "ONS": "P",
+  "Retail Gazette": "NR",
+  "SecurityWeek": "NR",
+  "ABC7chicago.com": "C",
+  "Indian Express": "LL",
+  "Premium Times": "LL",
+  "UnHerd": "LR",
+  "Powerline": "R",
+  "Mashable": "L",
+  "PCWorld": "NR",
+  "Irish Sun": "R",
+  "Seeking Alpha": "LR",
+  "Money Crashers": "C",
+  "SomersetLive": "C",
+  "Liverpool Echo": "C",
+  "Hull Daily Mail": "C",
+  "North Wales Live": "C",
+  "Gloucestershire Live": "C",
+  "Leicester Mercury": "LR",
+  "Spiked Magazine": "R",
+  "Electrek": "LL",
+  "InsideEVs": "LL",
+  "Motley Fool UK": "NR",
+  "Economic Times": "LR",
+  "Business Insider": "LL",
+  "Resolution Foundation": "NR",
+  "VnExpress International": "NR",
+  "Scroll.in": "LL",
+  "Time": "LL",
+  "Grist": "LL",
+  "Daily Maverick": "C",
+  "Environment + Energy – The Conversation": "C",
+  "The Scotsman": "C",
+  "The Register": "C",
+  "Finextra": "C",
+  "Smithsonian Magazine": "S",
+  "Computer Weekly": "NR",
+  "Tech.eu": "NR",
+  "Page Six": "LR",
+  "WTVT - Fox 13 - Tampa Bay": "C",
+  "Interesting Engineering": "S",
+  "Newstalk ZB": "LR",
+  "Iran International": "NR",
+  "LeedsLive": "C",
+  "Pulse": "NR",
+  "Retail Dive": "C",
+  "WNYW - Fox 5 -New York": "C",
+  "Mental Floss": "C",
+  "WPIX 11": "C",
+  "Winnipeg Free Press": "C",
+  "Las Vegas Review Journal": "LR",
+  "Colorado Springs Gazette": "LR",
+  "Manchester Union leader": "LR",
+  "KUSI-TV": "C",
+  "TechRadar": "NR",
+  "WTTG - Fox 5 - DC": "C",
+  "The Federalist": "R",
+  "Twitchy": "R",
+  "Bearing Arms": "R",
+  "Fortune": "LR",
+  "Newsweek": "LR",
+  "GeekWire": "C",
+  "The Guardian US": "LL",
+  "American Council on Science and Health (ACSH)": "LR",
+  "KSAZ - Fox 10 Phoenix": "C",
+  "Stoke-On-Trent Live": "C",
+  "Universe Today": "S",
+  "Irish Examiner": "LL",
+  "The Bulwark": "LR",
+  "The Conversation": "C",
+  "Hacker News": "C",
+  "MakeUseOf": "C",
+  "Newsbusters": "R",
+  "Organiser": "R",
+  "The Record": "NR",
+  "Glasgow Live": "C",
+  "Villages-News": "LR",
+  "KDFW - Fox 4 - Dallas-Fort Worth": "C",
+  "Williamsport Sun-Gazette": "LR",
+  "Jewish News Syndicate": "LR",
+  "Independent Online": "C",
+  "GOV.UK": "P",
+  "Bangkok Post": "LR",
+  "WAGA - Fox 5 - Atlanta": "C",
+  "We Got This Covered": "C",
+  "Yonhap": "NR",
+  "B92": "R",
+  "Philippine Daily Inquirer": "LL",
+  "Denver Gazette": "LR",
+  "Nation (Kenya)": "LL",
+  "Press Gazette": "C",
+  "Christian Science Monitor": "C",
+  "Politico": "LL",
+  "Politics.co.uk": "LL",
+  "Edinburgh Live": "C",
+  "Marginal Revolution": "LR",
+  "MyLondon": "C",
+  "Carbon Brief": "S",
+  "404 Media": "LL",
+  "Visual Capitalist": "C",
+  "ScienceAlert": "S",
+  "Science News": "S",
+  "New Statesman": "L",
+  "Reason": "LR",
+  "Popular Mechanics": "S",
+  "Foreign Affairs": "C",
+  "STAT": "LL",
+  "Android Police": "NR",
+  "The New Yorker": "L",
+  "The Atlantic": "LL",
+  "WJBK - Fox 2 - Detroit": "C",
+  "The Pour Over": "LR",
+  "Novaya Gazeta Europe": "NR",
+  "ConservativeHome": "LR",
+  "NHS England": "P",
+  "Nursing Times": "NR",
+  "American Institute for Economic Research": "LR",
+  "Physics World": "NR",
+  "cybersecurity | TechCrunch": "LL",
+  "Western Standard": "R",
+  "Construction News": "NR",
+  "Wolf Street": "C",
+  "Supply Chain Dive": "C",
+  "Sifted": "NR",
+  "The Jewish Press": "LR",
+  "Modern Retail": "NR",
+  "News - Cryptonews": "C",
+  "The Korea Times": "LL",
+  "UKHSA": "P",
+  "China Digital Times": "LR",
+  "IndieWire": "C",
+  "Byline Times": "LL",
+  "Full Fact": "C",
+  "Krebs on Security": "NR",
+  "Gript.ie": "R",
+  "NASA": "P"
+ },
+ "QUESTIONABLE": [
+  "Breitbart",
+  "Economic Times",
+  "Fox News",
+  "GB News",
+  "Hindustan Times",
+  "NDTV",
+  "The Federalist"
+ ],
+ "COVERAGE": {
+  "crude-oils-40-rally-set-biggest-gain": [
+   [
+    "Oilprice.com",
+    "24 Dec",
+    "https://oilprice.com/Energy/Oil-Prices/Oil-Gives-Back-War-Premium-After-Tanker-Attacks-Spark-Rally.html",
+    "Oil Gives Back War Premium After Tanker Attacks Spark Rally"
+   ],
+   [
+    "CNBC",
+    "24 Dec",
+    "https://www.cnbc.com/2026/12/24/oil-price-today-wti-brent-hormuz.html",
+    "Oil slips as Trump eases Iran fears, but set for big annual gain"
+   ],
+   [
+    "Economic Times",
+    "26 Dec",
+    "https://economictimes.indiatimes.com/markets/commodities/news/crude-oils-40-rally-set-for-biggest-gain-since-2021-thanks-to-iran-war-what-experts-expect-in-2027/articleshow/137053582.cms",
+    "Crude oil's 40% rally set for biggest gain since 2021 thanks to Iran war. What experts expect in 2027?"
+   ]
+  ],
+  "claude-finds-likely-1968-chinese-nuclear-test": [
+   [
+    "Conservative Review",
+    "24 Dec",
+    "https://www.conservativereview.com/in-the-beginning-apollo-8-crews-1968-christmas-eve-message-inspires-even-today-2678841312.html",
+    "‘In the beginning’: Apollo 8 crew’s 1968 Christmas Eve message inspires even today"
+   ],
+   [
+    "Techmeme",
+    "25 Dec",
+    "https://www.techmeme.com/261225/p3#a261225p3",
+    "Anthropic's Nitarshan Rajkumar used Opus 5.6 to spot the glint of a Chinese nuclear test in a 1968 Apollo 8 photo, possibly the only such image taken from orbit (Zeyi Yang/New York Times)"
+   ],
+   [
+    "Dallas Express",
+    "25 Dec",
+    "https://dallasexpress.com/health/did-apollo-8-photograph-chinas-nuclear-blast-a-texas-paper-holds-a-clue/",
+    "Did Apollo 8 Photograph China’s Nuclear Blast? A Texas Paper Holds A Clue"
+   ],
+   [
+    "The Next Web",
+    "25 Dec",
+    "https://thenextweb.com/news/apollo-8-photo-chinese-nuclear-test-1968-claude-opus",
+    "Claude finds a likely 1968 Chinese nuclear test in an Apollo 8 photo"
+   ],
+   [
+    "Gizmodo",
+    "26 Dec",
+    "https://gizmodo.com/did-ai-just-help-find-a-chinese-nuclear-bomb-test-in-apollo-8-photos-from-1968-2000856729",
+    "Did AI Just Help Find a Chinese Nuclear Bomb Test in Apollo 8 Photos From 1968?"
+   ]
+  ],
+  "stampede-christmas-charity-food-distribution-southern-nigeria": [
+   [
+    "The Express Tribune",
+    "25 Dec",
+    "https://tribune.com.pk/story/2647397/crowd-crush-kills-19-in-nigeria-after-false-report-of-christmas-food-handout",
+    "Crowd crush kills 19 in Nigeria after false report of Christmas food handout"
+   ],
+   [
+    "The Straits Times",
+    "25 Dec",
+    "https://www.straitstimes.com/world/crowd-crush-kills-19-in-nigeria-after-false-report-of-christmas-food-handout",
+    "Nigeria food handout stampede kills 19 on Christmas day"
+   ],
+   [
+    "ABC News (US)",
+    "25 Dec",
+    "https://abcnews.com/International/wireStory/crush-christmas-charity-event-southern-nigeria-leaves-19-139180452",
+    "Stampede at Christmas charity event in Nigeria leaves at least 19 dead"
+   ],
+   [
+    "Hindustan Times",
+    "25 Dec",
+    "https://www.hindustantimes.com/world-news/stampede-at-christmas-charity-event-in-southern-nigeria-leaves-at-least-19-dead-101798216777523.html",
+    "Stampede at Christmas charity event in southern Nigeria leaves at least 19 dead"
+   ],
+   [
+    "Manchester Evening News",
+    "25 Dec",
+    "https://www.manchestereveningnews.co.uk/news/world-news/christmas-tragedy-19-dead-after-35105186",
+    "Christmas tragedy as 19 dead after stampede at charity event in Nigeria"
+   ],
+   [
+    "CBS News",
+    "25 Dec",
+    "https://www.cbsnews.com/news/nigeria-stampede-christmas-charity-event-calabar/",
+    "Stampede at Christmas charity event in Nigeria kills at least 19"
+   ],
+   [
+    "Off The Press",
+    "25 Dec",
+    "https://offthepress.com/r/198634?c=rss",
+    "Christmas stampede kills 19 at charity event in Nigeria"
+   ],
+   [
+    "The New York Times",
+    "25 Dec",
+    "https://www.nytimes.com/2026/12/25/world/africa/nigeria-christmas-day-stampede.html",
+    "At Least 19 Killed During Christmas Day Stampede in Nigeria"
+   ],
+   [
+    "Washington's Top News (WTOP)",
+    "26 Dec",
+    "https://wtop.com/world/2026/12/a-crush-at-a-christmas-charity-event-in-southern-nigeria-leaves-at-least-19-dead/",
+    "A crush at a Christmas charity event in southern Nigeria leaves at least 19 dead"
+   ],
+   [
+    "The Hindu",
+    "26 Dec",
+    "https://www.thehindu.com/news/international/stampede-at-christmas-charity-event-in-nigeria/article71858325.ece",
+    "Stampede at Christmas charity event in Nigeria leaves at least 19 dead"
+   ],
+   [
+    "Daily Mirror",
+    "26 Dec",
+    "https://www.mirror.co.uk/news/world-news/nigeria-christmas-stampede-19-dead-38013498",
+    "Stampede at Christmas Day charity event in Nigeria leaves 19 dead and 16 injured"
+   ],
+   [
+    "The Citizen",
+    "26 Dec",
+    "https://www.citizen.co.za/news/news-world/news-africa/nigeria-food-handout-stampede-kills-19-on-christmas-day/",
+    "Nigeria food handout stampede kills 19 on Christmas Day"
+   ],
+   [
+    "Independent Online",
+    "26 Dec",
+    "https://iol.co.za/news/world/2026-12-26-christmas-day-food-stampede-kills-19-in-nigeria-amid-soaring-living-costs-and-hunger-crisis/",
+    "Christmas Day food stampede kills 19 in Nigeria amid soaring living costs and hunger crisis"
+   ],
+   [
+    "Nation (Kenya)",
+    "26 Dec",
+    "https://nation.africa/kenya/news/africa/crowd-crush-kills-19-in-nigeria-after-false-report-of-christmas-food-handout-11261306",
+    "Crowd crush kills 19 in Nigeria after false report of Christmas food handout"
+   ]
+  ],
+  "ecuador-landslides-triggered-heavy-rains-kill-17": [
+   [
+    "KFGO - 790 AM - Fargo",
+    "26 Dec",
+    "https://kfgo.com/2026/12/25/ecuador-landslides-triggered-by-heavy-rains-kill-17/",
+    "Ecuador landslides triggered by heavy rains kill 17"
+   ],
+   [
+    "The Straits Times",
+    "26 Dec",
+    "https://www.straitstimes.com/world/ecuador-landslides-triggered-by-heavy-rains-kill-17",
+    "Ecuador landslides triggered by heavy rains kill 17"
+   ],
+   [
+    "The West Australian",
+    "26 Dec",
+    "https://thewest.com.au/news/disaster-and-emergency/ecuador-landslides-triggered-by-heavy-rains-kill-17-c-23341891",
+    "Ecuador landslides triggered by heavy rains kill 17"
+   ],
+   [
+    "Times of India",
+    "26 Dec",
+    "https://timesofindia.indiatimes.com/world/rest-of-world/ecuador-battles-deadly-landslides-as-heavy-rains-kills-17-people/articleshow/137052010.cms",
+    "Northern Ecuador Landslides: Heavy rain kills 17; rescue teams open shelters"
+   ],
+   [
+    "Al Jazeera English",
+    "26 Dec",
+    "https://www.aljazeera.com/news/2026/12/26/17-dead-in-ecuador-after-el-nino-linked-floods-and-landslides?traffic_source=rss",
+    "17 dead in Ecuador after El Nino-linked floods and landslides"
+   ],
+   [
+    "BBC News",
+    "26 Dec",
+    "https://www.bbc.co.uk/news/videos/cklyyvr00yvpo?at_medium=RSS&at_campaign=rss",
+    "Rescuers search for survivors after deadly Ecuador landslides"
+   ],
+   [
+    "RTÉ News",
+    "26 Dec",
+    "https://www.rte.ie/news/world/2026/1226/1604046-17-killed-ecuador/",
+    "17 killed after heavy rains trigger floods in Ecuador"
+   ],
+   [
+    "Sky News",
+    "26 Dec",
+    "https://news.sky.com/story/ecuador-landslides-triggered-by-heavy-rain-leave-17-dead-13627434",
+    "Ecuador landslides triggered by heavy rain leave 17 dead"
+   ]
+  ],
+  "putin-orders-286-000-conscripts-2027-military": [
+   [
+    "Ukrainska Pravda",
+    "25 Dec",
+    "https://www.pravda.com.ua/eng/news/2026/12/25/8069435/",
+    "Putin signs decree to conscript 286,000 Russians for military service in 2027"
+   ],
+   [
+    "Fox News",
+    "25 Dec",
+    "https://www.foxnews.com/world/putin-orders-massive-military-draft-2027-second-largest-russian-call-up-decade-report",
+    "Putin orders massive military draft for 2027 in second-largest Russian call-up in a decade: report"
+   ],
+   [
+    "End Time Headlines",
+    "26 Dec",
+    "https://endtimeheadlines.org/2026/12/putin-orders-286000-citizens-to-be-conscripted-for-mandatory-military-service-in-2027/",
+    "Putin orders 286,000 citizens to be conscripted for mandatory military service in 2027"
+   ],
+   [
+    "New York Post",
+    "26 Dec",
+    "https://nypost.com/2026/12/26/world-news/putin-orders-massive-russian-military-draft-for-2027/",
+    "Putin orders massive military draft for 2027 in second-largest Russian call-up in a decade: report"
+   ],
+   [
+    "Off The Press",
+    "26 Dec",
+    "https://offthepress.com/r/198695?c=rss",
+    "Putin orders 286,000 conscripts for 2027, Russia's second-largest call-up in a decade"
+   ]
+  ],
+  "federal-judge-dismisses-lawsuit-challenging-trumps-miami": [
+   [
+    "The Hill",
+    "24 Dec",
+    "https://thehill.com/regulation/court-battles/6301047-judge-dismisses-trump-library-lawsuit/",
+    "Judge dismisses challenge to planned Trump library in Miami"
+   ],
+   [
+    "BizPac Review",
+    "24 Dec",
+    "https://www.bizpacreview.com/2026/12/24/trump-scores-legal-victory-as-judge-tosses-challenge-to-miami-presidential-library-1672607/",
+    "Trump scores legal victory as judge tosses challenge to Miami presidential library"
+   ],
+   [
+    "WFLA - Tampa Bay",
+    "24 Dec",
+    "https://www.wfla.com/news/florida/judge-throws-out-lawsuit-challenging-donald-trumps-planned-presidential-library-tower-in-miami/",
+    "Judge throws out lawsuit challenging Donald Trump’s planned presidential library tower in Miami"
+   ],
+   [
+    "ABC News (US)",
+    "24 Dec",
+    "https://abcnews.com/Politics/wireStory/judge-throws-lawsuit-challenging-donald-trumps-planned-presidential-139170429",
+    "Judge tosses lawsuit challenging Trump’s planned presidential library tower in Miami"
+   ],
+   [
+    "Citizen Free Press",
+    "24 Dec",
+    "https://citizenfreepress.com/breaking/trump-presidential-library-wins-in-court/",
+    "Trump presidential library wins in court."
+   ],
+   [
+    "Williamsport Sun-Gazette",
+    "25 Dec",
+    "https://www.sungazette.com/uncategorized/2026/12/judge-throws-out-lawsuit-challenging-donald-trumps-planned-presidential-library-tower-in-miami/",
+    "Judge throws out lawsuit challenging Donald Trump’s planned presidential library tower in Miami"
+   ]
+  ],
+  "communications-minister-expresses-concern-disruptions-caused-dense": [
+   [
+    "India Today",
+    "25 Dec",
+    "https://www.indiatoday.in/trending-news/story/up-girl-adorable-request-to-baghpat-dm-for-school-holiday-amid-dense-fog-is-viral-3068593-2026-12-25?utm_source=rss",
+    "UP girl's adorable request to Baghpat DM for school holiday amid dense fog is viral"
+   ],
+   [
+    "Dawn",
+    "25 Dec",
+    "https://www.dawn.com/news/2053729/communications-minister-expresses-concern-over-disruptions-caused-by-dense-fog-on-motorways",
+    "Communications minister expresses concern over disruptions caused by dense fog on motorways"
+   ],
+   [
+    "The Express Tribune",
+    "25 Dec",
+    "https://tribune.com.pk/story/2647460/fog-throws-travel-into-disarray-in-punjab",
+    "Fog throws travel into disarray in Punjab"
+   ]
+  ],
+  "nasa-astronauts-attempt-christmas-eve-spacewalk-repair": [
+   [
+    "Legal Insurrection",
+    "24 Dec",
+    "https://legalinsurrection.com/2026/12/nasa-schedules-christmas-eve-spacewalk-to-repair-critical-iss-cooling-system/?utm_source=rss&utm_medium=rss&utm_campaign=nasa-schedules-christmas-eve-spacewalk-to-repair-critical-iss-cooling-system",
+    "NASA Schedules Christmas Eve Spacewalk to Repair Critical ISS Cooling System"
+   ],
+   [
+    "The Globe and Mail",
+    "24 Dec",
+    "https://www.theglobeandmail.com/canada/article-canadian-astronaut-joshua-kutryk-begins-third-spacewalk/",
+    "Canadian Astronaut Joshua Kutryk completes third spacewalk"
+   ],
+   [
+    "Phys.org",
+    "24 Dec",
+    "https://phys.org/news/2026-12-astronauts-christmas-eve-spacewalk-iss.html",
+    "Astronauts take Christmas Eve spacewalk to replace ISS cooling pump"
+   ],
+   [
+    "ABC News (US)",
+    "24 Dec",
+    "https://abcnews.com/video/139170557/",
+    "WATCH: Astronauts conduct Christmas Eve spacewalk"
+   ],
+   [
+    "Washington Post",
+    "24 Dec",
+    "https://www.washingtonpost.com/world/2026/12/24/astronauts-conduct-christmas-eve-spacewalk-repair-iss/",
+    "Astronauts conduct Christmas Eve spacewalk to repair ISS"
+   ],
+   [
+    "Space.com",
+    "24 Dec",
+    "https://www.space.com/space-exploration/international-space-station/astronauts-on-christmas-eve-spacewalk-begin-iss-cooling-system-fix-but-are-thwarted-by-stuck-fluid-line",
+    "Astronauts on Christmas Eve spacewalk begin ISS cooling system fix but are thwarted by stuck fluid line"
+   ],
+   [
+    "Mashable",
+    "24 Dec",
+    "https://mashable.com/science/iss-spacewalk-stuck-clamp-cooling-pump",
+    "Two astronauts conduct surprise space station repair on Christmas Eve"
+   ],
+   [
+    "BBC News",
+    "24 Dec",
+    "https://www.bbc.co.uk/news/articles/c6999rjzyrnlo?at_medium=RSS&at_campaign=rss",
+    "Christmas Eve spacewalk disrupted by 'finicky' connector on International Space Station"
+   ],
+   [
+    "Citizen Free Press",
+    "24 Dec",
+    "https://citizenfreepress.com/breaking/astronauts-repair-critical-iss-failure-on-christmas-eve-and-theres-video/",
+    "Astronauts repair critical ISS failure on Christmas Eve — and there’s video."
+   ],
+   [
+    "The Straits Times",
+    "25 Dec",
+    "https://www.straitstimes.com/world/astronauts-conduct-6-hour-spacewalk-in-bid-to-repair-critical-space-station-cooling-system",
+    "Astronauts conduct 6 hour spacewalk in bid to repair critical space station cooling system"
+   ],
+   [
+    "The Express Tribune",
+    "25 Dec",
+    "https://tribune.com.pk/story/2647381/astronauts-conduct-6-hour-spacewalk-in-bid-to-repair-critical-space-station-cooling-system",
+    "Astronauts conduct 6 hour spacewalk in bid to repair critical space station cooling system"
+   ],
+   [
+    "RTÉ News",
+    "25 Dec",
+    "https://www.rte.ie/news/world/2026/1225/1604029-iss-spacewalk/",
+    "Astronauts in spacewalk to repair critical ISS systems"
+   ],
+   [
+    "CityNews Toronto",
+    "25 Dec",
+    "https://toronto.citynews.ca/2026/12/25/canadian-astronaut-joshua-kutryk-to-conduct-fourth-spacewalk-sunday/",
+    "Canadian astronaut Joshua Kutryk to conduct fourth spacewalk Sunday"
+   ],
+   [
+    "CityNews Edmonton",
+    "25 Dec",
+    "https://edmonton.citynews.ca/2026/12/25/canadian-astronaut-joshua-kutryk-to-conduct-fourth-spacewalk-sunday/",
+    "Canadian astronaut Joshua Kutryk to conduct fourth spacewalk Sunday"
+   ],
+   [
+    "CityNews Vancouver",
+    "25 Dec",
+    "https://vancouver.citynews.ca/2026/12/25/canadian-astronaut-joshua-kutryk-to-conduct-fourth-spacewalk-sunday/",
+    "Canadian astronaut Joshua Kutryk to conduct fourth spacewalk Sunday"
+   ],
+   [
+    "CityNews - Winnipeg",
+    "25 Dec",
+    "https://winnipeg.citynews.ca/2026/12/25/canadian-astronaut-joshua-kutryk-to-conduct-fourth-spacewalk-sunday/",
+    "Canadian astronaut Joshua Kutryk to conduct fourth spacewalk Sunday"
+   ],
+   [
+    "CityNews Montreal",
+    "25 Dec",
+    "https://montreal.citynews.ca/2026/12/25/canadian-astronaut-joshua-kutryk-to-conduct-fourth-spacewalk-sunday/",
+    "Canadian astronaut Joshua Kutryk to conduct fourth spacewalk Sunday"
+   ],
+   [
+    "CityNews Kitchener",
+    "25 Dec",
+    "https://kitchener.citynews.ca/2026/12/25/canadian-astronaut-joshua-kutryk-to-conduct-fourth-spacewalk-sunday/",
+    "Canadian astronaut Joshua Kutryk to conduct fourth spacewalk Sunday"
+   ],
+   [
+    "CityNews Ottawa",
+    "25 Dec",
+    "https://ottawa.citynews.ca/2026/12/25/canadian-astronaut-joshua-kutryk-to-conduct-fourth-spacewalk-sunday/",
+    "Canadian astronaut Joshua Kutryk to conduct fourth spacewalk Sunday"
+   ],
+   [
+    "CityNews Calgary",
+    "25 Dec",
+    "https://calgary.citynews.ca/2026/12/25/canadian-astronaut-joshua-kutryk-to-conduct-fourth-spacewalk-sunday/",
+    "Canadian astronaut Joshua Kutryk to conduct fourth spacewalk Sunday"
+   ],
+   [
+    "Taipei Times",
+    "26 Dec",
+    "https://www.taipeitimes.com/News/world/archives/2026/12/26/2003870134",
+    "Astronauts conduct six-hour spacewalk to repair A/C unit"
+   ]
+  ],
+  "openais-altman-warns-ai-reached-turning-point": [
+   [
+    "MarketWatch",
+    "24 Dec",
+    "https://www.marketwatch.com/bulletins/redirect/go?g=5c2602c2-9158-4031-9c1a-3baf5a8b542e&mod=mw_rss_bulletins",
+    "AI is getting smarter than people, Sam Altman warns. His pitch: a new regulator."
+   ],
+   [
+    "Slate",
+    "24 Dec",
+    "https://slate.com/culture/2026/12/artificial-openai-movie-intelligence-sam-altman-elon-musk.html?via=rss",
+    "Only One New Movie Captures the Delicious Truth About Tech Gurus Like Elon Musk and Sam Altman."
+   ],
+   [
+    "Citizen Free Press",
+    "24 Dec",
+    "https://citizenfreepress.com/breaking/altman-wants-brand-new-federal-agency-for-ai-where-he-writes-the-rules/",
+    "Altman wants brand new federal agency for AI, where he writes the rules."
+   ],
+   [
+    "The Information",
+    "24 Dec",
+    "https://www.theinformation.com/articles/openai-proposes-ai-federal-agency-anthropics-plan-wrangle-shadow-company-ai-agents",
+    "OpenAI Proposes AI Federal Agency; Anthropic’s Plan to Wrangle ‘Shadow Company’ of AI Agents"
+   ],
+   [
+    "The Guardian US",
+    "24 Dec",
+    "https://www.theguardian.com/technology/2026/dec/24/openai-sam-altman-ai",
+    "‘This is an urgent moment’: OpenAI chief Sam Altman calls for greater AI oversight"
+   ],
+   [
+    "The Post Millennial",
+    "24 Dec",
+    "https://thepostmillennial.com/news/sam-altman-demands-federal-ai-regulator-like-europe",
+    "Sam Altman demands federal AI ‘regulator’ — like Europe"
+   ],
+   [
+    "TechRadar",
+    "24 Dec",
+    "https://www.techradar.com/pro/this-is-an-urgent-moment-for-ai-openai-ceo-sam-altman-says-a-new-federal-agency-is-needed-to-help-regulate-ai-claims-security-requires-the-attention-of-the-federal-government",
+    "'This is an urgent moment for AI': OpenAI CEO Sam Altman says a new federal agency is needed to help regulate AI — claims security \"requires the attention of the federal government\""
+   ],
+   [
+    "The Wall Street Journal",
+    "24 Dec",
+    "https://www.wsj.com/tech/ai/artificial-offers-real-drama-b556833c?mod=rss_Technology",
+    "‘Artificial’ Review: Real Drama With Sam Altman and OpenAI”"
+   ],
+   [
+    "Business Insider",
+    "25 Dec",
+    "https://www.businessinsider.com/real-people-artificial-film-sam-altman-mira-murati-brockman-said-2026-12",
+    "Here’s what the real people portrayed in the new Sam Altman movie have said about it"
+   ],
+   [
+    "The New York Times",
+    "25 Dec",
+    "https://www.nytimes.com/2026/12/25/movies/artificial-movie-cast-character-guide.html",
+    "‘Artificial’ Movie Cast Guide: Who Plays Sam Altman and More"
+   ]
+  ],
+  "hezbollah-suspends-anti-government-protests-christmas": [
+   [
+    "RTÉ News",
+    "24 Dec",
+    "https://www.rte.ie/news/world/2026/1224/1603993-hezbollah-lebanon/",
+    "Hezbollah suspends Lebanon protests for Christmas"
+   ],
+   [
+    "Al-Monitor",
+    "24 Dec",
+    "https://www.al-monitor.com/originals/2026/12/hezbollah-suspends-lebanon-protests-christmas-holiday",
+    "Hezbollah suspends Lebanon protests for Christmas holiday"
+   ],
+   [
+    "Haaretz",
+    "24 Dec",
+    "https://www.haaretz.com/middle-east-news/lebanonnews/2026-12-24/ty-article/hezbollah-suspends-lebanon-protests-for-christmas-amid-sectarian-tensions/000001a2-a740-dba8-a5f6-afda0f740000",
+    "Hezbollah suspends Lebanon protests for Christmas amid sectarian tensions"
+   ],
+   [
+    "Breitbart",
+    "24 Dec",
+    "https://www.breitbart.com/middle-east/2026/12/24/hezbollah-suspends-protests-against-lebanese-government-christmas/",
+    "Hezbollah Suspends Protests Against Lebanese Government for Christmas"
+   ],
+   [
+    "Citizen Free Press",
+    "24 Dec",
+    "https://citizenfreepress.com/breaking/beirut-christmas-tree-set-on-fire-by-hezbollah/",
+    "Beirut Christmas tree set on fire by Hezbollah."
+   ],
+   [
+    "The Hindu",
+    "24 Dec",
+    "https://www.thehindu.com/opinion/editorial/lebanon-on-the-brink-on-the-protests-by-hezbollah/article71852946.ece",
+    "Lebanon on the brink: On the protests by Hezbollah"
+   ],
+   [
+    "Fox News",
+    "24 Dec",
+    "https://www.foxnews.com/world/beirut-replaces-burned-christmas-tree-hezbollah-pauses-protests-disarmament-standoff",
+    "Beirut replaces burned Christmas tree as Hezbollah pauses protests over disarmament standoff"
+   ],
+   [
+    "Jewish News Syndicate",
+    "25 Dec",
+    "https://www.jns.org/news/world/hezbollah-suspends-anti-government-protests-for-christmas",
+    "Hezbollah suspends anti-government protests for Christmas"
+   ]
+  ],
+  "christmas-2026-heres-whats-open-closed-christmas": [
+   [
+    "CBS News",
+    "24 Dec",
+    "https://www.cbsnews.com/news/whats-open-closed-christmas-eve-2026/",
+    "What's open and closed on Christmas Eve?"
+   ],
+   [
+    "WNYW - Fox 5 -New York",
+    "24 Dec",
+    "https://www.fox5ny.com/news/christmas-2026-whats-open-closed-holiday-hours-ny-nj-ct",
+    "Christmas 2026: Here’s what's open and closed on Christmas Eve and Christmas Day"
+   ],
+   [
+    "KDFW - Fox 4 - Dallas-Fort Worth",
+    "24 Dec",
+    "https://www.fox4news.com/news/dallas-grocery-stores-open-christmas-eve-christmas-day-2026",
+    "Dallas grocery stores open on Christmas Eve and Christmas Day in 2026"
+   ],
+   [
+    "WANE - Fort Wayne News",
+    "24 Dec",
+    "https://www.wane.com/home-for-the-holidays/heres-what-stores-are-open-and-which-ones-are-closed-on-christmas-day/",
+    "Here’s what stores are open, and which ones are closed, on Christmas"
+   ],
+   [
+    "KUSI-TV",
+    "24 Dec",
+    "https://fox5sandiego.com/news/local-news/san-diego/san-diego-christmas-grocery-hours/",
+    "What's open on Christmas Day in San Diego? Here's a look at holiday store hours"
+   ],
+   [
+    "WFLA - Tampa Bay",
+    "25 Dec",
+    "https://www.wfla.com/news/national/heres-what-stores-are-open-and-which-ones-are-closed-on-christmas-day/",
+    "Here’s what stores are open, and which ones are closed, on Christmas Day"
+   ],
+   [
+    "WJW - Cleveland News",
+    "25 Dec",
+    "https://fox8.com/news/heres-what-stores-are-open-and-which-ones-are-closed-on-christmas-day/",
+    "What stores are open on Christmas Day?"
+   ]
+  ],
+  "iran-vows-destroy-artificial-intelligence-infrastructure-if": [
+   [
+    "The Express Tribune",
+    "25 Dec",
+    "https://tribune.com.pk/story/2647355/iranian-army-says-it-shot-down-us-drone-near-strait-of-hormuz",
+    "Iran threatens to target US AI facilities in region if attacked again"
+   ],
+   [
+    "Fox News",
+    "25 Dec",
+    "https://www.foxnews.com/world/iran-vows-destroy-us-artificial-intelligence-infrastructure-war-resumes",
+    "Iran vows to destroy US artificial intelligence infrastructure if war resumes"
+   ],
+   [
+    "Hindustan Times",
+    "25 Dec",
+    "https://www.hindustantimes.com/world-news/irans-irgc-threatens-to-destroy-us-linked-ai-infrastructure-in-christmas-message-to-americans-101798229145962.html",
+    "Iran's IRGC threatens to destroy US-linked AI infrastructure in ‘Christmas message’ to Americans"
+   ],
+   [
+    "Al Jazeera English",
+    "25 Dec",
+    "https://www.aljazeera.com/news/2026/12/25/iran-threatens-us-ai-infrastructure-if-war-resumes-what-is-at-stake?traffic_source=rss",
+    "Iran threatens US AI infrastructure if war resumes. What is at stake?"
+   ],
+   [
+    "Breitbart",
+    "25 Dec",
+    "https://www.breitbart.com/national-security/2026/12/25/iiran-vows-to-destroy-u-s-super-intelligence-infrastructure-if-conflict-resumes/",
+    "Iran Vows to Destroy U.S. Super Intelligence Infrastructure if Conflict Resumes"
+   ]
+  ],
+  "judge-orders-ice-reveal-locations-detainees-final": [
+   [
+    "ABC News (US)",
+    "24 Dec",
+    "https://abcnews.com/US/administration-restore-names-ice-detainees-disappeared-database-judge/story?id=139172571",
+    "Administration must restore names of ICE detainees that 'disappeared' from database"
+   ],
+   [
+    "MyNorthwest",
+    "24 Dec",
+    "https://mynorthwest.com/national/a-judge-orders-ice-to-restore-detainee-locations-after-immigrants-disappeared-from-online-tracker/4315875",
+    "A judge orders ICE to restore detainee locations after immigrants ‘disappeared’ from online tracker"
+   ],
+   [
+    "The Guardian US",
+    "25 Dec",
+    "https://www.theguardian.com/us-news/2026/dec/24/ice-detainee-location-final-removal",
+    "ICE must disclose location of detainees subject to final removal, judge rules"
+   ],
+   [
+    "Hindustan Times",
+    "25 Dec",
+    "https://www.hindustantimes.com/world-news/us-news/ice-ordered-to-restore-detainee-locations-after-immigrants-disappeared-from-online-tracker-101798173891180.html",
+    "ICE ordered to restore detainee locations after immigrants 'disappeared' from online tracker"
+   ],
+   [
+    "Political Wire",
+    "25 Dec",
+    "https://politicalwire.com/2026/12/25/judge-orders-ice-to-stop-hiding-detainees-locations/",
+    "Judge Orders ICE to Stop Hiding Detainees’ Locations"
+   ]
+  ],
+  "south-korea-suspected-ai-hack-exposing-data": [
+   [
+    "The Express Tribune",
+    "25 Dec",
+    "https://tribune.com.pk/story/2647388/south-korea-says-suspected-ai-hack-exposes-data-of-860000-travellers",
+    "South Korea says suspected AI hack exposes data of 860,000 travellers"
+   ],
+   [
+    "Yonhap",
+    "25 Dec",
+    "https://en.yna.co.kr/view/AEN20261225002400315",
+    "(URGENT) Data of 860,000 people believed leaked in AI-assisted hack of S. Korea's customs declaration website for travelers"
+   ],
+   [
+    "South China Morning Post",
+    "25 Dec",
+    "https://www.scmp.com/news/asia/east-asia/article/3379330/south-korea-flags-suspected-ai-hack-exposed-data-860000-travellers",
+    "South Korea flags suspected AI hack that exposed data of 860,000 travellers"
+   ],
+   [
+    "Investing.com",
+    "25 Dec",
+    "https://www.investing.com/news/economy-news/south-korea-customs-says-suspected-ai-hack-leaked-personal-data-5104080",
+    "South Korea customs says suspected AI hack leaked personal data"
+   ],
+   [
+    "Techmeme",
+    "25 Dec",
+    "https://www.techmeme.com/261225/p5#a261225p5",
+    "Korea Customs Service says a suspected AI-powered hack breached its online traveler declaration system, exposing personal data of an estimated 860K people (Reuters)"
+   ],
+   [
+    "Digital Trends",
+    "25 Dec",
+    "https://www.digitaltrends.com/computing/korea-customs-service-hacked-by-ai/",
+    "South Korea blames a suspected AI hack for leaking 860,000 travelers’ customs data"
+   ]
+  ],
+  "hubble-observes-star-pulling-gas-nearby-exoplanet": [
+   [
+    "Phys.org",
+    "24 Dec",
+    "https://phys.org/news/2026-12-hubble-star-magnetic-field-siphoning.html",
+    "Hubble spots signs of a star's magnetic field siphoning a planet's escaping atmosphere"
+   ],
+   [
+    "Mashable",
+    "24 Dec",
+    "https://mashable.com/science/hubble-first-star-siphoning-planet-atmosphere",
+    "A star is slurping up its planets atmosphere. Hubble caught it."
+   ],
+   [
+    "Interesting Engineering",
+    "25 Dec",
+    "https://interestingengineering.com/space/hubble-discovers-star-pulling-gas",
+    "Hubble discovers star pulling gas from nearby planet at up to 250 miles per second"
+   ]
+  ]
+ },
+ "META": {
+  "editionId": "2026-12-26",
+  "dateLabel": "Saturday 26 December 2026",
+  "range": "24–26 Dec",
+  "rangeLong": "24–26 December 2026",
+  "lastRun": "26 Dec 2026, 06:34",
+  "digest": [
+   "Canadian astronaut Joshua Kutryk to conduct fourth spacewalk Sunday (CityNews Edmonton)",
+   "Stampede at Christmas charity food distribution in southern Nigeria leaves at least 19 dead (Washington's Top News (WTOP))",
+   "Ecuador landslides triggered by heavy rains kill 17 (KFGO - 790 AM - Fargo)",
+   "'This is an urgent moment for AI': OpenAI CEO Sam Altman says a new federal agency is needed to help regulate  (TechRadar)"
+  ],
+  "generated": "automatic",
+  "articlePolicy": "source-based-v1",
+  "writer": "local-qwen"
+ },
+ "LEGACY_IDS": {}
+}
