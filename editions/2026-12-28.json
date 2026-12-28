@@ -1,0 +1,2076 @@
+{
+ "TOPICS": [
+  {
+   "id": "uk",
+   "label": "UK"
+  },
+  {
+   "id": "world",
+   "label": "World"
+  },
+  {
+   "id": "science",
+   "label": "Science"
+  },
+  {
+   "id": "tech",
+   "label": "Tech"
+  },
+  {
+   "id": "business",
+   "label": "Business"
+  },
+  {
+   "id": "finance",
+   "label": "Finance"
+  }
+ ],
+ "CATS": {
+  "uk": {
+   "label": "UK news",
+   "topic": "uk"
+  },
+  "world": {
+   "label": "World news",
+   "topic": "world"
+  },
+  "science": {
+   "label": "Science",
+   "topic": "science"
+  },
+  "tech": {
+   "label": "Tech",
+   "topic": "tech"
+  },
+  "business": {
+   "label": "Business",
+   "topic": "business"
+  }
+ },
+ "CATALOG": [
+  [
+   "telegraph",
+   "The Telegraph",
+   "uk",
+   true
+  ],
+  [
+   "bbc",
+   "BBC News",
+   "uk",
+   false
+  ],
+  [
+   "guardian",
+   "The Guardian",
+   "uk",
+   false
+  ],
+  [
+   "times",
+   "The Times",
+   "uk",
+   true
+  ],
+  [
+   "independent",
+   "The Independent",
+   "uk",
+   false
+  ],
+  [
+   "sky",
+   "Sky News",
+   "uk",
+   false
+  ],
+  [
+   "reuters",
+   "Reuters",
+   "world",
+   false
+  ],
+  [
+   "ap",
+   "Associated Press",
+   "world",
+   false
+  ],
+  [
+   "nyt",
+   "The New York Times",
+   "world",
+   true
+  ],
+  [
+   "politico",
+   "Politico Europe",
+   "world",
+   false
+  ],
+  [
+   "economist",
+   "The Economist",
+   "business",
+   true
+  ],
+  [
+   "ft",
+   "Financial Times",
+   "business",
+   true
+  ],
+  [
+   "bloomberg",
+   "Bloomberg",
+   "business",
+   true
+  ],
+  [
+   "wsj",
+   "The Wall Street Journal",
+   "business",
+   true
+  ],
+  [
+   "newscientist",
+   "New Scientist",
+   "science",
+   true
+  ],
+  [
+   "naturenews",
+   "Nature News",
+   "science",
+   false
+  ],
+  [
+   "stat",
+   "STAT",
+   "science",
+   false
+  ],
+  [
+   "ars",
+   "Ars Technica",
+   "tech",
+   false
+  ],
+  [
+   "verge",
+   "The Verge",
+   "tech",
+   false
+  ],
+  [
+   "wired",
+   "Wired",
+   "tech",
+   true
+  ]
+ ],
+ "LEAN": {
+  "L": [
+   "Left",
+   "Left"
+  ],
+  "LL": [
+   "Lean left",
+   "Left-Center"
+  ],
+  "C": [
+   "Centre",
+   "Least Biased"
+  ],
+  "LR": [
+   "Lean right",
+   "Right-Center"
+  ],
+  "R": [
+   "Right",
+   "Right"
+  ],
+  "S": [
+   "Science",
+   "Pro-Science (not rated left–right)"
+  ],
+  "P": [
+   "Primary",
+   "Primary source, not a news outlet"
+  ],
+  "NR": [
+   "Unrated",
+   "No Media Bias/Fact Check rating found"
+  ],
+  "NC": [
+   "Unchecked",
+   "Rating not looked up yet"
+  ]
+ },
+ "FOLLOWED": [
+  {
+   "name": "BBC News",
+   "topic": "uk"
+  },
+  {
+   "name": "The Guardian",
+   "topic": "uk"
+  },
+  {
+   "name": "Sky News",
+   "topic": "uk"
+  },
+  {
+   "name": "The Telegraph",
+   "topic": "uk"
+  },
+  {
+   "name": "Daily Mail",
+   "topic": "uk"
+  },
+  {
+   "name": "ITV News",
+   "topic": "uk"
+  },
+  {
+   "name": "RTÉ News",
+   "topic": "uk"
+  },
+  {
+   "name": "Financial Times",
+   "topic": "finance"
+  },
+  {
+   "name": "The Economist",
+   "topic": "finance"
+  },
+  {
+   "name": "CNBC",
+   "topic": "finance"
+  },
+  {
+   "name": "City AM",
+   "topic": "finance"
+  },
+  {
+   "name": "The New York Times",
+   "topic": "world"
+  },
+  {
+   "name": "NPR",
+   "topic": "world"
+  },
+  {
+   "name": "Fox News",
+   "topic": "world"
+  },
+  {
+   "name": "Al Jazeera English",
+   "topic": "world"
+  },
+  {
+   "name": "France 24",
+   "topic": "world"
+  },
+  {
+   "name": "DW News",
+   "topic": "world"
+  },
+  {
+   "name": "Politico Europe",
+   "topic": "world"
+  },
+  {
+   "name": "Euronews",
+   "topic": "world"
+  },
+  {
+   "name": "South China Morning Post",
+   "topic": "world"
+  },
+  {
+   "name": "Nature News",
+   "topic": "science"
+  },
+  {
+   "name": "New Scientist",
+   "topic": "science"
+  },
+  {
+   "name": "ScienceDaily",
+   "topic": "science"
+  },
+  {
+   "name": "TechCrunch",
+   "topic": "tech"
+  },
+  {
+   "name": "The Verge",
+   "topic": "tech"
+  },
+  {
+   "name": "Ars Technica",
+   "topic": "tech"
+  }
+ ],
+ "STORIES": [
+  {
+   "id": "hezbollah-claims-top-commander-killed-israeli-strike",
+   "topic": "world",
+   "source": "The Guardian",
+   "time": "27 Dec",
+   "url": "https://www.theguardian.com/world/2026/dec/26/israel-hits-military-target-near-beirut-in-worst-breach-of-june-ceasefire",
+   "headline": "Israel strikes Lebanon after killing Hezbollah commander",
+   "summary": "Hezbollah claims its top military commander was killed in an Israeli strike near Beirut, marking the first such attack on a senior figure under Israel’s new leadership.",
+   "points": [],
+   "publishedLabel": "27 Dec 2026",
+   "article": [
+    "Hezbollah claims its top military commander was killed in an Israeli strike near Beirut, marking the first such attack on a senior figure under Israel’s new leadership. The strike in the Mount Lebanon area, near Beirut, was the closest to the capital since a June US-brokered ceasefire was agreed upon.",
+    "The strikes represent a rise in Israeli military activity in Lebanon following Prime Minister Gadi Eisenkot’s assumption of office earlier this month. Israel stated its actions were aimed at eliminating immediate threats to its civilians and military personnel. Defence Minister Avigdor Lieberman said Israel would conduct operations across all fronts to stop Hezbollah from regaining strength and threatening Israel again."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-28T06:43:10+00:00",
+   "articleSources": [
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/world/2026/dec/26/israel-hits-military-target-near-beirut-in-worst-breach-of-june-ceasefire"
+    },
+    {
+     "name": "Dawn",
+     "url": "https://www.dawn.com/news/2054168/israel-launches-wave-of-strikes-on-eastern-lebanon-after-killing-hezbollah-commander"
+    }
+   ],
+   "location": {
+    "label": "Jerusalem, Israel",
+    "shortLabel": "Israel",
+    "lat": 31.7683,
+    "lng": 35.2137
+   },
+   "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/1c55/live/d180b020-0214-11f2-83aa-1be806eb3ef7.jpg",
+   "imageAlt": "Lina Sinjab at a funeral procession in Beirut",
+   "imageCredit": "BBC News"
+  },
+  {
+   "id": "bangladeshs-ousted-prime-minister-sheikh-hasina-vows",
+   "topic": "world",
+   "source": "Washington's Top News (WTOP)",
+   "time": "28 Dec",
+   "url": "https://wtop.com/world/2026/12/bangladeshs-ousted-pm-hasina-vows-return-despite-death-sentence/",
+   "headline": "Bangladesh’s ousted Prime Minister Sheikh Hasina vows return despite death sentence",
+   "summary": "Hasina’s supporters clashed with police for a second day ahead of her expected return, as the 79-year-old has been in exile since August 2024.",
+   "points": [],
+   "publishedLabel": "28 Dec 2026",
+   "article": [
+    "Hasina’s supporters clashed with police for a second day ahead of her expected return, as the 79-year-old has been in exile since August 2024. In her first public appearance since exile, Hasina declared she would return 'of course, today' at the Petrapole border, surrounded by Indian security. Police opened fire on her supporters near a bridge linking Narail and Gopalganj, with heavy security observed on the Bangladeshi side.",
+    "Her party confirms she plans to cross the Benapole border on Monday, despite being sentenced to death in absentia for alleged crimes against humanity in 2024, which she denies. Security has been heightened at the Benapole crossing, with her supporters being urged to gather there."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-28T06:45:38+00:00",
+   "articleSources": [
+    {
+     "name": "Washington's Top News (WTOP)",
+     "url": "https://wtop.com/world/2026/12/bangladeshs-ousted-pm-hasina-vows-return-despite-death-sentence/"
+    },
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/en/ex-pm-hasina-to-return-to-bangladesh"
+    }
+   ],
+   "location": {
+    "label": "New Delhi, India",
+    "shortLabel": "India",
+    "lat": 28.6139,
+    "lng": 77.209
+   },
+   "image": "https://i.guim.co.uk/img/media/99f1653edf3b97b1bed4d2f8ae16617707ada48f/708_986_2005_1605/master/2005.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=3762109ac28dfda36d271438f887ebbf",
+   "imageAlt": "Bangladesh’s ousted Prime Minister Sheikh Hasina vows return despite death sentence",
+   "imageCredit": "The Guardian"
+  },
+  {
+   "id": "least-21-people-die-stampede-french-rapper",
+   "topic": "world",
+   "source": "The Express Tribune",
+   "time": "27 Dec",
+   "url": "https://tribune.com.pk/story/2647684/at-least-21-dead-in-crowd-crush-at-rappers-concert-in-cameroon",
+   "headline": "At least 21 dead in crowd crush at rapper's concert in Cameroon",
+   "summary": "At least 21 people died in a crowd crush at a concert in Yaoundé, Cameroon, attended by thousands of fans of rapper Tiakola on Saturday, according to the prime minister's office.",
+   "points": [],
+   "publishedLabel": "27 Dec 2026",
+   "article": [
+    "At least 21 people died in a crowd crush at a concert in Yaoundé, Cameroon, attended by thousands of fans of rapper Tiakola on Saturday, according to the prime minister's office. Talles Ndongo, a 21-year-old witness, said there were people clinging to the walls during the chaos. The prime minister's office confirmed 31 others were injured, all in minor condition, and offered condolences to the families affected.",
+    "At least 21 people died and 31 others were injured in a crush at a stadium in Yaoundé as fans waited for a concert by French-Congolese rapper Tiakola."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-28T06:53:24+00:00",
+   "articleSources": [
+    {
+     "name": "The Express Tribune",
+     "url": "https://tribune.com.pk/story/2647684/at-least-21-dead-in-crowd-crush-at-rappers-concert-in-cameroon"
+    },
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/world/2026/dec/27/stadium-crush-tiakola-french-rapper-cameroon"
+    }
+   ],
+   "location": {
+    "label": "Paris, France",
+    "shortLabel": "Paris",
+    "lat": 48.8566,
+    "lng": 2.3522
+   },
+   "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/2cf5/live/0432b3d0-01a5-11f2-a80c-658aed1e6a74.jpg",
+   "imageAlt": "Concert goers look at personal belongings scattered on the ground at the entrance to a military stadium in Yaoundé, Cameroon. Photo: 26 December 2026.",
+   "imageCredit": "BBC News"
+  },
+  {
+   "id": "russia-launches-ballistic-missile-attacks-ukraine-shortly",
+   "topic": "world",
+   "source": "Fox News",
+   "time": "26 Dec",
+   "url": "https://www.foxnews.com/world/russia-launches-deadly-ballistic-missile-attack-ukraine-immediately-after-christmas-ceasefire-ends",
+   "headline": "Russia launches ballistic missile attacks on Ukraine shortly after Christmas ceasefire ends",
+   "summary": "A deadly Russian ballistic missile attack on Kyiv was reported by the city mayor just hours after the Trump-brokered Christmas ceasefire ended.",
+   "points": [],
+   "publishedLabel": "26 Dec 2026",
+   "article": [
+    "A deadly Russian ballistic missile attack on Kyiv was reported by the city mayor just hours after the Trump-brokered Christmas ceasefire ended. Mayor Vitali Klitschko urged residents to take shelter, reporting 14 casualties, including one fatality from hospital injuries. Ukrainian Prime Minister Sergii Koretskyi stated on Telegram that Russia immediately launched missile and drone strikes targeting heating, power, and water systems.",
+    "Russia launched ballistic missile and drone strikes within minutes of the Christmas ceasefire ending, killing at least four and injuring dozens in Ukraine. President Zelenskyy warned that Moscow had stockpiled sufficient missiles to launch a large-scale offensive in the final days of the year."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-28T06:55:22+00:00",
+   "articleSources": [
+    {
+     "name": "Fox News",
+     "url": "https://www.foxnews.com/world/russia-launches-deadly-ballistic-missile-attack-ukraine-immediately-after-christmas-ceasefire-ends"
+    },
+    {
+     "name": "Channel 4 News",
+     "url": "https://www.channel4.com/news/at-least-four-killed-in-russian-strikes-on-ukraine-after-christmas-ceasefire-ends"
+    }
+   ],
+   "location": {
+    "label": "Kyiv, Ukraine",
+    "shortLabel": "Ukraine",
+    "lat": 50.4501,
+    "lng": 30.5234
+   },
+   "image": "https://static.foxnews.com/foxnews.com/content/uploads/2026/12/Ukraine-attack-Vladimir-Putin.jpg",
+   "imageAlt": "Russia launches attack on Ukraine an hour after Christmas ceasefire ends",
+   "imageCredit": "Fox News"
+  },
+  {
+   "id": "ebola-outbreak-congo-exceeds-14-000-confirmed",
+   "topic": "world",
+   "source": "CityNews Edmonton",
+   "time": "27 Dec",
+   "url": "https://edmonton.citynews.ca/2026/12/27/ebola-in-congo-tops-14000-confirmed-cases/",
+   "headline": "Ebola outbreak in Congo exceeds 14,000 confirmed cases",
+   "summary": "Government data shows Congo’s Ebola outbreak has surpassed 14,000 confirmed cases.",
+   "points": [],
+   "publishedLabel": "27 Dec 2026",
+   "article": [
+    "Government data shows Congo’s Ebola outbreak has surpassed 14,000 confirmed cases. Congo’s Health Ministry reports 14,001 confirmed Ebola cases since May, with 7,066 deaths. Eight provinces are affected, with Ituri accounting for over 8,800 cases and a 48% fatality rate. North Kivu has nearly 4,400 cases, though its fatality rate of 57% exceeds the national average of 50%.",
+    "Government data confirms Congo’s Ebola outbreak has exceeded 14,000 cases, as reported Sunday in Beni. The outbreak is linked to the rare Bundibugyo virus, with no approved vaccine or treatment, though trials are ongoing. Ongoing violence in eastern Congo, including attacks on civilians and health workers, has hindered containment efforts. Congo’s Health Ministry confirmed 14,001 cases and 7,066 deaths since the outbreak began in May."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-28T06:56:13+00:00",
+   "articleSources": [
+    {
+     "name": "CityNews Edmonton",
+     "url": "https://edmonton.citynews.ca/2026/12/27/ebola-in-congo-tops-14000-confirmed-cases/"
+    },
+    {
+     "name": "CityNews Toronto",
+     "url": "https://toronto.citynews.ca/2026/12/27/ebola-in-congo-tops-14000-confirmed-cases/"
+    }
+   ],
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b314c81-1798392961.jpg?resize=1920%2C1440",
+   "imageAlt": "Ebola cases soar to 14,000 in DR Congo",
+   "imageCredit": "Al Jazeera English"
+  },
+  {
+   "id": "toronto-maple-leafs-fire-jim-hiller-name",
+   "topic": "world",
+   "source": "CityNews Toronto",
+   "time": "28 Dec",
+   "url": "https://toronto.citynews.ca/2026/12/27/toronto-maple-leafs-hire-gerard-gallant-interim-head-coach-replacing-jim-hiller/",
+   "headline": "Toronto Maple Leafs fire Jim Hiller, name Gerard Gallant interim coach",
+   "summary": "The Toronto Maple Leafs have fired head coach Jim Hiller and named Gerard Gallant as interim coach.",
+   "points": [],
+   "publishedLabel": "28 Dec 2026",
+   "article": [
+    "The Toronto Maple Leafs have fired head coach Jim Hiller and named Gerard Gallant as interim coach. Gerard Gallant has been appointed interim head coach after Jim Hiller was relieved of his duties following a short tenure.",
+    "The Maple Leafs, with a 12-21-7 record, are last in the Atlantic Division and have the fewest points in the Eastern Conference. Gerard Gallant previously coached the Columbus Blue Jackets, Florida Panthers, Vegas Golden Knights, and New York Rangers. General manager John Chayka praised Hiller, calling him a dedicated coach and expressing gratitude for his contributions."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-28T06:57:04+00:00",
+   "articleSources": [
+    {
+     "name": "CityNews Toronto",
+     "url": "https://toronto.citynews.ca/2026/12/27/toronto-maple-leafs-hire-gerard-gallant-interim-head-coach-replacing-jim-hiller/"
+    },
+    {
+     "name": "KFGO - 790 AM - Fargo",
+     "url": "https://kfgo.com/2026/12/27/maple-leafs-fire-head-coach-jim-hiller-gerard-gallant-named-interim/"
+    }
+   ],
+   "location": {
+    "label": "New York, USA",
+    "shortLabel": "New York",
+    "lat": 40.7128,
+    "lng": -74.006
+   },
+   "image": "https://winnipeg.citynews.ca/wp-content/blogs.dir/sites/13/2026/06/17/Jim-Hiller.jpg",
+   "imageAlt": "Toronto Maple Leafs fire Jim Hiller, name Gerard Gallant interim coach",
+   "imageCredit": "CityNews - Winnipeg"
+  },
+  {
+   "id": "iran-nuclear-program-continue-stronger-before",
+   "topic": "world",
+   "source": "The Express Tribune",
+   "time": "27 Dec",
+   "url": "https://tribune.com.pk/story/2647628/irans-nuclear-policy-remains-unchanged-araghchi",
+   "headline": "Iran says nuclear program will continue stronger than before",
+   "summary": "Iran's nuclear chief, Mohammad Eslami, stated on Sunday that the country's nuclear activities will proceed 'stronger than before' and have not slowed down.",
+   "points": [],
+   "publishedLabel": "27 Dec 2026",
+   "article": [
+    "Iran's nuclear chief, Mohammad Eslami, stated on Sunday that the country's nuclear activities will proceed 'stronger than before' and have not slowed down. The Strait of Hormuz, a key maritime route between the Gulf and the Gulf of Oman, has long been a flashpoint in tensions between Iran and Western powers.",
+    "Iran's nuclear chief affirmed that the nuclear program will continue 'stronger than before' despite U.S. and Israeli strikes in recent months. Mohammad Eslami, head of Iran's Atomic Energy Organization, said neither the pace nor scale of nuclear activities has diminished, and they will grow stronger, according to Mehr news agency. Iran’s foreign minister reaffirmed Tehran’s commitment to the NPT and stated no changes have been made to its nuclear policy."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-28T06:58:34+00:00",
+   "articleSources": [
+    {
+     "name": "The Express Tribune",
+     "url": "https://tribune.com.pk/story/2647628/irans-nuclear-policy-remains-unchanged-araghchi"
+    },
+    {
+     "name": "Jewish News Syndicate",
+     "url": "https://www.jns.org/news/world/irans-nuclear-program-continues-stronger-atomic-chief-says"
+    }
+   ],
+   "location": {
+    "label": "Jerusalem, Israel",
+    "shortLabel": "Israel",
+    "lat": 31.7683,
+    "lng": 35.2137
+   },
+   "image": "https://image.cnbcfm.com/api/v1/image/108280515-17739488232026-02-02t143952z_1938667201_rc2pdjapww51_rtrmadp_0_iran-crisis-diplomacy.jpeg?v=1773948881&w=1920&h=1080",
+   "imageAlt": "Iran says nuclear program will continue stronger than before",
+   "imageCredit": "CNBC"
+  },
+  {
+   "id": "trump-warns-chip-export-legislation-lead-world",
+   "topic": "tech",
+   "source": "Political Wire",
+   "time": "27 Dec",
+   "url": "https://politicalwire.com/2026/12/27/trump-warns-chip-bill-could-lead-to-world-war-iii/",
+   "headline": "Trump warns chip export legislation could lead to World War III",
+   "summary": "The White House warned Republican lawmakers that restricting chip exports could trigger World War III, as per a holiday message sent on Trump’s behalf.",
+   "points": [],
+   "publishedLabel": "27 Dec 2026",
+   "article": [
+    "The White House warned Republican lawmakers that restricting chip exports could trigger World War III, as per a holiday message sent on Trump’s behalf. Trump’s message stated that such legislation would make a Chinese attack on Taiwan inevitable and questioned why the U.S. should provoke a conflict that could escalate to World War III.",
+    "Axios obtained a holiday message from the White House stating that Trump warned Republican members of Congress that chip export restrictions could spark World War III. Trump is blaming Congress for potentially provoking a Chinese attack on Taiwan while appearing to support Beijing’s claim that Taiwan is part of China — a shift from U.S. policy."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-28T06:43:53+00:00",
+   "articleSources": [
+    {
+     "name": "Political Wire",
+     "url": "https://politicalwire.com/2026/12/27/trump-warns-chip-bill-could-lead-to-world-war-iii/"
+    },
+    {
+     "name": "Axios",
+     "url": "https://www.axios.com/2026/12/27/trump-china-taiwan-invasion"
+    }
+   ],
+   "location": {
+    "label": "Beijing, China",
+    "shortLabel": "Beijing",
+    "lat": 39.9042,
+    "lng": 116.4074
+   },
+   "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2309447015.jpg?w=1024",
+   "imageAlt": "Trump warns chip export legislation could lead to World War III",
+   "imageCredit": "TechCrunch"
+  },
+  {
+   "id": "companies-need-stronger-cybersecurity-measures-string-attacks",
+   "topic": "world",
+   "source": "CityNews Toronto",
+   "time": "27 Dec",
+   "url": "https://toronto.citynews.ca/2026/12/27/companies-need-stronger-cybersecurity-measures-after-string-of-attacks-experts/",
+   "headline": "Companies need stronger cybersecurity measures after string of attacks: experts",
+   "summary": "Cybersecurity experts say Canadian companies must adopt stronger security measures after a recent incident affecting Rogers.",
+   "points": [],
+   "publishedLabel": "27 Dec 2026",
+   "article": [
+    "Cybersecurity experts say Canadian companies must adopt stronger security measures after a recent incident affecting Rogers. François Guay, CEO of the Canadian Cybersecurity Network, warns that AI-powered cyberattacks remain a persistent and growing threat. Guay warns of a potential nationwide disruption, urging Canadians to treat cyber incidents as a national emergency.",
+    "In Toronto, cybersecurity experts say Canadian companies need faster adoption of stronger security measures after a recent incident involving Rogers. Rogers reported on Saturday that it detected a cybersecurity incident on Dec. 20 affecting internet and TV services in Ontario, New Brunswick, and Newfoundland and Labrador. Experts note that the surge in cybercrime signals AI has become an accessible tool for malicious actors to carry out complex attacks."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-28T07:04:31+00:00",
+   "articleSources": [
+    {
+     "name": "CityNews Toronto",
+     "url": "https://toronto.citynews.ca/2026/12/27/companies-need-stronger-cybersecurity-measures-after-string-of-attacks-experts/"
+    },
+    {
+     "name": "CityNews Vancouver",
+     "url": "https://vancouver.citynews.ca/2026/12/27/companies-need-stronger-cybersecurity-measures-after-string-of-attacks-experts/"
+    }
+   ],
+   "location": {
+    "label": "Ottawa, Canada",
+    "shortLabel": "Canada",
+    "lat": 45.4215,
+    "lng": -75.6972
+   },
+   "image": "https://winnipeg.citynews.ca/wp-content/blogs.dir/sites/13/2026/12/12986cc6b3668a28decf90bd0007bb2189aba4b3f26b54d942540032d822e539.jpg",
+   "imageAlt": "Companies need stronger cybersecurity measures after string of attacks: experts",
+   "imageCredit": "CityNews - Winnipeg"
+  },
+  {
+   "id": "pakistan-5-other-countries-raise-alarm-military",
+   "topic": "world",
+   "source": "Dawn",
+   "time": "28 Dec",
+   "url": "https://www.dawn.com/news/2054338/pakistan-5-other-countries-raise-alarm-at-military-escalation-in-sudan-near-ethiopian-border",
+   "headline": "Pakistan, 5 other countries raise alarm at military escalation in Sudan near Ethiopian border",
+   "summary": "Rival forces in Sudan clashed near the Ethiopian border after the Sudanese Armed Forces and locals claimed the RSF launched an attack from within Ethiopian territory.",
+   "points": [],
+   "publishedLabel": "28 Dec 2026",
+   "article": [
+    "Rival forces in Sudan clashed near the Ethiopian border after the Sudanese Armed Forces and locals claimed the RSF launched an attack from within Ethiopian territory. Sudan’s military government had warned for weeks that the RSF were gathering forces in Ethiopia to launch a new eastern front in the ongoing three-year civil war.",
+    "Pakistan and five other Muslim nations have raised alarms over the reported entry of RSF fighters from Ethiopia into Sudan, warning of possible military escalation and regional instability. Egypt, Kuwait, Pakistan, Qatar, Saudi Arabia, and Türkiye jointly expressed concern about the implications of RSF fighters crossing into Sudan for regional security."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-28T07:13:30+00:00",
+   "articleSources": [
+    {
+     "name": "Dawn",
+     "url": "https://www.dawn.com/news/2054338/pakistan-5-other-countries-raise-alarm-at-military-escalation-in-sudan-near-ethiopian-border"
+    },
+    {
+     "name": "The Express Tribune",
+     "url": "https://tribune.com.pk/story/2647677/pakistan-five-other-muslim-countries-warn-against-escalation-after-reported-rsf-entry-into-sudan"
+    }
+   ],
+   "location": {
+    "label": "Riyadh, Saudi Arabia",
+    "shortLabel": "Saudi Arabia",
+    "lat": 24.7136,
+    "lng": 46.6753
+   },
+   "image": "https://static.dw.com/image/79659416_6.jpg",
+   "imageAlt": "Firefighters work among burned structures and debris at a damaged market in Al-Ubayyid, North Kordofan, Sudan on March 29, 2026",
+   "imageCredit": "DW News"
+  },
+  {
+   "id": "pakistan-president-zardari-ppp-leader-bilawal-bhutto",
+   "topic": "world",
+   "source": "Dawn",
+   "time": "27 Dec",
+   "url": "https://www.dawn.com/news/2054183/asif-tarar-take-exception-to-emotional-ppp-speeches-against-possible-karachi-province",
+   "headline": "Pakistan President Zardari and PPP leader Bilawal Bhutto reject separation of Karachi from Sindh",
+   "summary": "President Zardari described Karachi as the 'jugular vein' of Sindh and pledged not to sign any document that would separate the city from the province.",
+   "points": [],
+   "publishedLabel": "27 Dec 2026",
+   "article": [
+    "President Zardari described Karachi as the 'jugular vein' of Sindh and pledged not to sign any document that would separate the city from the province.",
+    "President Asif Ali Zardari stated that Karachi is the 'jugular vein' of Sindh and will not allow its separation from Sindh, vowing not to sign any proposal that divides the province. He rejected calls to split Karachi from Sindh, emphasizing the city’s integral role in Sindh’s identity. Zardari asserted that any proposal to separate Karachi from Sindh cannot be accepted. He explicitly said he would not sign any legal documents that suggest dividing Sindh and removing Karachi from it."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-28T07:18:32+00:00",
+   "articleSources": [
+    {
+     "name": "Dawn",
+     "url": "https://www.dawn.com/news/2054183/asif-tarar-take-exception-to-emotional-ppp-speeches-against-possible-karachi-province"
+    },
+    {
+     "name": "Organiser",
+     "url": "https://organiser.org/2026/12/28/434983/international/karachi-is-jugular-vein-of-sindh-pakistan-president-zardari-rejects-division-bilawal-bhutto-admits-economic-crisis/"
+    }
+   ],
+   "image": "https://i.dawn.com/large/2026/12/28013123aff5541.webp",
+   "imageAlt": "Pakistan President Zardari and PPP leader Bilawal Bhutto reject separation of Karachi from Sindh",
+   "imageCredit": "Dawn"
+  }
+ ],
+ "OUTLETS": {
+  "ITV News": "LR",
+  "RTÉ News": "C",
+  "Euronews": "LL",
+  "Times Higher Education": "NR",
+  "ScienceDaily": "S",
+  "EconoTimes": "NC",
+  "LHCb paper (arXiv)": "P",
+  "Bloomberg": "LL",
+  "TechCrunch": "LL",
+  "Latin Times": "LL",
+  "The Tech Portal": "NC",
+  "IBTimes UK": "LL",
+  "ONS (official statistics)": "P",
+  "Al Jazeera English": "LL",
+  "CNN": "LL",
+  "CBC News": "LL",
+  "PBS NewsHour": "LL",
+  "Truthout": "L",
+  "Gizmodo": "L",
+  "Archaeology Magazine": "NC",
+  "Sci.News": "NC",
+  "Axios": "LL",
+  "Reuters": "C",
+  "CBS News": "LR",
+  "CNBC": "LL",
+  "The Daily Beast": "L",
+  "Townhall": "R",
+  "City AM": "NR",
+  "Central Banking": "NC",
+  "Bank of England (speech)": "P",
+  "Ukrainska Pravda": "LL",
+  "TVP World": "NR",
+  "Euromaidan Press": "NC",
+  "Popular Science": "S",
+  "New Atlas": "S",
+  "SciTechDaily": "S",
+  "Quartz": "LL",
+  "Daily Voice": "NC",
+  "Portsmouth News": "NC",
+  "BusinessCloud": "NC",
+  "The Irish News": "LL",
+  "BMA (union statement)": "P",
+  "Phys.org": "S",
+  "Sky & Telescope": "S",
+  "IntoMobile": "NC",
+  "Tesla North": "NC",
+  "NewsBytes": "NC",
+  "Express & Star": "NR",
+  "BBC News": "LL",
+  "The Guardian": "LL",
+  "Sky News": "C",
+  "The Telegraph": "R",
+  "Daily Mail": "R",
+  "Financial Times": "C",
+  "The Economist": "C",
+  "France 24": "C",
+  "DW News": "LL",
+  "Politico Europe": "LL",
+  "NPR": "LL",
+  "The New York Times": "LL",
+  "Fox News": "R",
+  "South China Morning Post": "LL",
+  "Times of India": "LR",
+  "MercoPress": "LL",
+  "Nature News": "S",
+  "New Scientist": "S",
+  "The Verge": "LL",
+  "Ars Technica": "C",
+  "Wired": "LL",
+  "MarketWatch": "LR",
+  "ABC News Australia": "LL",
+  "Techmeme": "NR",
+  "End Time Headlines": "LR",
+  "Political Wire": "C",
+  "Hindustan Times": "LL",
+  "Investing.com": "C",
+  "7NEWS": "C",
+  "The Hill": "C",
+  "BleepingComputer": "C",
+  "WGN News": "C",
+  "WANE - Fort Wayne News": "C",
+  "WFLA - Tampa Bay": "C",
+  "NewsNation": "LR",
+  "Greek Reporter": "R",
+  "Breitbart": "R",
+  "Middle East Eye": "LL",
+  "KSTP-TV": "C",
+  "MyNorthwest": "LR",
+  "CityNews Toronto": "C",
+  "CityNews Edmonton": "C",
+  "CityNews Halifax": "C",
+  "CityNews Vancouver": "C",
+  "CityNews - Winnipeg": "C",
+  "CityNews Montreal": "C",
+  "CityNews Kitchener": "C",
+  "CityNews Ottawa": "C",
+  "CityNews Calgary": "C",
+  "Dallas Express": "R",
+  "Daily Caller": "R",
+  "WJW - Cleveland News": "C",
+  "Global News": "LL",
+  "KTLA": "C",
+  "Legal Insurrection": "R",
+  "The West Australian": "LR",
+  "NBC News": "LL",
+  "Citizen Free Press": "R",
+  "The Journal": "LL",
+  "Washington Post": "LL",
+  "RedState": "R",
+  "Washington Examiner": "LR",
+  "The Hindu": "LL",
+  "Hot Air": "R",
+  "ABC News (US)": "LL",
+  "Washington's Top News (WTOP)": "C",
+  "Scientific American": "S",
+  "Tom's Hardware": "NR",
+  "Simon Willison": "NR",
+  "Live Science": "S",
+  "The Wall Street Journal": "LR",
+  "SiliconANGLE": "NR",
+  "Decrypt": "NR",
+  "The Information": "C",
+  "Slashdot": "NR",
+  "Japan Times": "C",
+  "GB News": "R",
+  "The Decoder": "NR",
+  "The Globe and Mail": "LR",
+  "Engadget": "LL",
+  "Nottinghamshire Post": "C",
+  "Wales Online": "LL",
+  "Evening Standard": "LR",
+  "The Straits Times": "LR",
+  "Irish Mirror": "LL",
+  "E! News": "C",
+  "India Today": "LR",
+  "Sydney Morning Herald": "LL",
+  "The Age": "LL",
+  "KTTV - Fox 11 - Los Angeles": "C",
+  "KTVU Fox 2": "C",
+  "The Post Millennial": "R",
+  "KABC - Los Angeles News": "C",
+  "American Wire News": "R",
+  "BizPac Review": "R",
+  "Taipei Times": "LL",
+  "Fast Company": "LL",
+  "The Conversation UK": "C",
+  "HuffPost UK": "NR",
+  "Investors Business Daily": "R",
+  "Inc.com": "C",
+  "Slate": "L",
+  "Digital Trends": "C",
+  "Fox Business": "LR",
+  "The Citizen": "LR",
+  "Armstrong Economics": "R",
+  "Yorkshire Post": "C",
+  "Conservative Review": "R",
+  "WFLD - Fox 32 - Chicago": "C",
+  "Channel 4 News": "NR",
+  "Al-Monitor": "LL",
+  "NDTV": "LR",
+  "Military.com": "C",
+  "Euractiv": "LL",
+  "i News": "LL",
+  "CNA": "C",
+  "SOFREP": "LR",
+  "Defense One": "C",
+  "The Sun": "R",
+  "The US Sun": "R",
+  "The Express Tribune": "C",
+  "Irish Independent": "LR",
+  "Rappler": "LL",
+  "KFGO - 790 AM - Fargo": "LR",
+  "Daily Mirror": "LL",
+  "Off The Press": "R",
+  "Livemint": "C",
+  "MoneyWeek": "NR",
+  "Naked Capitalism": "LL",
+  "Jacobin": "L",
+  "Times of Malta": "C",
+  "The Local France": "LL",
+  "Dawn": "LL",
+  "Android Authority": "NR",
+  "9to5Mac": "NR",
+  "ZDNET": "C",
+  "CNET": "C",
+  "The Hacker News": "NR",
+  "Daily Express": "R",
+  "Belfast Live": "C",
+  "Metro": "LL",
+  "Belfast Telegraph": "NR",
+  "The Sun - Nigeria": "LR",
+  "Guido Fawkes": "R",
+  "The Herald": "LL",
+  "Manchester Evening News": "LL",
+  "Hello Magazine": "C",
+  "Birmingham Mail": "LL",
+  "The Week UK": "L",
+  "9to5Google": "NR",
+  "Mother Jones": "LL",
+  "MacRumors": "NR",
+  "The New American": "R",
+  "Inside Climate News": "LL",
+  "New York Observer": "LR",
+  "Space.com": "S",
+  "Eos": "NR",
+  "How-To Geek": "C",
+  "Oilprice.com": "C",
+  "Medical Xpress": "S",
+  "MarketBeat": "C",
+  "The Next Web": "LL",
+  "The Rio Times": "LR",
+  "CoinDesk": "NR",
+  "The Block": "NR",
+  "Nautilus": "S",
+  "Big Think": "C",
+  "Toledo Blade": "LR",
+  "Mexico News Daily": "LL",
+  "New York Post": "LR",
+  "The Jerusalem Post": "LR",
+  "Mongabay": "LL",
+  "RNZ": "C",
+  "US Top News and Analysis": "LL",
+  "Institute for Government": "P",
+  "Toronto Sun": "R",
+  "This is Money": "LR",
+  "Benzinga": "C",
+  "Kiplinger": "C",
+  "Haaretz": "L",
+  "Derbyshire Live": "C",
+  "DublinLive": "C",
+  "WITI - FOX 6 - Milwaukee": "C",
+  "Bristol Post": "C",
+  "WOFL Fox 35 Orlando": "C",
+  "PlymouthLive": "C",
+  "Latest Science News -- ScienceDaily": "S",
+  "ABC7 New York": "C",
+  "Cointelegraph": "NR",
+  "Forbes": "C",
+  "Freightwaves": "NR",
+  "ONS": "P",
+  "Retail Gazette": "NR",
+  "SecurityWeek": "NR",
+  "ABC7chicago.com": "C",
+  "Indian Express": "LL",
+  "Premium Times": "LL",
+  "UnHerd": "LR",
+  "Powerline": "R",
+  "Mashable": "L",
+  "PCWorld": "NR",
+  "Irish Sun": "R",
+  "Seeking Alpha": "LR",
+  "Money Crashers": "C",
+  "SomersetLive": "C",
+  "Liverpool Echo": "C",
+  "Hull Daily Mail": "C",
+  "North Wales Live": "C",
+  "Gloucestershire Live": "C",
+  "Leicester Mercury": "LR",
+  "Spiked Magazine": "R",
+  "Electrek": "LL",
+  "InsideEVs": "LL",
+  "Motley Fool UK": "NR",
+  "Economic Times": "LR",
+  "Business Insider": "LL",
+  "Resolution Foundation": "NR",
+  "VnExpress International": "NR",
+  "Scroll.in": "LL",
+  "Time": "LL",
+  "Grist": "LL",
+  "Daily Maverick": "C",
+  "Environment + Energy – The Conversation": "C",
+  "The Scotsman": "C",
+  "The Register": "C",
+  "Finextra": "C",
+  "Smithsonian Magazine": "S",
+  "Computer Weekly": "NR",
+  "Tech.eu": "NR",
+  "Page Six": "LR",
+  "WTVT - Fox 13 - Tampa Bay": "C",
+  "Interesting Engineering": "S",
+  "Newstalk ZB": "LR",
+  "Iran International": "NR",
+  "LeedsLive": "C",
+  "Pulse": "NR",
+  "Retail Dive": "C",
+  "WNYW - Fox 5 -New York": "C",
+  "Mental Floss": "C",
+  "WPIX 11": "C",
+  "Winnipeg Free Press": "C",
+  "Las Vegas Review Journal": "LR",
+  "Colorado Springs Gazette": "LR",
+  "Manchester Union leader": "LR",
+  "KUSI-TV": "C",
+  "TechRadar": "NR",
+  "WTTG - Fox 5 - DC": "C",
+  "The Federalist": "R",
+  "Twitchy": "R",
+  "Bearing Arms": "R",
+  "Fortune": "LR",
+  "Newsweek": "LR",
+  "GeekWire": "C",
+  "The Guardian US": "LL",
+  "American Council on Science and Health (ACSH)": "LR",
+  "KSAZ - Fox 10 Phoenix": "C",
+  "Stoke-On-Trent Live": "C",
+  "Universe Today": "S",
+  "Irish Examiner": "LL",
+  "The Bulwark": "LR",
+  "The Conversation": "C",
+  "Hacker News": "C",
+  "MakeUseOf": "C",
+  "Newsbusters": "R",
+  "Organiser": "R",
+  "The Record": "NR",
+  "Glasgow Live": "C",
+  "Villages-News": "LR",
+  "KDFW - Fox 4 - Dallas-Fort Worth": "C",
+  "Williamsport Sun-Gazette": "LR",
+  "Jewish News Syndicate": "LR",
+  "Independent Online": "C",
+  "GOV.UK": "P",
+  "Bangkok Post": "LR",
+  "WAGA - Fox 5 - Atlanta": "C",
+  "We Got This Covered": "C",
+  "Yonhap": "NR",
+  "B92": "R",
+  "Philippine Daily Inquirer": "LL",
+  "Denver Gazette": "LR",
+  "Nation (Kenya)": "LL",
+  "Press Gazette": "C",
+  "Christian Science Monitor": "C",
+  "Politico": "LL",
+  "Politics.co.uk": "LL",
+  "Edinburgh Live": "C",
+  "Marginal Revolution": "LR",
+  "MyLondon": "C",
+  "Carbon Brief": "S",
+  "404 Media": "LL",
+  "Visual Capitalist": "C",
+  "ScienceAlert": "S",
+  "Science News": "S",
+  "New Statesman": "L",
+  "Reason": "LR",
+  "Popular Mechanics": "S",
+  "Foreign Affairs": "C",
+  "STAT": "LL",
+  "Android Police": "NR",
+  "The New Yorker": "L",
+  "The Atlantic": "LL",
+  "WJBK - Fox 2 - Detroit": "C",
+  "The Pour Over": "LR",
+  "Novaya Gazeta Europe": "NR",
+  "ConservativeHome": "LR",
+  "NHS England": "P",
+  "Nursing Times": "NR",
+  "American Institute for Economic Research": "LR",
+  "Physics World": "NR",
+  "cybersecurity | TechCrunch": "LL",
+  "Western Standard": "R",
+  "Construction News": "NR",
+  "Wolf Street": "C",
+  "Supply Chain Dive": "C",
+  "Sifted": "NR",
+  "The Jewish Press": "LR",
+  "Modern Retail": "NR",
+  "News - Cryptonews": "C",
+  "The Korea Times": "LL",
+  "UKHSA": "P",
+  "China Digital Times": "LR",
+  "IndieWire": "C",
+  "Byline Times": "LL",
+  "Full Fact": "C",
+  "Krebs on Security": "NR",
+  "Gript.ie": "R",
+  "NASA": "P"
+ },
+ "QUESTIONABLE": [
+  "Breitbart",
+  "Economic Times",
+  "Fox News",
+  "GB News",
+  "Hindustan Times",
+  "NDTV",
+  "The Federalist"
+ ],
+ "COVERAGE": {
+  "trump-warns-chip-export-legislation-lead-world": [
+   [
+    "The Hill",
+    "27 Dec",
+    "https://thehill.com/homenews/administration/6303106-white-house-chip-export-bill-taiwan/",
+    "White House warns chip export bill could trigger Chinese attack on Taiwan: Report"
+   ],
+   [
+    "Political Wire",
+    "27 Dec",
+    "https://politicalwire.com/2026/12/27/trump-warns-chip-bill-could-lead-to-world-war-iii/",
+    "Trump Warns Chip Bill Could Lead to World War III"
+   ],
+   [
+    "Techmeme",
+    "27 Dec",
+    "https://www.techmeme.com/261227/p12#a261227p12",
+    "Sources: a text sent on Trump's behalf tells GOP lawmakers the chip export bill makes a Chinese attack on Taiwan \"inevitable\", days after he said he'd sign it (Alex Isenstadt/Axios)"
+   ],
+   [
+    "Hindustan Times",
+    "27 Dec",
+    "https://www.hindustantimes.com/world-news/us-news/trump-still-lobbying-against-bill-restricting-china-chip-exports-says-taiwan-attack-now-inevitable-report-101798402930230.html",
+    "Trump still lobbying against bill restricting China chip exports, says Taiwan attack now 'inevitable': Report"
+   ],
+   [
+    "Axios",
+    "27 Dec",
+    "https://www.axios.com/2026/12/27/trump-china-taiwan-invasion",
+    "Exclusive: Trump warns chip bill could lead to World War III"
+   ],
+   [
+    "TechCrunch",
+    "27 Dec",
+    "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
+    "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’"
+   ],
+   [
+    "Tom's Hardware",
+    "27 Dec",
+    "https://www.tomshardware.com/tech-industry/semiconductors/trump-warns-new-chip-export-restrictions-could-spur-china-to-invade-taiwan-trigger-world-war-iii-says-taiwan-is-china-demands-emergency-meeting-with-congress",
+    "Trump warns new chip export bands could spur China to invade Taiwan, trigger World War III"
+   ],
+   [
+    "End Time Headlines",
+    "28 Dec",
+    "https://endtimeheadlines.org/2026/12/trump-warns-new-ai-chip-restrictions-could-trigger-world-war-iii/",
+    "Trump Warns New AI Chip Restrictions Could Trigger World War III"
+   ]
+  ],
+  "bangladeshs-ousted-prime-minister-sheikh-hasina-vows": [
+   [
+    "Scroll.in",
+    "26 Dec",
+    "https://scroll.in/latest/1098006/sheikh-hasina-says-she-is-returning-to-bangladesh-to-join-democratic-struggle?utm_source=rss&utm_medium=public",
+    "Sheikh Hasina says she is returning to Bangladesh to join ‘democratic struggle’"
+   ],
+   [
+    "The Express Tribune",
+    "26 Dec",
+    "https://tribune.com.pk/story/2647532/sheikh-hasinas-planned-return-to-bangladesh",
+    "Sheikh Hasina's planned return to Bangladesh"
+   ],
+   [
+    "The Hindu",
+    "26 Dec",
+    "https://www.thehindu.com/news/international/sheikh-hasina-vows-to-return-to-bangladesh-says-death-warrant-will-not-deter-her/article71858967.ece",
+    "‘Even if the struggle to safeguard our country costs me my life, I have no fear’: Sheikh Hasina"
+   ],
+   [
+    "Hindustan Times",
+    "27 Dec",
+    "https://www.hindustantimes.com/world-news/sheikh-hasina-set-to-reach-kolkata-today-ahead-of-planned-return-bangladesh-exminister-101798351258806.html",
+    "Sheikh Hasina set to reach Kolkata today ahead of planned return: Bangladesh ex-minister"
+   ],
+   [
+    "The Guardian",
+    "27 Dec",
+    "https://www.theguardian.com/world/2026/dec/27/bangladesh-sheikh-hasina-return-immediate-arrest-prosecutor",
+    "Bangladesh’s ousted PM Sheikh Hasina faces ‘immediate’ arrest if she returns Monday, prosecutor warns"
+   ],
+   [
+    "The Journal",
+    "27 Dec",
+    "https://www.thejournal.ie/sheikh-hasina-return-from-exile-7269151-Dec2026/",
+    "Ousted Bangladesh PM, sentenced to death for crimes against humanity, seeks to return from exile"
+   ],
+   [
+    "NDTV",
+    "27 Dec",
+    "https://www.ndtv.com/world-news/sheikh-hasina-plans-to-walk-into-bangladesh-via-petrapole-land-border-tells-supporters-on-call-come-to-benapole-12518156#publisher=newsstand",
+    "Sheikh Hasina Plans To Walk Through Bangladesh Border, Tells Supporters On Call, 'Come To Benapole'"
+   ],
+   [
+    "France 24",
+    "27 Dec",
+    "https://www.france24.com/en/ex-pm-hasina-to-return-to-bangladesh",
+    "Ex PM Hasina to return to Bangladesh"
+   ],
+   [
+    "India Today",
+    "27 Dec",
+    "https://www.indiatoday.in/india/story/sheikh-hasina-bangladesh-return-ajit-doval-keeps-close-watch-on-situation-3069719-2026-12-28?utm_source=rss",
+    "NSA Ajit Doval keeping close watch on Sheikh Hasina's Bangladesh return"
+   ],
+   [
+    "Times of India",
+    "27 Dec",
+    "https://timesofindia.indiatimes.com/world/south-asia/sheikh-hasina-bangladesh-return-live-updates-awami-league-petrapole-benapole-border-security-today/liveblog/137090967.cms",
+    "Sheikh Hasina Return Live: Hasina nears Petrapole as Bangladesh deploys army, firing kills 1; PM Rahman calls meet"
+   ],
+   [
+    "Bloomberg",
+    "27 Dec",
+    "https://www.bloomberg.com/news/articles/2026-12-27/bangladesh-calls-in-army-as-violence-flares-hasina-vows-return",
+    "Bangladesh Calls in Army as Violence Flares, Hasina Vows Return"
+   ],
+   [
+    "Taipei Times",
+    "28 Dec",
+    "https://www.taipeitimes.com/News/world/archives/2026/12/28/2003870222",
+    "Hasina to be arrested if she returns, prosecutor says"
+   ],
+   [
+    "Economic Times",
+    "28 Dec",
+    "https://economictimes.indiatimes.com/news/international/world-news/bangladesh-seeks-army-deployment-as-violence-flares-ahead-of-hasinas-return/articleshow/137094002.cms",
+    "B’desh calls army to border amid Hasina's return"
+   ],
+   [
+    "Japan Times",
+    "28 Dec",
+    "https://www.japantimes.co.jp/news/2026/12/28/asia-pacific/society/sheikh-hasina-bangladesh-india/",
+    "India promises security for Sheikh Hasina as Bangladesh vows to arrest her"
+   ],
+   [
+    "Al Jazeera English",
+    "28 Dec",
+    "https://www.aljazeera.com/news/liveblog/2026/12/28/live-bangladesh-sheikh-hasina?traffic_source=rss",
+    "LIVE: Sheikh Hasina arrives at India border as she plans Bangladesh return"
+   ],
+   [
+    "KFGO - 790 AM - Fargo",
+    "28 Dec",
+    "https://kfgo.com/2026/12/27/bangladeshs-ousted-pm-hasina-heads-home-despite-death-sentence/",
+    "Bangladesh’s ousted PM Hasina heads home despite death sentence"
+   ],
+   [
+    "RTÉ News",
+    "28 Dec",
+    "https://www.rte.ie/news/world/2026/1228/1604149-bangladesh-hasina-return/",
+    "Ex Bangladesh PM nears border after two years in exile"
+   ],
+   [
+    "Organiser",
+    "28 Dec",
+    "https://organiser.org/2026/12/28/435001/international/bangladesh-sheikh-hasina-reaches-kolkata-heads-to-petrapole-awami-league-claims-crackdown-amid-political-showdown/",
+    "Bangladesh: Sheikh Hasina reaches Kolkata, heads to Petrapole; Awami League claims crackdown amid political showdown"
+   ],
+   [
+    "CNA",
+    "28 Dec",
+    "https://www.channelnewsasia.com/asia/sheikh-hasina-planned-return-bangladesh-india-6738931",
+    "Hundreds gather in Indian city ahead of Hasina's planned return to Bangladesh"
+   ],
+   [
+    "Winnipeg Free Press",
+    "28 Dec",
+    "https://www.winnipegfreepress.com/world/2026/12/27/bangladeshs-ousted-pm-hasina-vows-return-despite-death-sentence",
+    "Bangladesh’s ousted Prime Minister Sheikh Hasina vows return despite death sentence"
+   ],
+   [
+    "Independent Online",
+    "28 Dec",
+    "https://iol.co.za/news/world/2026-12-28-sheikh-hasina-faces-immediate-arrest-on-return-to-bangladesh-from-exile/",
+    "Sheikh Hasina faces immediate arrest on return to Bangladesh from exile"
+   ],
+   [
+    "South China Morning Post",
+    "28 Dec",
+    "https://www.scmp.com/week-asia/people/article/3379506/bangladeshs-ousted-pm-hasina-heads-home-clashes-kill-1-injure-20",
+    "Bangladesh’s ousted PM Hasina heads home as clashes kill 1, injure 20"
+   ],
+   [
+    "Dawn",
+    "28 Dec",
+    "https://www.dawn.com/news/2054337/ousted-bangladesh-pm-sheikh-hasina-reaches-indian-border-for-risky-return-as-deadly-violence-erupts",
+    "Ousted Bangladesh PM Sheikh Hasina reaches Indian border for risky return as deadly violence erupts"
+   ],
+   [
+    "Washington's Top News (WTOP)",
+    "28 Dec",
+    "https://wtop.com/world/2026/12/bangladeshs-ousted-pm-hasina-vows-return-despite-death-sentence/",
+    "Bangladesh’s ousted Prime Minister Sheikh Hasina vows return despite death sentence"
+   ],
+   [
+    "The New York Times",
+    "28 Dec",
+    "https://www.nytimes.com/2026/12/28/world/asia/bangladesh-sheikh-hasina-prime-minister-return.html",
+    "Bangladesh’s Former Leader Sheikh Hasina Attempts Return From Exile, Her Party Says"
+   ]
+  ],
+  "toronto-maple-leafs-fire-jim-hiller-name": [
+   [
+    "CityNews Toronto",
+    "28 Dec",
+    "https://toronto.citynews.ca/2026/12/27/toronto-maple-leafs-hire-gerard-gallant-interim-head-coach-replacing-jim-hiller/",
+    "Maple Leafs fire Jim Hiller, name Gerard Gallant interim coach"
+   ],
+   [
+    "CityNews Edmonton",
+    "28 Dec",
+    "https://edmonton.citynews.ca/2026/12/27/toronto-maple-leafs-hire-gerard-gallant-interim-head-coach-replacing-jim-hiller/",
+    "Maple Leafs fire Jim Hiller, name Gerard Gallant interim coach"
+   ],
+   [
+    "CityNews Halifax",
+    "28 Dec",
+    "https://halifax.citynews.ca/2026/12/28/toronto-maple-leafs-hire-gerard-gallant-interim-head-coach-replacing-jim-hiller/",
+    "Maple Leafs fire Jim Hiller, name Gerard Gallant interim coach"
+   ],
+   [
+    "CityNews Vancouver",
+    "28 Dec",
+    "https://vancouver.citynews.ca/2026/12/27/toronto-maple-leafs-hire-gerard-gallant-interim-head-coach-replacing-jim-hiller/",
+    "Maple Leafs fire Jim Hiller, name Gerard Gallant interim coach"
+   ],
+   [
+    "CityNews - Winnipeg",
+    "28 Dec",
+    "https://winnipeg.citynews.ca/2026/12/27/toronto-maple-leafs-hire-gerard-gallant-interim-head-coach-replacing-jim-hiller/",
+    "Maple Leafs fire Jim Hiller, name Gerard Gallant interim coach"
+   ],
+   [
+    "CityNews Montreal",
+    "28 Dec",
+    "https://montreal.citynews.ca/2026/12/27/toronto-maple-leafs-hire-gerard-gallant-interim-head-coach-replacing-jim-hiller/",
+    "Maple Leafs fire Jim Hiller, name Gerard Gallant interim coach"
+   ],
+   [
+    "CityNews Kitchener",
+    "28 Dec",
+    "https://kitchener.citynews.ca/2026/12/27/toronto-maple-leafs-hire-gerard-gallant-interim-head-coach-replacing-jim-hiller/",
+    "Maple Leafs fire Jim Hiller, name Gerard Gallant interim coach"
+   ],
+   [
+    "CityNews Ottawa",
+    "28 Dec",
+    "https://ottawa.citynews.ca/2026/12/27/toronto-maple-leafs-hire-gerard-gallant-interim-head-coach-replacing-jim-hiller/",
+    "Maple Leafs fire Jim Hiller, name Gerard Gallant interim coach"
+   ],
+   [
+    "CityNews Calgary",
+    "28 Dec",
+    "https://calgary.citynews.ca/2026/12/27/toronto-maple-leafs-hire-gerard-gallant-interim-head-coach-replacing-jim-hiller/",
+    "Maple Leafs fire Jim Hiller, name Gerard Gallant interim coach"
+   ],
+   [
+    "Global News",
+    "28 Dec",
+    "https://globalnews.ca/news/12207989/leafs-fire-coach-hiller-gallant-hired-as-interim/",
+    "Leafs fire coach Hiller, Gallant hired as interim"
+   ],
+   [
+    "Las Vegas Review Journal",
+    "28 Dec",
+    "https://www.reviewjournal.com/sports/goldenknights/former-golden-knights-coach-named-interim-coach-for-maple-leafs-3932007/",
+    "Former Golden Knights coach named interim coach for Maple Leafs"
+   ],
+   [
+    "KFGO - 790 AM - Fargo",
+    "28 Dec",
+    "https://kfgo.com/2026/12/27/maple-leafs-fire-head-coach-jim-hiller-gerard-gallant-named-interim/",
+    "Maple Leafs fire head coach Jim Hiller; Gerard Gallant named interim"
+   ]
+  ],
+  "iran-nuclear-program-continue-stronger-before": [
+   [
+    "The Express Tribune",
+    "27 Dec",
+    "https://tribune.com.pk/story/2647628/irans-nuclear-policy-remains-unchanged-araghchi",
+    "Iran to continue nuclear activities 'stronger than before', nuclear chief says"
+   ],
+   [
+    "Hindustan Times",
+    "27 Dec",
+    "https://www.hindustantimes.com/world-news/stronger-than-before-iran-official-says-no-reduction-in-pace-or-scale-of-tehran-s-nuclear-activities-101798365534784.html",
+    "‘Stronger than before’: Iran official says no reduction in pace or scale of Tehran’s nuclear activities"
+   ],
+   [
+    "Jewish News Syndicate",
+    "27 Dec",
+    "https://www.jns.org/news/world/irans-nuclear-program-continues-stronger-atomic-chief-says",
+    "Iran’s nuclear program continues ‘stronger,' atomic chief says"
+   ],
+   [
+    "CNBC",
+    "27 Dec",
+    "https://www.cnbc.com/2026/12/27/irans-nuclear-activities-stronger-than-before-atomic-energy-chief.html",
+    "Iran's nuclear activities are 'stronger than before,' atomic energy chief says"
+   ],
+   [
+    "NewsNation",
+    "27 Dec",
+    "https://www.newsnationnow.com/world/iran-war-nuclear/",
+    "Iran says nuclear work will continue 'stronger than before'"
+   ],
+   [
+    "The Hindu",
+    "27 Dec",
+    "https://www.thehindu.com/news/international/iran-says-it-will-continue-nuclear-activities-stronger-than-before/article71862352.ece",
+    "Iran says it will continue nuclear activities 'stronger than before'"
+   ],
+   [
+    "Political Wire",
+    "27 Dec",
+    "https://politicalwire.com/2026/12/27/irans-nuclear-activities-stronger-than-before/",
+    "Iran’s Nuclear Activities ‘Stronger Than Before’"
+   ],
+   [
+    "The West Australian",
+    "27 Dec",
+    "https://thewest.com.au/news/conflict/iran-to-continue-nuclear-program-stronger-than-before-c-23344697",
+    "Iran to continue nuclear program 'stronger than before'"
+   ],
+   [
+    "End Time Headlines",
+    "27 Dec",
+    "https://endtimeheadlines.org/2026/12/atomic-energy-chief-claims-irans-nuclear-program-is-stronger-than-before-despite-u-s-and-israeli-strikes/",
+    "Atomic Energy Chief Claims Iran’s Nuclear Program Is ‘Stronger Than Before’ Despite U.S. and Israeli Strikes"
+   ],
+   [
+    "Citizen Free Press",
+    "27 Dec",
+    "https://citizenfreepress.com/breaking/iranian-nuclear-program-stronger-than-before/",
+    "Iran nuclear program ‘stronger than before.’"
+   ],
+   [
+    "Breitbart",
+    "28 Dec",
+    "https://www.breitbart.com/politics/2026/12/27/trump-iran-is-treading-on-very-dangerous-territory-tehran-vows-to-continue-nuclear-activity/",
+    "Trump: Iran Is Treading on ‘Very Dangerous Territory’ — Tehran Vows to Continue Nuclear Activity"
+   ]
+  ],
+  "pakistan-5-other-countries-raise-alarm-military": [
+   [
+    "DW News",
+    "26 Dec",
+    "https://www.dw.com/en/sudan-rival-armies-clash-near-ethiopian-border-both-claim-victory/a-80296295?maca=en-rss-en-world-4025-xml-mrss",
+    "Sudan: Rival armies clash near Ethiopian border, both claim victory"
+   ],
+   [
+    "The Express Tribune",
+    "27 Dec",
+    "https://tribune.com.pk/story/2647677/pakistan-five-other-muslim-countries-warn-against-escalation-after-reported-rsf-entry-into-sudan",
+    "Pakistan, five countries express concern over RSF fighters crossing from Ethiopia into Sudan"
+   ],
+   [
+    "Bloomberg",
+    "28 Dec",
+    "https://www.bloomberg.com/news/articles/2026-12-28/sudan-recalls-its-ambassador-to-ethiopia-after-border-airstrike",
+    "Sudan Recalls Its Ambassador to Ethiopia After Border Airstrike"
+   ],
+   [
+    "Dawn",
+    "28 Dec",
+    "https://www.dawn.com/news/2054338/pakistan-5-other-countries-raise-alarm-at-military-escalation-in-sudan-near-ethiopian-border",
+    "Pakistan, 5 other countries raise alarm at military escalation in Sudan near Ethiopian border"
+   ]
+  ],
+  "pakistan-president-zardari-ppp-leader-bilawal-bhutto": [
+   [
+    "The Express Tribune",
+    "27 Dec",
+    "https://tribune.com.pk/story/2647642/bilawal-calls-for-stronger-democratic-institutions-on-benazir-bhuttos-19th-death-anniversary",
+    "'Karachi is Sindh’s jugular vein': President Zardari vows to oppose division of province"
+   ],
+   [
+    "Dawn",
+    "27 Dec",
+    "https://www.dawn.com/news/2054183/asif-tarar-take-exception-to-emotional-ppp-speeches-against-possible-karachi-province",
+    "Asif, Tarar take exception to 'emotional' PPP speeches against possible Karachi province"
+   ],
+   [
+    "Organiser",
+    "28 Dec",
+    "https://organiser.org/2026/12/28/434983/international/karachi-is-jugular-vein-of-sindh-pakistan-president-zardari-rejects-division-bilawal-bhutto-admits-economic-crisis/",
+    "“Karachi is jugular vein of Sindh”: Pakistan President Zardari rejects division; Bilawal Bhutto admits economic crisis"
+   ]
+  ],
+  "hezbollah-claims-top-commander-killed-israeli-strike": [
+   [
+    "Haaretz",
+    "26 Dec",
+    "https://www.haaretz.com/israel-news/israel-security/2026-12-26/ty-article/.premium/idf-targets-hezbollahs-military-chief-deep-inside-lebanon/000001a2-b3ef-dcd0-adbf-bffff49c0000",
+    "Hezbollah confirms military chief killed by Israel in Mount Lebanon strike"
+   ],
+   [
+    "The Straits Times",
+    "26 Dec",
+    "https://www.straitstimes.com/world/middle-east/israeli-military-says-it-struck-senior-hezbollah-member",
+    "Israeli military kills Hezbollah commander, group says"
+   ],
+   [
+    "Al-Monitor",
+    "26 Dec",
+    "https://www.al-monitor.com/originals/2026/12/hezbollah-supporters-suspend-beirut-airport-road-blockade",
+    "Hezbollah supporters to suspend Beirut airport road blockade"
+   ],
+   [
+    "PBS NewsHour",
+    "26 Dec",
+    "https://www.pbs.org/newshour/world/israel-says-it-struck-a-hezbollah-official-in-the-first-attack-near-lebanons-capital-in-months",
+    "Israel says it struck a Hezbollah official in the first attack near Lebanon's capital in months"
+   ],
+   [
+    "Washington Post",
+    "26 Dec",
+    "https://www.washingtonpost.com/world/2026/12/26/israel-targets-senior-hezbollah-commander-strike-beirut-suburb/",
+    "Israel targets senior Hezbollah commander in strike on Beirut suburb"
+   ],
+   [
+    "The New York Times",
+    "26 Dec",
+    "https://www.nytimes.com/2026/12/26/world/middleeast/israel-hezbollah-lebanon.html",
+    "Israel Targets Senior Hezbollah Leader in Lebanon"
+   ],
+   [
+    "Political Wire",
+    "26 Dec",
+    "https://politicalwire.com/2026/12/26/israel-says-it-targeted-hezbollahs-chief-of-staff/",
+    "Israel Says It Targeted Hezbollah’s Chief of Staff"
+   ],
+   [
+    "Fox News",
+    "27 Dec",
+    "https://www.foxnews.com/world/israeli-military-targets-hezbollahs-chief-staff-major-strike-south-beirut",
+    "Israeli military targets Hezbollah's chief of staff in major strike south of Beirut"
+   ],
+   [
+    "Iran International",
+    "27 Dec",
+    "https://www.iranintl.com/en/202612273705",
+    "Israel’s campaign against Iran-backed Hezbollah and Hamas enters the Eisenkot era"
+   ],
+   [
+    "Citizen Free Press",
+    "27 Dec",
+    "https://citizenfreepress.com/breaking/israel-kills-hezbollah-top-military-commander/",
+    "Israel kills Hezbollah top military commander."
+   ],
+   [
+    "Axios",
+    "27 Dec",
+    "https://www.axios.com/2026/12/26/israel-targets-hezbollah-commander",
+    "Hezbollah confirms its top military commander was assassinated by Israel"
+   ],
+   [
+    "CBS News",
+    "27 Dec",
+    "https://www.cbsnews.com/news/israel-strike-targets-hezbollah-chief-bilal-abu-issa/",
+    "Israel says it targeted Hezbollah's chief of staff in strike"
+   ],
+   [
+    "RTÉ News",
+    "27 Dec",
+    "https://www.rte.ie/news/2026/1227/1604090-israel-hezbollah-commander-strike/",
+    "Senior Hezbollah commander killed in Israeli strike"
+   ],
+   [
+    "The Guardian",
+    "27 Dec",
+    "https://www.theguardian.com/world/2026/dec/26/israel-hits-military-target-near-beirut-in-worst-breach-of-june-ceasefire",
+    "Hezbollah says top commander killed in Israeli strike near Beirut"
+   ],
+   [
+    "Hindustan Times",
+    "27 Dec",
+    "https://www.hindustantimes.com/world-news/israel-kills-senior-hezbollah-commander-mohammad-ali-sharaf-hajj-abu-issa-in-strike-near-beirut-first-under-eisenkot-govt-101798347935883.html",
+    "Israel kills senior Hezbollah commander in strike near Beirut, first under Eisenkot govt"
+   ],
+   [
+    "Euronews",
+    "27 Dec",
+    "https://www.euronews.com/2026/12/27/senior-hezbollah-commander-killed-in-israeli-strike-on-lebanon",
+    "Israel strikes civilian homes in Lebanon after senior Hezbollah commander killed in Israeli attack"
+   ],
+   [
+    "The Hindu",
+    "27 Dec",
+    "https://www.thehindu.com/news/international/israeli-military-says-it-struck-senior-hezbollah-member/article71860237.ece",
+    "Hezbollah senior commander killed in Israeli strike, armed group confirms"
+   ],
+   [
+    "The Journal",
+    "27 Dec",
+    "https://www.thejournal.ie/hezbollah-top-commanded-killed-in-strike-7269529-Dec2026/",
+    "Hezbollah's top military commander killed in Israeli airstrike"
+   ],
+   [
+    "Middle East Eye",
+    "27 Dec",
+    "https://www.middleeasteye.net/news/israel-kills-hezbollah-chief-staff-bilal-abu-issa-airstrike-near-beirut",
+    "Israel kills Hezbollah chief of staff Bilal Abu Issa in air strike near Beirut"
+   ],
+   [
+    "DW News",
+    "27 Dec",
+    "https://www.dw.com/en/israel-hits-east-lebanon-after-strike-kills-hezbollah-leader/a-80300556?maca=en-rss-en-world-4025-xml-mrss",
+    "Israel hits east Lebanon after strike kills Hezbollah leader"
+   ],
+   [
+    "France 24",
+    "27 Dec",
+    "https://www.france24.com/en/middle-east/20261227-hezbollah-says-commander-s-killing-by-israel-will-have-dangerous-consequences",
+    "Hezbollah says commander’s killing by Israel will have ‘dangerous consequences’ on region"
+   ],
+   [
+    "Japan Times",
+    "27 Dec",
+    "https://www.japantimes.co.jp/news/2026/12/27/world/israel-strikes-eastern-lebanon/",
+    "Israel launches strikes on eastern Lebanon after killing Hezbollah commander"
+   ],
+   [
+    "Legal Insurrection",
+    "27 Dec",
+    "https://legalinsurrection.com/2026/12/hezbollah-military-chief-of-staff-bilal-abu-issa-eliminated-in-israeli-airstrike/?utm_source=rss&utm_medium=rss&utm_campaign=hezbollah-military-chief-of-staff-bilal-abu-issa-eliminated-in-israeli-airstrike",
+    "Hezbollah Military Chief of Staff Bilal Abu Issa Eliminated in Israeli Airstrike"
+   ],
+   [
+    "Euractiv",
+    "27 Dec",
+    "https://www.rapporteur.com/news/lebanon-slams-dangerous-escalation-after-israeli-strike-kills-hezbollah-commander/",
+    "Lebanon slams ‘dangerous escalation’ after Israeli strike kills Hezbollah commander"
+   ],
+   [
+    "Bloomberg",
+    "27 Dec",
+    "https://www.bloomberg.com/news/articles/2026-12-27/israel-kills-hezbollah-military-chief-as-mideast-tensions-flare",
+    "Israel Kills Hezbollah Commander as Mideast Tensions Flare"
+   ],
+   [
+    "Jewish News Syndicate",
+    "27 Dec",
+    "https://www.jns.org/news/israel-news/idf-strikes-hezbollah-weapons-production-and-storage-sites-in-lebanon",
+    "IDF strikes Hezbollah weapons production and storage sites in Lebanon"
+   ],
+   [
+    "The Jerusalem Post",
+    "27 Dec",
+    "https://www.jpost.com/israel-news/article-919503",
+    "Israel intensifies strikes on Hezbollah in Lebanon following killing of top military commander"
+   ],
+   [
+    "NPR",
+    "27 Dec",
+    "https://www.npr.org/2026/12/27/g-s1-161208/israel-kills-hezbollah-military-chief-in-major-attack-in-lebanon",
+    "Israel kills Hezbollah military chief in major attack in Lebanon"
+   ],
+   [
+    "Daily Mail",
+    "27 Dec",
+    "https://www.dailymail.com/news/article-16395829/Israel-kills-Hezbollah-commander-Beirut.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+    "Israel kills Hezbollah commander: Funeral held for terror chief targeted in Lebanon airstrike"
+   ],
+   [
+    "BBC News",
+    "27 Dec",
+    "https://www.bbc.co.uk/news/videos/cmjrr8nyyrjyo?at_medium=RSS&at_campaign=rss",
+    "'This is a show of defiance': Crowds gather for Hezbollah commander's funeral procession"
+   ],
+   [
+    "Dawn",
+    "27 Dec",
+    "https://www.dawn.com/news/2054168/israel-launches-wave-of-strikes-on-eastern-lebanon-after-killing-hezbollah-commander",
+    "Israel launches wave of strikes on eastern Lebanon, after killing Hezbollah commander"
+   ],
+   [
+    "CNBC",
+    "27 Dec",
+    "https://www.cnbc.com/2026/12/27/israeli-military-kills-hezbollah-commander-group-says.html",
+    "Israel launches wave of strikes on eastern Lebanon, after killing Hezbollah military commander"
+   ],
+   [
+    "Sky News",
+    "27 Dec",
+    "https://news.sky.com/story/israel-warns-it-will-strike-without-mercy-after-killing-hezbollah-commander-in-lebanon-13627948",
+    "Israel warns it will strike 'without mercy' after killing Hezbollah commander in Lebanon"
+   ],
+   [
+    "Taipei Times",
+    "28 Dec",
+    "https://www.taipeitimes.com/News/world/archives/2026/12/28/2003870218",
+    "Israeli strike kills senior Hezbollah commander"
+   ]
+  ],
+  "least-21-people-die-stampede-french-rapper": [
+   [
+    "Hindustan Times",
+    "27 Dec",
+    "https://www.hindustantimes.com/world-news/several-killed-in-stampede-in-cameroon-ahead-of-french-rapper-tiakola-s-concert-101798370295323.html",
+    "Over 20 killed in stampede in Cameroon ahead of French rapper Tiakola’s concert"
+   ],
+   [
+    "The Straits Times",
+    "27 Dec",
+    "https://www.straitstimes.com/world/crush-at-rappers-concert-in-cameroon-results-in-some-casualties-minister-says",
+    "At least 21 dead in crowd crush before rapper Tiakola’s concert in Cameroon"
+   ],
+   [
+    "The Express Tribune",
+    "27 Dec",
+    "https://tribune.com.pk/story/2647684/at-least-21-dead-in-crowd-crush-at-rappers-concert-in-cameroon",
+    "At least 21 dead in crowd crush at rapper's concert in Cameroon"
+   ],
+   [
+    "The West Australian",
+    "27 Dec",
+    "https://thewest.com.au/news/disaster-and-emergency/several-die-in-stampede-before-rap-concert-in-cameroon-c-23344688",
+    "Stampede ahead of Cameroon rap concert kills 21 people"
+   ],
+   [
+    "Daily Mirror",
+    "27 Dec",
+    "https://www.mirror.co.uk/news/world-news/several-dead-stampede-rapper-tiakolas-38016000",
+    "Tiakola concert stampede - at least 21 killed as thousands of fans entered stadium"
+   ],
+   [
+    "RTÉ News",
+    "27 Dec",
+    "https://www.rte.ie/news/world/2026/1227/1604122-cameroon-concert-crush/",
+    "At least 21 killed in Cameroon concert crush"
+   ],
+   [
+    "France 24",
+    "27 Dec",
+    "https://www.france24.com/en/africa/20261227-at-least-nine-people-killed-in-stadium-crush-before-french-rapper-s-cameroon-concert",
+    "🔴 Cameroon: At least 21 killed in stadium crush before French rapper's concert"
+   ],
+   [
+    "Sky News",
+    "27 Dec",
+    "https://news.sky.com/story/at-least-21-die-in-stampede-before-rapper-tiakolas-stadium-concert-in-cameroon-authorities-say-13627876",
+    "At least 21 die in stampede before rapper's concert, say authorities"
+   ],
+   [
+    "PBS NewsHour",
+    "27 Dec",
+    "https://www.pbs.org/newshour/world/at-least-21-killed-in-stampede-ahead-of-french-rapper-tiakolas-concert-in-cameroon",
+    "At least 21 killed in stampede ahead of French rapper Tiakola's concert in Cameroon"
+   ],
+   [
+    "The Guardian",
+    "27 Dec",
+    "https://www.theguardian.com/world/2026/dec/27/stadium-crush-tiakola-french-rapper-cameroon",
+    "At least 21 die in Cameroon stadium crush before show by French rapper Tiakola"
+   ],
+   [
+    "Daily Mail",
+    "27 Dec",
+    "https://www.dailymail.com/news/article-16395837/21-people-crushed-death-French-rappers-Cameroon.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+    "At least 21 people are crushed to death at French rapper's show in Cameroon"
+   ],
+   [
+    "7NEWS",
+    "27 Dec",
+    "https://7news.com.au/news/disaster-and-emergency/a-stampede-ahead-of-french-rapper-tiakolas-concert-in-cameroon-kills-at-least-21-people-c-23345012",
+    "A stampede ahead of French rapper Tiakola’s concert in Cameroon kills at least 21 people"
+   ],
+   [
+    "CBS News",
+    "27 Dec",
+    "https://www.cbsnews.com/news/ngoa-ekelle-military-stadium-stampede-tiakola-concert/",
+    "At least 21 dead in stampede ahead of French rapper's concert"
+   ],
+   [
+    "The New York Times",
+    "27 Dec",
+    "https://www.nytimes.com/2026/12/27/world/africa/cameroon-crowd-crush-concert-tiakola.html",
+    "At Least 21 Killed in Crush Before French Rapper’s Concert in Cameroon"
+   ],
+   [
+    "The Hindu",
+    "27 Dec",
+    "https://www.thehindu.com/news/international/several-dead-in-crowd-crush-at-rapper-concert-in-cameroon/article71863133.ece",
+    "At least 21 dead in crowd crush at rapper's concert in Cameroon"
+   ],
+   [
+    "BBC News",
+    "28 Dec",
+    "https://www.bbc.co.uk/news/articles/c3n0019vj08do?at_medium=RSS&at_campaign=rss",
+    "Organisers detained after 21 die at Tiakola concert crush in Cameroon"
+   ],
+   [
+    "Economic Times",
+    "28 Dec",
+    "https://economictimes.indiatimes.com/news/international/world-news/stampede-ahead-of-french-rapper-tiakolas-concert-in-cameroon-kills-at-least-21-people/articleshow/137094317.cms",
+    "21 dead in stampede at French rapper's concert"
+   ],
+   [
+    "Independent Online",
+    "28 Dec",
+    "https://iol.co.za/news/world/2026-12-28-at-least-21-dead-in-cameroon-stadium-crush-ahead-of-tiakola-concert/",
+    "At least 21 dead in Cameroon stadium crush ahead of Tiakola concert"
+   ]
+  ],
+  "russia-launches-ballistic-missile-attacks-ukraine-shortly": [
+   [
+    "HuffPost UK",
+    "26 Dec",
+    "https://www.huffingtonpost.co.uk/entry/putin-trump-russia-bombs-ukraine-ceasefire-ends_uk_6b2f5d9be4b0a3316b866435",
+    "Putin 'Plays Trump Like A Fool' As Russia Bombs Ukraine 4 Minutes After Ceasefire Ends"
+   ],
+   [
+    "Euractiv",
+    "26 Dec",
+    "https://www.rapporteur.com/news/russian-missiles-target-kyiv-after-christmas-truce-ends/",
+    "Thousands without heating in Kyiv as Russia resumes strikes"
+   ],
+   [
+    "Citizen Free Press",
+    "26 Dec",
+    "https://citizenfreepress.com/breaking/ceasefire-ends-russia-attacks-kiev/",
+    "Ceasefire ends, Russia attacks Kiev."
+   ],
+   [
+    "Fox News",
+    "26 Dec",
+    "https://www.foxnews.com/world/russia-launches-deadly-ballistic-missile-attack-ukraine-immediately-after-christmas-ceasefire-ends",
+    "Russia launches deadly ballistic missile attack on Ukraine immediately after Christmas ceasefire ends"
+   ],
+   [
+    "The Hill",
+    "26 Dec",
+    "https://thehill.com/policy/international/6302582-russia-attacks-ukraine-capital/",
+    "Kyiv mayor says city was struck by Russia minutes after Christmas ceasefire ended"
+   ],
+   [
+    "Washington Post",
+    "26 Dec",
+    "https://www.washingtonpost.com/world/2026/12/26/ukraines-christmas-ceasefire-ends-with-missiles-drones/",
+    "Ukraine’s Christmas ceasefire ends with missiles and drones"
+   ],
+   [
+    "CBS News",
+    "26 Dec",
+    "https://www.cbsnews.com/video/russia-resumes-strikes-on-ukraine-as-holiday-truce-ends/",
+    "Russia resumes strikes on Ukraine as holiday truce ends"
+   ],
+   [
+    "Channel 4 News",
+    "26 Dec",
+    "https://www.channel4.com/news/at-least-four-killed-in-russian-strikes-on-ukraine-after-christmas-ceasefire-ends",
+    "At least four killed in Russian strikes on Ukraine after Christmas ceasefire ends"
+   ],
+   [
+    "PBS NewsHour",
+    "26 Dec",
+    "https://www.pbs.org/newshour/world/russia-hits-kyiv-with-missiles-after-christmas-truce-ends-killing-1",
+    "Russia hits Kyiv with missiles after Christmas truce ends, killing 1"
+   ],
+   [
+    "CNBC",
+    "26 Dec",
+    "https://www.cnbc.com/2026/12/26/russia-kyiv-ukraine-christmas-ceasefire-ends.html",
+    "Russia pounds Kyiv with missiles shortly after first Christmas ceasefire ends"
+   ],
+   [
+    "The Straits Times",
+    "27 Dec",
+    "https://www.straitstimes.com/world/europe/ukraine-strikes-russia-using-only-domestic-missiles-for-first-time-zelenskiy-says",
+    "Ukraine strikes Russia using only domestic missiles for first time, Zelenskiy says"
+   ],
+   [
+    "The West Australian",
+    "27 Dec",
+    "https://thewest.com.au/news/conflict/russia-and-ukraine-exchange-strikes-as-ceasefire-ends-c-23344772",
+    "Russia and Ukraine exchange strikes as ceasefire ends"
+   ],
+   [
+    "NDTV",
+    "27 Dec",
+    "https://www.ndtv.com/world-news/ukraine-strikes-russian-missile-plant-using-domestic-missiles-says-zelensky-12519038#publisher=newsstand",
+    "Ukraine Strikes Russian Missile Plant Using Domestic Missiles, Says Zelensky"
+   ],
+   [
+    "The New York Times",
+    "27 Dec",
+    "https://www.nytimes.com/2026/12/27/world/europe/ukraine-ballistic-missiles.html",
+    "Ukraine Calls Strike Using Homegrown Ballistic Missiles a Milestone"
+   ],
+   [
+    "BBC News",
+    "27 Dec",
+    "https://www.bbc.co.uk/news/articles/cx2447z85m8do?at_medium=RSS&at_campaign=rss",
+    "Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles"
+   ],
+   [
+    "Daily Mail",
+    "28 Dec",
+    "https://www.dailymail.com/news/article-16395879/Zelensky-renews-plea-air-defence-help-cynical-Russian-blitzes-kill-four-warns-Moscow-preparing-new-massive-strikes.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+    "Ukraine strikes Russia using its own ballistic missiles for first time, Zelensky reveals - after he warns Moscow planning 'massive' attack"
+   ]
+  ],
+  "ebola-outbreak-congo-exceeds-14-000-confirmed": [
+   [
+    "Sky News",
+    "26 Dec",
+    "https://news.sky.com/story/more-than-7000-dead-in-dr-congo-ebola-outbreak-government-data-shows-13627472",
+    "More than 7,000 dead in DR Congo Ebola outbreak, government data shows"
+   ],
+   [
+    "DW News",
+    "26 Dec",
+    "https://www.dw.com/en/dr-congo-ebola-outbreak-death-toll-tops-7-000/a-80297642?maca=en-rss-en-world-4025-xml-mrss",
+    "DR Congo: Ebola outbreak death toll tops 7,000"
+   ],
+   [
+    "Channel 4 News",
+    "26 Dec",
+    "https://www.channel4.com/news/more-than-7000-people-killed-in-rapidly-growing-drc-ebola-outbreak",
+    "More than 7,000 people killed in rapidly-growing DRC Ebola outbreak"
+   ],
+   [
+    "Medical Xpress",
+    "26 Dec",
+    "https://medicalxpress.com/news/2026-12-ebola-death-toll-dr-congo.html",
+    "Ebola death toll in DR Congo tops 7,000"
+   ],
+   [
+    "CityNews Toronto",
+    "27 Dec",
+    "https://toronto.citynews.ca/2026/12/27/ebola-in-congo-tops-14000-confirmed-cases/",
+    "The number of confirmed Ebola cases in Congo tops 14,000, government says"
+   ],
+   [
+    "CityNews Edmonton",
+    "27 Dec",
+    "https://edmonton.citynews.ca/2026/12/27/ebola-in-congo-tops-14000-confirmed-cases/",
+    "Ebola in Congo tops 14,000 confirmed cases"
+   ],
+   [
+    "CityNews Halifax",
+    "27 Dec",
+    "https://halifax.citynews.ca/2026/12/27/ebola-in-congo-tops-14000-confirmed-cases/",
+    "Ebola in Congo tops 14,000 confirmed cases"
+   ],
+   [
+    "CityNews - Winnipeg",
+    "27 Dec",
+    "https://winnipeg.citynews.ca/2026/12/27/ebola-in-congo-tops-14000-confirmed-cases/",
+    "Ebola in Congo tops 14,000 confirmed cases"
+   ],
+   [
+    "CityNews Montreal",
+    "27 Dec",
+    "https://montreal.citynews.ca/2026/12/27/ebola-in-congo-tops-14000-confirmed-cases/",
+    "Ebola in Congo tops 14,000 confirmed cases"
+   ],
+   [
+    "CityNews Kitchener",
+    "27 Dec",
+    "https://kitchener.citynews.ca/2026/12/27/ebola-in-congo-tops-14000-confirmed-cases/",
+    "Ebola in Congo tops 14,000 confirmed cases"
+   ],
+   [
+    "CityNews Ottawa",
+    "27 Dec",
+    "https://ottawa.citynews.ca/2026/12/27/ebola-in-congo-tops-14000-confirmed-cases/",
+    "Ebola in Congo tops 14,000 confirmed cases"
+   ],
+   [
+    "CityNews Calgary",
+    "27 Dec",
+    "https://calgary.citynews.ca/2026/12/27/ebola-in-congo-tops-14000-confirmed-cases/",
+    "Ebola in Congo tops 14,000 confirmed cases"
+   ],
+   [
+    "Euronews",
+    "27 Dec",
+    "https://www.euronews.com/2026/12/27/ebola-epidemic-claims-over-7000-lives-from-nearly-14000-cases-in-dr-congo",
+    "Ebola epidemic claims over 7,000 lives from nearly 14,000 cases in DR Congo"
+   ],
+   [
+    "The West Australian",
+    "27 Dec",
+    "https://thewest.com.au/news/health/ebola-in-congo-tops-14000-confirmed-cases-c-23344784",
+    "Ebola in Congo tops 14,000 confirmed cases"
+   ],
+   [
+    "NPR",
+    "27 Dec",
+    "https://www.npr.org/2026/12/27/g-s1-161236/number-of-confirmed-ebola-cases-in-congo-tops-14000-government-says",
+    "The number of confirmed Ebola cases in Congo tops 14,000, government says"
+   ],
+   [
+    "PBS NewsHour",
+    "27 Dec",
+    "https://www.pbs.org/newshour/health/the-number-of-confirmed-ebola-cases-in-congo-tops-14000-government-says",
+    "The number of confirmed Ebola cases in Congo tops 14,000, government says"
+   ]
+  ],
+  "companies-need-stronger-cybersecurity-measures-string-attacks": [
+   [
+    "CityNews Toronto",
+    "27 Dec",
+    "https://toronto.citynews.ca/2026/12/27/companies-need-stronger-cybersecurity-measures-after-string-of-attacks-experts/",
+    "Companies need stronger cybersecurity measures after string of attacks: experts"
+   ],
+   [
+    "CityNews Edmonton",
+    "27 Dec",
+    "https://edmonton.citynews.ca/2026/12/27/companies-need-stronger-cybersecurity-measures-after-string-of-attacks-experts/",
+    "Companies need stronger cybersecurity measures after string of attacks: experts"
+   ],
+   [
+    "CityNews Halifax",
+    "27 Dec",
+    "https://halifax.citynews.ca/2026/12/27/companies-need-stronger-cybersecurity-measures-after-string-of-attacks-experts/",
+    "Companies need stronger cybersecurity measures after string of attacks: experts"
+   ],
+   [
+    "CityNews Vancouver",
+    "27 Dec",
+    "https://vancouver.citynews.ca/2026/12/27/companies-need-stronger-cybersecurity-measures-after-string-of-attacks-experts/",
+    "Companies need stronger cybersecurity measures after string of attacks: experts"
+   ],
+   [
+    "CityNews - Winnipeg",
+    "27 Dec",
+    "https://winnipeg.citynews.ca/2026/12/27/companies-need-stronger-cybersecurity-measures-after-string-of-attacks-experts/",
+    "Companies need stronger cybersecurity measures after string of attacks: experts"
+   ],
+   [
+    "CityNews Montreal",
+    "27 Dec",
+    "https://montreal.citynews.ca/2026/12/27/companies-need-stronger-cybersecurity-measures-after-string-of-attacks-experts/",
+    "Companies need stronger cybersecurity measures after string of attacks: experts"
+   ],
+   [
+    "CityNews Kitchener",
+    "27 Dec",
+    "https://kitchener.citynews.ca/2026/12/27/companies-need-stronger-cybersecurity-measures-after-string-of-attacks-experts/",
+    "Companies need stronger cybersecurity measures after string of attacks: experts"
+   ],
+   [
+    "CityNews Ottawa",
+    "27 Dec",
+    "https://ottawa.citynews.ca/2026/12/27/companies-need-stronger-cybersecurity-measures-after-string-of-attacks-experts/",
+    "Companies need stronger cybersecurity measures after string of attacks: experts"
+   ],
+   [
+    "CityNews Calgary",
+    "27 Dec",
+    "https://calgary.citynews.ca/2026/12/27/companies-need-stronger-cybersecurity-measures-after-string-of-attacks-experts/",
+    "Companies need stronger cybersecurity measures after string of attacks: experts"
+   ]
+  ]
+ },
+ "META": {
+  "editionId": "2026-12-28",
+  "dateLabel": "Monday 28 December 2026",
+  "range": "26–28 Dec",
+  "rangeLong": "26–28 December 2026",
+  "lastRun": "28 Dec 2026, 07:19",
+  "digest": [
+   "Israel strikes Lebanon after killing Hezbollah commander (The Guardian)",
+   "Bangladesh’s ousted Prime Minister Sheikh Hasina vows return despite death sentence (Washington's Top News (WTOP))",
+   "At least 21 dead in crowd crush at rapper's concert in Cameroon (The Express Tribune)",
+   "Russia launches ballistic missile attacks on Ukraine shortly after Christmas ceasefire ends (Fox News)"
+  ],
+  "generated": "automatic",
+  "articlePolicy": "source-based-v1",
+  "writer": "local-qwen"
+ },
+ "LEGACY_IDS": {}
+}
