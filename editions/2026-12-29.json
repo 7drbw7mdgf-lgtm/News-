@@ -315,403 +315,30 @@
  ],
  "STORIES": [
   {
-   "id": "flight-disruptions-across-americas-follow-u-military",
-   "topic": "world",
-   "source": "CityNews Toronto",
-   "time": "28 Dec",
-   "url": "https://toronto.citynews.ca/2026/12/28/flight-disruptions-ripple-across-the-americas-after-us-attack-on-cuba/",
-   "headline": "Flight disruptions ripple across the Americas after U.S. attack on Cuba",
-   "summary": "Many travelers may be left stranded as the situation unfolds during peak holiday travel and amid existing severe weather.",
-   "points": [],
-   "publishedLabel": "28 Dec 2026",
-   "article": [
-    "Many travelers may be left stranded as the situation unfolds during peak holiday travel and amid existing severe weather.",
-    "The U.S. military strike on Cuba on Monday worsened flight disruptions across the Americas and Caribbean, with travelers facing airspace closures and concerns over escalating hostilities. Miami and Cuba are seeing heavy flight cancellations and delays as major U.S. gateways face operational chaos. Travel to and from neighboring nations such as Jamaica and Mexico is being hampered as airlines adjust routes under pressure. Passengers could be stranded as the crisis coincides with severe weather already affecting North American air travel."
-   ],
-   "articleStatus": "ready",
-   "articleOrigin": "generated",
-   "articleUpdatedAt": "2026-12-29T07:18:11+00:00",
-   "articleSources": [
-    {
-     "name": "CityNews Toronto",
-     "url": "https://toronto.citynews.ca/2026/12/28/flight-disruptions-ripple-across-the-americas-after-us-attack-on-cuba/"
-    },
-    {
-     "name": "CityNews Edmonton",
-     "url": "https://edmonton.citynews.ca/2026/12/28/flight-disruptions-ripple-across-the-americas-after-us-attack-on-cuba/"
-    }
-   ],
-   "location": {
-    "label": "Mexico City, Mexico",
-    "shortLabel": "Mexico",
-    "lat": 19.4326,
-    "lng": -99.1332
-   },
-   "image": "https://www.investors.com/wp-content/uploads/2026/04/stock-trump-wh-shutterstock.jpg",
-   "imageAlt": "Flight disruptions across the Americas follow U.S. military action on Cuba",
-   "imageCredit": "Investors Business Daily"
-  },
-  {
-   "id": "donald-trump-announces-precision-strike-cuba",
-   "topic": "uk",
-   "source": "City AM",
-   "time": "28 Dec",
-   "url": "https://www.cityam.com/trump-launches-precision-strikeagainst-cuba/",
-   "headline": "Trump launches ‘precision strike’ against Cuba",
-   "summary": "US President Donald Trump claimed the US military conducted an air strike on Cuba to dismantle its offensive drone and missile capabilities.",
-   "points": [],
-   "publishedLabel": "28 Dec 2026",
-   "article": [
-    "US President Donald Trump claimed the US military conducted an air strike on Cuba to dismantle its offensive drone and missile capabilities. Trump declared the strike fully successful, asserting that all offensive weapons were destroyed and eliminated in the operation.",
-    "President Donald Trump said the US launched a precision strike on Cuba to eliminate its offensive drone and missile programs in a Truth Social post yesterday. Trump warned that any future offensive action by Cuba would face a far more severe and powerful response. CNN reported that the White House has been escalating pressure on Cuba’s long-serving communist leader."
-   ],
-   "articleStatus": "ready",
-   "articleOrigin": "generated",
-   "articleUpdatedAt": "2026-12-29T07:16:09+00:00",
-   "articleSources": [
-    {
-     "name": "City AM",
-     "url": "https://www.cityam.com/trump-launches-precision-strikeagainst-cuba/"
-    },
-    {
-     "name": "The Sun - Nigeria",
-     "url": "https://thesun.ng/us-attacks-cuba-over-offensive-drone-missile-programmes/"
-    }
-   ],
-   "location": {
-    "label": "Washington, D.C., USA",
-    "shortLabel": "Washington, D.C.",
-    "lat": 38.9072,
-    "lng": -77.0369
-   },
-   "image": "https://static.standard.co.uk/2026/12/28/09/15-02f783db19b54baa91dc29dea6333ac0.jpg?crop=5:3,smart&auto=webp&quality=75&width=1200",
-   "imageAlt": "Donald Trump Announces US 'Precision Strike' Against Cuba",
-   "imageCredit": "Evening Standard"
-  },
-  {
-   "id": "palestinian-death-toll-reaches-75-000-gaza",
-   "topic": "world",
-   "source": "CityNews Edmonton",
-   "time": "28 Dec",
-   "url": "https://edmonton.citynews.ca/2026/12/28/palestinian-death-toll-from-the-israel-hamas-war-has-reached-75000-gazas-health-ministry-says/",
-   "headline": "Palestinian death toll reaches 75,000 in Gaza amid ongoing Israel-Hamas conflict",
-   "summary": "Israel claims its military actions target Hamas and other militants, citing ceasefire violations such as sporadic attacks, while the death toll in Gaza has climbed to 75,000.",
-   "points": [],
-   "publishedLabel": "28 Dec 2026",
-   "article": [
-    "Israel claims its military actions target Hamas and other militants, citing ceasefire violations such as sporadic attacks, while the death toll in Gaza has climbed to 75,000.",
-    "The Gaza Health Ministry confirmed that the documented death toll from Israel’s military campaign in Gaza since October 2023 has reached 75,000, following the killing of two Palestinians. The ministry stated that the death of nurse Anwar Abu Rayala pushed the total documented fatalities since the start of the conflict in Gaza to 75,000."
-   ],
-   "articleStatus": "ready",
-   "articleOrigin": "generated",
-   "articleUpdatedAt": "2026-12-29T07:20:29+00:00",
-   "articleSources": [
-    {
-     "name": "CityNews Edmonton",
-     "url": "https://edmonton.citynews.ca/2026/12/28/palestinian-death-toll-from-the-israel-hamas-war-has-reached-75000-gazas-health-ministry-says/"
-    },
-    {
-     "name": "The Express Tribune",
-     "url": "https://tribune.com.pk/story/2647848/gaza-death-toll-hits-75000-as-israeli-forces-kill-palestinian-nurse"
-    }
-   ],
-   "location": {
-    "label": "Jerusalem, Israel",
-    "shortLabel": "Israel",
-    "lat": 31.7683,
-    "lng": 35.2137
-   },
-   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798495120.jpg?resize=1920%2C1080&quality=80",
-   "imageAlt": "75,000 Palestinians killed in Israel’s genocidal war on Gaza",
-   "imageCredit": "Al Jazeera English"
-  },
-  {
-   "id": "anthropic-disables-hidden-device-check-test-claude",
-   "topic": "tech",
-   "source": "Interesting Engineering",
-   "time": "29 Dec",
-   "url": "https://interestingengineering.com/ai-robotics/anthropic-removes-hidden-claude-desktop-module-privacy-backlash",
-   "headline": "Anthropic disables hidden device-check test in Claude Desktop amid privacy concerns",
-   "summary": "Anthropic has disabled a device-inspection test in Claude Desktop following privacy backlash, admitting the code exceeded necessary limits for fraud detection.",
-   "points": [],
-   "publishedLabel": "29 Dec 2026",
-   "article": [
-    "Anthropic has disabled a device-inspection test in Claude Desktop following privacy backlash, admitting the code exceeded necessary limits for fraud detection. The device-check test operated from December 15 to December 27, 2026, impacting less than 10% of Free, Pro, Max, and Ultra desktop users. The company has deleted all data collected during the test and removed the inactive code from Claude Desktop.",
-    "Claude Desktop was found to track keystrokes, mouse movements, and antivirus status, raising concerns about potential spyware activity. Anthropic claims the feature was a limited experiment that was shut down after developers discovered the hidden Windows device monitoring."
-   ],
-   "articleStatus": "ready",
-   "articleOrigin": "generated",
-   "articleUpdatedAt": "2026-12-29T07:18:43+00:00",
-   "articleSources": [
-    {
-     "name": "Interesting Engineering",
-     "url": "https://interestingengineering.com/ai-robotics/anthropic-removes-hidden-claude-desktop-module-privacy-backlash"
-    },
-    {
-     "name": "Decrypt",
-     "url": "https://decrypt.co/385700/claude-desktop-spyware-keystrokes-scan-pc-anthropic"
-    }
-   ],
-   "location": {
-    "label": "Beijing, China",
-    "shortLabel": "Beijing",
-    "lat": 39.9042,
-    "lng": 116.4074
-   },
-   "image": "https://i.insider.com/6b32825f616bd8d572a46731?width=1200&format=jpeg",
-   "imageAlt": "Anthropic disables hidden device-check test in Claude Desktop amid privacy concerns",
-   "imageCredit": "Business Insider"
-  },
-  {
-   "id": "democrats-vow-quickly-restrain-trump-cuba-once",
-   "topic": "world",
-   "source": "KSTP-TV",
-   "time": "28 Dec",
-   "url": "https://kstp.com/politics/democrats-vow-to-quickly-restrain-trump-on-cuba-once-they-take-power-in-congress/",
-   "headline": "Democrats vow to quickly restrain Trump on Cuba once they take power in Congress",
-   "summary": "Congressional Democrats condemned President Trump’s overnight military strike on Cuba, vowing to limit further action just days before taking control of Congress.",
-   "points": [],
-   "publishedLabel": "28 Dec 2026",
-   "article": [
-    "Congressional Democrats condemned President Trump’s overnight military strike on Cuba, vowing to limit further action just days before taking control of Congress. Schumer and Jeffries criticized the strike as unconsulted and reckless, asserting Congress was not properly informed before the action. Both leaders labeled the strike as 'reckless military adventurism' and pledged to take action to restrain the president. Schumer stated the presidency does not grant a license to wage war at will.",
-    "Incoming Democratic leaders Schumer and Jeffries swiftly condemned Trump’s overnight strike on Cuba, marking a direct clash over presidential power as they prepare to take over Congress. Trump’s described 'precision strike' targeting Cuba’s drone and missile program came shortly after the 119th Congress ended. The 120th Congress will convene on Sunday, Jan. 3, with Democrats in control of both chambers. Schumer denounced the strike as unjustified and reckless in a statement."
-   ],
-   "articleStatus": "ready",
-   "articleOrigin": "generated",
-   "articleUpdatedAt": "2026-12-29T07:27:47+00:00",
-   "articleSources": [
-    {
-     "name": "KSTP-TV",
-     "url": "https://kstp.com/politics/democrats-vow-to-quickly-restrain-trump-on-cuba-once-they-take-power-in-congress/"
-    },
-    {
-     "name": "Time",
-     "url": "https://time.com/article/2026/12/28/can-democrats-stop-trump-from-launching-unauthorized-military-strikes-/"
-    }
-   ],
-   "location": {
-    "label": "Washington, D.C., USA",
-    "shortLabel": "Washington, D.C.",
-    "lat": 38.9072,
-    "lng": -77.0369
-   },
-   "image": "https://toronto.citynews.ca/wp-content/blogs.dir/sites/10/2026/12/a0012e6aefbf04b052f58e4f5b0d49fae344accaa00553239f0b1ab1461a80db-1.jpg",
-   "imageAlt": "Democrats vow to quickly restrain Trump on Cuba once they take power in Congress",
-   "imageCredit": "CityNews Toronto"
-  },
-  {
-   "id": "trump-warns-chip-restrictions-lead-chinese-invasion",
-   "topic": "world",
-   "source": "The Express Tribune",
-   "time": "28 Dec",
-   "url": "https://tribune.com.pk/story/2647844/trump-calls-taiwan-part-of-china-in-social-media-post",
-   "headline": "Trump warns new chip restrictions could lead to Chinese invasion of Taiwan and World War III",
-   "summary": "Trump's post highlighted Taiwan's role in chip manufacturing, noting TSMC's global dominance, while asserting that limiting China's access to chips would provoke a Chinese invasion.",
-   "points": [],
-   "publishedLabel": "28 Dec 2026",
-   "article": [
-    "Trump's post highlighted Taiwan's role in chip manufacturing, noting TSMC's global dominance, while asserting that limiting China's access to chips would provoke a Chinese invasion.",
-    "Trump warned Republican lawmakers that new chip export restrictions could make a Chinese attack on Taiwan inevitable and risk triggering World War III, according to Axios. Trump stated Taiwan is part of China and revealed Beijing could buy American chips beyond Nvidia's Blackwell GPUs, urging an emergency congressional meeting. A message sent to Republican lawmakers during the Christmas holidays accused them of undermining US-China relations through the Export Controls Modernization Act of 2026."
-   ],
-   "articleStatus": "ready",
-   "articleOrigin": "generated",
-   "articleUpdatedAt": "2026-12-29T07:29:14+00:00",
-   "articleSources": [
-    {
-     "name": "The Express Tribune",
-     "url": "https://tribune.com.pk/story/2647844/trump-calls-taiwan-part-of-china-in-social-media-post"
-    },
-    {
-     "name": "Tom's Hardware",
-     "url": "https://www.tomshardware.com/tech-industry/semiconductors/trump-warns-new-chip-export-restrictions-could-spur-china-to-invade-taiwan-trigger-world-war-iii-says-taiwan-is-china-demands-emergency-meeting-with-congress"
-    }
-   ],
-   "location": {
-    "label": "Shenzhen, China",
-    "shortLabel": "Shenzhen",
-    "lat": 22.5431,
-    "lng": 114.0579
-   },
-   "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630,f_auto,q_auto:best/rockcms/2026-08/260813-trump-xi-vsb-2116-6f7641.jpg",
-   "imageAlt": "Trump warns new chip restrictions could lead to Chinese invasion of Taiwan and World War III",
-   "imageCredit": "NBC News"
-  },
-  {
-   "id": "several-dead-powerful-storm-hits-east-coast",
-   "topic": "world",
-   "source": "Washington's Top News (WTOP)",
-   "time": "29 Dec",
-   "url": "https://wtop.com/weather-news/2026/12/powerful-storms-bringing-heavy-rain-snow-to-the-east-and-west-us-coasts/",
-   "headline": "Several dead as powerful storm hits East Coast with rain and snow",
-   "summary": "Two people died in rural Virginia when a tree fell early Monday, and a man in a New York City suburb later died when a tree struck his vehicle, causing a crash.",
-   "points": [],
-   "publishedLabel": "29 Dec 2026",
-   "article": [
-    "Two people died in rural Virginia when a tree fell early Monday, and a man in a New York City suburb later died when a tree struck his vehicle, causing a crash. Heavy snow in the southern Appalachian Mountains left drivers stranded on highways in western Virginia, with reports of long traffic jams and stranded vehicles. Photos and videos showed vehicles stuck in traffic during the early morning, as emergency crews responded to multiple accidents and disabled vehicles.",
-    "Three people died when trees fell during a powerful storm that disrupted travel and left hundreds of thousands without power across the eastern seaboard, with heavy snow, rain, and winds reported. Two people were killed in rural Virginia by a falling tree early Monday, and a man in a New York City suburb died later when a tree hit his car, causing a crash, according to authorities."
-   ],
-   "articleStatus": "ready",
-   "articleOrigin": "generated",
-   "articleUpdatedAt": "2026-12-29T07:29:55+00:00",
-   "articleSources": [
-    {
-     "name": "Washington's Top News (WTOP)",
-     "url": "https://wtop.com/weather-news/2026/12/powerful-storms-bringing-heavy-rain-snow-to-the-east-and-west-us-coasts/"
-    },
-    {
-     "name": "The Guardian",
-     "url": "https://www.theguardian.com/us-news/2026/dec/28/us-weather-storm-rain-snow"
-    }
-   ],
-   "location": {
-    "label": "New York, USA",
-    "shortLabel": "New York",
-    "lat": 40.7128,
-    "lng": -74.006
-   },
-   "featured": false,
-   "image": "https://i.guim.co.uk/img/media/a309ea23e09424b288107208ad143152f8b154fe/270_0_2700_2160/master/2700.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=8a66f24a6cf0f5ec8407f563bfd7f0d0",
-   "imageAlt": "Several dead as powerful storm hits East Coast with rain and snow",
-   "imageCredit": "The Guardian"
-  },
-  {
-   "id": "remittances-somalia",
-   "topic": "world",
-   "source": "American Wire News",
-   "time": "28 Dec",
-   "url": "https://americanwirenews.com/trump-targets-money-transfers-to-somalia-in-fraud-and-terrorism-crackdown/",
-   "headline": "Trump announces plan to ban U.S. money transfers to Somalia citing fraud and terrorism links",
-   "summary": "President Donald Trump plans to target U.S. money transfers to Somalia, accusing them of funding criminals, terrorists, and radical jihadists.",
-   "points": [],
-   "publishedLabel": "28 Dec 2026",
-   "article": [
-    "President Donald Trump plans to target U.S. money transfers to Somalia, accusing them of funding criminals, terrorists, and radical jihadists. Trump announced via Truth Social that he will introduce an executive order to block remittances from the U.S. to Somalia, claiming they fund terrorism and fraud. Trump claims that hundreds of thousands of Somali 'scammers' were brought into the U.S. by Biden and Democrats, looted welfare funds, and sent money back to Somalia to support extremists. Trump alleges that Somali 'scammers' imported by Democrats stole billions in American welfare and redirected funds to Somalia, where they support terrorism and crime.",
-    "Fox News reports that a Treasury investigation and House Oversight probe are examining whether stolen Minnesota welfare funds were diverted to Somalia to benefit al-Shabaab."
-   ],
-   "articleStatus": "ready",
-   "articleOrigin": "generated",
-   "articleUpdatedAt": "2026-12-29T07:30:48+00:00",
-   "articleSources": [
-    {
-     "name": "American Wire News",
-     "url": "https://americanwirenews.com/trump-targets-money-transfers-to-somalia-in-fraud-and-terrorism-crackdown/"
-    },
-    {
-     "name": "Powerline",
-     "url": "https://www.powerlineblog.com/archives/2026/12/no-remittances-for-somalia.php"
-    }
-   ],
-   "location": {
-    "label": "Rochester, Minnesota, USA",
-    "shortLabel": "Minnesota",
-    "lat": 44.0225,
-    "lng": -92.4669
-   },
-   "featured": false,
-   "image": "https://images.euronews.com/articles/stories/10/04/99/19/1200x675_cmsv2_c9e97701-559a-5440-bed2-8152bb8565d9-10049919.jpg",
-   "imageAlt": "Trump plans to ban money transfers from US to Somalia over alleged links to terrorism",
-   "imageCredit": "Euronews"
-  },
-  {
-   "id": "removes-cxmt-pentagons-list-chinese-military-companies",
+   "id": "google-hacker-stole-code-gemini-ai-models",
    "topic": "tech",
    "source": "The Express Tribune",
-   "time": "28 Dec",
-   "url": "https://tribune.com.pk/story/2647855/us-removes-cxmt-from-pentagons-list-of-chinese-military-companies-notice-shows",
-   "headline": "US removes CXMT from Pentagon's list of Chinese military companies, notice shows",
-   "summary": "The U.S. is removing CXMT from a Pentagon blacklist, a move that benefits Beijing's key chipmaker amid ongoing tech restrictions.",
-   "points": [],
-   "publishedLabel": "28 Dec 2026",
-   "article": [
-    "The U.S. is removing CXMT from a Pentagon blacklist, a move that benefits Beijing's key chipmaker amid ongoing tech restrictions. A Federal Register notice on Monday revealed the Pentagon's decision, citing a court ruling that found improper blacklisting of Hesai without due process. The Pentagon stated the removal of CXMT is 'without prejudice', allowing future relisting based on new evidence. CXMT, or ChangXin Memory Technologies, plays a key role in China's effort to develop an independent AI chip supply chain.",
-    "The U.S. Department of Defense has removed ChangXin Memory Technologies from a list of Chinese military companies. The list previously restricted Pentagon contractors from using products containing CXMT memory chips. Starting June 2027, federal contractors will be prohibited from purchasing devices with components from the blacklisted companies."
-   ],
-   "articleStatus": "ready",
-   "articleOrigin": "generated",
-   "articleUpdatedAt": "2026-12-29T07:22:04+00:00",
-   "articleSources": [
-    {
-     "name": "The Express Tribune",
-     "url": "https://tribune.com.pk/story/2647855/us-removes-cxmt-from-pentagons-list-of-chinese-military-companies-notice-shows"
-    },
-    {
-     "name": "Tom's Hardware",
-     "url": "https://www.tomshardware.com/pc-components/dram/us-removes-ban-from-chinas-premiere-memory-chip-maker-to-allow-more-dram-to-flow-to-federal-contractors-cxmt-removed-from-list-of-barred-chinese-military-companies"
-    }
-   ],
-   "location": {
-    "label": "Beijing, China",
-    "shortLabel": "Beijing",
-    "lat": 39.9042,
-    "lng": 116.4074
-   },
-   "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/08/China-now-even-less-likely-to-solve-Apples-memory-crunch.jpg?quality=82&strip=all&resize=1200,628",
-   "imageAlt": "US removes CXMT from Pentagon's list of Chinese military companies, notice shows",
-   "imageCredit": "9to5Mac"
-  },
-  {
-   "id": "eisenkot-faces-trouble-israel-violent-protests",
-   "topic": "world",
-   "source": "CBS News",
-   "time": "28 Dec",
-   "url": "https://www.cbsnews.com/video/eisenkot-faces-trouble-israel-amid-more-violent-protests/",
-   "headline": "Eisenkot faces trouble in Israel amid more violent protests",
-   "summary": "Israeli Prime Minister Gadi Eisenkot pledged firm action following a weekend of violent protests against his administration.",
-   "points": [],
-   "publishedLabel": "28 Dec 2026",
-   "article": [
-    "Israeli Prime Minister Gadi Eisenkot pledged firm action following a weekend of violent protests against his administration. Israel reported killing a top Hezbollah commander in Lebanon during ongoing military operations, according to Leigh Kiniry.",
-    "Anti-government protests in Tel Aviv turned violent last night, with dozens injured, over 100 arrested, and property damaged as crowds clashed with police and set fires and fireworks. Former Prime Minister Benjamin Netanyahu addressed demonstrators via video, urging supporters to remove the current government. An emergency cabinet meeting has been called today to respond to the recent surge in protest violence."
-   ],
-   "articleStatus": "ready",
-   "articleOrigin": "generated",
-   "articleUpdatedAt": "2026-12-29T07:35:20+00:00",
-   "articleSources": [
-    {
-     "name": "CBS News",
-     "url": "https://www.cbsnews.com/video/eisenkot-faces-trouble-israel-amid-more-violent-protests/"
-    },
-    {
-     "name": "Channel 4 News",
-     "url": "https://www.channel4.com/news/anti-government-protests-turn-violent-in-israel"
-    }
-   ],
-   "location": {
-    "label": "Jerusalem, Israel",
-    "shortLabel": "Israel",
-    "lat": 31.7683,
-    "lng": 35.2137
-   },
-   "featured": false,
-   "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/28/388df3e5-e774-48ec-93f2-4600d2f202d6/thumbnail/1200x630/f500ab0a0b4f5ae4d7224a5c45c2eb53/cbsn-fusion-eisenkot-faces-trouble-israel-amid-more-violent-protests-thumbnail.jpg",
-   "imageAlt": "Eisenkot faces trouble in Israel amid more violent protests",
-   "imageCredit": "CBS News"
-  },
-  {
-   "id": "openai-adds-iphone-ipad-app-previews-codex",
-   "topic": "tech",
-   "source": "SiliconANGLE",
    "time": "29 Dec",
-   "url": "https://siliconangle.com/2026/12/28/openais-codex-cloud-adds-support-for-live-app-previews-on-iphones-and-ipads/",
-   "headline": "OpenAI adds live iPhone and iPad app previews to Codex Cloud",
-   "summary": "OpenAI Group PBC announced today that Codex Cloud now supports live app previews on iPhone and iPad devices.",
+   "url": "https://tribune.com.pk/story/2648017/google-says-attacker-stole-code-of-two-gemini-ai-models-in-data-breach",
+   "headline": "Google reports hacker stole code from two Gemini AI models in data breach",
+   "summary": "Google did not specify the extent of the theft or respond immediately to inquiries about the breach.",
    "points": [],
    "publishedLabel": "29 Dec 2026",
    "article": [
-    "OpenAI Group PBC announced today that Codex Cloud now supports live app previews on iPhone and iPad devices. Users can describe an app to ChatGPT on their iPhone, test it in real time, and request edits—all without needing a Mac computer.",
-    "OpenAI has integrated live iPhone and iPad app previews into Codex Cloud, enabling users to describe, test, and modify apps in ChatGPT without a Mac. In a demo, users prompted Codex with 'Add backflips to my iOS game,' which modified Tricks.swift to include a Flip button in the Powderline snowboarding game. If the button is difficult to reach with the thumb, users can ask Codex to reposition it and retry the jump."
+    "Google did not specify the extent of the theft or respond immediately to inquiries about the breach. The incident occurred during a period of multiple attempts by attackers to access or infer AI model code from Google and other major tech firms.",
+    "Google said in a blog post that a rogue actor used a vulnerability involving an employee credential to infiltrate a cloud testing environment and retrieve code on Thursday and Friday. The company did not provide details on the scope of the theft or respond promptly to requests for comment."
    ],
    "articleStatus": "ready",
    "articleOrigin": "generated",
-   "articleUpdatedAt": "2026-12-29T07:24:27+00:00",
+   "articleUpdatedAt": "2026-12-29T20:02:07+00:00",
    "articleSources": [
     {
-     "name": "SiliconANGLE",
-     "url": "https://siliconangle.com/2026/12/28/openais-codex-cloud-adds-support-for-live-app-previews-on-iphones-and-ipads/"
+     "name": "The Express Tribune",
+     "url": "https://tribune.com.pk/story/2648017/google-says-attacker-stole-code-of-two-gemini-ai-models-in-data-breach"
     },
     {
-     "name": "Slashdot",
-     "url": "https://apple.slashdot.org/story/26/12/28/2037241/codex-cloud-lets-you-preview-iphone-apps-without-a-mac?utm_source=rss1.0mainlinkanon&utm_medium=feed"
+     "name": "Dawn",
+     "url": "https://www.dawn.com/news/2054590/google-says-hacker-stole-code-of-two-gemini-ai-models-in-data-breach"
     }
    ],
    "location": {
@@ -720,72 +347,72 @@
     "lat": 37.4419,
     "lng": -122.143
    },
-   "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/codex-cloud-iphone-app-previews.jpg?quality=82&strip=all&resize=1200,628",
-   "imageAlt": "OpenAI adds live iPhone and iPad app previews to Codex Cloud",
-   "imageCredit": "9to5Mac"
-  },
-  {
-   "id": "vodafone-hit-cyberattack-before-christmas",
-   "topic": "tech",
-   "source": "City AM",
-   "time": "28 Dec",
-   "url": "https://www.cityam.com/vodafone-hit-by-cyberattack-days-before-christmas/",
-   "headline": "Vodafone hit by cyberattack days before Christmas",
-   "summary": "Vodafone suffered a cyberattack shortly before Christmas, potentially exposing personal data of thousands of customers.",
-   "points": [],
-   "publishedLabel": "28 Dec 2026",
-   "article": [
-    "Vodafone suffered a cyberattack shortly before Christmas, potentially exposing personal data of thousands of customers. Vodafone issued a customer alert on Sunday, stating it discovered a system breach on 22 December, five days after initial detection. The company confirmed unauthorized access by a third party and immediately shut down the compromised systems to stop further data theft. Only fewer than 25,000 customers are believed to have been impacted, with each affected individual contacted separately and data access varying per case.",
-    "Vodafone is among the UK’s latest companies to face a cyberattack, with a breach on 22 December affecting only limited parts of its systems and exposing limited customer data. The FTSE 100 company, with 30 million customers, reported that the December 22 breach compromised only limited information about some customers."
-   ],
-   "articleStatus": "ready",
-   "articleOrigin": "generated",
-   "articleUpdatedAt": "2026-12-29T07:27:06+00:00",
-   "articleSources": [
-    {
-     "name": "City AM",
-     "url": "https://www.cityam.com/vodafone-hit-by-cyberattack-days-before-christmas/"
-    },
-    {
-     "name": "The Guardian",
-     "url": "https://www.theguardian.com/business/2026/dec/27/vodafone-says-limited-information-about-some-customers-affected-by-cyber-attack"
-    }
-   ],
-   "location": {
-    "label": "City of London, UK",
-    "shortLabel": "City of London",
-    "lat": 51.5142,
-    "lng": -0.0886
-   },
-   "image": "https://i.guim.co.uk/img/media/226b55bd09ada7567f518c514f893ec0bf561438/508_76_4072_3258/master/4072.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=0e1ec009538ebfc72a0ecb4e15efe79a",
-   "imageAlt": "Vodafone hit by cyberattack days before Christmas",
+   "image": "https://i.guim.co.uk/img/media/82c6f54c2122e4ef8aa03af395d78ddc07bbd4dc/180_0_6830_5464/master/6830.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=e256b9ec089220871e07c902e0bc1e41",
+   "imageAlt": "Google reports hacker stole code from two Gemini AI models in data breach",
    "imageCredit": "The Guardian"
   },
   {
-   "id": "trump-fed-real-enemy-washington",
+   "id": "russia-ukraine-exchange-1-400-prisoners-war",
    "topic": "world",
-   "source": "Armstrong Economics",
+   "source": "The Express Tribune",
    "time": "29 Dec",
-   "url": "https://www.armstrongeconomics.com/armstrongeconomics101/economics/trump-the-fed-the-real-enemy-in-washington/",
-   "headline": "Trump, the Fed, & the Real Enemy in Washington",
-   "summary": "Trump is criticizing the Federal Reserve, arguing the U.S. should have the world’s lowest interest rates.",
+   "url": "https://tribune.com.pk/story/2648018/trump-says-russia-ukraine-to-exchange-1400-prisoners-of-war-ahead-of-new-year",
+   "headline": "Russia and Ukraine to exchange 1,400 prisoners of war ahead of New Year",
+   "summary": "President Trump announced that Russia and Ukraine will exchange 1,400 prisoners of war in Belarus, concluding the largest swap of the war ahead of the New Year.",
    "points": [],
    "publishedLabel": "29 Dec 2026",
    "article": [
-    "Trump is criticizing the Federal Reserve, arguing the U.S. should have the world’s lowest interest rates. On Sunday, Trump posted on Truth Social, claiming the Federal Reserve, not foreign powers, is the U.S.'s most dangerous adversary. He highlights that $1.05 trillion was spent on interest in fiscal 2026—more than the $965 billion spent on national defense. Yet Trump misidentifies the root issue: the problem lies in Washington, where the national debt was created.",
-    "Wall Street has ignored his criticism, and Democrats have pledged to resist any efforts by Trump to influence Fed policy."
+    "President Trump announced that Russia and Ukraine will exchange 1,400 prisoners of war in Belarus, concluding the largest swap of the war ahead of the New Year. Trump posted on Truth Social that both sides will release 700 prisoners by December 30–31, under an agreement negotiated in Abu Dhabi. The prisoner swap is expected to complete in time for the New Year, with Trump calling it the largest exchange of prisoners during the war. Trump described the swap as a hopeful sign of diplomacy, noting that thousands of families will be reunited during the holiday season.",
+    "Russia and Ukraine plan to exchange hundreds of prisoners this week, according to a top Ukrainian official, despite ongoing military strikes and the upcoming ceasefire. Ukrainian parliamentary leader Davyd Arakhamia confirmed that negotiators have finalized a list of prisoners to be exchanged. Ukraine will receive 700 prisoners in the exchange, as per Arakhamia’s announcement."
    ],
    "articleStatus": "ready",
    "articleOrigin": "generated",
-   "articleUpdatedAt": "2026-12-29T07:36:32+00:00",
+   "articleUpdatedAt": "2026-12-29T20:06:53+00:00",
    "articleSources": [
     {
-     "name": "Armstrong Economics",
-     "url": "https://www.armstrongeconomics.com/armstrongeconomics101/economics/trump-the-fed-the-real-enemy-in-washington/"
+     "name": "The Express Tribune",
+     "url": "https://tribune.com.pk/story/2648018/trump-says-russia-ukraine-to-exchange-1400-prisoners-of-war-ahead-of-new-year"
     },
     {
-     "name": "MarketWatch",
-     "url": "https://www.marketwatch.com/story/trump-calls-the-fed-americas-biggest-enemy-heres-why-and-why-he-cant-stop-rate-hikes-4ae8f598?mod=mw_rss_topstories"
+     "name": "Fox News",
+     "url": "https://www.foxnews.com/world/russia-ukraine-swap-hundreds-prisoners-despite-unease-before-next-ceasefire"
+    }
+   ],
+   "location": {
+    "label": "Kyiv, Ukraine",
+    "shortLabel": "Ukraine",
+    "lat": 50.4501,
+    "lng": 30.5234
+   },
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b328a97-1798474391.jpg?resize=1920%2C1440",
+   "imageAlt": "Russian attacks kill three in Ukraine’s Zaporizhzhia before prisoner swap",
+   "imageCredit": "Al Jazeera English"
+  },
+  {
+   "id": "faces-criticism-un-cuba-strike-security-council",
+   "topic": "world",
+   "source": "KSTP-TV",
+   "time": "29 Dec",
+   "url": "https://kstp.com/ap-top-news/ap-top-news-general/the-latest-us-faces-criticism-at-un-over-cuba-strike-but-security-council-takes-no-action/",
+   "headline": "The Latest: US faces criticism at UN over Cuba strike but Security Council takes no action",
+   "summary": "The UN Security Council concluded an emergency session without taking action, with several members condemning the strike as a breach of international law.",
+   "points": [],
+   "publishedLabel": "29 Dec 2026",
+   "article": [
+    "The UN Security Council concluded an emergency session without taking action, with several members condemning the strike as a breach of international law. No action was taken due to the U.S. holding a veto power among the five permanent Security Council members. President Donald Trump has not ruled out further attacks, justifying the predawn strikes by claiming a missile and drone program posed a 'direct threat'—a claim lacking evidence.",
+    "The UN Security Council is convening an emergency session Tuesday, initiated by Russia and China, to assess the U.S. military actions in Cuba. International backlash is rising over President Trump’s decision to launch the operation, which targeted a military site and naval shipyard in Havana."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-29T20:08:55+00:00",
+   "articleSources": [
+    {
+     "name": "KSTP-TV",
+     "url": "https://kstp.com/ap-top-news/ap-top-news-general/the-latest-us-faces-criticism-at-un-over-cuba-strike-but-security-council-takes-no-action/"
+    },
+    {
+     "name": "The Hill",
+     "url": "https://thehill.com/policy/international/6305490-watch-live-un-security-council-emergency-meeting-us-cuba-strikes/"
     }
    ],
    "location": {
@@ -794,74 +421,109 @@
     "lat": 55.7558,
     "lng": 37.6173
    },
-   "featured": false,
-   "image": "https://images.euronews.com/articles/stories/10/05/03/05/1200x675_cmsv2_590d51c4-9a7e-5b7f-936a-a99c79b0401c-10050305.jpg",
-   "imageAlt": "Trump calls Federal Reserve the 'biggest' enemy of the US, ahead of China and Russia, as he demands rate cuts",
-   "imageCredit": "Euronews"
+   "image": "https://i.guim.co.uk/img/media/00975ea721dd2abb05630c01148a683f76d5c8c3/237_0_6827_5464/master/6827.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=877955bb18f10399b408702fe2050568",
+   "imageAlt": "The Latest: US faces criticism at UN over Cuba strike but Security Council takes no action",
+   "imageCredit": "The Guardian"
   },
   {
-   "id": "rubio-defends-cuba-strikes",
+   "id": "un-holds-emergency-meeting-u-attack-cuba",
    "topic": "world",
-   "source": "Political Wire",
-   "time": "28 Dec",
-   "url": "https://politicalwire.com/2026/12/28/rubio-defends-cuba-strikes/",
-   "headline": "Rubio Defends Cuba Strikes",
-   "summary": "Rubio stated the president has both the power and obligation to protect national security from threats to U.S. interests.",
+   "source": "CityNews Edmonton",
+   "time": "29 Dec",
+   "url": "https://edmonton.citynews.ca/2026/12/29/un-holds-emergency-meeting-over-us-attack-on-cuba/",
+   "headline": "UN holds emergency meeting over U.S. attack on Cuba",
+   "summary": "On Monday, the U.S. conducted predawn airstrikes on a Cuban naval shipyard following months of threats against its government.",
    "points": [],
-   "publishedLabel": "28 Dec 2026",
+   "publishedLabel": "29 Dec 2026",
    "article": [
-    "Rubio stated the president has both the power and obligation to protect national security from threats to U.S. interests.",
-    "Rubio claimed the military strike on Cuba was essential to counter the Communist regime’s perceived existential threat to American security. At a Mar-a-Lago press conference, Rubio said the president has a duty to defend the nation from threats to its national interest or security during the early-morning strike. Trump declared the limited strike a victory, claiming Cuban threatening munitions had been destroyed. Rubio emphasized that a totalitarian regime 90 miles from the U.S. presents a direct national security risk."
+    "On Monday, the U.S. conducted predawn airstrikes on a Cuban naval shipyard following months of threats against its government. President Donald Trump asserted the strikes targeted Cuba’s drone and missile capabilities, prompting Cuba to cut diplomatic ties and expel U.S. diplomats from Havana. The UN Security Council convened an emergency session Tuesday morning at Cuba’s request. Cuba’s U.N. ambassador denounced the U.S. strikes as a violation of international law and claimed they were unjustified.",
+    "The UN Security Council is scheduled to hold an emergency meeting on Tuesday regarding U.S. military strikes against Cuba launched Monday morning, NewsNation reports."
    ],
    "articleStatus": "ready",
    "articleOrigin": "generated",
-   "articleUpdatedAt": "2026-12-29T07:38:08+00:00",
+   "articleUpdatedAt": "2026-12-29T20:10:22+00:00",
    "articleSources": [
     {
-     "name": "Political Wire",
-     "url": "https://politicalwire.com/2026/12/28/rubio-defends-cuba-strikes/"
+     "name": "CityNews Edmonton",
+     "url": "https://edmonton.citynews.ca/2026/12/29/un-holds-emergency-meeting-over-us-attack-on-cuba/"
     },
     {
-     "name": "Politico",
-     "url": "https://www.politico.com/live-updates/2026/12/28/congress/rubio-defends-us-strikes-in-cuba-01228399"
+     "name": "Political Wire",
+     "url": "https://politicalwire.com/2026/12/29/un-to-hold-emergency-meeting-on-cuba/"
     }
    ],
    "location": {
-    "label": "Washington, D.C., USA",
-    "shortLabel": "Washington, D.C.",
-    "lat": 38.9072,
-    "lng": -77.0369
+    "label": "Moscow, Russia",
+    "shortLabel": "Russia",
+    "lat": 55.7558,
+    "lng": 37.6173
    },
-   "featured": false,
-   "image": "https://politicalwire.com/wp-content/uploads/pw-social-cards/2029606-e08365b8.png",
-   "imageAlt": "Rubio Defends Cuba Strikes",
-   "imageCredit": "Political Wire"
+   "image": "https://winnipeg.citynews.ca/wp-content/blogs.dir/sites/13/2026/12/cf86be94efcd1843a1d0fb9ef742024679b7ac2bf2eacfdf02de70382055d612.jpg",
+   "imageAlt": "UN holds emergency meeting over U.S. attack on Cuba",
+   "imageCredit": "CityNews - Winnipeg"
   },
   {
-   "id": "haley-stevens-defends-trumps-cuba-strikes",
-   "topic": "world",
-   "source": "Political Wire",
-   "time": "28 Dec",
-   "url": "https://politicalwire.com/2026/12/28/haley-stevens-defends-trumps-cuba-strikes/",
-   "headline": "Haley Stevens Defends Trump’s Cuba Strikes",
-   "summary": "Stevens stated the U.S. cannot tolerate Cuba storing or developing military equipment, including drones, that threaten American shores 90 miles away.",
+   "id": "andy-burnham-responds-military-action-cuba-trump",
+   "topic": "uk",
+   "source": "GB News",
+   "time": "29 Dec",
+   "url": "https://www.gbnews.com/politics/andy-burnham-donald-trump-us-strikes-cuba",
+   "headline": "Andy Burnham responds to US military action in Cuba after Trump authorises strikes",
+   "summary": "Burnham said the UK is focusing on de-escalation and diplomacy, maintaining contact with the US and international partners.",
    "points": [],
-   "publishedLabel": "28 Dec 2026",
+   "publishedLabel": "29 Dec 2026",
    "article": [
-    "Stevens stated the U.S. cannot tolerate Cuba storing or developing military equipment, including drones, that threaten American shores 90 miles away. She emphasized that while China supports Cuba, she calls for immediate Cuban disarmament and a stand-down of military activities.",
-    "She reiterated that the U.S. cannot accept Cuba’s expansion of military capabilities, including drones, that could threaten American shores 90 miles away. Stevens noted China’s support for Cuba, but stressed her call for immediate disarming and de-escalation of Cuban military actions."
+    "Burnham said the UK is focusing on de-escalation and diplomacy, maintaining contact with the US and international partners. Despite no prior direct comment, Downing Street expressed concern after Trump green-lit strikes on Havana, with Burnham now addressing the issue publicly.",
+    "MPs have urged Andy Burnham to condemn Donald Trump’s strike on Cuba, which involved 32 US bombs targeting Cuban drone and missile facilities. Trump claimed the strike eliminated all offensive weapons in Cuba, calling the socialist regime a 'national security threat'. Cuba maintains it poses no threat to the US or any other nation. The US action has drawn international criticism, with EU nations expressing concern and China, Russia, Brazil, and Mexico supporting Cuba."
    ],
    "articleStatus": "ready",
    "articleOrigin": "generated",
-   "articleUpdatedAt": "2026-12-29T07:39:57+00:00",
+   "articleUpdatedAt": "2026-12-29T20:01:05+00:00",
    "articleSources": [
     {
-     "name": "Political Wire",
-     "url": "https://politicalwire.com/2026/12/28/haley-stevens-defends-trumps-cuba-strikes/"
+     "name": "GB News",
+     "url": "https://www.gbnews.com/politics/andy-burnham-donald-trump-us-strikes-cuba"
     },
     {
-     "name": "Politico",
-     "url": "https://www.politico.com/live-updates/2026/12/28/congress/haley-stevens-donald-trump-cuba-strikes-01228766"
+     "name": "HuffPost UK",
+     "url": "https://www.huffingtonpost.co.uk/entry/andy-burnham-cuba-donald-trump_uk_6b323648e4b01dd576d75ead"
+    }
+   ],
+   "location": {
+    "label": "Mexico City, Mexico",
+    "shortLabel": "Mexico",
+    "lat": 19.4326,
+    "lng": -99.1332
+   },
+   "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/20f2/live/386033c0-0381-11f2-b462-6bbda1ac84cb.jpg",
+   "imageAlt": "Prime Minister Andy Burnham speaking",
+   "imageCredit": "BBC News"
+  },
+  {
+   "id": "trump-warns-chip-restrictions-lead-chinese-invasion",
+   "topic": "world",
+   "source": "MyNorthwest",
+   "time": "29 Dec",
+   "url": "https://mynorthwest.com/world/taiwan-pushes-back-against-trumps-repeated-suggestions-the-island-is-part-of-china/4316724",
+   "headline": "Trump's comments on Taiwan's status raise concerns in Taiwan and prompt U.S. policy scrutiny",
+   "summary": "Taiwan rejected U.S. President Donald Trump’s repeated claims that the island is part of China, calling them 'wrongful remarks' that undermine its global semiconductor leadership.",
+   "points": [],
+   "publishedLabel": "29 Dec 2026",
+   "article": [
+    "Taiwan rejected U.S. President Donald Trump’s repeated claims that the island is part of China, calling them 'wrongful remarks' that undermine its global semiconductor leadership. Taiwan’s Foreign Ministry emphasized a committed 'symbiotic relationship' with the U.S., following remarks by Foreign Minister Lin Chia-Lung that highlighted America’s AI ambitions requiring Taiwan’s role. Trump posted on social media that 'almost all chips are made in China (Taiwan!)' during a critique of an export control bill, sparking concerns about a potential shift in U.S. policy.",
+    "Trump made the comment in a social media post criticizing a bill that would restrict China’s access to advanced AI chips, raising questions about a possible change in U.S. policy toward Taiwan. Trump described Taiwan as part of China in a Truth Social post, contradicting the U.S. government’s longstanding neutral stance on the island’s sovereignty. Under the U.S. 'One China' policy, Washington maintains no official position on Taiwan’s sovereignty but continues close unofficial relations with the island."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-29T20:11:20+00:00",
+   "articleSources": [
+    {
+     "name": "MyNorthwest",
+     "url": "https://mynorthwest.com/world/taiwan-pushes-back-against-trumps-repeated-suggestions-the-island-is-part-of-china/4316724"
+    },
+    {
+     "name": "Dawn",
+     "url": "https://www.dawn.com/news/2054546/trumps-remarks-raise-concerns-in-taiwan-over-us-policy-shift"
     }
    ],
    "location": {
@@ -870,115 +532,453 @@
     "lat": 39.9042,
     "lng": 116.4074
    },
-   "featured": false,
-   "image": "https://i.dailymail.com/1s/2026/12/29/05/113319729-0-image-m-30_1798522773472.jpg",
-   "imageAlt": "Haley Stevens Defends Trump’s Cuba Strikes",
-   "imageCredit": "Daily Mail"
+   "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630,f_auto,q_auto:best/rockcms/2026-08/260813-trump-xi-vsb-2116-6f7641.jpg",
+   "imageAlt": "Trump warns new chip restrictions could lead to Chinese invasion of Taiwan and World War III",
+   "imageCredit": "NBC News"
   },
   {
-   "id": "labour-mps-hit-donald-trumps-unprovoked-illegal",
-   "topic": "uk",
-   "source": "GB News",
-   "time": "28 Dec",
-   "url": "https://www.gbnews.com/politics/cuba-labour-mps-hit-out-donald-trump-unprovoked-illegal-attack",
-   "headline": "Labour MPs hit out at Donald Trump's 'unprovoked and illegal' attack on Cuba as they urge Andy Burnham to 'sho",
-   "summary": "Labour MPs have criticized Donald Trump for an 'unprovoked and illegal' strike on Cuba, calling for Andy Burnham to show solidarity.",
-   "points": [],
-   "publishedLabel": "28 Dec 2026",
-   "article": [
-    "Labour MPs have criticized Donald Trump for an 'unprovoked and illegal' strike on Cuba, calling for Andy Burnham to show solidarity. Labour MPs are urging Andy Burnham to stand with Cuba after Trump announced a military strike to eliminate its drone and missile program.",
-    "Senior Labour MPs stated that the Prime Minister should support Cuba’s right to self-determination, calling it a time to show solidarity. Labour MPs warn that Trump may launch an attack on Cuba before the Democrats take control of Congress on January 3."
-   ],
-   "articleStatus": "ready",
-   "articleOrigin": "generated",
-   "articleUpdatedAt": "2026-12-29T07:25:40+00:00",
-   "articleSources": [
-    {
-     "name": "GB News",
-     "url": "https://www.gbnews.com/politics/cuba-labour-mps-hit-out-donald-trump-unprovoked-illegal-attack"
-    },
-    {
-     "name": "Powerline",
-     "url": "https://www.powerlineblog.com/archives/2026/12/solidarity-with-cuban-communists.php"
-    }
-   ],
-   "location": {
-    "label": "Bradford, West Yorkshire, UK",
-    "shortLabel": "Bradford",
-    "lat": 53.796,
-    "lng": -1.7594
-   },
-   "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/fd8e/live/31311a10-02be-11f2-8f7a-674c63c71558.jpg",
-   "imageAlt": "Prime Minister Andy Burnham",
-   "imageCredit": "BBC News"
-  },
-  {
-   "id": "climate-change-amplified-extreme-weather-events-studied",
-   "topic": "science",
-   "source": "Mongabay",
+   "id": "democrats-want-stop-trumps-cuba-strikes-war",
+   "topic": "world",
+   "source": "Mother Jones",
    "time": "29 Dec",
-   "url": "https://news.mongabay.com/short-article/2026/12/climate-change-amplified-most-extreme-weather-events-studied-in-2026/",
-   "headline": "Climate change amplified most extreme weather events studied in 2026",
-   "summary": "World Weather Attribution released a report today confirming climate change's role in amplifying extreme weather during that year.",
+   "url": "https://www.motherjones.com/politics/2026/12/democrats-want-to-stop-trumps-cuba-strikes-the-war-powers-act-wont-help/",
+   "headline": "Democrats Want to Stop Trump’s Cuba Strikes. The War Powers Act Won’t Help.",
+   "summary": "However, as noted in March after Trump’s strikes on Iran, Congress lacks real power to stop the president, as he can veto such resolutions, requiring a two-thirds majority to override.",
    "points": [],
    "publishedLabel": "29 Dec 2026",
    "article": [
-    "World Weather Attribution released a report today confirming climate change's role in amplifying extreme weather during that year. 2026 was among the four warmest years on record, with global temperatures rising to unprecedented levels. November saw the first month in history when the average global temperature exceeded 2°C above pre-industrial levels.",
-    "Global populations faced deadly heatwaves, wildfires, and floods in 2026, with the death toll from extreme weather already reaching the high tens of thousands. The death toll is likely much higher than current estimates, and scientists warn that 2027 could be even hotter, underscoring the urgent need to reduce emissions."
+    "However, as noted in March after Trump’s strikes on Iran, Congress lacks real power to stop the president, as he can veto such resolutions, requiring a two-thirds majority to override. Some Republicans, including Senators Bill Cassidy and Rand Paul, have expressed opposition to Trump’s Cuba military actions.",
+    "House Democrats will take initial steps in the first days of their new majority to limit President Trump’s ability to conduct further military operations in Cuba, according to presumptive Speaker Hakeem Jeffries. Jeffries announced that House Democrats will introduce a war powers resolution next week to ban military hostilities in Cuba while maintaining commitments to end the conflict in the Middle East. This marks the first official action by House Democratic leadership following Trump’s military strikes on Cuba, which he claims are in response to allegations that Cuba is stockpiling weapons. Previously, House Democrats had considered a vote to end the war in Iran during their first 100 days in control of the chamber."
    ],
    "articleStatus": "ready",
    "articleOrigin": "generated",
-   "articleUpdatedAt": "2026-12-29T07:13:51+00:00",
+   "articleUpdatedAt": "2026-12-29T20:13:03+00:00",
    "articleSources": [
     {
-     "name": "Mongabay",
-     "url": "https://news.mongabay.com/short-article/2026/12/climate-change-amplified-most-extreme-weather-events-studied-in-2026/"
+     "name": "Mother Jones",
+     "url": "https://www.motherjones.com/politics/2026/12/democrats-want-to-stop-trumps-cuba-strikes-the-war-powers-act-wont-help/"
     },
     {
-     "name": "The Guardian",
-     "url": "https://www.theguardian.com/world/2026/nov/14/fires-heat-floods-extreme-weather-2026"
-    }
-   ],
-   "image": "https://i.guim.co.uk/img/media/91a483d5ba6d8f592762c799125eb6366c710585/407_0_2877_2302/master/2877.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=83e01869ef06662dedf7f058f1489eb1",
-   "imageAlt": "Climate change amplified most extreme weather events studied in 2026",
-   "imageCredit": "The Guardian"
-  },
-  {
-   "id": "millions-take-these-common-medications-researchers-warn",
-   "topic": "science",
-   "source": "American Wire News",
-   "time": "28 Dec",
-   "url": "https://americanwirenews.com/millions-take-these-common-medications-but-researchers-warn-of-potential-heart-risks/",
-   "headline": "Millions take these common medications, but researchers warn of potential heart risks",
-   "summary": "Researchers analyzed data from 10.5 million adults aged 40 and older over an eight-year period, published in the Canadian Medical Association Journal.",
-   "points": [],
-   "publishedLabel": "28 Dec 2026",
-   "article": [
-    "Researchers analyzed data from 10.5 million adults aged 40 and older over an eight-year period, published in the Canadian Medical Association Journal. Those with high long-term use had a 65% higher risk of atrial fibrillation compared to low users, though experts in Taiwan consider a 6% increase minimal.",
-    "Drugs with anticholinergic effects, used for conditions like allergies, motion sickness, and depression, were the focus of the research. Individuals taking five or more prescription drugs long-term faced a 65% increased risk of atrial fibrillation, according to the study findings."
-   ],
-   "articleStatus": "ready",
-   "articleOrigin": "generated",
-   "articleUpdatedAt": "2026-12-29T07:26:30+00:00",
-   "articleSources": [
-    {
-     "name": "American Wire News",
-     "url": "https://americanwirenews.com/millions-take-these-common-medications-but-researchers-warn-of-potential-heart-risks/"
-    },
-    {
-     "name": "Fox News",
-     "url": "https://www.foxnews.com/health/common-medications-could-quietly-trigger-stroke-causing-heart-condition-experts-warn"
+     "name": "Politico",
+     "url": "https://www.politico.com/live-updates/2026/12/28/congress/cuba-war-powers-vote-01228822"
     }
    ],
    "location": {
-    "label": "Taipei, Taiwan",
-    "shortLabel": "Taiwan",
-    "lat": 25.033,
-    "lng": 121.5654
+    "label": "Tehran, Iran",
+    "shortLabel": "Iran",
+    "lat": 35.6892,
+    "lng": 51.389
    },
-   "image": "https://static.foxnews.com/foxnews.com/content/uploads/2026/11/woman-taking-medication.jpg",
-   "imageAlt": "Use of anticholinergic drugs may raise atrial fibrillation risk, new study finds",
-   "imageCredit": "Fox News"
+   "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/e046/live/4a9dc1c0-0326-11f2-a1dd-dbf9f6fdb878.jpg",
+   "imageAlt": "Schumer in glasses, blue suit jacket, red tie",
+   "imageCredit": "BBC News"
+  },
+  {
+   "id": "dozens-polymarket-accounts-placed-bets-strike-cuba",
+   "topic": "world",
+   "source": "The Guardian",
+   "time": "29 Dec",
+   "url": "https://www.theguardian.com/world/2026/dec/29/polymarket-bets-us-attack-cuba",
+   "headline": "Dozens of Polymarket accounts placed bets on US strike on Cuba hours before military action",
+   "summary": "An analytics firm reported that 61 newly created Polymarket accounts placed $17,000 in bets on a U.S. strike against Cuba, raising insider trading concerns.",
+   "points": [],
+   "publishedLabel": "29 Dec 2026",
+   "article": [
+    "An analytics firm reported that 61 newly created Polymarket accounts placed $17,000 in bets on a U.S. strike against Cuba, raising insider trading concerns. Sixty-one new Polymarket accounts placed bets totaling $17,000 within an hour of creation, standing to gain $143,000 as of early Monday, according to BetInt.",
+    "Dozens of Polymarket users stood to earn large payouts from the U.S. strike on Cuba, sparking concerns about financial exploitation of military secrets. A research team found 61 newly created Polymarket accounts that placed wagers on a U.S. military action against Cuba, citing analytics firm Betting Intelligence."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-29T20:13:28+00:00",
+   "articleSources": [
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/world/2026/dec/29/polymarket-bets-us-attack-cuba"
+    },
+    {
+     "name": "BizPac Review",
+     "url": "https://www.bizpacreview.com/2026/12/28/polymarket-users-cash-in-on-cuba-strikes-as-concerns-over-military-secrets-mount-1673012/"
+    }
+   ],
+   "location": {
+    "label": "Washington, D.C., USA",
+    "shortLabel": "Washington, D.C.",
+    "lat": 38.9072,
+    "lng": -77.0369
+   },
+   "image": "https://i.guim.co.uk/img/media/ce270d27341cd4286aaad1c26af16e1b99eaf892/307_0_3154_2524/master/3154.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=a41ab817caaa4df7e1bdd30d19a70204",
+   "imageAlt": "Dozens of Polymarket accounts placed bets on US strike on Cuba hours before military action",
+   "imageCredit": "The Guardian"
+  },
+  {
+   "id": "scoop-vance-meets-israeli-security-chief-trump",
+   "topic": "world",
+   "source": "Axios",
+   "time": "29 Dec",
+   "url": "https://www.axios.com/2026/12/29/vance-iran-war-meeting-israel",
+   "headline": "Scoop: Vance meets Israeli security chief as Trump weighs next move in Iran",
+   "summary": "President Trump is still evaluating whether to resume major combat operations in Iran within the next few weeks, according to U.S. sources.",
+   "points": [],
+   "publishedLabel": "29 Dec 2026",
+   "article": [
+    "President Trump is still evaluating whether to resume major combat operations in Iran within the next few weeks, according to U.S. sources. Trump previously stated that Iran is in a weakened state and he is not rushing to take action. Trump and Israeli Prime Minister Gadi Eisenkot agreed last week to hold strategic talks on Iran during their meeting at Mar-a-Lago.",
+    "A source familiar with the meeting confirmed to JNS that the meeting will occur on Tuesday. The meeting is expected to take place in Cincinnati, where Vance has a residence, with U.S. special envoy Steve Witkoff also reportedly attending. The meeting follows a prior meeting between Israeli Prime Minister Gadi Eisenkot and President Donald Trump at Mar-a-Lago in December."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-29T20:13:55+00:00",
+   "articleSources": [
+    {
+     "name": "Axios",
+     "url": "https://www.axios.com/2026/12/29/vance-iran-war-meeting-israel"
+    },
+    {
+     "name": "Jewish News Syndicate",
+     "url": "https://www.jns.org/news/u-s-news/vance-to-meet-with-head-of-israeli-national-security-council"
+    }
+   ],
+   "location": {
+    "label": "Jerusalem, Israel",
+    "shortLabel": "Israel",
+    "lat": 31.7683,
+    "lng": 35.2137
+   },
+   "image": "https://img.haarets.co.il/bs/000001a2-c284-da8c-a9e3-dafed8db0000/7a/7b/ef00a456497cb9bafc85c3a15d17/nitzan-alon-jd-vance.PNG?precrop=982,571,x0,y0&width=1200&height=630&cmsprod",
+   "imageAlt": "Scoop: Vance meets Israeli security chief as Trump weighs next move in Iran",
+   "imageCredit": "Haaretz"
+  },
+  {
+   "id": "russian-strikes-zaporizhzhia-kill-least-five-people",
+   "topic": "world",
+   "source": "KFGO - 790 AM - Fargo",
+   "time": "29 Dec",
+   "url": "https://kfgo.com/2026/12/29/at-least-five-people-killed-in-russian-strikes-on-ukraines-zaporizhzhia-governor-says/",
+   "headline": "Russian strikes on Zaporizhzhia kill at least five people, governor reports",
+   "summary": "Russian forces launched strikes on Zaporizhzhia on Tuesday, killing at least five people, according to regional Governor Mykhailo Semikin on Telegram.",
+   "points": [],
+   "publishedLabel": "29 Dec 2026",
+   "article": [
+    "Russian forces launched strikes on Zaporizhzhia on Tuesday, killing at least five people, according to regional Governor Mykhailo Semikin on Telegram. A morning strike in one district killed three, while a later attack on a dormitory in another district killed two and injured nine. Recent weeks have seen increased Russian attacks on Zaporizhzhia, targeting bridges and energy infrastructure 25 km from the front line.",
+    "At least five people were killed in Russian drone and rocket attacks on Zaporizhhia, as Governor Mykhailo Semikin reported on Tuesday, ahead of a planned holiday ceasefire. Zaporizhzhia, located near the Dnipro river and the front line, has endured intensified Russian bombing over several weeks."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-29T20:14:16+00:00",
+   "articleSources": [
+    {
+     "name": "KFGO - 790 AM - Fargo",
+     "url": "https://kfgo.com/2026/12/29/at-least-five-people-killed-in-russian-strikes-on-ukraines-zaporizhzhia-governor-says/"
+    },
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/en/europe/20261229-russian-drone-strikes-ukraine-zaporizhzhia-kill-3-ahead-planned-holiday-ceasefire"
+    }
+   ],
+   "location": {
+    "label": "Kyiv, Ukraine",
+    "shortLabel": "Ukraine",
+    "lat": 50.4501,
+    "lng": 30.5234
+   },
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798562665.jpg?resize=1920%2C1080&quality=80",
+   "imageAlt": "Russian attack on Ukraine kills three people",
+   "imageCredit": "Al Jazeera English"
+  },
+  {
+   "id": "ed-miliband-cannot-support-trump-military-action",
+   "topic": "uk",
+   "source": "HuffPost UK",
+   "time": "29 Dec",
+   "url": "https://www.huffingtonpost.co.uk/entry/ed-miliband-trump-cuba-military_uk_6b336fe1e4b08ac84096416d",
+   "headline": "Ed Miliband Says UK Cannot Support Trump Military Action Against Cuba",
+   "summary": "Miliband said Britain has not seen evidence justifying the military action under international law.",
+   "points": [],
+   "publishedLabel": "29 Dec 2026",
+   "article": [
+    "Miliband said Britain has not seen evidence justifying the military action under international law. Miliband emphasized that Cuba’s issues cannot be resolved militarily and called for diplomacy and de-escalation. Trump announced a precision strike on Cuba targeting multiple sites, claiming to neutralize a perceived threat to the US.",
+    "The UK ‘can’t support’ US strikes on Cuba, Miliband says, following the US attack on a naval shipyard in Havana. Miliband said the UK has not seen evidence justifying the military action in international law and thus cannot support it as a government, adding that economic and political reform in Cuba is needed. Miliband reiterated that Cuba’s problems are not military solutions and stressed the need for de-escalation, diplomacy, and dialogue."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-29T20:09:22+00:00",
+   "articleSources": [
+    {
+     "name": "HuffPost UK",
+     "url": "https://www.huffingtonpost.co.uk/entry/ed-miliband-trump-cuba-military_uk_6b336fe1e4b08ac84096416d"
+    },
+    {
+     "name": "City AM",
+     "url": "https://www.cityam.com/uk-cant-support-us-strikes-on-cuba-miliband-says/"
+    }
+   ],
+   "location": {
+    "label": "London, UK",
+    "shortLabel": "London",
+    "lat": 51.5072,
+    "lng": -0.1276
+   },
+   "image": "https://i.guim.co.uk/img/media/afbd4fb6d79b25012c38410fd4039c8aa54e6ba4/320_0_1350_1080/master/1350.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=e5a38c361a4098e0a56256ba6cf04424",
+   "imageAlt": "Ed Miliband Says UK Cannot Support Trump Military Action Against Cuba",
+   "imageCredit": "The Guardian"
+  },
+  {
+   "id": "cuba-strikes-trump-again-seeks-assert-dominance",
+   "topic": "world",
+   "source": "KSTP-TV",
+   "time": "29 Dec",
+   "url": "https://kstp.com/ap-top-news/ap-top-news-international/with-cuba-strikes-trump-again-seeks-to-assert-dominance-over-the-western-hemisphere/",
+   "headline": "With Cuba strikes, Trump again seeks to assert dominance over the Western Hemisphere",
+   "summary": "Trump invoked a 'Donroe Doctrine'—a rebranded version of the Monroe Doctrine—after Maduro’s capture in 2026, and announced strikes on a Cuban naval facility in a move to assert U.S. dominance in the Western Hemisphere.",
+   "points": [],
+   "publishedLabel": "29 Dec 2026",
+   "article": [
+    "Trump invoked a 'Donroe Doctrine'—a rebranded version of the Monroe Doctrine—after Maduro’s capture in 2026, and announced strikes on a Cuban naval facility in a move to assert U.S. dominance in the Western Hemisphere.",
+    "Leaders from Canada, Mexico, and Brazil condemned the U.S. airstrikes on Cuba, while Trump received support from Latin American allies like Argentina and Colombia. The U.S. strikes on Cuba have deepened divisions across the Western Hemisphere, with some nations aligning with the U.S. and others opposing its aggressive posture."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-29T20:15:37+00:00",
+   "articleSources": [
+    {
+     "name": "KSTP-TV",
+     "url": "https://kstp.com/ap-top-news/ap-top-news-international/with-cuba-strikes-trump-again-seeks-to-assert-dominance-over-the-western-hemisphere/"
+    },
+    {
+     "name": "Political Wire",
+     "url": "https://politicalwire.com/2026/12/28/u-s-cuba-strikes-further-polarize-western-hemisphere/"
+    }
+   ],
+   "location": {
+    "label": "Mexico City, Mexico",
+    "shortLabel": "Mexico",
+    "lat": 19.4326,
+    "lng": -99.1332
+   },
+   "featured": false,
+   "image": "https://kstp.com/wp-content/uploads/apimg/2026/12/US_Cuba_Trump_46365.jpg",
+   "imageAlt": "With Cuba strikes, Trump again seeks to assert dominance over the Western Hemisphere",
+   "imageCredit": "KSTP-TV"
+  },
+  {
+   "id": "iran-iraq-misunderstandings-iraq-pressures-allied-armed",
+   "topic": "world",
+   "source": "Al-Monitor",
+   "time": "29 Dec",
+   "url": "https://www.al-monitor.com/originals/2026/12/tehran-sees-misunderstandings-baghdad-iraq-moves-disarm-iran-allied-groups",
+   "headline": "Iran and Iraq report 'misunderstandings' as Iraq pressures allied armed groups to disarm",
+   "summary": "Iran's foreign minister stated there are 'misunderstandings' between Tehran and Baghdad as Iraq pushes Iran-allied groups to disarm, according to state media.",
+   "points": [],
+   "publishedLabel": "29 Dec 2026",
+   "article": [
+    "Iran's foreign minister stated there are 'misunderstandings' between Tehran and Baghdad as Iraq pushes Iran-allied groups to disarm, according to state media. Iraqi Prime Minister Ali al-Zaidi, a pro-US leader since 2003, is urging pro-Iran armed groups like Kataib Hezbollah to surrender weapons to state control.",
+    "Iran's foreign minister said 'misunderstandings' exist between Tehran and Baghdad as Iraq pressures armed groups to disarm, state media reported. Iraq raised military alert levels after Kataib Hezbollah warned residents near the US embassy and threatened the prime minister's business partners. Iranian Foreign Minister Abbas Araghchi said Tehran has tried to help Baghdad but 'misunderstandings' have arisen, emphasizing their position remains clear."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-29T20:16:25+00:00",
+   "articleSources": [
+    {
+     "name": "Al-Monitor",
+     "url": "https://www.al-monitor.com/originals/2026/12/tehran-sees-misunderstandings-baghdad-iraq-moves-disarm-iran-allied-groups"
+    },
+    {
+     "name": "The Express Tribune",
+     "url": "https://tribune.com.pk/story/2648005/tehran-sees-misunderstandings-with-baghdad-amid-push-to-disarm-armed-groups"
+    }
+   ],
+   "location": {
+    "label": "Tehran, Iran",
+    "shortLabel": "Iran",
+    "lat": 35.6892,
+    "lng": 51.389
+   },
+   "featured": false,
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b314ec0-1798393536.jpg?resize=1920%2C1440",
+   "imageAlt": "Iran sees ‘misunderstandings’ with Baghdad on militia control",
+   "imageCredit": "Al Jazeera English"
+  },
+  {
+   "id": "trumps-cuba-strikes-even-less-popular-iran",
+   "topic": "world",
+   "source": "BizPac Review",
+   "time": "29 Dec",
+   "url": "https://www.bizpacreview.com/2026/12/29/trumps-cuba-strikes-even-less-popular-than-iran-war-poll-reveals-1673361/",
+   "headline": "Trump’s Cuba strikes even less popular than Iran war, poll reveals",
+   "summary": "A new poll shows Americans oppose President Trump’s military strikes against Cuba by a margin of more than two to one.",
+   "points": [],
+   "publishedLabel": "29 Dec 2026",
+   "article": [
+    "A new poll shows Americans oppose President Trump’s military strikes against Cuba by a margin of more than two to one. A Washington Post poll released Tuesday reveals 58% of Americans oppose the Cuba strikes, compared to 27% in support. Sixty percent of Americans support Congress limiting the president’s power to launch military strikes against foreign nations. The U.S. military conducted a strike on a Cuban military facility in Havana, citing an offensive weapons program threatening national security.",
+    "The Washington Post reports that opposition to the Cuba strikes is roughly two-to-one, exceeding early resistance to the Iran war. Few Americans believed Cuba posed a serious threat prior to the strikes, and many now believe the actions will make the U.S. less rather than safer."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-29T20:17:15+00:00",
+   "articleSources": [
+    {
+     "name": "BizPac Review",
+     "url": "https://www.bizpacreview.com/2026/12/29/trumps-cuba-strikes-even-less-popular-than-iran-war-poll-reveals-1673361/"
+    },
+    {
+     "name": "Political Wire",
+     "url": "https://politicalwire.com/2026/12/29/most-americans-oppose-u-s-strikes-in-cuba/"
+    }
+   ],
+   "location": {
+    "label": "Tehran, Iran",
+    "shortLabel": "Iran",
+    "lat": 35.6892,
+    "lng": 51.389
+   },
+   "featured": false,
+   "image": "https://images.dailycaller.com/image/width=1280,height=549,fit=cover,format=webp,f=auto/https://cdn01.dailycaller.com/wp-content/uploads/2026/12/GettyImages-2310992035%20(2)%20(1).jpg",
+   "imageAlt": "Trump’s Cuba strikes even less popular than Iran war, poll reveals",
+   "imageCredit": "Daily Caller"
+  },
+  {
+   "id": "greatest-joy-world-cuban-americans-tampa-celebrate",
+   "topic": "world",
+   "source": "Mother Jones",
+   "time": "29 Dec",
+   "url": "https://www.motherjones.com/politics/2026/12/the-greatest-joy-in-the-world-cuban-americans-in-tampa-celebrate-trumps-strike/",
+   "headline": "“The Greatest Joy in the World”: Cuban Americans in Tampa Celebrate Trump’s Strike",
+   "summary": "Cuban Americans from political refugees to U.S.-born citizens believe President Trump’s strike on Cuba’s military infrastructure marks a step toward ending the island’s 68-year communist rule.",
+   "points": [],
+   "publishedLabel": "29 Dec 2026",
+   "article": [
+    "Cuban Americans from political refugees to U.S.-born citizens believe President Trump’s strike on Cuba’s military infrastructure marks a step toward ending the island’s 68-year communist rule. At a location known as ‘Brothers to the Rescue Corner,’ attendees waved Cuban and American flags, chanted ‘Libertad,’ and played Cuban music, beginning their gathering as early as 3 a.m.",
+    "President Trump claimed the strike targeted Cuba’s drone and missile capabilities, prompting many Cuban Americans to question the potential outcomes of the operation. Many in North Texas express a deep desire for freedom for family members still living under Cuba’s long-standing communist regime."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-29T20:17:47+00:00",
+   "articleSources": [
+    {
+     "name": "Mother Jones",
+     "url": "https://www.motherjones.com/politics/2026/12/the-greatest-joy-in-the-world-cuban-americans-in-tampa-celebrate-trumps-strike/"
+    },
+    {
+     "name": "KDFW - Fox 4 - Dallas-Fort Worth",
+     "url": "https://www.fox4news.com/news/cuban-americans-north-texas-react-hope-concern-after-u-s-military-strike"
+    }
+   ],
+   "location": {
+    "label": "Austin, Texas, USA",
+    "shortLabel": "Texas",
+    "lat": 30.2672,
+    "lng": -97.7431
+   },
+   "featured": false,
+   "image": "https://i.abcnewsfe.com/a/7288a8f0-e1e3-452f-83f7-e28293e3bb12/cuba-4-epa-gmh-261228_1798458185426_hpMain_16x9.jpg?w=1600",
+   "imageAlt": "“The Greatest Joy in the World”: Cuban Americans in Tampa Celebrate Trump’s Strike",
+   "imageCredit": "ABC News (US)"
+  },
+  {
+   "id": "bill-gates-establishes-10-2-billion-nonprofit",
+   "topic": "business",
+   "source": "Fortune",
+   "time": "29 Dec",
+   "url": "https://fortune.com/article/bill-gates-10-billion-nonprofit-lobbying-gates-foundation/",
+   "headline": "Bill Gates establishes new $10.2 billion nonprofit with expanded lobbying powers",
+   "summary": "Bill Gates designated the Gates Foundation as the recipient of nearly all his wealth in 2000, with a 20-year deadline set for 2025 to give away most of his fortune.",
+   "points": [],
+   "publishedLabel": "29 Dec 2026",
+   "article": [
+    "Bill Gates designated the Gates Foundation as the recipient of nearly all his wealth in 2000, with a 20-year deadline set for 2025 to give away most of his fortune. In 2025, Gates transferred $10.2 billion to a new nonprofit, Gates Global Philanthropy, formed in 2024, which has greater flexibility to lobby on social issues. Gates Global Philanthropy’s mission, as outlined in its 2025 990, is to reduce global inequity through poverty alleviation, health improvements, and climate action—similar to the Gates Foundation’s work. The new nonprofit’s structure, with no employees and two unpaid directors, raises questions about its purpose and why it was created alongside the established Gates Foundation.",
+    "Bill Gates has committed to giving away nearly all his wealth by 2045, and in 2025, he transferred $10.2 billion to a new nonprofit with greater political lobbying rights. Based in Kirkland, Washington, the new nonprofit is linked to Cascade, the firm managing Gates’ personal wealth."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-29T20:03:35+00:00",
+   "articleSources": [
+    {
+     "name": "Fortune",
+     "url": "https://fortune.com/article/bill-gates-10-billion-nonprofit-lobbying-gates-foundation/"
+    },
+    {
+     "name": "GeekWire",
+     "url": "https://www.geekwire.com/2026/bill-gates-has-a-new-10b-nonprofit-with-more-leeway-than-the-gates-foundation/"
+    }
+   ],
+   "location": {
+    "label": "Seattle, Washington, USA",
+    "shortLabel": "Seattle",
+    "lat": 47.6062,
+    "lng": -122.3321
+   },
+   "image": "https://media.breitbart.com/media/2026/12/GettyImages2280287506-640x335.jpg",
+   "imageAlt": "Microsoft co-founder Bill Gates departs after a closed-door interview with the House Oversight Committee on Capitol Hill in Washington, DC, on June 10, 2026. Microsoft co-founder Bill Gates denied that he had \"victimized",
+   "imageCredit": "Breitbart"
+  },
+  {
+   "id": "ana-gabriela-amato-wife-mexico-soccer-star",
+   "topic": "world",
+   "source": "Mashable",
+   "time": "29 Dec",
+   "url": "https://mashable.com/life/ana-gabriela-amato-influencer-death",
+   "headline": "Ana Gabriela Amato, wife of Mexico soccer star Julián Quiñones, has died",
+   "summary": "Ana Gabriela Amato, a Mexican model and lifestyle influencer with over a million social media followers, has died.",
+   "points": [],
+   "publishedLabel": "29 Dec 2026",
+   "article": [
+    "Ana Gabriela Amato, a Mexican model and lifestyle influencer with over a million social media followers, has died. Al Qadsiah, the Saudi Arabian soccer club where Julián Quiñones plays, announced the death of Ana Gabriela Amato on Monday, Dec. 28. Ana Gabriela, known online as @anagabrielaef, gained a following through content on fitness, fashion, beauty, wellness, and motherhood.",
+    "Ana Gabriela Amato, the wife of Mexico’s men’s national soccer team player Julián Quiñones, has died. Ana Gabriela Amato was a lifestyle and fitness model according to her social media profiles. The couple married four years ago, announced their engagement in 2022, and had a daughter named Alanna."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-29T20:18:51+00:00",
+   "articleSources": [
+    {
+     "name": "Mashable",
+     "url": "https://mashable.com/life/ana-gabriela-amato-influencer-death"
+    },
+    {
+     "name": "KTTV - Fox 11 - Los Angeles",
+     "url": "https://www.foxla.com/news/ana-gabriela-amato-wife-mexico-soccer-star-julian-quinones-dies"
+    }
+   ],
+   "location": {
+    "label": "Mexico City, Mexico",
+    "shortLabel": "Mexico",
+    "lat": 19.4326,
+    "lng": -99.1332
+   },
+   "featured": false,
+   "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630,f_auto,q_auto:best/rockcms/2026-12/261229-Ana-Gabriela-Amato-ch-1019-17d089.jpg",
+   "imageAlt": "Ana Gabriela Amato, wife of Mexico soccer star Julián Quiñones, has died",
+   "imageCredit": "NBC News"
+  },
+  {
+   "id": "least-34-christians-beheaded-church-massacre-during",
+   "topic": "world",
+   "source": "GB News",
+   "time": "29 Dec",
+   "url": "https://www.gbnews.com/news/world/mozambique-christians-beheaded-church-massacre-prayer",
+   "headline": "At least 34 Christians beheaded in church massacre during prayer session",
+   "summary": "Around 50 men were taken from a church in Manlia, Niassa province, on December 20, with 34 of them later found dead, reportedly beheaded.",
+   "points": [],
+   "publishedLabel": "29 Dec 2026",
+   "article": [
+    "Around 50 men were taken from a church in Manlia, Niassa province, on December 20, with 34 of them later found dead, reportedly beheaded. This incident is part of a broader pattern of attacks on Christian communities in northern Mozambique by fighters associated with the Islamic State.",
+    "A Catholic bishop reported that militants linked to the Islamic State’s Mozambican branch beheaded 34 men seized from a Catholic chapel in northern Mozambique. This attack follows a series of recent beheadings of Christians in the region during the current month."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-29T20:19:12+00:00",
+   "articleSources": [
+    {
+     "name": "GB News",
+     "url": "https://www.gbnews.com/news/world/mozambique-christians-beheaded-church-massacre-prayer"
+    },
+    {
+     "name": "End Time Headlines",
+     "url": "https://endtimeheadlines.org/2026/12/islamists-behead-34-christians-in-mozambique/"
+    }
+   ],
+   "featured": false,
+   "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/29/60b80941-8c7c-4161-9116-3117159f5cfb/thumbnail/1200x630/87c7d737614158297e9c39292e9043ef/gettyimages-936807934.jpg",
+   "imageAlt": "At least 34 Christians beheaded in church massacre during prayer session",
+   "imageCredit": "CBS News"
   }
  ],
  "OUTLETS": {
@@ -1357,7 +1357,8 @@
   "Krebs on Security": "NR",
   "Gript.ie": "R",
   "NASA": "P",
-  "The Post-Journal (Jamestown, New york)": "LR"
+  "The Post-Journal (Jamestown, New york)": "LR",
+  "NZ Herald": "C"
  },
  "QUESTIONABLE": [
   "Breitbart",
@@ -1369,329 +1370,1145 @@
   "The Federalist"
  ],
  "COVERAGE": {
-  "climate-change-amplified-extreme-weather-events-studied": [
+  "andy-burnham-responds-military-action-cuba-trump": [
    [
-    "The Guardian",
+    "HuffPost UK",
     "28 Dec",
-    "https://www.theguardian.com/world/2026/nov/14/fires-heat-floods-extreme-weather-2026",
-    "Choking fires, deadly heat and devastating floods: 2026 in extreme weather"
+    "https://www.huffingtonpost.co.uk/entry/andy-burnham-cuba-donald-trump_uk_6b323648e4b01dd576d75ead",
+    "'We Can't Have Rule Of The Jungle': Andy Burnham Urged To Condemn Trump's Strike On Cuba"
+   ],
+   [
+    "Yorkshire Post",
+    "29 Dec",
+    "https://www.yorkshirepost.co.uk/news/politics/andy-burnham-taking-inspiration-from-harold-wilson-9529357",
+    "‘Always related to him’: Andy Burnham taking inspiration from Harold Wilson"
+   ],
+   [
+    "The Scotsman",
+    "29 Dec",
+    "https://www.scotsman.com/news/opinion/columnists/the-simple-reason-why-andy-burnham-is-winning-so-far-9526431",
+    "The simple reason why Andy Burnham is winning (so far)"
+   ],
+   [
+    "Evening Standard",
+    "29 Dec",
+    "https://www.standard.co.uk/news/politics/cuba-andy-burnham-donald-trump-b1310469.html",
+    "Andy Burnham under mounting pressure to call out Trump over US strike on Cuba"
+   ],
+   [
+    "Daily Express",
+    "29 Dec",
+    "https://www.express.co.uk/news/politics/2277603/andy-burnham-kemi-badenoch-nigel-farage",
+    "Which politician is the biggest threat to Andy Burnham?"
+   ],
+   [
+    "Daily Mirror",
+    "29 Dec",
+    "https://www.mirror.co.uk/news/politics/donald-trump-cuba-ed-miliband-38019357",
+    "Andy Burnham says Donald Trump has produced 'no evidence' to justify Cuba strike"
+   ],
+   [
+    "Hindustan Times",
+    "29 Dec",
+    "https://www.hindustantimes.com/world-news/us-news/cant-support-cuba-strike-not-seen-evidence-to-justify-us-action-uk-101798542058259.html",
+    "Can’t support Cuba strike, not seen evidence to justify US action: UK"
+   ],
+   [
+    "GB News",
+    "29 Dec",
+    "https://www.gbnews.com/politics/andy-burnham-donald-trump-us-strikes-cuba",
+    "Andy Burnham FINALLY ends 'Cuban missing crisis' after 29 hours of silence"
+   ],
+   [
+    "Belfast Telegraph",
+    "29 Dec",
+    "https://www.belfasttelegraph.co.uk/news/uk/andy-burnham-says-uk-has-not-seen-evidence-to-justify-us-strikes-in-cuba/a/166844298.html",
+    "Andy Burnham says UK has not seen ‘evidence to justify’ US strikes in Cuba"
    ],
    [
     "Daily Mail",
     "29 Dec",
-    "https://www.dailymail.com/sciencetech/article-16397437/world-running-time-curb-climate-change.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-    "The world is running out of time to curb climate change, scientists warn - as 2026 sees a spate of floods, heatwaves and wildfires fuelled by a 'Godzilla El Niño'"
+    "https://www.dailymail.com/news/article-16399059/Miliband-says-Britain-support-Trumps-strike-against-Cuba-seen-evidence-legal-amid-pressure-Labour-MPs-Burnham-condemn-US-President.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+    "Burnham says Britain 'can't support' Trump's strike against Cuba after he faced severe pressure from Labour MPs to condemn US action"
    ],
    [
-    "Mongabay",
+    "The West Australian",
     "29 Dec",
-    "https://news.mongabay.com/short-article/2026/12/climate-change-amplified-most-extreme-weather-events-studied-in-2026/",
-    "Climate change amplified most extreme weather events studied in 2026"
+    "https://thewest.com.au/news/conflict/no-evidence-to-back-trump-strike-on-cuba-uk-pm-burnham-c-23350976",
+    "No evidence to back Trump strike on Cuba: UK PM Burnham"
    ],
    [
-    "Al Jazeera English",
+    "BBC News",
     "29 Dec",
-    "https://www.aljazeera.com/news/2026/12/29/climate-change-linked-to-19-of-24-extreme-weather-events-in-2026-report?traffic_source=rss",
-    "Climate change linked to 19 of 24 extreme weather events in 2026: Report"
+    "https://www.bbc.co.uk/news/articles/cjp33ynd3zd0o?at_medium=RSS&at_campaign=rss",
+    "UK 'can't support' US strikes on Cuba, says Burnham"
+   ],
+   [
+    "Bristol Post",
+    "29 Dec",
+    "https://www.bristolpost.co.uk/news/uk-world-news/andy-burnham-says-no-evidence-11295978",
+    "Andy Burnham says US has 'no evidence to justify' attack on Cuba"
+   ],
+   [
+    "Belfast Live",
+    "29 Dec",
+    "https://www.belfastlive.co.uk/news/uk-world-news/andy-burnham-says-uk-not-35116413",
+    "Andy Burnham says UK has not seen 'evidence' for US to justify strikes on Cuba"
    ]
   ],
-  "anthropic-disables-hidden-device-check-test-claude": [
-   [
-    "South China Morning Post",
-    "27 Dec",
-    "https://www.scmp.com/tech/tech-war/article/3379446/some-chinese-developers-adopt-no-claude-licence-lock-anthropic-out-ai-models",
-    "Some Chinese developers adopt ‘No Claude’ licence to lock Anthropic out of AI models"
-   ],
-   [
-    "Digital Trends",
-    "28 Dec",
-    "https://www.digitaltrends.com/computing/anthropic-quietly-spied-on-claude-desktop-accounts-to-hunt-resellers-and-now-its-in-damage-control-mode/",
-    "Anthropic quietly spied on Claude Desktop accounts to hunt resellers, and now it’s in damage-control mode"
-   ],
-   [
-    "Tom's Hardware",
-    "28 Dec",
-    "https://www.tomshardware.com/tech-industry/artificial-intelligence/anthropic-disables-hidden-claude-desktop-device-inspection-test-following-spyware-accusations-umber-finch-component-could-tally-keypresses-check-open-ports-and-scan-hardware-to-detect-misuse",
-    "Anthropic disables hidden Claude Desktop device-inspection test following 'spyware' accusations"
-   ],
-   [
-    "BleepingComputer",
-    "28 Dec",
-    "https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash/",
-    "Anthropic removes Claude app system scanner after privacy backlash"
-   ],
-   [
-    "Business Insider",
-    "28 Dec",
-    "https://www.businessinsider.com/anthropic-claude-desktop-app-test-privacy-backlash-2026-12",
-    "Anthropic's push to catch Claude resellers sparks a privacy backlash"
-   ],
-   [
-    "BizPac Review",
-    "28 Dec",
-    "https://www.bizpacreview.com/2026/12/28/anthropics-claude-caught-snooping-on-users-1672986/",
-    "Anthropic’s Claude caught snooping on users"
-   ],
-   [
-    "Inc.com",
-    "28 Dec",
-    "https://www.inc.com/jason-aten/anthropic-just-got-caught-doing-the-1-thing-no-company-should-ever-do/91460520",
-    "Anthropic Just Got Caught Doing the 1 Thing No Company Should Ever Do"
-   ],
-   [
-    "Gizmodo",
-    "28 Dec",
-    "https://gizmodo.com/anthropic-pulls-hidden-spyware-module-from-claude-desktop-after-backlash-2000857174",
-    "Anthropic Pulls Hidden Spyware-Like Module From Claude Desktop After Backlash"
-   ],
-   [
-    "Decrypt",
-    "28 Dec",
-    "https://decrypt.co/385700/claude-desktop-spyware-keystrokes-scan-pc-anthropic",
-    "Users Find 'Spyware' in Claude Desktop. Anthropic Calls It a Test"
-   ],
+  "google-hacker-stole-code-gemini-ai-models": [
    [
     "Android Authority",
     "28 Dec",
-    "https://www.androidauthority.com/claude-desktop-hidden-device-scanner-removed-3750308/",
-    "Claude’s desktop app had a hidden tool capable of collecting extensive details about your PC"
+    "https://www.androidauthority.com/gemini-chrome-style-dino-game-apk-teardown-3749974/",
+    "First look: Google is working on a hidden dino game for Gemini"
    ],
-   [
-    "The Information",
-    "28 Dec",
-    "https://www.theinformation.com/briefings/anthropic-desktop-app-collected-user-data-test-prevent-claude-reselling",
-    "Anthropic Desktop App Collected User Data In Test To Prevent Claude Reselling"
-   ],
-   [
-    "SiliconANGLE",
-    "28 Dec",
-    "https://siliconangle.com/2026/12/28/anthropic-removes-claude-desktop-module-that-collected-user-device-data/",
-    "Anthropic removes Claude Desktop module that collected user device data"
-   ],
-   [
-    "Slashdot",
-    "29 Dec",
-    "https://yro.slashdot.org/story/26/12/28/2224211/claude-desktop-quietly-ran-hidden-system-checks-on-users-pcs?utm_source=rss1.0mainlinkanon&utm_medium=feed",
-    "Claude Desktop Quietly Ran Hidden System Checks On Users' PCs"
-   ],
-   [
-    "Techmeme",
-    "29 Dec",
-    "https://www.techmeme.com/261228/p23#a261228p23",
-    "Anthropic removes a Claude Desktop \"fraud prevention\" test that profiled devices on <10% of personal accounts, says its iOS and Android apps had a similar test (Claude Support)"
-   ],
-   [
-    "Interesting Engineering",
-    "29 Dec",
-    "https://interestingengineering.com/ai-robotics/anthropic-removes-hidden-claude-desktop-module-privacy-backlash",
-    "Anthropic removes hidden Claude Desktop module after privacy backlash over device checks"
-   ]
-  ],
-  "palestinian-death-toll-reaches-75-000-gaza": [
    [
     "The Express Tribune",
-    "28 Dec",
-    "https://tribune.com.pk/story/2647848/gaza-death-toll-hits-75000-as-israeli-forces-kill-palestinian-nurse",
-    "Gaza death toll hits 75,000 as Israeli forces kill Palestinian nurse"
-   ],
-   [
-    "CityNews Edmonton",
-    "28 Dec",
-    "https://edmonton.citynews.ca/2026/12/28/palestinian-death-toll-from-the-israel-hamas-war-has-reached-75000-gazas-health-ministry-says/",
-    "Palestinian death toll from the Israel-Hamas war has reached 75,000, Gaza’s Health Ministry says"
-   ],
-   [
-    "CityNews Ottawa",
-    "28 Dec",
-    "https://ottawa.citynews.ca/2026/12/28/palestinian-death-toll-from-the-israel-hamas-war-has-reached-75000-gazas-health-ministry-says/",
-    "Palestinian death toll from the Israel-Hamas war has reached 75,000, Gaza’s Health Ministry says"
-   ],
-   [
-    "The Hindu",
-    "28 Dec",
-    "https://www.thehindu.com/news/international/palestinian-death-toll-from-the-israel-hamas-war-has-reached-75000-says-gazas-health-ministry/article71866242.ece",
-    "Palestinian death toll from the Israel-Hamas war has reached 75,000, says Gaza's Health Ministry"
-   ],
-   [
-    "The Straits Times",
-    "28 Dec",
-    "https://www.straitstimes.com/world/middle-east/palestinian-death-toll-from-gaza-war-reaches-75000",
-    "Palestinian death toll from Gaza war reaches 75,000, Gaza’s health ministry says"
-   ],
-   [
-    "The Journal",
-    "28 Dec",
-    "https://www.thejournal.ie/death-toll-from-israels-war-on-gaza-rises-to-75000-7270539-Dec2026/",
-    "Death toll from Israel’s war on Gaza rises to 75,000"
-   ],
-   [
-    "RTÉ News",
-    "28 Dec",
-    "https://www.rte.ie/news/world/2026/1228/1604186-gaza-israel-attacks/",
-    "Gaza death toll from Israeli attacks reaches 75,000"
-   ],
-   [
-    "WGN News",
-    "28 Dec",
-    "https://wgntv.com/israel-hamas-conflict/ap-palestinian-death-toll-from-the-israel-hamas-war-has-reached-75000-gazas-health-ministry-says/",
-    "Palestinian death toll from the Israel-Hamas war has reached 75,000, Gaza’s Health Ministry says"
-   ],
-   [
-    "Al Jazeera English",
-    "28 Dec",
-    "https://www.aljazeera.com/video/newsfeed/2026/12/28/75000-palestinians-killed-in-israels-genocidal-war-on-gaza?traffic_source=rss",
-    "75,000 Palestinians killed in Israel’s genocidal war on Gaza"
-   ],
-   [
-    "PBS NewsHour",
-    "28 Dec",
-    "https://www.pbs.org/newshour/world/palestinian-death-toll-from-israel-hamas-war-has-reached-75000-gazas-health-ministry-says",
-    "Palestinian death toll from Israel-Hamas war has reached 75,000, Gaza's Health Ministry says"
-   ],
-   [
-    "Japan Times",
     "29 Dec",
-    "https://www.japantimes.co.jp/news/2026/12/29/world/gaza-war-death-toll-75000/",
-    "Number of deaths in Gaza since start of war reaches 75,000, health ministry says"
+    "https://tribune.com.pk/story/2648017/google-says-attacker-stole-code-of-two-gemini-ai-models-in-data-breach",
+    "Google says attacker stole code of two Gemini AI models in data breach"
    ],
    [
-    "Hindustan Times",
+    "CNA",
     "29 Dec",
-    "https://www.hindustantimes.com/world-news/gaza-war-death-toll-reaches-75-000-health-ministry-101798509516703.html",
-    "Gaza war death toll reaches 75,000: Health ministry"
+    "https://www.channelnewsasia.com/business/google-says-hacker-stole-code-two-gemini-ai-models-in-data-breach-6741601",
+    "Google says hacker stole code of two Gemini AI models in data breach"
+   ],
+   [
+    "Economic Times",
+    "29 Dec",
+    "https://economictimes.indiatimes.com/tech/artificial-intelligence/google-says-attacker-stole-code-of-two-gemini-ai-models-in-testing-environment-breach/articleshow/137144031.cms",
+    "Google says attacker stole code of Gemini AI models"
    ],
    [
     "NDTV",
     "29 Dec",
-    "https://www.ndtv.com/world-news/gaza-war-death-count-reaches-75-000-since-october-2023-12524125#publisher=newsstand",
-    "Gaza War Death Count Reaches 75,000 Since October 2023"
-   ],
-   [
-    "Independent Online",
-    "29 Dec",
-    "https://iol.co.za/news/world/2026-12-29-gaza-war-death-toll-reaches-75000-health-ministry/",
-    "Gaza war death toll reaches 75,000: health ministry"
-   ],
-   [
-    "NPR",
-    "29 Dec",
-    "https://www.npr.org/2026/12/29/nx-s1-6095016/palestinian-death-toll-gaza",
-    "Palestinian death toll from the Israel-Hamas war has reached 75,000"
-   ]
-  ],
-  "removes-cxmt-pentagons-list-chinese-military-companies": [
-   [
-    "The Express Tribune",
-    "28 Dec",
-    "https://tribune.com.pk/story/2647855/us-removes-cxmt-from-pentagons-list-of-chinese-military-companies-notice-shows",
-    "US removes CXMT from Pentagon's list of Chinese military companies, notice shows"
+    "https://www.ndtv.com/world-news/googles-full-statement-after-gemini-ai-code-stolen-during-christmas-breach-12527201#publisher=newsstand",
+    "Google's Full Statement After Gemini AI Code Stolen During Christmas Breach"
    ],
    [
     "Techmeme",
-    "28 Dec",
-    "https://www.techmeme.com/261228/p17#a261228p17",
-    "The US removes CXMT from the Pentagon's \"Chinese military companies\" list, citing an August appeals court ruling, after CXMT sued earlier this year (Reuters)"
+    "29 Dec",
+    "https://www.techmeme.com/261229/p7#a261229p7",
+    "Google says an attacker used a flaw involving an employee credential to steal \"copies of code\" from Gemini 4 Hydrogen and Carbon models in a testing environment (Google)"
    ],
    [
-    "Tom's Hardware",
-    "28 Dec",
-    "https://www.tomshardware.com/pc-components/dram/us-removes-ban-from-chinas-premiere-memory-chip-maker-to-allow-more-dram-to-flow-to-federal-contractors-cxmt-removed-from-list-of-barred-chinese-military-companies",
-    "US removes ban from China’s premiere memory chip maker to allow more DRAM to flow to federal contractors"
+    "BleepingComputer",
+    "29 Dec",
+    "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/",
+    "Google confirms hackers stole Gemini 4 AI model code in breach"
    ],
    [
-    "Investors Business Daily",
-    "28 Dec",
-    "https://www.investors.com/news/technology/micron-stock-drops-pentagon-lifts-china-cxmt-ban/",
-    "Micron Stock Drops As China's CXMT Is Removed From Pentagon Restricted List"
+    "The Straits Times",
+    "29 Dec",
+    "https://www.straitstimes.com/world/united-states/google-says-attacker-stole-code-of-two-gemini-ai-models-in-data-breach",
+    "Google says attacker stole code of two Gemini AI models in data breach"
    ],
    [
-    "Hindustan Times",
-    "28 Dec",
-    "https://www.hindustantimes.com/world-news/us-news/us-removes-chinese-chipmaker-cxmt-from-pentagon-blacklist-following-court-ruling-101798490896108.html",
-    "US removes Chinese chipmaker CXMT from Pentagon blacklist following court ruling"
-   ],
-   [
-    "9to5Mac",
-    "28 Dec",
-    "https://9to5mac.com/2026/12/28/department-of-defense-removes-potential-apple-memory-supplier-from-military-blocklist/",
-    "Department of Defense removes potential Apple memory supplier from military blocklist"
+    "The Globe and Mail",
+    "29 Dec",
+    "https://www.theglobeandmail.com/business/article-google-data-breach-two-gemini-ai-models/",
+    "Google says code from two AI models stolen in data breach"
    ],
    [
     "Bloomberg",
     "29 Dec",
-    "https://www.bloomberg.com/news/articles/2026-12-29/us-removes-chinese-memory-linchpin-cxmt-from-pentagon-blacklist",
-    "US Removes Chinese Memory Firm CXMT from Pentagon Blacklist"
+    "https://www.bloomberg.com/news/articles/2026-12-29/google-system-breached-by-hacker-who-stole-gemini-ai-model-code",
+    "Google System Breached by Hacker Who Stole Gemini AI Code"
+   ],
+   [
+    "Hindustan Times",
+    "29 Dec",
+    "https://www.hindustantimes.com/world-news/google-faces-data-breach-says-code-of-two-gemini-ai-models-stolen-101798557244335.html",
+    "Google faces data breach, says code of two Gemini AI models stolen in cyberattack"
+   ],
+   [
+    "The Information",
+    "29 Dec",
+    "https://www.theinformation.com/briefings/hackers-steal-code-googles-gemini-models",
+    "Hackers Steal Code from Google’s Gemini Models"
+   ],
+   [
+    "The Record",
+    "29 Dec",
+    "https://therecord.media/google-gemini-cyberattack-ai",
+    "Testing environment for two AI models penetrated by attacker, Google says"
+   ],
+   [
+    "India Today",
+    "29 Dec",
+    "https://www.indiatoday.in/technology/news/story/google-hacked-unknown-intruder-exploits-employee-credential-to-steal-gemini-4-code-3071165-2026-12-29?utm_source=rss",
+    "Google hacked, attacker exploits employee credentials to steal Gemini code"
+   ],
+   [
+    "9to5Google",
+    "29 Dec",
+    "https://9to5google.com/2026/12/29/google-intrusion-gemini-copied/",
+    "Google suffers ‘cyber intrusion’ over Christmas, Gemini Carbon & Hydrogen code stolen"
+   ],
+   [
+    "Business Insider",
+    "29 Dec",
+    "https://www.businessinsider.com/google-hack-christmas-gemini-4-ai-models-code-copies-2026-12",
+    "Google says code from two of its AI models was stolen in Christmas hack"
    ],
    [
     "Engadget",
     "29 Dec",
-    "https://www.engadget.com/2358525/pentagon-removes-cxmt-blacklist/",
-    "Pentagon removes Chinese RAM manufacturer CXMT from its blacklist"
-   ]
-  ],
-  "openai-adds-iphone-ipad-app-previews-codex": [
-   [
-    "Engadget",
-    "28 Dec",
-    "https://www.engadget.com/2354287/iphone-locked-screen-features-things-can-do/",
-    "7 things you can do with your iPhone while it's locked"
+    "https://www.engadget.com/2358887/google-says-a-hacker-stole-code-from-two-of-its-gemini-ai-models/",
+    "Google says a hacker stole code from two of its Gemini AI models"
    ],
    [
-    "TechRadar",
-    "28 Dec",
-    "https://www.techradar.com/phones/ios/7-of-the-best-iphone-apps-i-used-in-2026-from-fantastical-to-apollo-reborn",
-    "7 of the best iPhone apps I used in 2026 — from Fantastical to Apollo Reborn"
+    "The Hacker News",
+    "29 Dec",
+    "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html",
+    "Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack"
    ],
    [
-    "9to5Mac",
-    "28 Dec",
-    "https://9to5mac.com/2026/12/28/codex-cloud-iphone-ipad-app-previews/",
-    "ChatGPT now lets you prototype iPhone apps right on your iPhone"
+    "CBS News",
+    "29 Dec",
+    "https://www.cbsnews.com/news/alphabet-gemini-code-stolen-cloud-breach/",
+    "Hacker stole code from two of Google's Gemini AI models"
    ],
    [
-    "Techmeme",
-    "28 Dec",
-    "https://www.techmeme.com/261228/p20#a261228p20",
-    "OpenAI adds iPhone and iPad app previews to Codex Cloud, letting users prototype apps in ChatGPT without Xcode setup; installing still needs a Mac with Xcode (Zac Hall/9to5Mac)"
-   ],
-   [
-    "Digital Trends",
-    "28 Dec",
-    "https://www.digitaltrends.com/computing/openai-codex-build-iphone-apps-on-iphone/",
-    "ChatGPT now lets you build iPhone apps right on your trusty phone"
-   ],
-   [
-    "The Next Web",
-    "28 Dec",
-    "https://thenextweb.com/news/openai-codex-cloud-iphone-apps-without-xcode",
-    "OpenAI’s Codex can now preview iPhone apps in a browser, no Xcode needed"
+    "Investors Business Daily",
+    "29 Dec",
+    "https://www.investors.com/news/technology/google-stock-cyberattack-gemini-code-stolen/",
+    "Google Says Attacker Stole Code From Two Gemini AI Models In Christmas Cyberattack"
    ],
    [
     "Slashdot",
-    "28 Dec",
-    "https://apple.slashdot.org/story/26/12/28/2037241/codex-cloud-lets-you-preview-iphone-apps-without-a-mac?utm_source=rss1.0mainlinkanon&utm_medium=feed",
-    "Codex Cloud Lets You Preview iPhone Apps Without a Mac"
+    "29 Dec",
+    "https://tech.slashdot.org/story/26/12/29/1624237/google-confirms-hacker-stole-code-from-two-gemini-4-ai-models?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+    "Google Confirms Hacker Stole Code From Two Gemini 4 AI Models"
    ],
    [
-    "SiliconANGLE",
+    "Dawn",
     "29 Dec",
-    "https://siliconangle.com/2026/12/28/openais-codex-cloud-adds-support-for-live-app-previews-on-iphones-and-ipads/",
-    "OpenAI’s Codex Cloud adds support for live app previews on iPhones and iPads"
+    "https://www.dawn.com/news/2054590/google-says-hacker-stole-code-of-two-gemini-ai-models-in-data-breach",
+    "Google says hacker stole code of two Gemini AI models in data breach"
+   ],
+   [
+    "The Decoder",
+    "29 Dec",
+    "https://the-decoder.com/hacker-steals-code-from-two-of-googles-gemini-ai-models/",
+    "Hacker steals code from two of Google's Gemini AI models"
+   ],
+   [
+    "The Guardian",
+    "29 Dec",
+    "https://www.theguardian.com/technology/2026/dec/29/google-says-hackers-stole-code-linked-to-gemini-ai-models-over-christmas",
+    "Cyber-attackers steal code linked to Google’s Gemini AI models"
+   ],
+   [
+    "SecurityWeek",
+    "29 Dec",
+    "https://www.securityweek.com/google-working-to-identify-hacker-who-stole-gemini-ai-code/",
+    "Google Working to Identify Hacker Who Stole Gemini AI Code"
+   ],
+   [
+    "Off The Press",
+    "29 Dec",
+    "https://offthepress.com/r/200181?c=rss",
+    "Google says hacker stole code from two widely available Gemini AI models in data breach"
+   ],
+   [
+    "The Wall Street Journal",
+    "29 Dec",
+    "https://www.wsj.com/tech/ai/google-says-hackers-stole-code-from-two-gemini-models-f75b860e?mod=rss_Technology",
+    "Google Says Hackers Stole Code From Two Gemini Models"
+   ],
+   [
+    "CNET",
+    "29 Dec",
+    "https://www.cnet.com/tech/services-and-software/gemini-4-code-stolen/",
+    "Gemini 4 Code Stolen in Christmas Cyberattack"
+   ],
+   [
+    "Digital Trends",
+    "29 Dec",
+    "https://www.digitaltrends.com/computing/google-confirms-a-holiday-break-in-hacker-manages-to-steal-code-for-two-gemini-ai-models/",
+    "Google confirms a holiday break-in, hacker manages to steal code for two Gemini AI models"
+   ],
+   [
+    "How-To Geek",
+    "29 Dec",
+    "https://www.howtogeek.com/hackers-stole-google-gemini-code-over-christmas-and-google-just-admitted-it/",
+    "Hackers stole Google's Gemini code over Christmas, and Google just admitted it"
+   ],
+   [
+    "Livemint",
+    "29 Dec",
+    "https://www.livemint.com/companies/google-says-hacker-stole-code-of-two-gemini-ai-models-in-data-breach-11798570446119.html",
+    "Google says hacker stole code of two Gemini AI models in data breach"
+   ],
+   [
+    "Investing.com",
+    "29 Dec",
+    "https://www.investing.com/news/stock-market-news/google-says-attacker-stole-code-of-two-gemini-ai-models-in-testing-environment-breach-5106129",
+    "Google says hacker stole code of two Gemini AI models in data breach"
+   ],
+   [
+    "End Time Headlines",
+    "29 Dec",
+    "https://endtimeheadlines.org/2026/12/google-reveals-that-hackers-stole-code-from-gemini-4-ai-models/",
+    "Google Reveals That Hackers Stole Code From Gemini 4 AI Models"
+   ],
+   [
+    "NZ Herald",
+    "29 Dec",
+    "https://www.nzherald.co.nz/business/google-ai-code-stolen-in-christmas-day-hack/K5WVCU3PCZD6DNKCN7WII653VE/",
+    "Google AI code stolen in Christmas Day hack"
+   ],
+   [
+    "Financial Times",
+    "29 Dec",
+    "https://www.ft.com/content/85a8f4da-e83f-4b60-8903-e438df930d54?syn-25a6b1a6=1",
+    "FBI investigates theft of Google’s state of the art AI model"
+   ],
+   [
+    "The New York Times",
+    "29 Dec",
+    "https://www.nytimes.com/2026/12/29/technology/google-attacker-stole-code-ai-models.html",
+    "Google Says Attacker Stole Code From Two Gemini A.I. Models"
+   ],
+   [
+    "Sydney Morning Herald",
+    "29 Dec",
+    "https://www.smh.com.au/business/companies/google-says-hacker-stole-code-of-two-gemini-ai-models-in-data-breach-20261230-p61pah.html?ref=rss&utm_medium=rss&utm_source=rss_feed",
+    "Google says hacker stole code for two of its newest AI models"
+   ],
+   [
+    "The Age",
+    "29 Dec",
+    "https://www.theage.com.au/business/companies/google-says-hacker-stole-code-of-two-gemini-ai-models-in-data-breach-20261230-p61pah.html?ref=rss&utm_medium=rss&utm_source=rss_feed",
+    "Google says hacker stole code for two of its newest AI models"
+   ],
+   [
+    "CNBC",
+    "29 Dec",
+    "https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html",
+    "Google says attacker stole code of Gemini AI models in cyber breach"
+   ]
+  ],
+  "bill-gates-establishes-10-2-billion-nonprofit": [
+   [
+    "Livemint",
+    "28 Dec",
+    "https://www.livemint.com/companies/gates-expands-philanthropic-reach-with-new-10-billion-nonprofit-11798490057489.html",
+    "Gates Expands Philanthropic Reach With New $10 Billion Nonprofit"
+   ],
+   [
+    "GeekWire",
+    "29 Dec",
+    "https://www.geekwire.com/2026/bill-gates-has-a-new-10b-nonprofit-with-more-leeway-than-the-gates-foundation/",
+    "Bill Gates has a new $10B nonprofit with more leeway than the Gates Foundation"
+   ],
+   [
+    "Gizmodo",
+    "29 Dec",
+    "https://gizmodo.com/bill-gates-quietly-created-a-new-nonprofit-with-lobbying-intentions-2000857539",
+    "Bill Gates Quietly Created a New Nonprofit With Lobbying Intentions"
+   ],
+   [
+    "Fortune",
+    "29 Dec",
+    "https://fortune.com/article/bill-gates-10-billion-nonprofit-lobbying-gates-foundation/",
+    "Bill Gates’ new $10.2 billion nonprofit has no employees, two unpaid directors, and the freedom to lobby"
+   ],
+   [
+    "Breitbart",
+    "29 Dec",
+    "https://www.breitbart.com/politics/2026/12/29/report-bill-gates-donated-at-least-10-billion-to-global-advocacy-nonprofit/",
+    "Report: Bill Gates Donated at Least $10 Billion to Global Advocacy Nonprofit"
+   ]
+  ],
+  "russia-ukraine-exchange-1-400-prisoners-war": [
+   [
+    "RTÉ News",
+    "29 Dec",
+    "https://www.rte.ie/news/world/2026/1229/1604195-prisoner-swap-ukraine/",
+    "Russia and Ukraine to exchange 1,400 prisoners - Trump"
+   ],
+   [
+    "The West Australian",
+    "29 Dec",
+    "https://thewest.com.au/news/conflict/russia-ukraine-to-swap-pows-as-kyiv-braces-for-strike-c-23350769",
+    "Russia, Ukraine to swap POWs as Kyiv braces for strike"
+   ],
+   [
+    "7NEWS",
+    "29 Dec",
+    "https://7news.com.au/news/conflict/russia-ukraine-to-swap-prisoners-of-war-as-kyiv-braces-for-strike-c-23350801",
+    "Russia, Ukraine to swap prisoners of war as Kyiv braces for strike"
+   ],
+   [
+    "The Express Tribune",
+    "29 Dec",
+    "https://tribune.com.pk/story/2648018/trump-says-russia-ukraine-to-exchange-1400-prisoners-of-war-ahead-of-new-year",
+    "Trump says Russia, Ukraine to exchange 1,400 prisoners of war ahead of New Year"
+   ],
+   [
+    "Fox News",
+    "29 Dec",
+    "https://www.foxnews.com/world/russia-ukraine-swap-hundreds-prisoners-despite-unease-before-next-ceasefire",
+    "Russia, Ukraine to swap hundreds of prisoners despite unease before next ceasefire"
+   ],
+   [
+    "Al Jazeera English",
+    "29 Dec",
+    "https://www.aljazeera.com/news/2026/12/29/russian-attacks-kill-three-in-ukraines-zaporizhzhia-before-prisoner-swap?traffic_source=rss",
+    "Russian attacks kill three in Ukraine’s Zaporizhzhia before prisoner swap"
+   ],
+   [
+    "Ukrainska Pravda",
+    "29 Dec",
+    "https://www.pravda.com.ua/eng/news/2026/12/29/8069917/",
+    "Pre-New Year prisoner swap with Russia to take place in two stages"
+   ],
+   [
+    "The Hill",
+    "29 Dec",
+    "https://thehill.com/policy/defense/6305897-trump-prisoner-exchange-ukraine-russia-new-years-ceasefire/",
+    "Trump announces ‘final’ prisoner exchange between Ukraine, Russia"
+   ],
+   [
+    "Belfast Telegraph",
+    "29 Dec",
+    "https://www.belfasttelegraph.co.uk/news/world-news/russia-and-ukraine-will-swap-more-pows-as-kyiv-warns-of-major-missile-strike/a/166862184.html",
+    "Russia and Ukraine will swap more POWs as Kyiv warns of major missile strike"
+   ],
+   [
+    "Hindustan Times",
+    "29 Dec",
+    "https://www.hindustantimes.com/world-news/expect-both-sides-to-honour-trump-announces-1-400-russia-ukraine-prisoner-swap-before-new-year-101798562181974.html",
+    "'Expect both sides to honour': Trump announces 1,400 Russia-Ukraine prisoner swap before New Year"
+   ],
+   [
+    "Conservative Review",
+    "29 Dec",
+    "https://www.conservativereview.com/home-in-time-for-the-new-year-trump-announces-major-prisoner-exchange-amid-russia-ukraine-war-2678884018.html",
+    "‘HOME in time for the New Year’: Trump announces major prisoner exchange amid Russia-Ukraine war"
+   ],
+   [
+    "Military.com",
+    "29 Dec",
+    "https://www.military.com/russia-and-ukraine-will-swap-more-pows-as-kyiv-warns-of-a-major-missile-strike-before-ceasefire",
+    "Russia and Ukraine Will Swap More POWs as Kyiv Warns of a Major Missile Strike Before Ceasefire"
+   ],
+   [
+    "The Straits Times",
+    "29 Dec",
+    "https://www.straitstimes.com/world/europe/russia-ukraine-to-exchange-1400-prisoners-of-war-on-december-30-to-31",
+    "Russia, Ukraine to exchange 1,400 prisoners of war on December 30 to 31"
+   ],
+   [
+    "Washington Post",
+    "29 Dec",
+    "https://www.washingtonpost.com/world/2026/12/29/trump-hails-final-stages-ukraine-russia-prisoner-swap-holiday-ceasefire/",
+    "Trump hails final stages of Ukraine-Russia prisoner swap, holiday ceasefire"
+   ],
+   [
+    "PBS NewsHour",
+    "29 Dec",
+    "https://www.pbs.org/newshour/world/russia-and-ukraine-set-to-swap-700-more-pows-this-week",
+    "Russia and Ukraine set to swap 700 more POWs this week"
+   ],
+   [
+    "NDTV",
+    "29 Dec",
+    "https://www.ndtv.com/world-news/russia-ukraine-to-exchange-1-400-prisoners-before-new-year-trump-says-12528026#publisher=newsstand",
+    "Russia, Ukraine To Exchange 1,400 Prisoners Before New Year, Trump Says"
+   ],
+   [
+    "Breitbart",
+    "29 Dec",
+    "https://www.breitbart.com/politics/2026/12/29/russia-ukraine-to-swap-1400-prisoners-this-week-with-ceasefire-set-for-new-years-eve/",
+    "Russia, Ukraine to Swap 1,400 Prisoners This Week with Ceasefire Set for New Year's Eve"
+   ],
+   [
+    "CNA",
+    "29 Dec",
+    "https://www.channelnewsasia.com/world/russia-ukraine-exchange-1400-prisoners-war-dec-30-31-6741811",
+    "Russia, Ukraine to exchange 1,400 prisoners of war on Dec 30 to 31"
+   ]
+  ],
+  "faces-criticism-un-cuba-strike-security-council": [
+   [
+    "Hindustan Times",
+    "28 Dec",
+    "https://www.hindustantimes.com/world-news/us-news/russia-china-call-for-emergency-un-security-council-meeting-over-us-strikes-on-cuba-101798489161664.html",
+    "Russia, China call for emergency UN Security Council meeting over US strikes on Cuba"
+   ],
+   [
+    "The Hindu",
+    "29 Dec",
+    "https://www.thehindu.com/news/international/un-security-council-to-hold-emergency-meeting-on-cuba-on-december-29/article71867176.ece",
+    "UN Security Council to hold emergency meeting on Cuba on December 29"
+   ],
+   [
+    "i News",
+    "29 Dec",
+    "https://inews.co.uk/news/politics/small-boat-arrivals-fall-40-to-uks-lowest-level-in-five-years-5014513",
+    "UN condemns Trump’s strike on Cuba as violation of international law"
+   ],
+   [
+    "NPR",
+    "29 Dec",
+    "https://www.npr.org/2026/12/29/nx-s1-6095061/un-security-council-emergency-meeting-trump-cuba-attack",
+    "U.N. Security Council to hold emergency meeting on Trump's Cuba attack"
+   ],
+   [
+    "NewsNation",
+    "29 Dec",
+    "https://www.newsnationnow.com/world/un-security-council-cuba-strikes/",
+    "Waltz tells UN Security Council Trump 'did his duty' in striking Cuba"
+   ],
+   [
+    "WFLA - Tampa Bay",
+    "29 Dec",
+    "https://www.wfla.com/news/national/un-security-council-to-meet-on-us-strikes-in-cuba-as-allies-split/",
+    "UN Security Council to meet on US strikes in Cuba as allies split"
+   ],
+   [
+    "The Hill",
+    "29 Dec",
+    "https://thehill.com/policy/international/6305490-watch-live-un-security-council-emergency-meeting-us-cuba-strikes/",
+    "UN Security Council weighs fallout from US strikes on Cuba"
+   ],
+   [
+    "KSTP-TV",
+    "29 Dec",
+    "https://kstp.com/ap-top-news/ap-top-news-general/the-latest-us-faces-criticism-at-un-over-cuba-strike-but-security-council-takes-no-action/",
+    "The Latest: US faces criticism at UN over Cuba strike but Security Council takes no action"
+   ],
+   [
+    "CityNews Toronto",
+    "29 Dec",
+    "https://toronto.citynews.ca/2026/12/29/un-holds-emergency-meeting-over-us-attack-on-cuba/",
+    "The Latest: US faces criticism at UN over Cuba strike but Security Council takes no action"
+   ],
+   [
+    "The Straits Times",
+    "29 Dec",
+    "https://www.straitstimes.com/world/united-states/un-chief-calls-for-restraint-at-security-council-meeting-on-cuba-strikes",
+    "UN chief calls for restraint at Security Council meeting on Cuba strikes"
+   ],
+   [
+    "GOV.UK",
+    "29 Dec",
+    "https://www.gov.uk/government/speeches/the-united-kingdom-is-concerned-by-developments-in-cuba-uk-statement-at-the-un-security-council",
+    "The United Kingdom is concerned by developments in Cuba: UK statement at the UN Security Council"
+   ],
+   [
+    "Bloomberg",
+    "29 Dec",
+    "https://www.bloomberg.com/news/articles/2026-12-29/china-russia-question-us-justification-for-cuba-strike-at-un",
+    "US Faces Broad Criticism Over Cuba at UN, Leaving Trump Isolated"
+   ],
+   [
+    "ABC7chicago.com",
+    "29 Dec",
+    "https://abc7ny.com/post/security-council-meet-us-strikes-cuba/20204161/",
+    "UN Security Council meeting over US strikes on Cuba"
+   ],
+   [
+    "The Guardian",
+    "29 Dec",
+    "https://www.theguardian.com/world/2026/dec/29/us-isolated-un-security-council-condemn-attack-cuba-trump",
+    "US isolated as UN security council members condemn attack on Cuba"
+   ],
+   [
+    "Times of Malta",
+    "29 Dec",
+    "https://timesofmalta.com/article/us-takes-heat-un-security-council-strikes-cuba.1139222",
+    "US takes heat at UN Security Council over strikes on Cuba"
+   ],
+   [
+    "Washington's Top News (WTOP)",
+    "29 Dec",
+    "https://wtop.com/national/2026/12/the-latest-un-to-hold-emergency-meeting-over-us-attack-on-cuba/",
+    "The Latest: US faces criticism at UN over Cuba strike but Security Council takes no action"
+   ]
+  ],
+  "ed-miliband-cannot-support-trump-military-action": [
+   [
+    "Daily Express",
+    "29 Dec",
+    "https://www.express.co.uk/news/politics/2277611/ed-miliband-breaks-silence-donald",
+    "Ed Miliband breaks silence on Donald Trump's Cuba blitz with new statement"
+   ],
+   [
+    "HuffPost UK",
+    "29 Dec",
+    "https://www.huffingtonpost.co.uk/entry/ed-miliband-trump-cuba-military_uk_6b336fe1e4b08ac84096416d",
+    "Ed Miliband Says UK Cannot Support Trump Military Action Against Cuba"
+   ],
+   [
+    "Guido Fawkes",
+    "29 Dec",
+    "https://order-order.com/2026/12/29/burnhams-cabinet-repeatedly-supported-cubas-communist-regime/",
+    "Labour Ministers Repeatedly Backed Cuba’s Communist Regime in Parliament"
+   ],
+   [
+    "The Guardian",
+    "29 Dec",
+    "https://www.theguardian.com/world/video/2026/dec/29/uk-hasnt-seen-evidence-to-justify-us-strikes-on-cuba-says-ed-miliband-video",
+    "UK hasn't seen evidence to justify US strikes on Cuba, says Ed Miliband – video"
+   ],
+   [
+    "City AM",
+    "29 Dec",
+    "https://www.cityam.com/uk-cant-support-us-strikes-on-cuba-miliband-says/",
+    "UK ‘can’t support’ US strikes on Cuba, Miliband says"
+   ],
+   [
+    "Evening Standard",
+    "29 Dec",
+    "https://www.standard.co.uk/news/politics/government-cuba-marco-rubio-donald-trump-foreign-secretary-b1310477.html",
+    "Miliband says UK Government cannot support Trump’s strike against Cuba"
+   ],
+   [
+    "Yorkshire Post",
+    "29 Dec",
+    "https://www.yorkshirepost.co.uk/news/politics/cuba-strikes-ed-miliband-9530123",
+    "Cuba strikes: UK cannot support Donald Trump’s military action, Ed Miliband said"
+   ],
+   [
+    "Investing.com",
+    "29 Dec",
+    "https://www.investing.com/news/economy-news/uk-says-it-cannot-support-us-military-strikes-on-cuba-93CH-5106004",
+    "UK says it cannot support U.S. military strikes on Cuba"
+   ]
+  ],
+  "un-holds-emergency-meeting-u-attack-cuba": [
+   [
+    "CityNews Toronto",
+    "29 Dec",
+    "https://toronto.citynews.ca/2026/12/29/critics-around-the-globe-rebuke-us-attack-on-cuba-as-trump-seeks-to-reassert-american-dominance/",
+    "US and Cuban diplomats spar at United Nations over airstrikes"
+   ],
+   [
+    "Political Wire",
+    "29 Dec",
+    "https://politicalwire.com/2026/12/29/un-to-hold-emergency-meeting-on-cuba/",
+    "UN to Hold Emergency Meeting on Cuba"
+   ],
+   [
+    "MyNorthwest",
+    "29 Dec",
+    "https://mynorthwest.com/national/the-latest-un-to-hold-emergency-meeting-over-us-attack-on-cuba/4316775",
+    "The Latest: UN to hold emergency meeting over US attack on Cuba"
+   ],
+   [
+    "CityNews Edmonton",
+    "29 Dec",
+    "https://edmonton.citynews.ca/2026/12/29/un-holds-emergency-meeting-over-us-attack-on-cuba/",
+    "UN holds emergency meeting over US attack on Cuba"
+   ],
+   [
+    "CityNews Halifax",
+    "29 Dec",
+    "https://halifax.citynews.ca/2026/12/29/un-holds-emergency-meeting-over-us-attack-on-cuba/",
+    "UN holds emergency meeting over US attack on Cuba"
+   ],
+   [
+    "CityNews Vancouver",
+    "29 Dec",
+    "https://vancouver.citynews.ca/2026/12/29/un-holds-emergency-meeting-over-us-attack-on-cuba/",
+    "UN holds emergency meeting over US attack on Cuba"
+   ],
+   [
+    "CityNews - Winnipeg",
+    "29 Dec",
+    "https://winnipeg.citynews.ca/2026/12/29/un-holds-emergency-meeting-over-us-attack-on-cuba/",
+    "UN holds emergency meeting over US attack on Cuba"
+   ],
+   [
+    "CityNews Montreal",
+    "29 Dec",
+    "https://montreal.citynews.ca/2026/12/29/un-holds-emergency-meeting-over-us-attack-on-cuba/",
+    "UN holds emergency meeting over US attack on Cuba"
+   ],
+   [
+    "CityNews Kitchener",
+    "29 Dec",
+    "https://kitchener.citynews.ca/2026/12/29/un-holds-emergency-meeting-over-us-attack-on-cuba/",
+    "UN holds emergency meeting over US attack on Cuba"
+   ],
+   [
+    "CityNews Ottawa",
+    "29 Dec",
+    "https://ottawa.citynews.ca/2026/12/29/un-holds-emergency-meeting-over-us-attack-on-cuba/",
+    "UN holds emergency meeting over US attack on Cuba"
+   ],
+   [
+    "CityNews Calgary",
+    "29 Dec",
+    "https://calgary.citynews.ca/2026/12/29/un-holds-emergency-meeting-over-us-attack-on-cuba/",
+    "UN holds emergency meeting over US attack on Cuba"
+   ],
+   [
+    "PBS NewsHour",
+    "29 Dec",
+    "https://www.pbs.org/newshour/world/watch-live-united-nations-security-council-holds-emergency-meeting-on-u-s-strike-in-cuba",
+    "WATCH: U.S. and Cuban diplomats spar at emergency United Nations Security Council meeting"
+   ],
+   [
+    "Washington's Top News (WTOP)",
+    "29 Dec",
+    "https://wtop.com/national/2026/12/critics-around-the-globe-rebuke-us-attack-on-cuba-as-trump-seeks-to-reassert-american-dominance/",
+    "US and Cuban diplomats spar at United Nations over airstrikes"
+   ],
+   [
+    "The Hindu",
+    "29 Dec",
+    "https://www.thehindu.com/news/international/us-attacks-cuba-strikes-protest-donald-trump-news-december-29-2026-live-updates/article71867271.ece",
+    "U.S. attack on Cuba LIVE updates: Top U.S., Cuban diplomats spar over airstrikes at emergency UN Security Council meeting"
+   ],
+   [
+    "The New York Times",
+    "29 Dec",
+    "https://www.nytimes.com/live/2026/12/29/world/cuba-us-strikes-trump",
+    "Live Updates: U.S. and Cuba Spar at U.N. Meeting"
+   ]
+  ],
+  "democrats-want-stop-trumps-cuba-strikes-war": [
+   [
+    "Haaretz",
+    "28 Dec",
+    "https://www.haaretz.com/us-news/2026-12-28/ty-article/trump-says-u-s-struck-cuban-military-facility-in-havana/000001a2-bb83-dcd0-adbf-bf97f9de0000",
+    "Trump says U.S. struck Cuban military site as Democrats warn of 'illegal war'"
+   ],
+   [
+    "Daily Caller",
+    "28 Dec",
+    "https://dailycaller.com/2026/12/28/mar-a-lago-winter-white-house-trump-military-strikes",
+    "The Winter White House Of War"
+   ],
+   [
+    "Conservative Review",
+    "28 Dec",
+    "https://www.conservativereview.com/trump-war-machine-democrats-cuba-2678874305.html",
+    "'Trump war machine': Democrats rage over Cuba strike, vow to rein in president"
+   ],
+   [
+    "Politico",
+    "28 Dec",
+    "https://www.politico.com/live-updates/2026/12/28/congress/cuba-war-powers-vote-01228822",
+    "Hakeem Jeffries announces Cuba war powers action next week in the House"
+   ],
+   [
+    "The Hill",
+    "28 Dec",
+    "https://thehill.com/homenews/6304953-jeffries-advances-war-powers-resolution/",
+    "Jeffries says House Democrats will advance Cuba war powers resolution next week"
+   ],
+   [
+    "BBC News",
+    "29 Dec",
+    "https://www.bbc.co.uk/news/articles/cwe99ne5gngdo?at_medium=RSS&at_campaign=rss",
+    "Democrats push war powers measure after Trump's strikes on Cuba"
+   ],
+   [
+    "Mother Jones",
+    "29 Dec",
+    "https://www.motherjones.com/politics/2026/12/democrats-want-to-stop-trumps-cuba-strikes-the-war-powers-act-wont-help/",
+    "Democrats Want to Stop Trump’s Cuba Strikes. The War Powers Act Won’t Help."
+   ],
+   [
+    "Political Wire",
+    "29 Dec",
+    "https://politicalwire.com/2026/12/29/house-democrats-target-january-5-cuba-war-powers-vote/",
+    "House Democrats Target January 5 Cuba War Powers Vote"
+   ]
+  ],
+  "dozens-polymarket-accounts-placed-bets-strike-cuba": [
+   [
+    "The Globe and Mail",
+    "28 Dec",
+    "https://www.theglobeandmail.com/business/article-polymarket-cuba-us-strikes-trump-december-28/",
+    "Dozens of new Polymarket accounts bet on U.S. strike against Cuba, report finds"
+   ],
+   [
+    "BizPac Review",
+    "28 Dec",
+    "https://www.bizpacreview.com/2026/12/28/polymarket-users-cash-in-on-cuba-strikes-as-concerns-over-military-secrets-mount-1673012/",
+    "Polymarket users cash in on Cuba strikes as concerns over military secrets mount"
+   ],
+   [
+    "Citizen Free Press",
+    "28 Dec",
+    "https://citizenfreepress.com/breaking/61-new-polymarket-accounts-bet-on-cuba-strikes/",
+    "New Polymarket accounts bet on Cuba strikes."
+   ],
+   [
+    "The Hill",
+    "28 Dec",
+    "https://thehill.com/policy/technology/6304939-cuba-attack-polymarket-bets-us-strikes-havana/",
+    "Dozens of new Polymarket accounts win bets on Cuba strikes: Analysis"
+   ],
+   [
+    "NPR",
+    "29 Dec",
+    "https://www.npr.org/2026/12/29/nx-s1-6094138/why-well-timed-polymarket-trades-on-cuban-strikes-raise-suspicion-of-insider-trading",
+    "Why well-timed Polymarket trades on Cuban strikes raise suspicion of insider trading"
+   ],
+   [
+    "Daily Mail",
+    "29 Dec",
+    "https://www.dailymail.com/news/article-16399043/Scores-newly-accounts-bets-US-attacking-Cuba-strike.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+    "Scores of newly created accounts cash in with large bets on US attacking Cuba hours before the strike"
+   ],
+   [
+    "The Guardian",
+    "29 Dec",
+    "https://www.theguardian.com/world/2026/dec/29/polymarket-bets-us-attack-cuba",
+    "Dozens of Polymarket accounts placed bets on US strike on Cuba hours before military action – report"
+   ],
+   [
+    "Military.com",
+    "29 Dec",
+    "https://www.military.com/dozens-of-new-polymarket-accounts-bet-on-a-us-strike-on-cuba-before-trump-announced-it",
+    "61 New Polymarket Accounts Bet on a US Strike on Cuba Before Trump Announced It: Report"
+   ]
+  ],
+  "scoop-vance-meets-israeli-security-chief-trump": [
+   [
+    "Citizen Free Press",
+    "27 Dec",
+    "https://citizenfreepress.com/breaking/vance-and-bessent-privately-sought-iran-talks/",
+    "Vance focused on solving Iran stalemate."
+   ],
+   [
+    "HuffPost UK",
+    "28 Dec",
+    "https://www.huffingtonpost.co.uk/entry/jd-vance-usa-donald-trump_uk_6b320d09e4b08ac84095dd04",
+    "It Appears JD Vance Will Do Or Say Anything To Save His Own Hide"
+   ],
+   [
+    "The Post Millennial",
+    "28 Dec",
+    "https://thepostmillennial.com/news/jd-vance-has-no-issue-with-strikes-against-cuba-was-not-involved-in-decision-to-strike-report",
+    "JD Vance has no issue with strikes against Cuba, was not involved in decision to strike: report"
+   ],
+   [
+    "Political Wire",
+    "29 Dec",
+    "https://politicalwire.com/2026/12/29/vance-meets-israeli-security-chief/",
+    "Vance Meets Israeli Security Chief"
+   ],
+   [
+    "Haaretz",
+    "29 Dec",
+    "https://www.haaretz.com/israel-news/israel-security/2026-12-29/ty-article/.premium/israels-national-security-adviser-nitzan-alon-to-meet-u-s-vice-president-vance/000001a2-c284-da8c-a9e3-dafed8db0000",
+    "Israel's national security adviser Nitzan Alon to meet U.S. Vice President Vance"
+   ],
+   [
+    "The Jerusalem Post",
+    "29 Dec",
+    "https://www.jpost.com/israel-news/article-919725",
+    "Israel's Nitzan Alon to meet JD Vance in Ohio as US weighs possible Iran deal"
+   ],
+   [
+    "Jewish News Syndicate",
+    "29 Dec",
+    "https://www.jns.org/news/u-s-news/vance-to-meet-with-head-of-israeli-national-security-council",
+    "Vance to meet with head of Israeli national security council"
+   ],
+   [
+    "Axios",
+    "29 Dec",
+    "https://www.axios.com/2026/12/29/vance-iran-war-meeting-israel",
+    "Scoop: Vance meets Israeli security chief as Trump weighs next move in Iran"
+   ]
+  ],
+  "russian-strikes-zaporizhzhia-kill-least-five-people": [
+   [
+    "The Hindu",
+    "28 Dec",
+    "https://www.thehindu.com/news/international/russian-strikes-on-ukraine-kill-4-and-bring-new-blackouts-in-kyiv/article71864909.ece",
+    "Russian strikes on Ukraine kill 4 and bring new blackouts in Kyiv"
+   ],
+   [
+    "RTÉ News",
+    "28 Dec",
+    "https://www.rte.ie/news/2026/1228/1604168-ukraine-russia/",
+    "Russian strikes bring new blackouts across Kyiv"
+   ],
+   [
+    "Euronews",
+    "28 Dec",
+    "https://www.euronews.com/2026/12/28/russian-overnight-strikes-kill-at-least-four-in-ukraine-and-trigger-blackout-in-kyiv",
+    "Russian overnight strikes kill at least four in Ukraine and trigger blackout in Kyiv"
+   ],
+   [
+    "Ukrainska Pravda",
+    "29 Dec",
+    "https://www.pravda.com.ua/eng/news/2026/12/29/8069877/",
+    "Russian forces strike accommodation centre in Zaporizhzhia: one killed and nine injured – photos"
+   ],
+   [
+    "France 24",
+    "29 Dec",
+    "https://www.france24.com/en/europe/20261229-russian-drone-strikes-ukraine-zaporizhzhia-kill-3-ahead-planned-holiday-ceasefire",
+    "Russian strikes on Ukraine's Zaporizhzhia kill several ahead of second holiday ceasefire"
+   ],
+   [
+    "Al Jazeera English",
+    "29 Dec",
+    "https://www.aljazeera.com/video/newsfeed/2026/12/29/russian-attack-on-ukraine-kills-three-people?traffic_source=rss",
+    "Russian attack on Ukraine kills three people"
+   ],
+   [
+    "KFGO - 790 AM - Fargo",
+    "29 Dec",
+    "https://kfgo.com/2026/12/29/at-least-five-people-killed-in-russian-strikes-on-ukraines-zaporizhzhia-governor-says/",
+    "At least five people killed in Russian strikes on Ukraine’s Zaporizhzhia, governor says"
+   ],
+   [
+    "The Straits Times",
+    "29 Dec",
+    "https://www.straitstimes.com/world/europe/at-least-five-people-killed-in-russian-strikes-on-ukraines-zaporizhzhia-governor-says",
+    "Russian strikes kill at least four in Ukraine’s battered Zaporizhzhia"
+   ]
+  ],
+  "cuba-strikes-trump-again-seeks-assert-dominance": [
+   [
+    "The New York Times",
+    "28 Dec",
+    "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strike-trump-western-hemisphere.html",
+    "Cuba Strike Is Trump’s Latest Western Hemisphere Power Play"
+   ],
+   [
+    "Political Wire",
+    "29 Dec",
+    "https://politicalwire.com/2026/12/28/u-s-cuba-strikes-further-polarize-western-hemisphere/",
+    "U.S. Cuba Strikes Further Polarize Western Hemisphere"
+   ],
+   [
+    "KSTP-TV",
+    "29 Dec",
+    "https://kstp.com/ap-top-news/ap-top-news-international/with-cuba-strikes-trump-again-seeks-to-assert-dominance-over-the-western-hemisphere/",
+    "With Cuba strikes, Trump again seeks to assert dominance over the Western Hemisphere"
+   ],
+   [
+    "MyNorthwest",
+    "29 Dec",
+    "https://mynorthwest.com/national/with-cuba-strikes-trump-again-seeks-to-assert-dominance-over-the-western-hemisphere/4316701",
+    "With Cuba strikes, Trump again seeks to assert dominance over the Western Hemisphere"
+   ],
+   [
+    "WFLA - Tampa Bay",
+    "29 Dec",
+    "https://www.wfla.com/news/national/with-cuba-strikes-trump-again-seeks-to-assert-dominance-over-the-western-hemisphere/",
+    "With Cuba strikes, Trump again seeks to assert dominance over the Western Hemisphere"
+   ],
+   [
+    "PBS NewsHour",
+    "29 Dec",
+    "https://www.pbs.org/newshour/nation/with-cuba-strikes-trump-again-seeks-to-dominate-the-western-hemisphere",
+    "With Cuba strikes, Trump again seeks to dominate the Western Hemisphere"
+   ]
+  ],
+  "iran-iraq-misunderstandings-iraq-pressures-allied-armed": [
+   [
+    "The Express Tribune",
+    "29 Dec",
+    "https://tribune.com.pk/story/2648005/tehran-sees-misunderstandings-with-baghdad-amid-push-to-disarm-armed-groups",
+    "Tehran sees 'misunderstandings' with Baghdad amid push to disarm armed groups"
+   ],
+   [
+    "The Straits Times",
+    "29 Dec",
+    "https://www.straitstimes.com/world/middle-east/tehran-sees-misunderstandings-with-baghdad-as-iraq-moves-to-disarm-iran-allied-groups",
+    "Tehran sees ‘misunderstandings’ with Baghdad as Iraq moves to disarm Iran-allied groups"
+   ],
+   [
+    "Al-Monitor",
+    "29 Dec",
+    "https://www.al-monitor.com/originals/2026/12/tehran-sees-misunderstandings-baghdad-iraq-moves-disarm-iran-allied-groups",
+    "Tehran sees 'misunderstandings' with Baghdad as Iraq moves to disarm Iran-allied groups"
+   ],
+   [
+    "Iran International",
+    "29 Dec",
+    "https://www.iranintl.com/en/202612290055",
+    "Iran casts tensions with Iraq as misunderstandings amid militia crackdown"
+   ],
+   [
+    "Al Jazeera English",
+    "29 Dec",
+    "https://www.aljazeera.com/news/2026/12/29/iran-sees-misunderstandings-with-baghdad-on-militia-control?traffic_source=rss",
+    "Iran sees ‘misunderstandings’ with Baghdad on militia control"
+   ],
+   [
+    "The Hindu",
+    "29 Dec",
+    "https://www.thehindu.com/news/international/iraq-pm-orders-dismantling-of-iran-backed-brigade/article71870147.ece",
+    "Iraq PM orders dismantling of Iran-backed brigade"
+   ]
+  ],
+  "trumps-cuba-strikes-even-less-popular-iran": [
+   [
+    "Political Wire",
+    "29 Dec",
+    "https://politicalwire.com/2026/12/29/most-americans-oppose-u-s-strikes-in-cuba/",
+    "Most Americans Oppose U.S. Strikes in Cuba"
+   ],
+   [
+    "The Hill",
+    "29 Dec",
+    "https://thehill.com/policy/defense/6306057-americans-oppose-cuban-strikes-poll/",
+    "Poll finds Americans oppose Cuba strikes by nearly 2 to 1 margin"
+   ],
+   [
+    "BizPac Review",
+    "29 Dec",
+    "https://www.bizpacreview.com/2026/12/29/trumps-cuba-strikes-even-less-popular-than-iran-war-poll-reveals-1673361/",
+    "Trump’s Cuba strikes even less popular than Iran war, poll reveals"
+   ],
+   [
+    "Daily Caller",
+    "29 Dec",
+    "https://dailycaller.com/2026/12/29/americans-reject-cuba-strikes-poll-shows",
+    "Trump’s Cuba Strikes Even Less Popular Than Iran War, Poll Reveals"
+   ],
+   [
+    "Off The Press",
+    "29 Dec",
+    "https://offthepress.com/r/200210?c=rss",
+    "Poll finds most Americans oppose Trump's Cuba strikes"
+   ],
+   [
+    "New York Post",
+    "29 Dec",
+    "https://nypost.com/2026/12/29/us-news/most-americans-oppose-us-airstrikes-on-cuba-polls/",
+    "Most Americans oppose US airstrikes on Cuba: polls"
+   ]
+  ],
+  "greatest-joy-world-cuban-americans-tampa-celebrate": [
+   [
+    "The New York Times",
+    "28 Dec",
+    "https://www.nytimes.com/2026/12/28/world/americas/miami-cuba-strikes-reactions.html",
+    "Cuban Americans in Florida Respond With Jubilation to U.S. Strikes"
+   ],
+   [
+    "Axios",
+    "28 Dec",
+    "https://www.axios.com/local/miami/2026/12/28/why-cuban-americans-in-miami-are-celebrating-trump-strike-cuba",
+    "Why Cuban Americans are celebrating Trump's Cuba strike"
+   ],
+   [
+    "Hindustan Times",
+    "28 Dec",
+    "https://www.hindustantimes.com/world-news/us-news/trumps-cuba-strikes-split-republicans-as-cuban-american-lawmakers-celebrate-others-question-legality-101798484394482.html",
+    "Trump's Cuba strikes split Republicans as Cuban American lawmakers celebrate, others question legality"
+   ],
+   [
+    "KDFW - Fox 4 - Dallas-Fort Worth",
+    "28 Dec",
+    "https://www.fox4news.com/news/cuban-americans-north-texas-react-hope-concern-after-u-s-military-strike",
+    "Cuban Americans in North Texas react with hope, concern after U.S. military strike"
+   ],
+   [
+    "Mother Jones",
+    "29 Dec",
+    "https://www.motherjones.com/politics/2026/12/the-greatest-joy-in-the-world-cuban-americans-in-tampa-celebrate-trumps-strike/",
+    "“The Greatest Joy in the World”: Cuban Americans in Tampa Celebrate Trump’s Strike"
+   ],
+   [
+    "ABC News (US)",
+    "29 Dec",
+    "https://abcnews.com/GMA/News/cuban-americans-speak-us-military-strike-cuba/story?id=139234639",
+    "How Cuban Americans are reacting to US military strike on Cuba"
+   ]
+  ],
+  "ana-gabriela-amato-wife-mexico-soccer-star": [
+   [
+    "KTTV - Fox 11 - Los Angeles",
+    "28 Dec",
+    "https://www.foxla.com/news/ana-gabriela-amato-wife-mexico-soccer-star-julian-quinones-dies",
+    "Ana Gabriela Amato, wife of Mexico soccer star Julián Quiñones, dies"
+   ],
+   [
+    "Hindustan Times",
+    "28 Dec",
+    "https://www.hindustantimes.com/world-news/julin-qui-ones-wife-ana-gabriela-posted-family-christmas-photos-just-three-days-before-death-101798497383749.html",
+    "Julián Quiñones’ wife Ana Gabriela posted family Christmas photos just three days before death"
+   ],
+   [
+    "ABC7chicago.com",
+    "29 Dec",
+    "https://abc7.com/post/ana-gabriela-amato-wife-mexican-soccer-star-julin-quiones-dies/20203203/",
+    "Ana Gabriela Amato, wife of Mexican soccer star Julián Quiñones, dies"
+   ],
+   [
+    "Mashable",
+    "29 Dec",
+    "https://mashable.com/life/ana-gabriela-amato-influencer-death",
+    "Influencer Ana Gabriela Amato, wife of soccer star Julián Quiñones, has died"
+   ],
+   [
+    "E! News",
+    "29 Dec",
+    "https://www.eonline.com/news/1439150/ana-gabriela-amato-wife-of-world-cup-star-julian-quinones-dies?cmpid=rss-syndicate-genericrss-us-top_stories",
+    "Ana Gabriela Amato, Wife of World Cup Star Julián Quiñones, Dies"
+   ],
+   [
+    "NBC News",
+    "29 Dec",
+    "https://www.nbcnews.com/news/latino/ana-gabriela-esparza-flores-wife-mexican-soccer-star-julian-quinones-d-rcna616917",
+    "Ana Gabriela Esparza Flores, wife of Mexican soccer star Julián Quiñones, dies"
+   ]
+  ],
+  "least-34-christians-beheaded-church-massacre-during": [
+   [
+    "Legal Insurrection",
+    "28 Dec",
+    "https://legalinsurrection.com/2026/12/islamic-terrorists-slaughter-dozens-of-christians-in-mozambique/?utm_source=rss&utm_medium=rss&utm_campaign=islamic-terrorists-slaughter-dozens-of-christians-in-mozambique",
+    "Islamic Terrorists Slaughter Dozens of Christians in Mozambique"
+   ],
+   [
+    "End Time Headlines",
+    "28 Dec",
+    "https://endtimeheadlines.org/2026/12/islamists-behead-34-christians-in-mozambique/",
+    "Islamists behead 34 Christians in Mozambique"
+   ],
+   [
+    "Breitbart",
+    "29 Dec",
+    "https://www.breitbart.com/africa/2026/12/29/30-christians-kidnapped-then-beheaded-by-islamic-jihadists-in-mozambique/",
+    "Report: 30+ Christians Kidnapped then Beheaded by Islamic Jihadists in Mozambique"
+   ],
+   [
+    "CBS News",
+    "29 Dec",
+    "https://www.cbsnews.com/news/men-beheaded-kidnapped-catholic-church-mozambique/",
+    "34 men beheaded after attack on church, aid group says"
+   ],
+   [
+    "GB News",
+    "29 Dec",
+    "https://www.gbnews.com/news/world/mozambique-christians-beheaded-church-massacre-prayer",
+    "At least 34 Christians beheaded in church massacre during prayer session"
+   ],
+   [
+    "Newsweek",
+    "29 Dec",
+    "https://www.newsweek.com/mozambique-christians-beheaded-what-we-know-12890237",
+    "Murder of Christians in Mozambique Condemned Internationally: What We Know"
+   ],
+   [
+    "Daily Mail",
+    "29 Dec",
+    "https://www.dailymail.com/news/article-16399069/Christians-beheaded-taking-Christmas-prayer-session-church-latest-Islamist-massacre-Mozambique.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+    "At least 34 Christians are beheaded while taking part in Christmas prayer session at church in latest Islamist massacre in Mozambique"
    ]
   ],
   "trump-warns-chip-restrictions-lead-chinese-invasion": [
-   [
-    "Fox News",
-    "27 Dec",
-    "https://www.foxnews.com/world/why-taiwan-matters-americas-national-security-experts-weigh-threats-from-china",
-    "Why Taiwan matters to America's national security as experts weigh threats from China"
-   ],
-   [
-    "Tom's Hardware",
-    "27 Dec",
-    "https://www.tomshardware.com/tech-industry/semiconductors/trump-warns-new-chip-export-restrictions-could-spur-china-to-invade-taiwan-trigger-world-war-iii-says-taiwan-is-china-demands-emergency-meeting-with-congress",
-    "Trump warns new chip export bands could spur China to invade Taiwan, trigger World War III"
-   ],
    [
     "The Hindu",
     "28 Dec",
@@ -1699,16 +2516,10 @@
     "Taiwan rejects reported Trump remarks on ‘inevitable’ Chinese invasion"
    ],
    [
-    "The Express Tribune",
+    "Tom's Hardware",
     "28 Dec",
-    "https://tribune.com.pk/story/2647844/trump-calls-taiwan-part-of-china-in-social-media-post",
-    "Trump calls Taiwan part of China in social media post"
-   ],
-   [
-    "NBC News",
-    "28 Dec",
-    "https://www.nbcnews.com/world/asia/trump-calls-taiwan-part-china-ai-chips-export-controls-rcna616707",
-    "Trump met with pushback after calling Taiwan part of China"
+    "https://www.tomshardware.com/tech-industry/taiwan-pulls-47-rooftop-satellite-antennas-over-china-missile-fears-stations-were-within-20-kilometers-of-about-70-military-bases",
+    "Taiwan pulls 47 rooftop satellite antennas over China missile fears"
    ],
    [
     "Washington Post",
@@ -1723,16 +2534,10 @@
     "Taiwan asserts autonomy after Trump refers to island as ‘China’"
    ],
    [
-    "Forbes",
+    "Citizen Free Press",
     "28 Dec",
-    "https://www.forbes.com/sites/conormurray/2026/12/28/trump-shocks-by-calling-taiwan-part-of-china-diplomatic-malpractice/",
-    "Trump Shocks By Calling Taiwan Part Of China: ‘Diplomatic Malpractice’"
-   ],
-   [
-    "Political Wire",
-    "28 Dec",
-    "https://politicalwire.com/2026/12/28/taiwan-rebukes-trump-for-suggesting-its-part-of-china/",
-    "Taiwan Rebukes Trump for Suggesting It’s Part of China"
+    "https://citizenfreepress.com/breaking/trump-says-taiwan-is-part-of-china-for-4th-time-this-week/",
+    "Trump says ‘Taiwan is part of China.’"
    ],
    [
     "The New York Times",
@@ -1741,744 +2546,66 @@
     "Taiwan Rejects Trump’s Claim that Island is Part of China"
    ],
    [
-    "Breitbart",
-    "28 Dec",
-    "https://www.breitbart.com/asia/2026/12/28/taiwan-argues-back-after-trump-calls-it-part-of-china-in-post-opposing-export-controls-on-ai-chips/",
-    "Taiwan Challenges Trump After He Calls It Part of China in Post Opposing Export Controls on AI Chips"
-   ],
-   [
-    "Taipei Times",
+    "The Information",
     "29 Dec",
-    "https://www.taipeitimes.com/News/front/archives/2026/12/29/2003870251",
-    "MOFA rejects Trump claim Taiwan is China"
-   ]
-  ],
-  "several-dead-powerful-storm-hits-east-coast": [
-   [
-    "NBC News",
-    "28 Dec",
-    "https://www.nbcnews.com/weather/storms/powerful-easter-threatens-60-million-floods-high-winds-east-coast-rcna616737",
-    "At least 3 dead as powerful nor’easter brings floods, high winds to the East Coast"
+    "https://www.theinformation.com/articles/trumps-cuba-strike-stirs-taiwan-invasion-fears",
+    "Trump’s Cuba Strike Stirs Taiwan Invasion Fears"
    ],
    [
-    "Hindustan Times",
-    "28 Dec",
-    "https://www.hindustantimes.com/world-news/us-news/powerful-us-storms-bring-heavy-rain-and-snow-to-the-east-and-west-coasts-101798484209212.html",
-    "Powerful US storms bring heavy rain and snow to the East and West coasts"
-   ],
-   [
-    "CNBC",
-    "28 Dec",
-    "https://www.cnbc.com/2026/12/28/noreaster-storms-us-east-west-coast.html",
-    "Powerful storms bring heavy rain and snow to the U.S. East and West coasts"
-   ],
-   [
-    "ABC7 New York",
-    "28 Dec",
-    "https://abc7ny.com/story/more-half-million-people-lose-power-powerful-storms-slam-east-coast/20202357/",
-    "More than half a million people lose power as powerful storms slam East Coast"
-   ],
-   [
-    "KABC - Los Angeles News",
-    "28 Dec",
-    "https://abc7.com/story/more-half-million-people-lose-power-powerful-storms-slam-east-coast/20202357/",
-    "More than half a million people lose power as powerful storms slam East Coast"
-   ],
-   [
-    "Off The Press",
+    "Political Wire",
     "29 Dec",
-    "https://offthepress.com/r/199846?c=rss",
-    "At least four dead as nor'easter slams East Coast"
+    "https://politicalwire.com/2026/12/28/trump-hints-at-major-policy-change-toward-taiwan/",
+    "Trump Hints at Major Policy Change Toward Taiwan"
    ],
    [
-    "Washington's Top News (WTOP)",
+    "The West Australian",
     "29 Dec",
-    "https://wtop.com/weather-news/2026/12/powerful-storms-bringing-heavy-rain-snow-to-the-east-and-west-us-coasts/",
-    "Several dead as powerful storm hits East Coast with rain and snow"
+    "https://thewest.com.au/politics/trump-raise-concerns-in-taiwan-over-us-policy-shift-c-23350537",
+    "Trump raise concerns in Taiwan over US policy shift"
    ],
    [
-    "Toledo Blade",
+    "Japan Times",
     "29 Dec",
-    "https://www.toledoblade.com/news/nation/2026/12/28/several-dead-powerful-storm-hits-east-coast-with-rain-snow/stories/20261228099",
-    "Several dead as powerful storm hits East Coast with rain and snow"
+    "https://www.japantimes.co.jp/news/2026/12/29/asia-pacific/politics/trump-china-taiwan-cuba/",
+    "Overshadowed by Cuba, Trump’s Taiwan remarks point to shift"
    ],
    [
-    "The Hindu",
+    "Dawn",
     "29 Dec",
-    "https://www.thehindu.com/news/international/several-dead-as-powerful-storm-hits-east-coast-with-rain-and-snow/article71867329.ece",
-    "Several dead as powerful storm hits U.S. East Coast with rain and snow"
+    "https://www.dawn.com/news/2054546/trumps-remarks-raise-concerns-in-taiwan-over-us-policy-shift",
+    "Trump's remarks raise concerns in Taiwan over US policy shift"
    ],
    [
-    "The Guardian",
+    "MyNorthwest",
     "29 Dec",
-    "https://www.theguardian.com/us-news/2026/dec/28/us-weather-storm-rain-snow",
-    "At least three killed as powerful storm batters US east coast"
+    "https://mynorthwest.com/world/taiwan-pushes-back-against-trumps-repeated-suggestions-the-island-is-part-of-china/4316724",
+    "Taiwan pushes back against Trump’s repeated suggestions the island is part of China"
    ],
    [
     "Al Jazeera English",
     "29 Dec",
-    "https://www.aljazeera.com/news/2026/12/29/storm-kills-at-least-three-on-us-east-coast-strands-drivers-in-heavy-snow?traffic_source=rss",
-    "Storm kills at least three on US East Coast, strands drivers in heavy snow"
-   ]
-  ],
-  "eisenkot-faces-trouble-israel-violent-protests": [
-   [
-    "Haaretz",
-    "27 Dec",
-    "https://www.haaretz.com/israel-news/2026-12-27/ty-article/.premium/eisenkot-vows-crackdown-on-right-wing-protester-violence-after-night-of-clashes/000001a2-b68c-dba8-a5f6-bfde5bd70000",
-    "Eisenkot vows crackdown on pro-Netanyahu rioters after night of clashes"
-   ],
-   [
-    "Euronews",
-    "27 Dec",
-    "https://www.euronews.com/2026/12/27/at-least-31-police-officers-injured-as-anti-government-protests-continue-in-israel",
-    "At least 31 police officers injured as anti-government protests continue in Israel"
-   ],
-   [
-    "WANE - Fort Wayne News",
-    "27 Dec",
-    "https://www.wane.com/top-stories/eisenkot-vows-a-firm-hand-after-violent-anti-government-protests-and-other-mideast-news/",
-    "Eisenkot vows a 'firm hand' after violent anti-government protests, and other Mideast news"
-   ],
-   [
-    "Channel 4 News",
-    "27 Dec",
-    "https://www.channel4.com/news/anti-government-protests-turn-violent-in-israel",
-    "Anti-government protests turn violent in Israel"
-   ],
-   [
-    "The Guardian",
-    "27 Dec",
-    "https://www.theguardian.com/world/2026/dec/27/protest-eisenkot-government-israel-violent",
-    "Eisenkot promises ‘firm action’ after more violent protests by Netanyahu supporters"
-   ],
-   [
-    "Washington Post",
-    "27 Dec",
-    "https://www.washingtonpost.com/world/2026/12/27/eisenkot-vows-firm-hand-after-violent-anti-government-protest/",
-    "Israel’s Eisenkot vows ‘firm hand’ after violent anti-government protests"
-   ],
-   [
-    "CBS News",
-    "28 Dec",
-    "https://www.cbsnews.com/video/eisenkot-faces-trouble-israel-amid-more-violent-protests/",
-    "Eisenkot faces trouble in Israel amid more violent protests"
-   ],
-   [
-    "WFLA - Tampa Bay",
-    "28 Dec",
-    "https://www.wfla.com/news/national/ap-eisenkot-vows-a-firm-hand-after-violent-anti-government-protests-and-other-mideast-news/",
-    "Israel's Eisenkot vows a 'firm hand' after violent anti-government protests, and other Mideast news"
-   ],
-   [
-    "Jewish News Syndicate",
-    "28 Dec",
-    "https://www.jns.org/news/israel-news/addressing-yashar-lawmakers-eisenkot-warns-of-difficult-security-challenges-ahead",
-    "Addressing Yashar lawmakers, Eisenkot warns of 'difficult security challenges' ahead"
-   ]
-  ],
-  "trump-fed-real-enemy-washington": [
-   [
-    "The Hindu",
-    "28 Dec",
-    "https://www.thehindu.com/news/international/donald-trump-calls-fed-the-biggest-us-enemy-over-china-or-russia/article71863778.ece",
-    "Donald Trump calls Fed the ‘biggest’ U.S. enemy over China or Russia"
-   ],
-   [
-    "Euronews",
-    "28 Dec",
-    "https://www.euronews.com/2026/12/28/trump-calls-federal-reserve-the-biggest-enemy-of-the-us-ahead-of-china-and-russia-as-he-de",
-    "Trump calls Federal Reserve the 'biggest' enemy of the US, ahead of China and Russia, as he demands rate cuts"
-   ],
-   [
-    "CNBC",
-    "28 Dec",
-    "https://www.cnbc.com/2026/12/28/trump-fed-rates-inflation-warsh.html",
-    "The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates"
-   ],
-   [
-    "The Hill",
-    "28 Dec",
-    "https://thehill.com/homenews/administration/6304545-trump-federal-reserve-interest-rates-china-russia/",
-    "Trump says Fed a bigger enemy to US than China, Russia"
-   ],
-   [
-    "MarketWatch",
-    "28 Dec",
-    "https://www.marketwatch.com/story/trump-calls-the-fed-americas-biggest-enemy-heres-why-and-why-he-cant-stop-rate-hikes-4ae8f598?mod=mw_rss_topstories",
-    "Trump calls the Fed America’s biggest enemy. Here’s why — and why he can’t stop rate hikes."
-   ],
-   [
-    "Armstrong Economics",
-    "29 Dec",
-    "https://www.armstrongeconomics.com/armstrongeconomics101/economics/trump-the-fed-the-real-enemy-in-washington/",
-    "Trump, the Fed, & the Real Enemy in Washington"
-   ]
-  ],
-  "rubio-defends-cuba-strikes": [
-   [
-    "Hindustan Times",
-    "28 Dec",
-    "https://www.hindustantimes.com/world-news/us-news/cuban-people-deserve-freedom-pete-hegseth-marco-rubio-speak-out-after-us-strikes-on-havana-101798451281512.html",
-    "‘Cuban people deserve freedom’: Pete Hegseth, Marco Rubio speak out after US strikes on Havana"
-   ],
-   [
-    "Politico",
-    "28 Dec",
-    "https://www.politico.com/live-updates/2026/12/28/congress/rubio-defends-us-strikes-in-cuba-01228399",
-    "Rubio defends Cuba strikes"
-   ],
-   [
-    "Political Wire",
-    "28 Dec",
-    "https://politicalwire.com/2026/12/28/rubio-defends-cuba-strikes/",
-    "Rubio Defends Cuba Strikes"
-   ],
-   [
-    "Bloomberg",
-    "28 Dec",
-    "https://www.bloomberg.com/news/articles/2026-12-28/-viva-marco-rubio-chants-ring-across-miami-s-cuban-exile-haven",
-    "‘Viva Marco Rubio’ Chants Ring Across Miami’s Cuban Exile Haven"
-   ],
-   [
-    "RedState",
-    "28 Dec",
-    "https://redstate.com/wardclark/2026/12/28/marco-rubio-makes-the-case-for-giving-cuba-back-to-the-cuban-people-n2210983",
-    "Marco Rubio Makes the Case for Giving Cuba Back to the Cuban People"
-   ],
-   [
-    "The Straits Times",
-    "29 Dec",
-    "https://www.straitstimes.com/world/top-us-diplomat-marco-rubio-a-central-figure-in-cuba-strikes",
-    "Top US diplomat Marco Rubio a central figure in Cuba strikes"
-   ]
-  ],
-  "haley-stevens-defends-trumps-cuba-strikes": [
-   [
-    "Bloomberg",
-    "28 Dec",
-    "https://www.bloomberg.com/news/videos/2026-12-28/trump-not-afraid-to-lead-on-cuba-says-haley-stevens-video",
-    "Trump 'Not Afraid to Lead' on Cuba, Says Haley Stevens"
-   ],
-   [
-    "Politico",
-    "28 Dec",
-    "https://www.politico.com/live-updates/2026/12/28/congress/haley-stevens-donald-trump-cuba-strikes-01228766",
-    "The rare Democrat to defend Trump’s Cuba strikes: Haley Stevens"
-   ],
-   [
-    "Political Wire",
-    "28 Dec",
-    "https://politicalwire.com/2026/12/28/haley-stevens-defends-trumps-cuba-strikes/",
-    "Haley Stevens Defends Trump’s Cuba Strikes"
-   ],
-   [
-    "The Hill",
-    "28 Dec",
-    "https://thehill.com/homenews/house/6305141-stevens-demands-cuba-disarm/",
-    "Haley Stevens calls on Cuba to ‘disarm and stand down,’ takes aim at socialism in America"
-   ],
-   [
-    "Daily Mail",
-    "29 Dec",
-    "https://www.dailymail.com/news/article-16398927/Haley-Stevens-support-Trumps-strikes-Cuba.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-    "Outgoing Democrat Haley Stevens splits with party to support Trump's strikes on Cuba's drone facility"
-   ]
-  ],
-  "flight-disruptions-across-americas-follow-u-military": [
-   [
-    "RNZ",
-    "27 Dec",
-    "https://www.rnz.co.nz/news/regional/3376777/man-charged-after-sunday-flight-disruption-at-auckland-airport",
-    "Man charged after Sunday flight disruption at Auckland Airport"
-   ],
-   [
-    "CityNews Toronto",
-    "28 Dec",
-    "https://toronto.citynews.ca/2026/12/28/flight-disruptions-ripple-across-the-americas-after-us-attack-on-cuba/",
-    "Flight disruptions ripple across the Americas after US attack on Cuba"
-   ],
-   [
-    "CityNews Edmonton",
-    "28 Dec",
-    "https://edmonton.citynews.ca/2026/12/28/flight-disruptions-ripple-across-the-americas-after-us-attack-on-cuba/",
-    "Flight disruptions ripple across the Americas after US attack on Cuba"
-   ],
-   [
-    "CityNews Halifax",
-    "28 Dec",
-    "https://halifax.citynews.ca/2026/12/28/flight-disruptions-ripple-across-the-americas-after-us-attack-on-cuba/",
-    "Flight disruptions ripple across the Americas after US attack on Cuba"
-   ],
-   [
-    "CityNews - Winnipeg",
-    "28 Dec",
-    "https://winnipeg.citynews.ca/2026/12/28/flight-disruptions-ripple-across-the-americas-after-us-attack-on-cuba/",
-    "Flight disruptions ripple across the Americas after US attack on Cuba"
-   ],
-   [
-    "CityNews Kitchener",
-    "28 Dec",
-    "https://kitchener.citynews.ca/2026/12/28/flight-disruptions-ripple-across-the-americas-after-us-attack-on-cuba/",
-    "Flight disruptions ripple across the Americas after US attack on Cuba"
-   ],
-   [
-    "CityNews Ottawa",
-    "28 Dec",
-    "https://ottawa.citynews.ca/2026/12/28/flight-disruptions-ripple-across-the-americas-after-us-attack-on-cuba/",
-    "Flight disruptions ripple across the Americas after US attack on Cuba"
-   ],
-   [
-    "CityNews Calgary",
-    "28 Dec",
-    "https://calgary.citynews.ca/2026/12/28/flight-disruptions-ripple-across-the-americas-after-us-attack-on-cuba/",
-    "Flight disruptions ripple across the Americas after US attack on Cuba"
-   ],
-   [
-    "The Globe and Mail",
-    "28 Dec",
-    "https://www.theglobeandmail.com/world/article-travel-disruptions-caribbean-us-attacks-cuba/",
-    "Travel disruptions deepen in the Caribbean and beyond after U.S. attack on Cuba"
-   ],
-   [
-    "The Straits Times",
-    "28 Dec",
-    "https://www.straitstimes.com/world/united-states/flight-disruptions-ripple-across-the-americas-after-us-attack-on-cuba",
-    "Flight disruptions ripple across the Americas after US attack on Cuba"
-   ],
-   [
-    "Irish Mirror",
-    "28 Dec",
-    "https://www.irishmirror.ie/news/world-news/caribbean-travel-chaos-airstrikes-cuba-38018387",
-    "Caribbean travel chaos as US airstrikes on Cuba ground flights"
-   ],
-   [
-    "KABC - Los Angeles News",
-    "28 Dec",
-    "https://abc7.com/story/travel-disruptions-deepen-caribbean-beyond-us-attacks-cuba/20202115/",
-    "Travel disruptions deepen in the Caribbean and beyond after the US attacks Cuba"
-   ],
-   [
-    "Toledo Blade",
-    "28 Dec",
-    "https://www.toledoblade.com/business/technology/2026/12/28/travel-disruptions-deepen-in-the-caribbean-and-beyond-after-the-us-attacks-cuba/stories/20261228087",
-    "Travel disruptions deepen in the Caribbean and beyond after the U.S. attacks Cuba"
+    "https://www.aljazeera.com/news/2026/12/29/trump-snubs-ai-chip-curbs-calls-taiwan-part-of-china-whats-behind-it?traffic_source=rss",
+    "Trump snubs AI chip curbs, calls Taiwan part of China: What’s behind it?"
    ],
    [
     "PBS NewsHour",
-    "28 Dec",
-    "https://www.pbs.org/newshour/world/flight-disruptions-ripple-across-americas-after-u-s-attack-on-cuba",
-    "Flight disruptions ripple across Americas after U.S. attack on Cuba"
-   ],
-   [
-    "Forbes",
-    "28 Dec",
-    "https://www.forbes.com/sites/conormurray/2026/12/28/us-exceeds-1100-flight-cancellations-monday-amid-storms-cuba-strikes/",
-    "U.S. Exceeds 1,100 Flight Cancellations Monday Amid Storms, Cuba Strikes"
-   ],
-   [
-    "Washington's Top News (WTOP)",
-    "28 Dec",
-    "https://wtop.com/national/2026/12/travel-disruptions-deepen-in-the-caribbean-and-beyond-after-the-us-attacks-cuba/",
-    "Flight disruptions ripple across the Americas after US attack on Cuba"
-   ],
-   [
-    "Hindustan Times",
     "29 Dec",
-    "https://www.hindustantimes.com/world-news/us-news/us-strikes-on-cuba-disrupt-flights-across-caribbean-leave-travellers-stranded-101798506611471.html",
-    "US strikes on Cuba disrupt flights across Caribbean, leave travellers stranded"
-   ],
-   [
-    "Economic Times",
-    "29 Dec",
-    "https://economictimes.indiatimes.com/nri/latest-updates/us-strikes-on-cuba-disrupt-flights-across-americas-faa-extends-airspace-restrictions-till-tuesday/articleshow/137125305.cms",
-    "US strikes on Cuba disrupt flights across America"
-   ],
-   [
-    "The Hindu",
-    "29 Dec",
-    "https://www.thehindu.com/news/international/flight-disruptions-ripple-across-the-americas-after-us-attack-on-cuba/article71866558.ece",
-    "Flight disruptions ripple across the Americas after U.S. attack on Cuba"
-   ]
-  ],
-  "donald-trump-announces-precision-strike-cuba": [
-   [
-    "GB News",
-    "28 Dec",
-    "https://www.gbnews.com/news/us/donald-trump-launches-precision-strikes-cuba",
-    "Donald Trump launches 'precision' strikes on Cuba to 'eliminate drone and missile programme'"
-   ],
-   [
-    "HuffPost UK",
-    "28 Dec",
-    "https://www.huffingtonpost.co.uk/entry/donald-trump-precision-strike-cuba_uk_6b320d1ae4b08783e277bb50",
-    "Donald Trump Says US Has Launched 'Precision Strike' Against Cuba"
-   ],
-   [
-    "Evening Standard",
-    "28 Dec",
-    "https://www.standard.co.uk/news/world/donald-trump-orders-military-strike-cuba-havana-shipyard-destroyed-b1310389.html",
-    "Donald Trump orders military strike on Cuba and brags of destruction in Havana"
-   ],
-   [
-    "The Citizen",
-    "28 Dec",
-    "https://www.citizen.co.za/news/south-africa/politics/world-fails-to-confront-trump-as-us-strikes-havana/",
-    "‘World fails to confront’ Trump as US strikes Havana"
-   ],
-   [
-    "Breitbart",
-    "28 Dec",
-    "https://www.breitbart.com/politics/2026/12/28/trump-announces-precision-u-s-missile-strike-on-cuba/",
-    "Trump Announces Precision U.S. Missile Strike on Cuba"
-   ],
-   [
-    "Axios",
-    "28 Dec",
-    "https://www.axios.com/2026/12/28/trump-cuba-attack-strikes-drones",
-    "Trump orders \"precision strikes\" on attack drone sites in Cuba"
-   ],
-   [
-    "KDFW - Fox 4 - Dallas-Fort Worth",
-    "28 Dec",
-    "https://www.fox4news.com/news/us-cuba-strike-war",
-    "US launches military strikes against Cuba"
-   ],
-   [
-    "City AM",
-    "28 Dec",
-    "https://www.cityam.com/trump-launches-precision-strikeagainst-cuba/",
-    "Trump launches ‘precision strike’ against Cuba"
-   ],
-   [
-    "WJBK - Fox 2 - Detroit",
-    "28 Dec",
-    "https://www.fox2detroit.com/news/u-s-strikes-cuba-destroying-military-facility-port-havana",
-    "U.S. strikes Cuba, destroying military facility in Port of Havana"
-   ],
-   [
-    "Belfast Live",
-    "28 Dec",
-    "https://www.belfastlive.co.uk/news/uk-world-news/united-states-launches-precision-strike-35110562",
-    "United States launches 'precision strike' against Cuban military base"
-   ],
-   [
-    "MyLondon",
-    "28 Dec",
-    "https://www.mylondon.news/news/uk-world-news/donald-trump-says-launched-precision-35110645",
-    "Donald Trump says US launched 'precision strike' on Cuba targeting Havana naval shipyard"
-   ],
-   [
-    "Bristol Post",
-    "28 Dec",
-    "https://www.bristolpost.co.uk/news/uk-world-news/donald-trump-claims-launched-precision-11294510",
-    "Donald Trump claims US launched 'precision strike' on Cuba"
-   ],
-   [
-    "Political Wire",
-    "28 Dec",
-    "https://politicalwire.com/2026/12/28/u-s-launches-military-strike-on-cuba/",
-    "U.S. Launches Military Strike On Cuba"
-   ],
-   [
-    "MercoPress",
-    "28 Dec",
-    "https://en.mercopress.com/2026/12/28/us-strikes-havana-port-trump-says-cuban-drone-programme-destroyed?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
-    "US strikes Havana port, Trump says Cuban drone programme destroyed"
-   ],
-   [
-    "Daily Mail",
-    "28 Dec",
-    "https://www.dailymail.com/news/article-16396715/Trumps-force-Cuba-tensions-mount-Warship-place-US-invasion-looms.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-    "Trump launches strike against Cuba: Drone and missile programme 'eliminated' amid claims weapons were being supplied by Iran, China and Russia"
-   ],
-   [
-    "Scroll.in",
-    "28 Dec",
-    "https://scroll.in/latest/1098029/trump-says-us-launched-strike-on-cuba?utm_source=rss&utm_medium=public",
-    "Trump says US launched strike on Cuba"
-   ],
-   [
-    "Daily Mirror",
-    "28 Dec",
-    "https://www.mirror.co.uk/news/world-news/trump-cuba-attack-us-havana-38018111",
-    "Trump orders US military strikes on Cuba: What we know about Havana attack"
-   ],
-   [
-    "The Sun - Nigeria",
-    "29 Dec",
-    "https://thesun.ng/us-attacks-cuba-over-offensive-drone-missile-programmes/",
-    "US attacks Cuba over offensive drone, missile programmes"
-   ]
-  ],
-  "democrats-vow-quickly-restrain-trump-cuba-once": [
-   [
-    "The Hill",
-    "28 Dec",
-    "https://thehill.com/homenews/house/6304134-democrats-blast-unauthorized-cuba-strikes/",
-    "Democrats vow action against Trump over Cuba strike, say Congress not informed"
-   ],
-   [
-    "Political Wire",
-    "28 Dec",
-    "https://politicalwire.com/2026/12/28/democrats-vow-to-rein-in-trumps-military-actions/",
-    "Democrats Vow to Rein in Trump’s Military Actions"
-   ],
-   [
-    "KSTP-TV",
-    "28 Dec",
-    "https://kstp.com/politics/democrats-vow-to-quickly-restrain-trump-on-cuba-once-they-take-power-in-congress/",
-    "Democrats vow to quickly restrain Trump on Cuba once they take power in Congress"
-   ],
-   [
-    "CityNews Toronto",
-    "28 Dec",
-    "https://toronto.citynews.ca/2026/12/28/democrats-vow-to-quickly-restrain-trump-on-cuba-once-they-take-power-in-congress/",
-    "Democrats vow to quickly restrain Trump on Cuba once they take power in Congress"
-   ],
-   [
-    "Time",
-    "28 Dec",
-    "https://time.com/article/2026/12/28/can-democrats-stop-trump-from-launching-unauthorized-military-strikes-/",
-    "Democrats Vow to Rein In Trump on Cuba. Their Options Are Limited"
-   ],
-   [
-    "Conservative Review",
-    "28 Dec",
-    "https://www.conservativereview.com/trump-war-machine-democrats-cuba-2678874305.html",
-    "'Trump war machine': Democrats rage over Cuba strike, vow to rein in president"
-   ],
-   [
-    "PBS NewsHour",
-    "28 Dec",
-    "https://www.pbs.org/newshour/politics/democrats-vow-to-restrain-trump-on-cuba-once-they-take-power-in-congress",
-    "Democrats vow to restrain Trump on Cuba once they take power in Congress"
-   ],
-   [
-    "Axios",
-    "28 Dec",
-    "https://www.axios.com/2026/12/28/cuba-democrats-trump-war-powers-congress-jeffries",
-    "Inside Democrats' game plan to fight Trump on Cuba"
-   ],
-   [
-    "Bloomberg",
-    "29 Dec",
-    "https://www.bloomberg.com/news/audio/2026-12-29/trump-warns-of-more-cuba-strikes-democrats-vow-pushback-more",
-    "Trump Warns of More Cuba Strikes, Democrats Vow Pushback, More"
-   ],
-   [
-    "Euronews",
-    "29 Dec",
-    "https://www.euronews.com/2026/12/29/democrats-vow-to-restrain-trump-on-cuba-once-they-take-control-of-congress-in-january",
-    "Democrats vow to restrain Trump on Cuba once they take control of Congress in January"
-   ],
-   [
-    "The Hindu",
-    "29 Dec",
-    "https://www.thehindu.com/news/international/democrats-vow-to-quickly-restrain-trump-on-cuba-once-they-take-power-in-us-congress/article71867314.ece",
-    "Democrats vow to quickly restrain Trump on Cuba once they take power in U.S. Congress"
-   ]
-  ],
-  "remittances-somalia": [
-   [
-    "Axios",
-    "27 Dec",
-    "https://www.axios.com/2026/12/27/trump-somalia-remittances-ban-terrorism",
-    "Trump wants to stop Americans from sending money to Somalia"
-   ],
-   [
-    "The Hill",
-    "27 Dec",
-    "https://thehill.com/homenews/administration/6303156-trump-ban-money-transfers-somalia/",
-    "Trump announces plan to ban money transfers from US to Somalia, citing alleged welfare fraud"
-   ],
-   [
-    "Euronews",
-    "27 Dec",
-    "https://www.euronews.com/2026/12/27/trump-plans-to-ban-money-transfers-from-us-to-somalia-over-alleged-links-to-terrorism",
-    "Trump plans to ban money transfers from US to Somalia over alleged links to terrorism"
-   ],
-   [
-    "Powerline",
-    "27 Dec",
-    "https://www.powerlineblog.com/archives/2026/12/no-remittances-for-somalia.php",
-    "No remittances for Somalia?"
-   ],
-   [
-    "The Post Millennial",
-    "27 Dec",
-    "https://thepostmillennial.com/news/trump-announces-order-to-ban-remittances-from-us-to-somalia-over-welfare-fraud-concerns",
-    "Trump bans remittances from US to Somalia over welfare fraud concerns"
-   ],
-   [
-    "WFLA - Tampa Bay",
-    "28 Dec",
-    "https://www.wfla.com/news/politics/ap-politics/trump-targets-somali-remittances-in-new-national-security-move/",
-    "Trump targets Somali remittances in new national security move"
-   ],
-   [
-    "HuffPost UK",
-    "28 Dec",
-    "https://www.huffingtonpost.co.uk/entry/donald-trump-money-somalia-immigrants_uk_6b321187e4b01dd576d7515c",
-    "Trump Seethes About Somali 'Scammers' As He Announces New Plan To Squeeze Immigrants"
-   ],
-   [
-    "American Wire News",
-    "28 Dec",
-    "https://americanwirenews.com/trump-targets-money-transfers-to-somalia-in-fraud-and-terrorism-crackdown/",
-    "Trump targets money transfers to Somalia in fraud and terrorism crackdown"
-   ],
-   [
-    "BizPac Review",
-    "28 Dec",
-    "https://www.bizpacreview.com/2026/12/28/trump-targets-money-transfers-to-somalia-in-fraud-and-terrorism-crackdown-1672840/",
-    "Trump targets money transfers to Somalia in fraud and terrorism crackdown"
-   ],
-   [
-    "KSTP-TV",
-    "28 Dec",
-    "https://kstp.com/kstp-news/top-news/trump-targets-somali-remittances-in-new-national-security-move-2/",
-    "Trump targets Somali remittances in new national security move"
-   ],
-   [
-    "Twitchy",
-    "29 Dec",
-    "https://twitchy.com/brettt/2026/12/28/trump-moves-to-ban-money-transfers-to-somalia-n2435846",
-    "Trump Moves to Ban Money Transfers to Somalia Amid Welfare Fraud Probe"
-   ]
-  ],
-  "vodafone-hit-cyberattack-before-christmas": [
-   [
-    "Bristol Post",
-    "27 Dec",
-    "https://www.bristolpost.co.uk/news/uk-world-news/vodafone-customers-contacted-information-accessed-11294183",
-    "Vodafone customers contacted as 'information accessed' in cyber attack"
-   ],
-   [
-    "The Guardian",
-    "27 Dec",
-    "https://www.theguardian.com/business/2026/dec/27/vodafone-says-limited-information-about-some-customers-affected-by-cyber-attack",
-    "Vodafone says ‘limited information about some customers’ accessed in cyber-attack"
-   ],
-   [
-    "BleepingComputer",
-    "27 Dec",
-    "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/",
-    "Vodafone data breach exposes banking details of some UK customers"
-   ],
-   [
-    "TechCrunch",
-    "27 Dec",
-    "https://techcrunch.com/2026/12/27/vodafone-says-cyberattack-affected-limited-information-about-some-customers/",
-    "Vodafone says cyberattack affected ‘limited information about some customers’"
-   ],
-   [
-    "The Globe and Mail",
-    "27 Dec",
-    "https://www.theglobeandmail.com/business/article-vodafone-cyberattack-uk-mobile-phone/",
-    "U.K. telecom company Vodafone hit by cyberattack before Christmas"
-   ],
-   [
-    "7NEWS",
-    "27 Dec",
-    "https://7news.com.au/news/cyber-attack/major-uk-telecommunications-provider-vodafone-hit-by-cyberattack-with-some-customer-information-accessed-c-23344950",
-    "Major UK telecommunications provider Vodafone hit by cyberattack, with some customer information accessed"
-   ],
-   [
-    "TechRadar",
-    "28 Dec",
-    "https://www.techradar.com/pro/vodafone-says-some-customer-details-exposed-in-hack-around-25-000-uk-users-affected-heres-what-we-know",
-    "Vodafone says some customer details exposed in hack — around 25,000 UK users affected, here's what we know"
-   ],
-   [
-    "SecurityWeek",
-    "28 Dec",
-    "https://www.securityweek.com/uk-telecommunications-company-vodafone-says-digital-business-hit-by-a-cyberattack/",
-    "UK Telecommunications Company Vodafone Says Digital Business Hit by a Cyberattack"
-   ],
-   [
-    "City AM",
-    "28 Dec",
-    "https://www.cityam.com/vodafone-hit-by-cyberattack-days-before-christmas/",
-    "Vodafone hit by cyberattack days before Christmas"
-   ],
-   [
-    "Phys.org",
-    "28 Dec",
-    "https://techxplore.com/news/2026-12-uk-telecommunications-company-vodafone-digital.html",
-    "UK telecommunications company Vodafone says digital business hit by a cyberattack"
-   ]
-  ],
-  "labour-mps-hit-donald-trumps-unprovoked-illegal": [
-   [
-    "Powerline",
-    "27 Dec",
-    "https://www.powerlineblog.com/archives/2026/12/solidarity-with-cuban-communists.php",
-    "Solidarity With Cuban Communists"
-   ],
-   [
-    "Daily Express",
-    "28 Dec",
-    "https://www.express.co.uk/news/politics/2277428/andy-burnham-condemn-donald-trumps",
-    "Andy Burnham urged to condemn Donald Trump’s 'illegal' Cuba strike by furious MPs"
-   ],
-   [
-    "GB News",
-    "28 Dec",
-    "https://www.gbnews.com/politics/cuba-labour-mps-hit-out-donald-trump-unprovoked-illegal-attack",
-    "Labour MPs hit out at Donald Trump's 'unprovoked and illegal' attack on Cuba as they urge Andy Burnham to 'show solidarity' with Caribbean nation"
-   ],
-   [
-    "Yorkshire Post",
-    "28 Dec",
-    "https://www.yorkshirepost.co.uk/news/politics/cuba-strike-yorkshire-mps-comdemn-donald-trumps-illegal-attack-9528868",
-    "Cuba strike: Yorkshire MPs condemn Donald Trump’s ‘illegal’ attack"
-   ],
-   [
-    "Daily Mail",
-    "28 Dec",
-    "https://www.dailymail.com/news/article-16397475/Downing-Street-admits-concerns-Trumps-strike-Cuba-Andy-Burnham-faces-demands-Left-wing-Labour-MPs-condemn-attack-Havana.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-    "Burnham facing Labour revolt over US strike on Cuba: No10 voices 'concern' at Trump's attack on Havana - but Left-wing MPs urge PM to condemn 'war crime'"
-   ],
-   [
-    "BBC News",
-    "28 Dec",
-    "https://www.bbc.co.uk/news/articles/cm1wweylqrpvo?at_medium=RSS&at_campaign=rss",
-    "Cross-party MPs urge Burnham to condemn US strike on Cuba"
-   ]
-  ],
-  "millions-take-these-common-medications-researchers-warn": [
-   [
-    "Fox News",
-    "27 Dec",
-    "https://www.foxnews.com/health/common-medications-could-quietly-trigger-stroke-causing-heart-condition-experts-warn",
-    "Common medications could quietly trigger a stroke-causing heart condition, experts warn"
-   ],
-   [
-    "American Wire News",
-    "28 Dec",
-    "https://americanwirenews.com/millions-take-these-common-medications-but-researchers-warn-of-potential-heart-risks/",
-    "Millions take these common medications, but researchers warn of potential heart risks"
-   ],
-   [
-    "BizPac Review",
-    "28 Dec",
-    "https://www.bizpacreview.com/2026/12/28/millions-take-these-common-medications-but-researchers-warn-of-potential-heart-risks-1672974/",
-    "Millions take these common medications, but researchers warn of potential heart risks"
+    "https://www.pbs.org/newshour/world/taiwan-pushes-back-against-trumps-suggestions-the-island-is-part-of-china",
+    "Taiwan pushes back against Trump's suggestions the island is part of China"
    ]
   ]
  },
  "META": {
   "editionId": "2026-12-29",
   "dateLabel": "Tuesday 29 December 2026",
-  "range": "27–29 Dec",
-  "rangeLong": "27–29 December 2026",
-  "lastRun": "29 Dec 2026, 07:40",
+  "range": "27–30 Dec",
+  "rangeLong": "27–30 December 2026",
+  "lastRun": "29 Dec 2026, 20:19",
   "digest": [
-   "Flight disruptions ripple across the Americas after U.S. attack on Cuba (CityNews Toronto)",
-   "Trump launches ‘precision strike’ against Cuba (City AM)",
-   "Palestinian death toll reaches 75,000 in Gaza amid ongoing Israel-Hamas conflict (CityNews Edmonton)",
-   "Anthropic disables hidden device-check test in Claude Desktop amid privacy concerns (Interesting Engineering)"
+   "Google reports hacker stole code from two Gemini AI models in data breach (The Express Tribune)",
+   "Russia and Ukraine to exchange 1,400 prisoners of war ahead of New Year (The Express Tribune)",
+   "The Latest: US faces criticism at UN over Cuba strike but Security Council takes no action (KSTP-TV)",
+   "UN holds emergency meeting over U.S. attack on Cuba (CityNews Edmonton)"
   ],
   "generated": "automatic",
   "articlePolicy": "source-based-v1",
