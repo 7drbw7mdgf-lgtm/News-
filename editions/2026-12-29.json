@@ -1,0 +1,2488 @@
+{
+ "TOPICS": [
+  {
+   "id": "uk",
+   "label": "UK"
+  },
+  {
+   "id": "world",
+   "label": "World"
+  },
+  {
+   "id": "science",
+   "label": "Science"
+  },
+  {
+   "id": "tech",
+   "label": "Tech"
+  },
+  {
+   "id": "business",
+   "label": "Business"
+  },
+  {
+   "id": "finance",
+   "label": "Finance"
+  }
+ ],
+ "CATS": {
+  "uk": {
+   "label": "UK news",
+   "topic": "uk"
+  },
+  "world": {
+   "label": "World news",
+   "topic": "world"
+  },
+  "science": {
+   "label": "Science",
+   "topic": "science"
+  },
+  "tech": {
+   "label": "Tech",
+   "topic": "tech"
+  },
+  "business": {
+   "label": "Business",
+   "topic": "business"
+  }
+ },
+ "CATALOG": [
+  [
+   "telegraph",
+   "The Telegraph",
+   "uk",
+   true
+  ],
+  [
+   "bbc",
+   "BBC News",
+   "uk",
+   false
+  ],
+  [
+   "guardian",
+   "The Guardian",
+   "uk",
+   false
+  ],
+  [
+   "times",
+   "The Times",
+   "uk",
+   true
+  ],
+  [
+   "independent",
+   "The Independent",
+   "uk",
+   false
+  ],
+  [
+   "sky",
+   "Sky News",
+   "uk",
+   false
+  ],
+  [
+   "reuters",
+   "Reuters",
+   "world",
+   false
+  ],
+  [
+   "ap",
+   "Associated Press",
+   "world",
+   false
+  ],
+  [
+   "nyt",
+   "The New York Times",
+   "world",
+   true
+  ],
+  [
+   "politico",
+   "Politico Europe",
+   "world",
+   false
+  ],
+  [
+   "economist",
+   "The Economist",
+   "business",
+   true
+  ],
+  [
+   "ft",
+   "Financial Times",
+   "business",
+   true
+  ],
+  [
+   "bloomberg",
+   "Bloomberg",
+   "business",
+   true
+  ],
+  [
+   "wsj",
+   "The Wall Street Journal",
+   "business",
+   true
+  ],
+  [
+   "newscientist",
+   "New Scientist",
+   "science",
+   true
+  ],
+  [
+   "naturenews",
+   "Nature News",
+   "science",
+   false
+  ],
+  [
+   "stat",
+   "STAT",
+   "science",
+   false
+  ],
+  [
+   "ars",
+   "Ars Technica",
+   "tech",
+   false
+  ],
+  [
+   "verge",
+   "The Verge",
+   "tech",
+   false
+  ],
+  [
+   "wired",
+   "Wired",
+   "tech",
+   true
+  ]
+ ],
+ "LEAN": {
+  "L": [
+   "Left",
+   "Left"
+  ],
+  "LL": [
+   "Lean left",
+   "Left-Center"
+  ],
+  "C": [
+   "Centre",
+   "Least Biased"
+  ],
+  "LR": [
+   "Lean right",
+   "Right-Center"
+  ],
+  "R": [
+   "Right",
+   "Right"
+  ],
+  "S": [
+   "Science",
+   "Pro-Science (not rated left–right)"
+  ],
+  "P": [
+   "Primary",
+   "Primary source, not a news outlet"
+  ],
+  "NR": [
+   "Unrated",
+   "No Media Bias/Fact Check rating found"
+  ],
+  "NC": [
+   "Unchecked",
+   "Rating not looked up yet"
+  ]
+ },
+ "FOLLOWED": [
+  {
+   "name": "BBC News",
+   "topic": "uk"
+  },
+  {
+   "name": "The Guardian",
+   "topic": "uk"
+  },
+  {
+   "name": "Sky News",
+   "topic": "uk"
+  },
+  {
+   "name": "The Telegraph",
+   "topic": "uk"
+  },
+  {
+   "name": "Daily Mail",
+   "topic": "uk"
+  },
+  {
+   "name": "ITV News",
+   "topic": "uk"
+  },
+  {
+   "name": "RTÉ News",
+   "topic": "uk"
+  },
+  {
+   "name": "Financial Times",
+   "topic": "finance"
+  },
+  {
+   "name": "The Economist",
+   "topic": "finance"
+  },
+  {
+   "name": "CNBC",
+   "topic": "finance"
+  },
+  {
+   "name": "City AM",
+   "topic": "finance"
+  },
+  {
+   "name": "The New York Times",
+   "topic": "world"
+  },
+  {
+   "name": "NPR",
+   "topic": "world"
+  },
+  {
+   "name": "Fox News",
+   "topic": "world"
+  },
+  {
+   "name": "Al Jazeera English",
+   "topic": "world"
+  },
+  {
+   "name": "France 24",
+   "topic": "world"
+  },
+  {
+   "name": "DW News",
+   "topic": "world"
+  },
+  {
+   "name": "Politico Europe",
+   "topic": "world"
+  },
+  {
+   "name": "Euronews",
+   "topic": "world"
+  },
+  {
+   "name": "South China Morning Post",
+   "topic": "world"
+  },
+  {
+   "name": "Nature News",
+   "topic": "science"
+  },
+  {
+   "name": "New Scientist",
+   "topic": "science"
+  },
+  {
+   "name": "ScienceDaily",
+   "topic": "science"
+  },
+  {
+   "name": "TechCrunch",
+   "topic": "tech"
+  },
+  {
+   "name": "The Verge",
+   "topic": "tech"
+  },
+  {
+   "name": "Ars Technica",
+   "topic": "tech"
+  }
+ ],
+ "STORIES": [
+  {
+   "id": "flight-disruptions-across-americas-follow-u-military",
+   "topic": "world",
+   "source": "CityNews Toronto",
+   "time": "28 Dec",
+   "url": "https://toronto.citynews.ca/2026/12/28/flight-disruptions-ripple-across-the-americas-after-us-attack-on-cuba/",
+   "headline": "Flight disruptions ripple across the Americas after U.S. attack on Cuba",
+   "summary": "Many travelers may be left stranded as the situation unfolds during peak holiday travel and amid existing severe weather.",
+   "points": [],
+   "publishedLabel": "28 Dec 2026",
+   "article": [
+    "Many travelers may be left stranded as the situation unfolds during peak holiday travel and amid existing severe weather.",
+    "The U.S. military strike on Cuba on Monday worsened flight disruptions across the Americas and Caribbean, with travelers facing airspace closures and concerns over escalating hostilities. Miami and Cuba are seeing heavy flight cancellations and delays as major U.S. gateways face operational chaos. Travel to and from neighboring nations such as Jamaica and Mexico is being hampered as airlines adjust routes under pressure. Passengers could be stranded as the crisis coincides with severe weather already affecting North American air travel."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-29T07:18:11+00:00",
+   "articleSources": [
+    {
+     "name": "CityNews Toronto",
+     "url": "https://toronto.citynews.ca/2026/12/28/flight-disruptions-ripple-across-the-americas-after-us-attack-on-cuba/"
+    },
+    {
+     "name": "CityNews Edmonton",
+     "url": "https://edmonton.citynews.ca/2026/12/28/flight-disruptions-ripple-across-the-americas-after-us-attack-on-cuba/"
+    }
+   ],
+   "location": {
+    "label": "Mexico City, Mexico",
+    "shortLabel": "Mexico",
+    "lat": 19.4326,
+    "lng": -99.1332
+   },
+   "image": "https://www.investors.com/wp-content/uploads/2026/04/stock-trump-wh-shutterstock.jpg",
+   "imageAlt": "Flight disruptions across the Americas follow U.S. military action on Cuba",
+   "imageCredit": "Investors Business Daily"
+  },
+  {
+   "id": "donald-trump-announces-precision-strike-cuba",
+   "topic": "uk",
+   "source": "City AM",
+   "time": "28 Dec",
+   "url": "https://www.cityam.com/trump-launches-precision-strikeagainst-cuba/",
+   "headline": "Trump launches ‘precision strike’ against Cuba",
+   "summary": "US President Donald Trump claimed the US military conducted an air strike on Cuba to dismantle its offensive drone and missile capabilities.",
+   "points": [],
+   "publishedLabel": "28 Dec 2026",
+   "article": [
+    "US President Donald Trump claimed the US military conducted an air strike on Cuba to dismantle its offensive drone and missile capabilities. Trump declared the strike fully successful, asserting that all offensive weapons were destroyed and eliminated in the operation.",
+    "President Donald Trump said the US launched a precision strike on Cuba to eliminate its offensive drone and missile programs in a Truth Social post yesterday. Trump warned that any future offensive action by Cuba would face a far more severe and powerful response. CNN reported that the White House has been escalating pressure on Cuba’s long-serving communist leader."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-29T07:16:09+00:00",
+   "articleSources": [
+    {
+     "name": "City AM",
+     "url": "https://www.cityam.com/trump-launches-precision-strikeagainst-cuba/"
+    },
+    {
+     "name": "The Sun - Nigeria",
+     "url": "https://thesun.ng/us-attacks-cuba-over-offensive-drone-missile-programmes/"
+    }
+   ],
+   "location": {
+    "label": "Washington, D.C., USA",
+    "shortLabel": "Washington, D.C.",
+    "lat": 38.9072,
+    "lng": -77.0369
+   },
+   "image": "https://static.standard.co.uk/2026/12/28/09/15-02f783db19b54baa91dc29dea6333ac0.jpg?crop=5:3,smart&auto=webp&quality=75&width=1200",
+   "imageAlt": "Donald Trump Announces US 'Precision Strike' Against Cuba",
+   "imageCredit": "Evening Standard"
+  },
+  {
+   "id": "palestinian-death-toll-reaches-75-000-gaza",
+   "topic": "world",
+   "source": "CityNews Edmonton",
+   "time": "28 Dec",
+   "url": "https://edmonton.citynews.ca/2026/12/28/palestinian-death-toll-from-the-israel-hamas-war-has-reached-75000-gazas-health-ministry-says/",
+   "headline": "Palestinian death toll reaches 75,000 in Gaza amid ongoing Israel-Hamas conflict",
+   "summary": "Israel claims its military actions target Hamas and other militants, citing ceasefire violations such as sporadic attacks, while the death toll in Gaza has climbed to 75,000.",
+   "points": [],
+   "publishedLabel": "28 Dec 2026",
+   "article": [
+    "Israel claims its military actions target Hamas and other militants, citing ceasefire violations such as sporadic attacks, while the death toll in Gaza has climbed to 75,000.",
+    "The Gaza Health Ministry confirmed that the documented death toll from Israel’s military campaign in Gaza since October 2023 has reached 75,000, following the killing of two Palestinians. The ministry stated that the death of nurse Anwar Abu Rayala pushed the total documented fatalities since the start of the conflict in Gaza to 75,000."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-29T07:20:29+00:00",
+   "articleSources": [
+    {
+     "name": "CityNews Edmonton",
+     "url": "https://edmonton.citynews.ca/2026/12/28/palestinian-death-toll-from-the-israel-hamas-war-has-reached-75000-gazas-health-ministry-says/"
+    },
+    {
+     "name": "The Express Tribune",
+     "url": "https://tribune.com.pk/story/2647848/gaza-death-toll-hits-75000-as-israeli-forces-kill-palestinian-nurse"
+    }
+   ],
+   "location": {
+    "label": "Jerusalem, Israel",
+    "shortLabel": "Israel",
+    "lat": 31.7683,
+    "lng": 35.2137
+   },
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798495120.jpg?resize=1920%2C1080&quality=80",
+   "imageAlt": "75,000 Palestinians killed in Israel’s genocidal war on Gaza",
+   "imageCredit": "Al Jazeera English"
+  },
+  {
+   "id": "anthropic-disables-hidden-device-check-test-claude",
+   "topic": "tech",
+   "source": "Interesting Engineering",
+   "time": "29 Dec",
+   "url": "https://interestingengineering.com/ai-robotics/anthropic-removes-hidden-claude-desktop-module-privacy-backlash",
+   "headline": "Anthropic disables hidden device-check test in Claude Desktop amid privacy concerns",
+   "summary": "Anthropic has disabled a device-inspection test in Claude Desktop following privacy backlash, admitting the code exceeded necessary limits for fraud detection.",
+   "points": [],
+   "publishedLabel": "29 Dec 2026",
+   "article": [
+    "Anthropic has disabled a device-inspection test in Claude Desktop following privacy backlash, admitting the code exceeded necessary limits for fraud detection. The device-check test operated from December 15 to December 27, 2026, impacting less than 10% of Free, Pro, Max, and Ultra desktop users. The company has deleted all data collected during the test and removed the inactive code from Claude Desktop.",
+    "Claude Desktop was found to track keystrokes, mouse movements, and antivirus status, raising concerns about potential spyware activity. Anthropic claims the feature was a limited experiment that was shut down after developers discovered the hidden Windows device monitoring."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-29T07:18:43+00:00",
+   "articleSources": [
+    {
+     "name": "Interesting Engineering",
+     "url": "https://interestingengineering.com/ai-robotics/anthropic-removes-hidden-claude-desktop-module-privacy-backlash"
+    },
+    {
+     "name": "Decrypt",
+     "url": "https://decrypt.co/385700/claude-desktop-spyware-keystrokes-scan-pc-anthropic"
+    }
+   ],
+   "location": {
+    "label": "Beijing, China",
+    "shortLabel": "Beijing",
+    "lat": 39.9042,
+    "lng": 116.4074
+   },
+   "image": "https://i.insider.com/6b32825f616bd8d572a46731?width=1200&format=jpeg",
+   "imageAlt": "Anthropic disables hidden device-check test in Claude Desktop amid privacy concerns",
+   "imageCredit": "Business Insider"
+  },
+  {
+   "id": "democrats-vow-quickly-restrain-trump-cuba-once",
+   "topic": "world",
+   "source": "KSTP-TV",
+   "time": "28 Dec",
+   "url": "https://kstp.com/politics/democrats-vow-to-quickly-restrain-trump-on-cuba-once-they-take-power-in-congress/",
+   "headline": "Democrats vow to quickly restrain Trump on Cuba once they take power in Congress",
+   "summary": "Congressional Democrats condemned President Trump’s overnight military strike on Cuba, vowing to limit further action just days before taking control of Congress.",
+   "points": [],
+   "publishedLabel": "28 Dec 2026",
+   "article": [
+    "Congressional Democrats condemned President Trump’s overnight military strike on Cuba, vowing to limit further action just days before taking control of Congress. Schumer and Jeffries criticized the strike as unconsulted and reckless, asserting Congress was not properly informed before the action. Both leaders labeled the strike as 'reckless military adventurism' and pledged to take action to restrain the president. Schumer stated the presidency does not grant a license to wage war at will.",
+    "Incoming Democratic leaders Schumer and Jeffries swiftly condemned Trump’s overnight strike on Cuba, marking a direct clash over presidential power as they prepare to take over Congress. Trump’s described 'precision strike' targeting Cuba’s drone and missile program came shortly after the 119th Congress ended. The 120th Congress will convene on Sunday, Jan. 3, with Democrats in control of both chambers. Schumer denounced the strike as unjustified and reckless in a statement."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-29T07:27:47+00:00",
+   "articleSources": [
+    {
+     "name": "KSTP-TV",
+     "url": "https://kstp.com/politics/democrats-vow-to-quickly-restrain-trump-on-cuba-once-they-take-power-in-congress/"
+    },
+    {
+     "name": "Time",
+     "url": "https://time.com/article/2026/12/28/can-democrats-stop-trump-from-launching-unauthorized-military-strikes-/"
+    }
+   ],
+   "location": {
+    "label": "Washington, D.C., USA",
+    "shortLabel": "Washington, D.C.",
+    "lat": 38.9072,
+    "lng": -77.0369
+   },
+   "image": "https://toronto.citynews.ca/wp-content/blogs.dir/sites/10/2026/12/a0012e6aefbf04b052f58e4f5b0d49fae344accaa00553239f0b1ab1461a80db-1.jpg",
+   "imageAlt": "Democrats vow to quickly restrain Trump on Cuba once they take power in Congress",
+   "imageCredit": "CityNews Toronto"
+  },
+  {
+   "id": "trump-warns-chip-restrictions-lead-chinese-invasion",
+   "topic": "world",
+   "source": "The Express Tribune",
+   "time": "28 Dec",
+   "url": "https://tribune.com.pk/story/2647844/trump-calls-taiwan-part-of-china-in-social-media-post",
+   "headline": "Trump warns new chip restrictions could lead to Chinese invasion of Taiwan and World War III",
+   "summary": "Trump's post highlighted Taiwan's role in chip manufacturing, noting TSMC's global dominance, while asserting that limiting China's access to chips would provoke a Chinese invasion.",
+   "points": [],
+   "publishedLabel": "28 Dec 2026",
+   "article": [
+    "Trump's post highlighted Taiwan's role in chip manufacturing, noting TSMC's global dominance, while asserting that limiting China's access to chips would provoke a Chinese invasion.",
+    "Trump warned Republican lawmakers that new chip export restrictions could make a Chinese attack on Taiwan inevitable and risk triggering World War III, according to Axios. Trump stated Taiwan is part of China and revealed Beijing could buy American chips beyond Nvidia's Blackwell GPUs, urging an emergency congressional meeting. A message sent to Republican lawmakers during the Christmas holidays accused them of undermining US-China relations through the Export Controls Modernization Act of 2026."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-29T07:29:14+00:00",
+   "articleSources": [
+    {
+     "name": "The Express Tribune",
+     "url": "https://tribune.com.pk/story/2647844/trump-calls-taiwan-part-of-china-in-social-media-post"
+    },
+    {
+     "name": "Tom's Hardware",
+     "url": "https://www.tomshardware.com/tech-industry/semiconductors/trump-warns-new-chip-export-restrictions-could-spur-china-to-invade-taiwan-trigger-world-war-iii-says-taiwan-is-china-demands-emergency-meeting-with-congress"
+    }
+   ],
+   "location": {
+    "label": "Shenzhen, China",
+    "shortLabel": "Shenzhen",
+    "lat": 22.5431,
+    "lng": 114.0579
+   },
+   "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630,f_auto,q_auto:best/rockcms/2026-08/260813-trump-xi-vsb-2116-6f7641.jpg",
+   "imageAlt": "Trump warns new chip restrictions could lead to Chinese invasion of Taiwan and World War III",
+   "imageCredit": "NBC News"
+  },
+  {
+   "id": "several-dead-powerful-storm-hits-east-coast",
+   "topic": "world",
+   "source": "Washington's Top News (WTOP)",
+   "time": "29 Dec",
+   "url": "https://wtop.com/weather-news/2026/12/powerful-storms-bringing-heavy-rain-snow-to-the-east-and-west-us-coasts/",
+   "headline": "Several dead as powerful storm hits East Coast with rain and snow",
+   "summary": "Two people died in rural Virginia when a tree fell early Monday, and a man in a New York City suburb later died when a tree struck his vehicle, causing a crash.",
+   "points": [],
+   "publishedLabel": "29 Dec 2026",
+   "article": [
+    "Two people died in rural Virginia when a tree fell early Monday, and a man in a New York City suburb later died when a tree struck his vehicle, causing a crash. Heavy snow in the southern Appalachian Mountains left drivers stranded on highways in western Virginia, with reports of long traffic jams and stranded vehicles. Photos and videos showed vehicles stuck in traffic during the early morning, as emergency crews responded to multiple accidents and disabled vehicles.",
+    "Three people died when trees fell during a powerful storm that disrupted travel and left hundreds of thousands without power across the eastern seaboard, with heavy snow, rain, and winds reported. Two people were killed in rural Virginia by a falling tree early Monday, and a man in a New York City suburb died later when a tree hit his car, causing a crash, according to authorities."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-29T07:29:55+00:00",
+   "articleSources": [
+    {
+     "name": "Washington's Top News (WTOP)",
+     "url": "https://wtop.com/weather-news/2026/12/powerful-storms-bringing-heavy-rain-snow-to-the-east-and-west-us-coasts/"
+    },
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/us-news/2026/dec/28/us-weather-storm-rain-snow"
+    }
+   ],
+   "location": {
+    "label": "New York, USA",
+    "shortLabel": "New York",
+    "lat": 40.7128,
+    "lng": -74.006
+   },
+   "featured": false,
+   "image": "https://i.guim.co.uk/img/media/a309ea23e09424b288107208ad143152f8b154fe/270_0_2700_2160/master/2700.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=8a66f24a6cf0f5ec8407f563bfd7f0d0",
+   "imageAlt": "Several dead as powerful storm hits East Coast with rain and snow",
+   "imageCredit": "The Guardian"
+  },
+  {
+   "id": "remittances-somalia",
+   "topic": "world",
+   "source": "American Wire News",
+   "time": "28 Dec",
+   "url": "https://americanwirenews.com/trump-targets-money-transfers-to-somalia-in-fraud-and-terrorism-crackdown/",
+   "headline": "Trump announces plan to ban U.S. money transfers to Somalia citing fraud and terrorism links",
+   "summary": "President Donald Trump plans to target U.S. money transfers to Somalia, accusing them of funding criminals, terrorists, and radical jihadists.",
+   "points": [],
+   "publishedLabel": "28 Dec 2026",
+   "article": [
+    "President Donald Trump plans to target U.S. money transfers to Somalia, accusing them of funding criminals, terrorists, and radical jihadists. Trump announced via Truth Social that he will introduce an executive order to block remittances from the U.S. to Somalia, claiming they fund terrorism and fraud. Trump claims that hundreds of thousands of Somali 'scammers' were brought into the U.S. by Biden and Democrats, looted welfare funds, and sent money back to Somalia to support extremists. Trump alleges that Somali 'scammers' imported by Democrats stole billions in American welfare and redirected funds to Somalia, where they support terrorism and crime.",
+    "Fox News reports that a Treasury investigation and House Oversight probe are examining whether stolen Minnesota welfare funds were diverted to Somalia to benefit al-Shabaab."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-29T07:30:48+00:00",
+   "articleSources": [
+    {
+     "name": "American Wire News",
+     "url": "https://americanwirenews.com/trump-targets-money-transfers-to-somalia-in-fraud-and-terrorism-crackdown/"
+    },
+    {
+     "name": "Powerline",
+     "url": "https://www.powerlineblog.com/archives/2026/12/no-remittances-for-somalia.php"
+    }
+   ],
+   "location": {
+    "label": "Rochester, Minnesota, USA",
+    "shortLabel": "Minnesota",
+    "lat": 44.0225,
+    "lng": -92.4669
+   },
+   "featured": false,
+   "image": "https://images.euronews.com/articles/stories/10/04/99/19/1200x675_cmsv2_c9e97701-559a-5440-bed2-8152bb8565d9-10049919.jpg",
+   "imageAlt": "Trump plans to ban money transfers from US to Somalia over alleged links to terrorism",
+   "imageCredit": "Euronews"
+  },
+  {
+   "id": "removes-cxmt-pentagons-list-chinese-military-companies",
+   "topic": "tech",
+   "source": "The Express Tribune",
+   "time": "28 Dec",
+   "url": "https://tribune.com.pk/story/2647855/us-removes-cxmt-from-pentagons-list-of-chinese-military-companies-notice-shows",
+   "headline": "US removes CXMT from Pentagon's list of Chinese military companies, notice shows",
+   "summary": "The U.S. is removing CXMT from a Pentagon blacklist, a move that benefits Beijing's key chipmaker amid ongoing tech restrictions.",
+   "points": [],
+   "publishedLabel": "28 Dec 2026",
+   "article": [
+    "The U.S. is removing CXMT from a Pentagon blacklist, a move that benefits Beijing's key chipmaker amid ongoing tech restrictions. A Federal Register notice on Monday revealed the Pentagon's decision, citing a court ruling that found improper blacklisting of Hesai without due process. The Pentagon stated the removal of CXMT is 'without prejudice', allowing future relisting based on new evidence. CXMT, or ChangXin Memory Technologies, plays a key role in China's effort to develop an independent AI chip supply chain.",
+    "The U.S. Department of Defense has removed ChangXin Memory Technologies from a list of Chinese military companies. The list previously restricted Pentagon contractors from using products containing CXMT memory chips. Starting June 2027, federal contractors will be prohibited from purchasing devices with components from the blacklisted companies."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-29T07:22:04+00:00",
+   "articleSources": [
+    {
+     "name": "The Express Tribune",
+     "url": "https://tribune.com.pk/story/2647855/us-removes-cxmt-from-pentagons-list-of-chinese-military-companies-notice-shows"
+    },
+    {
+     "name": "Tom's Hardware",
+     "url": "https://www.tomshardware.com/pc-components/dram/us-removes-ban-from-chinas-premiere-memory-chip-maker-to-allow-more-dram-to-flow-to-federal-contractors-cxmt-removed-from-list-of-barred-chinese-military-companies"
+    }
+   ],
+   "location": {
+    "label": "Beijing, China",
+    "shortLabel": "Beijing",
+    "lat": 39.9042,
+    "lng": 116.4074
+   },
+   "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/08/China-now-even-less-likely-to-solve-Apples-memory-crunch.jpg?quality=82&strip=all&resize=1200,628",
+   "imageAlt": "US removes CXMT from Pentagon's list of Chinese military companies, notice shows",
+   "imageCredit": "9to5Mac"
+  },
+  {
+   "id": "eisenkot-faces-trouble-israel-violent-protests",
+   "topic": "world",
+   "source": "CBS News",
+   "time": "28 Dec",
+   "url": "https://www.cbsnews.com/video/eisenkot-faces-trouble-israel-amid-more-violent-protests/",
+   "headline": "Eisenkot faces trouble in Israel amid more violent protests",
+   "summary": "Israeli Prime Minister Gadi Eisenkot pledged firm action following a weekend of violent protests against his administration.",
+   "points": [],
+   "publishedLabel": "28 Dec 2026",
+   "article": [
+    "Israeli Prime Minister Gadi Eisenkot pledged firm action following a weekend of violent protests against his administration. Israel reported killing a top Hezbollah commander in Lebanon during ongoing military operations, according to Leigh Kiniry.",
+    "Anti-government protests in Tel Aviv turned violent last night, with dozens injured, over 100 arrested, and property damaged as crowds clashed with police and set fires and fireworks. Former Prime Minister Benjamin Netanyahu addressed demonstrators via video, urging supporters to remove the current government. An emergency cabinet meeting has been called today to respond to the recent surge in protest violence."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-29T07:35:20+00:00",
+   "articleSources": [
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/video/eisenkot-faces-trouble-israel-amid-more-violent-protests/"
+    },
+    {
+     "name": "Channel 4 News",
+     "url": "https://www.channel4.com/news/anti-government-protests-turn-violent-in-israel"
+    }
+   ],
+   "location": {
+    "label": "Jerusalem, Israel",
+    "shortLabel": "Israel",
+    "lat": 31.7683,
+    "lng": 35.2137
+   },
+   "featured": false,
+   "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/28/388df3e5-e774-48ec-93f2-4600d2f202d6/thumbnail/1200x630/f500ab0a0b4f5ae4d7224a5c45c2eb53/cbsn-fusion-eisenkot-faces-trouble-israel-amid-more-violent-protests-thumbnail.jpg",
+   "imageAlt": "Eisenkot faces trouble in Israel amid more violent protests",
+   "imageCredit": "CBS News"
+  },
+  {
+   "id": "openai-adds-iphone-ipad-app-previews-codex",
+   "topic": "tech",
+   "source": "SiliconANGLE",
+   "time": "29 Dec",
+   "url": "https://siliconangle.com/2026/12/28/openais-codex-cloud-adds-support-for-live-app-previews-on-iphones-and-ipads/",
+   "headline": "OpenAI adds live iPhone and iPad app previews to Codex Cloud",
+   "summary": "OpenAI Group PBC announced today that Codex Cloud now supports live app previews on iPhone and iPad devices.",
+   "points": [],
+   "publishedLabel": "29 Dec 2026",
+   "article": [
+    "OpenAI Group PBC announced today that Codex Cloud now supports live app previews on iPhone and iPad devices. Users can describe an app to ChatGPT on their iPhone, test it in real time, and request edits—all without needing a Mac computer.",
+    "OpenAI has integrated live iPhone and iPad app previews into Codex Cloud, enabling users to describe, test, and modify apps in ChatGPT without a Mac. In a demo, users prompted Codex with 'Add backflips to my iOS game,' which modified Tricks.swift to include a Flip button in the Powderline snowboarding game. If the button is difficult to reach with the thumb, users can ask Codex to reposition it and retry the jump."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-29T07:24:27+00:00",
+   "articleSources": [
+    {
+     "name": "SiliconANGLE",
+     "url": "https://siliconangle.com/2026/12/28/openais-codex-cloud-adds-support-for-live-app-previews-on-iphones-and-ipads/"
+    },
+    {
+     "name": "Slashdot",
+     "url": "https://apple.slashdot.org/story/26/12/28/2037241/codex-cloud-lets-you-preview-iphone-apps-without-a-mac?utm_source=rss1.0mainlinkanon&utm_medium=feed"
+    }
+   ],
+   "location": {
+    "label": "San Francisco Bay Area, USA",
+    "shortLabel": "California",
+    "lat": 37.4419,
+    "lng": -122.143
+   },
+   "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/codex-cloud-iphone-app-previews.jpg?quality=82&strip=all&resize=1200,628",
+   "imageAlt": "OpenAI adds live iPhone and iPad app previews to Codex Cloud",
+   "imageCredit": "9to5Mac"
+  },
+  {
+   "id": "vodafone-hit-cyberattack-before-christmas",
+   "topic": "tech",
+   "source": "City AM",
+   "time": "28 Dec",
+   "url": "https://www.cityam.com/vodafone-hit-by-cyberattack-days-before-christmas/",
+   "headline": "Vodafone hit by cyberattack days before Christmas",
+   "summary": "Vodafone suffered a cyberattack shortly before Christmas, potentially exposing personal data of thousands of customers.",
+   "points": [],
+   "publishedLabel": "28 Dec 2026",
+   "article": [
+    "Vodafone suffered a cyberattack shortly before Christmas, potentially exposing personal data of thousands of customers. Vodafone issued a customer alert on Sunday, stating it discovered a system breach on 22 December, five days after initial detection. The company confirmed unauthorized access by a third party and immediately shut down the compromised systems to stop further data theft. Only fewer than 25,000 customers are believed to have been impacted, with each affected individual contacted separately and data access varying per case.",
+    "Vodafone is among the UK’s latest companies to face a cyberattack, with a breach on 22 December affecting only limited parts of its systems and exposing limited customer data. The FTSE 100 company, with 30 million customers, reported that the December 22 breach compromised only limited information about some customers."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-29T07:27:06+00:00",
+   "articleSources": [
+    {
+     "name": "City AM",
+     "url": "https://www.cityam.com/vodafone-hit-by-cyberattack-days-before-christmas/"
+    },
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/business/2026/dec/27/vodafone-says-limited-information-about-some-customers-affected-by-cyber-attack"
+    }
+   ],
+   "location": {
+    "label": "City of London, UK",
+    "shortLabel": "City of London",
+    "lat": 51.5142,
+    "lng": -0.0886
+   },
+   "image": "https://i.guim.co.uk/img/media/226b55bd09ada7567f518c514f893ec0bf561438/508_76_4072_3258/master/4072.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=0e1ec009538ebfc72a0ecb4e15efe79a",
+   "imageAlt": "Vodafone hit by cyberattack days before Christmas",
+   "imageCredit": "The Guardian"
+  },
+  {
+   "id": "trump-fed-real-enemy-washington",
+   "topic": "world",
+   "source": "Armstrong Economics",
+   "time": "29 Dec",
+   "url": "https://www.armstrongeconomics.com/armstrongeconomics101/economics/trump-the-fed-the-real-enemy-in-washington/",
+   "headline": "Trump, the Fed, & the Real Enemy in Washington",
+   "summary": "Trump is criticizing the Federal Reserve, arguing the U.S. should have the world’s lowest interest rates.",
+   "points": [],
+   "publishedLabel": "29 Dec 2026",
+   "article": [
+    "Trump is criticizing the Federal Reserve, arguing the U.S. should have the world’s lowest interest rates. On Sunday, Trump posted on Truth Social, claiming the Federal Reserve, not foreign powers, is the U.S.'s most dangerous adversary. He highlights that $1.05 trillion was spent on interest in fiscal 2026—more than the $965 billion spent on national defense. Yet Trump misidentifies the root issue: the problem lies in Washington, where the national debt was created.",
+    "Wall Street has ignored his criticism, and Democrats have pledged to resist any efforts by Trump to influence Fed policy."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-29T07:36:32+00:00",
+   "articleSources": [
+    {
+     "name": "Armstrong Economics",
+     "url": "https://www.armstrongeconomics.com/armstrongeconomics101/economics/trump-the-fed-the-real-enemy-in-washington/"
+    },
+    {
+     "name": "MarketWatch",
+     "url": "https://www.marketwatch.com/story/trump-calls-the-fed-americas-biggest-enemy-heres-why-and-why-he-cant-stop-rate-hikes-4ae8f598?mod=mw_rss_topstories"
+    }
+   ],
+   "location": {
+    "label": "Moscow, Russia",
+    "shortLabel": "Russia",
+    "lat": 55.7558,
+    "lng": 37.6173
+   },
+   "featured": false,
+   "image": "https://images.euronews.com/articles/stories/10/05/03/05/1200x675_cmsv2_590d51c4-9a7e-5b7f-936a-a99c79b0401c-10050305.jpg",
+   "imageAlt": "Trump calls Federal Reserve the 'biggest' enemy of the US, ahead of China and Russia, as he demands rate cuts",
+   "imageCredit": "Euronews"
+  },
+  {
+   "id": "rubio-defends-cuba-strikes",
+   "topic": "world",
+   "source": "Political Wire",
+   "time": "28 Dec",
+   "url": "https://politicalwire.com/2026/12/28/rubio-defends-cuba-strikes/",
+   "headline": "Rubio Defends Cuba Strikes",
+   "summary": "Rubio stated the president has both the power and obligation to protect national security from threats to U.S. interests.",
+   "points": [],
+   "publishedLabel": "28 Dec 2026",
+   "article": [
+    "Rubio stated the president has both the power and obligation to protect national security from threats to U.S. interests.",
+    "Rubio claimed the military strike on Cuba was essential to counter the Communist regime’s perceived existential threat to American security. At a Mar-a-Lago press conference, Rubio said the president has a duty to defend the nation from threats to its national interest or security during the early-morning strike. Trump declared the limited strike a victory, claiming Cuban threatening munitions had been destroyed. Rubio emphasized that a totalitarian regime 90 miles from the U.S. presents a direct national security risk."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-29T07:38:08+00:00",
+   "articleSources": [
+    {
+     "name": "Political Wire",
+     "url": "https://politicalwire.com/2026/12/28/rubio-defends-cuba-strikes/"
+    },
+    {
+     "name": "Politico",
+     "url": "https://www.politico.com/live-updates/2026/12/28/congress/rubio-defends-us-strikes-in-cuba-01228399"
+    }
+   ],
+   "location": {
+    "label": "Washington, D.C., USA",
+    "shortLabel": "Washington, D.C.",
+    "lat": 38.9072,
+    "lng": -77.0369
+   },
+   "featured": false,
+   "image": "https://politicalwire.com/wp-content/uploads/pw-social-cards/2029606-e08365b8.png",
+   "imageAlt": "Rubio Defends Cuba Strikes",
+   "imageCredit": "Political Wire"
+  },
+  {
+   "id": "haley-stevens-defends-trumps-cuba-strikes",
+   "topic": "world",
+   "source": "Political Wire",
+   "time": "28 Dec",
+   "url": "https://politicalwire.com/2026/12/28/haley-stevens-defends-trumps-cuba-strikes/",
+   "headline": "Haley Stevens Defends Trump’s Cuba Strikes",
+   "summary": "Stevens stated the U.S. cannot tolerate Cuba storing or developing military equipment, including drones, that threaten American shores 90 miles away.",
+   "points": [],
+   "publishedLabel": "28 Dec 2026",
+   "article": [
+    "Stevens stated the U.S. cannot tolerate Cuba storing or developing military equipment, including drones, that threaten American shores 90 miles away. She emphasized that while China supports Cuba, she calls for immediate Cuban disarmament and a stand-down of military activities.",
+    "She reiterated that the U.S. cannot accept Cuba’s expansion of military capabilities, including drones, that could threaten American shores 90 miles away. Stevens noted China’s support for Cuba, but stressed her call for immediate disarming and de-escalation of Cuban military actions."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-29T07:39:57+00:00",
+   "articleSources": [
+    {
+     "name": "Political Wire",
+     "url": "https://politicalwire.com/2026/12/28/haley-stevens-defends-trumps-cuba-strikes/"
+    },
+    {
+     "name": "Politico",
+     "url": "https://www.politico.com/live-updates/2026/12/28/congress/haley-stevens-donald-trump-cuba-strikes-01228766"
+    }
+   ],
+   "location": {
+    "label": "Beijing, China",
+    "shortLabel": "Beijing",
+    "lat": 39.9042,
+    "lng": 116.4074
+   },
+   "featured": false,
+   "image": "https://i.dailymail.com/1s/2026/12/29/05/113319729-0-image-m-30_1798522773472.jpg",
+   "imageAlt": "Haley Stevens Defends Trump’s Cuba Strikes",
+   "imageCredit": "Daily Mail"
+  },
+  {
+   "id": "labour-mps-hit-donald-trumps-unprovoked-illegal",
+   "topic": "uk",
+   "source": "GB News",
+   "time": "28 Dec",
+   "url": "https://www.gbnews.com/politics/cuba-labour-mps-hit-out-donald-trump-unprovoked-illegal-attack",
+   "headline": "Labour MPs hit out at Donald Trump's 'unprovoked and illegal' attack on Cuba as they urge Andy Burnham to 'sho",
+   "summary": "Labour MPs have criticized Donald Trump for an 'unprovoked and illegal' strike on Cuba, calling for Andy Burnham to show solidarity.",
+   "points": [],
+   "publishedLabel": "28 Dec 2026",
+   "article": [
+    "Labour MPs have criticized Donald Trump for an 'unprovoked and illegal' strike on Cuba, calling for Andy Burnham to show solidarity. Labour MPs are urging Andy Burnham to stand with Cuba after Trump announced a military strike to eliminate its drone and missile program.",
+    "Senior Labour MPs stated that the Prime Minister should support Cuba’s right to self-determination, calling it a time to show solidarity. Labour MPs warn that Trump may launch an attack on Cuba before the Democrats take control of Congress on January 3."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-29T07:25:40+00:00",
+   "articleSources": [
+    {
+     "name": "GB News",
+     "url": "https://www.gbnews.com/politics/cuba-labour-mps-hit-out-donald-trump-unprovoked-illegal-attack"
+    },
+    {
+     "name": "Powerline",
+     "url": "https://www.powerlineblog.com/archives/2026/12/solidarity-with-cuban-communists.php"
+    }
+   ],
+   "location": {
+    "label": "Bradford, West Yorkshire, UK",
+    "shortLabel": "Bradford",
+    "lat": 53.796,
+    "lng": -1.7594
+   },
+   "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/fd8e/live/31311a10-02be-11f2-8f7a-674c63c71558.jpg",
+   "imageAlt": "Prime Minister Andy Burnham",
+   "imageCredit": "BBC News"
+  },
+  {
+   "id": "climate-change-amplified-extreme-weather-events-studied",
+   "topic": "science",
+   "source": "Mongabay",
+   "time": "29 Dec",
+   "url": "https://news.mongabay.com/short-article/2026/12/climate-change-amplified-most-extreme-weather-events-studied-in-2026/",
+   "headline": "Climate change amplified most extreme weather events studied in 2026",
+   "summary": "World Weather Attribution released a report today confirming climate change's role in amplifying extreme weather during that year.",
+   "points": [],
+   "publishedLabel": "29 Dec 2026",
+   "article": [
+    "World Weather Attribution released a report today confirming climate change's role in amplifying extreme weather during that year. 2026 was among the four warmest years on record, with global temperatures rising to unprecedented levels. November saw the first month in history when the average global temperature exceeded 2°C above pre-industrial levels.",
+    "Global populations faced deadly heatwaves, wildfires, and floods in 2026, with the death toll from extreme weather already reaching the high tens of thousands. The death toll is likely much higher than current estimates, and scientists warn that 2027 could be even hotter, underscoring the urgent need to reduce emissions."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-29T07:13:51+00:00",
+   "articleSources": [
+    {
+     "name": "Mongabay",
+     "url": "https://news.mongabay.com/short-article/2026/12/climate-change-amplified-most-extreme-weather-events-studied-in-2026/"
+    },
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/world/2026/nov/14/fires-heat-floods-extreme-weather-2026"
+    }
+   ],
+   "image": "https://i.guim.co.uk/img/media/91a483d5ba6d8f592762c799125eb6366c710585/407_0_2877_2302/master/2877.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=83e01869ef06662dedf7f058f1489eb1",
+   "imageAlt": "Climate change amplified most extreme weather events studied in 2026",
+   "imageCredit": "The Guardian"
+  },
+  {
+   "id": "millions-take-these-common-medications-researchers-warn",
+   "topic": "science",
+   "source": "American Wire News",
+   "time": "28 Dec",
+   "url": "https://americanwirenews.com/millions-take-these-common-medications-but-researchers-warn-of-potential-heart-risks/",
+   "headline": "Millions take these common medications, but researchers warn of potential heart risks",
+   "summary": "Researchers analyzed data from 10.5 million adults aged 40 and older over an eight-year period, published in the Canadian Medical Association Journal.",
+   "points": [],
+   "publishedLabel": "28 Dec 2026",
+   "article": [
+    "Researchers analyzed data from 10.5 million adults aged 40 and older over an eight-year period, published in the Canadian Medical Association Journal. Those with high long-term use had a 65% higher risk of atrial fibrillation compared to low users, though experts in Taiwan consider a 6% increase minimal.",
+    "Drugs with anticholinergic effects, used for conditions like allergies, motion sickness, and depression, were the focus of the research. Individuals taking five or more prescription drugs long-term faced a 65% increased risk of atrial fibrillation, according to the study findings."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-29T07:26:30+00:00",
+   "articleSources": [
+    {
+     "name": "American Wire News",
+     "url": "https://americanwirenews.com/millions-take-these-common-medications-but-researchers-warn-of-potential-heart-risks/"
+    },
+    {
+     "name": "Fox News",
+     "url": "https://www.foxnews.com/health/common-medications-could-quietly-trigger-stroke-causing-heart-condition-experts-warn"
+    }
+   ],
+   "location": {
+    "label": "Taipei, Taiwan",
+    "shortLabel": "Taiwan",
+    "lat": 25.033,
+    "lng": 121.5654
+   },
+   "image": "https://static.foxnews.com/foxnews.com/content/uploads/2026/11/woman-taking-medication.jpg",
+   "imageAlt": "Use of anticholinergic drugs may raise atrial fibrillation risk, new study finds",
+   "imageCredit": "Fox News"
+  }
+ ],
+ "OUTLETS": {
+  "ITV News": "LR",
+  "RTÉ News": "C",
+  "Euronews": "LL",
+  "Times Higher Education": "NR",
+  "ScienceDaily": "S",
+  "EconoTimes": "NC",
+  "LHCb paper (arXiv)": "P",
+  "Bloomberg": "LL",
+  "TechCrunch": "LL",
+  "Latin Times": "LL",
+  "The Tech Portal": "NC",
+  "IBTimes UK": "LL",
+  "ONS (official statistics)": "P",
+  "Al Jazeera English": "LL",
+  "CNN": "LL",
+  "CBC News": "LL",
+  "PBS NewsHour": "LL",
+  "Truthout": "L",
+  "Gizmodo": "L",
+  "Archaeology Magazine": "NC",
+  "Sci.News": "NC",
+  "Axios": "LL",
+  "Reuters": "C",
+  "CBS News": "LR",
+  "CNBC": "LL",
+  "The Daily Beast": "L",
+  "Townhall": "R",
+  "City AM": "NR",
+  "Central Banking": "NC",
+  "Bank of England (speech)": "P",
+  "Ukrainska Pravda": "LL",
+  "TVP World": "NR",
+  "Euromaidan Press": "NC",
+  "Popular Science": "S",
+  "New Atlas": "S",
+  "SciTechDaily": "S",
+  "Quartz": "LL",
+  "Daily Voice": "NC",
+  "Portsmouth News": "NC",
+  "BusinessCloud": "NC",
+  "The Irish News": "LL",
+  "BMA (union statement)": "P",
+  "Phys.org": "S",
+  "Sky & Telescope": "S",
+  "IntoMobile": "NC",
+  "Tesla North": "NC",
+  "NewsBytes": "NC",
+  "Express & Star": "NR",
+  "BBC News": "LL",
+  "The Guardian": "LL",
+  "Sky News": "C",
+  "The Telegraph": "R",
+  "Daily Mail": "R",
+  "Financial Times": "C",
+  "The Economist": "C",
+  "France 24": "C",
+  "DW News": "LL",
+  "Politico Europe": "LL",
+  "NPR": "LL",
+  "The New York Times": "LL",
+  "Fox News": "R",
+  "South China Morning Post": "LL",
+  "Times of India": "LR",
+  "MercoPress": "LL",
+  "Nature News": "S",
+  "New Scientist": "S",
+  "The Verge": "LL",
+  "Ars Technica": "C",
+  "Wired": "LL",
+  "MarketWatch": "LR",
+  "ABC News Australia": "LL",
+  "Techmeme": "NR",
+  "End Time Headlines": "LR",
+  "Political Wire": "C",
+  "Hindustan Times": "LL",
+  "Investing.com": "C",
+  "7NEWS": "C",
+  "The Hill": "C",
+  "BleepingComputer": "C",
+  "WGN News": "C",
+  "WANE - Fort Wayne News": "C",
+  "WFLA - Tampa Bay": "C",
+  "NewsNation": "LR",
+  "Greek Reporter": "R",
+  "Breitbart": "R",
+  "Middle East Eye": "LL",
+  "KSTP-TV": "C",
+  "MyNorthwest": "LR",
+  "CityNews Toronto": "C",
+  "CityNews Edmonton": "C",
+  "CityNews Halifax": "C",
+  "CityNews Vancouver": "C",
+  "CityNews - Winnipeg": "C",
+  "CityNews Montreal": "C",
+  "CityNews Kitchener": "C",
+  "CityNews Ottawa": "C",
+  "CityNews Calgary": "C",
+  "Dallas Express": "R",
+  "Daily Caller": "R",
+  "WJW - Cleveland News": "C",
+  "Global News": "LL",
+  "KTLA": "C",
+  "Legal Insurrection": "R",
+  "The West Australian": "LR",
+  "NBC News": "LL",
+  "Citizen Free Press": "R",
+  "The Journal": "LL",
+  "Washington Post": "LL",
+  "RedState": "R",
+  "Washington Examiner": "LR",
+  "The Hindu": "LL",
+  "Hot Air": "R",
+  "ABC News (US)": "LL",
+  "Washington's Top News (WTOP)": "C",
+  "Scientific American": "S",
+  "Tom's Hardware": "NR",
+  "Simon Willison": "NR",
+  "Live Science": "S",
+  "The Wall Street Journal": "LR",
+  "SiliconANGLE": "NR",
+  "Decrypt": "NR",
+  "The Information": "C",
+  "Slashdot": "NR",
+  "Japan Times": "C",
+  "GB News": "R",
+  "The Decoder": "NR",
+  "The Globe and Mail": "LR",
+  "Engadget": "LL",
+  "Nottinghamshire Post": "C",
+  "Wales Online": "LL",
+  "Evening Standard": "LR",
+  "The Straits Times": "LR",
+  "Irish Mirror": "LL",
+  "E! News": "C",
+  "India Today": "LR",
+  "Sydney Morning Herald": "LL",
+  "The Age": "LL",
+  "KTTV - Fox 11 - Los Angeles": "C",
+  "KTVU Fox 2": "C",
+  "The Post Millennial": "R",
+  "KABC - Los Angeles News": "C",
+  "American Wire News": "R",
+  "BizPac Review": "R",
+  "Taipei Times": "LL",
+  "Fast Company": "LL",
+  "The Conversation UK": "C",
+  "HuffPost UK": "NR",
+  "Investors Business Daily": "R",
+  "Inc.com": "C",
+  "Slate": "L",
+  "Digital Trends": "C",
+  "Fox Business": "LR",
+  "The Citizen": "LR",
+  "Armstrong Economics": "R",
+  "Yorkshire Post": "C",
+  "Conservative Review": "R",
+  "WFLD - Fox 32 - Chicago": "C",
+  "Channel 4 News": "NR",
+  "Al-Monitor": "LL",
+  "NDTV": "LR",
+  "Military.com": "C",
+  "Euractiv": "LL",
+  "i News": "LL",
+  "CNA": "C",
+  "SOFREP": "LR",
+  "Defense One": "C",
+  "The Sun": "R",
+  "The US Sun": "R",
+  "The Express Tribune": "C",
+  "Irish Independent": "LR",
+  "Rappler": "LL",
+  "KFGO - 790 AM - Fargo": "LR",
+  "Daily Mirror": "LL",
+  "Off The Press": "R",
+  "Livemint": "C",
+  "MoneyWeek": "NR",
+  "Naked Capitalism": "LL",
+  "Jacobin": "L",
+  "Times of Malta": "C",
+  "The Local France": "LL",
+  "Dawn": "LL",
+  "Android Authority": "NR",
+  "9to5Mac": "NR",
+  "ZDNET": "C",
+  "CNET": "C",
+  "The Hacker News": "NR",
+  "Daily Express": "R",
+  "Belfast Live": "C",
+  "Metro": "LL",
+  "Belfast Telegraph": "NR",
+  "The Sun - Nigeria": "LR",
+  "Guido Fawkes": "R",
+  "The Herald": "LL",
+  "Manchester Evening News": "LL",
+  "Hello Magazine": "C",
+  "Birmingham Mail": "LL",
+  "The Week UK": "L",
+  "9to5Google": "NR",
+  "Mother Jones": "LL",
+  "MacRumors": "NR",
+  "The New American": "R",
+  "Inside Climate News": "LL",
+  "New York Observer": "LR",
+  "Space.com": "S",
+  "Eos": "NR",
+  "How-To Geek": "C",
+  "Oilprice.com": "C",
+  "Medical Xpress": "S",
+  "MarketBeat": "C",
+  "The Next Web": "LL",
+  "The Rio Times": "LR",
+  "CoinDesk": "NR",
+  "The Block": "NR",
+  "Nautilus": "S",
+  "Big Think": "C",
+  "Toledo Blade": "LR",
+  "Mexico News Daily": "LL",
+  "New York Post": "LR",
+  "The Jerusalem Post": "LR",
+  "Mongabay": "LL",
+  "RNZ": "C",
+  "US Top News and Analysis": "LL",
+  "Institute for Government": "P",
+  "Toronto Sun": "R",
+  "This is Money": "LR",
+  "Benzinga": "C",
+  "Kiplinger": "C",
+  "Haaretz": "L",
+  "Derbyshire Live": "C",
+  "DublinLive": "C",
+  "WITI - FOX 6 - Milwaukee": "C",
+  "Bristol Post": "C",
+  "WOFL Fox 35 Orlando": "C",
+  "PlymouthLive": "C",
+  "Latest Science News -- ScienceDaily": "S",
+  "ABC7 New York": "C",
+  "Cointelegraph": "NR",
+  "Forbes": "C",
+  "Freightwaves": "NR",
+  "ONS": "P",
+  "Retail Gazette": "NR",
+  "SecurityWeek": "NR",
+  "ABC7chicago.com": "C",
+  "Indian Express": "LL",
+  "Premium Times": "LL",
+  "UnHerd": "LR",
+  "Powerline": "R",
+  "Mashable": "L",
+  "PCWorld": "NR",
+  "Irish Sun": "R",
+  "Seeking Alpha": "LR",
+  "Money Crashers": "C",
+  "SomersetLive": "C",
+  "Liverpool Echo": "C",
+  "Hull Daily Mail": "C",
+  "North Wales Live": "C",
+  "Gloucestershire Live": "C",
+  "Leicester Mercury": "LR",
+  "Spiked Magazine": "R",
+  "Electrek": "LL",
+  "InsideEVs": "LL",
+  "Motley Fool UK": "NR",
+  "Economic Times": "LR",
+  "Business Insider": "LL",
+  "Resolution Foundation": "NR",
+  "VnExpress International": "NR",
+  "Scroll.in": "LL",
+  "Time": "LL",
+  "Grist": "LL",
+  "Daily Maverick": "C",
+  "Environment + Energy – The Conversation": "C",
+  "The Scotsman": "C",
+  "The Register": "C",
+  "Finextra": "C",
+  "Smithsonian Magazine": "S",
+  "Computer Weekly": "NR",
+  "Tech.eu": "NR",
+  "Page Six": "LR",
+  "WTVT - Fox 13 - Tampa Bay": "C",
+  "Interesting Engineering": "S",
+  "Newstalk ZB": "LR",
+  "Iran International": "NR",
+  "LeedsLive": "C",
+  "Pulse": "NR",
+  "Retail Dive": "C",
+  "WNYW - Fox 5 -New York": "C",
+  "Mental Floss": "C",
+  "WPIX 11": "C",
+  "Winnipeg Free Press": "C",
+  "Las Vegas Review Journal": "LR",
+  "Colorado Springs Gazette": "LR",
+  "Manchester Union leader": "LR",
+  "KUSI-TV": "C",
+  "TechRadar": "NR",
+  "WTTG - Fox 5 - DC": "C",
+  "The Federalist": "R",
+  "Twitchy": "R",
+  "Bearing Arms": "R",
+  "Fortune": "LR",
+  "Newsweek": "LR",
+  "GeekWire": "C",
+  "The Guardian US": "LL",
+  "American Council on Science and Health (ACSH)": "LR",
+  "KSAZ - Fox 10 Phoenix": "C",
+  "Stoke-On-Trent Live": "C",
+  "Universe Today": "S",
+  "Irish Examiner": "LL",
+  "The Bulwark": "LR",
+  "The Conversation": "C",
+  "Hacker News": "C",
+  "MakeUseOf": "C",
+  "Newsbusters": "R",
+  "Organiser": "R",
+  "The Record": "NR",
+  "Glasgow Live": "C",
+  "Villages-News": "LR",
+  "KDFW - Fox 4 - Dallas-Fort Worth": "C",
+  "Williamsport Sun-Gazette": "LR",
+  "Jewish News Syndicate": "LR",
+  "Independent Online": "C",
+  "GOV.UK": "P",
+  "Bangkok Post": "LR",
+  "WAGA - Fox 5 - Atlanta": "C",
+  "We Got This Covered": "C",
+  "Yonhap": "NR",
+  "B92": "R",
+  "Philippine Daily Inquirer": "LL",
+  "Denver Gazette": "LR",
+  "Nation (Kenya)": "LL",
+  "Press Gazette": "C",
+  "Christian Science Monitor": "C",
+  "Politico": "LL",
+  "Politics.co.uk": "LL",
+  "Edinburgh Live": "C",
+  "Marginal Revolution": "LR",
+  "MyLondon": "C",
+  "Carbon Brief": "S",
+  "404 Media": "LL",
+  "Visual Capitalist": "C",
+  "ScienceAlert": "S",
+  "Science News": "S",
+  "New Statesman": "L",
+  "Reason": "LR",
+  "Popular Mechanics": "S",
+  "Foreign Affairs": "C",
+  "STAT": "LL",
+  "Android Police": "NR",
+  "The New Yorker": "L",
+  "The Atlantic": "LL",
+  "WJBK - Fox 2 - Detroit": "C",
+  "The Pour Over": "LR",
+  "Novaya Gazeta Europe": "NR",
+  "ConservativeHome": "LR",
+  "NHS England": "P",
+  "Nursing Times": "NR",
+  "American Institute for Economic Research": "LR",
+  "Physics World": "NR",
+  "cybersecurity | TechCrunch": "LL",
+  "Western Standard": "R",
+  "Construction News": "NR",
+  "Wolf Street": "C",
+  "Supply Chain Dive": "C",
+  "Sifted": "NR",
+  "The Jewish Press": "LR",
+  "Modern Retail": "NR",
+  "News - Cryptonews": "C",
+  "The Korea Times": "LL",
+  "UKHSA": "P",
+  "China Digital Times": "LR",
+  "IndieWire": "C",
+  "Byline Times": "LL",
+  "Full Fact": "C",
+  "Krebs on Security": "NR",
+  "Gript.ie": "R",
+  "NASA": "P",
+  "The Post-Journal (Jamestown, New york)": "LR"
+ },
+ "QUESTIONABLE": [
+  "Breitbart",
+  "Economic Times",
+  "Fox News",
+  "GB News",
+  "Hindustan Times",
+  "NDTV",
+  "The Federalist"
+ ],
+ "COVERAGE": {
+  "climate-change-amplified-extreme-weather-events-studied": [
+   [
+    "The Guardian",
+    "28 Dec",
+    "https://www.theguardian.com/world/2026/nov/14/fires-heat-floods-extreme-weather-2026",
+    "Choking fires, deadly heat and devastating floods: 2026 in extreme weather"
+   ],
+   [
+    "Daily Mail",
+    "29 Dec",
+    "https://www.dailymail.com/sciencetech/article-16397437/world-running-time-curb-climate-change.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+    "The world is running out of time to curb climate change, scientists warn - as 2026 sees a spate of floods, heatwaves and wildfires fuelled by a 'Godzilla El Niño'"
+   ],
+   [
+    "Mongabay",
+    "29 Dec",
+    "https://news.mongabay.com/short-article/2026/12/climate-change-amplified-most-extreme-weather-events-studied-in-2026/",
+    "Climate change amplified most extreme weather events studied in 2026"
+   ],
+   [
+    "Al Jazeera English",
+    "29 Dec",
+    "https://www.aljazeera.com/news/2026/12/29/climate-change-linked-to-19-of-24-extreme-weather-events-in-2026-report?traffic_source=rss",
+    "Climate change linked to 19 of 24 extreme weather events in 2026: Report"
+   ]
+  ],
+  "anthropic-disables-hidden-device-check-test-claude": [
+   [
+    "South China Morning Post",
+    "27 Dec",
+    "https://www.scmp.com/tech/tech-war/article/3379446/some-chinese-developers-adopt-no-claude-licence-lock-anthropic-out-ai-models",
+    "Some Chinese developers adopt ‘No Claude’ licence to lock Anthropic out of AI models"
+   ],
+   [
+    "Digital Trends",
+    "28 Dec",
+    "https://www.digitaltrends.com/computing/anthropic-quietly-spied-on-claude-desktop-accounts-to-hunt-resellers-and-now-its-in-damage-control-mode/",
+    "Anthropic quietly spied on Claude Desktop accounts to hunt resellers, and now it’s in damage-control mode"
+   ],
+   [
+    "Tom's Hardware",
+    "28 Dec",
+    "https://www.tomshardware.com/tech-industry/artificial-intelligence/anthropic-disables-hidden-claude-desktop-device-inspection-test-following-spyware-accusations-umber-finch-component-could-tally-keypresses-check-open-ports-and-scan-hardware-to-detect-misuse",
+    "Anthropic disables hidden Claude Desktop device-inspection test following 'spyware' accusations"
+   ],
+   [
+    "BleepingComputer",
+    "28 Dec",
+    "https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash/",
+    "Anthropic removes Claude app system scanner after privacy backlash"
+   ],
+   [
+    "Business Insider",
+    "28 Dec",
+    "https://www.businessinsider.com/anthropic-claude-desktop-app-test-privacy-backlash-2026-12",
+    "Anthropic's push to catch Claude resellers sparks a privacy backlash"
+   ],
+   [
+    "BizPac Review",
+    "28 Dec",
+    "https://www.bizpacreview.com/2026/12/28/anthropics-claude-caught-snooping-on-users-1672986/",
+    "Anthropic’s Claude caught snooping on users"
+   ],
+   [
+    "Inc.com",
+    "28 Dec",
+    "https://www.inc.com/jason-aten/anthropic-just-got-caught-doing-the-1-thing-no-company-should-ever-do/91460520",
+    "Anthropic Just Got Caught Doing the 1 Thing No Company Should Ever Do"
+   ],
+   [
+    "Gizmodo",
+    "28 Dec",
+    "https://gizmodo.com/anthropic-pulls-hidden-spyware-module-from-claude-desktop-after-backlash-2000857174",
+    "Anthropic Pulls Hidden Spyware-Like Module From Claude Desktop After Backlash"
+   ],
+   [
+    "Decrypt",
+    "28 Dec",
+    "https://decrypt.co/385700/claude-desktop-spyware-keystrokes-scan-pc-anthropic",
+    "Users Find 'Spyware' in Claude Desktop. Anthropic Calls It a Test"
+   ],
+   [
+    "Android Authority",
+    "28 Dec",
+    "https://www.androidauthority.com/claude-desktop-hidden-device-scanner-removed-3750308/",
+    "Claude’s desktop app had a hidden tool capable of collecting extensive details about your PC"
+   ],
+   [
+    "The Information",
+    "28 Dec",
+    "https://www.theinformation.com/briefings/anthropic-desktop-app-collected-user-data-test-prevent-claude-reselling",
+    "Anthropic Desktop App Collected User Data In Test To Prevent Claude Reselling"
+   ],
+   [
+    "SiliconANGLE",
+    "28 Dec",
+    "https://siliconangle.com/2026/12/28/anthropic-removes-claude-desktop-module-that-collected-user-device-data/",
+    "Anthropic removes Claude Desktop module that collected user device data"
+   ],
+   [
+    "Slashdot",
+    "29 Dec",
+    "https://yro.slashdot.org/story/26/12/28/2224211/claude-desktop-quietly-ran-hidden-system-checks-on-users-pcs?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+    "Claude Desktop Quietly Ran Hidden System Checks On Users' PCs"
+   ],
+   [
+    "Techmeme",
+    "29 Dec",
+    "https://www.techmeme.com/261228/p23#a261228p23",
+    "Anthropic removes a Claude Desktop \"fraud prevention\" test that profiled devices on <10% of personal accounts, says its iOS and Android apps had a similar test (Claude Support)"
+   ],
+   [
+    "Interesting Engineering",
+    "29 Dec",
+    "https://interestingengineering.com/ai-robotics/anthropic-removes-hidden-claude-desktop-module-privacy-backlash",
+    "Anthropic removes hidden Claude Desktop module after privacy backlash over device checks"
+   ]
+  ],
+  "palestinian-death-toll-reaches-75-000-gaza": [
+   [
+    "The Express Tribune",
+    "28 Dec",
+    "https://tribune.com.pk/story/2647848/gaza-death-toll-hits-75000-as-israeli-forces-kill-palestinian-nurse",
+    "Gaza death toll hits 75,000 as Israeli forces kill Palestinian nurse"
+   ],
+   [
+    "CityNews Edmonton",
+    "28 Dec",
+    "https://edmonton.citynews.ca/2026/12/28/palestinian-death-toll-from-the-israel-hamas-war-has-reached-75000-gazas-health-ministry-says/",
+    "Palestinian death toll from the Israel-Hamas war has reached 75,000, Gaza’s Health Ministry says"
+   ],
+   [
+    "CityNews Ottawa",
+    "28 Dec",
+    "https://ottawa.citynews.ca/2026/12/28/palestinian-death-toll-from-the-israel-hamas-war-has-reached-75000-gazas-health-ministry-says/",
+    "Palestinian death toll from the Israel-Hamas war has reached 75,000, Gaza’s Health Ministry says"
+   ],
+   [
+    "The Hindu",
+    "28 Dec",
+    "https://www.thehindu.com/news/international/palestinian-death-toll-from-the-israel-hamas-war-has-reached-75000-says-gazas-health-ministry/article71866242.ece",
+    "Palestinian death toll from the Israel-Hamas war has reached 75,000, says Gaza's Health Ministry"
+   ],
+   [
+    "The Straits Times",
+    "28 Dec",
+    "https://www.straitstimes.com/world/middle-east/palestinian-death-toll-from-gaza-war-reaches-75000",
+    "Palestinian death toll from Gaza war reaches 75,000, Gaza’s health ministry says"
+   ],
+   [
+    "The Journal",
+    "28 Dec",
+    "https://www.thejournal.ie/death-toll-from-israels-war-on-gaza-rises-to-75000-7270539-Dec2026/",
+    "Death toll from Israel’s war on Gaza rises to 75,000"
+   ],
+   [
+    "RTÉ News",
+    "28 Dec",
+    "https://www.rte.ie/news/world/2026/1228/1604186-gaza-israel-attacks/",
+    "Gaza death toll from Israeli attacks reaches 75,000"
+   ],
+   [
+    "WGN News",
+    "28 Dec",
+    "https://wgntv.com/israel-hamas-conflict/ap-palestinian-death-toll-from-the-israel-hamas-war-has-reached-75000-gazas-health-ministry-says/",
+    "Palestinian death toll from the Israel-Hamas war has reached 75,000, Gaza’s Health Ministry says"
+   ],
+   [
+    "Al Jazeera English",
+    "28 Dec",
+    "https://www.aljazeera.com/video/newsfeed/2026/12/28/75000-palestinians-killed-in-israels-genocidal-war-on-gaza?traffic_source=rss",
+    "75,000 Palestinians killed in Israel’s genocidal war on Gaza"
+   ],
+   [
+    "PBS NewsHour",
+    "28 Dec",
+    "https://www.pbs.org/newshour/world/palestinian-death-toll-from-israel-hamas-war-has-reached-75000-gazas-health-ministry-says",
+    "Palestinian death toll from Israel-Hamas war has reached 75,000, Gaza's Health Ministry says"
+   ],
+   [
+    "Japan Times",
+    "29 Dec",
+    "https://www.japantimes.co.jp/news/2026/12/29/world/gaza-war-death-toll-75000/",
+    "Number of deaths in Gaza since start of war reaches 75,000, health ministry says"
+   ],
+   [
+    "Hindustan Times",
+    "29 Dec",
+    "https://www.hindustantimes.com/world-news/gaza-war-death-toll-reaches-75-000-health-ministry-101798509516703.html",
+    "Gaza war death toll reaches 75,000: Health ministry"
+   ],
+   [
+    "NDTV",
+    "29 Dec",
+    "https://www.ndtv.com/world-news/gaza-war-death-count-reaches-75-000-since-october-2023-12524125#publisher=newsstand",
+    "Gaza War Death Count Reaches 75,000 Since October 2023"
+   ],
+   [
+    "Independent Online",
+    "29 Dec",
+    "https://iol.co.za/news/world/2026-12-29-gaza-war-death-toll-reaches-75000-health-ministry/",
+    "Gaza war death toll reaches 75,000: health ministry"
+   ],
+   [
+    "NPR",
+    "29 Dec",
+    "https://www.npr.org/2026/12/29/nx-s1-6095016/palestinian-death-toll-gaza",
+    "Palestinian death toll from the Israel-Hamas war has reached 75,000"
+   ]
+  ],
+  "removes-cxmt-pentagons-list-chinese-military-companies": [
+   [
+    "The Express Tribune",
+    "28 Dec",
+    "https://tribune.com.pk/story/2647855/us-removes-cxmt-from-pentagons-list-of-chinese-military-companies-notice-shows",
+    "US removes CXMT from Pentagon's list of Chinese military companies, notice shows"
+   ],
+   [
+    "Techmeme",
+    "28 Dec",
+    "https://www.techmeme.com/261228/p17#a261228p17",
+    "The US removes CXMT from the Pentagon's \"Chinese military companies\" list, citing an August appeals court ruling, after CXMT sued earlier this year (Reuters)"
+   ],
+   [
+    "Tom's Hardware",
+    "28 Dec",
+    "https://www.tomshardware.com/pc-components/dram/us-removes-ban-from-chinas-premiere-memory-chip-maker-to-allow-more-dram-to-flow-to-federal-contractors-cxmt-removed-from-list-of-barred-chinese-military-companies",
+    "US removes ban from China’s premiere memory chip maker to allow more DRAM to flow to federal contractors"
+   ],
+   [
+    "Investors Business Daily",
+    "28 Dec",
+    "https://www.investors.com/news/technology/micron-stock-drops-pentagon-lifts-china-cxmt-ban/",
+    "Micron Stock Drops As China's CXMT Is Removed From Pentagon Restricted List"
+   ],
+   [
+    "Hindustan Times",
+    "28 Dec",
+    "https://www.hindustantimes.com/world-news/us-news/us-removes-chinese-chipmaker-cxmt-from-pentagon-blacklist-following-court-ruling-101798490896108.html",
+    "US removes Chinese chipmaker CXMT from Pentagon blacklist following court ruling"
+   ],
+   [
+    "9to5Mac",
+    "28 Dec",
+    "https://9to5mac.com/2026/12/28/department-of-defense-removes-potential-apple-memory-supplier-from-military-blocklist/",
+    "Department of Defense removes potential Apple memory supplier from military blocklist"
+   ],
+   [
+    "Bloomberg",
+    "29 Dec",
+    "https://www.bloomberg.com/news/articles/2026-12-29/us-removes-chinese-memory-linchpin-cxmt-from-pentagon-blacklist",
+    "US Removes Chinese Memory Firm CXMT from Pentagon Blacklist"
+   ],
+   [
+    "Engadget",
+    "29 Dec",
+    "https://www.engadget.com/2358525/pentagon-removes-cxmt-blacklist/",
+    "Pentagon removes Chinese RAM manufacturer CXMT from its blacklist"
+   ]
+  ],
+  "openai-adds-iphone-ipad-app-previews-codex": [
+   [
+    "Engadget",
+    "28 Dec",
+    "https://www.engadget.com/2354287/iphone-locked-screen-features-things-can-do/",
+    "7 things you can do with your iPhone while it's locked"
+   ],
+   [
+    "TechRadar",
+    "28 Dec",
+    "https://www.techradar.com/phones/ios/7-of-the-best-iphone-apps-i-used-in-2026-from-fantastical-to-apollo-reborn",
+    "7 of the best iPhone apps I used in 2026 — from Fantastical to Apollo Reborn"
+   ],
+   [
+    "9to5Mac",
+    "28 Dec",
+    "https://9to5mac.com/2026/12/28/codex-cloud-iphone-ipad-app-previews/",
+    "ChatGPT now lets you prototype iPhone apps right on your iPhone"
+   ],
+   [
+    "Techmeme",
+    "28 Dec",
+    "https://www.techmeme.com/261228/p20#a261228p20",
+    "OpenAI adds iPhone and iPad app previews to Codex Cloud, letting users prototype apps in ChatGPT without Xcode setup; installing still needs a Mac with Xcode (Zac Hall/9to5Mac)"
+   ],
+   [
+    "Digital Trends",
+    "28 Dec",
+    "https://www.digitaltrends.com/computing/openai-codex-build-iphone-apps-on-iphone/",
+    "ChatGPT now lets you build iPhone apps right on your trusty phone"
+   ],
+   [
+    "The Next Web",
+    "28 Dec",
+    "https://thenextweb.com/news/openai-codex-cloud-iphone-apps-without-xcode",
+    "OpenAI’s Codex can now preview iPhone apps in a browser, no Xcode needed"
+   ],
+   [
+    "Slashdot",
+    "28 Dec",
+    "https://apple.slashdot.org/story/26/12/28/2037241/codex-cloud-lets-you-preview-iphone-apps-without-a-mac?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+    "Codex Cloud Lets You Preview iPhone Apps Without a Mac"
+   ],
+   [
+    "SiliconANGLE",
+    "29 Dec",
+    "https://siliconangle.com/2026/12/28/openais-codex-cloud-adds-support-for-live-app-previews-on-iphones-and-ipads/",
+    "OpenAI’s Codex Cloud adds support for live app previews on iPhones and iPads"
+   ]
+  ],
+  "trump-warns-chip-restrictions-lead-chinese-invasion": [
+   [
+    "Fox News",
+    "27 Dec",
+    "https://www.foxnews.com/world/why-taiwan-matters-americas-national-security-experts-weigh-threats-from-china",
+    "Why Taiwan matters to America's national security as experts weigh threats from China"
+   ],
+   [
+    "Tom's Hardware",
+    "27 Dec",
+    "https://www.tomshardware.com/tech-industry/semiconductors/trump-warns-new-chip-export-restrictions-could-spur-china-to-invade-taiwan-trigger-world-war-iii-says-taiwan-is-china-demands-emergency-meeting-with-congress",
+    "Trump warns new chip export bands could spur China to invade Taiwan, trigger World War III"
+   ],
+   [
+    "The Hindu",
+    "28 Dec",
+    "https://www.thehindu.com/news/international/taiwan-rejects-reported-trump-remarks-on-inevitable-chinese-invasion/article71864302.ece",
+    "Taiwan rejects reported Trump remarks on ‘inevitable’ Chinese invasion"
+   ],
+   [
+    "The Express Tribune",
+    "28 Dec",
+    "https://tribune.com.pk/story/2647844/trump-calls-taiwan-part-of-china-in-social-media-post",
+    "Trump calls Taiwan part of China in social media post"
+   ],
+   [
+    "NBC News",
+    "28 Dec",
+    "https://www.nbcnews.com/world/asia/trump-calls-taiwan-part-china-ai-chips-export-controls-rcna616707",
+    "Trump met with pushback after calling Taiwan part of China"
+   ],
+   [
+    "Washington Post",
+    "28 Dec",
+    "https://www.washingtonpost.com/world/2026/12/28/taiwan-rebukes-trump-over-remarks-suggesting-island-is-part-china/",
+    "Taiwan admonishes Trump for reference to island as part of China"
+   ],
+   [
+    "The Hill",
+    "28 Dec",
+    "https://thehill.com/policy/international/6304577-taiwan-mofa-criticizes-trump/",
+    "Taiwan asserts autonomy after Trump refers to island as ‘China’"
+   ],
+   [
+    "Forbes",
+    "28 Dec",
+    "https://www.forbes.com/sites/conormurray/2026/12/28/trump-shocks-by-calling-taiwan-part-of-china-diplomatic-malpractice/",
+    "Trump Shocks By Calling Taiwan Part Of China: ‘Diplomatic Malpractice’"
+   ],
+   [
+    "Political Wire",
+    "28 Dec",
+    "https://politicalwire.com/2026/12/28/taiwan-rebukes-trump-for-suggesting-its-part-of-china/",
+    "Taiwan Rebukes Trump for Suggesting It’s Part of China"
+   ],
+   [
+    "The New York Times",
+    "28 Dec",
+    "https://www.nytimes.com/2026/12/28/world/asia/taiwan-trump-china-chips.html",
+    "Taiwan Rejects Trump’s Claim that Island is Part of China"
+   ],
+   [
+    "Breitbart",
+    "28 Dec",
+    "https://www.breitbart.com/asia/2026/12/28/taiwan-argues-back-after-trump-calls-it-part-of-china-in-post-opposing-export-controls-on-ai-chips/",
+    "Taiwan Challenges Trump After He Calls It Part of China in Post Opposing Export Controls on AI Chips"
+   ],
+   [
+    "Taipei Times",
+    "29 Dec",
+    "https://www.taipeitimes.com/News/front/archives/2026/12/29/2003870251",
+    "MOFA rejects Trump claim Taiwan is China"
+   ]
+  ],
+  "several-dead-powerful-storm-hits-east-coast": [
+   [
+    "NBC News",
+    "28 Dec",
+    "https://www.nbcnews.com/weather/storms/powerful-easter-threatens-60-million-floods-high-winds-east-coast-rcna616737",
+    "At least 3 dead as powerful nor’easter brings floods, high winds to the East Coast"
+   ],
+   [
+    "Hindustan Times",
+    "28 Dec",
+    "https://www.hindustantimes.com/world-news/us-news/powerful-us-storms-bring-heavy-rain-and-snow-to-the-east-and-west-coasts-101798484209212.html",
+    "Powerful US storms bring heavy rain and snow to the East and West coasts"
+   ],
+   [
+    "CNBC",
+    "28 Dec",
+    "https://www.cnbc.com/2026/12/28/noreaster-storms-us-east-west-coast.html",
+    "Powerful storms bring heavy rain and snow to the U.S. East and West coasts"
+   ],
+   [
+    "ABC7 New York",
+    "28 Dec",
+    "https://abc7ny.com/story/more-half-million-people-lose-power-powerful-storms-slam-east-coast/20202357/",
+    "More than half a million people lose power as powerful storms slam East Coast"
+   ],
+   [
+    "KABC - Los Angeles News",
+    "28 Dec",
+    "https://abc7.com/story/more-half-million-people-lose-power-powerful-storms-slam-east-coast/20202357/",
+    "More than half a million people lose power as powerful storms slam East Coast"
+   ],
+   [
+    "Off The Press",
+    "29 Dec",
+    "https://offthepress.com/r/199846?c=rss",
+    "At least four dead as nor'easter slams East Coast"
+   ],
+   [
+    "Washington's Top News (WTOP)",
+    "29 Dec",
+    "https://wtop.com/weather-news/2026/12/powerful-storms-bringing-heavy-rain-snow-to-the-east-and-west-us-coasts/",
+    "Several dead as powerful storm hits East Coast with rain and snow"
+   ],
+   [
+    "Toledo Blade",
+    "29 Dec",
+    "https://www.toledoblade.com/news/nation/2026/12/28/several-dead-powerful-storm-hits-east-coast-with-rain-snow/stories/20261228099",
+    "Several dead as powerful storm hits East Coast with rain and snow"
+   ],
+   [
+    "The Hindu",
+    "29 Dec",
+    "https://www.thehindu.com/news/international/several-dead-as-powerful-storm-hits-east-coast-with-rain-and-snow/article71867329.ece",
+    "Several dead as powerful storm hits U.S. East Coast with rain and snow"
+   ],
+   [
+    "The Guardian",
+    "29 Dec",
+    "https://www.theguardian.com/us-news/2026/dec/28/us-weather-storm-rain-snow",
+    "At least three killed as powerful storm batters US east coast"
+   ],
+   [
+    "Al Jazeera English",
+    "29 Dec",
+    "https://www.aljazeera.com/news/2026/12/29/storm-kills-at-least-three-on-us-east-coast-strands-drivers-in-heavy-snow?traffic_source=rss",
+    "Storm kills at least three on US East Coast, strands drivers in heavy snow"
+   ]
+  ],
+  "eisenkot-faces-trouble-israel-violent-protests": [
+   [
+    "Haaretz",
+    "27 Dec",
+    "https://www.haaretz.com/israel-news/2026-12-27/ty-article/.premium/eisenkot-vows-crackdown-on-right-wing-protester-violence-after-night-of-clashes/000001a2-b68c-dba8-a5f6-bfde5bd70000",
+    "Eisenkot vows crackdown on pro-Netanyahu rioters after night of clashes"
+   ],
+   [
+    "Euronews",
+    "27 Dec",
+    "https://www.euronews.com/2026/12/27/at-least-31-police-officers-injured-as-anti-government-protests-continue-in-israel",
+    "At least 31 police officers injured as anti-government protests continue in Israel"
+   ],
+   [
+    "WANE - Fort Wayne News",
+    "27 Dec",
+    "https://www.wane.com/top-stories/eisenkot-vows-a-firm-hand-after-violent-anti-government-protests-and-other-mideast-news/",
+    "Eisenkot vows a 'firm hand' after violent anti-government protests, and other Mideast news"
+   ],
+   [
+    "Channel 4 News",
+    "27 Dec",
+    "https://www.channel4.com/news/anti-government-protests-turn-violent-in-israel",
+    "Anti-government protests turn violent in Israel"
+   ],
+   [
+    "The Guardian",
+    "27 Dec",
+    "https://www.theguardian.com/world/2026/dec/27/protest-eisenkot-government-israel-violent",
+    "Eisenkot promises ‘firm action’ after more violent protests by Netanyahu supporters"
+   ],
+   [
+    "Washington Post",
+    "27 Dec",
+    "https://www.washingtonpost.com/world/2026/12/27/eisenkot-vows-firm-hand-after-violent-anti-government-protest/",
+    "Israel’s Eisenkot vows ‘firm hand’ after violent anti-government protests"
+   ],
+   [
+    "CBS News",
+    "28 Dec",
+    "https://www.cbsnews.com/video/eisenkot-faces-trouble-israel-amid-more-violent-protests/",
+    "Eisenkot faces trouble in Israel amid more violent protests"
+   ],
+   [
+    "WFLA - Tampa Bay",
+    "28 Dec",
+    "https://www.wfla.com/news/national/ap-eisenkot-vows-a-firm-hand-after-violent-anti-government-protests-and-other-mideast-news/",
+    "Israel's Eisenkot vows a 'firm hand' after violent anti-government protests, and other Mideast news"
+   ],
+   [
+    "Jewish News Syndicate",
+    "28 Dec",
+    "https://www.jns.org/news/israel-news/addressing-yashar-lawmakers-eisenkot-warns-of-difficult-security-challenges-ahead",
+    "Addressing Yashar lawmakers, Eisenkot warns of 'difficult security challenges' ahead"
+   ]
+  ],
+  "trump-fed-real-enemy-washington": [
+   [
+    "The Hindu",
+    "28 Dec",
+    "https://www.thehindu.com/news/international/donald-trump-calls-fed-the-biggest-us-enemy-over-china-or-russia/article71863778.ece",
+    "Donald Trump calls Fed the ‘biggest’ U.S. enemy over China or Russia"
+   ],
+   [
+    "Euronews",
+    "28 Dec",
+    "https://www.euronews.com/2026/12/28/trump-calls-federal-reserve-the-biggest-enemy-of-the-us-ahead-of-china-and-russia-as-he-de",
+    "Trump calls Federal Reserve the 'biggest' enemy of the US, ahead of China and Russia, as he demands rate cuts"
+   ],
+   [
+    "CNBC",
+    "28 Dec",
+    "https://www.cnbc.com/2026/12/28/trump-fed-rates-inflation-warsh.html",
+    "The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates"
+   ],
+   [
+    "The Hill",
+    "28 Dec",
+    "https://thehill.com/homenews/administration/6304545-trump-federal-reserve-interest-rates-china-russia/",
+    "Trump says Fed a bigger enemy to US than China, Russia"
+   ],
+   [
+    "MarketWatch",
+    "28 Dec",
+    "https://www.marketwatch.com/story/trump-calls-the-fed-americas-biggest-enemy-heres-why-and-why-he-cant-stop-rate-hikes-4ae8f598?mod=mw_rss_topstories",
+    "Trump calls the Fed America’s biggest enemy. Here’s why — and why he can’t stop rate hikes."
+   ],
+   [
+    "Armstrong Economics",
+    "29 Dec",
+    "https://www.armstrongeconomics.com/armstrongeconomics101/economics/trump-the-fed-the-real-enemy-in-washington/",
+    "Trump, the Fed, & the Real Enemy in Washington"
+   ]
+  ],
+  "rubio-defends-cuba-strikes": [
+   [
+    "Hindustan Times",
+    "28 Dec",
+    "https://www.hindustantimes.com/world-news/us-news/cuban-people-deserve-freedom-pete-hegseth-marco-rubio-speak-out-after-us-strikes-on-havana-101798451281512.html",
+    "‘Cuban people deserve freedom’: Pete Hegseth, Marco Rubio speak out after US strikes on Havana"
+   ],
+   [
+    "Politico",
+    "28 Dec",
+    "https://www.politico.com/live-updates/2026/12/28/congress/rubio-defends-us-strikes-in-cuba-01228399",
+    "Rubio defends Cuba strikes"
+   ],
+   [
+    "Political Wire",
+    "28 Dec",
+    "https://politicalwire.com/2026/12/28/rubio-defends-cuba-strikes/",
+    "Rubio Defends Cuba Strikes"
+   ],
+   [
+    "Bloomberg",
+    "28 Dec",
+    "https://www.bloomberg.com/news/articles/2026-12-28/-viva-marco-rubio-chants-ring-across-miami-s-cuban-exile-haven",
+    "‘Viva Marco Rubio’ Chants Ring Across Miami’s Cuban Exile Haven"
+   ],
+   [
+    "RedState",
+    "28 Dec",
+    "https://redstate.com/wardclark/2026/12/28/marco-rubio-makes-the-case-for-giving-cuba-back-to-the-cuban-people-n2210983",
+    "Marco Rubio Makes the Case for Giving Cuba Back to the Cuban People"
+   ],
+   [
+    "The Straits Times",
+    "29 Dec",
+    "https://www.straitstimes.com/world/top-us-diplomat-marco-rubio-a-central-figure-in-cuba-strikes",
+    "Top US diplomat Marco Rubio a central figure in Cuba strikes"
+   ]
+  ],
+  "haley-stevens-defends-trumps-cuba-strikes": [
+   [
+    "Bloomberg",
+    "28 Dec",
+    "https://www.bloomberg.com/news/videos/2026-12-28/trump-not-afraid-to-lead-on-cuba-says-haley-stevens-video",
+    "Trump 'Not Afraid to Lead' on Cuba, Says Haley Stevens"
+   ],
+   [
+    "Politico",
+    "28 Dec",
+    "https://www.politico.com/live-updates/2026/12/28/congress/haley-stevens-donald-trump-cuba-strikes-01228766",
+    "The rare Democrat to defend Trump’s Cuba strikes: Haley Stevens"
+   ],
+   [
+    "Political Wire",
+    "28 Dec",
+    "https://politicalwire.com/2026/12/28/haley-stevens-defends-trumps-cuba-strikes/",
+    "Haley Stevens Defends Trump’s Cuba Strikes"
+   ],
+   [
+    "The Hill",
+    "28 Dec",
+    "https://thehill.com/homenews/house/6305141-stevens-demands-cuba-disarm/",
+    "Haley Stevens calls on Cuba to ‘disarm and stand down,’ takes aim at socialism in America"
+   ],
+   [
+    "Daily Mail",
+    "29 Dec",
+    "https://www.dailymail.com/news/article-16398927/Haley-Stevens-support-Trumps-strikes-Cuba.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+    "Outgoing Democrat Haley Stevens splits with party to support Trump's strikes on Cuba's drone facility"
+   ]
+  ],
+  "flight-disruptions-across-americas-follow-u-military": [
+   [
+    "RNZ",
+    "27 Dec",
+    "https://www.rnz.co.nz/news/regional/3376777/man-charged-after-sunday-flight-disruption-at-auckland-airport",
+    "Man charged after Sunday flight disruption at Auckland Airport"
+   ],
+   [
+    "CityNews Toronto",
+    "28 Dec",
+    "https://toronto.citynews.ca/2026/12/28/flight-disruptions-ripple-across-the-americas-after-us-attack-on-cuba/",
+    "Flight disruptions ripple across the Americas after US attack on Cuba"
+   ],
+   [
+    "CityNews Edmonton",
+    "28 Dec",
+    "https://edmonton.citynews.ca/2026/12/28/flight-disruptions-ripple-across-the-americas-after-us-attack-on-cuba/",
+    "Flight disruptions ripple across the Americas after US attack on Cuba"
+   ],
+   [
+    "CityNews Halifax",
+    "28 Dec",
+    "https://halifax.citynews.ca/2026/12/28/flight-disruptions-ripple-across-the-americas-after-us-attack-on-cuba/",
+    "Flight disruptions ripple across the Americas after US attack on Cuba"
+   ],
+   [
+    "CityNews - Winnipeg",
+    "28 Dec",
+    "https://winnipeg.citynews.ca/2026/12/28/flight-disruptions-ripple-across-the-americas-after-us-attack-on-cuba/",
+    "Flight disruptions ripple across the Americas after US attack on Cuba"
+   ],
+   [
+    "CityNews Kitchener",
+    "28 Dec",
+    "https://kitchener.citynews.ca/2026/12/28/flight-disruptions-ripple-across-the-americas-after-us-attack-on-cuba/",
+    "Flight disruptions ripple across the Americas after US attack on Cuba"
+   ],
+   [
+    "CityNews Ottawa",
+    "28 Dec",
+    "https://ottawa.citynews.ca/2026/12/28/flight-disruptions-ripple-across-the-americas-after-us-attack-on-cuba/",
+    "Flight disruptions ripple across the Americas after US attack on Cuba"
+   ],
+   [
+    "CityNews Calgary",
+    "28 Dec",
+    "https://calgary.citynews.ca/2026/12/28/flight-disruptions-ripple-across-the-americas-after-us-attack-on-cuba/",
+    "Flight disruptions ripple across the Americas after US attack on Cuba"
+   ],
+   [
+    "The Globe and Mail",
+    "28 Dec",
+    "https://www.theglobeandmail.com/world/article-travel-disruptions-caribbean-us-attacks-cuba/",
+    "Travel disruptions deepen in the Caribbean and beyond after U.S. attack on Cuba"
+   ],
+   [
+    "The Straits Times",
+    "28 Dec",
+    "https://www.straitstimes.com/world/united-states/flight-disruptions-ripple-across-the-americas-after-us-attack-on-cuba",
+    "Flight disruptions ripple across the Americas after US attack on Cuba"
+   ],
+   [
+    "Irish Mirror",
+    "28 Dec",
+    "https://www.irishmirror.ie/news/world-news/caribbean-travel-chaos-airstrikes-cuba-38018387",
+    "Caribbean travel chaos as US airstrikes on Cuba ground flights"
+   ],
+   [
+    "KABC - Los Angeles News",
+    "28 Dec",
+    "https://abc7.com/story/travel-disruptions-deepen-caribbean-beyond-us-attacks-cuba/20202115/",
+    "Travel disruptions deepen in the Caribbean and beyond after the US attacks Cuba"
+   ],
+   [
+    "Toledo Blade",
+    "28 Dec",
+    "https://www.toledoblade.com/business/technology/2026/12/28/travel-disruptions-deepen-in-the-caribbean-and-beyond-after-the-us-attacks-cuba/stories/20261228087",
+    "Travel disruptions deepen in the Caribbean and beyond after the U.S. attacks Cuba"
+   ],
+   [
+    "PBS NewsHour",
+    "28 Dec",
+    "https://www.pbs.org/newshour/world/flight-disruptions-ripple-across-americas-after-u-s-attack-on-cuba",
+    "Flight disruptions ripple across Americas after U.S. attack on Cuba"
+   ],
+   [
+    "Forbes",
+    "28 Dec",
+    "https://www.forbes.com/sites/conormurray/2026/12/28/us-exceeds-1100-flight-cancellations-monday-amid-storms-cuba-strikes/",
+    "U.S. Exceeds 1,100 Flight Cancellations Monday Amid Storms, Cuba Strikes"
+   ],
+   [
+    "Washington's Top News (WTOP)",
+    "28 Dec",
+    "https://wtop.com/national/2026/12/travel-disruptions-deepen-in-the-caribbean-and-beyond-after-the-us-attacks-cuba/",
+    "Flight disruptions ripple across the Americas after US attack on Cuba"
+   ],
+   [
+    "Hindustan Times",
+    "29 Dec",
+    "https://www.hindustantimes.com/world-news/us-news/us-strikes-on-cuba-disrupt-flights-across-caribbean-leave-travellers-stranded-101798506611471.html",
+    "US strikes on Cuba disrupt flights across Caribbean, leave travellers stranded"
+   ],
+   [
+    "Economic Times",
+    "29 Dec",
+    "https://economictimes.indiatimes.com/nri/latest-updates/us-strikes-on-cuba-disrupt-flights-across-americas-faa-extends-airspace-restrictions-till-tuesday/articleshow/137125305.cms",
+    "US strikes on Cuba disrupt flights across America"
+   ],
+   [
+    "The Hindu",
+    "29 Dec",
+    "https://www.thehindu.com/news/international/flight-disruptions-ripple-across-the-americas-after-us-attack-on-cuba/article71866558.ece",
+    "Flight disruptions ripple across the Americas after U.S. attack on Cuba"
+   ]
+  ],
+  "donald-trump-announces-precision-strike-cuba": [
+   [
+    "GB News",
+    "28 Dec",
+    "https://www.gbnews.com/news/us/donald-trump-launches-precision-strikes-cuba",
+    "Donald Trump launches 'precision' strikes on Cuba to 'eliminate drone and missile programme'"
+   ],
+   [
+    "HuffPost UK",
+    "28 Dec",
+    "https://www.huffingtonpost.co.uk/entry/donald-trump-precision-strike-cuba_uk_6b320d1ae4b08783e277bb50",
+    "Donald Trump Says US Has Launched 'Precision Strike' Against Cuba"
+   ],
+   [
+    "Evening Standard",
+    "28 Dec",
+    "https://www.standard.co.uk/news/world/donald-trump-orders-military-strike-cuba-havana-shipyard-destroyed-b1310389.html",
+    "Donald Trump orders military strike on Cuba and brags of destruction in Havana"
+   ],
+   [
+    "The Citizen",
+    "28 Dec",
+    "https://www.citizen.co.za/news/south-africa/politics/world-fails-to-confront-trump-as-us-strikes-havana/",
+    "‘World fails to confront’ Trump as US strikes Havana"
+   ],
+   [
+    "Breitbart",
+    "28 Dec",
+    "https://www.breitbart.com/politics/2026/12/28/trump-announces-precision-u-s-missile-strike-on-cuba/",
+    "Trump Announces Precision U.S. Missile Strike on Cuba"
+   ],
+   [
+    "Axios",
+    "28 Dec",
+    "https://www.axios.com/2026/12/28/trump-cuba-attack-strikes-drones",
+    "Trump orders \"precision strikes\" on attack drone sites in Cuba"
+   ],
+   [
+    "KDFW - Fox 4 - Dallas-Fort Worth",
+    "28 Dec",
+    "https://www.fox4news.com/news/us-cuba-strike-war",
+    "US launches military strikes against Cuba"
+   ],
+   [
+    "City AM",
+    "28 Dec",
+    "https://www.cityam.com/trump-launches-precision-strikeagainst-cuba/",
+    "Trump launches ‘precision strike’ against Cuba"
+   ],
+   [
+    "WJBK - Fox 2 - Detroit",
+    "28 Dec",
+    "https://www.fox2detroit.com/news/u-s-strikes-cuba-destroying-military-facility-port-havana",
+    "U.S. strikes Cuba, destroying military facility in Port of Havana"
+   ],
+   [
+    "Belfast Live",
+    "28 Dec",
+    "https://www.belfastlive.co.uk/news/uk-world-news/united-states-launches-precision-strike-35110562",
+    "United States launches 'precision strike' against Cuban military base"
+   ],
+   [
+    "MyLondon",
+    "28 Dec",
+    "https://www.mylondon.news/news/uk-world-news/donald-trump-says-launched-precision-35110645",
+    "Donald Trump says US launched 'precision strike' on Cuba targeting Havana naval shipyard"
+   ],
+   [
+    "Bristol Post",
+    "28 Dec",
+    "https://www.bristolpost.co.uk/news/uk-world-news/donald-trump-claims-launched-precision-11294510",
+    "Donald Trump claims US launched 'precision strike' on Cuba"
+   ],
+   [
+    "Political Wire",
+    "28 Dec",
+    "https://politicalwire.com/2026/12/28/u-s-launches-military-strike-on-cuba/",
+    "U.S. Launches Military Strike On Cuba"
+   ],
+   [
+    "MercoPress",
+    "28 Dec",
+    "https://en.mercopress.com/2026/12/28/us-strikes-havana-port-trump-says-cuban-drone-programme-destroyed?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+    "US strikes Havana port, Trump says Cuban drone programme destroyed"
+   ],
+   [
+    "Daily Mail",
+    "28 Dec",
+    "https://www.dailymail.com/news/article-16396715/Trumps-force-Cuba-tensions-mount-Warship-place-US-invasion-looms.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+    "Trump launches strike against Cuba: Drone and missile programme 'eliminated' amid claims weapons were being supplied by Iran, China and Russia"
+   ],
+   [
+    "Scroll.in",
+    "28 Dec",
+    "https://scroll.in/latest/1098029/trump-says-us-launched-strike-on-cuba?utm_source=rss&utm_medium=public",
+    "Trump says US launched strike on Cuba"
+   ],
+   [
+    "Daily Mirror",
+    "28 Dec",
+    "https://www.mirror.co.uk/news/world-news/trump-cuba-attack-us-havana-38018111",
+    "Trump orders US military strikes on Cuba: What we know about Havana attack"
+   ],
+   [
+    "The Sun - Nigeria",
+    "29 Dec",
+    "https://thesun.ng/us-attacks-cuba-over-offensive-drone-missile-programmes/",
+    "US attacks Cuba over offensive drone, missile programmes"
+   ]
+  ],
+  "democrats-vow-quickly-restrain-trump-cuba-once": [
+   [
+    "The Hill",
+    "28 Dec",
+    "https://thehill.com/homenews/house/6304134-democrats-blast-unauthorized-cuba-strikes/",
+    "Democrats vow action against Trump over Cuba strike, say Congress not informed"
+   ],
+   [
+    "Political Wire",
+    "28 Dec",
+    "https://politicalwire.com/2026/12/28/democrats-vow-to-rein-in-trumps-military-actions/",
+    "Democrats Vow to Rein in Trump’s Military Actions"
+   ],
+   [
+    "KSTP-TV",
+    "28 Dec",
+    "https://kstp.com/politics/democrats-vow-to-quickly-restrain-trump-on-cuba-once-they-take-power-in-congress/",
+    "Democrats vow to quickly restrain Trump on Cuba once they take power in Congress"
+   ],
+   [
+    "CityNews Toronto",
+    "28 Dec",
+    "https://toronto.citynews.ca/2026/12/28/democrats-vow-to-quickly-restrain-trump-on-cuba-once-they-take-power-in-congress/",
+    "Democrats vow to quickly restrain Trump on Cuba once they take power in Congress"
+   ],
+   [
+    "Time",
+    "28 Dec",
+    "https://time.com/article/2026/12/28/can-democrats-stop-trump-from-launching-unauthorized-military-strikes-/",
+    "Democrats Vow to Rein In Trump on Cuba. Their Options Are Limited"
+   ],
+   [
+    "Conservative Review",
+    "28 Dec",
+    "https://www.conservativereview.com/trump-war-machine-democrats-cuba-2678874305.html",
+    "'Trump war machine': Democrats rage over Cuba strike, vow to rein in president"
+   ],
+   [
+    "PBS NewsHour",
+    "28 Dec",
+    "https://www.pbs.org/newshour/politics/democrats-vow-to-restrain-trump-on-cuba-once-they-take-power-in-congress",
+    "Democrats vow to restrain Trump on Cuba once they take power in Congress"
+   ],
+   [
+    "Axios",
+    "28 Dec",
+    "https://www.axios.com/2026/12/28/cuba-democrats-trump-war-powers-congress-jeffries",
+    "Inside Democrats' game plan to fight Trump on Cuba"
+   ],
+   [
+    "Bloomberg",
+    "29 Dec",
+    "https://www.bloomberg.com/news/audio/2026-12-29/trump-warns-of-more-cuba-strikes-democrats-vow-pushback-more",
+    "Trump Warns of More Cuba Strikes, Democrats Vow Pushback, More"
+   ],
+   [
+    "Euronews",
+    "29 Dec",
+    "https://www.euronews.com/2026/12/29/democrats-vow-to-restrain-trump-on-cuba-once-they-take-control-of-congress-in-january",
+    "Democrats vow to restrain Trump on Cuba once they take control of Congress in January"
+   ],
+   [
+    "The Hindu",
+    "29 Dec",
+    "https://www.thehindu.com/news/international/democrats-vow-to-quickly-restrain-trump-on-cuba-once-they-take-power-in-us-congress/article71867314.ece",
+    "Democrats vow to quickly restrain Trump on Cuba once they take power in U.S. Congress"
+   ]
+  ],
+  "remittances-somalia": [
+   [
+    "Axios",
+    "27 Dec",
+    "https://www.axios.com/2026/12/27/trump-somalia-remittances-ban-terrorism",
+    "Trump wants to stop Americans from sending money to Somalia"
+   ],
+   [
+    "The Hill",
+    "27 Dec",
+    "https://thehill.com/homenews/administration/6303156-trump-ban-money-transfers-somalia/",
+    "Trump announces plan to ban money transfers from US to Somalia, citing alleged welfare fraud"
+   ],
+   [
+    "Euronews",
+    "27 Dec",
+    "https://www.euronews.com/2026/12/27/trump-plans-to-ban-money-transfers-from-us-to-somalia-over-alleged-links-to-terrorism",
+    "Trump plans to ban money transfers from US to Somalia over alleged links to terrorism"
+   ],
+   [
+    "Powerline",
+    "27 Dec",
+    "https://www.powerlineblog.com/archives/2026/12/no-remittances-for-somalia.php",
+    "No remittances for Somalia?"
+   ],
+   [
+    "The Post Millennial",
+    "27 Dec",
+    "https://thepostmillennial.com/news/trump-announces-order-to-ban-remittances-from-us-to-somalia-over-welfare-fraud-concerns",
+    "Trump bans remittances from US to Somalia over welfare fraud concerns"
+   ],
+   [
+    "WFLA - Tampa Bay",
+    "28 Dec",
+    "https://www.wfla.com/news/politics/ap-politics/trump-targets-somali-remittances-in-new-national-security-move/",
+    "Trump targets Somali remittances in new national security move"
+   ],
+   [
+    "HuffPost UK",
+    "28 Dec",
+    "https://www.huffingtonpost.co.uk/entry/donald-trump-money-somalia-immigrants_uk_6b321187e4b01dd576d7515c",
+    "Trump Seethes About Somali 'Scammers' As He Announces New Plan To Squeeze Immigrants"
+   ],
+   [
+    "American Wire News",
+    "28 Dec",
+    "https://americanwirenews.com/trump-targets-money-transfers-to-somalia-in-fraud-and-terrorism-crackdown/",
+    "Trump targets money transfers to Somalia in fraud and terrorism crackdown"
+   ],
+   [
+    "BizPac Review",
+    "28 Dec",
+    "https://www.bizpacreview.com/2026/12/28/trump-targets-money-transfers-to-somalia-in-fraud-and-terrorism-crackdown-1672840/",
+    "Trump targets money transfers to Somalia in fraud and terrorism crackdown"
+   ],
+   [
+    "KSTP-TV",
+    "28 Dec",
+    "https://kstp.com/kstp-news/top-news/trump-targets-somali-remittances-in-new-national-security-move-2/",
+    "Trump targets Somali remittances in new national security move"
+   ],
+   [
+    "Twitchy",
+    "29 Dec",
+    "https://twitchy.com/brettt/2026/12/28/trump-moves-to-ban-money-transfers-to-somalia-n2435846",
+    "Trump Moves to Ban Money Transfers to Somalia Amid Welfare Fraud Probe"
+   ]
+  ],
+  "vodafone-hit-cyberattack-before-christmas": [
+   [
+    "Bristol Post",
+    "27 Dec",
+    "https://www.bristolpost.co.uk/news/uk-world-news/vodafone-customers-contacted-information-accessed-11294183",
+    "Vodafone customers contacted as 'information accessed' in cyber attack"
+   ],
+   [
+    "The Guardian",
+    "27 Dec",
+    "https://www.theguardian.com/business/2026/dec/27/vodafone-says-limited-information-about-some-customers-affected-by-cyber-attack",
+    "Vodafone says ‘limited information about some customers’ accessed in cyber-attack"
+   ],
+   [
+    "BleepingComputer",
+    "27 Dec",
+    "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/",
+    "Vodafone data breach exposes banking details of some UK customers"
+   ],
+   [
+    "TechCrunch",
+    "27 Dec",
+    "https://techcrunch.com/2026/12/27/vodafone-says-cyberattack-affected-limited-information-about-some-customers/",
+    "Vodafone says cyberattack affected ‘limited information about some customers’"
+   ],
+   [
+    "The Globe and Mail",
+    "27 Dec",
+    "https://www.theglobeandmail.com/business/article-vodafone-cyberattack-uk-mobile-phone/",
+    "U.K. telecom company Vodafone hit by cyberattack before Christmas"
+   ],
+   [
+    "7NEWS",
+    "27 Dec",
+    "https://7news.com.au/news/cyber-attack/major-uk-telecommunications-provider-vodafone-hit-by-cyberattack-with-some-customer-information-accessed-c-23344950",
+    "Major UK telecommunications provider Vodafone hit by cyberattack, with some customer information accessed"
+   ],
+   [
+    "TechRadar",
+    "28 Dec",
+    "https://www.techradar.com/pro/vodafone-says-some-customer-details-exposed-in-hack-around-25-000-uk-users-affected-heres-what-we-know",
+    "Vodafone says some customer details exposed in hack — around 25,000 UK users affected, here's what we know"
+   ],
+   [
+    "SecurityWeek",
+    "28 Dec",
+    "https://www.securityweek.com/uk-telecommunications-company-vodafone-says-digital-business-hit-by-a-cyberattack/",
+    "UK Telecommunications Company Vodafone Says Digital Business Hit by a Cyberattack"
+   ],
+   [
+    "City AM",
+    "28 Dec",
+    "https://www.cityam.com/vodafone-hit-by-cyberattack-days-before-christmas/",
+    "Vodafone hit by cyberattack days before Christmas"
+   ],
+   [
+    "Phys.org",
+    "28 Dec",
+    "https://techxplore.com/news/2026-12-uk-telecommunications-company-vodafone-digital.html",
+    "UK telecommunications company Vodafone says digital business hit by a cyberattack"
+   ]
+  ],
+  "labour-mps-hit-donald-trumps-unprovoked-illegal": [
+   [
+    "Powerline",
+    "27 Dec",
+    "https://www.powerlineblog.com/archives/2026/12/solidarity-with-cuban-communists.php",
+    "Solidarity With Cuban Communists"
+   ],
+   [
+    "Daily Express",
+    "28 Dec",
+    "https://www.express.co.uk/news/politics/2277428/andy-burnham-condemn-donald-trumps",
+    "Andy Burnham urged to condemn Donald Trump’s 'illegal' Cuba strike by furious MPs"
+   ],
+   [
+    "GB News",
+    "28 Dec",
+    "https://www.gbnews.com/politics/cuba-labour-mps-hit-out-donald-trump-unprovoked-illegal-attack",
+    "Labour MPs hit out at Donald Trump's 'unprovoked and illegal' attack on Cuba as they urge Andy Burnham to 'show solidarity' with Caribbean nation"
+   ],
+   [
+    "Yorkshire Post",
+    "28 Dec",
+    "https://www.yorkshirepost.co.uk/news/politics/cuba-strike-yorkshire-mps-comdemn-donald-trumps-illegal-attack-9528868",
+    "Cuba strike: Yorkshire MPs condemn Donald Trump’s ‘illegal’ attack"
+   ],
+   [
+    "Daily Mail",
+    "28 Dec",
+    "https://www.dailymail.com/news/article-16397475/Downing-Street-admits-concerns-Trumps-strike-Cuba-Andy-Burnham-faces-demands-Left-wing-Labour-MPs-condemn-attack-Havana.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+    "Burnham facing Labour revolt over US strike on Cuba: No10 voices 'concern' at Trump's attack on Havana - but Left-wing MPs urge PM to condemn 'war crime'"
+   ],
+   [
+    "BBC News",
+    "28 Dec",
+    "https://www.bbc.co.uk/news/articles/cm1wweylqrpvo?at_medium=RSS&at_campaign=rss",
+    "Cross-party MPs urge Burnham to condemn US strike on Cuba"
+   ]
+  ],
+  "millions-take-these-common-medications-researchers-warn": [
+   [
+    "Fox News",
+    "27 Dec",
+    "https://www.foxnews.com/health/common-medications-could-quietly-trigger-stroke-causing-heart-condition-experts-warn",
+    "Common medications could quietly trigger a stroke-causing heart condition, experts warn"
+   ],
+   [
+    "American Wire News",
+    "28 Dec",
+    "https://americanwirenews.com/millions-take-these-common-medications-but-researchers-warn-of-potential-heart-risks/",
+    "Millions take these common medications, but researchers warn of potential heart risks"
+   ],
+   [
+    "BizPac Review",
+    "28 Dec",
+    "https://www.bizpacreview.com/2026/12/28/millions-take-these-common-medications-but-researchers-warn-of-potential-heart-risks-1672974/",
+    "Millions take these common medications, but researchers warn of potential heart risks"
+   ]
+  ]
+ },
+ "META": {
+  "editionId": "2026-12-29",
+  "dateLabel": "Tuesday 29 December 2026",
+  "range": "27–29 Dec",
+  "rangeLong": "27–29 December 2026",
+  "lastRun": "29 Dec 2026, 07:40",
+  "digest": [
+   "Flight disruptions ripple across the Americas after U.S. attack on Cuba (CityNews Toronto)",
+   "Trump launches ‘precision strike’ against Cuba (City AM)",
+   "Palestinian death toll reaches 75,000 in Gaza amid ongoing Israel-Hamas conflict (CityNews Edmonton)",
+   "Anthropic disables hidden device-check test in Claude Desktop amid privacy concerns (Interesting Engineering)"
+  ],
+  "generated": "automatic",
+  "articlePolicy": "source-based-v1",
+  "writer": "local-qwen"
+ },
+ "LEGACY_IDS": {}
+}
