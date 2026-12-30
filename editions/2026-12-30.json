@@ -1,0 +1,2237 @@
+{
+ "TOPICS": [
+  {
+   "id": "uk",
+   "label": "UK"
+  },
+  {
+   "id": "world",
+   "label": "World"
+  },
+  {
+   "id": "science",
+   "label": "Science"
+  },
+  {
+   "id": "tech",
+   "label": "Tech"
+  },
+  {
+   "id": "business",
+   "label": "Business"
+  },
+  {
+   "id": "finance",
+   "label": "Finance"
+  }
+ ],
+ "CATS": {
+  "uk": {
+   "label": "UK news",
+   "topic": "uk"
+  },
+  "world": {
+   "label": "World news",
+   "topic": "world"
+  },
+  "science": {
+   "label": "Science",
+   "topic": "science"
+  },
+  "tech": {
+   "label": "Tech",
+   "topic": "tech"
+  },
+  "business": {
+   "label": "Business",
+   "topic": "business"
+  }
+ },
+ "CATALOG": [
+  [
+   "telegraph",
+   "The Telegraph",
+   "uk",
+   true
+  ],
+  [
+   "bbc",
+   "BBC News",
+   "uk",
+   false
+  ],
+  [
+   "guardian",
+   "The Guardian",
+   "uk",
+   false
+  ],
+  [
+   "times",
+   "The Times",
+   "uk",
+   true
+  ],
+  [
+   "independent",
+   "The Independent",
+   "uk",
+   false
+  ],
+  [
+   "sky",
+   "Sky News",
+   "uk",
+   false
+  ],
+  [
+   "reuters",
+   "Reuters",
+   "world",
+   false
+  ],
+  [
+   "ap",
+   "Associated Press",
+   "world",
+   false
+  ],
+  [
+   "nyt",
+   "The New York Times",
+   "world",
+   true
+  ],
+  [
+   "politico",
+   "Politico Europe",
+   "world",
+   false
+  ],
+  [
+   "economist",
+   "The Economist",
+   "business",
+   true
+  ],
+  [
+   "ft",
+   "Financial Times",
+   "business",
+   true
+  ],
+  [
+   "bloomberg",
+   "Bloomberg",
+   "business",
+   true
+  ],
+  [
+   "wsj",
+   "The Wall Street Journal",
+   "business",
+   true
+  ],
+  [
+   "newscientist",
+   "New Scientist",
+   "science",
+   true
+  ],
+  [
+   "naturenews",
+   "Nature News",
+   "science",
+   false
+  ],
+  [
+   "stat",
+   "STAT",
+   "science",
+   false
+  ],
+  [
+   "ars",
+   "Ars Technica",
+   "tech",
+   false
+  ],
+  [
+   "verge",
+   "The Verge",
+   "tech",
+   false
+  ],
+  [
+   "wired",
+   "Wired",
+   "tech",
+   true
+  ]
+ ],
+ "LEAN": {
+  "L": [
+   "Left",
+   "Left"
+  ],
+  "LL": [
+   "Lean left",
+   "Left-Center"
+  ],
+  "C": [
+   "Centre",
+   "Least Biased"
+  ],
+  "LR": [
+   "Lean right",
+   "Right-Center"
+  ],
+  "R": [
+   "Right",
+   "Right"
+  ],
+  "S": [
+   "Science",
+   "Pro-Science (not rated left–right)"
+  ],
+  "P": [
+   "Primary",
+   "Primary source, not a news outlet"
+  ],
+  "NR": [
+   "Unrated",
+   "No Media Bias/Fact Check rating found"
+  ],
+  "NC": [
+   "Unchecked",
+   "Rating not looked up yet"
+  ]
+ },
+ "FOLLOWED": [
+  {
+   "name": "BBC News",
+   "topic": "uk"
+  },
+  {
+   "name": "The Guardian",
+   "topic": "uk"
+  },
+  {
+   "name": "Sky News",
+   "topic": "uk"
+  },
+  {
+   "name": "The Telegraph",
+   "topic": "uk"
+  },
+  {
+   "name": "Daily Mail",
+   "topic": "uk"
+  },
+  {
+   "name": "ITV News",
+   "topic": "uk"
+  },
+  {
+   "name": "RTÉ News",
+   "topic": "uk"
+  },
+  {
+   "name": "Financial Times",
+   "topic": "finance"
+  },
+  {
+   "name": "The Economist",
+   "topic": "finance"
+  },
+  {
+   "name": "CNBC",
+   "topic": "finance"
+  },
+  {
+   "name": "City AM",
+   "topic": "finance"
+  },
+  {
+   "name": "The New York Times",
+   "topic": "world"
+  },
+  {
+   "name": "NPR",
+   "topic": "world"
+  },
+  {
+   "name": "Fox News",
+   "topic": "world"
+  },
+  {
+   "name": "Al Jazeera English",
+   "topic": "world"
+  },
+  {
+   "name": "France 24",
+   "topic": "world"
+  },
+  {
+   "name": "DW News",
+   "topic": "world"
+  },
+  {
+   "name": "Politico Europe",
+   "topic": "world"
+  },
+  {
+   "name": "Euronews",
+   "topic": "world"
+  },
+  {
+   "name": "South China Morning Post",
+   "topic": "world"
+  },
+  {
+   "name": "Nature News",
+   "topic": "science"
+  },
+  {
+   "name": "New Scientist",
+   "topic": "science"
+  },
+  {
+   "name": "ScienceDaily",
+   "topic": "science"
+  },
+  {
+   "name": "TechCrunch",
+   "topic": "tech"
+  },
+  {
+   "name": "The Verge",
+   "topic": "tech"
+  },
+  {
+   "name": "Ars Technica",
+   "topic": "tech"
+  }
+ ],
+ "STORIES": [
+  {
+   "id": "google-hacker-stole-code-gemini-ai-models",
+   "topic": "tech",
+   "source": "South China Morning Post",
+   "time": "29 Dec",
+   "url": "https://www.scmp.com/news/world/united-states-canada/article/3379731/google-says-hacker-stole-code-two-gemini-ai-models-data-breach",
+   "headline": "Google reports hacker stole code from two Gemini AI models in data breach",
+   "summary": "Google stated a rogue actor used an employee credential flaw to infiltrate a cloud testing environment and steal code from Gemini models on Thursday and Friday.",
+   "points": [],
+   "publishedLabel": "29 Dec 2026",
+   "article": [
+    "Google stated a rogue actor used an employee credential flaw to infiltrate a cloud testing environment and steal code from Gemini models on Thursday and Friday.",
+    "Google confirmed a hacker accessed and stole code from its Gemini 4 Hydrogen and Gemini 4 Carbon AI models, marking the first known AI technology theft from a major Silicon Valley firm. Google said a hacker exploited an employee credential vulnerability to breach a cloud testing environment and extract code from its Gemini AI models between Thursday and Friday. Google did not specify the extent of the data theft or immediately comment on the breach."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-30T06:37:25+00:00",
+   "articleSources": [
+    {
+     "name": "South China Morning Post",
+     "url": "https://www.scmp.com/news/world/united-states-canada/article/3379731/google-says-hacker-stole-code-two-gemini-ai-models-data-breach"
+    },
+    {
+     "name": "Dawn",
+     "url": "https://www.dawn.com/news/2054590/google-says-hacker-stole-code-of-two-gemini-ai-models-in-data-breach"
+    }
+   ],
+   "location": {
+    "label": "San Francisco Bay Area, USA",
+    "shortLabel": "California",
+    "lat": 37.4419,
+    "lng": -122.143
+   },
+   "image": "https://i.guim.co.uk/img/media/82c6f54c2122e4ef8aa03af395d78ddc07bbd4dc/180_0_6830_5464/master/6830.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=e256b9ec089220871e07c902e0bc1e41",
+   "imageAlt": "Google reports hacker stole code from two Gemini AI models in data breach",
+   "imageCredit": "The Guardian"
+  },
+  {
+   "id": "meta-ai-chief-apologizes-offensive-remarks-ai",
+   "topic": "tech",
+   "source": "Washington Examiner",
+   "time": "30 Dec",
+   "url": "https://www.washingtonexaminer.com/policy/technology/4847532/meta-ai-chief-slur-leak-remarks-replace-humans/",
+   "headline": "Meta AI chief apologizes for offensive remarks about AI replacing humans",
+   "summary": "Alexandr Wang admitted to using offensive language during a private event, stating that AI would outperform humans in business and calling humans 'retards' and 'stupid'.",
+   "points": [],
+   "publishedLabel": "30 Dec 2026",
+   "article": [
+    "Alexandr Wang admitted to using offensive language during a private event, stating that AI would outperform humans in business and calling humans 'retards' and 'stupid'. Wang issued a public apology for using ableist language, calling it 'dumb and wrong,' while maintaining that his broader message about AI’s benefits was valid. Wang explained that the provocative comments were made in a debate setting to challenge assumptions about AI’s future impact on work and society.",
+    "Alexandr Wang apologized for using an ableist slur and making controversial claims about AI surpassing humans in business."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-30T06:39:19+00:00",
+   "articleSources": [
+    {
+     "name": "Washington Examiner",
+     "url": "https://www.washingtonexaminer.com/policy/technology/4847532/meta-ai-chief-slur-leak-remarks-replace-humans/"
+    },
+    {
+     "name": "Livemint",
+     "url": "https://www.livemint.com/companies/news/meta-ai-chief-alexandr-wang-apologises-after-facing-backlash-over-we-are-such-retards-humans-are-stupid-remark-11798605538428.html"
+    }
+   ],
+   "location": {
+    "label": "San Francisco Bay Area, USA",
+    "shortLabel": "California",
+    "lat": 37.4419,
+    "lng": -122.143
+   },
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2279132351.jpg?quality=90&strip=all&crop=0%2C10.723165084465%2C100%2C78.55366983107&w=1200",
+   "imageAlt": "Bloomberg Tech Conference",
+   "imageCredit": "The Verge"
+  },
+  {
+   "id": "north-korean-leader-criticizes-u-strike-cuba",
+   "topic": "world",
+   "source": "Colorado Springs Gazette",
+   "time": "30 Dec",
+   "url": "https://gazette.com/2026/12/29/north-koreas-kim-calls-us-strike-on-cuba-barbaric-but-he-has-good-feelings-toward-trump/",
+   "headline": "North Korean leader criticizes U.S. strike on Cuba, expresses positive feelings toward Trump",
+   "summary": "North Korean leader Kim Jong Un called the U.S. military strike on Cuba 'barbaric' and stated he still has 'good feelings' toward President Donald Trump.",
+   "points": [],
+   "publishedLabel": "30 Dec 2026",
+   "article": [
+    "North Korean leader Kim Jong Un called the U.S. military strike on Cuba 'barbaric' and stated he still has 'good feelings' toward President Donald Trump. Kim Jong Un condemned the U.S. action as a violation of sovereignty and said the U.S. had crossed a line in international relations it should not have done. Kim said the U.S. must respect North Korea’s constitutional status and withdraw hostility to establish peaceful relations. Kim noted that Trump has repeatedly praised North Korea’s nuclear program as beneficial for U.S.-North Korea relations.",
+    "Kim Jong Un denounced the U.S. strike on Cuba as 'barbaric' and affirmed he still holds positive feelings toward Donald Trump in a speech at the Supreme People’s Assembly. He criticized the U.S. for violating international norms and crossing a line in diplomatic conduct. Kim emphasized that North Korea will not tolerate U.S. aggression and called for respect of its constitutional status and withdrawal of hostility. Trump’s repeated references to North Korea’s nuclear capabilities as a positive factor in U.S.-North Korea relations were highlighted by Kim."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-30T06:44:49+00:00",
+   "articleSources": [
+    {
+     "name": "Colorado Springs Gazette",
+     "url": "https://gazette.com/2026/12/29/north-koreas-kim-calls-us-strike-on-cuba-barbaric-but-he-has-good-feelings-toward-trump/"
+    },
+    {
+     "name": "Rappler",
+     "url": "https://www.rappler.com/world/asia-pacific/north-korea-kim-jong-un-reaction-usa-strike-cuba-trump/"
+    }
+   ],
+   "location": {
+    "label": "Caracas, Venezuela",
+    "shortLabel": "Caracas",
+    "lat": 10.4806,
+    "lng": -66.9036
+   },
+   "image": "https://images.euronews.com/articles/stories/10/05/21/48/1200x675_cmsv2_24b37c2c-cc5a-58ad-8e50-2c2fb10c276b-10052148.jpg",
+   "imageAlt": "North Korea's Kim Jong Un condemns US strikes on Cuba, vows bigger nuclear arsenal",
+   "imageCredit": "Euronews"
+  },
+  {
+   "id": "trump-praises-cuba-talks-global-warnings-military",
+   "topic": "world",
+   "source": "Dawn",
+   "time": "30 Dec",
+   "url": "https://www.dawn.com/news/2054744/trump-hails-extremely-good-cuba-talks-as-world-warns-against-more-strikes",
+   "headline": "Trump praises Cuba talks amid global warnings over military strikes",
+   "summary": "President Donald Trump called the recent talks with Cuba 'extremely good' after U.S. airstrikes on the island, as global leaders urged restraint.",
+   "points": [],
+   "publishedLabel": "30 Dec 2026",
+   "article": [
+    "President Donald Trump called the recent talks with Cuba 'extremely good' after U.S. airstrikes on the island, as global leaders urged restraint. Havana residents continued daily routines but expressed concern after Monday’s strike on a naval shipyard in the capital. At his Mar-a-Lago estate, Trump said Cuban-American Secretary of State Marco Rubio had held 'extremely good' discussions with unnamed Cuban officials.",
+    "Trump praised 'extremely good' talks with Cuba after U.S. airstrikes on the communist island, as international powers cautioned against additional military actions."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-30T06:48:01+00:00",
+   "articleSources": [
+    {
+     "name": "Dawn",
+     "url": "https://www.dawn.com/news/2054744/trump-hails-extremely-good-cuba-talks-as-world-warns-against-more-strikes"
+    },
+    {
+     "name": "Times of Malta",
+     "url": "https://timesofmalta.com/article/trump-hails-extremely-good-cuba-talks-world-warns-strikes.1139224"
+    }
+   ],
+   "location": {
+    "label": "Washington, D.C., USA",
+    "shortLabel": "Washington, D.C.",
+    "lat": 38.9072,
+    "lng": -77.0369
+   },
+   "image": "https://www.rte.ie/images/0025951a-1600.jpg",
+   "imageAlt": "Trump praises Cuba talks amid global warnings over military strikes",
+   "imageCredit": "RTÉ News"
+  },
+  {
+   "id": "putin-left-red-faced-russian-leader-issues",
+   "topic": "world",
+   "source": "HuffPost UK",
+   "time": "29 Dec",
+   "url": "https://www.huffingtonpost.co.uk/entry/vladimir-putin-russia-finland-missile_uk_6b337da6e4b03dba02aaad80",
+   "headline": "Putin Left Red-Faced As Russian Leader Issues 'Rare' Apology Over Rogue Missile",
+   "summary": "Vladimir Putin issued a rare apology to Finland after a Russian cruise missile entered Finnish airspace last week.",
+   "points": [],
+   "publishedLabel": "29 Dec 2026",
+   "article": [
+    "Vladimir Putin issued a rare apology to Finland after a Russian cruise missile entered Finnish airspace last week. Putin attributed the missile incursion to a 'technical malfunction' during a statement to Russian state media. The incident raised fears of a direct NATO-Russia conflict amid ongoing hostilities in Ukraine.",
+    "Putin admitted a Russian cruise missile entered Finland’s airspace last week, blaming it on a 'technical malfunction' after Finnish jets intercepted it. The admission came after a phone call between Putin and Finnish President Alexander Stubb, heightening European concerns over Russia’s actions in Ukraine spilling into NATO territory. Putin said an order to shoot down the missile was given, but the Finnish military lacked time to respond, according to AP."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-30T06:49:48+00:00",
+   "articleSources": [
+    {
+     "name": "HuffPost UK",
+     "url": "https://www.huffingtonpost.co.uk/entry/vladimir-putin-russia-finland-missile_uk_6b337da6e4b03dba02aaad80"
+    },
+    {
+     "name": "Fox News",
+     "url": "https://www.foxnews.com/world/finland-shoots-nuclear-capable-russian-missile-first-wwii-putin-warning"
+    }
+   ],
+   "location": {
+    "label": "Helsinki, Finland",
+    "shortLabel": "Finland",
+    "lat": 60.1699,
+    "lng": 24.9384
+   },
+   "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/ec6b/live/bec1b310-03a1-11f2-857b-116d6e26972c.jpg",
+   "imageAlt": "Split screen with downed Russian missile in Finland covered in snow next to Finnish President Alexander Stubb",
+   "imageCredit": "BBC News"
+  },
+  {
+   "id": "scoop-vance-meets-israeli-security-chief-trump",
+   "topic": "world",
+   "source": "Axios",
+   "time": "29 Dec",
+   "url": "https://www.axios.com/2026/12/29/vance-iran-war-meeting-israel",
+   "headline": "Scoop: Vance meets Israeli security chief as Trump weighs next move in Iran",
+   "summary": "President Trump is still evaluating whether to resume major combat operations in Iran within the next few weeks, as reported by the same sources.",
+   "points": [],
+   "publishedLabel": "29 Dec 2026",
+   "article": [
+    "President Trump is still evaluating whether to resume major combat operations in Iran within the next few weeks, as reported by the same sources. Trump previously stated that Iran is in a weakened state and that he is not rushing to act, according to a recent statement to Axios.",
+    "Vice President JD Vance is set to meet Nitzan Alon, Israel’s national security council head, on Tuesday, as reported by Axios. A reliable source confirmed to JNS that the meeting will occur on Tuesday. The meeting is expected to take place in Cincinnati, where Vance has a residence, with U.S. special envoy Steve Witkoff also reportedly attending. The meeting comes after Israeli Prime Minister Gadi Eisenkot met with President Donald Trump at Mar-a-Lago in December."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-30T06:52:43+00:00",
+   "articleSources": [
+    {
+     "name": "Axios",
+     "url": "https://www.axios.com/2026/12/29/vance-iran-war-meeting-israel"
+    },
+    {
+     "name": "Jewish News Syndicate",
+     "url": "https://www.jns.org/news/u-s-news/vance-to-meet-with-head-of-israeli-national-security-council"
+    }
+   ],
+   "location": {
+    "label": "Jerusalem, Israel",
+    "shortLabel": "Israel",
+    "lat": 31.7683,
+    "lng": 35.2137
+   },
+   "image": "https://img.haarets.co.il/bs/000001a2-c284-da8c-a9e3-dafed8db0000/7a/7b/ef00a456497cb9bafc85c3a15d17/nitzan-alon-jd-vance.PNG?precrop=982,571,x0,y0&width=1200&height=630&cmsprod",
+   "imageAlt": "Scoop: Vance meets Israeli security chief as Trump weighs next move in Iran",
+   "imageCredit": "Haaretz"
+  },
+  {
+   "id": "democrats-want-stop-trumps-cuba-strikes-war",
+   "topic": "world",
+   "source": "Politico",
+   "time": "29 Dec",
+   "url": "https://www.politico.com/news/2026/12/29/dems-cuba-trump-war-powers-01229613",
+   "headline": "House Dems target Jan. 5 Cuba war powers vote to rebuke Trump strikes",
+   "summary": "House Democrats plan a Jan. 5 vote to restrict President Trump’s ability to launch military strikes on Cuba, following his recent order to attack Havana.",
+   "points": [],
+   "publishedLabel": "29 Dec 2026",
+   "article": [
+    "House Democrats plan a Jan. 5 vote to restrict President Trump’s ability to launch military strikes on Cuba, following his recent order to attack Havana. A proposed war powers resolution, backed by Democrats, would formally rebuke Trump’s Cuba strikes and limit future military actions under his authority. The joint resolution with the Senate would be binding but subject to presidential veto, with Democrats emphasizing it as a check on executive power.",
+    "However, in practice, Congress lacks effective power to stop Trump, as the president can veto such resolutions, requiring a two-thirds majority to override. Some Republicans, including Senators Bill Cassidy and Rand Paul, have criticized Trump’s Cuba strikes, signaling limited bipartisan opposition."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-30T06:55:35+00:00",
+   "articleSources": [
+    {
+     "name": "Politico",
+     "url": "https://www.politico.com/news/2026/12/29/dems-cuba-trump-war-powers-01229613"
+    },
+    {
+     "name": "Mother Jones",
+     "url": "https://www.motherjones.com/politics/2026/12/democrats-want-to-stop-trumps-cuba-strikes-the-war-powers-act-wont-help/"
+    }
+   ],
+   "location": {
+    "label": "Tehran, Iran",
+    "shortLabel": "Iran",
+    "lat": 35.6892,
+    "lng": 51.389
+   },
+   "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/e046/live/4a9dc1c0-0326-11f2-a1dd-dbf9f6fdb878.jpg",
+   "imageAlt": "Schumer in glasses, blue suit jacket, red tie",
+   "imageCredit": "BBC News"
+  },
+  {
+   "id": "donald-trump-claims-iran-supplied-powerful-weapons",
+   "topic": "world",
+   "source": "GB News",
+   "time": "30 Dec",
+   "url": "https://www.gbnews.com/politics/us/donald-trump-iran-very-powerful-weapons-cuba",
+   "headline": "Donald Trump claims Iran may have supplied powerful weapons to Cuba during U.S. military discussions",
+   "summary": "Donald Trump stated on Tuesday that Iran might have provided powerful weapons to Cuba during a Shield of the Americas meeting.",
+   "points": [],
+   "publishedLabel": "30 Dec 2026",
+   "article": [
+    "Donald Trump stated on Tuesday that Iran might have provided powerful weapons to Cuba during a Shield of the Americas meeting. Trump said Cuban forces were using advanced attack drones, missiles, and explosive submersibles, some of which he described as very powerful despite being older technology.",
+    "At the event at Mar-a-Lago, Trump promoted the strike on Cuba, acknowledging that some of the destroyed weapons were older technology but still very powerful. He suggested that some of the new weapons could have originated from Iran, though he previously avoided discussing whether Cuba obtained other components from China or Russia. Trump warned that such weapons are unacceptable in Cuba’s hands and could be sold to cartels, posing a threat to U.S. and allied nations."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-30T06:57:14+00:00",
+   "articleSources": [
+    {
+     "name": "GB News",
+     "url": "https://www.gbnews.com/politics/us/donald-trump-iran-very-powerful-weapons-cuba"
+    },
+    {
+     "name": "Washington Examiner",
+     "url": "https://www.washingtonexaminer.com/news/white-house/4847476/trump-cuban-weapons-us-strikes-iran/"
+    }
+   ],
+   "location": {
+    "label": "Moscow, Russia",
+    "shortLabel": "Russia",
+    "lat": 55.7558,
+    "lng": 37.6173
+   },
+   "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630,f_auto,q_auto:best/mpx/2704722219/2026_12/US-POLITICS-DIPLOMACY-TRUMP-2311273526-Getty-r2w0ar.jpg",
+   "imageAlt": "Donald Trump claims Iran may have supplied powerful weapons to Cuba during U.S. military discussions",
+   "imageCredit": "NBC News"
+  },
+  {
+   "id": "trump-sign-college-sports-bill-law-white",
+   "topic": "world",
+   "source": "KSTP-TV",
+   "time": "29 Dec",
+   "url": "https://kstp.com/politics/trump-will-sign-the-college-sports-bill-into-law-at-the-white-house-on-monday/",
+   "headline": "Trump will sign the college sports bill into law at the White House on Monday",
+   "summary": "Trump will sign the Protect College Sports Act on Jan. 4 in the White House East Room, with key congressional and sports executives in attendance.",
+   "points": [],
+   "publishedLabel": "29 Dec 2026",
+   "article": [
+    "Trump will sign the Protect College Sports Act on Jan. 4 in the White House East Room, with key congressional and sports executives in attendance.",
+    "President Donald Trump is set to sign a sweeping reform of college athletics rules after the new year, altering player compensation and transfer policies. Sen. Maria Cantwell, a co-sponsor of the bill, helped advance the Protect College Sports Act, which Trump will sign on Jan. 4 with congressional and sports leaders present. The bill's signing on Jan. 4 will take place in the White House East Room, attended by key members of Congress and college sports executives."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-30T06:58:17+00:00",
+   "articleSources": [
+    {
+     "name": "KSTP-TV",
+     "url": "https://kstp.com/politics/trump-will-sign-the-college-sports-bill-into-law-at-the-white-house-on-monday/"
+    },
+    {
+     "name": "MyNorthwest",
+     "url": "https://mynorthwest.com/mynorthwest-politics/cantwell-trump-college-sports-bill/4316846"
+    }
+   ],
+   "location": {
+    "label": "Washington, D.C., USA",
+    "shortLabel": "Washington, D.C.",
+    "lat": 38.9072,
+    "lng": -77.0369
+   },
+   "image": "https://i.abcnewsfe.com/a/30529481-53b2-4d67-9fe2-2720537d3015/wirestory_0cbdefa71069ef5a48b17cf867a0f002_16x9.jpg?w=1600",
+   "imageAlt": "Trump will sign the college sports bill into law at the White House on Monday",
+   "imageCredit": "ABC News (US)"
+  },
+  {
+   "id": "united-nations-secretary-general-condemns-cuba-strikes",
+   "topic": "world",
+   "source": "Conservative Review",
+   "time": "29 Dec",
+   "url": "https://www.conservativereview.com/united-nations-secretary-general-condemns-cuba-strikes-as-violation-of-international-law-2678886747.html",
+   "headline": "United Nations secretary-general condemns Cuba strikes as 'violation of international law'",
+   "summary": "U.S. tactical strikes on Cuban missile and drone facilities were reported on Monday morning, surprising many observers.",
+   "points": [],
+   "publishedLabel": "29 Dec 2026",
+   "article": [
+    "U.S. tactical strikes on Cuban missile and drone facilities were reported on Monday morning, surprising many observers. The UN Security Council convened urgently on Tuesday to address the U.S. strikes, with Secretary-General Guterres condemning them as a breach of international law.",
+    "The UN Security Council held an emergency session today to examine U.S. strikes on Cuba, with Secretary-General Guterres declaring them a violation of international law. UK MP Andy Burnham reaffirmed Foreign Secretary Ed Miliband’s position on X, stating the UK does not support the attack due to lack of evidence for intervention."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-30T06:59:22+00:00",
+   "articleSources": [
+    {
+     "name": "Conservative Review",
+     "url": "https://www.conservativereview.com/united-nations-secretary-general-condemns-cuba-strikes-as-violation-of-international-law-2678886747.html"
+    },
+    {
+     "name": "i News",
+     "url": "https://inews.co.uk/news/politics/small-boat-arrivals-fall-40-to-uks-lowest-level-in-five-years-5014513"
+    }
+   ],
+   "location": {
+    "label": "Moscow, Russia",
+    "shortLabel": "Russia",
+    "lat": 55.7558,
+    "lng": 37.6173
+   },
+   "image": "https://www.conservativereview.com/media-library/image.jpg?id=69043518&width=1200&height=600&coordinates=0%2C32%2C0%2C32",
+   "imageAlt": "United Nations secretary-general condemns Cuba strikes as 'violation of international law'",
+   "imageCredit": "Conservative Review"
+  },
+  {
+   "id": "big-scientific-publisher-down-five-due-cybersecurity",
+   "topic": "tech",
+   "source": "Slashdot",
+   "time": "29 Dec",
+   "url": "https://it.slashdot.org/story/26/12/28/2230244/big-scientific-publisher-down-for-five-days-due-to-cybersecurity-incident?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+   "headline": "Big Scientific Publisher Down For Five Days Due To Cybersecurity Incident",
+   "summary": "Springer-Nature, which hosts journals from Nature, Springer, and BioMed Central, has been inaccessible since December 24th due to a cybersecurity issue.",
+   "points": [],
+   "publishedLabel": "29 Dec 2026",
+   "article": [
+    "Springer-Nature, which hosts journals from Nature, Springer, and BioMed Central, has been inaccessible since December 24th due to a cybersecurity issue. A service outage at Springer-Nature has affected access to hundreds of scientific journals, with the origin servers reported as unhealthy by Fastly's health checks.",
+    "Researchers faced a five-day disruption in accessing scientific papers hosted by a major publisher, with no clear restoration date announced. Springer-Nature has been down since December 24th, impacting access to journals from Nature, Springer, and BioMed Central."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-30T07:00:47+00:00",
+   "articleSources": [
+    {
+     "name": "Slashdot",
+     "url": "https://it.slashdot.org/story/26/12/28/2230244/big-scientific-publisher-down-for-five-days-due-to-cybersecurity-incident?utm_source=rss1.0mainlinkanon&utm_medium=feed"
+    },
+    {
+     "name": "Ars Technica",
+     "url": "https://arstechnica.com/science/2026/12/big-scientific-publisher-down-for-five-days-due-to-cybersecurity-incident/"
+    }
+   ],
+   "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2248538911-1152x648.jpg",
+   "imageAlt": "Illustration of an abacus with bars broken and its beads spilling onto the ground.",
+   "imageCredit": "Ars Technica"
+  },
+  {
+   "id": "hakeem-jeffries-announces-cuba-war-powers-action",
+   "topic": "world",
+   "source": "Politico",
+   "time": "28 Dec",
+   "url": "https://www.politico.com/live-updates/2026/12/28/congress/cuba-war-powers-vote-01228822",
+   "headline": "Hakeem Jeffries announces Cuba war powers action next week in the House",
+   "summary": "Presumptive House Speaker Hakeem Jeffries announced Monday that Democrats will introduce a war powers resolution next week to limit military action in Cuba.",
+   "points": [],
+   "publishedLabel": "28 Dec 2026",
+   "article": [
+    "Presumptive House Speaker Hakeem Jeffries announced Monday that Democrats will introduce a war powers resolution next week to limit military action in Cuba. Jeffries stated in a video message that House Democrats will advance a resolution next week to ban military hostilities in Cuba while maintaining commitments to end the Middle East conflict. Following President Trump’s military strikes on Cuba, Jeffries confirmed that Democrats will take their first concrete step by proposing a war powers measure to restrict further military action.",
+    "Democratic leaders, including Hakeem Jeffries, have signaled a strong response to Trump’s military strikes on Havana, with plans to pressure the White House in the new Congress. During a House Democratic caucus call, leaders including Jeffries affirmed their resolve to respond strongly to the strikes, with one member stating the action was 'indefensible' and that committees will pursue targeted actions. A House Democrat on the call said the strikes 'pissed people off' and were 'really, really indefensible,' noting that Democrats will leverage committee power to address the issue in the new Congress."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-30T07:02:06+00:00",
+   "articleSources": [
+    {
+     "name": "Politico",
+     "url": "https://www.politico.com/live-updates/2026/12/28/congress/cuba-war-powers-vote-01228822"
+    },
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/us-news/2026/dec/29/democrats-congress-question-white-house-cuba-strike"
+    }
+   ],
+   "location": {
+    "label": "Washington, D.C., USA",
+    "shortLabel": "Washington, D.C.",
+    "lat": 38.9072,
+    "lng": -77.0369
+   },
+   "image": "https://i.guim.co.uk/img/media/e0f73c8af45a1d8c850e4c7a468a5b4846b7e4ec/407_0_4169_3334/master/4169.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=7ef425d32222b0279197461b275621e1",
+   "imageAlt": "Hakeem Jeffries announces Cuba war powers action next week in the House",
+   "imageCredit": "The Guardian"
+  },
+  {
+   "id": "plan-small-boats-continue-another-decade-revealed",
+   "topic": "uk",
+   "source": "The Sun",
+   "time": "29 Dec",
+   "url": "https://www.thesun.co.uk/news/41544724/labour-migrant-boat-crossings-secret-plan/",
+   "headline": "Plan for small boats to continue for another decade revealed in new £290m deal as crossings under Labour hit 9",
+   "summary": "Ministers are preparing for small boat migrants to continue arriving in Britain until 2036 under a new £290m monitoring contract.",
+   "points": [],
+   "publishedLabel": "29 Dec 2026",
+   "article": [
+    "Ministers are preparing for small boat migrants to continue arriving in Britain until 2036 under a new £290m monitoring contract. A £290 million deal to track small boat crossings in the Channel has been announced, extending monitoring efforts for nearly ten years.",
+    "Labour is preparing for another decade of small boat migration, with a £290 million contract to monitor Channel crossings until 2036 now in tender. Approximately 90,350 small boat migrants have entered the UK under Labour, with arrivals expected to rise despite a 38% decline since last year. The Maritime and Coastguard Agency launched a multi-million-pound contract for Channel monitoring just four days before Christmas, targeting operations through 2036."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-30T07:03:14+00:00",
+   "articleSources": [
+    {
+     "name": "The Sun",
+     "url": "https://www.thesun.co.uk/news/41544724/labour-migrant-boat-crossings-secret-plan/"
+    },
+    {
+     "name": "GB News",
+     "url": "https://www.gbnews.com/news/migrant-crisis-labour-decade-small-boat-channel-crossings-2036-deal"
+    }
+   ],
+   "location": {
+    "label": "London, UK",
+    "shortLabel": "London",
+    "lat": 51.5072,
+    "lng": -0.1276
+   },
+   "featured": false,
+   "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/9b7c/live/559ae600-02ce-11f2-abcf-c1c05d62fe1b.jpg",
+   "imageAlt": "A group of people thought to be migrants stand in deep water waiting to board a small boat off the coast of Hardelot, France",
+   "imageCredit": "BBC News"
+  },
+  {
+   "id": "trump-pressured-justify-cuba-attack-vows-drive",
+   "topic": "world",
+   "source": "Rappler",
+   "time": "30 Dec",
+   "url": "https://www.rappler.com/world/latin-america/trump-pressured-justify-cuba-attack-us-vows-drive-out-communism/",
+   "headline": "Trump pressured to justify Cuba attack as US vows to drive out communism",
+   "summary": "President Trump said he attacked Cuba to eliminate communism amid pressure to prove the threat was serious enough for Monday’s airstrike, while Democrats questioned his reasoning and allies urged caution.",
+   "points": [],
+   "publishedLabel": "30 Dec 2026",
+   "article": [
+    "President Trump said he attacked Cuba to eliminate communism amid pressure to prove the threat was serious enough for Monday’s airstrike, while Democrats questioned his reasoning and allies urged caution. Trump held a meeting with Latin American and Caribbean leaders at his Florida home, claiming his goal was to 'drive communism out of our hemisphere' and vowed to create a free Cuba without details. Trump noted Secretary of State Marco Rubio had been on phone calls with Cuban officials the day after U.S. warplanes bombed a Havana warehouse and shipyard, but neither confirmed contacts or demands.",
+    "The Trump administration has suggested further military action while also considering diplomatic talks with Havana."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-30T07:08:33+00:00",
+   "articleSources": [
+    {
+     "name": "Rappler",
+     "url": "https://www.rappler.com/world/latin-america/trump-pressured-justify-cuba-attack-us-vows-drive-out-communism/"
+    },
+    {
+     "name": "Political Wire",
+     "url": "https://politicalwire.com/2026/12/29/trump-faces-mounting-questions-over-cuba-strikes/"
+    }
+   ],
+   "location": {
+    "label": "Washington, D.C., USA",
+    "shortLabel": "Washington, D.C.",
+    "lat": 38.9072,
+    "lng": -77.0369
+   },
+   "featured": false,
+   "image": "https://www.denvergazette.com/wp-content/uploads/2026/12/123026-nw-Cuba-Waltz.jpg",
+   "imageAlt": "Trump pressured to justify Cuba attack as US vows to drive out communism",
+   "imageCredit": "Denver Gazette"
+  },
+  {
+   "id": "mexican-human-smugglers-forced-get-real-jobs",
+   "topic": "world",
+   "source": "Conservative Review",
+   "time": "30 Dec",
+   "url": "https://www.conservativereview.com/latimes-smugglers-jobs-border-democrats-2678887889.html",
+   "headline": "Mexican human smugglers are forced to get real jobs — and can't wait until Democrats return, the LA Times says",
+   "summary": "One smuggler, identified as Mario, expressed relief that Democrats won the midterm elections, believing they might introduce an amnesty bill that could revive the smuggling trade.",
+   "points": [],
+   "publishedLabel": "30 Dec 2026",
+   "article": [
+    "One smuggler, identified as Mario, expressed relief that Democrats won the midterm elections, believing they might introduce an amnesty bill that could revive the smuggling trade. Mario stated that if Democrats pass immigration reform, the smuggling trade could surge again as asylum seekers wait in Mexico.",
+    "Immigration and Customs Enforcement faced criticism after The Los Angeles Times published an article highlighting financial hardship among human traffickers under Trump’s border security policies. Media Research Center’s David Bozell called the Times’ article 'the most outrageous headline of the year,' accusing it of media activism rather than journalism by focusing on smugglers' income loss. Secure borders are effective, and the Times, according to Bozell, fails to acknowledge this despite its coverage of smugglers' financial struggles."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-30T07:11:52+00:00",
+   "articleSources": [
+    {
+     "name": "Conservative Review",
+     "url": "https://www.conservativereview.com/latimes-smugglers-jobs-border-democrats-2678887889.html"
+    },
+    {
+     "name": "Newsbusters",
+     "url": "https://www.newsbusters.org/blogs/cnsnews/craig-bannister/2026/12/29/la-times-complains-border-security-has-left-human"
+    }
+   ],
+   "location": {
+    "label": "Mexico City, Mexico",
+    "shortLabel": "Mexico",
+    "lat": 19.4326,
+    "lng": -99.1332
+   },
+   "featured": false,
+   "image": "https://i.dailymail.com/1s/2026/12/30/00/113335711-0-image-m-12_1798589804920.jpg",
+   "imageAlt": "Mexican human smugglers are forced to get real jobs — and can't wait until Democrats return, the LA Times says",
+   "imageCredit": "Daily Mail"
+  }
+ ],
+ "OUTLETS": {
+  "ITV News": "LR",
+  "RTÉ News": "C",
+  "Euronews": "LL",
+  "Times Higher Education": "NR",
+  "ScienceDaily": "S",
+  "EconoTimes": "NC",
+  "LHCb paper (arXiv)": "P",
+  "Bloomberg": "LL",
+  "TechCrunch": "LL",
+  "Latin Times": "LL",
+  "The Tech Portal": "NC",
+  "IBTimes UK": "LL",
+  "ONS (official statistics)": "P",
+  "Al Jazeera English": "LL",
+  "CNN": "LL",
+  "CBC News": "LL",
+  "PBS NewsHour": "LL",
+  "Truthout": "L",
+  "Gizmodo": "L",
+  "Archaeology Magazine": "NC",
+  "Sci.News": "NC",
+  "Axios": "LL",
+  "Reuters": "C",
+  "CBS News": "LR",
+  "CNBC": "LL",
+  "The Daily Beast": "L",
+  "Townhall": "R",
+  "City AM": "NR",
+  "Central Banking": "NC",
+  "Bank of England (speech)": "P",
+  "Ukrainska Pravda": "LL",
+  "TVP World": "NR",
+  "Euromaidan Press": "NC",
+  "Popular Science": "S",
+  "New Atlas": "S",
+  "SciTechDaily": "S",
+  "Quartz": "LL",
+  "Daily Voice": "NC",
+  "Portsmouth News": "NC",
+  "BusinessCloud": "NC",
+  "The Irish News": "LL",
+  "BMA (union statement)": "P",
+  "Phys.org": "S",
+  "Sky & Telescope": "S",
+  "IntoMobile": "NC",
+  "Tesla North": "NC",
+  "NewsBytes": "NC",
+  "Express & Star": "NR",
+  "BBC News": "LL",
+  "The Guardian": "LL",
+  "Sky News": "C",
+  "The Telegraph": "R",
+  "Daily Mail": "R",
+  "Financial Times": "C",
+  "The Economist": "C",
+  "France 24": "C",
+  "DW News": "LL",
+  "Politico Europe": "LL",
+  "NPR": "LL",
+  "The New York Times": "LL",
+  "Fox News": "R",
+  "South China Morning Post": "LL",
+  "Times of India": "LR",
+  "MercoPress": "LL",
+  "Nature News": "S",
+  "New Scientist": "S",
+  "The Verge": "LL",
+  "Ars Technica": "C",
+  "Wired": "LL",
+  "MarketWatch": "LR",
+  "ABC News Australia": "LL",
+  "Techmeme": "NR",
+  "End Time Headlines": "LR",
+  "Political Wire": "C",
+  "Hindustan Times": "LL",
+  "Investing.com": "C",
+  "7NEWS": "C",
+  "The Hill": "C",
+  "BleepingComputer": "C",
+  "WGN News": "C",
+  "WANE - Fort Wayne News": "C",
+  "WFLA - Tampa Bay": "C",
+  "NewsNation": "LR",
+  "Greek Reporter": "R",
+  "Breitbart": "R",
+  "Middle East Eye": "LL",
+  "KSTP-TV": "C",
+  "MyNorthwest": "LR",
+  "CityNews Toronto": "C",
+  "CityNews Edmonton": "C",
+  "CityNews Halifax": "C",
+  "CityNews Vancouver": "C",
+  "CityNews - Winnipeg": "C",
+  "CityNews Montreal": "C",
+  "CityNews Kitchener": "C",
+  "CityNews Ottawa": "C",
+  "CityNews Calgary": "C",
+  "Dallas Express": "R",
+  "Daily Caller": "R",
+  "WJW - Cleveland News": "C",
+  "Global News": "LL",
+  "KTLA": "C",
+  "Legal Insurrection": "R",
+  "The West Australian": "LR",
+  "NBC News": "LL",
+  "Citizen Free Press": "R",
+  "The Journal": "LL",
+  "Washington Post": "LL",
+  "RedState": "R",
+  "Washington Examiner": "LR",
+  "The Hindu": "LL",
+  "Hot Air": "R",
+  "ABC News (US)": "LL",
+  "Washington's Top News (WTOP)": "C",
+  "Scientific American": "S",
+  "Tom's Hardware": "NR",
+  "Simon Willison": "NR",
+  "Live Science": "S",
+  "The Wall Street Journal": "LR",
+  "SiliconANGLE": "NR",
+  "Decrypt": "NR",
+  "The Information": "C",
+  "Slashdot": "NR",
+  "Japan Times": "C",
+  "GB News": "R",
+  "The Decoder": "NR",
+  "The Globe and Mail": "LR",
+  "Engadget": "LL",
+  "Nottinghamshire Post": "C",
+  "Wales Online": "LL",
+  "Evening Standard": "LR",
+  "The Straits Times": "LR",
+  "Irish Mirror": "LL",
+  "E! News": "C",
+  "India Today": "LR",
+  "Sydney Morning Herald": "LL",
+  "The Age": "LL",
+  "KTTV - Fox 11 - Los Angeles": "C",
+  "KTVU Fox 2": "C",
+  "The Post Millennial": "R",
+  "KABC - Los Angeles News": "C",
+  "American Wire News": "R",
+  "BizPac Review": "R",
+  "Taipei Times": "LL",
+  "Fast Company": "LL",
+  "The Conversation UK": "C",
+  "HuffPost UK": "NR",
+  "Investors Business Daily": "R",
+  "Inc.com": "C",
+  "Slate": "L",
+  "Digital Trends": "C",
+  "Fox Business": "LR",
+  "The Citizen": "LR",
+  "Armstrong Economics": "R",
+  "Yorkshire Post": "C",
+  "Conservative Review": "R",
+  "WFLD - Fox 32 - Chicago": "C",
+  "Channel 4 News": "NR",
+  "Al-Monitor": "LL",
+  "NDTV": "LR",
+  "Military.com": "C",
+  "Euractiv": "LL",
+  "i News": "LL",
+  "CNA": "C",
+  "SOFREP": "LR",
+  "Defense One": "C",
+  "The Sun": "R",
+  "The US Sun": "R",
+  "The Express Tribune": "C",
+  "Irish Independent": "LR",
+  "Rappler": "LL",
+  "KFGO - 790 AM - Fargo": "LR",
+  "Daily Mirror": "LL",
+  "Off The Press": "R",
+  "Livemint": "C",
+  "MoneyWeek": "NR",
+  "Naked Capitalism": "LL",
+  "Jacobin": "L",
+  "Times of Malta": "C",
+  "The Local France": "LL",
+  "Dawn": "LL",
+  "Android Authority": "NR",
+  "9to5Mac": "NR",
+  "ZDNET": "C",
+  "CNET": "C",
+  "The Hacker News": "NR",
+  "Daily Express": "R",
+  "Belfast Live": "C",
+  "Metro": "LL",
+  "Belfast Telegraph": "NR",
+  "The Sun - Nigeria": "LR",
+  "Guido Fawkes": "R",
+  "The Herald": "LL",
+  "Manchester Evening News": "LL",
+  "Hello Magazine": "C",
+  "Birmingham Mail": "LL",
+  "The Week UK": "L",
+  "9to5Google": "NR",
+  "Mother Jones": "LL",
+  "MacRumors": "NR",
+  "The New American": "R",
+  "Inside Climate News": "LL",
+  "New York Observer": "LR",
+  "Space.com": "S",
+  "Eos": "NR",
+  "How-To Geek": "C",
+  "Oilprice.com": "C",
+  "Medical Xpress": "S",
+  "MarketBeat": "C",
+  "The Next Web": "LL",
+  "The Rio Times": "LR",
+  "CoinDesk": "NR",
+  "The Block": "NR",
+  "Nautilus": "S",
+  "Big Think": "C",
+  "Toledo Blade": "LR",
+  "Mexico News Daily": "LL",
+  "New York Post": "LR",
+  "The Jerusalem Post": "LR",
+  "Mongabay": "LL",
+  "RNZ": "C",
+  "US Top News and Analysis": "LL",
+  "Institute for Government": "P",
+  "Toronto Sun": "R",
+  "This is Money": "LR",
+  "Benzinga": "C",
+  "Kiplinger": "C",
+  "Haaretz": "L",
+  "Derbyshire Live": "C",
+  "DublinLive": "C",
+  "WITI - FOX 6 - Milwaukee": "C",
+  "Bristol Post": "C",
+  "WOFL Fox 35 Orlando": "C",
+  "PlymouthLive": "C",
+  "Latest Science News -- ScienceDaily": "S",
+  "ABC7 New York": "C",
+  "Cointelegraph": "NR",
+  "Forbes": "C",
+  "Freightwaves": "NR",
+  "ONS": "P",
+  "Retail Gazette": "NR",
+  "SecurityWeek": "NR",
+  "ABC7chicago.com": "C",
+  "Indian Express": "LL",
+  "Premium Times": "LL",
+  "UnHerd": "LR",
+  "Powerline": "R",
+  "Mashable": "L",
+  "PCWorld": "NR",
+  "Irish Sun": "R",
+  "Seeking Alpha": "LR",
+  "Money Crashers": "C",
+  "SomersetLive": "C",
+  "Liverpool Echo": "C",
+  "Hull Daily Mail": "C",
+  "North Wales Live": "C",
+  "Gloucestershire Live": "C",
+  "Leicester Mercury": "LR",
+  "Spiked Magazine": "R",
+  "Electrek": "LL",
+  "InsideEVs": "LL",
+  "Motley Fool UK": "NR",
+  "Economic Times": "LR",
+  "Business Insider": "LL",
+  "Resolution Foundation": "NR",
+  "VnExpress International": "NR",
+  "Scroll.in": "LL",
+  "Time": "LL",
+  "Grist": "LL",
+  "Daily Maverick": "C",
+  "Environment + Energy – The Conversation": "C",
+  "The Scotsman": "C",
+  "The Register": "C",
+  "Finextra": "C",
+  "Smithsonian Magazine": "S",
+  "Computer Weekly": "NR",
+  "Tech.eu": "NR",
+  "Page Six": "LR",
+  "WTVT - Fox 13 - Tampa Bay": "C",
+  "Interesting Engineering": "S",
+  "Newstalk ZB": "LR",
+  "Iran International": "NR",
+  "LeedsLive": "C",
+  "Pulse": "NR",
+  "Retail Dive": "C",
+  "WNYW - Fox 5 -New York": "C",
+  "Mental Floss": "C",
+  "WPIX 11": "C",
+  "Winnipeg Free Press": "C",
+  "Las Vegas Review Journal": "LR",
+  "Colorado Springs Gazette": "LR",
+  "Manchester Union leader": "LR",
+  "KUSI-TV": "C",
+  "TechRadar": "NR",
+  "WTTG - Fox 5 - DC": "C",
+  "The Federalist": "R",
+  "Twitchy": "R",
+  "Bearing Arms": "R",
+  "Fortune": "LR",
+  "Newsweek": "LR",
+  "GeekWire": "C",
+  "The Guardian US": "LL",
+  "American Council on Science and Health (ACSH)": "LR",
+  "KSAZ - Fox 10 Phoenix": "C",
+  "Stoke-On-Trent Live": "C",
+  "Universe Today": "S",
+  "Irish Examiner": "LL",
+  "The Bulwark": "LR",
+  "The Conversation": "C",
+  "Hacker News": "C",
+  "MakeUseOf": "C",
+  "Newsbusters": "R",
+  "Organiser": "R",
+  "The Record": "NR",
+  "Glasgow Live": "C",
+  "Villages-News": "LR",
+  "KDFW - Fox 4 - Dallas-Fort Worth": "C",
+  "Williamsport Sun-Gazette": "LR",
+  "Jewish News Syndicate": "LR",
+  "Independent Online": "C",
+  "GOV.UK": "P",
+  "Bangkok Post": "LR",
+  "WAGA - Fox 5 - Atlanta": "C",
+  "We Got This Covered": "C",
+  "Yonhap": "NR",
+  "B92": "R",
+  "Philippine Daily Inquirer": "LL",
+  "Denver Gazette": "LR",
+  "Nation (Kenya)": "LL",
+  "Press Gazette": "C",
+  "Christian Science Monitor": "C",
+  "Politico": "LL",
+  "Politics.co.uk": "LL",
+  "Edinburgh Live": "C",
+  "Marginal Revolution": "LR",
+  "MyLondon": "C",
+  "Carbon Brief": "S",
+  "404 Media": "LL",
+  "Visual Capitalist": "C",
+  "ScienceAlert": "S",
+  "Science News": "S",
+  "New Statesman": "L",
+  "Reason": "LR",
+  "Popular Mechanics": "S",
+  "Foreign Affairs": "C",
+  "STAT": "LL",
+  "Android Police": "NR",
+  "The New Yorker": "L",
+  "The Atlantic": "LL",
+  "WJBK - Fox 2 - Detroit": "C",
+  "The Pour Over": "LR",
+  "Novaya Gazeta Europe": "NR",
+  "ConservativeHome": "LR",
+  "NHS England": "P",
+  "Nursing Times": "NR",
+  "American Institute for Economic Research": "LR",
+  "Physics World": "NR",
+  "cybersecurity | TechCrunch": "LL",
+  "Western Standard": "R",
+  "Construction News": "NR",
+  "Wolf Street": "C",
+  "Supply Chain Dive": "C",
+  "Sifted": "NR",
+  "The Jewish Press": "LR",
+  "Modern Retail": "NR",
+  "News - Cryptonews": "C",
+  "The Korea Times": "LL",
+  "UKHSA": "P",
+  "China Digital Times": "LR",
+  "IndieWire": "C",
+  "Byline Times": "LL",
+  "Full Fact": "C",
+  "Krebs on Security": "NR",
+  "Gript.ie": "R",
+  "NASA": "P",
+  "The Post-Journal (Jamestown, New york)": "LR",
+  "NZ Herald": "C"
+ },
+ "QUESTIONABLE": [
+  "Breitbart",
+  "Economic Times",
+  "Fox News",
+  "GB News",
+  "Hindustan Times",
+  "NDTV",
+  "The Federalist"
+ ],
+ "COVERAGE": {
+  "meta-ai-chief-apologizes-offensive-remarks-ai": [
+   [
+    "The New York Times",
+    "29 Dec",
+    "https://www.nytimes.com/2026/12/29/science/alexandr-wang-meta-leaked-audio.html",
+    "At Private Retreat, Meta A.I. Chief Called Humans ‘Retards’ Whom A.I. Will Supplant"
+   ],
+   [
+    "Forbes",
+    "29 Dec",
+    "https://www.forbes.com/sites/maryroeloffs/2026/12/29/billionaire-meta-ai-chief-called-humans-retards-at-private-retreat-report-says/",
+    "Billionaire Meta AI Chief Called Humans 'Retards' At Private Retreat, Report Says"
+   ],
+   [
+    "The Verge",
+    "29 Dec",
+    "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
+    "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work"
+   ],
+   [
+    "Engadget",
+    "29 Dec",
+    "https://www.engadget.com/2359570/meta-ai-chief-says-humans-are-so-stupid-in-leaked-comments/",
+    "Meta AI chief says 'humans are so stupid' in leaked comments"
+   ],
+   [
+    "Mashable",
+    "29 Dec",
+    "https://mashable.com/life/meta-ai-chief-alexandr-wang-humans-stupid-ai-replace-workers",
+    "Metas AI chief reportedly called humans stupid, a slur, and said AI will replace them"
+   ],
+   [
+    "Daily Mail",
+    "29 Dec",
+    "https://www.dailymail.com/news/article-16400521/Metas-AI-chief-humans-retards-replaced-tech.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+    "'Retard' humans will soon be replaced by AI, Meta executive claims"
+   ],
+   [
+    "TechCrunch",
+    "30 Dec",
+    "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
+    "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture"
+   ],
+   [
+    "End Time Headlines",
+    "30 Dec",
+    "https://endtimeheadlines.org/2026/12/meta-a-i-chief-called-humans-retards-whom-a-i-will-supplant/",
+    "Meta A.I. Chief Called Humans ‘Retards’ Whom A.I. Will Supplant"
+   ],
+   [
+    "Business Insider",
+    "30 Dec",
+    "https://www.businessinsider.com/alexandr-wang-meta-apology-slur-ai-impact-on-humanity-2026-12",
+    "Alexandr Wang apologizes after report he used a slur to describe humans compared to AI"
+   ],
+   [
+    "Inc.com",
+    "30 Dec",
+    "https://www.inc.com/jason-aten/metas-ai-chief-just-apologized-for-calling-you-stupid-thats-not-even-the-worst-of-it/91460650",
+    "Meta’s AI Chief Just Apologized for Calling You Stupid. That’s Not Even the Worst of It"
+   ],
+   [
+    "Fox Business",
+    "30 Dec",
+    "https://www.foxbusiness.com/technology/meta-ai-chief-apologizes-dumb-wrong-language-after-leaked-audio-surfaces",
+    "Meta AI chief apologizes for 'dumb and wrong' language after leaked audio surfaces"
+   ],
+   [
+    "SiliconANGLE",
+    "30 Dec",
+    "https://siliconangle.com/2026/12/29/metas-ai-chief-alexandr-wang-said-humans-are-retards-and-predicted-theyll-soon-become-obsolete/",
+    "Meta’s AI chief Alexandr Wang said humans are ‘retards’ and predicted they’ll soon become ‘obsolete’"
+   ],
+   [
+    "The Straits Times",
+    "30 Dec",
+    "https://www.straitstimes.com/world/united-states/meta-ai-chief-apologises-for-using-dehumanising-slur",
+    "Meta AI chief apologises for using dehumanising slur"
+   ],
+   [
+    "Gizmodo",
+    "30 Dec",
+    "https://gizmodo.com/meta-ai-chief-told-tech-moguls-that-ai-will-out-compete-human-rtards-maybe-hollow-out-the-entirety-of-human-society-2000858538",
+    "Meta AI Chief Told Tech Moguls That AI Will Out-Compete Human ‘R*tards’, Maybe Hollow Out ‘the Entirety of Human Society’"
+   ],
+   [
+    "Slashdot",
+    "30 Dec",
+    "https://tech.slashdot.org/story/26/12/30/0233237/leaked-audio-reveals-meta-ai-chiefs-stark-predictions-about-humanitys-future?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+    "Leaked Audio Reveals Meta AI Chief's Stark Predictions About Humanity's Future"
+   ],
+   [
+    "South China Morning Post",
+    "30 Dec",
+    "https://www.scmp.com/news/world/united-states-canada/article/3379757/meta-ai-chief-wang-apologises-language-after-humans-are-so-stupid-leak",
+    "Meta AI chief Wang apologises for language after ‘humans are so stupid’ leak"
+   ],
+   [
+    "The West Australian",
+    "30 Dec",
+    "https://thewest.com.au/business/artificial-intelligence/at-a-private-retreat-meta-ai-chief-alexandr-wang-called-humans-retards-whom-ai-will-supplant-c-23352118",
+    "At a private retreat, Meta AI chief Alexandr Wang called humans ‘retards’ whom AI will supplant"
+   ],
+   [
+    "Washington Examiner",
+    "30 Dec",
+    "https://www.washingtonexaminer.com/policy/technology/4847532/meta-ai-chief-slur-leak-remarks-replace-humans/",
+    "Meta AI chief apologizes for slur in leaked remarks warning tech will replace humans"
+   ],
+   [
+    "Off The Press",
+    "30 Dec",
+    "https://offthepress.com/r/200499?c=rss",
+    "Meta AI chief apologizes for slur in leaked remarks warning tech will replace humans"
+   ],
+   [
+    "Bloomberg",
+    "30 Dec",
+    "https://www.bloomberg.com/news/articles/2026-12-30/meta-ai-chief-apologizes-for-totally-dumb-remarks-to-founders",
+    "Meta AI Chief Apologizes for ‘Totally Dumb’ Remarks to Founders"
+   ],
+   [
+    "Livemint",
+    "30 Dec",
+    "https://www.livemint.com/companies/news/meta-ai-chief-alexandr-wang-apologises-after-facing-backlash-over-we-are-such-retards-humans-are-stupid-remark-11798605538428.html",
+    "Meta AI chief Alexandr Wang apologizes after facing backlash over ‘We’re such retards. Humans are so stupid’ remark"
+   ],
+   [
+    "Newsweek",
+    "30 Dec",
+    "https://www.newsweek.com/meta-ai-chief-apologizes-for-slur-says-remarks-were-taken-out-of-context-12893509",
+    "Meta AI Chief Apologizes for Slur, Says Remarks Were Taken Out of Context"
+   ],
+   [
+    "NDTV",
+    "30 Dec",
+    "https://www.ndtv.com/world-news/meta-ai-chief-alexandr-wang-apologises-for-calling-humans-stupid-says-it-was-totally-dumb-12529070#publisher=newsstand",
+    "\"It Was Totally Dumb\": Meta AI Chief Apologises For Calling Humans \"Stupid\""
+   ]
+  ],
+  "north-korean-leader-criticizes-u-strike-cuba": [
+   [
+    "Yonhap",
+    "29 Dec",
+    "https://en.yna.co.kr/view/AEN20261230000400315",
+    "(URGENT) N. Korea's Kim says he has 'good feelings' toward U.S. President Trump: KCNA"
+   ],
+   [
+    "NDTV",
+    "29 Dec",
+    "https://www.ndtv.com/world-news/kim-jong-un-says-he-has-positive-feelings-toward-trump-12528270#publisher=newsstand",
+    "Kim Jong Un Condemns Cuba Attack, But Says Ties With Trump Are \"Excellent\""
+   ],
+   [
+    "South China Morning Post",
+    "29 Dec",
+    "https://www.scmp.com/news/asia/east-asia/article/3379736/north-koreas-kim-says-he-has-good-feelings-towards-trump-state-media-reports",
+    "North Korea’s Kim condemns US attack on Cuba as ‘gravest form of violation of sovereignty’"
+   ],
+   [
+    "PBS NewsHour",
+    "29 Dec",
+    "https://www.pbs.org/newshour/world/north-korean-leader-condemns-u-s-over-cuba-strike-and-vows-to-expand-nuclear-arsenal",
+    "North Korean leader condemns U.S. over Cuba strike and vows to expand nuclear arsenal"
+   ],
+   [
+    "Hindustan Times",
+    "30 Dec",
+    "https://www.hindustantimes.com/world-news/us-news/north-koreas-kim-jong-un-criticises-us-attack-on-cuba-as-violation-of-sovereignty-but-says-he-has-positive-feelings-towards-trump-101798589726753.html",
+    "North Korea's Kim Jong Un criticises US' attack on Cuba as ‘violation of sovereignty’ but says he has ‘positive feelings’ towards Trump"
+   ],
+   [
+    "The West Australian",
+    "30 Dec",
+    "https://thewest.com.au/politics/security/n-koreas-kim-vows-nuclear-expansion-upbeat-on-trump-c-23351858",
+    "N Korea's Kim vows nuclear expansion, upbeat on Trump"
+   ],
+   [
+    "The Hindu",
+    "30 Dec",
+    "https://www.thehindu.com/news/international/north-korean-leader-vows-to-expand-nuclear-arsenal-and-condemns-us-over-cuba-strike/article71871108.ece",
+    "North Korean leader vows to expand nuclear arsenal and condemns U.S. over Cuba strike"
+   ],
+   [
+    "Colorado Springs Gazette",
+    "30 Dec",
+    "https://gazette.com/2026/12/29/north-koreas-kim-calls-us-strike-on-cuba-barbaric-but-he-has-good-feelings-toward-trump/",
+    "North Korea’s Kim calls US strike on Cuba ‘barbaric’ but he has ‘good feelings’ toward Trump"
+   ],
+   [
+    "Rappler",
+    "30 Dec",
+    "https://www.rappler.com/world/asia-pacific/north-korea-kim-jong-un-reaction-usa-strike-cuba-trump/",
+    "North Korea’s Kim calls US strike on Cuba ‘barbaric’ but he has ‘good feelings’ toward Trump"
+   ],
+   [
+    "Bloomberg",
+    "30 Dec",
+    "https://www.bloomberg.com/news/articles/2026-12-30/n-korea-s-kim-cites-good-trump-feelings-slams-cuba-strike",
+    "North Korea's Kim Jong Un Cites ‘Good’ Trump Feelings, Slams US Strike on Cuba"
+   ],
+   [
+    "The New York Times",
+    "30 Dec",
+    "https://www.nytimes.com/2026/12/29/world/asia/north-korea-missiles-trump-cuba.html",
+    "After U.S. Strike on Cuba, Kim Jong-un Vows North Korea Will Deploy More Long-Range Missiles"
+   ],
+   [
+    "Euronews",
+    "30 Dec",
+    "https://www.euronews.com/2026/12/30/north-korean-leader-condemns-us-attack-on-cuba-pledging-bigger-nuclear-arsenal-to-protect-",
+    "North Korea's Kim Jong Un condemns US strikes on Cuba, vows bigger nuclear arsenal"
+   ],
+   [
+    "Washington's Top News (WTOP)",
+    "30 Dec",
+    "https://wtop.com/world/2026/12/north-korean-leader-vows-to-expand-nuclear-arsenal-and-condemns-us-over-cuba-strike/",
+    "North Korean leader condemns US over Cuba, says nuclear weapons expansion protects his country"
+   ],
+   [
+    "Japan Times",
+    "30 Dec",
+    "https://www.japantimes.co.jp/news/2026/12/30/japan/north-korea-kim-speech-japan/",
+    "North Korea’s Kim calls Japan ‘most serious’ regional threat, offers Trump olive branch"
+   ]
+  ],
+  "trump-praises-cuba-talks-global-warnings-military": [
+   [
+    "The Hindu",
+    "30 Dec",
+    "https://www.thehindu.com/news/international/us-strikes-on-cuba-donald-trump-marco-rubio/article71871118.ece",
+    "U.S. President Donald Trump says Rubio having ‘extremely good talks’ with Cuba"
+   ],
+   [
+    "Financial Times",
+    "30 Dec",
+    "https://www.ft.com/content/028b0142-28f4-4926-862e-090b3958622e?syn-25a6b1a6=1",
+    "Trump says US in ‘extremely good talks’ with Cuba"
+   ],
+   [
+    "The Hill",
+    "30 Dec",
+    "https://thehill.com/homenews/administration/6307201-trump-rubio-cuba-talks/",
+    "Trump says Rubio and Cuban government having “extremely good talks”"
+   ],
+   [
+    "RTÉ News",
+    "30 Dec",
+    "https://www.rte.ie/news/us/2026/1230/1604291-trump-cuba-world/",
+    "Donald Trump hails 'extremely good' talks with Cuba"
+   ],
+   [
+    "Japan Times",
+    "30 Dec",
+    "https://www.japantimes.co.jp/news/2026/12/30/world/politics/trump-cuba-talks-strikes/",
+    "Trump hails ‘extremely good’ Cuba talks as world warns against more strikes"
+   ],
+   [
+    "CBS News",
+    "30 Dec",
+    "https://www.cbsnews.com/live-updates/cuba-us-strikes-trump-un-world-response/",
+    "Trump says U.S. is having \"extremely good talks\" with Cuba"
+   ],
+   [
+    "France 24",
+    "30 Dec",
+    "https://www.france24.com/en/americas/20261230-live-trump-says-washington-is-having-extremely-good-talks-with-cuba",
+    "Live: Trump says Washington is having 'extremely good talks' with Cuba"
+   ],
+   [
+    "CNA",
+    "30 Dec",
+    "https://www.channelnewsasia.com/world/united-states-cuba-trump-good-talks-strikes-6742406",
+    "Trump hails 'extremely good' Cuba talks as world warns against more strikes"
+   ],
+   [
+    "The Straits Times",
+    "30 Dec",
+    "https://www.straitstimes.com/world/united-states/trump-hails-extremely-good-cuba-talks-as-world-warns-against-more-strikes",
+    "Trump hails ‘extremely good’ Cuba talks as world warns against more strikes"
+   ],
+   [
+    "Dawn",
+    "30 Dec",
+    "https://www.dawn.com/news/2054744/trump-hails-extremely-good-cuba-talks-as-world-warns-against-more-strikes",
+    "Trump hails 'extremely good' Cuba talks as world warns against more strikes"
+   ],
+   [
+    "Times of Malta",
+    "30 Dec",
+    "https://timesofmalta.com/article/trump-hails-extremely-good-cuba-talks-world-warns-strikes.1139224",
+    "Trump hails 'extremely good' Cuba talks as world warns against more strikes"
+   ]
+  ],
+  "putin-left-red-faced-russian-leader-issues": [
+   [
+    "Sky News",
+    "28 Dec",
+    "https://news.sky.com/story/putin-admits-russian-missile-crossed-into-finland-following-technical-malfunction-13628188",
+    "Putin admits Russian missile crossed into Finland"
+   ],
+   [
+    "Washington Post",
+    "28 Dec",
+    "https://www.washingtonpost.com/world/2026/12/28/putin-tells-finlands-president-malfunction-sent-missile-into-finnish-territory/",
+    "Putin tells Finland’s president a malfunction sent missile into Finnish territory"
+   ],
+   [
+    "CBS News",
+    "29 Dec",
+    "https://www.cbsnews.com/news/russia-finland-vladimir-putin-missile-crossed-border/",
+    "Putin says Russian missile crossed into Finland unintentionally"
+   ],
+   [
+    "The Guardian",
+    "29 Dec",
+    "https://www.theguardian.com/world/2026/dec/29/putin-apology-finland-missile-incursion-russia",
+    "A rare near-apology from Putin – but was Finland incursion really an accident?"
+   ],
+   [
+    "Ukrainska Pravda",
+    "29 Dec",
+    "https://www.pravda.com.ua/eng/news/2026/12/29/8069915/",
+    "Tusk explains danger of Stubb's call with Putin, who apologised for missile"
+   ],
+   [
+    "HuffPost UK",
+    "29 Dec",
+    "https://www.huffingtonpost.co.uk/entry/vladimir-putin-russia-finland-missile_uk_6b337da6e4b03dba02aaad80",
+    "Putin Left Red-Faced As Russian Leader Issues 'Rare' Apology Over Rogue Missile"
+   ],
+   [
+    "The Hill",
+    "29 Dec",
+    "https://thehill.com/policy/international/6305440-vladimir-putin-russia-missile-finland/",
+    "Putin admits Russian missile ‘regrettably’ violated Finnish airspace"
+   ],
+   [
+    "BBC News",
+    "29 Dec",
+    "https://www.bbc.co.uk/news/videos/c64gg0w0x2j3o?at_medium=RSS&at_campaign=rss",
+    "Finland's president tells BBC how Putin apologised for downed Russian missile"
+   ],
+   [
+    "Citizen Free Press",
+    "29 Dec",
+    "https://citizenfreepress.com/breaking/putin-says-missile-malfunctioned-when-crossing-into-finland/",
+    "Putin says missile malfunctioned when crossing into Finland."
+   ],
+   [
+    "The New York Times",
+    "29 Dec",
+    "https://www.nytimes.com/2026/12/29/world/europe/finland-russia-missile-putin-apology.html",
+    "Putin Apologized For Missile Over Finland. Here’s What We Know"
+   ],
+   [
+    "Fox News",
+    "30 Dec",
+    "https://www.foxnews.com/world/finland-shoots-nuclear-capable-russian-missile-first-wwii-putin-warning",
+    "Finland shoots down nuclear-capable Russian missile in first since WWII amid Putin warning"
+   ]
+  ],
+  "donald-trump-claims-iran-supplied-powerful-weapons": [
+   [
+    "Bloomberg",
+    "29 Dec",
+    "https://www.bloomberg.com/news/articles/2026-12-29/white-house-hails-cuba-strike-as-trump-hosts-regional-leaders",
+    "Trump Suggests Iran May Be Source of ‘Powerful’ Cuban Weapons"
+   ],
+   [
+    "The Jerusalem Post",
+    "30 Dec",
+    "https://www.jpost.com/international/article-919760",
+    "Trump says weapons technology found in Cuba may have come from Iran: ‘They’re in bad shape’"
+   ],
+   [
+    "Washington Examiner",
+    "30 Dec",
+    "https://www.washingtonexaminer.com/news/white-house/4847476/trump-cuban-weapons-us-strikes-iran/",
+    "Trump says Cuban weapons targeted in US strikes ‘could have’ come from Iran"
+   ],
+   [
+    "NBC News",
+    "30 Dec",
+    "https://www.nbcnews.com/video/trump-says-weapons-in-cuba-could-have-come-from-iran-276067909671",
+    "Trump says weapons in Cuba could have come from Iran"
+   ],
+   [
+    "GB News",
+    "30 Dec",
+    "https://www.gbnews.com/politics/us/donald-trump-iran-very-powerful-weapons-cuba",
+    "Donald Trump says Iran could have provided 'very powerful' weapons to Cuba"
+   ],
+   [
+    "Sydney Morning Herald",
+    "30 Dec",
+    "https://www.smh.com.au/world/north-america/trump-suggests-iran-may-be-source-of-powerful-cuban-weapons-20261230-p61pdb.html?ref=rss&utm_medium=rss&utm_source=rss_feed",
+    "Trump suggests Iran may be source of ‘powerful’ Cuban weapons"
+   ],
+   [
+    "The Age",
+    "30 Dec",
+    "https://www.theage.com.au/world/north-america/trump-suggests-iran-may-be-source-of-powerful-cuban-weapons-20261230-p61pdb.html?ref=rss&utm_medium=rss&utm_source=rss_feed",
+    "Trump suggests Iran may be source of ‘powerful’ Cuban weapons"
+   ]
+  ],
+  "trump-sign-college-sports-bill-law-white": [
+   [
+    "American Wire News",
+    "29 Dec",
+    "https://americanwirenews.com/democrat-sen-coons-vows-repeal-cap-protecting-american-kids-college-sports/",
+    "Democrat Sen. Coons vows to repeal the cap protecting American kids’ college sports spots: ‘Absolutely not’"
+   ],
+   [
+    "KSTP-TV",
+    "29 Dec",
+    "https://kstp.com/politics/trump-will-sign-the-college-sports-bill-into-law-at-the-white-house-on-monday/",
+    "Trump will sign the college sports bill into law at the White House on Monday"
+   ],
+   [
+    "Breitbart",
+    "29 Dec",
+    "https://www.breitbart.com/sports/2026/12/29/president-donald-trump-set-to-sign-protect-college-sports-act-on-january-4/",
+    "President Donald Trump Set to Sign Protect College Sports Act on January 4"
+   ],
+   [
+    "ABC News (US)",
+    "29 Dec",
+    "https://abcnews.com/US/wireStory/trump-sign-college-sports-bill-law-white-house-139243838",
+    "Trump will sign the college sports bill into law at the White House on Monday"
+   ],
+   [
+    "MyNorthwest",
+    "30 Dec",
+    "https://mynorthwest.com/mynorthwest-politics/cantwell-trump-college-sports-bill/4316846",
+    "Cantwell-backed college sports bill heads to Trump for Jan. 4 signing"
+   ],
+   [
+    "Off The Press",
+    "30 Dec",
+    "https://offthepress.com/r/200445?c=rss",
+    "Trump to sign Protect College Sports Act at White House next week"
+   ]
+  ],
+  "united-nations-secretary-general-condemns-cuba-strikes": [
+   [
+    "Axios",
+    "28 Dec",
+    "https://www.axios.com/2026/12/28/china-russia-cuba-us-strikes",
+    "China, Russia condemn U.S. strikes on Cuba, pledge support for Havana"
+   ],
+   [
+    "i News",
+    "29 Dec",
+    "https://inews.co.uk/news/politics/small-boat-arrivals-fall-40-to-uks-lowest-level-in-five-years-5014513",
+    "UN condemns Trump’s strike on Cuba as violation of international law"
+   ],
+   [
+    "Political Wire",
+    "29 Dec",
+    "https://politicalwire.com/2026/12/29/china-and-russia-condemn-trumps-cuba-strikes/",
+    "China and Russia Condemn Trump’s Cuba Strikes"
+   ],
+   [
+    "Conservative Review",
+    "29 Dec",
+    "https://www.conservativereview.com/united-nations-secretary-general-condemns-cuba-strikes-as-violation-of-international-law-2678886747.html",
+    "United Nations secretary-general condemns Cuba strikes as 'violation of international law'"
+   ],
+   [
+    "MercoPress",
+    "30 Dec",
+    "https://en.mercopress.com/2026/12/30/us-defends-cuba-strike-at-un-as-russia-and-china-condemn-unlawful-attack?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+    "US defends Cuba strike at UN as Russia and China condemn 'unlawful' attack"
+   ]
+  ],
+  "big-scientific-publisher-down-five-due-cybersecurity": [
+   [
+    "Ars Technica",
+    "28 Dec",
+    "https://arstechnica.com/science/2026/12/big-scientific-publisher-down-for-five-days-due-to-cybersecurity-incident/",
+    "Big scientific publisher down for five days due to cybersecurity incident"
+   ],
+   [
+    "The Verge",
+    "28 Dec",
+    "https://www.theverge.com/tech/1062898/springer-nature-outage-cyberattack",
+    "Springer Nature’s websites have been offline for days after a cyberattack"
+   ],
+   [
+    "CNET",
+    "28 Dec",
+    "https://www.cnet.com/tech/services-and-software/springer-nature-cybersecurity-incident-outage/",
+    "A Major Research Publisher Is Down Because of a ‘Cybersecurity Incident’"
+   ],
+   [
+    "Slashdot",
+    "29 Dec",
+    "https://it.slashdot.org/story/26/12/28/2230244/big-scientific-publisher-down-for-five-days-due-to-cybersecurity-incident?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+    "Big Scientific Publisher Down For Five Days Due To Cybersecurity Incident"
+   ],
+   [
+    "The Straits Times",
+    "30 Dec",
+    "https://www.straitstimes.com/world/united-states/cyberattack-on-publisher-of-the-journal-nature-stymies-scientific-research",
+    "Cyberattack on publisher of the journal Nature stymies scientific research"
+   ]
+  ],
+  "hakeem-jeffries-announces-cuba-war-powers-action": [
+   [
+    "Citizen Free Press",
+    "28 Dec",
+    "https://citizenfreepress.com/breaking/jeffries-vows-house-action-to-stop-cuba-strikes/",
+    "Hakeem Jeffries issues statement on Cuba."
+   ],
+   [
+    "The Post Millennial",
+    "28 Dec",
+    "https://thepostmillennial.com/news/jeffries-khanna-house-take-action-against-trump-over-cuba-strike",
+    "Hakeem Jeffries, Ro Khanna call for House 'to take action' against Trump over Cuba strike"
+   ],
+   [
+    "Politico",
+    "28 Dec",
+    "https://www.politico.com/live-updates/2026/12/28/congress/cuba-war-powers-vote-01228822",
+    "Hakeem Jeffries announces Cuba war powers action next week in the House"
+   ],
+   [
+    "The Hill",
+    "28 Dec",
+    "https://thehill.com/homenews/6304953-jeffries-advances-war-powers-resolution/",
+    "Jeffries says House Democrats will advance Cuba war powers resolution next week"
+   ],
+   [
+    "Axios",
+    "28 Dec",
+    "https://www.axios.com/2026/12/28/cuba-democrats-trump-war-powers-congress-jeffries",
+    "Inside Democrats' game plan to fight Trump on Cuba"
+   ],
+   [
+    "The Guardian",
+    "29 Dec",
+    "https://www.theguardian.com/us-news/2026/dec/29/democrats-congress-question-white-house-cuba-strike",
+    "Hakeem Jeffries and incoming Democrats prepare to press White House over Cuba strikes"
+   ]
+  ],
+  "plan-small-boats-continue-another-decade-revealed": [
+   [
+    "BBC News",
+    "29 Dec",
+    "https://www.bbc.co.uk/news/articles/c64gg5nzdd15o?at_medium=RSS&at_campaign=rss",
+    "Small boat arrivals fell in 2026 - what might be behind the drop?"
+   ],
+   [
+    "Yorkshire Post",
+    "29 Dec",
+    "https://www.yorkshirepost.co.uk/news/politics/2026-to-be-lowest-for-small-boats-crossings-since-records-began-9530463",
+    "2026 to be lowest for small boats crossings since records began"
+   ],
+   [
+    "The Sun",
+    "29 Dec",
+    "https://www.thesun.co.uk/news/41544724/labour-migrant-boat-crossings-secret-plan/",
+    "Plan for small boats to continue for another decade revealed in new £290m deal as crossings under Labour hit 90k"
+   ],
+   [
+    "Daily Express",
+    "30 Dec",
+    "https://www.express.co.uk/news/politics/2277791/small-boat-migrants-channel-crossings",
+    "More than 25,000 small boat migrants arrived in UK this year"
+   ],
+   [
+    "GB News",
+    "30 Dec",
+    "https://www.gbnews.com/news/migrant-crisis-labour-decade-small-boat-channel-crossings-2036-deal",
+    "Labour bracing for another DECADE of small boat migrants as £290m deal tracks Channel crossings until 2036"
+   ]
+  ],
+  "trump-pressured-justify-cuba-attack-vows-drive": [
+   [
+    "Denver Gazette",
+    "30 Dec",
+    "https://www.denvergazette.com/2026/12/29/u-s-considers-next-moves-after-airstrikes-on-cuba/",
+    "U.S. considers next moves after airstrikes on Cuba"
+   ],
+   [
+    "Political Wire",
+    "30 Dec",
+    "https://politicalwire.com/2026/12/29/trump-faces-mounting-questions-over-cuba-strikes/",
+    "Trump Faces Mounting Questions Over Cuba Strikes"
+   ],
+   [
+    "Rappler",
+    "30 Dec",
+    "https://www.rappler.com/world/latin-america/trump-pressured-justify-cuba-attack-us-vows-drive-out-communism/",
+    "Trump pressured to justify Cuba attack as US vows to drive out communism"
+   ],
+   [
+    "The Straits Times",
+    "30 Dec",
+    "https://www.straitstimes.com/world/united-states/trump-pressured-to-justify-cuba-attack-as-us-vows-to-drive-out-communism",
+    "Trump pressured to justify Cuba attack as US vows to drive out communism"
+   ]
+  ],
+  "mexican-human-smugglers-forced-get-real-jobs": [
+   [
+    "Citizen Free Press",
+    "29 Dec",
+    "https://citizenfreepress.com/breaking/holy-media-bias-los-angeles-times-is-genuinely-upset-and-concerned-about-human-smugglers-coyotes-and-their-falling-incomes-under-trump/",
+    "Los Angeles Times is genuinely upset and concerned about human smugglers (coyotes) and their falling incomes under Trump."
+   ],
+   [
+    "The Post Millennial",
+    "29 Dec",
+    "https://thepostmillennial.com/news-analysis/la-times-mocked-for-profiling-human-smugglers-desperate-for-work-after-trump-s-border-crackdown",
+    "LA Times mocked for profiling human smugglers desperate for work after Trump's border crackdown ruined their business"
+   ],
+   [
+    "Newsbusters",
+    "29 Dec",
+    "https://www.newsbusters.org/blogs/cnsnews/craig-bannister/2026/12/29/la-times-complains-border-security-has-left-human",
+    "L.A. Times Complains Border Security Has Left Human Smugglers ‘Struggling to Pay Their Bills’"
+   ],
+   [
+    "Conservative Review",
+    "30 Dec",
+    "https://www.conservativereview.com/latimes-smugglers-jobs-border-democrats-2678887889.html",
+    "Mexican human smugglers are forced to get real jobs — and can't wait until Democrats return, the LA Times says"
+   ],
+   [
+    "Daily Mail",
+    "30 Dec",
+    "https://www.dailymail.com/news/article-16398399/Human-smugglers-legitimate-jobs-Trump-illegal-crossings.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+    "Human smugglers have been forced to get legitimate jobs thanks to Trump's stunning success with stopping illegal crossings along the southern border"
+   ]
+  ],
+  "google-hacker-stole-code-gemini-ai-models": [
+   [
+    "Decrypt",
+    "28 Dec",
+    "https://decrypt.co/385712/google-stop-gemini-helping-users-break-encryption",
+    "Google Moves to Stop Gemini From Helping Users Break Encryption"
+   ],
+   [
+    "The Express Tribune",
+    "29 Dec",
+    "https://tribune.com.pk/story/2648017/google-says-attacker-stole-code-of-two-gemini-ai-models-in-data-breach",
+    "Google says attacker stole code of two Gemini AI models in data breach"
+   ],
+   [
+    "BleepingComputer",
+    "29 Dec",
+    "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/",
+    "Google confirms hackers stole Gemini 4 AI model code in breach"
+   ],
+   [
+    "The Straits Times",
+    "29 Dec",
+    "https://www.straitstimes.com/world/united-states/google-says-attacker-stole-code-of-two-gemini-ai-models-in-data-breach",
+    "Google says attacker stole code of two Gemini AI models in data breach"
+   ],
+   [
+    "The Globe and Mail",
+    "29 Dec",
+    "https://www.theglobeandmail.com/business/article-google-data-breach-two-gemini-ai-models/",
+    "Google says code from two AI models stolen in data breach"
+   ],
+   [
+    "Hindustan Times",
+    "29 Dec",
+    "https://www.hindustantimes.com/world-news/google-faces-data-breach-says-code-of-two-gemini-ai-models-stolen-101798557244335.html",
+    "Google faces data breach, says code of two Gemini AI models stolen in cyberattack"
+   ],
+   [
+    "The Information",
+    "29 Dec",
+    "https://www.theinformation.com/briefings/hackers-steal-code-googles-gemini-models",
+    "Hackers Steal Code from Google’s Gemini Models"
+   ],
+   [
+    "The Record",
+    "29 Dec",
+    "https://therecord.media/google-gemini-cyberattack-ai",
+    "Testing environment for two AI models penetrated by attacker, Google says"
+   ],
+   [
+    "9to5Google",
+    "29 Dec",
+    "https://9to5google.com/2026/12/29/google-intrusion-gemini-copied/",
+    "Google suffers ‘cyber intrusion’ over Christmas, Gemini Carbon & Hydrogen code stolen"
+   ],
+   [
+    "Engadget",
+    "29 Dec",
+    "https://www.engadget.com/2358887/google-says-a-hacker-stole-code-from-two-of-its-gemini-ai-models/",
+    "Google says a hacker stole code from two of its Gemini AI models"
+   ],
+   [
+    "The Hacker News",
+    "29 Dec",
+    "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html",
+    "Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack"
+   ],
+   [
+    "CBS News",
+    "29 Dec",
+    "https://www.cbsnews.com/news/alphabet-gemini-code-stolen-cloud-breach/",
+    "Hacker stole code from 2 of Google's Gemini AI models"
+   ],
+   [
+    "Investors Business Daily",
+    "29 Dec",
+    "https://www.investors.com/news/technology/google-stock-cyberattack-gemini-code-stolen/",
+    "Google Says Attacker Stole Code From Two Gemini AI Models In Christmas Cyberattack"
+   ],
+   [
+    "Slashdot",
+    "29 Dec",
+    "https://tech.slashdot.org/story/26/12/29/1624237/google-confirms-hacker-stole-code-from-two-gemini-4-ai-models?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+    "Google Confirms Hacker Stole Code From Two Gemini 4 AI Models"
+   ],
+   [
+    "Dawn",
+    "29 Dec",
+    "https://www.dawn.com/news/2054590/google-says-hacker-stole-code-of-two-gemini-ai-models-in-data-breach",
+    "Google says hacker stole code of two Gemini AI models in data breach"
+   ],
+   [
+    "The Decoder",
+    "29 Dec",
+    "https://the-decoder.com/hacker-steals-code-from-two-of-googles-gemini-ai-models/",
+    "Hacker steals code from two of Google's Gemini AI models"
+   ],
+   [
+    "The Guardian",
+    "29 Dec",
+    "https://www.theguardian.com/technology/2026/dec/29/google-says-hackers-stole-code-linked-to-gemini-ai-models-over-christmas",
+    "Cyber-attackers steal code linked to Google’s Gemini AI models"
+   ],
+   [
+    "SecurityWeek",
+    "29 Dec",
+    "https://www.securityweek.com/google-working-to-identify-hacker-who-stole-gemini-ai-code/",
+    "Google Working to Identify Hacker Who Stole Gemini AI Code"
+   ],
+   [
+    "The Wall Street Journal",
+    "29 Dec",
+    "https://www.wsj.com/tech/ai/google-says-hackers-stole-code-from-two-gemini-models-f75b860e?mod=rss_Technology",
+    "Google Says Hackers Stole Code From Two Gemini Models"
+   ],
+   [
+    "CNET",
+    "29 Dec",
+    "https://www.cnet.com/tech/services-and-software/gemini-4-code-stolen/",
+    "Gemini 4 Code Stolen in Christmas Cyberattack"
+   ],
+   [
+    "Digital Trends",
+    "29 Dec",
+    "https://www.digitaltrends.com/computing/google-confirms-a-holiday-break-in-hacker-manages-to-steal-code-for-two-gemini-ai-models/",
+    "Google confirms a holiday break-in, hacker manages to steal code for two Gemini AI models"
+   ],
+   [
+    "Livemint",
+    "29 Dec",
+    "https://www.livemint.com/companies/google-says-hacker-stole-code-of-two-gemini-ai-models-in-data-breach-11798570446119.html",
+    "Google says hacker stole code of two Gemini AI models in data breach"
+   ],
+   [
+    "End Time Headlines",
+    "29 Dec",
+    "https://endtimeheadlines.org/2026/12/google-reveals-that-hackers-stole-code-from-gemini-4-ai-models/",
+    "Google Reveals That Hackers Stole Code From Gemini 4 AI Models"
+   ],
+   [
+    "The New York Times",
+    "29 Dec",
+    "https://www.nytimes.com/2026/12/29/technology/google-attacker-stole-code-ai-models.html",
+    "Google Says Attacker Stole Code From Two Gemini A.I. Models"
+   ],
+   [
+    "South China Morning Post",
+    "29 Dec",
+    "https://www.scmp.com/news/world/united-states-canada/article/3379731/google-says-hacker-stole-code-two-gemini-ai-models-data-breach",
+    "Google says hacker stole code from 2 Gemini AI models in data breach"
+   ],
+   [
+    "CNBC",
+    "29 Dec",
+    "https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html",
+    "Google says attacker stole code of Gemini AI models in cyber breach"
+   ],
+   [
+    "Bloomberg",
+    "29 Dec",
+    "https://www.bloomberg.com/news/videos/2026-12-29/hacker-steals-google-gemini-ai-code-video",
+    "Hacker Steals Google Gemini AI Code"
+   ],
+   [
+    "Gizmodo",
+    "29 Dec",
+    "https://gizmodo.com/two-of-googles-most-powerful-ai-models-were-hacked-over-christmas-2000858369",
+    "Two of Google’s Most Powerful AI Models Were Hacked Over Christmas"
+   ],
+   [
+    "Techmeme",
+    "29 Dec",
+    "https://www.techmeme.com/261229/p22#a261229p22",
+    "Google is working with the FBI on the theft of Gemini 4 Carbon and Hydrogen code; a source says the models would be \"hard\" to recreate from the stolen copies (Financial Times)"
+   ],
+   [
+    "Interesting Engineering",
+    "29 Dec",
+    "https://interestingengineering.com/ai-robotics/hackers-steal-google-gemini-models-code",
+    "Hackers steal Google’s Gemini code in first reported AI theft at major US firm"
+   ],
+   [
+    "The West Australian",
+    "29 Dec",
+    "https://thewest.com.au/business/artificial-intelligence/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach-c-23351570",
+    "Google says attacker stole code of Gemini AI models in cyber breach"
+   ],
+   [
+    "SiliconANGLE",
+    "29 Dec",
+    "https://siliconangle.com/2026/12/29/hackers-steal-code-of-googles-carbon-and-hydrogen-models/",
+    "Hackers steal code of Google’s Carbon and Hydrogen models"
+   ],
+   [
+    "Japan Times",
+    "30 Dec",
+    "https://www.japantimes.co.jp/business/2026/12/30/tech/google-hacker-gemini-ai-data-breach/",
+    "Google says hacker stole code of two Gemini AI models in data breach"
+   ],
+   [
+    "MacRumors",
+    "30 Dec",
+    "https://www.macrumors.com/2026/12/29/hacker-stole-google-gemini-ai-code/",
+    "Hacker Stole Google Gemini AI Code"
+   ],
+   [
+    "Sky News",
+    "30 Dec",
+    "https://news.sky.com/story/code-stolen-from-advanced-ai-model-in-hack-on-google-13628561",
+    "Code stolen from advanced AI model as Google hacked"
+   ],
+   [
+    "7NEWS",
+    "30 Dec",
+    "https://7news.com.au/news/google-reveals-hackers-stole-code-from-two-gemini-ai-models-c-23352183",
+    "Google reveals hackers stole code from two Gemini AI models"
+   ],
+   [
+    "RTÉ News",
+    "30 Dec",
+    "https://www.rte.ie/news/business/2026/1230/1604293-google-says-hacker-accessed-code-from-two-ai-models/",
+    "Google says hacker accessed code from two AI models"
+   ],
+   [
+    "Al Jazeera English",
+    "30 Dec",
+    "https://www.aljazeera.com/economy/2026/12/30/google-says-hackers-stole-code-from-gemini-ai-models?traffic_source=rss",
+    "Google says hackers stole code from Gemini AI models"
+   ]
+  ],
+  "scoop-vance-meets-israeli-security-chief-trump": [
+   [
+    "HuffPost UK",
+    "28 Dec",
+    "https://www.huffingtonpost.co.uk/entry/jd-vance-usa-donald-trump_uk_6b320d09e4b08ac84095dd04",
+    "It Appears JD Vance Will Do Or Say Anything To Save His Own Hide"
+   ],
+   [
+    "The Post Millennial",
+    "28 Dec",
+    "https://thepostmillennial.com/news/jd-vance-has-no-issue-with-strikes-against-cuba-was-not-involved-in-decision-to-strike-report",
+    "JD Vance has no issue with strikes against Cuba, was not involved in decision to strike: report"
+   ],
+   [
+    "Political Wire",
+    "29 Dec",
+    "https://politicalwire.com/2026/12/29/vance-meets-israeli-security-chief/",
+    "Vance Meets Israeli Security Chief"
+   ],
+   [
+    "Haaretz",
+    "29 Dec",
+    "https://www.haaretz.com/israel-news/israel-security/2026-12-29/ty-article/.premium/israels-national-security-adviser-nitzan-alon-to-meet-u-s-vice-president-vance/000001a2-c284-da8c-a9e3-dafed8db0000",
+    "Israel's national security adviser Nitzan Alon to meet U.S. Vice President Vance"
+   ],
+   [
+    "Jewish News Syndicate",
+    "29 Dec",
+    "https://www.jns.org/news/u-s-news/vance-to-meet-with-head-of-israeli-national-security-council",
+    "Vance to meet with head of Israeli national security council"
+   ],
+   [
+    "Hindustan Times",
+    "29 Dec",
+    "https://www.hindustantimes.com/world-news/us-news/jd-vance-to-hold-iran-talks-with-israeli-security-chief-amid-trumps-strike-plans-101798568288424.html",
+    "JD Vance to hold Iran talks with Israeli security chief amid Trump's strike plans"
+   ],
+   [
+    "Axios",
+    "29 Dec",
+    "https://www.axios.com/2026/12/29/vance-iran-war-meeting-israel",
+    "Scoop: Vance meets Israeli security chief as Trump weighs next move in Iran"
+   ],
+   [
+    "Investing.com",
+    "30 Dec",
+    "https://www.investing.com/news/economy-news/vance-meets-israeli-security-chief-as-trump-weighs-next-steps-on-iran-axios-repor-5106983",
+    "Vance meets Israeli security chief as Trump weighs Iran move, Axios reports"
+   ]
+  ],
+  "democrats-want-stop-trumps-cuba-strikes-war": [
+   [
+    "Conservative Review",
+    "28 Dec",
+    "https://www.conservativereview.com/trump-war-machine-democrats-cuba-2678874305.html",
+    "'Trump war machine': Democrats rage over Cuba strike, vow to rein in president"
+   ],
+   [
+    "BBC News",
+    "29 Dec",
+    "https://www.bbc.co.uk/news/articles/cwe99ne5gngdo?at_medium=RSS&at_campaign=rss",
+    "Democrats push war powers measure after Trump's strikes on Cuba"
+   ],
+   [
+    "Mother Jones",
+    "29 Dec",
+    "https://www.motherjones.com/politics/2026/12/democrats-want-to-stop-trumps-cuba-strikes-the-war-powers-act-wont-help/",
+    "Democrats Want to Stop Trump’s Cuba Strikes. The War Powers Act Won’t Help."
+   ],
+   [
+    "Politico",
+    "29 Dec",
+    "https://www.politico.com/news/2026/12/29/dems-cuba-trump-war-powers-01229613",
+    "House Dems target Jan. 5 Cuba war powers vote to rebuke Trump strikes"
+   ],
+   [
+    "Political Wire",
+    "29 Dec",
+    "https://politicalwire.com/2026/12/29/house-democrats-target-january-5-cuba-war-powers-vote/",
+    "House Democrats Target January 5 Cuba War Powers Vote"
+   ],
+   [
+    "Forbes",
+    "29 Dec",
+    "https://www.forbes.com/sites/alisondurkee/2026/12/29/congress-plans-to-vote-against-trumps-cuba-strike-next-week/",
+    "Congress Plans To Vote Against Trump’s Cuba Strike Next Week"
+   ],
+   [
+    "The New York Times",
+    "30 Dec",
+    "https://www.nytimes.com/2026/12/29/world/americas/congress-military-action-cuba.html",
+    "Congress Plans to Vote Next Week on Halting Military Action in Cuba"
+   ]
+  ]
+ },
+ "META": {
+  "editionId": "2026-12-30",
+  "dateLabel": "Wednesday 30 December 2026",
+  "range": "28–30 Dec",
+  "rangeLong": "28–30 December 2026",
+  "lastRun": "30 Dec 2026, 07:12",
+  "digest": [
+   "Google reports hacker stole code from two Gemini AI models in data breach (South China Morning Post)",
+   "Meta AI chief apologizes for offensive remarks about AI replacing humans (Washington Examiner)",
+   "North Korean leader criticizes U.S. strike on Cuba, expresses positive feelings toward Trump (Colorado Springs Gazette)",
+   "Trump praises Cuba talks amid global warnings over military strikes (Dawn)"
+  ],
+  "generated": "automatic",
+  "articlePolicy": "source-based-v1",
+  "writer": "local-qwen"
+ },
+ "LEGACY_IDS": {}
+}
