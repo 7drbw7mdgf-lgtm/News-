@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Voice pipeline</title>
+<meta name="claude:search" content="Voice pipeline is a dashboard for a personal text-to-speech service. Write a script, pick a voice and generate a recording, design or clone voices, play and download past recordings, and check that the service and websites are up. Navy and teal, with a script editor first.">
+<meta name="robots" content="noindex">
+<meta name="referrer" content="no-referrer">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230b2239'/%3E%3Cpath d='M8 13v6M13 8v16M18 11v10M23 14v4' stroke='%2338c9b8' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <a class="mark" href="#speak"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M5 13v6M12 7v18M19 11v10M26 14v4"/></svg>voice</a>
+  <nav aria-label="Sections" hidden>
+    <a href="#speak"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 11h16M4 16h9"/></svg>Speak</a>
+    <a href="#voices"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 20c1-4 4-6 8-6s7 2 8 6"/></svg>Voices</a>
+    <a href="#library"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10v4M8 6v12M12 9v6M16 4v16M20 10v4"/></svg>Library</a>
+    <a href="#status"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h4l3-7 4 14 3-7h4"/></svg>Status</a>
+  </nav>
+  <button id="signout" class="quiet" hidden>Sign out</button>
+</header>
+<p id="demo" hidden>Preview with sample data. Recordings play tones, and nothing is sent anywhere.</p>
+
+<main>
+  <section id="view-login" hidden>
+    <form id="login">
+      <h1>Sign in</h1>
+      <label for="passphrase">Voice pipeline passphrase</label>
+      <input id="passphrase" type="password" autocomplete="current-password" required>
+      <button class="main">Sign in</button>
+      <p class="say" role="status"></p>
+    </form>
+  </section>
+
+  <section id="view-speak" hidden>
+    <h1>Speak</h1>
+    <form id="speak">
+      <div class="desk">
+        <div class="deskbar">
+          <label for="voice">Voice</label>
+          <select id="voice"></select>
+          <button type="button" id="hear" class="icon" aria-label="Play a sample of this voice"></button>
+        </div>
+        <label for="script" class="sr">Script</label>
+        <textarea id="script" rows="7" maxlength="10000" placeholder="Write what the voice should say. Put each beat on its own line."></textarea>
+        <div class="tags" role="group" aria-label="Insert a sound"></div>
+        <p id="count" aria-live="polite"></p>
+      </div>
+      <div class="settings">
+        <div><label for="title">Title</label><input id="title" maxlength="80" placeholder="Untitled"></div>
+        <div><label for="style">Delivery</label><select id="style">
+          <option value="auto">Auto: sounds use the expressive model</option>
+          <option value="clean">Clean throughout</option>
+          <option value="expressive">Expressive throughout</option></select></div>
+        <div><label for="gap">Pause between lines: <output id="gapout"></output></label><input id="gap" type="range" min="0" max="2000" step="50" value="250"></div>
+      </div>
+      <button class="main">Generate recording</button>
+      <p class="say" role="status"></p>
+    </form>
+    <div id="jobs" aria-live="polite"></div>
+  </section>
+
+  <section id="view-voices" hidden>
+    <h1>Voices</h1>
+    <ul id="voicelist" class="rows"></ul>
+    <div class="pair">
+      <form id="design">
+        <h2>Design a voice</h2>
+        <p>Describe an invented speaker, not a real, named person.</p>
+        <label for="dname">Name</label><input id="dname" maxlength="60" required>
+        <label for="ddesc">Description</label>
+        <textarea id="ddesc" rows="4" minlength="5" maxlength="1000" required placeholder="Woman in her forties, soft Irish accent, low pitch, unhurried and warm"></textarea>
+        <label for="dlang">Language</label><select id="dlang" class="languages"></select>
+        <div id="dsamplebox" hidden><label for="dsample">Sample text, about 30 words in that language</label><textarea id="dsample" rows="3" minlength="20" maxlength="400"></textarea></div>
+        <button class="main">Create voice</button>
+        <p class="say" role="status"></p>
+      </form>
+      <form id="clone">
+        <h2>Clone a voice</h2>
+        <p>Record 6 to 30 seconds in a quiet room, or choose a file.</p>
+        <label for="cname">Name</label><input id="cname" maxlength="60" required>
+        <label for="clang">Language</label><select id="clang" class="languages"></select>
+        <label for="cwords">Words in the recording</label>
+        <textarea id="cwords" rows="4" maxlength="1000" required>The morning train was almost empty when I found my seat by the window. Outside, the fields rolled past in green and gold. I thought about the day ahead, took a slow breath, and smiled.</textarea>
+        <div class="line"><button type="button" id="record">Record</button><label class="file" for="cfile">Choose a file</label><input id="cfile" class="sr" type="file" accept="audio/*"></div>
+        <audio id="cpreview" controls hidden></audio>
+        <label class="check"><input id="consent" type="checkbox" required><span>This is my own voice, or the speaker has given me permission to clone it.</span></label>
+        <button class="main">Save voice</button>
+        <p class="say" role="status"></p>
+      </form>
+    </div>
+  </section>
+
+  <section id="view-library" hidden>
+    <h1>Library</h1>
+    <label for="find" class="sr">Search recordings</label>
+    <input id="find" type="search" placeholder="Search by title or voice">
+    <ul id="audiolist" class="rows"></ul>
+    <p class="note">Shows the 50 newest. Copied links play for 7 days, for anyone who has them.</p>
+  </section>
+
+  <section id="view-status" hidden>
+    <div class="line between"><h1>Status</h1><button id="refresh">Check again</button></div>
+    <p id="verdict" role="status"></p>
+    <ul id="checks" class="rows"></ul>
+    <p id="checked" class="note"></p>
+  </section>
+</main>
+
+<div id="player" hidden>
+  <button id="toggle" class="icon" aria-label="Play"></button>
+  <div><strong id="ptitle"></strong><input id="seek" type="range" min="0" max="1000" value="0" aria-label="Position"></div>
+  <span id="ptime"></span>
+  <audio id="audio" preload="metadata"></audio>
+</div>
+
+<dialog id="confirm"><form method="dialog"><h2></h2><p></p><div class="line"><button value="no">Keep it</button><button value="yes" class="danger">Delete</button></div></form></dialog>
+
+<script src="config.js"></script>
+<script src="demo.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

@@ -48,6 +48,7 @@ jobs:
           python3 -m unittest discover -s scripts -p 'test_resource_scenario.py'
           node --check assets/app.js
           node --check assets/resource-graph.js
+          node --check voice/app.js
           node --test scripts/test-evidence-bot.cjs
           node --test scripts/test-mobile-navigation.cjs
           node --check backend/trading212-widget.js
@@ -95,6 +96,7 @@ jobs:
           mkdir -p build/site/api
           cp index.html build/site/
           cp -R assets build/site/
+          cp -R voice build/site/
           python3 scripts/build-publisher-reader.py --out build/site/assets/reader-cache
           test -s build/site/assets/reader-cache/index.json
           python3 -m backend.phemica_input --reader build/site/assets/reader-cache/index.json --events feeds/phemica-plan-events.json --out build/site/api/phemica/v1/input.json --revision "$GITHUB_SHA"
