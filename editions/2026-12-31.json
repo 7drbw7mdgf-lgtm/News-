@@ -1,0 +1,2445 @@
+{
+ "TOPICS": [
+  {
+   "id": "uk",
+   "label": "UK"
+  },
+  {
+   "id": "world",
+   "label": "World"
+  },
+  {
+   "id": "science",
+   "label": "Science"
+  },
+  {
+   "id": "tech",
+   "label": "Tech"
+  },
+  {
+   "id": "business",
+   "label": "Business"
+  },
+  {
+   "id": "finance",
+   "label": "Finance"
+  }
+ ],
+ "CATS": {
+  "uk": {
+   "label": "UK news",
+   "topic": "uk"
+  },
+  "world": {
+   "label": "World news",
+   "topic": "world"
+  },
+  "science": {
+   "label": "Science",
+   "topic": "science"
+  },
+  "tech": {
+   "label": "Tech",
+   "topic": "tech"
+  },
+  "business": {
+   "label": "Business",
+   "topic": "business"
+  }
+ },
+ "CATALOG": [
+  [
+   "telegraph",
+   "The Telegraph",
+   "uk",
+   true
+  ],
+  [
+   "bbc",
+   "BBC News",
+   "uk",
+   false
+  ],
+  [
+   "guardian",
+   "The Guardian",
+   "uk",
+   false
+  ],
+  [
+   "times",
+   "The Times",
+   "uk",
+   true
+  ],
+  [
+   "independent",
+   "The Independent",
+   "uk",
+   false
+  ],
+  [
+   "sky",
+   "Sky News",
+   "uk",
+   false
+  ],
+  [
+   "reuters",
+   "Reuters",
+   "world",
+   false
+  ],
+  [
+   "ap",
+   "Associated Press",
+   "world",
+   false
+  ],
+  [
+   "nyt",
+   "The New York Times",
+   "world",
+   true
+  ],
+  [
+   "politico",
+   "Politico Europe",
+   "world",
+   false
+  ],
+  [
+   "economist",
+   "The Economist",
+   "business",
+   true
+  ],
+  [
+   "ft",
+   "Financial Times",
+   "business",
+   true
+  ],
+  [
+   "bloomberg",
+   "Bloomberg",
+   "business",
+   true
+  ],
+  [
+   "wsj",
+   "The Wall Street Journal",
+   "business",
+   true
+  ],
+  [
+   "newscientist",
+   "New Scientist",
+   "science",
+   true
+  ],
+  [
+   "naturenews",
+   "Nature News",
+   "science",
+   false
+  ],
+  [
+   "stat",
+   "STAT",
+   "science",
+   false
+  ],
+  [
+   "ars",
+   "Ars Technica",
+   "tech",
+   false
+  ],
+  [
+   "verge",
+   "The Verge",
+   "tech",
+   false
+  ],
+  [
+   "wired",
+   "Wired",
+   "tech",
+   true
+  ]
+ ],
+ "LEAN": {
+  "L": [
+   "Left",
+   "Left"
+  ],
+  "LL": [
+   "Lean left",
+   "Left-Center"
+  ],
+  "C": [
+   "Centre",
+   "Least Biased"
+  ],
+  "LR": [
+   "Lean right",
+   "Right-Center"
+  ],
+  "R": [
+   "Right",
+   "Right"
+  ],
+  "S": [
+   "Science",
+   "Pro-Science (not rated left–right)"
+  ],
+  "P": [
+   "Primary",
+   "Primary source, not a news outlet"
+  ],
+  "NR": [
+   "Unrated",
+   "No Media Bias/Fact Check rating found"
+  ],
+  "NC": [
+   "Unchecked",
+   "Rating not looked up yet"
+  ]
+ },
+ "FOLLOWED": [
+  {
+   "name": "BBC News",
+   "topic": "uk"
+  },
+  {
+   "name": "The Guardian",
+   "topic": "uk"
+  },
+  {
+   "name": "Sky News",
+   "topic": "uk"
+  },
+  {
+   "name": "The Telegraph",
+   "topic": "uk"
+  },
+  {
+   "name": "Daily Mail",
+   "topic": "uk"
+  },
+  {
+   "name": "ITV News",
+   "topic": "uk"
+  },
+  {
+   "name": "RTÉ News",
+   "topic": "uk"
+  },
+  {
+   "name": "Financial Times",
+   "topic": "finance"
+  },
+  {
+   "name": "The Economist",
+   "topic": "finance"
+  },
+  {
+   "name": "CNBC",
+   "topic": "finance"
+  },
+  {
+   "name": "City AM",
+   "topic": "finance"
+  },
+  {
+   "name": "The New York Times",
+   "topic": "world"
+  },
+  {
+   "name": "NPR",
+   "topic": "world"
+  },
+  {
+   "name": "Fox News",
+   "topic": "world"
+  },
+  {
+   "name": "Al Jazeera English",
+   "topic": "world"
+  },
+  {
+   "name": "France 24",
+   "topic": "world"
+  },
+  {
+   "name": "DW News",
+   "topic": "world"
+  },
+  {
+   "name": "Politico Europe",
+   "topic": "world"
+  },
+  {
+   "name": "Euronews",
+   "topic": "world"
+  },
+  {
+   "name": "South China Morning Post",
+   "topic": "world"
+  },
+  {
+   "name": "Nature News",
+   "topic": "science"
+  },
+  {
+   "name": "New Scientist",
+   "topic": "science"
+  },
+  {
+   "name": "ScienceDaily",
+   "topic": "science"
+  },
+  {
+   "name": "TechCrunch",
+   "topic": "tech"
+  },
+  {
+   "name": "The Verge",
+   "topic": "tech"
+  },
+  {
+   "name": "Ars Technica",
+   "topic": "tech"
+  }
+ ],
+ "STORIES": [
+  {
+   "id": "staff-epsteins-mexico-ranch-saw-young-women",
+   "topic": "world",
+   "source": "CityNews Edmonton",
+   "time": "30 Dec",
+   "url": "https://edmonton.citynews.ca/2026/12/30/staff-at-epsteins-new-mexico-ranch-saw-young-women-but-no-red-flags-report-says/",
+   "headline": "Staff at Epstein’s New Mexico ranch saw young women but no red flags, report says",
+   "summary": "Depositions from ranch staff revealed they saw young women regularly but claimed no signs of underage status or abuse, part of a report criticizing law enforcement inaction.",
+   "points": [],
+   "publishedLabel": "30 Dec 2026",
+   "article": [
+    "Depositions from ranch staff revealed they saw young women regularly but claimed no signs of underage status or abuse, part of a report criticizing law enforcement inaction. A state-led commission found flight logs, survivor testimonies, and interviews confirmed that Epstein and Ghislaine Maxwell repeatedly brought young women to Zorro Ranch for sexual abuse and trafficking.",
+    "Ranch staff reported seeing young women regularly but denied identifying any as underage or in danger during depositions in a state truth commission investigation. The commission’s final report confirmed decades of sexual abuse and trafficking at Zorro Ranch, despite staff not recognizing signs of underage or vulnerable individuals."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-31T06:27:11+00:00",
+   "articleSources": [
+    {
+     "name": "CityNews Edmonton",
+     "url": "https://edmonton.citynews.ca/2026/12/30/staff-at-epsteins-new-mexico-ranch-saw-young-women-but-no-red-flags-report-says/"
+    },
+    {
+     "name": "MyNorthwest",
+     "url": "https://mynorthwest.com/national/staff-at-epsteins-new-mexico-ranch-saw-young-women-but-no-red-flags-report-says/4317264"
+    }
+   ],
+   "location": {
+    "label": "Mexico City, Mexico",
+    "shortLabel": "Mexico",
+    "lat": 19.4326,
+    "lng": -99.1332
+   },
+   "image": "https://i.guim.co.uk/img/media/107c723b9a9c8259cf36f0bff5cc7a8c1a394f2b/603_0_6666_5335/master/6666.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=8d64b1be41f3ad06adbe35fa4da8d0b5",
+   "imageAlt": "Staff at Epstein’s New Mexico ranch saw young women but no red flags, report says",
+   "imageCredit": "The Guardian"
+  },
+  {
+   "id": "russia-ukraine-complete-large-prisoner-swap-ahead",
+   "topic": "world",
+   "source": "Fox News",
+   "time": "29 Dec",
+   "url": "https://www.foxnews.com/world/russia-ukraine-swap-hundreds-prisoners-despite-unease-before-next-ceasefire",
+   "headline": "Russia and Ukraine complete large prisoner swap ahead of New Year ceasefire",
+   "summary": "Trump thanked Belarus’s President Lukashenko for hosting the exchange and praised Presidents Putin and Zelenskyy for their commitment, noting thousands of families will be reunited during the holiday season.",
+   "points": [],
+   "publishedLabel": "29 Dec 2026",
+   "article": [
+    "Trump thanked Belarus’s President Lukashenko for hosting the exchange and praised Presidents Putin and Zelenskyy for their commitment, noting thousands of families will be reunited during the holiday season.",
+    "Russia’s Defence Ministry confirmed the ceasefire took effect at 2100 GMT, pledged to uphold it, and said it would respond appropriately if Ukraine violated it. Ukrainian military officials urged civilians to heed air raid alerts, while the U.S. European Command affirmed ongoing monitoring to ensure transparency and communication between the warring sides. A third two-day ceasefire is scheduled for Russian Orthodox Christmas on January 7."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-31T06:33:23+00:00",
+   "articleSources": [
+    {
+     "name": "Fox News",
+     "url": "https://www.foxnews.com/world/russia-ukraine-swap-hundreds-prisoners-despite-unease-before-next-ceasefire"
+    },
+    {
+     "name": "Rappler",
+     "url": "https://www.rappler.com/world/europe/new-year-truce-russia-ukraine-war/"
+    }
+   ],
+   "location": {
+    "label": "Kyiv, Ukraine",
+    "shortLabel": "Ukraine",
+    "lat": 50.4501,
+    "lng": 30.5234
+   },
+   "image": "https://static.foxnews.com/foxnews.com/content/uploads/2026/12/ukraine-prisoners-december.jpg",
+   "imageAlt": "Ukraine to receive 700 POWs in Wednesday prisoner exchange, official says",
+   "imageCredit": "Fox News"
+  },
+  {
+   "id": "trump-considers-military-action-iran",
+   "topic": "world",
+   "source": "Dawn",
+   "time": "31 Dec",
+   "url": "https://www.dawn.com/news/2054961/trump-mulling-new-attacks-on-iran-us-media-reports",
+   "headline": "Trump Considers New Military Action Against Iran",
+   "summary": "US President Donald Trump is reportedly considering new military strikes against Iran, days after ordering a bombardment of a Cuban military facility.",
+   "points": [],
+   "publishedLabel": "31 Dec 2026",
+   "article": [
+    "US President Donald Trump is reportedly considering new military strikes against Iran, days after ordering a bombardment of a Cuban military facility. Trump held a meeting at Mar-a-Lago with his national security team on Wednesday, following an Israeli delegation's visit to Ohio with Vice President JD Vance. An unnamed US official told Axios that Trump is evaluating new strikes to pressure Iran into returning to negotiations.",
+    "Axios reports that President Trump is expected to meet with his national security team on Wednesday evening to discuss Iran."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-31T06:35:56+00:00",
+   "articleSources": [
+    {
+     "name": "Dawn",
+     "url": "https://www.dawn.com/news/2054961/trump-mulling-new-attacks-on-iran-us-media-reports"
+    },
+    {
+     "name": "Political Wire",
+     "url": "https://politicalwire.com/2026/12/30/trump-convenes-iran-meeting/"
+    }
+   ],
+   "location": {
+    "label": "Jerusalem, Israel",
+    "shortLabel": "Israel",
+    "lat": 31.7683,
+    "lng": 35.2137
+   },
+   "image": "https://i.guim.co.uk/img/media/630265380230bfd440f87704926c0b69d4e15532/511_0_2917_2334/master/2917.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=9c2ca803ee6d26f4b7cd308fa0b70695",
+   "imageAlt": "Trump Considers New Military Action Against Iran",
+   "imageCredit": "The Guardian"
+  },
+  {
+   "id": "amodei-altman-musk-zuckerberg-testify-congress-feb",
+   "topic": "tech",
+   "source": "Axios",
+   "time": "29 Dec",
+   "url": "https://www.axios.com/2026/12/29/ai-anthropic-amodei-altman-musk-meta-hearing",
+   "headline": "Amodei, Altman, Musk and Zuckerberg to testify to Congress at a Feb. 9 hearing on AI",
+   "summary": "Pallone’s move strengthens his committee’s authority and signals resistance to efforts by other Democrats to create a separate AI select committee.",
+   "points": [],
+   "publishedLabel": "29 Dec 2026",
+   "article": [
+    "Pallone’s move strengthens his committee’s authority and signals resistance to efforts by other Democrats to create a separate AI select committee.",
+    "The hearing, announced by Rep. Frank Pallone Jr. on December 29, follows a Democratic victory in the November midterms, where AI regulation was a key campaign promise. The event may reveal how aggressively Democrats intend to regulate Silicon Valley’s AI advancements. Pallone emphasized that the public wants strong, enforceable rules for AI, and the committee is prepared to deliver them."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-31T06:37:49+00:00",
+   "articleSources": [
+    {
+     "name": "Axios",
+     "url": "https://www.axios.com/2026/12/29/ai-anthropic-amodei-altman-musk-meta-hearing"
+    },
+    {
+     "name": "Mashable",
+     "url": "https://mashable.com/tech/elon-musk-sam-altman-zuckerberg-congress-ai-regulation-hearing"
+    }
+   ],
+   "location": {
+    "label": "Beijing, China",
+    "shortLabel": "Beijing",
+    "lat": 39.9042,
+    "lng": 116.4074
+   },
+   "image": "https://i.guim.co.uk/img/media/dc78004d494fd54b683c1575f0828645d8e13701/0_0_5000_4000/master/5000.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=efacf0324ed169f63f850e029dde0e3b",
+   "imageAlt": "Amodei, Altman, Musk and Zuckerberg to testify to Congress at a Feb. 9 hearing on AI",
+   "imageCredit": "The Guardian"
+  },
+  {
+   "id": "president-trump-notifies-congress-u-airstrikes-cuba",
+   "topic": "world",
+   "source": "KSTP-TV",
+   "time": "30 Dec",
+   "url": "https://kstp.com/politics/trump-has-formally-notified-congress-of-cuba-strikes-calls-attack-limited-measured-planned/",
+   "headline": "President Trump notifies Congress of U.S. airstrikes in Cuba",
+   "summary": "President Donald Trump formally notified Congress of military strikes in Cuba, describing them as necessary to protect American interests and national security.",
+   "points": [],
+   "publishedLabel": "30 Dec 2026",
+   "article": [
+    "President Donald Trump formally notified Congress of military strikes in Cuba, describing them as necessary to protect American interests and national security. Trump’s letter to Senate Republican leader Chuck Grassley emphasized that the strikes were limited, measured, and designed to avoid civilian casualties.",
+    "A two-page letter to Chuck Grassley detailed the strikes as a defense of American interests and national security, targeting facilities linked to Cuba’s drone and missile programs. Trump confirmed no ground troops were used and reported no civilian deaths during the operation. The president described the strikes as limited, measured, and executed to minimize civilian harm."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-31T06:44:06+00:00",
+   "articleSources": [
+    {
+     "name": "KSTP-TV",
+     "url": "https://kstp.com/politics/trump-has-formally-notified-congress-of-cuba-strikes-calls-attack-limited-measured-planned/"
+    },
+    {
+     "name": "Washington Examiner",
+     "url": "https://www.washingtonexaminer.com/news/white-house/4848234/trump-informs-congress-cuba-strikes/"
+    }
+   ],
+   "location": {
+    "label": "Beijing, China",
+    "shortLabel": "Beijing",
+    "lat": 39.9042,
+    "lng": 116.4074
+   },
+   "image": "https://kstp.com/wp-content/uploads/apimg/2026/12/Trump_83173.jpg",
+   "imageAlt": "President Trump notifies Congress of U.S. airstrikes in Cuba",
+   "imageCredit": "KSTP-TV"
+  },
+  {
+   "id": "pope-urges-urgent-talks-between-cuba-affirms",
+   "topic": "world",
+   "source": "CityNews Halifax",
+   "time": "30 Dec",
+   "url": "https://halifax.citynews.ca/2026/12/30/pope-urges-urgent-talks-between-us-and-cuba-and-affirms-respect-of-cuban-sovereignty/",
+   "headline": "Pope urges urgent talks between US and Cuba and affirms respect of Cuban sovereignty",
+   "summary": "The U.S. conducted airstrikes on a Cuban naval facility, citing security threats, prompting global criticism and a strong appeal from the Pope for peaceful negotiations.",
+   "points": [],
+   "publishedLabel": "30 Dec 2026",
+   "article": [
+    "The U.S. conducted airstrikes on a Cuban naval facility, citing security threats, prompting global criticism and a strong appeal from the Pope for peaceful negotiations. Pope Leo, previously critical of Trump-era policies, said it is more urgent than ever for U.S. and Cuban leaders to engage in dialogue to avoid actions that worsen Cuba’s economic crisis.",
+    "The Pope emphasized that the welfare of the Cuban people must be central to any decisions made during negotiations. He called for an end to violence and affirmed the need to respect human dignity, rights, and Cuba’s national sovereignty."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-31T06:44:55+00:00",
+   "articleSources": [
+    {
+     "name": "CityNews Halifax",
+     "url": "https://halifax.citynews.ca/2026/12/30/pope-urges-urgent-talks-between-us-and-cuba-and-affirms-respect-of-cuban-sovereignty/"
+    },
+    {
+     "name": "Rappler",
+     "url": "https://www.rappler.com/world/global-affairs/pope-leo-calls-sincere-constructive-united-states-cuba-talks/"
+    }
+   ],
+   "location": {
+    "label": "Rome, Italy",
+    "shortLabel": "Italy",
+    "lat": 41.9028,
+    "lng": 12.4964
+   },
+   "image": "https://cdn.abcotvs.com/dip/images/20208007_123026-cc-ap-pope-leo-img.jpg?w=1600",
+   "imageAlt": "Pope urges urgent talks between US and Cuba and affirms respect of Cuban sovereignty",
+   "imageCredit": "ABC7chicago.com"
+  },
+  {
+   "id": "judge-rejects-google-meta-tiktoks-attempt-block",
+   "topic": "tech",
+   "source": "Rappler",
+   "time": "31 Dec",
+   "url": "https://www.rappler.com/technology/social-media/us-judge-rejects-google-meta-tiktok-bid-block-california-youth-social-media-law/",
+   "headline": "US judge rejects Google, Meta, and TikTok's attempt to block California's youth social media law",
+   "summary": "A US federal judge on December 30 rejected Google, Meta, and TikTok's request to block California's new law limiting social media use by children under 16.",
+   "points": [],
+   "publishedLabel": "31 Dec 2026",
+   "article": [
+    "A US federal judge on December 30 rejected Google, Meta, and TikTok's request to block California's new law limiting social media use by children under 16. Judge Edward Davila in San Jose ruled that the companies cannot prove the law violates First Amendment free speech or Section 230 protections. The law, signed by Governor Gavin Newsom on September 10, will take effect on Friday. Google and YouTube plan to appeal the decision.",
+    "A federal judge has rejected Google, Meta, and TikTok’s bid to block California’s new law targeting addictive social media use by youth, allowing restrictions to take effect on January 1."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-31T06:46:31+00:00",
+   "articleSources": [
+    {
+     "name": "Rappler",
+     "url": "https://www.rappler.com/technology/social-media/us-judge-rejects-google-meta-tiktok-bid-block-california-youth-social-media-law/"
+    },
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/technology/2026/dec/30/california-social-media-law-meta-google-tiktok"
+    }
+   ],
+   "location": {
+    "label": "San Francisco Bay Area, USA",
+    "shortLabel": "California",
+    "lat": 37.4419,
+    "lng": -122.143
+   },
+   "image": "https://i.guim.co.uk/img/media/a05f302a791892c3feafd0140e700cb0447bfab7/847_117_3982_3186/master/3982.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=e36aae9c3451b6adae0bd145550b22d4",
+   "imageAlt": "US judge rejects Google, Meta, and TikTok's attempt to block California's youth social media law",
+   "imageCredit": "The Guardian"
+  },
+  {
+   "id": "schumer-denies-el-sayed-foreign-relations-role",
+   "topic": "world",
+   "source": "Jewish News Syndicate",
+   "time": "30 Dec",
+   "url": "https://www.jns.org/news/u-s-news/schumer-denies-el-sayed-foreign-relations-role-gives-spot-on-panel-to-fetterman",
+   "headline": "Schumer denies El-Sayed foreign relations role, gives spot on panel to Fetterman",
+   "summary": "Sen. Chuck Schumer announced his committee picks, excluding Senator Abdul El-Sayed from the Senate Foreign Relations Committee and selecting Sen. John Fetterman instead.",
+   "points": [],
+   "publishedLabel": "30 Dec 2026",
+   "article": [
+    "Sen. Chuck Schumer announced his committee picks, excluding Senator Abdul El-Sayed from the Senate Foreign Relations Committee and selecting Sen. John Fetterman instead. Fetterman, a known supporter of Israel and a lone Democrat to vote against war powers resolutions, was chosen for the committee despite concerns over his past opposition to Democratic foreign policy positions.",
+    "Schumer’s appointment of Fetterman to the Senate Foreign Relations Committee has drawn criticism from the Center for International Policy, which claims it gives Republicans a Democratic seat. Matt Duss, former foreign policy advisor to Bernie Sanders, argued that Fetterman’s inclusion undermines Democratic unity by giving Republicans a seat on the committee."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-31T06:51:09+00:00",
+   "articleSources": [
+    {
+     "name": "Jewish News Syndicate",
+     "url": "https://www.jns.org/news/u-s-news/schumer-denies-el-sayed-foreign-relations-role-gives-spot-on-panel-to-fetterman"
+    },
+    {
+     "name": "We Got This Covered",
+     "url": "https://wegotthiscovered.com/news/chuck-schumer-lambasted-for-handing-john-fetterman-a-spot-on-senate-foreign-relations-committee-youve-given-the-republicans-a-democratic-seat/"
+    }
+   ],
+   "location": {
+    "label": "Jerusalem, Israel",
+    "shortLabel": "Israel",
+    "lat": 31.7683,
+    "lng": 35.2137
+   },
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AP23114679191877-1798661328_6ef733-1798661796.jpg?resize=1200%2C630&quality=80",
+   "imageAlt": "‘A sad, sick joke’: Schumer picks pro-Israel Fetterman for top Senate panel",
+   "imageCredit": "Al Jazeera English"
+  },
+  {
+   "id": "spacex-plans-lunarlink-satellite-network-around-moon",
+   "topic": "tech",
+   "source": "Slashdot",
+   "time": "30 Dec",
+   "url": "https://science.slashdot.org/story/26/12/30/0713256/spacex-plans-lunarlink-satellite-network-around-moon?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+   "headline": "SpaceX Plans 'Lunarlink' Satellite Network Around Moon",
+   "summary": "A Reuters report states that the Lunarlink network includes 288 satellites in lunar orbit and 317 in Earth-moon space to support surface and spacecraft communications, as per a Monday FCC filing.",
+   "points": [],
+   "publishedLabel": "30 Dec 2026",
+   "article": [
+    "A Reuters report states that the Lunarlink network includes 288 satellites in lunar orbit and 317 in Earth-moon space to support surface and spacecraft communications, as per a Monday FCC filing. The application does not specify the estimated cost or funding mechanism for the Lunarlink satellite network.",
+    "Following the Artemis II mission, SpaceX has submitted a proposal to support future lunar missions with a new communications network called Lunarlink. SpaceX is seeking FCC approval for up to 605 satellites in a Lunarlink constellation to enable communications for astronauts and lunar operations. The application specifies 288 satellites in lunar orbit to directly serve astronauts on the Moon's surface. The remaining satellites would relay signals between lunar sites and Earth via existing Starlink satellites in Earth's orbit."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-31T06:53:14+00:00",
+   "articleSources": [
+    {
+     "name": "Slashdot",
+     "url": "https://science.slashdot.org/story/26/12/30/0713256/spacex-plans-lunarlink-satellite-network-around-moon?utm_source=rss1.0mainlinkanon&utm_medium=feed"
+    },
+    {
+     "name": "Mashable",
+     "url": "https://mashable.com/science/spacex-moon-satellite-communications"
+    }
+   ],
+   "location": {
+    "label": "Beijing, China",
+    "shortLabel": "Beijing",
+    "lat": 39.9042,
+    "lng": 116.4074
+   },
+   "image": "https://helios-i.mashable.com/imagery/articles/04QjAaCEKs2yHRChDqkGzLE/hero-image.fill.size_1200x675.v1797593941.jpg",
+   "imageAlt": "SpaceX Plans 'Lunarlink' Satellite Network Around Moon",
+   "imageCredit": "Mashable"
+  },
+  {
+   "id": "medicare-faces-uncertain-2028-fate-among-democrats",
+   "topic": "world",
+   "source": "Axios",
+   "time": "30 Dec",
+   "url": "https://www.axios.com/2026/12/30/medicare-for-all-democrats-2028-presidential-primary",
+   "headline": "Medicare for All faces an uncertain 2028 fate among Democrats",
+   "summary": "The top advocates of Medicare for All are stepping back from the 2028 presidential race, leaving uncertainty over who will lead the plan.",
+   "points": [],
+   "publishedLabel": "30 Dec 2026",
+   "article": [
+    "The top advocates of Medicare for All are stepping back from the 2028 presidential race, leaving uncertainty over who will lead the plan. It's unclear if the current support for Medicare for All will fade before it gains legislative traction. Democrats' health care future will depend on their 2028 nominee, but most candidates oppose a full replacement of private insurance.",
+    "Axios reports that leading Democrats are avoiding the 2028 presidential race, leaving uncertainty about who will champion Medicare for All. The momentum for Medicare for All may fade before it becomes law, as most 2028 candidates oppose a complete overhaul of private insurance."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-31T06:55:43+00:00",
+   "articleSources": [
+    {
+     "name": "Axios",
+     "url": "https://www.axios.com/2026/12/30/medicare-for-all-democrats-2028-presidential-primary"
+    },
+    {
+     "name": "Political Wire",
+     "url": "https://politicalwire.com/2026/12/30/medicare-for-all-faces-an-uncertain-2028-fate/"
+    }
+   ],
+   "location": {
+    "label": "Washington, D.C., USA",
+    "shortLabel": "Washington, D.C.",
+    "lat": 38.9072,
+    "lng": -77.0369
+   },
+   "image": "https://media.breitbart.com/media/2026/12/Bernie-Sanders-Medicare-for-All-640x335.jpeg",
+   "imageAlt": "Sen. Bernie Sanders (I-VT) speaks during a news conference to announce the re-introduction of the Medicare For All Act of 2023, outside the U.S. Capitol May 17, 2023 in Washington, DC. On the House side, the proposal wil",
+   "imageCredit": "Breitbart"
+  },
+  {
+   "id": "uae-orders-trial-flydubai-co-pilot-suicide",
+   "topic": "world",
+   "source": "The Express Tribune",
+   "time": "30 Dec",
+   "url": "https://tribune.com.pk/story/2648147/uae-orders-trial-of-flydubai-co-pilot-over-suicide-crash-plan-in-israel",
+   "headline": "UAE orders trial of flydubai co-pilot over suicide crash plan in Israel",
+   "summary": "UAE prosecutors believe the suicide attack plan was inspired by the September 11, 2001, US attacks, as the attempted crash targeted Tel Aviv's main airport.",
+   "points": [],
+   "publishedLabel": "30 Dec 2026",
+   "article": [
+    "UAE prosecutors believe the suicide attack plan was inspired by the September 11, 2001, US attacks, as the attempted crash targeted Tel Aviv's main airport. The co-pilot faces charges of aircraft hijacking, attempted murder, and promoting terrorism. UAE officials have not named the suspect, but a source familiar with the case identified him as Omani national Hammam al-Hammami.",
+    "The charges include hijacking, attempted murder, and promoting terrorism, as reported by Emirati state media. The Israeli embassy expressed confidence in UAE judicial institutions and affirmed its belief that justice would be served in the case. The Israel-bound flight that was targeted landed safely in Saudi Arabia in September."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-31T06:56:25+00:00",
+   "articleSources": [
+    {
+     "name": "The Express Tribune",
+     "url": "https://tribune.com.pk/story/2648147/uae-orders-trial-of-flydubai-co-pilot-over-suicide-crash-plan-in-israel"
+    },
+    {
+     "name": "Jewish News Syndicate",
+     "url": "https://www.jns.org/news/israel-news/israel-welcomes-uae-decision-to-put-flydubai-co-pilot-on-trial"
+    }
+   ],
+   "location": {
+    "label": "Jerusalem, Israel",
+    "shortLabel": "Israel",
+    "lat": 31.7683,
+    "lng": 35.2137
+   },
+   "image": "https://img.haarets.co.il/bs/000001a2-c63b-da8c-a9e3-deff26840000/1b/21/97b0c8f145ff87bcc8b8ed124abf/632215.jpg?precrop=2400,1395,x0,y102&width=1200&height=630&cmsprod",
+   "imageAlt": "UAE orders trial of flydubai co-pilot over suicide crash plan in Israel",
+   "imageCredit": "Haaretz"
+  },
+  {
+   "id": "humanity-faces-greatest-challenge-superintelligence-looms-warns",
+   "topic": "world",
+   "source": "The Express Tribune",
+   "time": "30 Dec",
+   "url": "https://tribune.com.pk/story/2648097/humanity-faces-its-greatest-challenge-as-superintelligence-looms-warns-microsoft-ai-chief",
+   "headline": "Humanity faces its greatest challenge as superintelligence looms, warns Microsoft AI chief",
+   "summary": "Microsoft AI CEO Mustafa Suleyman warns that superintelligent AI could pose humanity’s greatest challenge unless safety is prioritized over profit.",
+   "points": [],
+   "publishedLabel": "30 Dec 2026",
+   "article": [
+    "Microsoft AI CEO Mustafa Suleyman warns that superintelligent AI could pose humanity’s greatest challenge unless safety is prioritized over profit. Suleyman forecasts AI could surpass human intelligence by 2027, urging global collaboration to ensure safety, alignment, and control of powerful systems. After 17 years in tech, Suleyman remains hopeful about AI’s benefits but expresses deep concern over its rapid development and lack of oversight.",
+    "Suleyman predicts a 'loss of control' incident as advanced AI agents operate from laptops in 2027, alongside transformative medical breakthroughs. With 17 years of AI experience, Suleyman says he is deeply alarmed by how quickly AI capabilities outpace human ability to manage them."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-31T06:57:44+00:00",
+   "articleSources": [
+    {
+     "name": "The Express Tribune",
+     "url": "https://tribune.com.pk/story/2648097/humanity-faces-its-greatest-challenge-as-superintelligence-looms-warns-microsoft-ai-chief"
+    },
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/technology/2026/dec/30/ai-will-bring-magical-medical-advances-in-2027-but-humans-risk-of-losing-control-mustafa-suleyman"
+    }
+   ],
+   "location": {
+    "label": "Seattle, Washington, USA",
+    "shortLabel": "Seattle",
+    "lat": 47.6062,
+    "lng": -122.3321
+   },
+   "image": "https://i.guim.co.uk/img/media/198edb28fda5167aed828caa5de6290239ce19ef/437_0_4325_3460/master/4325.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=57d62abd3b29b91156bc23cfcff646d3",
+   "imageAlt": "Humanity faces its greatest challenge as superintelligence looms, warns Microsoft AI chief",
+   "imageCredit": "The Guardian"
+  },
+  {
+   "id": "google-discontinues-camera-coach-pixel-phones-due",
+   "topic": "tech",
+   "source": "Android Authority",
+   "time": "29 Dec",
+   "url": "https://www.androidauthority.com/google-killing-camera-coach-pixel-phones-3750531/",
+   "headline": "Google discontinues Camera Coach on Pixel phones due to limited usage",
+   "summary": "Google has discontinued the Camera Coach feature on Pixel phones, citing limited user adoption.",
+   "points": [],
+   "publishedLabel": "29 Dec 2026",
+   "article": [
+    "Google has discontinued the Camera Coach feature on Pixel phones, citing limited user adoption. Google will remove Camera Coach from Pixel 10, 10a, and 11 devices via email, citing low usage as the reason. Camera Coach, which offers step-by-step photo suggestions based on the viewfinder, is being phased out on Pixel devices. The feature analyzes the camera viewfinder and provides shooting tips, but Google says it's not widely used.",
+    "Google is scrapping the Camera Coach feature introduced on the Pixel 10, which was designed to help users take better photos. Camera Coach will be removed from Pixel 10 and 11 devices by January 31, 2027, in an email sent to users. This marks the second AI feature to be removed from the Pixel 10, following the earlier cancellation of Daily Hub in September last year."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-31T06:58:22+00:00",
+   "articleSources": [
+    {
+     "name": "Android Authority",
+     "url": "https://www.androidauthority.com/google-killing-camera-coach-pixel-phones-3750531/"
+    },
+    {
+     "name": "The Verge",
+     "url": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature"
+    }
+   ],
+   "location": {
+    "label": "San Francisco Bay Area, USA",
+    "shortLabel": "California",
+    "lat": 37.4419,
+    "lng": -122.143
+   },
+   "featured": false,
+   "image": "https://helios-i.mashable.com/imagery/articles/01mCLRgXwXE8i6MtiBxsPMm/hero-image.fill.size_1200x675.v1798645690.webp",
+   "imageAlt": "Google discontinues Camera Coach on Pixel phones due to limited usage",
+   "imageCredit": "Mashable"
+  },
+  {
+   "id": "iran-oil-tankers-explode-strait-hormuz",
+   "topic": "world",
+   "source": "Oilprice.com",
+   "time": "30 Dec",
+   "url": "https://oilprice.com/Latest-Energy-News/World-News/Iran-Says-Two-More-Oil-Tankers-Explode-Near-the-Strait-of-Hormuz.html",
+   "headline": "Iran Reports Two Oil Tankers Explode in Strait of Hormuz",
+   "summary": "One tanker exploded east of the Strait near Oman’s Musandam Peninsula, the other west of the strait, the IRGC Navy said in a statement today.",
+   "points": [],
+   "publishedLabel": "30 Dec 2026",
+   "article": [
+    "One tanker exploded east of the Strait near Oman’s Musandam Peninsula, the other west of the strait, the IRGC Navy said in a statement today.",
+    "Iran’s IRGC Navy reported explosions and fires on two tankers in both eastern and western sections of the Strait of Hormuz on Wednesday. One vessel was located near Oman’s Musandam Peninsula in the east, the other in the west, according to the IRGC Navy’s statement. The IRGC did not name the tankers, clarify the cause of the explosions, or report any casualties in its statement."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-31T07:02:03+00:00",
+   "articleSources": [
+    {
+     "name": "Oilprice.com",
+     "url": "https://oilprice.com/Latest-Energy-News/World-News/Iran-Says-Two-More-Oil-Tankers-Explode-Near-the-Strait-of-Hormuz.html"
+    },
+    {
+     "name": "The Express Tribune",
+     "url": "https://tribune.com.pk/story/2648098/irans-revolutionary-guard-navy-says-2-tankers-caught-fire-in-strait-of-hormuz"
+    }
+   ],
+   "location": {
+    "label": "Jerusalem, Israel",
+    "shortLabel": "Israel",
+    "lat": 31.7683,
+    "lng": 35.2137
+   },
+   "featured": false,
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/10/AP26249358444418-1-1-1793266735.jpg?resize=1920%2C1440",
+   "imageAlt": "More tankers ablaze in Strait of Hormuz as Trump weighs new Iran strikes",
+   "imageCredit": "Al Jazeera English"
+  },
+  {
+   "id": "coinbase-deposit-bug-led-87-5-million",
+   "topic": "tech",
+   "source": "The Information",
+   "time": "30 Dec",
+   "url": "https://www.theinformation.com/briefings/coinbase-says-deposit-bug-led-87-5-million-corporate-fund-loss",
+   "headline": "Coinbase Says Deposit Bug Led to $87.5 Million Corporate Fund Loss",
+   "summary": "Coinbase attributed a $87.5 million loss on Christmas Day to a flaw in its Solana transaction processing, enabling an attacker to withdraw funds they never actually deposited.",
+   "points": [],
+   "publishedLabel": "30 Dec 2026",
+   "article": [
+    "Coinbase attributed a $87.5 million loss on Christmas Day to a flaw in its Solana transaction processing, enabling an attacker to withdraw funds they never actually deposited.",
+    "Coinbase stated that a bug in its Solana deposit system incorrectly credited an attacker with tokens they had not legitimately received. Coinbase confirmed no customer funds were compromised and that its internal systems were not breached during the incident. Coinbase reported that wallets involved in the breach previously sent test transactions to deposit addresses at other exchanges, though it did not name them."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-31T07:03:50+00:00",
+   "articleSources": [
+    {
+     "name": "The Information",
+     "url": "https://www.theinformation.com/briefings/coinbase-says-deposit-bug-led-87-5-million-corporate-fund-loss"
+    },
+    {
+     "name": "News - Cryptonews",
+     "url": "https://cryptonews.com/news/coinbase-87-5-million-solana-deposit-exploit/"
+    }
+   ],
+   "featured": false,
+   "image": "https://s3-images.ctmedia.io/media/article-covers/2026/09/01M2MT4V83BPCA5X7B3XFWNYE8/hi-crypto-derivatives-are-now-available-how-much-interest-is-there-for-us-coinbase.jpg",
+   "imageAlt": "Coinbase Says Deposit Bug Led to $87.5 Million Corporate Fund Loss",
+   "imageCredit": "Cointelegraph"
+  },
+  {
+   "id": "maths-grand-unified-theory-partly-solved",
+   "topic": "tech",
+   "source": "Slashdot",
+   "time": "30 Dec",
+   "url": "https://science.slashdot.org/story/26/12/30/049225/maths-grand-unified-theory-may-be-partly-solved?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+   "headline": "Math's 'Grand Unified Theory' May Be Partly Solved",
+   "summary": "An anonymous GitHub user has posted a claimed proof of a significant portion of the Langlands program using artificial intelligence.",
+   "points": [],
+   "publishedLabel": "30 Dec 2026",
+   "article": [
+    "An anonymous GitHub user has posted a claimed proof of a significant portion of the Langlands program using artificial intelligence. A proposed proof of the Langlands program—mathematics' 'grand unified theory'—claims to establish connections for all general linear groups, with a 269-character README describing its content. Social media speculation suggests Levent Alpoge authored the proof, with dates '12/25/66–12/25/26' above the description referencing Langlands' original work during a 1966 Christmas break.",
+    "The proof spans 18 million lines of code and 100 gigabytes of data, with some suspecting Levent Alpöge is the creator behind it."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2026-12-31T07:04:32+00:00",
+   "articleSources": [
+    {
+     "name": "Slashdot",
+     "url": "https://science.slashdot.org/story/26/12/30/049225/maths-grand-unified-theory-may-be-partly-solved?utm_source=rss1.0mainlinkanon&utm_medium=feed"
+    },
+    {
+     "name": "The Decoder",
+     "url": "https://the-decoder.com/someone-may-have-proved-part-of-the-grand-unified-theory-of-mathematics-with-ai/"
+    }
+   ],
+   "location": {
+    "label": "San Francisco Bay Area, USA",
+    "shortLabel": "California",
+    "lat": 37.4419,
+    "lng": -122.143
+   },
+   "featured": false,
+   "image": "https://helios-i.mashable.com/imagery/articles/02eK8Au9hjBkNOZmtDn55uk/hero-image.fill.size_1200x675.v1798585527.jpg",
+   "imageAlt": "Math's 'Grand Unified Theory' May Be Partly Solved",
+   "imageCredit": "Mashable"
+  }
+ ],
+ "OUTLETS": {
+  "ITV News": "LR",
+  "RTÉ News": "C",
+  "Euronews": "LL",
+  "Times Higher Education": "NR",
+  "ScienceDaily": "S",
+  "EconoTimes": "NC",
+  "LHCb paper (arXiv)": "P",
+  "Bloomberg": "LL",
+  "TechCrunch": "LL",
+  "Latin Times": "LL",
+  "The Tech Portal": "NC",
+  "IBTimes UK": "LL",
+  "ONS (official statistics)": "P",
+  "Al Jazeera English": "LL",
+  "CNN": "LL",
+  "CBC News": "LL",
+  "PBS NewsHour": "LL",
+  "Truthout": "L",
+  "Gizmodo": "L",
+  "Archaeology Magazine": "NC",
+  "Sci.News": "NC",
+  "Axios": "LL",
+  "Reuters": "C",
+  "CBS News": "LR",
+  "CNBC": "LL",
+  "The Daily Beast": "L",
+  "Townhall": "R",
+  "City AM": "NR",
+  "Central Banking": "NC",
+  "Bank of England (speech)": "P",
+  "Ukrainska Pravda": "LL",
+  "TVP World": "NR",
+  "Euromaidan Press": "NC",
+  "Popular Science": "S",
+  "New Atlas": "S",
+  "SciTechDaily": "S",
+  "Quartz": "LL",
+  "Daily Voice": "NC",
+  "Portsmouth News": "NC",
+  "BusinessCloud": "NC",
+  "The Irish News": "LL",
+  "BMA (union statement)": "P",
+  "Phys.org": "S",
+  "Sky & Telescope": "S",
+  "IntoMobile": "NC",
+  "Tesla North": "NC",
+  "NewsBytes": "NC",
+  "Express & Star": "NR",
+  "BBC News": "LL",
+  "The Guardian": "LL",
+  "Sky News": "C",
+  "The Telegraph": "R",
+  "Daily Mail": "R",
+  "Financial Times": "C",
+  "The Economist": "C",
+  "France 24": "C",
+  "DW News": "LL",
+  "Politico Europe": "LL",
+  "NPR": "LL",
+  "The New York Times": "LL",
+  "Fox News": "R",
+  "South China Morning Post": "LL",
+  "Times of India": "LR",
+  "MercoPress": "LL",
+  "Nature News": "S",
+  "New Scientist": "S",
+  "The Verge": "LL",
+  "Ars Technica": "C",
+  "Wired": "LL",
+  "MarketWatch": "LR",
+  "ABC News Australia": "LL",
+  "Techmeme": "NR",
+  "End Time Headlines": "LR",
+  "Political Wire": "C",
+  "Hindustan Times": "LL",
+  "Investing.com": "C",
+  "7NEWS": "C",
+  "The Hill": "C",
+  "BleepingComputer": "C",
+  "WGN News": "C",
+  "WANE - Fort Wayne News": "C",
+  "WFLA - Tampa Bay": "C",
+  "NewsNation": "LR",
+  "Greek Reporter": "R",
+  "Breitbart": "R",
+  "Middle East Eye": "LL",
+  "KSTP-TV": "C",
+  "MyNorthwest": "LR",
+  "CityNews Toronto": "C",
+  "CityNews Edmonton": "C",
+  "CityNews Halifax": "C",
+  "CityNews Vancouver": "C",
+  "CityNews - Winnipeg": "C",
+  "CityNews Montreal": "C",
+  "CityNews Kitchener": "C",
+  "CityNews Ottawa": "C",
+  "CityNews Calgary": "C",
+  "Dallas Express": "R",
+  "Daily Caller": "R",
+  "WJW - Cleveland News": "C",
+  "Global News": "LL",
+  "KTLA": "C",
+  "Legal Insurrection": "R",
+  "The West Australian": "LR",
+  "NBC News": "LL",
+  "Citizen Free Press": "R",
+  "The Journal": "LL",
+  "Washington Post": "LL",
+  "RedState": "R",
+  "Washington Examiner": "LR",
+  "The Hindu": "LL",
+  "Hot Air": "R",
+  "ABC News (US)": "LL",
+  "Washington's Top News (WTOP)": "C",
+  "Scientific American": "S",
+  "Tom's Hardware": "NR",
+  "Simon Willison": "NR",
+  "Live Science": "S",
+  "The Wall Street Journal": "LR",
+  "SiliconANGLE": "NR",
+  "Decrypt": "NR",
+  "The Information": "C",
+  "Slashdot": "NR",
+  "Japan Times": "C",
+  "GB News": "R",
+  "The Decoder": "NR",
+  "The Globe and Mail": "LR",
+  "Engadget": "LL",
+  "Nottinghamshire Post": "C",
+  "Wales Online": "LL",
+  "Evening Standard": "LR",
+  "The Straits Times": "LR",
+  "Irish Mirror": "LL",
+  "E! News": "C",
+  "India Today": "LR",
+  "Sydney Morning Herald": "LL",
+  "The Age": "LL",
+  "KTTV - Fox 11 - Los Angeles": "C",
+  "KTVU Fox 2": "C",
+  "The Post Millennial": "R",
+  "KABC - Los Angeles News": "C",
+  "American Wire News": "R",
+  "BizPac Review": "R",
+  "Taipei Times": "LL",
+  "Fast Company": "LL",
+  "The Conversation UK": "C",
+  "HuffPost UK": "NR",
+  "Investors Business Daily": "R",
+  "Inc.com": "C",
+  "Slate": "L",
+  "Digital Trends": "C",
+  "Fox Business": "LR",
+  "The Citizen": "LR",
+  "Armstrong Economics": "R",
+  "Yorkshire Post": "C",
+  "Conservative Review": "R",
+  "WFLD - Fox 32 - Chicago": "C",
+  "Channel 4 News": "NR",
+  "Al-Monitor": "LL",
+  "NDTV": "LR",
+  "Military.com": "C",
+  "Euractiv": "LL",
+  "i News": "LL",
+  "CNA": "C",
+  "SOFREP": "LR",
+  "Defense One": "C",
+  "The Sun": "R",
+  "The US Sun": "R",
+  "The Express Tribune": "C",
+  "Irish Independent": "LR",
+  "Rappler": "LL",
+  "KFGO - 790 AM - Fargo": "LR",
+  "Daily Mirror": "LL",
+  "Off The Press": "R",
+  "Livemint": "C",
+  "MoneyWeek": "NR",
+  "Naked Capitalism": "LL",
+  "Jacobin": "L",
+  "Times of Malta": "C",
+  "The Local France": "LL",
+  "Dawn": "LL",
+  "Android Authority": "NR",
+  "9to5Mac": "NR",
+  "ZDNET": "C",
+  "CNET": "C",
+  "The Hacker News": "NR",
+  "Daily Express": "R",
+  "Belfast Live": "C",
+  "Metro": "LL",
+  "Belfast Telegraph": "NR",
+  "The Sun - Nigeria": "LR",
+  "Guido Fawkes": "R",
+  "The Herald": "LL",
+  "Manchester Evening News": "LL",
+  "Hello Magazine": "C",
+  "Birmingham Mail": "LL",
+  "The Week UK": "L",
+  "9to5Google": "NR",
+  "Mother Jones": "LL",
+  "MacRumors": "NR",
+  "The New American": "R",
+  "Inside Climate News": "LL",
+  "New York Observer": "LR",
+  "Space.com": "S",
+  "Eos": "NR",
+  "How-To Geek": "C",
+  "Oilprice.com": "C",
+  "Medical Xpress": "S",
+  "MarketBeat": "C",
+  "The Next Web": "LL",
+  "The Rio Times": "LR",
+  "CoinDesk": "NR",
+  "The Block": "NR",
+  "Nautilus": "S",
+  "Big Think": "C",
+  "Toledo Blade": "LR",
+  "Mexico News Daily": "LL",
+  "New York Post": "LR",
+  "The Jerusalem Post": "LR",
+  "Mongabay": "LL",
+  "RNZ": "C",
+  "US Top News and Analysis": "LL",
+  "Institute for Government": "P",
+  "Toronto Sun": "R",
+  "This is Money": "LR",
+  "Benzinga": "C",
+  "Kiplinger": "C",
+  "Haaretz": "L",
+  "Derbyshire Live": "C",
+  "DublinLive": "C",
+  "WITI - FOX 6 - Milwaukee": "C",
+  "Bristol Post": "C",
+  "WOFL Fox 35 Orlando": "C",
+  "PlymouthLive": "C",
+  "Latest Science News -- ScienceDaily": "S",
+  "ABC7 New York": "C",
+  "Cointelegraph": "NR",
+  "Forbes": "C",
+  "Freightwaves": "NR",
+  "ONS": "P",
+  "Retail Gazette": "NR",
+  "SecurityWeek": "NR",
+  "ABC7chicago.com": "C",
+  "Indian Express": "LL",
+  "Premium Times": "LL",
+  "UnHerd": "LR",
+  "Powerline": "R",
+  "Mashable": "L",
+  "PCWorld": "NR",
+  "Irish Sun": "R",
+  "Seeking Alpha": "LR",
+  "Money Crashers": "C",
+  "SomersetLive": "C",
+  "Liverpool Echo": "C",
+  "Hull Daily Mail": "C",
+  "North Wales Live": "C",
+  "Gloucestershire Live": "C",
+  "Leicester Mercury": "LR",
+  "Spiked Magazine": "R",
+  "Electrek": "LL",
+  "InsideEVs": "LL",
+  "Motley Fool UK": "NR",
+  "Economic Times": "LR",
+  "Business Insider": "LL",
+  "Resolution Foundation": "NR",
+  "VnExpress International": "NR",
+  "Scroll.in": "LL",
+  "Time": "LL",
+  "Grist": "LL",
+  "Daily Maverick": "C",
+  "Environment + Energy – The Conversation": "C",
+  "The Scotsman": "C",
+  "The Register": "C",
+  "Finextra": "C",
+  "Smithsonian Magazine": "S",
+  "Computer Weekly": "NR",
+  "Tech.eu": "NR",
+  "Page Six": "LR",
+  "WTVT - Fox 13 - Tampa Bay": "C",
+  "Interesting Engineering": "S",
+  "Newstalk ZB": "LR",
+  "Iran International": "NR",
+  "LeedsLive": "C",
+  "Pulse": "NR",
+  "Retail Dive": "C",
+  "WNYW - Fox 5 -New York": "C",
+  "Mental Floss": "C",
+  "WPIX 11": "C",
+  "Winnipeg Free Press": "C",
+  "Las Vegas Review Journal": "LR",
+  "Colorado Springs Gazette": "LR",
+  "Manchester Union leader": "LR",
+  "KUSI-TV": "C",
+  "TechRadar": "NR",
+  "WTTG - Fox 5 - DC": "C",
+  "The Federalist": "R",
+  "Twitchy": "R",
+  "Bearing Arms": "R",
+  "Fortune": "LR",
+  "Newsweek": "LR",
+  "GeekWire": "C",
+  "The Guardian US": "LL",
+  "American Council on Science and Health (ACSH)": "LR",
+  "KSAZ - Fox 10 Phoenix": "C",
+  "Stoke-On-Trent Live": "C",
+  "Universe Today": "S",
+  "Irish Examiner": "LL",
+  "The Bulwark": "LR",
+  "The Conversation": "C",
+  "Hacker News": "C",
+  "MakeUseOf": "C",
+  "Newsbusters": "R",
+  "Organiser": "R",
+  "The Record": "NR",
+  "Glasgow Live": "C",
+  "Villages-News": "LR",
+  "KDFW - Fox 4 - Dallas-Fort Worth": "C",
+  "Williamsport Sun-Gazette": "LR",
+  "Jewish News Syndicate": "LR",
+  "Independent Online": "C",
+  "GOV.UK": "P",
+  "Bangkok Post": "LR",
+  "WAGA - Fox 5 - Atlanta": "C",
+  "We Got This Covered": "C",
+  "Yonhap": "NR",
+  "B92": "R",
+  "Philippine Daily Inquirer": "LL",
+  "Denver Gazette": "LR",
+  "Nation (Kenya)": "LL",
+  "Press Gazette": "C",
+  "Christian Science Monitor": "C",
+  "Politico": "LL",
+  "Politics.co.uk": "LL",
+  "Edinburgh Live": "C",
+  "Marginal Revolution": "LR",
+  "MyLondon": "C",
+  "Carbon Brief": "S",
+  "404 Media": "LL",
+  "Visual Capitalist": "C",
+  "ScienceAlert": "S",
+  "Science News": "S",
+  "New Statesman": "L",
+  "Reason": "LR",
+  "Popular Mechanics": "S",
+  "Foreign Affairs": "C",
+  "STAT": "LL",
+  "Android Police": "NR",
+  "The New Yorker": "L",
+  "The Atlantic": "LL",
+  "WJBK - Fox 2 - Detroit": "C",
+  "The Pour Over": "LR",
+  "Novaya Gazeta Europe": "NR",
+  "ConservativeHome": "LR",
+  "NHS England": "P",
+  "Nursing Times": "NR",
+  "American Institute for Economic Research": "LR",
+  "Physics World": "NR",
+  "cybersecurity | TechCrunch": "LL",
+  "Western Standard": "R",
+  "Construction News": "NR",
+  "Wolf Street": "C",
+  "Supply Chain Dive": "C",
+  "Sifted": "NR",
+  "The Jewish Press": "LR",
+  "Modern Retail": "NR",
+  "News - Cryptonews": "C",
+  "The Korea Times": "LL",
+  "UKHSA": "P",
+  "China Digital Times": "LR",
+  "IndieWire": "C",
+  "Byline Times": "LL",
+  "Full Fact": "C",
+  "Krebs on Security": "NR",
+  "Gript.ie": "R",
+  "NASA": "P",
+  "The Post-Journal (Jamestown, New york)": "LR",
+  "NZ Herald": "C"
+ },
+ "QUESTIONABLE": [
+  "Breitbart",
+  "Economic Times",
+  "Fox News",
+  "GB News",
+  "Hindustan Times",
+  "NDTV",
+  "The Federalist"
+ ],
+ "COVERAGE": {
+  "staff-epsteins-mexico-ranch-saw-young-women": [
+   [
+    "The Straits Times",
+    "30 Dec",
+    "https://www.straitstimes.com/world/new-mexico-epstein-report-exposes-missed-chances-to-investigate-abuse",
+    "New Mexico Epstein report exposes missed chances to investigate abuse"
+   ],
+   [
+    "MyNorthwest",
+    "30 Dec",
+    "https://mynorthwest.com/national/staff-at-epsteins-new-mexico-ranch-saw-young-women-but-no-red-flags-report-says/4317264",
+    "Staff at Epstein’s New Mexico ranch saw young women but no red flags, report says"
+   ],
+   [
+    "CityNews Toronto",
+    "30 Dec",
+    "https://toronto.citynews.ca/2026/12/30/staff-at-epsteins-new-mexico-ranch-saw-young-women-but-no-red-flags-report-says/",
+    "New Mexico report faults ‘societal failures’ for not investigating abuse at Epstein’s Zorro Ranch"
+   ],
+   [
+    "CityNews Edmonton",
+    "30 Dec",
+    "https://edmonton.citynews.ca/2026/12/30/staff-at-epsteins-new-mexico-ranch-saw-young-women-but-no-red-flags-report-says/",
+    "Staff at Epstein’s New Mexico ranch saw young women but no red flags, report says"
+   ],
+   [
+    "CityNews Halifax",
+    "30 Dec",
+    "https://halifax.citynews.ca/2026/12/30/staff-at-epsteins-new-mexico-ranch-saw-young-women-but-no-red-flags-report-says/",
+    "Staff at Epstein’s New Mexico ranch saw young women but no red flags, report says"
+   ],
+   [
+    "CityNews Vancouver",
+    "30 Dec",
+    "https://vancouver.citynews.ca/2026/12/30/staff-at-epsteins-new-mexico-ranch-saw-young-women-but-no-red-flags-report-says/",
+    "Staff at Epstein’s New Mexico ranch saw young women but no red flags, report says"
+   ],
+   [
+    "CityNews - Winnipeg",
+    "30 Dec",
+    "https://winnipeg.citynews.ca/2026/12/30/staff-at-epsteins-new-mexico-ranch-saw-young-women-but-no-red-flags-report-says/",
+    "Staff at Epstein’s New Mexico ranch saw young women but no red flags, report says"
+   ],
+   [
+    "CityNews Montreal",
+    "30 Dec",
+    "https://montreal.citynews.ca/2026/12/30/staff-at-epsteins-new-mexico-ranch-saw-young-women-but-no-red-flags-report-says/",
+    "Staff at Epstein’s New Mexico ranch saw young women but no red flags, report says"
+   ],
+   [
+    "CityNews Kitchener",
+    "30 Dec",
+    "https://kitchener.citynews.ca/2026/12/30/staff-at-epsteins-new-mexico-ranch-saw-young-women-but-no-red-flags-report-says/",
+    "Staff at Epstein’s New Mexico ranch saw young women but no red flags, report says"
+   ],
+   [
+    "CityNews Ottawa",
+    "30 Dec",
+    "https://ottawa.citynews.ca/2026/12/30/staff-at-epsteins-new-mexico-ranch-saw-young-women-but-no-red-flags-report-says/",
+    "Staff at Epstein’s New Mexico ranch saw young women but no red flags, report says"
+   ],
+   [
+    "CityNews Calgary",
+    "30 Dec",
+    "https://calgary.citynews.ca/2026/12/30/staff-at-epsteins-new-mexico-ranch-saw-young-women-but-no-red-flags-report-says/",
+    "Staff at Epstein’s New Mexico ranch saw young women but no red flags, report says"
+   ],
+   [
+    "Japan Times",
+    "30 Dec",
+    "https://www.japantimes.co.jp/news/2026/12/31/world/crime-legal/new-mexico-epstein-report-abuse/",
+    "New Mexico Epstein report exposes missed chances to investigate abuse"
+   ],
+   [
+    "Belfast Telegraph",
+    "30 Dec",
+    "https://www.belfasttelegraph.co.uk/news/uk/epstein-trafficked-woman-from-britain-to-new-mexico-ranch/a/166911718.html",
+    "Epstein ‘trafficked woman from Britain to New Mexico ranch’"
+   ],
+   [
+    "The West Australian",
+    "30 Dec",
+    "https://thewest.com.au/news/crime/new-mexicos-epstein-report-rues-chances-to-probe-abuse-c-23354683",
+    "New Mexico's Epstein report rues chances to probe abuse"
+   ],
+   [
+    "Daily Mail",
+    "30 Dec",
+    "https://www.dailymail.com/news/article-16400327/Bill-Clinton-Jeffrey-Epstein-Zorro-Ranch.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+    "Bill Clinton named in disturbing new Jeffrey Epstein government report by woman who claims the former president abused her at notorious Zorro Ranch"
+   ],
+   [
+    "Daily Express",
+    "30 Dec",
+    "https://www.express.co.uk/news/uk/2278070/haunting-history-epsteins-ranch-girl",
+    "Jeffrey Epstein 'trafficked girl from UK to isolated ranch' as haunting new details emerge"
+   ],
+   [
+    "The Hindu",
+    "30 Dec",
+    "https://www.thehindu.com/news/international/staff-at-epsteins-new-mexico-ranch-saw-young-women-but-no-red-flags-report-says/article71874348.ece",
+    "Staff at Epstein’s New Mexico ranch saw young women but no red flags, report says"
+   ],
+   [
+    "PBS NewsHour",
+    "31 Dec",
+    "https://www.pbs.org/newshour/nation/staff-at-epsteins-new-mexico-ranch-saw-young-women-but-no-red-flags-state-report-says",
+    "Staff at Epstein's New Mexico ranch saw young women but no red flags, state report says"
+   ],
+   [
+    "The Hill",
+    "31 Dec",
+    "https://thehill.com/homenews/state-watch/6309181-epstein-zorro-ranch-report/",
+    "New Mexico report reveals missed warning signs at Epstein’s Zorro Ranch"
+   ],
+   [
+    "The Guardian",
+    "31 Dec",
+    "https://www.theguardian.com/us-news/2026/dec/30/jeffrey-epstein-report-new-mexico-ranch",
+    "‘A day of reckoning’: landmark report condemns failures to investigate abuse at Epstein’s New Mexico ranch"
+   ],
+   [
+    "NDTV",
+    "31 Dec",
+    "https://www.ndtv.com/world-news/epstein-sexually-abused-trafficked-girls-at-new-mexico-ranch-for-decades-reports-12532825#publisher=newsstand",
+    "Epstein Sexually Abused, Trafficked Girls At New Mexico Ranch For Decades: Reports"
+   ],
+   [
+    "Al Jazeera English",
+    "31 Dec",
+    "https://www.aljazeera.com/news/2026/12/31/new-report-sheds-new-light-on-epstein-abuses-at-zorro-ranch-in-new-mexico?traffic_source=rss",
+    "New report sheds light on Epstein abuses at Zorro Ranch in New Mexico"
+   ],
+   [
+    "Times of India",
+    "31 Dec",
+    "https://timesofindia.indiatimes.com/world/us/epstein-abused-at-least-9-women-including-minors-at-new-mexico-ranch-law-enforcement-ignored-warnings-report/articleshow/137186149.cms",
+    "Epstein abused 9 women at New Mexico ranch; law enforcement 'ignored warnings'"
+   ],
+   [
+    "Washington's Top News (WTOP)",
+    "31 Dec",
+    "https://wtop.com/national/2026/12/report-reveals-staff-at-epsteins-new-mexico-ranch-saw-young-women-coming-and-going-but-no-cause-for-an-investigation/",
+    "New Mexico report faults ‘societal failures’ for not investigating abuse at Epstein’s Zorro Ranch"
+   ],
+   [
+    "Evening Standard",
+    "31 Dec",
+    "https://www.standard.co.uk/news/politics/jeffrey-epstein-britain-new-mexico-peter-mandelson-andrew-mountbattenwindsor-b1310706.html",
+    "Epstein ‘trafficked woman from Britain to New Mexico ranch’"
+   ],
+   [
+    "Washington Examiner",
+    "31 Dec",
+    "https://www.washingtonexaminer.com/news/justice/4848564/epstein-zorro-ranch-new-mexico-report/",
+    "People ‘chose to look the other way’ at Epstein’s Zorro Ranch: New Mexico report"
+   ],
+   [
+    "Sydney Morning Herald",
+    "31 Dec",
+    "https://www.smh.com.au/world/north-america/look-the-other-way-new-epstein-ranch-report-exposes-missed-chances-to-investigate-abuse-20261231-p61pgx.html?ref=rss&utm_medium=rss&utm_source=rss_feed",
+    "‘Look the other way’: New Epstein ranch report exposes missed chances to investigate abuse"
+   ],
+   [
+    "The Age",
+    "31 Dec",
+    "https://www.theage.com.au/world/north-america/look-the-other-way-new-epstein-ranch-report-exposes-missed-chances-to-investigate-abuse-20261231-p61pgx.html?ref=rss&utm_medium=rss&utm_source=rss_feed",
+    "‘Look the other way’: New Epstein ranch report exposes missed chances to investigate abuse"
+   ],
+   [
+    "GB News",
+    "31 Dec",
+    "https://www.gbnews.com/news/us/jeffrey-epstein-trafficked-woman-britain-new-mexico-ranch",
+    "Jeffrey Epstein 'trafficked woman from Britain to New Mexico ranch'"
+   ]
+  ],
+  "russia-ukraine-complete-large-prisoner-swap-ahead": [
+   [
+    "7NEWS",
+    "29 Dec",
+    "https://7news.com.au/news/conflict/russia-ukraine-to-swap-prisoners-of-war-as-kyiv-braces-for-strike-c-23350801",
+    "Russia, Ukraine to swap prisoners of war as Kyiv braces for strike"
+   ],
+   [
+    "Fox News",
+    "29 Dec",
+    "https://www.foxnews.com/world/russia-ukraine-swap-hundreds-prisoners-despite-unease-before-next-ceasefire",
+    "Russia, Ukraine to swap hundreds of prisoners despite unease before next ceasefire"
+   ],
+   [
+    "Euronews",
+    "29 Dec",
+    "https://www.euronews.com/2026/12/29/russia-planning-massive-attack-before-new-year-truce-zelenskyy-warns",
+    "Russia planning massive attack before New Year truce, Zelenskyy warns"
+   ],
+   [
+    "Washington Post",
+    "29 Dec",
+    "https://www.washingtonpost.com/world/2026/12/29/trump-hails-final-stages-ukraine-russia-prisoner-swap-holiday-ceasefire/",
+    "Trump hails final stages of Ukraine-Russia prisoner swap, holiday ceasefire"
+   ],
+   [
+    "RTÉ News",
+    "30 Dec",
+    "https://www.rte.ie/news/ukraine/2026/1230/1604305-ukraine-russia/",
+    "New Year ceasefire between Russia and Ukraine begins"
+   ],
+   [
+    "WGN News",
+    "30 Dec",
+    "https://wgntv.com/news/russia-ukraine-crisis/russia-hits-ukrainian-military-and-energy-sites-ahead-of-pow-swap-and-brief-ceasefire/",
+    "Russia hits Ukrainian military and energy sites ahead of POW swap and brief ceasefire"
+   ],
+   [
+    "The Conversation UK",
+    "30 Dec",
+    "https://theconversation.com/across-russia-and-ukraine-women-are-leading-efforts-to-bring-captured-family-members-home-297111",
+    "Across Russia and Ukraine, women are leading efforts to bring captured family members home"
+   ],
+   [
+    "France 24",
+    "30 Dec",
+    "https://www.france24.com/en/europe/20261230-russia-and-ukraine-swap-350-pows-each-ahead-brief-new-year-ceasefire",
+    "Russia and Ukraine swap 350 POWs each ahead of brief New Year ceasefire"
+   ],
+   [
+    "The Straits Times",
+    "30 Dec",
+    "https://www.straitstimes.com/world/europe/trump-says-he-speaks-to-putin-about-prisoner-swap-as-russia-pounds-ukraine",
+    "Russia, Ukraine swop more prisoners before brief New Year ceasefire begins"
+   ],
+   [
+    "The Hindu",
+    "30 Dec",
+    "https://www.thehindu.com/news/international/russia-ukraine-final-stage-prisoner-of-war-swap/article71873195.ece",
+    "Russia, Ukraine swap 350 prisoners of war each in U.S.-brokered exchange: Moscow"
+   ],
+   [
+    "Axios",
+    "30 Dec",
+    "https://www.axios.com/2026/12/30/trump-putin-prisoner-exchange-ceasefire",
+    "Trump and Putin discuss final steps of fragile holiday truce"
+   ],
+   [
+    "Daily Mail",
+    "30 Dec",
+    "https://www.dailymail.com/news/article-16401945/Ukraine-Russia-prisoner-swap-New-Years-ceasefire.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+    "Ukraine and Russia commence last stage of huge prisoner swap hours before New Year's Eve ceasefire begins"
+   ],
+   [
+    "Channel 4 News",
+    "30 Dec",
+    "https://www.channel4.com/news/zelenskyy-accuses-putin-of-hypocrisy-as-russia-strikes-ukraine-hours-before-ceasefire",
+    "Zelenskyy accuses Putin of ‘hypocrisy’ as Russia strikes Ukraine hours before ceasefire"
+   ],
+   [
+    "ABC News (US)",
+    "30 Dec",
+    "https://abcnews.com/International/russia-bombards-kyiv-missiles-hours-2nd-holiday-ceasefire/story?id=139255932",
+    "Russia launches 'massive' attack on Ukraine ahead of New Year ceasefire"
+   ],
+   [
+    "The Globe and Mail",
+    "30 Dec",
+    "https://www.theglobeandmail.com/canada/video-ukraine-and-russia-exchange-350-prisoners-each-in-third-stage-of-large/",
+    "Ukraine and Russia exchange 350 prisoners each in third stage of large-scale swap"
+   ],
+   [
+    "Political Wire",
+    "30 Dec",
+    "https://politicalwire.com/2026/12/30/trump-and-putin-discuss-fragile-holiday-truce/",
+    "Trump and Putin Discuss Fragile Holiday Truce"
+   ],
+   [
+    "BBC News",
+    "30 Dec",
+    "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+    "Second 48-hour ceasefire between Ukraine and Russia takes effect"
+   ],
+   [
+    "Hindustan Times",
+    "30 Dec",
+    "https://www.hindustantimes.com/world-news/russia-ukraine-exchange-700-prisoners-of-war-ahead-of-new-year-ceasefire-101798659097118.html",
+    "Russia, Ukraine exchange 700 prisoners of war ahead of New Year ceasefire"
+   ],
+   [
+    "The Guardian",
+    "30 Dec",
+    "https://www.theguardian.com/world/2026/dec/30/ukraine-hit-by-huge-missile-and-drone-attack-on-eve-of-new-year-ceasefire",
+    "Ukraine hit by huge missile and drone attack shortly before start of ceasefire"
+   ],
+   [
+    "PBS NewsHour",
+    "30 Dec",
+    "https://www.pbs.org/newshour/show/news-wrap-ukraine-and-russia-swap-prisoners-ahead-of-2nd-holiday-ceasefire",
+    "News Wrap: Ukraine and Russia swap prisoners ahead of 2nd holiday ceasefire"
+   ],
+   [
+    "CBS News",
+    "31 Dec",
+    "https://www.cbsnews.com/video/ukrainian-russian-prisoners-of-war-freed-us-brokered-swap/",
+    "Ukrainian and Russian prisoners of war freed in U.S.-brokered swap"
+   ],
+   [
+    "Japan Times",
+    "31 Dec",
+    "https://www.japantimes.co.jp/news/2026/12/31/world/politics/new-year-ceasefire-russia-ukraine/",
+    "New Year ceasefire between Russia and Ukraine begins after deadly strikes"
+   ],
+   [
+    "Rappler",
+    "31 Dec",
+    "https://www.rappler.com/world/europe/new-year-truce-russia-ukraine-war/",
+    "New Year truce goes into effect after Kyiv, Moscow swap POWs"
+   ],
+   [
+    "Sky News",
+    "31 Dec",
+    "https://news.sky.com/story/new-year-ceasefire-between-russia-and-ukraine-takes-effect-after-two-sides-exchange-prisoners-of-war-13628815",
+    "New Year ceasefire between Russia and Ukraine takes effect"
+   ],
+   [
+    "Al Jazeera English",
+    "31 Dec",
+    "https://www.aljazeera.com/video/newsfeed/2026/12/31/russia-ukraine-brief-ceasefire-takes-effect-after-prisoner-swap?traffic_source=rss",
+    "Russia-Ukraine brief ceasefire takes effect after prisoner swap"
+   ],
+   [
+    "Off The Press",
+    "31 Dec",
+    "https://offthepress.com/r/201105?c=rss",
+    "Second Russia-Ukraine holiday ceasefire begins"
+   ]
+  ],
+  "trump-considers-military-action-iran": [
+   [
+    "Fox News",
+    "29 Dec",
+    "https://www.foxnews.com/world/cuba-weighs-military-strike-against-us-iran-backing-trump-havana",
+    "Cuba weighs ‘military strike against US’ with Iran backing after Trump attack on Havana"
+   ],
+   [
+    "Axios",
+    "29 Dec",
+    "https://www.axios.com/2026/12/29/vance-iran-war-meeting-israel",
+    "Scoop: Vance meets Israeli security chief as Trump weighs next move in Iran"
+   ],
+   [
+    "End Time Headlines",
+    "29 Dec",
+    "https://endtimeheadlines.org/2026/12/cuba-weighs-military-strike-against-us-with-iran-backing-after-trump-attack-on-havana/",
+    "Cuba weighs ‘military strike against US’ with Iran backing after Trump attack on Havana"
+   ],
+   [
+    "Citizen Free Press",
+    "30 Dec",
+    "https://citizenfreepress.com/breaking/did-iran-send-drones-to-cuba/",
+    "Did Iran send drones to Cuba."
+   ],
+   [
+    "Hindustan Times",
+    "30 Dec",
+    "https://www.hindustantimes.com/world-news/us-news/jd-vance-meets-israeli-national-security-adviser-for-in-depth-discussion-on-iran-as-trump-blames-democrats-for-war-dragging-on-101798609651031.html",
+    "JD Vance meets Israeli national security adviser for ‘in-depth’ discussion on Iran as Trump blames Democrats for war dragging on"
+   ],
+   [
+    "Political Wire",
+    "30 Dec",
+    "https://politicalwire.com/2026/12/30/trump-convenes-iran-meeting/",
+    "Trump Convenes Iran Meeting"
+   ],
+   [
+    "Manchester Union leader",
+    "30 Dec",
+    "https://www.unionleader.com/news/nation-world/trump-aides-meet-on-iran-next-steps-possibly-cuba-sources-say-ef36d414",
+    "Trump aides meet on Iran next steps, possibly Cuba, sources say"
+   ],
+   [
+    "The Straits Times",
+    "30 Dec",
+    "https://www.straitstimes.com/world/united-states/trump-aides-meet-on-iran-next-steps-possibly-cuba-sources-say",
+    "Trump aides meet on Iran next steps, possibly Cuba, sources say"
+   ],
+   [
+    "Daily Mail",
+    "30 Dec",
+    "https://www.dailymail.com/news/article-16402833/Trump-Vance-Rubio-Hegseth-Mar-Lago.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+    "Trump rushes Vance, Rubio and Hegseth to Mar-a-Lago for emergency Iran war meeting as president weighs fresh strikes"
+   ],
+   [
+    "Al-Monitor",
+    "30 Dec",
+    "https://www.al-monitor.com/originals/2026/12/trump-aides-meet-iran-next-steps-possibly-cuba-sources-say",
+    "Trump aides meet on Iran next steps, possibly Cuba, sources say"
+   ],
+   [
+    "Breitbart",
+    "30 Dec",
+    "https://www.breitbart.com/politics/2026/12/30/report-trumps-iran-strike-timeline-narrows-from-weeks-to-days/",
+    "Report: Trump's Iran Strike Timeline Narrows from Weeks to Days"
+   ],
+   [
+    "The West Australian",
+    "31 Dec",
+    "https://thewest.com.au/news/conflict/irans-state-media-airs-trump-assassination-video-c-23354916",
+    "Trump weighs new round of strikes against Iran: reports"
+   ],
+   [
+    "Off The Press",
+    "31 Dec",
+    "https://offthepress.com/r/201077?c=rss",
+    "Trump holds Cabinet meeting at Mar-a-Lago weighing Iran strike"
+   ],
+   [
+    "The Hindu",
+    "31 Dec",
+    "https://www.thehindu.com/news/international/trump-mulling-new-attacks-on-iran-reports/article71875075.ece",
+    "Trump mulling new attacks on Iran: reports"
+   ],
+   [
+    "RTÉ News",
+    "31 Dec",
+    "https://www.rte.ie/news/2026/1231/1604376-trump-iran/",
+    "Trump mulling new attacks on Iran - reports"
+   ],
+   [
+    "Economic Times",
+    "31 Dec",
+    "https://economictimes.indiatimes.com/news/defence/trump-mulling-new-attacks-on-iran-after-bombardment-cuba-reports/articleshow/137185894.cms",
+    "Trump mulling new attacks on Iran: Reports"
+   ],
+   [
+    "The Guardian",
+    "31 Dec",
+    "https://www.theguardian.com/world/2026/dec/31/trump-us-mulling-new-iran-strikes-reports",
+    "Trump reportedly mulling new attacks on Iran"
+   ],
+   [
+    "Bloomberg",
+    "31 Dec",
+    "https://www.bloomberg.com/news/articles/2026-12-31/trump-weighs-fresh-round-of-major-strikes-on-iran-nyt-says",
+    "Trump Weighs Fresh Round of Major Strikes on Iran, NYT Says"
+   ],
+   [
+    "The Hill",
+    "31 Dec",
+    "https://thehill.com/homenews/administration/6309246-trump-weighing-iran-strikes/",
+    "Trump weighing resumption of major military strikes on Iran: Report"
+   ],
+   [
+    "Dawn",
+    "31 Dec",
+    "https://www.dawn.com/news/2054961/trump-mulling-new-attacks-on-iran-us-media-reports",
+    "Trump mulling new attacks on Iran, US media reports"
+   ]
+  ],
+  "amodei-altman-musk-zuckerberg-testify-congress-feb": [
+   [
+    "Citizen Free Press",
+    "29 Dec",
+    "https://citizenfreepress.com/breaking/elon-musk-and-sam-altman-to-testify-before-congress/",
+    "Elon Musk and Sam Altman to testify before congress."
+   ],
+   [
+    "Axios",
+    "29 Dec",
+    "https://www.axios.com/2026/12/29/ai-anthropic-amodei-altman-musk-meta-hearing",
+    "Amodei, Altman, Musk and Zuckerberg to testify to Congress at a Feb. 9 hearing on AI"
+   ],
+   [
+    "Time",
+    "29 Dec",
+    "https://time.com/article/2026/12/29/democrats-set-blockbuster-hearing-with-musk-altman-amodei-zuckerberg-testifying/",
+    "Democrats Set Blockbuster Hearing With Musk, Altman, Amodei, Zuckerberg Testifying"
+   ],
+   [
+    "The Globe and Mail",
+    "29 Dec",
+    "https://www.theglobeandmail.com/business/article-ai-executives-called-to-testify-before-congress-in-february/",
+    "Musk, Altman, Amodei among AI leaders to testify before Congress in February"
+   ],
+   [
+    "The Guardian",
+    "29 Dec",
+    "https://www.theguardian.com/us-news/2026/dec/29/congressional-hearing-ai-musk-zuckerberg-altman-amodei",
+    "Musk, Zuckerberg, Altman, Amodei to face US congressional hearing on AI"
+   ],
+   [
+    "Financial Times",
+    "29 Dec",
+    "https://www.ft.com/content/95cdc2e7-8a9b-42e8-a7fa-c4ef2da41c7c?syn-25a6b1a6=1",
+    "Tech CEOs to testify in Democrats’ first big hearing on AI safety"
+   ],
+   [
+    "Engadget",
+    "29 Dec",
+    "https://www.engadget.com/2359174/elon-musk-mark-zuckerberg-and-sam-altman-will-testify-in-congress-about-ai-safety/",
+    "Elon Musk, Mark Zuckerberg and Sam Altman will testify in Congress about AI safety"
+   ],
+   [
+    "The Information",
+    "29 Dec",
+    "https://www.theinformation.com/briefings/anthropic-openai-ai-ceos-appear-february-hearing",
+    "Anthropic, OpenAI and Other AI CEOs to Appear at February Hearing"
+   ],
+   [
+    "Fast Company",
+    "29 Dec",
+    "https://www.fastcompany.com/91664490/ai-congress-hearing-amodei-zuckerberg-altman-musk-democrat?partner=rss&amp;utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=rss+fastcompany&amp;utm_content=rss",
+    "House sets AI hearing for February 9 with Amodei, Altman, and more tech CEOs"
+   ],
+   [
+    "IndieWire",
+    "29 Dec",
+    "https://www.indiewire.com/news/general-news/congress-summons-ai-leaders-safety-impact-on-hollywood-1235239931/",
+    "Congress Is Summoning AI Leaders to Talk Safety — When Will It Have an Impact on Hollywood?"
+   ],
+   [
+    "Slashdot",
+    "29 Dec",
+    "https://yro.slashdot.org/story/26/12/29/2058230/congress-summons-five-tech-ceos-to-testify-on-ai-safety?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+    "Congress Summons Five Tech CEOs To Testify on AI Safety"
+   ],
+   [
+    "The New York Times",
+    "29 Dec",
+    "https://www.nytimes.com/2026/12/29/technology/musk-altman-zuckerberg-congress-ai-safety.html",
+    "Musk, Altman, Zuckerberg and Others to Testify in Congress on A.I. Safety"
+   ],
+   [
+    "The Journal",
+    "29 Dec",
+    "https://www.thejournal.ie/tech-executives-to-face-us-congress-ai-hearing-7271186-Dec2026/",
+    "Elon Musk, Mark Zuckerberg and Sam Altman among tech executives to face US Congress AI hearing"
+   ],
+   [
+    "CNBC",
+    "29 Dec",
+    "https://www.cnbc.com/2026/12/29/house-democrats-ai-hearing-musk-altman-zuckerberg.html",
+    "House Democrats call Musk, Amodei, Altman, Zuckerberg to testify in February"
+   ],
+   [
+    "Newstalk ZB",
+    "30 Dec",
+    "https://www.newstalkzb.co.nz/news/world/musk-zuckerberg-altman-to-face-us-congress-ai-hearing/",
+    "Musk, Zuckerberg, Altman to face US Congress AI hearing"
+   ],
+   [
+    "Livemint",
+    "30 Dec",
+    "https://www.livemint.com/companies/news/elon-musk-mark-zuckerberg-sam-altman-among-tech-ceos-to-testify-before-democrat-controlled-congress-on-ai-11798593810361.html",
+    "Elon Musk, Mark Zuckerberg, Sam Altman among tech CEOs to testify before Democrat-controlled Congress on AI"
+   ],
+   [
+    "SiliconANGLE",
+    "30 Dec",
+    "https://siliconangle.com/2026/12/29/congress-calls-on-top-tech-ceos-to-testify-on-ai-regulation/",
+    "Congress calls on top tech CEOs to testify on AI regulation"
+   ],
+   [
+    "Phys.org",
+    "30 Dec",
+    "https://techxplore.com/news/2026-12-musk-zuckerberg-altman-congress-ai.html",
+    "Musk, Zuckerberg, Altman to face US Congress AI hearing"
+   ],
+   [
+    "Mashable",
+    "30 Dec",
+    "https://mashable.com/tech/elon-musk-sam-altman-zuckerberg-congress-ai-regulation-hearing",
+    "Elon Musk, Sam Altman, and Mark Zuckerberg are headed to Congress over AI regulation"
+   ]
+  ],
+  "president-trump-notifies-congress-u-airstrikes-cuba": [
+   [
+    "The West Australian",
+    "30 Dec",
+    "https://thewest.com.au/news/conflict/pandoras-box-china-joins-global-rebuke-of-us-strike-c-23354291",
+    "Trump tells Congress of 'limited, measured' strikes"
+   ],
+   [
+    "The Hill",
+    "30 Dec",
+    "https://thehill.com/homenews/administration/6308505-donald-trump-war-power-formal-notification-cuba-strikes-congress/",
+    "Trump formally informs Congress of Cuba strikes"
+   ],
+   [
+    "Washington Examiner",
+    "30 Dec",
+    "https://www.washingtonexaminer.com/news/white-house/4848234/trump-informs-congress-cuba-strikes/",
+    "Trump formally informs Congress of Cuba strikes in letter to Grassley"
+   ],
+   [
+    "KSTP-TV",
+    "30 Dec",
+    "https://kstp.com/politics/trump-has-formally-notified-congress-of-cuba-strikes-calls-attack-limited-measured-planned/",
+    "Trump has formally notified Congress of Cuba strikes, calls attack ‘limited, measured, planned’"
+   ],
+   [
+    "Hindustan Times",
+    "30 Dec",
+    "https://www.hindustantimes.com/world-news/us-news/trump-formally-notifies-congress-of-cuba-strikes-says-attack-targeted-drone-facility-to-protect-us-interests-101798665744063.html",
+    "Trump formally notifies Congress of Cuba strikes, says attack targeted drone facility to protect US interests"
+   ],
+   [
+    "WFLA - Tampa Bay",
+    "31 Dec",
+    "https://www.wfla.com/news/national/trump-has-formally-notified-congress-of-cuba-strikes-calls-attack-limited-measured-planned/",
+    "Trump has formally notified Congress of Cuba strikes, calls attack 'limited, measured, planned'"
+   ],
+   [
+    "PBS NewsHour",
+    "31 Dec",
+    "https://www.pbs.org/newshour/politics/trump-calls-cuba-strikes-limited-measured-planned-in-formal-notification-to-congress",
+    "Trump calls Cuba strikes 'limited, measured, planned' in formal notification to Congress"
+   ],
+   [
+    "The Hindu",
+    "31 Dec",
+    "https://www.thehindu.com/news/international/trump-has-formally-notified-congress-of-cuba-strikes-calls-attack-limited-measured-planned/article71874357.ece",
+    "Trump has formally notified Congress of Cuba strikes; calls attack ‘limited, measured, planned’"
+   ],
+   [
+    "The Age",
+    "31 Dec",
+    "https://www.theage.com.au/world/north-america/trump-formally-notifies-congress-of-cuba-strikes-calls-attack-limited-measured-planned-20261231-p61pj6.html?ref=rss&utm_medium=rss&utm_source=rss_feed",
+    "Trump formally notifies Congress of Cuba strikes, calls attack ‘limited, measured, planned’"
+   ],
+   [
+    "NDTV",
+    "31 Dec",
+    "https://www.ndtv.com/world-news/donald-trump-notifies-congress-of-cuba-strikes-calls-attack-limited-planned-12532697#publisher=newsstand",
+    "Trump Notifies Congress Of Cuba Strikes, Calls Attack \"Limited, Planned\""
+   ],
+   [
+    "Washington's Top News (WTOP)",
+    "31 Dec",
+    "https://wtop.com/us-politics/2026/12/trump-has-formally-notified-congress-of-cuba-strikes-calls-attack-limited-measured-planned/",
+    "Trump has formally notified Congress of Cuba strikes, calls attack ‘limited, measured, planned’"
+   ]
+  ],
+  "judge-rejects-google-meta-tiktoks-attempt-block": [
+   [
+    "Techmeme",
+    "30 Dec",
+    "https://www.techmeme.com/261230/p34#a261230p34",
+    "A US federal judge rejects Google, Meta, and TikTok's bid to block a California law limiting addictive features for under-16s set to take effect on January 1 (Jonathan Stempel/Reuters)"
+   ],
+   [
+    "The Next Web",
+    "31 Dec",
+    "https://thenextweb.com/news/california-social-media-law-under-16-feeds-judge",
+    "Judge refuses to block California’s ban on addictive feeds for under-16s"
+   ],
+   [
+    "The New York Times",
+    "31 Dec",
+    "https://www.nytimes.com/2026/12/30/technology/google-meta-tiktok-california-law-judge.html",
+    "Judge Rejects Move by Google, Meta and TikTok to Block California Restrictions"
+   ],
+   [
+    "CNBC",
+    "31 Dec",
+    "https://www.cnbc.com/2026/12/31/judge-rejects-google-meta-tiktok-bid-to-block-california-youth-social-media-law.html",
+    "Judge rejects Google, Meta, TikTok bid to block California youth social media law"
+   ],
+   [
+    "The Guardian",
+    "31 Dec",
+    "https://www.theguardian.com/technology/2026/dec/30/california-social-media-law-meta-google-tiktok",
+    "Judge rejects Google, Meta and TikTok bid to block California youth social media law"
+   ],
+   [
+    "Citizen Free Press",
+    "31 Dec",
+    "https://citizenfreepress.com/breaking/new-california-social-media-law-takes-effect/",
+    "New California social media law takes effect."
+   ],
+   [
+    "Rappler",
+    "31 Dec",
+    "https://www.rappler.com/technology/social-media/us-judge-rejects-google-meta-tiktok-bid-block-california-youth-social-media-law/",
+    "Judge rejects Google, Meta, TikTok bid to block California youth social media law"
+   ],
+   [
+    "Investing.com",
+    "31 Dec",
+    "https://www.investing.com/news/stock-market-news/judge-rejects-google-meta-tiktok-bid-to-block-california-youth-social-media-law-5108249",
+    "Judge rejects Google, Meta, TikTok bid to block California youth social media law"
+   ],
+   [
+    "Hindustan Times",
+    "31 Dec",
+    "https://www.hindustantimes.com/world-news/us-news/judge-rejects-google-meta-tiktok-bid-to-block-california-youth-social-media-law-101798687690591.html",
+    "Judge rejects Google, Meta, TikTok bid to block California youth social media law"
+   ],
+   [
+    "RTÉ News",
+    "31 Dec",
+    "https://www.rte.ie/news/2026/1231/1604377-us-judge-rejects-bid-to-block-youth-social-media-law/",
+    "US judge rejects bid to block youth social media law"
+   ]
+  ],
+  "schumer-denies-el-sayed-foreign-relations-role": [
+   [
+    "The Hill",
+    "29 Dec",
+    "https://thehill.com/homenews/senate/6306501-senate-foreign-relations-no-dem-women/",
+    "Senate Foreign Relations panel loses all Dem women"
+   ],
+   [
+    "Political Wire",
+    "30 Dec",
+    "https://politicalwire.com/2026/12/30/liberals-revolt-after-schumer-hands-fetterman-seat/",
+    "Liberals Revolt After Schumer Hands Fetterman Seat"
+   ],
+   [
+    "Legal Insurrection",
+    "30 Dec",
+    "https://legalinsurrection.com/2026/12/schumer-snubs-el-sayed-chooses-fetterman-for-senate-foreign-relations-committee/?utm_source=rss&utm_medium=rss&utm_campaign=schumer-snubs-el-sayed-chooses-fetterman-for-senate-foreign-relations-committee",
+    "Schumer Snubs El-Sayed, Chooses Fetterman for Senate Foreign Relations Committee"
+   ],
+   [
+    "The Jerusalem Post",
+    "30 Dec",
+    "https://www.jpost.com/american-politics/article-919864",
+    "Israel critic Abdul El-Sayed dealt setback as Schumer leaves him off Senate foreign committee"
+   ],
+   [
+    "BizPac Review",
+    "30 Dec",
+    "https://www.bizpacreview.com/2026/12/30/schumer-gives-fetterman-a-foreign-policy-seat-and-the-left-melts-down-1673525/",
+    "Schumer gives Fetterman a foreign policy seat, and the left melts down"
+   ],
+   [
+    "We Got This Covered",
+    "30 Dec",
+    "https://wegotthiscovered.com/news/chuck-schumer-lambasted-for-handing-john-fetterman-a-spot-on-senate-foreign-relations-committee-youve-given-the-republicans-a-democratic-seat/",
+    "Chuck Schumer lambasted for handing John Fetterman a spot on Senate Foreign Relations Committee: ‘You’ve given the Republicans a Democratic seat’"
+   ],
+   [
+    "Al Jazeera English",
+    "30 Dec",
+    "https://www.aljazeera.com/news/2026/12/30/a-sad-sick-joke-schumer-picks-pro-israel-fetterman-for-top-senate-panel?traffic_source=rss",
+    "‘A sad, sick joke’: Schumer picks pro-Israel Fetterman for top Senate panel"
+   ],
+   [
+    "Middle East Eye",
+    "30 Dec",
+    "https://www.middleeasteye.net/news/us-senate-staunch-pro-israel-anti-iran-hawk-john-fetterman-lands-critical-foreign-policy-role",
+    "US Senate: Pro-Israel hawk John Fetterman lands critical foreign policy role"
+   ],
+   [
+    "Jewish News Syndicate",
+    "30 Dec",
+    "https://www.jns.org/news/u-s-news/schumer-denies-el-sayed-foreign-relations-role-gives-spot-on-panel-to-fetterman",
+    "Schumer denies El-Sayed foreign relations role, gives spot on panel to Fetterman"
+   ]
+  ],
+  "medicare-faces-uncertain-2028-fate-among-democrats": [
+   [
+    "Citizen Free Press",
+    "29 Dec",
+    "https://citizenfreepress.com/breaking/perp-behind-3-billion-medicare-fraud-caught/",
+    "$3 billion Medicare fraudster pleads guilty — we found his photo."
+   ],
+   [
+    "WTVT - Fox 13 - Tampa Bay",
+    "29 Dec",
+    "https://www.fox13news.com/news/medicare-expansion-democrats-weigh-lowering-eligibility-age-60-public-option-single-payer-plans",
+    "Medicare expansion: Democrats weigh lowering eligibility age to 60, public option and single-payer plans"
+   ],
+   [
+    "Axios",
+    "30 Dec",
+    "https://www.axios.com/2026/12/30/medicare-for-all-democrats-2028-presidential-primary",
+    "Medicare for All faces an uncertain 2028 fate among Democrats"
+   ],
+   [
+    "Political Wire",
+    "30 Dec",
+    "https://politicalwire.com/2026/12/30/medicare-for-all-faces-an-uncertain-2028-fate/",
+    "Medicare for All Faces an Uncertain 2028 Fate"
+   ],
+   [
+    "Money Crashers",
+    "30 Dec",
+    "https://www.moneycrashers.com/original-medicare-or-advantage/",
+    "Medicare Has Four Parts but One Big Choice – Original or Advantage at 65"
+   ],
+   [
+    "Breitbart",
+    "30 Dec",
+    "https://www.breitbart.com/politics/2026/12/30/democrat-led-congress-will-push-medicare-for-all-in-new-year/",
+    "Democrat-Led Congress Will Push Medicare for All in New Year"
+   ]
+  ],
+  "humanity-faces-greatest-challenge-superintelligence-looms-warns": [
+   [
+    "The Express Tribune",
+    "30 Dec",
+    "https://tribune.com.pk/story/2648097/humanity-faces-its-greatest-challenge-as-superintelligence-looms-warns-microsoft-ai-chief",
+    "Humanity faces its greatest challenge as superintelligence looms, warns Microsoft AI chief"
+   ],
+   [
+    "The Guardian",
+    "30 Dec",
+    "https://www.theguardian.com/technology/2026/dec/30/ai-will-bring-magical-medical-advances-in-2027-but-humans-risk-of-losing-control-mustafa-suleyman",
+    "AI will bring ‘magical’ medical advances in 2027 but humans run risk of losing control, says expert"
+   ],
+   [
+    "End Time Headlines",
+    "30 Dec",
+    "https://endtimeheadlines.org/2026/12/microsoft-chief-warns-ai-could-develop-into-alien-intelligence-by-end-of-2027/",
+    "Microsoft Chief Warns AI Could Develop Into ‘Alien Intelligence’ by End of 2027"
+   ],
+   [
+    "The Straits Times",
+    "30 Dec",
+    "https://www.straitstimes.com/world/united-states/microsoft-ai-chief-predicts-major-rogue-ai-incident-medical-breakthroughs-in-2027",
+    "Microsoft AI chief predicts major rogue AI incident, medical breakthroughs in 2027"
+   ],
+   [
+    "Hindustan Times",
+    "31 Dec",
+    "https://www.hindustantimes.com/world-news/us-news/ai-could-become-smarter-than-humans-in-2027-microsoft-ai-chief-warns-of-safety-risks-101798676505559.html",
+    "AI could become smarter than humans in 2027, Microsoft AI chief warns of safety risks"
+   ]
+  ],
+  "iran-oil-tankers-explode-strait-hormuz": [
+   [
+    "The Express Tribune",
+    "30 Dec",
+    "https://tribune.com.pk/story/2648098/irans-revolutionary-guard-navy-says-2-tankers-caught-fire-in-strait-of-hormuz",
+    "Iran’s Revolutionary Guard Navy says 2 tankers caught fire in Strait of Hormuz"
+   ],
+   [
+    "Oilprice.com",
+    "30 Dec",
+    "https://oilprice.com/Latest-Energy-News/World-News/Iran-Says-Two-More-Oil-Tankers-Explode-Near-the-Strait-of-Hormuz.html",
+    "Iran Says Two More Oil Tankers Explode Near the Strait of Hormuz"
+   ],
+   [
+    "Al-Monitor",
+    "30 Dec",
+    "https://www.al-monitor.com/originals/2026/12/us-iran-war-hormuz-turmoil-opec-fractures-2026-review",
+    "US-Iran war, Hormuz turmoil, OPEC fractures: 2026 in review"
+   ],
+   [
+    "Al Jazeera English",
+    "31 Dec",
+    "https://www.aljazeera.com/news/liveblog/2026/12/31/iran-war-live-more-tankers-catch-fire-after-hitting-strait-of-hormuz-mines?traffic_source=rss",
+    "Iran war live: Trump weighs new strikes; more Hormuz tankers ablaze"
+   ],
+   [
+    "Investing.com",
+    "31 Dec",
+    "https://www.investing.com/news/economy-news/trump-weighs-fresh-iran-strikes-as-hormuz-tensions-threaten-escalation--report-5108429",
+    "Trump weighs fresh Iran strikes as Hormuz tensions threaten escalation - report"
+   ]
+  ],
+  "coinbase-deposit-bug-led-87-5-million": [
+   [
+    "Decrypt",
+    "29 Dec",
+    "https://decrypt.co/385765/coinbase-hacker-19-months-preparations-estimates-loss",
+    "Coinbase Hacker Prepped for 19 Months, Stole $87 Million, Analysts Say"
+   ],
+   [
+    "Cointelegraph",
+    "30 Dec",
+    "https://cointelegraph.com/news/coinbase-confirms-875m-loss-from-christmas-day-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "Coinbase confirms $87.5M loss from Christmas Day exploit"
+   ],
+   [
+    "BleepingComputer",
+    "30 Dec",
+    "https://www.bleepingcomputer.com/news/security/coinbase-says-december-crypto-theft-didnt-affect-customers/",
+    "Coinbase says Christmas Day hack didn't affect customer funds"
+   ],
+   [
+    "News - Cryptonews",
+    "30 Dec",
+    "https://cryptonews.com/news/coinbase-87-5-million-solana-deposit-exploit/",
+    "Coinbase puts Christmas exploit loss at $87.5M, says attacker also tested other exchanges"
+   ],
+   [
+    "The Information",
+    "30 Dec",
+    "https://www.theinformation.com/briefings/coinbase-says-deposit-bug-led-87-5-million-corporate-fund-loss",
+    "Coinbase Says Deposit Bug Led to $87.5 Million Corporate Fund Loss"
+   ],
+   [
+    "Techmeme",
+    "30 Dec",
+    "https://www.techmeme.com/261230/p33#a261230p33",
+    "Coinbase says an attacker stole ~$87.5M of its corporate funds on December 25 via a flaw in how it credits Solana deposits after testing the method for months (Stephen Alpher/CoinDesk)"
+   ]
+  ],
+  "maths-grand-unified-theory-partly-solved": [
+   [
+    "Scientific American",
+    "29 Dec",
+    "https://www.scientificamerican.com/article/was-maths-grand-unified-theory-just-solved-by-ai/",
+    "Was math’s ‘grand unified theory’ just solved by AI?"
+   ],
+   [
+    "The Decoder",
+    "29 Dec",
+    "https://the-decoder.com/someone-may-have-proved-part-of-the-grand-unified-theory-of-mathematics-with-ai/",
+    "Someone may have proved part of the \"grand unified theory of mathematics\" with AI"
+   ],
+   [
+    "SiliconANGLE",
+    "29 Dec",
+    "https://siliconangle.com/2026/12/29/ai-assisted-proof-claims-to-settle-part-of-maths-grand-unified-theory-the-langlands-program/",
+    "AI-assisted proof claims to settle part of math’s grand unified theory, the Langlands program"
+   ],
+   [
+    "Mashable",
+    "29 Dec",
+    "https://mashable.com/tech/grand-unified-theory-mathematics-uploaded-github-anonymously-ai",
+    "Was a grand unified theory of mathematics just anonymously uploaded to GitHub?"
+   ],
+   [
+    "Citizen Free Press",
+    "30 Dec",
+    "https://citizenfreepress.com/breaking/grand-unified-theory-of-math-partly-solved-thanks-to-ai/",
+    "‘Grand unified theory’ of math (partly) solved thanks to AI."
+   ],
+   [
+    "Slashdot",
+    "30 Dec",
+    "https://science.slashdot.org/story/26/12/30/049225/maths-grand-unified-theory-may-be-partly-solved?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+    "Math's 'Grand Unified Theory' May Be Partly Solved"
+   ]
+  ],
+  "pope-urges-urgent-talks-between-cuba-affirms": [
+   [
+    "7NEWS",
+    "29 Dec",
+    "https://7news.com.au/news/religion-and-belief/holy-chow-pope-leo-welcomes-new-puppy-into-his-household-c-23350886",
+    "Pope Leo welcomes new puppy into his household but makes important distinction about pet"
+   ],
+   [
+    "CityNews Halifax",
+    "30 Dec",
+    "https://halifax.citynews.ca/2026/12/30/pope-urges-urgent-talks-between-us-and-cuba-and-affirms-respect-of-cuban-sovereignty/",
+    "Pope urges urgent talks between US and Cuba and affirms respect of Cuban sovereignty"
+   ],
+   [
+    "CityNews Ottawa",
+    "30 Dec",
+    "https://ottawa.citynews.ca/2026/12/30/pope-urges-urgent-talks-between-us-and-cuba-and-affirms-respect-of-cuban-sovereignty/",
+    "Pope urges urgent talks between US and Cuba and affirms respect of Cuban sovereignty"
+   ],
+   [
+    "Rappler",
+    "30 Dec",
+    "https://www.rappler.com/world/global-affairs/pope-leo-calls-sincere-constructive-united-states-cuba-talks/",
+    "Pope Leo calls for ‘sincere and constructive’ US-Cuba talks after airstrikes"
+   ],
+   [
+    "Breitbart",
+    "30 Dec",
+    "https://www.breitbart.com/politics/2026/12/30/pope-leo-xiv-urges-u-s-and-cuba-to-engage-in-sincere-and-constructive-dialogue/",
+    "Pope Leo XIV Urges U.S. and Cuba to 'Engage in Sincere and Constructive Dialogue'"
+   ],
+   [
+    "Washington Post",
+    "30 Dec",
+    "https://www.washingtonpost.com/world/2026/12/30/pope-leo-calls-dialogue-following-us-strikes-cuba/",
+    "Pope Leo cautions against steps that could worsen hardships of Cuban people"
+   ],
+   [
+    "Forbes",
+    "30 Dec",
+    "https://www.forbes.com/sites/maryroeloffs/2026/12/30/pope-leo-says-conflict-with-america-will-worsen-life-for-cubans/",
+    "Pope Leo Says Conflict With America Will ‘Worsen’ Life For Cubans"
+   ],
+   [
+    "The Hill",
+    "30 Dec",
+    "https://thehill.com/policy/international/6308473-pope-leo-peace-trump-cuba-strikes/",
+    "Pope calls for US-Cuba peace talks, respect for Cuba sovereignty"
+   ],
+   [
+    "Fox News",
+    "30 Dec",
+    "https://www.foxnews.com/world/pope-faces-backlash-over-cuba-remarks-critics-spotlight-slaughtered-christians",
+    "Pope faces backlash over Cuba remarks as critics spotlight slaughtered Christians"
+   ],
+   [
+    "WGN News",
+    "30 Dec",
+    "https://wgntv.com/news/pope-leo/ap-pope-urges-urgent-talks-between-us-and-cuba-and-affirms-respect-of-cuban-sovereignty/",
+    "Pope calls for urgent US-Cuba talks and respect for Cuban sovereignty"
+   ],
+   [
+    "CBS News",
+    "31 Dec",
+    "https://www.cbsnews.com/news/pope-leo-cuba-u-s-talks/",
+    "Pope calls for talks between Cuba and U.S."
+   ],
+   [
+    "Off The Press",
+    "31 Dec",
+    "https://offthepress.com/r/201055?c=rss",
+    "Pope calls for talks between Cuba and U.S. after American airstrikes"
+   ]
+  ],
+  "spacex-plans-lunarlink-satellite-network-around-moon": [
+   [
+    "The Wall Street Journal",
+    "29 Dec",
+    "https://www.wsj.com/tech/spacex-applies-to-launch-moon-connectivity-service-lunarlink-5beec902?mod=pls_whats_news_us_business_f",
+    "SpaceX Applies to Launch Moon Connectivity Service Lunarlink"
+   ],
+   [
+    "The Globe and Mail",
+    "29 Dec",
+    "https://www.theglobeandmail.com/business/article-spacex-seeks-us-approval-for-lunarlink-satellite-network-around-moon/",
+    "SpaceX seeks U.S. approval for Lunarlink satellite network around moon"
+   ],
+   [
+    "Mashable",
+    "29 Dec",
+    "https://mashable.com/science/spacex-moon-satellite-communications",
+    "SpaceX seeks approval for Lunarlink, a 605-satellite constellation for upcoming moon missions"
+   ],
+   [
+    "SiliconANGLE",
+    "30 Dec",
+    "https://siliconangle.com/2026/12/29/spacex-seeks-regulatory-approval-for-new-lunar-satellite-constellation/",
+    "SpaceX seeks regulatory approval for new lunar satellite constellation"
+   ],
+   [
+    "The Information",
+    "30 Dec",
+    "https://www.theinformation.com/briefings/spacex-seeks-fcc-approval-605-satellite-moon-network",
+    "SpaceX Seeks FCC Approval for 605-Satellite Moon Network"
+   ],
+   [
+    "Slashdot",
+    "30 Dec",
+    "https://science.slashdot.org/story/26/12/30/0713256/spacex-plans-lunarlink-satellite-network-around-moon?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+    "SpaceX Plans 'Lunarlink' Satellite Network Around Moon"
+   ]
+  ],
+  "uae-orders-trial-flydubai-co-pilot-suicide": [
+   [
+    "The Express Tribune",
+    "30 Dec",
+    "https://tribune.com.pk/story/2648147/uae-orders-trial-of-flydubai-co-pilot-over-suicide-crash-plan-in-israel",
+    "UAE orders trial of flydubai co-pilot over suicide crash plan in Israel"
+   ],
+   [
+    "Haaretz",
+    "30 Dec",
+    "https://www.haaretz.com/israel-news/israel-security/2026-12-30/ty-article/flydubai-co-pilot-faces-terror-charges-over-plot-to-crash-plane-into-ben-gurion/000001a2-c63b-da8c-a9e3-deff26840000",
+    "Flydubai co-pilot faces terror charges over plot to crash plane into Israeli airport"
+   ],
+   [
+    "Hindustan Times",
+    "30 Dec",
+    "https://www.hindustantimes.com/world-news/flydubai-co-pilot-to-stand-trial-in-uae-over-alleged-plot-to-crash-plane-in-israel-101798622063865.html",
+    "UAE orders trial of Omani flydubai co-pilot on hijacking, attempted murder charges"
+   ],
+   [
+    "Financial Times",
+    "30 Dec",
+    "https://www.ft.com/content/47c1b68c-7286-4cff-a08e-fda5ed9de386?syn-25a6b1a6=1",
+    "UAE to try Flydubai co-pilot for terrorism"
+   ],
+   [
+    "Jewish News Syndicate",
+    "30 Dec",
+    "https://www.jns.org/news/israel-news/israel-welcomes-uae-decision-to-put-flydubai-co-pilot-on-trial",
+    "Israel welcomes UAE decision to put flydubai co-pilot on trial"
+   ],
+   [
+    "The New York Times",
+    "30 Dec",
+    "https://www.nytimes.com/2026/12/30/world/middleeast/flydubai-pilot-israel-terrorism-charges.html",
+    "FlyDubai Pilot Faces Trial on Terrorism Charges for Attack in Flight to Tel Aviv"
+   ]
+  ],
+  "google-discontinues-camera-coach-pixel-phones-due": [
+   [
+    "9to5Google",
+    "29 Dec",
+    "https://9to5google.com/2026/12/29/pixel-watch-5-long-term-review-maybe-this-aint-for-me-anymore-video/",
+    "Pixel Watch 5 long-term review: Maybe this ain’t for me anymore [Video]"
+   ],
+   [
+    "Android Authority",
+    "29 Dec",
+    "https://www.androidauthority.com/google-killing-camera-coach-pixel-phones-3750531/",
+    "Google is killing Camera Coach on Pixel phones because not enough people used it"
+   ],
+   [
+    "Digital Trends",
+    "30 Dec",
+    "https://www.digitaltrends.com/phones/google-is-killing-camera-coach-on-pixel-phones-just-a-year-after-its-debut/",
+    "Google is killing Camera Coach on Pixel phones just a year after its debut"
+   ],
+   [
+    "The Verge",
+    "30 Dec",
+    "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
+    "Google pulls yet another Pixel AI feature that it hyped at launch"
+   ],
+   [
+    "ZDNET",
+    "30 Dec",
+    "https://www.zdnet.com/tech/7-underrated-pixel-features-i-swear-by-after-a-decade-with-googles-phones/",
+    "7 underrated Pixel features I swear by – after a decade with Google’s phones"
+   ],
+   [
+    "Mashable",
+    "30 Dec",
+    "https://mashable.com/tech/google-ai-pixel-camera-coach-shut-down-jan-31",
+    "Goodbye Camera Coach: Google kills a signature AI feature on Pixel phones due to lack of use"
+   ],
+   [
+    "Gizmodo",
+    "30 Dec",
+    "https://gizmodo.com/pixel-camera-coach-feature-2000858846",
+    "Another Google AI Pixel Feature Bites the Dust"
+   ]
+  ]
+ },
+ "META": {
+  "editionId": "2026-12-31",
+  "dateLabel": "Thursday 31 December 2026",
+  "range": "29–31 Dec",
+  "rangeLong": "29–31 December 2026",
+  "lastRun": "31 Dec 2026, 07:04",
+  "digest": [
+   "Staff at Epstein’s New Mexico ranch saw young women but no red flags, report says (CityNews Edmonton)",
+   "Russia and Ukraine complete large prisoner swap ahead of New Year ceasefire (Fox News)",
+   "Trump Considers New Military Action Against Iran (Dawn)",
+   "Amodei, Altman, Musk and Zuckerberg to testify to Congress at a Feb. 9 hearing on AI (Axios)"
+  ],
+  "generated": "automatic",
+  "articlePolicy": "source-based-v1",
+  "writer": "local-qwen"
+ },
+ "LEGACY_IDS": {}
+}
