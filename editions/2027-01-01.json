@@ -1,0 +1,1931 @@
+{
+ "TOPICS": [
+  {
+   "id": "uk",
+   "label": "UK"
+  },
+  {
+   "id": "world",
+   "label": "World"
+  },
+  {
+   "id": "science",
+   "label": "Science"
+  },
+  {
+   "id": "tech",
+   "label": "Tech"
+  },
+  {
+   "id": "business",
+   "label": "Business"
+  },
+  {
+   "id": "finance",
+   "label": "Finance"
+  }
+ ],
+ "CATS": {
+  "uk": {
+   "label": "UK news",
+   "topic": "uk"
+  },
+  "world": {
+   "label": "World news",
+   "topic": "world"
+  },
+  "science": {
+   "label": "Science",
+   "topic": "science"
+  },
+  "tech": {
+   "label": "Tech",
+   "topic": "tech"
+  },
+  "business": {
+   "label": "Business",
+   "topic": "business"
+  }
+ },
+ "CATALOG": [
+  [
+   "telegraph",
+   "The Telegraph",
+   "uk",
+   true
+  ],
+  [
+   "bbc",
+   "BBC News",
+   "uk",
+   false
+  ],
+  [
+   "guardian",
+   "The Guardian",
+   "uk",
+   false
+  ],
+  [
+   "times",
+   "The Times",
+   "uk",
+   true
+  ],
+  [
+   "independent",
+   "The Independent",
+   "uk",
+   false
+  ],
+  [
+   "sky",
+   "Sky News",
+   "uk",
+   false
+  ],
+  [
+   "reuters",
+   "Reuters",
+   "world",
+   false
+  ],
+  [
+   "ap",
+   "Associated Press",
+   "world",
+   false
+  ],
+  [
+   "nyt",
+   "The New York Times",
+   "world",
+   true
+  ],
+  [
+   "politico",
+   "Politico Europe",
+   "world",
+   false
+  ],
+  [
+   "economist",
+   "The Economist",
+   "business",
+   true
+  ],
+  [
+   "ft",
+   "Financial Times",
+   "business",
+   true
+  ],
+  [
+   "bloomberg",
+   "Bloomberg",
+   "business",
+   true
+  ],
+  [
+   "wsj",
+   "The Wall Street Journal",
+   "business",
+   true
+  ],
+  [
+   "newscientist",
+   "New Scientist",
+   "science",
+   true
+  ],
+  [
+   "naturenews",
+   "Nature News",
+   "science",
+   false
+  ],
+  [
+   "stat",
+   "STAT",
+   "science",
+   false
+  ],
+  [
+   "ars",
+   "Ars Technica",
+   "tech",
+   false
+  ],
+  [
+   "verge",
+   "The Verge",
+   "tech",
+   false
+  ],
+  [
+   "wired",
+   "Wired",
+   "tech",
+   true
+  ]
+ ],
+ "LEAN": {
+  "L": [
+   "Left",
+   "Left"
+  ],
+  "LL": [
+   "Lean left",
+   "Left-Center"
+  ],
+  "C": [
+   "Centre",
+   "Least Biased"
+  ],
+  "LR": [
+   "Lean right",
+   "Right-Center"
+  ],
+  "R": [
+   "Right",
+   "Right"
+  ],
+  "S": [
+   "Science",
+   "Pro-Science (not rated left–right)"
+  ],
+  "P": [
+   "Primary",
+   "Primary source, not a news outlet"
+  ],
+  "NR": [
+   "Unrated",
+   "No Media Bias/Fact Check rating found"
+  ],
+  "NC": [
+   "Unchecked",
+   "Rating not looked up yet"
+  ]
+ },
+ "FOLLOWED": [
+  {
+   "name": "BBC News",
+   "topic": "uk"
+  },
+  {
+   "name": "The Guardian",
+   "topic": "uk"
+  },
+  {
+   "name": "Sky News",
+   "topic": "uk"
+  },
+  {
+   "name": "The Telegraph",
+   "topic": "uk"
+  },
+  {
+   "name": "Daily Mail",
+   "topic": "uk"
+  },
+  {
+   "name": "ITV News",
+   "topic": "uk"
+  },
+  {
+   "name": "RTÉ News",
+   "topic": "uk"
+  },
+  {
+   "name": "Financial Times",
+   "topic": "finance"
+  },
+  {
+   "name": "The Economist",
+   "topic": "finance"
+  },
+  {
+   "name": "CNBC",
+   "topic": "finance"
+  },
+  {
+   "name": "City AM",
+   "topic": "finance"
+  },
+  {
+   "name": "The New York Times",
+   "topic": "world"
+  },
+  {
+   "name": "NPR",
+   "topic": "world"
+  },
+  {
+   "name": "Fox News",
+   "topic": "world"
+  },
+  {
+   "name": "Al Jazeera English",
+   "topic": "world"
+  },
+  {
+   "name": "France 24",
+   "topic": "world"
+  },
+  {
+   "name": "DW News",
+   "topic": "world"
+  },
+  {
+   "name": "Politico Europe",
+   "topic": "world"
+  },
+  {
+   "name": "Euronews",
+   "topic": "world"
+  },
+  {
+   "name": "South China Morning Post",
+   "topic": "world"
+  },
+  {
+   "name": "Nature News",
+   "topic": "science"
+  },
+  {
+   "name": "New Scientist",
+   "topic": "science"
+  },
+  {
+   "name": "ScienceDaily",
+   "topic": "science"
+  },
+  {
+   "name": "TechCrunch",
+   "topic": "tech"
+  },
+  {
+   "name": "The Verge",
+   "topic": "tech"
+  },
+  {
+   "name": "Ars Technica",
+   "topic": "tech"
+  }
+ ],
+ "STORIES": [
+  {
+   "id": "dozens-feared-dead-avalanche-buries-kashmir-village",
+   "topic": "world",
+   "source": "The Guardian",
+   "time": "31 Dec",
+   "url": "https://www.theguardian.com/world/2026/dec/31/people-dead-in-kashmir-avalanche-gg-sheikh-heaviest-snowfall-in-decades",
+   "headline": "Dozens feared dead after avalanche ‘buries’ Kashmir village",
+   "summary": "Rescue teams in Indian-administered Kashmir have recovered 28 bodies after a massive avalanche buried a village, amid the worst winter storm in decades.",
+   "points": [],
+   "publishedLabel": "31 Dec 2026",
+   "article": [
+    "Rescue teams in Indian-administered Kashmir have recovered 28 bodies after a massive avalanche buried a village, amid the worst winter storm in decades.",
+    "Recovery efforts were hampered by harsh weather, as reported by the science and technology minister Jitendra Singh. Kashmir Chief Minister Omar Abdullah confirmed the avalanche hit the GG Sheikh village in the Gurez Valley after prolonged snowfall in the Himalayas. The exact timing of the avalanche remains unclear, though rescue operations have been launched and relief coordination is underway."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2027-01-01T20:02:02+00:00",
+   "articleSources": [
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/world/2026/dec/31/people-dead-in-kashmir-avalanche-gg-sheikh-heaviest-snowfall-in-decades"
+    },
+    {
+     "name": "CityNews - Winnipeg",
+     "url": "https://winnipeg.citynews.ca/2026/12/31/at-least-65-people-killed-by-avalanche-in-himalayan-village-in-kashmir/"
+    }
+   ],
+   "location": {
+    "label": "New Delhi, India",
+    "shortLabel": "India",
+    "lat": 28.6139,
+    "lng": 77.209
+   },
+   "image": "https://i.guim.co.uk/img/media/99c669f02dd40a8a3fce90d936d6cefa6da7a104/696_0_2498_2000/master/2498.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=37d476327aada072bfb365cbfb355642",
+   "imageAlt": "Dozens feared dead after avalanche ‘buries’ Kashmir village",
+   "imageCredit": "The Guardian"
+  },
+  {
+   "id": "storm-batters-california-drenching-rains-blizzard-mountains",
+   "topic": "world",
+   "source": "Washington's Top News (WTOP)",
+   "time": "1 Jan",
+   "url": "https://wtop.com/national/2027/01/new-year-starts-in-california-with-more-drenching-rains-and-blizzard-conditions-in-the-mountains/",
+   "headline": "New Year’s storm batters California with more drenching rains and a blizzard in the mountains",
+   "summary": "Wind gusts of up to 60 mph were expected along the coastal Southern California coast, with flash flooding still a significant risk in the afternoon.",
+   "points": [],
+   "publishedLabel": "1 Jan 2027",
+   "article": [
+    "Wind gusts of up to 60 mph were expected along the coastal Southern California coast, with flash flooding still a significant risk in the afternoon. Los Angeles Mayor Nithya Raman advised residents to avoid travel unless absolutely necessary during a news conference.",
+    "Torrential rains caused street flooding and mudslides in southern California, with Los Angeles residents expecting up to 25 centimeters of rain, reaching 41 centimeters at higher elevations. The National Weather Service confirmed tornado-strength winds occurred in Altadena, northeast of Los Angeles, on Thursday, according to Caitlin Brown."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2027-01-01T20:12:33+00:00",
+   "articleSources": [
+    {
+     "name": "Washington's Top News (WTOP)",
+     "url": "https://wtop.com/national/2027/01/new-year-starts-in-california-with-more-drenching-rains-and-blizzard-conditions-in-the-mountains/"
+    },
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/en/powerful-storm-batters-california"
+    }
+   ],
+   "location": {
+    "label": "San Francisco Bay Area, USA",
+    "shortLabel": "California",
+    "lat": 37.4419,
+    "lng": -122.143
+   },
+   "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/df2e/live/02b13f50-0497-11f2-857b-116d6e26972c.jpg",
+   "imageAlt": "Split screen of a car submerged in brown water and a road disappearing into flood waters.",
+   "imageCredit": "BBC News"
+  },
+  {
+   "id": "intel-agencies-brief-congress-provide-evidence-cuba",
+   "topic": "world",
+   "source": "MyNorthwest",
+   "time": "1 Jan",
+   "url": "https://mynorthwest.com/national/us-intel-agencies-brief-congress-but-provide-no-evidence-cuba-was-planning-an-imminent-drone-attack/4317805",
+   "headline": "US intel agencies brief Congress but provide no evidence Cuba was planning an imminent drone attack",
+   "summary": "U.S. intelligence agencies told Congress that Cuba has ramped up drone development in response to U.S. military threats, but offered no evidence of an imminent attack.",
+   "points": [],
+   "publishedLabel": "1 Jan 2027",
+   "article": [
+    "U.S. intelligence agencies told Congress that Cuba has ramped up drone development in response to U.S. military threats, but offered no evidence of an imminent attack. Cuban officials reportedly urgently sought UAVs from another nation in early 2026, possibly in reaction to the U.S. capture of Nicolás Maduro, according to a letter from U.S. intelligence leaders. Cuba denies possessing weapons that threaten the U.S., and President Díaz-Canel labeled the U.S. strike an 'international crime,' while intelligence noted Cuba's interest in replicating drone warfare seen in Ukraine and the Middle East.",
+    "The letter, sent days after the U.S. strike in Havana, addresses Democratic criticism and asserts that Cuba’s growing unmanned systems could threaten U.S. interests if Cuban leaders perceive their power at risk."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2027-01-01T20:14:01+00:00",
+   "articleSources": [
+    {
+     "name": "MyNorthwest",
+     "url": "https://mynorthwest.com/national/us-intel-agencies-brief-congress-but-provide-no-evidence-cuba-was-planning-an-imminent-drone-attack/4317805"
+    },
+    {
+     "name": "Axios",
+     "url": "https://www.axios.com/2027/01/01/us-intelligence-chiefs-warn-cubas-drone-capabilities"
+    }
+   ],
+   "location": {
+    "label": "Kyiv, Ukraine",
+    "shortLabel": "Ukraine",
+    "lat": 50.4501,
+    "lng": 30.5234
+   },
+   "image": "https://image.cnbcfm.com/api/v1/image/108550970-1794574978967-gettyimages-2289251581-_ovi8549.jpeg?v=1794575011&w=1920&h=1080",
+   "imageAlt": "US intel agencies brief Congress but provide no evidence Cuba was planning an imminent drone attack",
+   "imageCredit": "CNBC"
+  },
+  {
+   "id": "trump-signs-law-banning-chinese-cars-u",
+   "topic": "world",
+   "source": "Political Wire",
+   "time": "31 Dec",
+   "url": "https://politicalwire.com/2026/12/31/trump-signs-bill-banning-chinese-cars-from-the-u-s/",
+   "headline": "Trump signs law banning Chinese cars from U.S. market until at least 2042",
+   "summary": "President Trump signed a bill banning Chinese car imports, sales, and manufacturing in the U.S. until at least 2042.",
+   "points": [],
+   "publishedLabel": "31 Dec 2026",
+   "article": [
+    "President Trump signed a bill banning Chinese car imports, sales, and manufacturing in the U.S. until at least 2042. The ban will exclude China, the world’s largest car exporter, from the U.S. auto market, a key global revenue source.",
+    "Trump signed legislation banning Chinese cars from the U.S. market until at least 2042, citing national security and job concerns. The Connected Vehicle Security Act allows the Department of Commerce to extend the ban indefinitely, blocking Chinese vehicles from sale in the U.S. for a generation. Senator Bernie Moreno, a key sponsor, declared the ban 'now the law of the land' and called an end to selling American industry to cheap Chinese goods."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2027-01-01T20:17:52+00:00",
+   "articleSources": [
+    {
+     "name": "Political Wire",
+     "url": "https://politicalwire.com/2026/12/31/trump-signs-bill-banning-chinese-cars-from-the-u-s/"
+    },
+    {
+     "name": "City AM",
+     "url": "https://www.cityam.com/trump-signs-law-banning-chinese-cars-from-us-market-until-at-least-2042/"
+    }
+   ],
+   "location": {
+    "label": "Beijing, China",
+    "shortLabel": "Beijing",
+    "lat": 39.9042,
+    "lng": 116.4074
+   },
+   "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/99bf/live/746fb2e0-04d1-11f2-955a-b9e0d271b841.jpg",
+   "imageAlt": "Aerial view of BYD Seal 06 electric vehicles waiting to be loaded onto ships for export at Yantai Port on 23 July, 2026 in Yantai, Shandong Province of China.",
+   "imageCredit": "BBC News"
+  },
+  {
+   "id": "trump-imposes-15-tariff-refined-copper-imports",
+   "topic": "world",
+   "source": "CityNews Halifax",
+   "time": "31 Dec",
+   "url": "https://halifax.citynews.ca/2026/12/31/trump-imposes-new-15-per-cent-tariff-on-refined-copper-imports-starting-jan-1/",
+   "headline": "Trump imposes 15% tariff on refined copper imports starting January 1",
+   "summary": "U.S. President Donald Trump has announced a new 15% tariff on refined copper imports, effective January 1.",
+   "points": [],
+   "publishedLabel": "31 Dec 2026",
+   "article": [
+    "U.S. President Donald Trump has announced a new 15% tariff on refined copper imports, effective January 1. A presidential proclamation signed Wednesday sets a 15% tariff on refined copper, with potential future increases to 30% annually. The tariff follows Trump’s July 2025 threat to impose 50% duties on certain copper products, excluding refined copper. Canada’s refined copper export industry is heavily impacted, as the U.S. received over 99% of its refined copper exports in 2024.",
+    "Global copper prices rose sharply on Thursday after Trump announced a 15% tariff on refined copper imports late Wednesday. The tariff on a key material for construction and electrification introduces market uncertainty, highlighting the ongoing influence of Trump’s trade policies on global markets."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2027-01-01T20:20:24+00:00",
+   "articleSources": [
+    {
+     "name": "CityNews Halifax",
+     "url": "https://halifax.citynews.ca/2026/12/31/trump-imposes-new-15-per-cent-tariff-on-refined-copper-imports-starting-jan-1/"
+    },
+    {
+     "name": "Political Wire",
+     "url": "https://politicalwire.com/2026/12/31/copper-prices-jump-after-trump-tariff-announcement/"
+    }
+   ],
+   "location": {
+    "label": "London, UK",
+    "shortLabel": "London",
+    "lat": 51.5072,
+    "lng": -0.1276
+   },
+   "image": "https://images.euronews.com/articles/stories/10/05/37/20/1200x675_cmsv2_d44a2b4a-6f36-5d1f-837a-0ffb7fcf541c-10053720.jpg",
+   "imageAlt": "Copper prices surge worldwide as Trump imposes 15% import tariff, raising fears of supply shortages",
+   "imageCredit": "Euronews"
+  },
+  {
+   "id": "much-energy-bill-rise-2027-size-home",
+   "topic": "uk",
+   "source": "The Guardian",
+   "time": "31 Dec",
+   "url": "https://www.theguardian.com/money/2026/nov/18/energy-price-cap-rise-how-to-beat-the-january-hike",
+   "headline": "Energy bills jump: how to switch providers and is it worth it?",
+   "summary": "A 26% increase in energy bills has been implemented across Great Britain, raising annual costs to £2,166 for those on variable tariffs.",
+   "points": [],
+   "publishedLabel": "31 Dec 2026",
+   "article": [
+    "A 26% increase in energy bills has been implemented across Great Britain, raising annual costs to £2,166 for those on variable tariffs. Households on the price cap may save money by switching to a fixed tariff, with potential savings realized if action is taken now.",
+    "Energy bills have surged by 26% in England, Scotland, and Wales for those on variable tariffs following the new price cap's enforcement. The government is offering a £100 payment to about 20 million households, though experts argue for deeper structural reforms in the energy system."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2027-01-01T20:08:15+00:00",
+   "articleSources": [
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/money/2026/nov/18/energy-price-cap-rise-how-to-beat-the-january-hike"
+    },
+    {
+     "name": "Channel 4 News",
+     "url": "https://www.channel4.com/news/energy-bills-rise-for-millions-of-britons"
+    }
+   ],
+   "location": {
+    "label": "Edinburgh, Scotland, UK",
+    "shortLabel": "Edinburgh",
+    "lat": 55.9533,
+    "lng": -3.1883
+   },
+   "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/f288/live/4f7732b0-0549-11f2-b462-6bbda1ac84cb.jpg",
+   "imageAlt": "Woman adjusts central heating",
+   "imageCredit": "BBC News"
+  },
+  {
+   "id": "pope-warns-worship-power-homily",
+   "topic": "world",
+   "source": "Dawn",
+   "time": "1 Jan",
+   "url": "https://www.dawn.com/news/2055215/pope-warns-against-worship-of-power-in-new-year-homily",
+   "headline": "Pope warns against 'worship of power' in New Year homily",
+   "summary": "Pope Leo, the first U.S. pope, delivered a New Year’s Mass in St. Peter’s Basilica, urging people to reject arrogance and work toward healing global divisions.",
+   "points": [],
+   "publishedLabel": "1 Jan 2027",
+   "article": [
+    "Pope Leo, the first U.S. pope, delivered a New Year’s Mass in St. Peter’s Basilica, urging people to reject arrogance and work toward healing global divisions.",
+    "In a Mass at St. Peter’s Basilica, Pope Leo, the first U.S. pope, urged rejection of arrogance and superiority to heal a fractured world. He stated that the world’s profound need for salvation cannot be fulfilled by power worship or technological acceleration. He added that amid rapid change, the global thirst for peace and freedom is intensifying."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2027-01-01T20:23:14+00:00",
+   "articleSources": [
+    {
+     "name": "Dawn",
+     "url": "https://www.dawn.com/news/2055215/pope-warns-against-worship-of-power-in-new-year-homily"
+    },
+    {
+     "name": "Rappler",
+     "url": "https://www.rappler.com/world/global-affairs/pope-leo-warning-worship-power-new-year-homily/"
+    }
+   ],
+   "location": {
+    "label": "Rome, Italy",
+    "shortLabel": "Italy",
+    "lat": 41.9028,
+    "lng": 12.4964
+   },
+   "image": "https://www.aljazeera.com/wp-content/uploads/2027/01/image-1798809944.jpg?resize=1920%2C1080&quality=80",
+   "imageAlt": "Pope Leo warns against ‘worship of power’ in New Year address",
+   "imageCredit": "Al Jazeera English"
+  },
+  {
+   "id": "china-looks-tighten-government-control-ai-draft",
+   "topic": "tech",
+   "source": "Washington Examiner",
+   "time": "1 Jan",
+   "url": "https://www.washingtonexaminer.com/policy/technology/4849694/china-ai-draft-law-extreme-risks/",
+   "headline": "China looks to tighten government control over AI with new draft law",
+   "summary": "China released a draft law on Friday aiming to promote AI while limiting its 'extreme' risks.",
+   "points": [],
+   "publishedLabel": "1 Jan 2027",
+   "article": [
+    "China released a draft law on Friday aiming to promote AI while limiting its 'extreme' risks. While the law allows penalties for AI systems violating safety rules, it grants open-source models legal immunity, a key feature in China’s AI governance.",
+    "China’s draft law would allow Beijing to shut down AI systems that escape control or cause harm, a move seen as a potential step toward a US-China AI safety agreement. The 81-article draft includes provisions to prevent AI from escaping human control, manipulating people, or launching autonomous cyber-attacks and spreading weapons."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2027-01-01T20:09:20+00:00",
+   "articleSources": [
+    {
+     "name": "Washington Examiner",
+     "url": "https://www.washingtonexaminer.com/policy/technology/4849694/china-ai-draft-law-extreme-risks/"
+    },
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/technology/2027/jan/01/china-proposes-law-curb-ai-hope-us-safety-pact"
+    }
+   ],
+   "location": {
+    "label": "Beijing, China",
+    "shortLabel": "Beijing",
+    "lat": 39.9042,
+    "lng": 116.4074
+   },
+   "image": "https://i.guim.co.uk/img/media/22011b3a86b7ea84b7af025ffded64c9c9f57009/1004_0_5300_4240/master/5300.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=f1641027ee06c09305a438e49071989f",
+   "imageAlt": "China looks to tighten government control over AI with new draft law",
+   "imageCredit": "The Guardian"
+  },
+  {
+   "id": "anthropic-announces-privacy-audits-vendor-reviews-following",
+   "topic": "world",
+   "source": "The Express Tribune",
+   "time": "1 Jan",
+   "url": "https://tribune.com.pk/story/2648457/anthropic-to-audit-data-practices-vendor-ties-after-privacy-incidents",
+   "headline": "Anthropic announces privacy audits and vendor reviews following two reported privacy incidents",
+   "summary": "Rahul Patil posted on X that Anthropic identified errors in user privacy and anti-fraud systems during internal reviews, without detailing specifics.",
+   "points": [],
+   "publishedLabel": "1 Jan 2027",
+   "article": [
+    "Rahul Patil posted on X that Anthropic identified errors in user privacy and anti-fraud systems during internal reviews, without detailing specifics. On December 31, Anthropic admitted it mistakenly shared chat, project, and artifact titles from Claude AI with fraud vendor Sift, along with limited mobile location data. Rahul Patil, Anthropic’s engineering lead, stated he has been working closely with the team to address user privacy and anti-fraud concerns over the past few days.",
+    "Rahul Patil of Anthropic apologizes for two privacy incidents and outlines new privacy measures, including audits of data practices and vendor relationships, posted on @anthropicai. Patil said he has been deeply engaged with the team examining user privacy and anti-fraud systems over recent days. The process has been challenging, and Patil acknowledged mistakes, expressing personal concern as head of engineering."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2027-01-01T20:33:38+00:00",
+   "articleSources": [
+    {
+     "name": "The Express Tribune",
+     "url": "https://tribune.com.pk/story/2648457/anthropic-to-audit-data-practices-vendor-ties-after-privacy-incidents"
+    },
+    {
+     "name": "Techmeme",
+     "url": "https://www.techmeme.com/261231/p27#a261231p27"
+    }
+   ],
+   "location": {
+    "label": "San Francisco Bay Area, USA",
+    "shortLabel": "California",
+    "lat": 37.4419,
+    "lng": -122.143
+   },
+   "image": "https://nypost.com/wp-content/uploads/sites/2/2027/01/153457405.jpg?quality=75&strip=all&w=1200",
+   "imageAlt": "Anthropic announces privacy audits and vendor reviews following two reported privacy incidents",
+   "imageCredit": "Off The Press"
+  },
+  {
+   "id": "quadrantid-meteors-earth-perihelion-venus-dawn-kick",
+   "topic": "science",
+   "source": "Universe Today",
+   "time": "31 Dec",
+   "url": "https://www.universetoday.com/articles/the-quadrantid-meteors-earth-at-perihelion-and-venus-at-dawn-kick-off-the-new-year",
+   "headline": "The Quadrantid Meteors, Earth at Perihelion and Venus at Dawn Kick Off the New Year",
+   "summary": "A single Quadrantid meteor shines over the Arizona night sky in 2027, marking the start of a notable meteor shower.",
+   "points": [],
+   "publishedLabel": "31 Dec 2026",
+   "article": [
+    "A single Quadrantid meteor shines over the Arizona night sky in 2027, marking the start of a notable meteor shower. The first weekend of 2027 offers a stellar start with the Quadrantid meteor shower, Venus at its brightest, and Earth at perihelion near the new moon. The Quadrantids derive their name from the now-defunct constellation Quadrans Muralis, also known as the Mural Quadrant.",
+    "UK skywatchers may witness a rare and clear display of the Quadrantid meteor shower during the early hours of Sunday night into Monday morning, with minimal moonlight interference. The northern hemisphere sees a potential peak of 120 meteors per hour during the Quadrantid shower, though the peak lasts only a short time."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2027-01-01T19:57:16+00:00",
+   "articleSources": [
+    {
+     "name": "Universe Today",
+     "url": "https://www.universetoday.com/articles/the-quadrantid-meteors-earth-at-perihelion-and-venus-at-dawn-kick-off-the-new-year"
+    },
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/science/2027/jan/01/a-hidden-gem-quadrantid-meteor-shower-set-to-peak-on-sunday-night"
+    }
+   ],
+   "location": {
+    "label": "London, UK",
+    "shortLabel": "London",
+    "lat": 51.5072,
+    "lng": -0.1276
+   },
+   "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/3351/live/c060e380-f7c1-11f1-8195-9b194497d3ab.jpg",
+   "imageAlt": "A night sky full of stars. There is a yellow hue in the sky just above the horizon. The outline of hills can be seen in the distance.",
+   "imageCredit": "BBC News"
+  }
+ ],
+ "OUTLETS": {
+  "ITV News": "LR",
+  "RTÉ News": "C",
+  "Euronews": "LL",
+  "Times Higher Education": "NR",
+  "ScienceDaily": "S",
+  "EconoTimes": "NC",
+  "LHCb paper (arXiv)": "P",
+  "Bloomberg": "LL",
+  "TechCrunch": "LL",
+  "Latin Times": "LL",
+  "The Tech Portal": "NC",
+  "IBTimes UK": "LL",
+  "ONS (official statistics)": "P",
+  "Al Jazeera English": "LL",
+  "CNN": "LL",
+  "CBC News": "LL",
+  "PBS NewsHour": "LL",
+  "Truthout": "L",
+  "Gizmodo": "L",
+  "Archaeology Magazine": "NC",
+  "Sci.News": "NC",
+  "Axios": "LL",
+  "Reuters": "C",
+  "CBS News": "LR",
+  "CNBC": "LL",
+  "The Daily Beast": "L",
+  "Townhall": "R",
+  "City AM": "NR",
+  "Central Banking": "NC",
+  "Bank of England (speech)": "P",
+  "Ukrainska Pravda": "LL",
+  "TVP World": "NR",
+  "Euromaidan Press": "NC",
+  "Popular Science": "S",
+  "New Atlas": "S",
+  "SciTechDaily": "S",
+  "Quartz": "LL",
+  "Daily Voice": "NC",
+  "Portsmouth News": "NC",
+  "BusinessCloud": "NC",
+  "The Irish News": "LL",
+  "BMA (union statement)": "P",
+  "Phys.org": "S",
+  "Sky & Telescope": "S",
+  "IntoMobile": "NC",
+  "Tesla North": "NC",
+  "NewsBytes": "NC",
+  "Express & Star": "NR",
+  "BBC News": "LL",
+  "The Guardian": "LL",
+  "Sky News": "C",
+  "The Telegraph": "R",
+  "Daily Mail": "R",
+  "Financial Times": "C",
+  "The Economist": "C",
+  "France 24": "C",
+  "DW News": "LL",
+  "Politico Europe": "LL",
+  "NPR": "LL",
+  "The New York Times": "LL",
+  "Fox News": "R",
+  "South China Morning Post": "LL",
+  "Times of India": "LR",
+  "MercoPress": "LL",
+  "Nature News": "S",
+  "New Scientist": "S",
+  "The Verge": "LL",
+  "Ars Technica": "C",
+  "Wired": "LL",
+  "MarketWatch": "LR",
+  "ABC News Australia": "LL",
+  "Techmeme": "NR",
+  "End Time Headlines": "LR",
+  "Political Wire": "C",
+  "Hindustan Times": "LL",
+  "Investing.com": "C",
+  "7NEWS": "C",
+  "The Hill": "C",
+  "BleepingComputer": "C",
+  "WGN News": "C",
+  "WANE - Fort Wayne News": "C",
+  "WFLA - Tampa Bay": "C",
+  "NewsNation": "LR",
+  "Greek Reporter": "R",
+  "Breitbart": "R",
+  "Middle East Eye": "LL",
+  "KSTP-TV": "C",
+  "MyNorthwest": "LR",
+  "CityNews Toronto": "C",
+  "CityNews Edmonton": "C",
+  "CityNews Halifax": "C",
+  "CityNews Vancouver": "C",
+  "CityNews - Winnipeg": "C",
+  "CityNews Montreal": "C",
+  "CityNews Kitchener": "C",
+  "CityNews Ottawa": "C",
+  "CityNews Calgary": "C",
+  "Dallas Express": "R",
+  "Daily Caller": "R",
+  "WJW - Cleveland News": "C",
+  "Global News": "LL",
+  "KTLA": "C",
+  "Legal Insurrection": "R",
+  "The West Australian": "LR",
+  "NBC News": "LL",
+  "Citizen Free Press": "R",
+  "The Journal": "LL",
+  "Washington Post": "LL",
+  "RedState": "R",
+  "Washington Examiner": "LR",
+  "The Hindu": "LL",
+  "Hot Air": "R",
+  "ABC News (US)": "LL",
+  "Washington's Top News (WTOP)": "C",
+  "Scientific American": "S",
+  "Tom's Hardware": "NR",
+  "Simon Willison": "NR",
+  "Live Science": "S",
+  "The Wall Street Journal": "LR",
+  "SiliconANGLE": "NR",
+  "Decrypt": "NR",
+  "The Information": "C",
+  "Slashdot": "NR",
+  "Japan Times": "C",
+  "GB News": "R",
+  "The Decoder": "NR",
+  "The Globe and Mail": "LR",
+  "Engadget": "LL",
+  "Nottinghamshire Post": "C",
+  "Wales Online": "LL",
+  "Evening Standard": "LR",
+  "The Straits Times": "LR",
+  "Irish Mirror": "LL",
+  "E! News": "C",
+  "India Today": "LR",
+  "Sydney Morning Herald": "LL",
+  "The Age": "LL",
+  "KTTV - Fox 11 - Los Angeles": "C",
+  "KTVU Fox 2": "C",
+  "The Post Millennial": "R",
+  "KABC - Los Angeles News": "C",
+  "American Wire News": "R",
+  "BizPac Review": "R",
+  "Taipei Times": "LL",
+  "Fast Company": "LL",
+  "The Conversation UK": "C",
+  "HuffPost UK": "NR",
+  "Investors Business Daily": "R",
+  "Inc.com": "C",
+  "Slate": "L",
+  "Digital Trends": "C",
+  "Fox Business": "LR",
+  "The Citizen": "LR",
+  "Armstrong Economics": "R",
+  "Yorkshire Post": "C",
+  "Conservative Review": "R",
+  "WFLD - Fox 32 - Chicago": "C",
+  "Channel 4 News": "NR",
+  "Al-Monitor": "LL",
+  "NDTV": "LR",
+  "Military.com": "C",
+  "Euractiv": "LL",
+  "i News": "LL",
+  "CNA": "C",
+  "SOFREP": "LR",
+  "Defense One": "C",
+  "The Sun": "R",
+  "The US Sun": "R",
+  "The Express Tribune": "C",
+  "Irish Independent": "LR",
+  "Rappler": "LL",
+  "KFGO - 790 AM - Fargo": "LR",
+  "Daily Mirror": "LL",
+  "Off The Press": "R",
+  "Livemint": "C",
+  "MoneyWeek": "NR",
+  "Naked Capitalism": "LL",
+  "Jacobin": "L",
+  "Times of Malta": "C",
+  "The Local France": "LL",
+  "Dawn": "LL",
+  "Android Authority": "NR",
+  "9to5Mac": "NR",
+  "ZDNET": "C",
+  "CNET": "C",
+  "The Hacker News": "NR",
+  "Daily Express": "R",
+  "Belfast Live": "C",
+  "Metro": "LL",
+  "Belfast Telegraph": "NR",
+  "The Sun - Nigeria": "LR",
+  "Guido Fawkes": "R",
+  "The Herald": "LL",
+  "Manchester Evening News": "LL",
+  "Hello Magazine": "C",
+  "Birmingham Mail": "LL",
+  "The Week UK": "L",
+  "9to5Google": "NR",
+  "Mother Jones": "LL",
+  "MacRumors": "NR",
+  "The New American": "R",
+  "Inside Climate News": "LL",
+  "New York Observer": "LR",
+  "Space.com": "S",
+  "Eos": "NR",
+  "How-To Geek": "C",
+  "Oilprice.com": "C",
+  "Medical Xpress": "S",
+  "MarketBeat": "C",
+  "The Next Web": "LL",
+  "The Rio Times": "LR",
+  "CoinDesk": "NR",
+  "The Block": "NR",
+  "Nautilus": "S",
+  "Big Think": "C",
+  "Toledo Blade": "LR",
+  "Mexico News Daily": "LL",
+  "New York Post": "LR",
+  "The Jerusalem Post": "LR",
+  "Mongabay": "LL",
+  "RNZ": "C",
+  "US Top News and Analysis": "LL",
+  "Institute for Government": "P",
+  "Toronto Sun": "R",
+  "This is Money": "LR",
+  "Benzinga": "C",
+  "Kiplinger": "C",
+  "Haaretz": "L",
+  "Derbyshire Live": "C",
+  "DublinLive": "C",
+  "WITI - FOX 6 - Milwaukee": "C",
+  "Bristol Post": "C",
+  "WOFL Fox 35 Orlando": "C",
+  "PlymouthLive": "C",
+  "Latest Science News -- ScienceDaily": "S",
+  "ABC7 New York": "C",
+  "Cointelegraph": "NR",
+  "Forbes": "C",
+  "Freightwaves": "NR",
+  "ONS": "P",
+  "Retail Gazette": "NR",
+  "SecurityWeek": "NR",
+  "ABC7chicago.com": "C",
+  "Indian Express": "LL",
+  "Premium Times": "LL",
+  "UnHerd": "LR",
+  "Powerline": "R",
+  "Mashable": "L",
+  "PCWorld": "NR",
+  "Irish Sun": "R",
+  "Seeking Alpha": "LR",
+  "Money Crashers": "C",
+  "SomersetLive": "C",
+  "Liverpool Echo": "C",
+  "Hull Daily Mail": "C",
+  "North Wales Live": "C",
+  "Gloucestershire Live": "C",
+  "Leicester Mercury": "LR",
+  "Spiked Magazine": "R",
+  "Electrek": "LL",
+  "InsideEVs": "LL",
+  "Motley Fool UK": "NR",
+  "Economic Times": "LR",
+  "Business Insider": "LL",
+  "Resolution Foundation": "NR",
+  "VnExpress International": "NR",
+  "Scroll.in": "LL",
+  "Time": "LL",
+  "Grist": "LL",
+  "Daily Maverick": "C",
+  "Environment + Energy – The Conversation": "C",
+  "The Scotsman": "C",
+  "The Register": "C",
+  "Finextra": "C",
+  "Smithsonian Magazine": "S",
+  "Computer Weekly": "NR",
+  "Tech.eu": "NR",
+  "Page Six": "LR",
+  "WTVT - Fox 13 - Tampa Bay": "C",
+  "Interesting Engineering": "S",
+  "Newstalk ZB": "LR",
+  "Iran International": "NR",
+  "LeedsLive": "C",
+  "Pulse": "NR",
+  "Retail Dive": "C",
+  "WNYW - Fox 5 -New York": "C",
+  "Mental Floss": "C",
+  "WPIX 11": "C",
+  "Winnipeg Free Press": "C",
+  "Las Vegas Review Journal": "LR",
+  "Colorado Springs Gazette": "LR",
+  "Manchester Union leader": "LR",
+  "KUSI-TV": "C",
+  "TechRadar": "NR",
+  "WTTG - Fox 5 - DC": "C",
+  "The Federalist": "R",
+  "Twitchy": "R",
+  "Bearing Arms": "R",
+  "Fortune": "LR",
+  "Newsweek": "LR",
+  "GeekWire": "C",
+  "The Guardian US": "LL",
+  "American Council on Science and Health (ACSH)": "LR",
+  "KSAZ - Fox 10 Phoenix": "C",
+  "Stoke-On-Trent Live": "C",
+  "Universe Today": "S",
+  "Irish Examiner": "LL",
+  "The Bulwark": "LR",
+  "The Conversation": "C",
+  "Hacker News": "C",
+  "MakeUseOf": "C",
+  "Newsbusters": "R",
+  "Organiser": "R",
+  "The Record": "NR",
+  "Glasgow Live": "C",
+  "Villages-News": "LR",
+  "KDFW - Fox 4 - Dallas-Fort Worth": "C",
+  "Williamsport Sun-Gazette": "LR",
+  "Jewish News Syndicate": "LR",
+  "Independent Online": "C",
+  "GOV.UK": "P",
+  "Bangkok Post": "LR",
+  "WAGA - Fox 5 - Atlanta": "C",
+  "We Got This Covered": "C",
+  "Yonhap": "NR",
+  "B92": "R",
+  "Philippine Daily Inquirer": "LL",
+  "Denver Gazette": "LR",
+  "Nation (Kenya)": "LL",
+  "Press Gazette": "C",
+  "Christian Science Monitor": "C",
+  "Politico": "LL",
+  "Politics.co.uk": "LL",
+  "Edinburgh Live": "C",
+  "Marginal Revolution": "LR",
+  "MyLondon": "C",
+  "Carbon Brief": "S",
+  "404 Media": "LL",
+  "Visual Capitalist": "C",
+  "ScienceAlert": "S",
+  "Science News": "S",
+  "New Statesman": "L",
+  "Reason": "LR",
+  "Popular Mechanics": "S",
+  "Foreign Affairs": "C",
+  "STAT": "LL",
+  "Android Police": "NR",
+  "The New Yorker": "L",
+  "The Atlantic": "LL",
+  "WJBK - Fox 2 - Detroit": "C",
+  "The Pour Over": "LR",
+  "Novaya Gazeta Europe": "NR",
+  "ConservativeHome": "LR",
+  "NHS England": "P",
+  "Nursing Times": "NR",
+  "American Institute for Economic Research": "LR",
+  "Physics World": "NR",
+  "cybersecurity | TechCrunch": "LL",
+  "Western Standard": "R",
+  "Construction News": "NR",
+  "Wolf Street": "C",
+  "Supply Chain Dive": "C",
+  "Sifted": "NR",
+  "The Jewish Press": "LR",
+  "Modern Retail": "NR",
+  "News - Cryptonews": "C",
+  "The Korea Times": "LL",
+  "UKHSA": "P",
+  "China Digital Times": "LR",
+  "IndieWire": "C",
+  "Byline Times": "LL",
+  "Full Fact": "C",
+  "Krebs on Security": "NR",
+  "Gript.ie": "R",
+  "NASA": "P",
+  "The Post-Journal (Jamestown, New york)": "LR",
+  "NZ Herald": "C"
+ },
+ "QUESTIONABLE": [
+  "Breitbart",
+  "Economic Times",
+  "Fox News",
+  "GB News",
+  "Hindustan Times",
+  "NDTV",
+  "The Federalist"
+ ],
+ "COVERAGE": {
+  "quadrantid-meteors-earth-perihelion-venus-dawn-kick": [
+   [
+    "Universe Today",
+    "31 Dec",
+    "https://www.universetoday.com/articles/the-quadrantid-meteors-earth-at-perihelion-and-venus-at-dawn-kick-off-the-new-year",
+    "The Quadrantid Meteors, Earth at Perihelion and Venus at Dawn Kick Off the New Year"
+   ],
+   [
+    "NASA",
+    "31 Dec",
+    "https://science.nasa.gov/solar-system/skywatching/skywatching-tips/whats-up-january-2027-skywatching-tips-from-nasa/",
+    "What’s Up: January 2027 Skywatching Tips from NASA"
+   ],
+   [
+    "BBC News",
+    "1 Jan",
+    "https://www.bbc.co.uk/news/videos/c64gnjx2v7n4o?at_medium=RSS&at_campaign=rss",
+    "Meteor shower to light up sky"
+   ],
+   [
+    "Nottinghamshire Post",
+    "1 Jan",
+    "https://www.nottinghampost.com/news/uk-world-news/quadrantids-meteor-shower-2027-uk-11297383",
+    "Quadrantids meteor shower 2027 UK: Best dates and time to watch the display"
+   ],
+   [
+    "The Guardian",
+    "1 Jan",
+    "https://www.theguardian.com/science/2027/jan/01/a-hidden-gem-quadrantid-meteor-shower-set-to-peak-on-sunday-night",
+    "‘A hidden gem’: Quadrantid meteor shower set to peak on Sunday night"
+   ]
+  ],
+  "dozens-feared-dead-avalanche-buries-kashmir-village": [
+   [
+    "Japan Times",
+    "31 Dec",
+    "https://www.japantimes.co.jp/news/2026/12/31/asia-pacific/india-kashmir-avalanche/",
+    "Around 60 feared killed in avalanche in Indian Kashmir, official says"
+   ],
+   [
+    "Euronews",
+    "31 Dec",
+    "https://www.euronews.com/2026/12/31/at-least-60-feared-killed-by-avalanche-in-indian-kashmir-chief-minister-says",
+    "Avalanche in Indian Kashmir kills at least 65, deputy chief minister says"
+   ],
+   [
+    "CityNews - Winnipeg",
+    "31 Dec",
+    "https://winnipeg.citynews.ca/2026/12/31/at-least-65-people-killed-by-avalanche-in-himalayan-village-in-kashmir/",
+    "At least 65 people killed by avalanche in Himalayan village in Kashmir"
+   ],
+   [
+    "South China Morning Post",
+    "31 Dec",
+    "https://www.scmp.com/news/asia/south-asia/article/3379961/more-60-feared-killed-avalanche-indian-kashmir",
+    "Avalanche in Indian Kashmir kills 28, 60 missing"
+   ],
+   [
+    "NPR",
+    "31 Dec",
+    "https://www.npr.org/2026/12/31/nx-s1-6097252/india-65-people-killed-avalanche-himalayan-kashmir",
+    "India minister says at least 65 people have been killed in an avalanche in Himalayan Kashmir"
+   ],
+   [
+    "7NEWS",
+    "31 Dec",
+    "https://7news.com.au/news/disaster-and-emergency/rescue-teams-race-to-reach-60-people-trapped-beneath-massive-avalanche-in-kashmir-c-23356799",
+    "Rescue teams race to reach 60 people trapped beneath massive avalanche in Kashmir"
+   ],
+   [
+    "RTÉ News",
+    "31 Dec",
+    "https://www.rte.ie/news/world/2026/1231/1604415-avalanche-village-buried-kashmir/",
+    "At least 28 dead and 60 missing in Kashmir avalanche"
+   ],
+   [
+    "VnExpress International",
+    "31 Dec",
+    "https://e.vnexpress.net/news/news/environment/at-least-65-dead-as-avalanche-buries-village-in-indian-kashmir-5162455.html",
+    "At least 65 dead as avalanche buries village in Indian Kashmir"
+   ],
+   [
+    "The Guardian",
+    "31 Dec",
+    "https://www.theguardian.com/world/2026/dec/31/people-dead-in-kashmir-avalanche-gg-sheikh-heaviest-snowfall-in-decades",
+    "Dozens feared dead after avalanche ‘buries’ Kashmir village"
+   ],
+   [
+    "Channel 4 News",
+    "31 Dec",
+    "https://www.channel4.com/news/india-administered-kashmir-struck-by-deadly-avalanche-as-at-least-65-killed",
+    "India-administered Kashmir struck by deadly avalanche as at least 65 killed"
+   ],
+   [
+    "The New York Times",
+    "31 Dec",
+    "https://www.nytimes.com/2026/12/31/world/asia/india-avalanche-kashmir.html",
+    "Deadly Avalanche Smothers Village in Kashmir, With Scores Feared Dead"
+   ],
+   [
+    "Washington Post",
+    "31 Dec",
+    "https://www.washingtonpost.com/world/2026/12/31/dozens-dead-after-avalanche-sweeps-into-village-india-administered-kashmir/",
+    "Dozens dead after avalanche sweeps into village in India-administered Kashmir"
+   ],
+   [
+    "Economic Times",
+    "1 Jan",
+    "https://economictimes.indiatimes.com/news/india/31-killed-as-avalanche-buries-jk-village/articleshow/137214880.cms",
+    "31 killed, 25 feared trapped in J&K avalanche"
+   ],
+   [
+    "The Express Tribune",
+    "1 Jan",
+    "https://tribune.com.pk/story/2648450/deep-snow-bad-weather-hamper-rescue-efforts-at-iiojk-avalanche-site",
+    "Deep snow, bad weather hamper rescue efforts at IIOJK avalanche site"
+   ],
+   [
+    "The West Australian",
+    "1 Jan",
+    "https://thewest.com.au/news/disaster-and-emergency/frantic-snow-search-for-avalanche-victims-in-kashmir-c-23359077",
+    "Frantic snow search for avalanche victims in Kashmir"
+   ],
+   [
+    "France 24",
+    "1 Jan",
+    "https://www.france24.com/en/avalache-in-indian-kashmir-buries-himalaya-village",
+    "Avalache in Indian Kashmir buries Himalaya village"
+   ],
+   [
+    "Bloomberg",
+    "1 Jan",
+    "https://www.bloomberg.com/news/videos/2027-01-01/india-deploys-rescue-helicopters-in-kashmir-avalanche-video",
+    "India Deploys Rescue Helicopters in Kashmir Avalanche"
+   ],
+   [
+    "Dawn",
+    "1 Jan",
+    "https://www.dawn.com/news/2055228/deep-snow-bad-weather-hamper-rescue-efforts-at-avalanche-site-in-occupied-kashmir",
+    "Deep snow, bad weather hamper rescue efforts at avalanche site in occupied Kashmir"
+   ],
+   [
+    "India Today",
+    "1 Jan",
+    "https://www.indiatoday.in/programme/5ive-live/video/over-70-dead-as-avalanches-hit-gurez-valley-fresh-snowfall-threatens-rescue-ops-3073439-2027-01-01?utm_source=rss",
+    "Over 70 dead as avalanches hit Gurez Valley, fresh snowfall threatens rescue ops"
+   ],
+   [
+    "Al Jazeera English",
+    "1 Jan",
+    "https://www.aljazeera.com/video/newsfeed/2027/1/1/1-1-sv-gurez-avalanche-family-loss?traffic_source=rss",
+    "Kashmiri man mourns 28 family members killed in avalanche"
+   ],
+   [
+    "CBS News",
+    "1 Jan",
+    "https://www.cbsnews.com/news/india-avalanche-himalayas-kashmir-gurez-deaths-rescue-operation/",
+    "Death toll in Kashmir avalanche rises to 72; second avalanche kills 13"
+   ],
+   [
+    "Off The Press",
+    "1 Jan",
+    "https://offthepress.com/r/201840?c=rss",
+    "Death toll in Kashmir avalanche rises to 72; second avalanche kills 13"
+   ],
+   [
+    "BBC News",
+    "1 Jan",
+    "https://www.bbc.co.uk/news/articles/cmx22q790zl6o?at_medium=RSS&at_campaign=rss",
+    "Kashmir villagers tell BBC they dug for avalanche survivors for days"
+   ],
+   [
+    "ABC7chicago.com",
+    "1 Jan",
+    "https://abc7chicago.com/post/kashmir-avalanche-news-today-india-rescuers-search-survivors-himalayan-goes-undetected-4-days/20218834/",
+    "Rescuers search for survivors after avalanche in Himalayan Kashmir goes undetected for 4 days"
+   ],
+   [
+    "Taipei Times",
+    "2 Jan",
+    "https://www.taipeitimes.com/News/front/archives/2027/01/02/2003870487",
+    "Snow hampers avalanche rescue efforts in Kashmir"
+   ]
+  ],
+  "china-looks-tighten-government-control-ai-draft": [
+   [
+    "Financial Times",
+    "1 Jan",
+    "https://www.ft.com/content/7d4760de-a28f-4aba-804f-4adae6beb946?syn-25a6b1a6=1",
+    "China calls on AI developers to ‘control extreme risks’"
+   ],
+   [
+    "The Hill",
+    "1 Jan",
+    "https://thehill.com/policy/international/6311419-china-ai-strict-controls-draft-law/",
+    "China calls for strict controls on AI to curb ‘extreme risks’ in new draft law"
+   ],
+   [
+    "The Guardian",
+    "1 Jan",
+    "https://www.theguardian.com/technology/2027/jan/01/china-proposes-law-curb-ai-hope-us-safety-pact",
+    "China proposes law to curb runaway AI models, raising hope of US safety pact"
+   ],
+   [
+    "The West Australian",
+    "1 Jan",
+    "https://thewest.com.au/technology/telecommunications/extreme-risks-china-drafts-law-to-contain-ai-c-23359955",
+    "'Extreme risks': China drafts law to contain AI"
+   ],
+   [
+    "PBS NewsHour",
+    "1 Jan",
+    "https://www.pbs.org/newshour/world/china-calls-for-strict-controls-on-ai-to-curb-extreme-risks-in-new-draft-law",
+    "China calls for strict controls on AI to curb 'extreme risks' in new draft law"
+   ],
+   [
+    "Washington Examiner",
+    "1 Jan",
+    "https://www.washingtonexaminer.com/policy/technology/4849694/china-ai-draft-law-extreme-risks/",
+    "China looks to tighten government control over AI with new draft law"
+   ],
+   [
+    "Tom's Hardware",
+    "1 Jan",
+    "https://www.tomshardware.com/tech-industry/policy/china-releases-full-ai-law-draft-enables-retaliation-against-foreign-restrictions-proposed-rules-allow-beijing-and-state-departments-to-tighten-llm-guardrails-regulate-offshore-providers",
+    "China releases full AI law draft, enables retaliation against foreign restrictions — proposed rules allow Beijing and State departments to tighten LLM guardrails, regulate offshore providers"
+   ]
+  ],
+  "storm-batters-california-drenching-rains-blizzard-mountains": [
+   [
+    "BBC News",
+    "30 Dec",
+    "https://www.bbc.co.uk/news/videos/c8wyy7er7zxdo?at_medium=RSS&at_campaign=rss",
+    "Powerful storm pummels California, flooding streets and submerging vehicles"
+   ],
+   [
+    "Euronews",
+    "30 Dec",
+    "https://www.euronews.com/video/2026/12/30/powerful-winter-storm-unleashes-floods-across-northern-california",
+    "Powerful winter storm unleashes floods across northern California"
+   ],
+   [
+    "CNBC",
+    "31 Dec",
+    "https://www.cnbc.com/2026/12/31/winter-storm-slams-southern-california.html",
+    "Massive winter storm slams Southern California after bringing blizzard conditions to mountains"
+   ],
+   [
+    "Daily Mail",
+    "31 Dec",
+    "https://www.dailymail.com/sciencetech/article-16404171/california-storm-earthquake-warning-los-angeles.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+    "Millions warned to prepare for major earthquake after historic West Coast storm: 'Everyone in Southern California should be ready'"
+   ],
+   [
+    "PBS NewsHour",
+    "31 Dec",
+    "https://www.pbs.org/newshour/nation/massive-winter-storm-drenches-southern-california-while-blizzard-conditions-hit-the-mountains",
+    "Massive winter storm drenches Southern California while blizzard conditions hit the mountains"
+   ],
+   [
+    "The Verge",
+    "31 Dec",
+    "https://www.theverge.com/news/1063877/california-storms-el-nino-rose-parade-new-year",
+    "What made California storms bad enough to postpone the Rose Parade"
+   ],
+   [
+    "KTLA",
+    "1 Jan",
+    "https://ktla.com/news/california/southern-california-storm-new-years-eve-heavy-rain/",
+    "Southern California storm update: Heaviest rain yet to ring in the new year"
+   ],
+   [
+    "Las Vegas Review Journal",
+    "1 Jan",
+    "https://www.reviewjournal.com/news/nation-and-world/winter-storm-drenches-southern-california-as-2026-ends-photos-3933713/",
+    "Winter storm drenches Southern California as 2026 ends — PHOTOS"
+   ],
+   [
+    "MyNorthwest",
+    "1 Jan",
+    "https://mynorthwest.com/national/new-year-starts-in-california-with-more-drenching-rains-and-blizzard-conditions-in-the-mountains/4317764",
+    "New Year starts in California with more drenching rains and blizzard conditions in the mountains"
+   ],
+   [
+    "WGN News",
+    "1 Jan",
+    "https://wgntv.com/news/national/ap-us-news/ap-massive-winter-storm-slams-southern-california-after-bringing-blizzard-conditions-to-mountains/",
+    "Massive winter storm drenches Southern California, and blizzard conditions hit the mountains"
+   ],
+   [
+    "KABC - Los Angeles News",
+    "1 Jan",
+    "https://abc7.com/story/southern-california-braces-new-years-storm-potentially-life-threatening-flooding/20212732/",
+    "Southern California braces for New Year's storm and potentially life-threatening flooding"
+   ],
+   [
+    "France 24",
+    "1 Jan",
+    "https://www.france24.com/en/powerful-storm-batters-california",
+    "Powerful storm batters California"
+   ],
+   [
+    "The Straits Times",
+    "1 Jan",
+    "https://www.straitstimes.com/world/united-states/new-year-storm-batters-california-unleashing-floods-mudslides-and-a-mountain-blizzard",
+    "New Year storm batters California, unleashing floods, mudslides and a mountain blizzard"
+   ],
+   [
+    "Time",
+    "1 Jan",
+    "https://time.com/article/2027/01/01/southern-california-faces-dangerous-flooding-as-powerful-storm-hits/",
+    "Southern California Faces Dangerous Flooding as Powerful Storm Hits"
+   ],
+   [
+    "NewsNation",
+    "1 Jan",
+    "https://www.newsnationnow.com/us-news/west/so-cal-new-years-storm-2027/",
+    "New Year's storm hits Southern California with life-threatening conditions"
+   ],
+   [
+    "The Guardian",
+    "1 Jan",
+    "https://www.theguardian.com/us-news/2027/jan/01/california-storm-rain",
+    "California starts new year drenched by powerful winter storm"
+   ],
+   [
+    "Washington's Top News (WTOP)",
+    "1 Jan",
+    "https://wtop.com/national/2027/01/new-year-starts-in-california-with-more-drenching-rains-and-blizzard-conditions-in-the-mountains/",
+    "New Year’s storm batters California with more drenching rains and a blizzard in the mountains"
+   ],
+   [
+    "KUSI-TV",
+    "1 Jan",
+    "https://fox5sandiego.com/news/world-news/ap-international/ap-new-year-starts-in-california-with-more-drenching-rains-and-blizzard-conditions-in-the-mountains/",
+    "New Year's storm batters California with more drenching rains and a blizzard in the mountains"
+   ]
+  ],
+  "intel-agencies-brief-congress-provide-evidence-cuba": [
+   [
+    "Hindustan Times",
+    "31 Dec",
+    "https://www.hindustantimes.com/world-news/netanyahu-denies-knowledge-of-israel-telling-us-about-alleged-iranian-drone-threat-from-cuba-101798680841734.html",
+    "Netanyahu denies knowledge of Israel telling US about alleged Iranian drone threat from Cuba"
+   ],
+   [
+    "Sky News",
+    "1 Jan",
+    "https://news.sky.com/story/us-intelligence-did-not-believe-there-was-imminent-threat-from-cuban-drones-before-havana-airstrike-13629086",
+    "US intelligence did not believe there was imminent threat from Cuban drones before airstrike"
+   ],
+   [
+    "NewsNation",
+    "1 Jan",
+    "https://www.newsnationnow.com/world/cuba-developing-drones-2022-intelligence-memo/",
+    "Cuba was developing drones as early as 2022, intelligence memo says"
+   ],
+   [
+    "MyNorthwest",
+    "1 Jan",
+    "https://mynorthwest.com/national/us-intel-agencies-brief-congress-but-provide-no-evidence-cuba-was-planning-an-imminent-drone-attack/4317805",
+    "US intel agencies brief Congress but provide no evidence Cuba was planning an imminent drone attack"
+   ],
+   [
+    "The Jerusalem Post",
+    "1 Jan",
+    "https://www.jpost.com/international/article-920053",
+    "US intelligence chiefs warn of growing drone threat to American homeland after Cuba strikes"
+   ],
+   [
+    "NDTV",
+    "1 Jan",
+    "https://www.ndtv.com/world-news/in-us-congress-briefing-on-cuba-no-mention-of-imminent-threat-before-strike-12539643#publisher=newsstand",
+    "In US Congress' Briefing On Cuba, No Mention Of Imminent Threat Before Strike"
+   ],
+   [
+    "PBS NewsHour",
+    "1 Jan",
+    "https://www.pbs.org/newshour/politics/intel-agencies-brief-congress-on-cuba-drone-program-but-didnt-assess-imminent-threat-before-strike",
+    "Intel agencies brief Congress on Cuba drone program but didn't assess imminent threat before strike"
+   ],
+   [
+    "Axios",
+    "1 Jan",
+    "https://www.axios.com/2027/01/01/us-intelligence-chiefs-warn-cubas-drone-capabilities",
+    "U.S. intelligence chiefs warn of Cuba's growing drone capabilities"
+   ],
+   [
+    "Las Vegas Review Journal",
+    "1 Jan",
+    "https://www.reviewjournal.com/news/politics-and-government/intel-agencies-brief-congress-on-cuba-drone-program-but-didnt-assess-imminent-threat-before-strike-3934015/",
+    "Intel agencies brief Congress on Cuba drone program but didn’t assess imminent threat before strike"
+   ],
+   [
+    "Daily Mirror",
+    "1 Jan",
+    "https://www.mirror.co.uk/news/world-news/intelligence-not-believe-imminent-threat-38030395",
+    "US intelligence did not believe there was imminent threat from Cuba before Havana airstrike"
+   ],
+   [
+    "CNBC",
+    "1 Jan",
+    "https://www.cnbc.com/2027/01/01/cuba-nicaragua-depending-on-china-for-drone-systems-us-intelligence-says.html",
+    "Cuba, Nicaragua depending on China for drone systems, US intelligence says"
+   ],
+   [
+    "The Hill",
+    "1 Jan",
+    "https://thehill.com/policy/defense/6311797-intel-officials-report-cuban-drones/",
+    "Cuba started drone development as early as 2022, intel officials tell lawmakers"
+   ],
+   [
+    "Ukrainska Pravda",
+    "1 Jan",
+    "https://www.pravda.com.ua/eng/news/2027/01/01/8070389/",
+    "US intelligence chiefs send Congress clarification on Cuban threat"
+   ],
+   [
+    "Washington's Top News (WTOP)",
+    "1 Jan",
+    "https://wtop.com/national/2027/01/us-intel-agencies-brief-congress-on-cubas-drone-program-but-didnt-assess-imminent-threat-before-trump-strike/",
+    "US intel agencies brief Congress but provide no evidence Cuba was planning an imminent drone attack"
+   ],
+   [
+    "Bloomberg",
+    "1 Jan",
+    "https://www.bloomberg.com/news/articles/2027-01-01/us-intelligence-chiefs-cite-cuba-threat-in-letter-to-lawmakers",
+    "US Intelligence Chiefs Cite Cuba Threat in Letter to Lawmakers"
+   ],
+   [
+    "Newsweek",
+    "1 Jan",
+    "https://www.newsweek.com/five-revelations-from-us-intel-chiefs-cuba-drone-letter-12910726",
+    "Five Revelations From US Intel Chiefs' Cuba Drone Letter"
+   ]
+  ],
+  "pope-warns-worship-power-homily": [
+   [
+    "CBS News",
+    "31 Dec",
+    "https://www.cbsnews.com/news/pope-leo-cuba-u-s-talks/",
+    "Pope calls for talks between Cuba and U.S."
+   ],
+   [
+    "End Time Headlines",
+    "31 Dec",
+    "https://endtimeheadlines.org/2026/12/pope-leo-fears-a-new-tower-of-babel-will-emerge-from-artificial-intelligence/",
+    "Pope Leo Fears a New Tower of Babel Will Emerge From Artificial Intelligence"
+   ],
+   [
+    "The Straits Times",
+    "1 Jan",
+    "https://www.straitstimes.com/world/europe/pope-warns-against-worship-of-power-in-new-year-homily",
+    "Pope warns against 'worship of power' in New Year homily"
+   ],
+   [
+    "Dawn",
+    "1 Jan",
+    "https://www.dawn.com/news/2055215/pope-warns-against-worship-of-power-in-new-year-homily",
+    "Pope warns against 'worship of power' in New Year homily"
+   ],
+   [
+    "Rappler",
+    "1 Jan",
+    "https://www.rappler.com/world/global-affairs/pope-leo-warning-worship-power-new-year-homily/",
+    "Pope warns against ‘worship of power’ in New Year homily"
+   ],
+   [
+    "The West Australian",
+    "1 Jan",
+    "https://thewest.com.au/news/religion-and-belief/pope-warns-against-power-worship-in-new-year-homily-c-23359496",
+    "Pope warns against power worship in New Year homily"
+   ],
+   [
+    "NPR",
+    "1 Jan",
+    "https://www.npr.org/2027/01/01/g-s1-162028/pope-new-year-message",
+    "Pope urges peace and salvation for world dominated by 'worship of power'"
+   ],
+   [
+    "The New York Times",
+    "1 Jan",
+    "https://www.nytimes.com/2027/01/01/world/europe/pope-peace-day-homily.html",
+    "As Conflicts Rage Globally, Pope Leo XIV Appeals for Peace"
+   ],
+   [
+    "Times of Malta",
+    "1 Jan",
+    "https://timesofmalta.com/article/the-thirst-peace-freedom-growing-pope-leads-nyd-mass.1139338",
+    "'The thirst for peace and freedom is growing': Pope leads NYD Mass"
+   ],
+   [
+    "Al Jazeera English",
+    "1 Jan",
+    "https://www.aljazeera.com/video/newsfeed/2027/1/1/pope-leo-warns-against-worship-of-power-in-new-year-address?traffic_source=rss",
+    "Pope Leo warns against ‘worship of power’ in New Year address"
+   ]
+  ],
+  "anthropic-announces-privacy-audits-vendor-reviews-following": [
+   [
+    "The Straits Times",
+    "1 Jan",
+    "https://www.straitstimes.com/world/united-states/anthropic-to-audit-data-practices-vendor-ties-after-privacy-incidents",
+    "Anthropic to audit data practices, vendor ties after privacy incidents"
+   ],
+   [
+    "Techmeme",
+    "1 Jan",
+    "https://www.techmeme.com/261231/p27#a261231p27",
+    "Anthropic's Rahul Patil apologizes for \"two privacy incidents\" and lists privacy measures, including audits of vendors and Anthropic's data collection practices (@anthropicai)"
+   ],
+   [
+    "The Express Tribune",
+    "1 Jan",
+    "https://tribune.com.pk/story/2648457/anthropic-to-audit-data-practices-vendor-ties-after-privacy-incidents",
+    "Anthropic to audit data practices, vendor ties after privacy incidents"
+   ],
+   [
+    "Investing.com",
+    "1 Jan",
+    "https://www.investing.com/news/stock-market-news/anthropic-to-audit-data-practices-vendor-ties-after-privacy-incidents-5109633",
+    "Anthropic to audit data practices, vendor ties after privacy incidents"
+   ],
+   [
+    "The Globe and Mail",
+    "1 Jan",
+    "https://www.theglobeandmail.com/business/article-anthropic-audit-after-privacy-incidents/",
+    "Anthropic to audit data collection practices, vendor relationships after two privacy incidents"
+   ],
+   [
+    "Off The Press",
+    "1 Jan",
+    "https://offthepress.com/r/201882?c=rss",
+    "Anthropic to audit data practices, vendor ties after privacy incidents"
+   ]
+  ],
+  "trump-signs-law-banning-chinese-cars-u": [
+   [
+    "Hindustan Times",
+    "31 Dec",
+    "https://www.hindustantimes.com/world-news/us-news/donald-trump-signs-legislation-to-ban-chinese-cars-through-at-least-2042-101798689323859.html",
+    "Trump signs legislation to ban Chinese cars through at least 2042"
+   ],
+   [
+    "The Globe and Mail",
+    "31 Dec",
+    "https://www.theglobeandmail.com/business/article-trump-signs-legislation-to-ban-chinese-cars-through-at-least-2042/",
+    "Trump signs bill banning Chinese cars for at least 15 years in win for U.S. automakers"
+   ],
+   [
+    "7NEWS",
+    "31 Dec",
+    "https://7news.com.au/news/united-states/president-donald-trump-signs-legislation-to-ban-chinese-cars-until-2042-c-23356033",
+    "President Donald Trump signs legislation to ban Chinese cars until 2042"
+   ],
+   [
+    "Japan Times",
+    "31 Dec",
+    "https://www.japantimes.co.jp/business/2026/12/31/trump-ban-chinese-cars-2042/",
+    "Trump signs legislation to ban Chinese cars through at least 2042"
+   ],
+   [
+    "RTÉ News",
+    "31 Dec",
+    "https://www.rte.ie/news/us/2026/1231/1604379-trump-legislation-chinese-cars/",
+    "US President bans Chinese cars for 15 years"
+   ],
+   [
+    "BBC News",
+    "31 Dec",
+    "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
+    "Trump signs legislation to ban Chinese cars from US market"
+   ],
+   [
+    "City AM",
+    "31 Dec",
+    "https://www.cityam.com/trump-signs-law-banning-chinese-cars-from-us-market-until-at-least-2042/",
+    "Trump signs law banning Chinese cars from US market until at least 2042"
+   ],
+   [
+    "The Hindu",
+    "31 Dec",
+    "https://www.thehindu.com/news/international/trump-signs-bill-banning-chinese-car-sales-in-us-for-15-years/article71875976.ece",
+    "Trump signs bill banning Chinese car sales in U.S. for 15 years"
+   ],
+   [
+    "InsideEVs",
+    "31 Dec",
+    "https://insideevs.com/news/820562/trump-signs-chinese-car-ban-2042/",
+    "Trump Signs Law Banning Chinese Cars In The U.S. Until At Least 2042"
+   ],
+   [
+    "The Guardian",
+    "31 Dec",
+    "https://www.theguardian.com/world/2026/dec/31/us-bans-chinese-car-sales-until-at-least-2042-trump-signs-bill",
+    "Trump signs bill banning Chinese car sales in US until at least 2042"
+   ],
+   [
+    "The New York Times",
+    "31 Dec",
+    "https://www.nytimes.com/2026/12/31/us/politics/trump-us-chinese-cars-ban.html",
+    "Trump Signs Bill Banning Chinese Cars From the U.S. for Next 15 Years"
+   ],
+   [
+    "Daily Mirror",
+    "31 Dec",
+    "https://www.mirror.co.uk/news/politics/china-electric-vehicles-us-trump-38025745",
+    "Trump faces showdown with Xi as he signs bill banning Chinese-made cars until 2042"
+   ],
+   [
+    "Political Wire",
+    "31 Dec",
+    "https://politicalwire.com/2026/12/31/trump-signs-bill-banning-chinese-cars-from-the-u-s/",
+    "Trump Signs Bill Banning Chinese Cars From the U.S."
+   ],
+   [
+    "Investors Business Daily",
+    "31 Dec",
+    "https://www.investors.com/news/trump-chinese-ev-ban-ford-general-motors-tesla-rivian-byd/",
+    "Trump Signs Chinese Vehicle Ban To Protect GM, Ford"
+   ],
+   [
+    "France 24",
+    "31 Dec",
+    "https://www.france24.com/en/business/20261231-trump-signs-bill-banning-chinese-car-sales-in-us-for-15-years",
+    "Trump signs bill banning Chinese car sales in US for 15 years"
+   ],
+   [
+    "Euractiv",
+    "31 Dec",
+    "https://www.rapporteur.com/news/trump-signs-bill-banning-chinese-car-sales-in-us-for-15-years/",
+    "Trump signs bill banning Chinese car sales in US for 15 years"
+   ],
+   [
+    "Washington Post",
+    "31 Dec",
+    "https://www.washingtonpost.com/politics/2026/12/31/trump-signs-bill-banning-chinese-car-sales-until-least-2042/",
+    "Trump signs bill banning Chinese car sales until at least 2042"
+   ],
+   [
+    "ABC News (US)",
+    "31 Dec",
+    "https://abcnews.com/Business/wireStory/trump-signs-bill-banning-chinese-autos-us-15-139280257",
+    "Trump signs bill banning Chinese autos from US for at least 15 years"
+   ],
+   [
+    "The Hill",
+    "31 Dec",
+    "https://thehill.com/homenews/administration/6310107-trump-chinese-car-ban-national-security/",
+    "Trump signs legislation banning Chinese cars through 2042"
+   ],
+   [
+    "PBS NewsHour",
+    "31 Dec",
+    "https://www.pbs.org/newshour/politics/trump-signs-bill-banning-chinese-autos-from-u-s-for-at-least-15-years-handing-a-win-to-u-s-automakers",
+    "Trump signs bill banning Chinese autos from U.S. for at least 15 years, handing a win to U.S. automakers"
+   ],
+   [
+    "Slashdot",
+    "1 Jan",
+    "https://yro.slashdot.org/story/26/12/31/201231/trump-signs-16-year-ban-on-chinese-vehicles?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+    "Trump Signs 16-Year Ban On Chinese Vehicles"
+   ]
+  ],
+  "trump-imposes-15-tariff-refined-copper-imports": [
+   [
+    "Investors Business Daily",
+    "31 Dec",
+    "https://www.investors.com/news/copper-futures-mining-stocks-freeport-mcmoran-new-trump-tariff/",
+    "Copper Futures, Mining Stocks Surge On New Trump Tariff"
+   ],
+   [
+    "Hindustan Times",
+    "31 Dec",
+    "https://www.hindustantimes.com/world-news/trump-administration-to-impose-15-tariff-on-refined-copper-imports-from-january-1-101798692051921.html",
+    "Trump administration to impose 15% tariff on refined copper imports from January 1"
+   ],
+   [
+    "Japan Times",
+    "31 Dec",
+    "https://www.japantimes.co.jp/business/2026/12/31/trump-refined-copper-imports-tariff/",
+    "Trump hits refined copper imports with 15% import tariff"
+   ],
+   [
+    "Euronews",
+    "31 Dec",
+    "https://www.euronews.com/2026/12/31/copper-prices-surge-worldwide-as-trump-imposes-15-import-tariff-raising-fears-of-supply-sh",
+    "Copper prices surge worldwide as Trump imposes 15% import tariff, raising fears of supply shortages"
+   ],
+   [
+    "The Globe and Mail",
+    "31 Dec",
+    "https://www.theglobeandmail.com/business/international-business/us-business/article-trump-hits-refined-copper-imports-with-15-tariff-starting-jan-1/",
+    "U.S. hits refined copper imports with 15% tariff starting Jan. 1"
+   ],
+   [
+    "The Hindu",
+    "31 Dec",
+    "https://www.thehindu.com/business/Economy/us-widens-section-232-tariffs-to-include-refined-copper-experts-say-indian-exports-wont-be-hit/article71876190.ece",
+    "U.S. widens Section 232 tariffs to include refined copper, experts say Indian exports won’t be hit"
+   ],
+   [
+    "Benzinga",
+    "31 Dec",
+    "https://www.benzinga.com/markets/mid-cap/26/12/64527913/why-is-hudbay-minerals-stock-surging-on-thursday",
+    "Why Is Hudbay Minerals Stock Surging on Thursday?"
+   ],
+   [
+    "Political Wire",
+    "31 Dec",
+    "https://politicalwire.com/2026/12/31/copper-prices-jump-after-trump-tariff-announcement/",
+    "Copper Prices Jump After Trump Tariff Announcement"
+   ],
+   [
+    "The Hill",
+    "31 Dec",
+    "https://thehill.com/homenews/administration/6309784-us-imposes-refined-copper-tariffs/",
+    "Trump levels 15 percent tariffs on refined copper imports"
+   ],
+   [
+    "CityNews Halifax",
+    "31 Dec",
+    "https://halifax.citynews.ca/2026/12/31/trump-imposes-new-15-per-cent-tariff-on-refined-copper-imports-starting-jan-1/",
+    "Trump imposes new 15% tariff on refined copper imports starting Jan. 1"
+   ],
+   [
+    "CityNews - Winnipeg",
+    "31 Dec",
+    "https://winnipeg.citynews.ca/2026/12/31/trump-imposes-new-15-per-cent-tariff-on-refined-copper-imports-starting-jan-1/",
+    "Trump imposes new 15% tariff on refined copper imports starting Jan. 1"
+   ],
+   [
+    "CityNews Ottawa",
+    "31 Dec",
+    "https://ottawa.citynews.ca/2026/12/31/trump-imposes-new-15-per-cent-tariff-on-refined-copper-imports-starting-jan-1/",
+    "Trump imposes new 15% tariff on refined copper imports starting Jan. 1"
+   ],
+   [
+    "CNBC",
+    "31 Dec",
+    "https://www.cnbc.com/2026/12/31/copper-prices-trump-tariff.html",
+    "Copper prices jump the most since July 2025 after Trump’s 15% tariff"
+   ],
+   [
+    "The Wall Street Journal",
+    "31 Dec",
+    "https://www.wsj.com/finance/commodities-futures/copper-jumps-after-u-s-imposes-new-tariff-ac47ca50?mod=rss_markets_main",
+    "Copper Jumps After U.S. Imposes New Tariff"
+   ],
+   [
+    "Financial Times",
+    "31 Dec",
+    "https://www.ft.com/content/3550cf7d-9542-4ab7-ad07-83766778366b?syn-25a6b1a6=1",
+    "Copper surges after Trump imposes new tariff"
+   ],
+   [
+    "Supply Chain Dive",
+    "1 Jan",
+    "https://www.supplychaindive.com/news/us-to-install-15-tariff-on-refined-copper-starting-jan-1/886822/",
+    "US to install 15% tariff on refined copper starting Jan. 1"
+   ],
+   [
+    "ABC News (US)",
+    "1 Jan",
+    "https://abcnews.com/Business/wireStory/trump-hits-copper-15-tariff-potentially-adding-inflationary-139284211",
+    "Trump hits copper with 15% tariff, potentially adding to inflationary pressure"
+   ]
+  ],
+  "much-energy-bill-rise-2027-size-home": [
+   [
+    "i News",
+    "31 Dec",
+    "https://inews.co.uk/news/politics/how-much-your-energy-bills-will-jump-january-4929293",
+    "How much your energy bill will rise in 2027 – by the size of your home"
+   ],
+   [
+    "BBC News",
+    "31 Dec",
+    "https://www.bbc.co.uk/news/articles/cr1eegddg6ewo?at_medium=RSS&at_campaign=rss",
+    "Household energy bills forecast to fall in spring - but by just 1%"
+   ],
+   [
+    "Financial Times",
+    "31 Dec",
+    "https://www.ft.com/content/66437e5a-4221-4de6-90e6-cfa28ef09c80?syn-25a6b1a6=1",
+    "Energy bills forecast to drop by just 1% in spring after big rise in January"
+   ],
+   [
+    "Daily Mail",
+    "31 Dec",
+    "https://www.dailymail.com/money/bills/article-16403627/Energy-bill-pain-continue-bills-expected-fall-1-April.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+    "Higher energy bills to last for at least six months: Price cap will rise to £2,166 on 1 January... and is now set to fall by just £18 a year in April"
+   ],
+   [
+    "This is Money",
+    "31 Dec",
+    "https://www.thisismoney.co.uk/money/bills/article-16403627/Energy-bill-pain-continue-bills-expected-fall-1-April.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+    "Higher energy bills to last for at least six months: Price cap will rise to £2,166 on 1 January... and is now set to fall by just £18 a year in April"
+   ],
+   [
+    "The Guardian",
+    "31 Dec",
+    "https://www.theguardian.com/money/2026/nov/18/energy-price-cap-rise-how-to-beat-the-january-hike",
+    "Energy bills jump: how to switch providers and is it worth it?"
+   ],
+   [
+    "Evening Standard",
+    "31 Dec",
+    "https://www.standard.co.uk/news/london/millions-new-year-s-day-energy-bill-prices-26-hike-b1310804.html",
+    "Millions face ‘intolerable’ New Year’s Day energy bill hike as prices jump 26 per cent"
+   ],
+   [
+    "GB News",
+    "1 Jan",
+    "https://www.gbnews.com/money/energy-bills-quarter-britons-using-savings-loans-pay-energy",
+    "Quarter of Britons 'using savings or loans to pay energy bills' ahead of energy price cap rise"
+   ],
+   [
+    "The Scotsman",
+    "1 Jan",
+    "https://www.scotsman.com/news/action-needed-to-tackle-unbearable-energy-bill-rises-9534401",
+    "Action needed to tackle ‘unbearable’ energy bill rises"
+   ],
+   [
+    "Sky News",
+    "1 Jan",
+    "https://news.sky.com/story/energy-price-cap-jumps-26-and-may-not-fall-for-some-time-yet-13628978",
+    "Energy price cap jumps 26% - and may not fall for some time yet"
+   ],
+   [
+    "Channel 4 News",
+    "1 Jan",
+    "https://www.channel4.com/news/energy-bills-rise-for-millions-of-britons",
+    "Energy bills rise for millions of Britons"
+   ]
+  ]
+ },
+ "META": {
+  "editionId": "2027-01-01",
+  "dateLabel": "Friday 1 January 2027",
+  "range": "30 Dec–2 Jan",
+  "rangeLong": "30 Dec–2 January 2027",
+  "lastRun": "1 Jan 2027, 20:33",
+  "digest": [
+   "Dozens feared dead after avalanche ‘buries’ Kashmir village (The Guardian)",
+   "New Year’s storm batters California with more drenching rains and a blizzard in the mountains (Washington's Top News (WTOP))",
+   "US intel agencies brief Congress but provide no evidence Cuba was planning an imminent drone attack (MyNorthwest)",
+   "Trump signs law banning Chinese cars from U.S. market until at least 2042 (Political Wire)"
+  ],
+  "generated": "automatic",
+  "articlePolicy": "source-based-v1",
+  "writer": "local-qwen"
+ },
+ "LEGACY_IDS": {}
+}
