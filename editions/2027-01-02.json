@@ -1,0 +1,2153 @@
+{
+ "TOPICS": [
+  {
+   "id": "uk",
+   "label": "UK"
+  },
+  {
+   "id": "world",
+   "label": "World"
+  },
+  {
+   "id": "science",
+   "label": "Science"
+  },
+  {
+   "id": "tech",
+   "label": "Tech"
+  },
+  {
+   "id": "business",
+   "label": "Business"
+  },
+  {
+   "id": "finance",
+   "label": "Finance"
+  }
+ ],
+ "CATS": {
+  "uk": {
+   "label": "UK news",
+   "topic": "uk"
+  },
+  "world": {
+   "label": "World news",
+   "topic": "world"
+  },
+  "science": {
+   "label": "Science",
+   "topic": "science"
+  },
+  "tech": {
+   "label": "Tech",
+   "topic": "tech"
+  },
+  "business": {
+   "label": "Business",
+   "topic": "business"
+  }
+ },
+ "CATALOG": [
+  [
+   "telegraph",
+   "The Telegraph",
+   "uk",
+   true
+  ],
+  [
+   "bbc",
+   "BBC News",
+   "uk",
+   false
+  ],
+  [
+   "guardian",
+   "The Guardian",
+   "uk",
+   false
+  ],
+  [
+   "times",
+   "The Times",
+   "uk",
+   true
+  ],
+  [
+   "independent",
+   "The Independent",
+   "uk",
+   false
+  ],
+  [
+   "sky",
+   "Sky News",
+   "uk",
+   false
+  ],
+  [
+   "reuters",
+   "Reuters",
+   "world",
+   false
+  ],
+  [
+   "ap",
+   "Associated Press",
+   "world",
+   false
+  ],
+  [
+   "nyt",
+   "The New York Times",
+   "world",
+   true
+  ],
+  [
+   "politico",
+   "Politico Europe",
+   "world",
+   false
+  ],
+  [
+   "economist",
+   "The Economist",
+   "business",
+   true
+  ],
+  [
+   "ft",
+   "Financial Times",
+   "business",
+   true
+  ],
+  [
+   "bloomberg",
+   "Bloomberg",
+   "business",
+   true
+  ],
+  [
+   "wsj",
+   "The Wall Street Journal",
+   "business",
+   true
+  ],
+  [
+   "newscientist",
+   "New Scientist",
+   "science",
+   true
+  ],
+  [
+   "naturenews",
+   "Nature News",
+   "science",
+   false
+  ],
+  [
+   "stat",
+   "STAT",
+   "science",
+   false
+  ],
+  [
+   "ars",
+   "Ars Technica",
+   "tech",
+   false
+  ],
+  [
+   "verge",
+   "The Verge",
+   "tech",
+   false
+  ],
+  [
+   "wired",
+   "Wired",
+   "tech",
+   true
+  ]
+ ],
+ "LEAN": {
+  "L": [
+   "Left",
+   "Left"
+  ],
+  "LL": [
+   "Lean left",
+   "Left-Center"
+  ],
+  "C": [
+   "Centre",
+   "Least Biased"
+  ],
+  "LR": [
+   "Lean right",
+   "Right-Center"
+  ],
+  "R": [
+   "Right",
+   "Right"
+  ],
+  "S": [
+   "Science",
+   "Pro-Science (not rated left–right)"
+  ],
+  "P": [
+   "Primary",
+   "Primary source, not a news outlet"
+  ],
+  "NR": [
+   "Unrated",
+   "No Media Bias/Fact Check rating found"
+  ],
+  "NC": [
+   "Unchecked",
+   "Rating not looked up yet"
+  ]
+ },
+ "FOLLOWED": [
+  {
+   "name": "BBC News",
+   "topic": "uk"
+  },
+  {
+   "name": "The Guardian",
+   "topic": "uk"
+  },
+  {
+   "name": "Sky News",
+   "topic": "uk"
+  },
+  {
+   "name": "The Telegraph",
+   "topic": "uk"
+  },
+  {
+   "name": "Daily Mail",
+   "topic": "uk"
+  },
+  {
+   "name": "ITV News",
+   "topic": "uk"
+  },
+  {
+   "name": "RTÉ News",
+   "topic": "uk"
+  },
+  {
+   "name": "Financial Times",
+   "topic": "finance"
+  },
+  {
+   "name": "The Economist",
+   "topic": "finance"
+  },
+  {
+   "name": "CNBC",
+   "topic": "finance"
+  },
+  {
+   "name": "City AM",
+   "topic": "finance"
+  },
+  {
+   "name": "The New York Times",
+   "topic": "world"
+  },
+  {
+   "name": "NPR",
+   "topic": "world"
+  },
+  {
+   "name": "Fox News",
+   "topic": "world"
+  },
+  {
+   "name": "Al Jazeera English",
+   "topic": "world"
+  },
+  {
+   "name": "France 24",
+   "topic": "world"
+  },
+  {
+   "name": "DW News",
+   "topic": "world"
+  },
+  {
+   "name": "Politico Europe",
+   "topic": "world"
+  },
+  {
+   "name": "Euronews",
+   "topic": "world"
+  },
+  {
+   "name": "South China Morning Post",
+   "topic": "world"
+  },
+  {
+   "name": "Nature News",
+   "topic": "science"
+  },
+  {
+   "name": "New Scientist",
+   "topic": "science"
+  },
+  {
+   "name": "ScienceDaily",
+   "topic": "science"
+  },
+  {
+   "name": "TechCrunch",
+   "topic": "tech"
+  },
+  {
+   "name": "The Verge",
+   "topic": "tech"
+  },
+  {
+   "name": "Ars Technica",
+   "topic": "tech"
+  }
+ ],
+ "STORIES": [
+  {
+   "id": "israel-launch-joint-strikes-iran",
+   "topic": "world",
+   "source": "The Guardian US",
+   "time": "2 Jan",
+   "url": "https://www.theguardian.com/world/2027/jan/02/us-and-israel-launch-joint-attack-on-iran-what-we-know-so-far-about-latest-strikes",
+   "headline": "US and Israel launch joint strikes against Iran",
+   "summary": "Trump confirmed U.S. missile, aerial, and drone attacks on Iran, threatening to 'obliterate' any retaliation targeting regional energy infrastructure.",
+   "points": [],
+   "publishedLabel": "2 Jan 2027",
+   "article": [
+    "Trump confirmed U.S. missile, aerial, and drone attacks on Iran, threatening to 'obliterate' any retaliation targeting regional energy infrastructure. The strikes followed a meeting between Trump and national security advisers and occurred just days before the new Democrat-led Congress took office.",
+    "The U.S. and Israel conducted new joint strikes on Iran on Saturday, ending a months-long pause in the ongoing 10-month conflict that has disrupted global markets. Israel sounded air raid sirens as Iran vowed strong retaliation, and explosions were heard across the region, raising fears of wider regional escalation. The strikes represent a significant escalation in a conflict that has already destabilized global economic conditions."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2027-01-02T06:24:04+00:00",
+   "articleSources": [
+    {
+     "name": "The Guardian US",
+     "url": "https://www.theguardian.com/world/2027/jan/02/us-and-israel-launch-joint-attack-on-iran-what-we-know-so-far-about-latest-strikes"
+    },
+    {
+     "name": "CityNews Toronto",
+     "url": "https://toronto.citynews.ca/2027/01/01/irans-state-run-broadcaster-says-missiles-have-been-fired-at-enemy-targets/"
+    }
+   ],
+   "location": {
+    "label": "Jerusalem, Israel",
+    "shortLabel": "Israel",
+    "lat": 31.7683,
+    "lng": 35.2137
+   },
+   "image": "https://i.guim.co.uk/img/media/39709c03daa0a36e153bdcc5bae73dbba9f5f15d/292_0_2917_2334/master/2917.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=2ecbc01a6c372b14b2e31357bb885cc4",
+   "imageAlt": "US and Israel launch joint strikes against Iran",
+   "imageCredit": "The Guardian"
+  },
+  {
+   "id": "trump-signs-law-banning-chinese-cars-u",
+   "topic": "world",
+   "source": "City AM",
+   "time": "31 Dec",
+   "url": "https://www.cityam.com/trump-signs-law-banning-chinese-cars-from-us-market-until-at-least-2042/",
+   "headline": "Trump signs law banning Chinese cars from US market until at least 2042",
+   "summary": "US President Donald Trump has signed a law banning Chinese cars from the US market until at least 2042, citing national security and job concerns.",
+   "points": [],
+   "publishedLabel": "31 Dec 2026",
+   "article": [
+    "US President Donald Trump has signed a law banning Chinese cars from the US market until at least 2042, citing national security and job concerns. The Connected Vehicle Security Act allows the Department of Commerce to extend a ban on Chinese vehicles indefinitely, effective through 2042. Senator Bernie Moreno, a key sponsor, declared the ban 'the law of the land' and stated the era of cheap Chinese goods undermining American industry is over.",
+    "President Trump signed legislation banning Chinese cars through 2042, following bipartisan congressional support to bolster the US auto industry and safeguard national security. The Connected Vehicle Security Act of 2026 received bipartisan backing and passed Congress earlier this month."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2027-01-02T06:44:34+00:00",
+   "articleSources": [
+    {
+     "name": "City AM",
+     "url": "https://www.cityam.com/trump-signs-law-banning-chinese-cars-from-us-market-until-at-least-2042/"
+    },
+    {
+     "name": "The Hill",
+     "url": "https://thehill.com/homenews/administration/6310107-trump-chinese-car-ban-national-security/"
+    }
+   ],
+   "location": {
+    "label": "Beijing, China",
+    "shortLabel": "Beijing",
+    "lat": 39.9042,
+    "lng": 116.4074
+   },
+   "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/99bf/live/746fb2e0-04d1-11f2-955a-b9e0d271b841.jpg",
+   "imageAlt": "Aerial view of BYD Seal 06 electric vehicles waiting to be loaded onto ships for export at Yantai Port on 23 July, 2026 in Yantai, Shandong Province of China.",
+   "imageCredit": "BBC News"
+  },
+  {
+   "id": "anthropic-announces-privacy-audits-vendor-reviews-following",
+   "topic": "tech",
+   "source": "Interesting Engineering",
+   "time": "2 Jan",
+   "url": "https://interestingengineering.com/ai-robotics/anthropic-claude-chat-titles-location-data-sift",
+   "headline": "Anthropic admits sharing Claude chat titles, other details with fraud vendor, apologizes",
+   "summary": "The company confirmed that full conversation histories were not shared, but some titles could reproduce users’ prompts exactly.",
+   "points": [],
+   "publishedLabel": "2 Jan 2027",
+   "article": [
+    "The company confirmed that full conversation histories were not shared, but some titles could reproduce users’ prompts exactly. Anthropic’s disclosure on December 31 in the Claude Help Center stated that Sift was hired to detect fake accounts and fraud. Anthropic stated that Sift did not require the data and that its transmission was a mistake.",
+    "Anthropic admitted it unintentionally sent Claude chat titles and mobile location data to Sift, a third-party fraud detection platform, over a period of more than two years."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2027-01-02T06:26:30+00:00",
+   "articleSources": [
+    {
+     "name": "Interesting Engineering",
+     "url": "https://interestingengineering.com/ai-robotics/anthropic-claude-chat-titles-location-data-sift"
+    },
+    {
+     "name": "The Verge",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift"
+    }
+   ],
+   "location": {
+    "label": "San Francisco Bay Area, USA",
+    "shortLabel": "California",
+    "lat": 37.4419,
+    "lng": -122.143
+   },
+   "image": "https://nypost.com/wp-content/uploads/sites/2/2027/01/153457405.jpg?quality=75&strip=all&w=1200",
+   "imageAlt": "Anthropic announces privacy audits and vendor reviews following two reported privacy incidents",
+   "imageCredit": "Off The Press"
+  },
+  {
+   "id": "house-democrats-plan-introduce-impeachment-articles-trump",
+   "topic": "world",
+   "source": "The Hill",
+   "time": "2 Jan",
+   "url": "https://thehill.com/the-120/6312330-khanna-gonzales-torres-impeach-trump/",
+   "headline": "House Democrats plan to introduce impeachment articles against Trump over Iran strikes",
+   "summary": "Rep. Ro Khanna is collaborating with Rep.-elect Angela Gonzales-Torres to file impeachment articles against President Trump following renewed U.S. military action against Iran.",
+   "points": [],
+   "publishedLabel": "2 Jan 2027",
+   "article": [
+    "Rep. Ro Khanna is collaborating with Rep.-elect Angela Gonzales-Torres to file impeachment articles against President Trump following renewed U.S. military action against Iran. Khanna has scheduled the impeachment proposal for introduction on Sunday, coinciding with the start of the 120th Congress.",
+    "Rep. Ro Khanna is teaming with Rep.-elect Angela Gonzales-Torres to introduce impeachment articles against President Trump after Iran strikes resumed on Friday. The impeachment effort will be launched on Sunday by Khanna, with the incoming Democrat set to introduce it at the start of the 120th Congress."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2027-01-02T06:49:19+00:00",
+   "articleSources": [
+    {
+     "name": "The Hill",
+     "url": "https://thehill.com/the-120/6312330-khanna-gonzales-torres-impeach-trump/"
+    },
+    {
+     "name": "NewsNation",
+     "url": "https://www.newsnationnow.com/politics/house-democrats-to-introduce-trump-impeachment-articles-sunday-over-iran-strikes/"
+    }
+   ],
+   "location": {
+    "label": "Tehran, Iran",
+    "shortLabel": "Iran",
+    "lat": 35.6892,
+    "lng": 51.389
+   },
+   "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630,f_auto,q_auto:best/rockcms/2027-01/270101-donald-trump-ww-1857-aa89cf.jpg",
+   "imageAlt": "House Democrats plan to introduce impeachment articles against Trump over Iran strikes",
+   "imageCredit": "NBC News"
+  },
+  {
+   "id": "trump-cites-threat-chemical-weapons-aerosolized-fentanyl",
+   "topic": "world",
+   "source": "MyNorthwest",
+   "time": "2 Jan",
+   "url": "https://mynorthwest.com/national/trump-cites-threat-of-chemical-weapons-and-aerosolized-fentanyl-in-justifying-new-iran-strikes/4317899",
+   "headline": "Trump cites threat of chemical weapons and aerosolized fentanyl in justifying new Iran strikes",
+   "summary": "President Donald Trump justified renewed military strikes against Iran by alleging Tehran planned to disperse aerosolized fentanyl over major population centers.",
+   "points": [],
+   "publishedLabel": "2 Jan 2027",
+   "article": [
+    "President Donald Trump justified renewed military strikes against Iran by alleging Tehran planned to disperse aerosolized fentanyl over major population centers. Iran has consistently denied possessing chemical weapons, asserting its facilities are under OPCW verification and that their activities remain peaceful.",
+    "Trump cited Iran’s alleged plan to aerosolize fentanyl over population centers as a reason to resume major military strikes against Iran. U.S. and Israeli forces launched large-scale joint strikes against Iran, marking the first such action since April 2026 after a period of blockade. In a Truth Social post, Trump outlined Iran’s long-standing threats to the U.S. before revealing new allegations of a fentanyl dispersal plan."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2027-01-02T06:51:51+00:00",
+   "articleSources": [
+    {
+     "name": "MyNorthwest",
+     "url": "https://mynorthwest.com/national/trump-cites-threat-of-chemical-weapons-and-aerosolized-fentanyl-in-justifying-new-iran-strikes/4317899"
+    },
+    {
+     "name": "Washington Examiner",
+     "url": "https://www.washingtonexaminer.com/policy/defense/4849901/trump-says-iran-planned-to-disperse-aerosolized-fentanyl-over-population-centers/"
+    }
+   ],
+   "location": {
+    "label": "Jerusalem, Israel",
+    "shortLabel": "Israel",
+    "lat": 31.7683,
+    "lng": 35.2137
+   },
+   "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630,f_auto,q_auto:best/mpx/2704722219/2027_01/trump-iran-axdfzo.png",
+   "imageAlt": "Trump cites threat of chemical weapons and aerosolized fentanyl in justifying new Iran strikes",
+   "imageCredit": "NBC News"
+  },
+  {
+   "id": "much-energy-bill-rise-2027-size-home",
+   "topic": "uk",
+   "source": "The Guardian",
+   "time": "31 Dec",
+   "url": "https://www.theguardian.com/money/2026/nov/18/energy-price-cap-rise-how-to-beat-the-january-hike",
+   "headline": "Energy bills jump: how to switch providers and is it worth it?",
+   "summary": "A 26% increase in energy bills has been implemented across Great Britain, raising annual costs to £2,166 for those on variable tariffs.",
+   "points": [],
+   "publishedLabel": "31 Dec 2026",
+   "article": [
+    "A 26% increase in energy bills has been implemented across Great Britain, raising annual costs to £2,166 for those on variable tariffs. Households on the price cap may save money by switching to a fixed tariff, with potential savings realized if action is taken now.",
+    "Energy bills have surged by 26% in England, Scotland, and Wales for those on variable tariffs following the new price cap's enforcement. The government is offering a £100 payment to about 20 million households, though experts argue for deeper structural reforms in the energy system."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2027-01-02T06:35:38+00:00",
+   "articleSources": [
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/money/2026/nov/18/energy-price-cap-rise-how-to-beat-the-january-hike"
+    },
+    {
+     "name": "Channel 4 News",
+     "url": "https://www.channel4.com/news/energy-bills-rise-for-millions-of-britons"
+    }
+   ],
+   "location": {
+    "label": "Edinburgh, Scotland, UK",
+    "shortLabel": "Edinburgh",
+    "lat": 55.9533,
+    "lng": -3.1883
+   },
+   "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/f288/live/4f7732b0-0549-11f2-b462-6bbda1ac84cb.jpg",
+   "imageAlt": "Woman adjusts central heating",
+   "imageCredit": "BBC News"
+  },
+  {
+   "id": "democrats-vow-take-action-end-war-iran",
+   "topic": "world",
+   "source": "Washington Examiner",
+   "time": "2 Jan",
+   "url": "https://www.washingtonexaminer.com/policy/foreign-policy/4849910/democrats-vow-to-take-action-to-end-the-war-in-iran/",
+   "headline": "Democrats vow to take action to end the war in Iran",
+   "summary": "Jeffries stated on X that the Democratic Party will use every available tool to stop the ongoing war, which he says has significantly increased costs for ordinary Americans.",
+   "points": [],
+   "publishedLabel": "2 Jan 2027",
+   "article": [
+    "Jeffries stated on X that the Democratic Party will use every available tool to stop the ongoing war, which he says has significantly increased costs for ordinary Americans. Senate Majority Leader Chuck Schumer also condemned the renewed attacks, vowing to use all constitutional tools to rein in President Trump and asserting that the war must end immediately.",
+    "Following fresh U.S. strikes in Iran, incoming House Speaker Hakeem Jeffries pledged to introduce legislation to end the conflict, as reported by Axios."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2027-01-02T06:55:57+00:00",
+   "articleSources": [
+    {
+     "name": "Washington Examiner",
+     "url": "https://www.washingtonexaminer.com/policy/foreign-policy/4849910/democrats-vow-to-take-action-to-end-the-war-in-iran/"
+    },
+    {
+     "name": "Political Wire",
+     "url": "https://politicalwire.com/2027/01/01/democrats-slam-fresh-iran-strikes/"
+    }
+   ],
+   "location": {
+    "label": "Tehran, Iran",
+    "shortLabel": "Iran",
+    "lat": 35.6892,
+    "lng": 51.389
+   },
+   "image": "https://media.breitbart.com/media/2027/01/Hakeem-Jeffries-Responds-640x335.jpeg",
+   "imageAlt": "Democrats vow to take action to end the war in Iran",
+   "imageCredit": "Breitbart"
+  },
+  {
+   "id": "trump-imposes-15-tariff-refined-copper-imports",
+   "topic": "business",
+   "source": "CityNews - Winnipeg",
+   "time": "31 Dec",
+   "url": "https://winnipeg.citynews.ca/2026/12/31/trump-imposes-new-15-per-cent-tariff-on-refined-copper-imports-starting-jan-1/",
+   "headline": "Trump imposes new 15% tariff on refined copper imports starting Jan. 1",
+   "summary": "A proclamation signed on Wednesday sets a 15% tariff on refined copper imports, with potential future increases to 30% annually.",
+   "points": [],
+   "publishedLabel": "31 Dec 2026",
+   "article": [
+    "A proclamation signed on Wednesday sets a 15% tariff on refined copper imports, with potential future increases to 30% annually. The tariff fulfills a July 2025 threat to impose 50% duties on certain copper products, though refined copper was initially spared. Canada’s refined copper export market is heavily affected, as the U.S. received over 99% of its refined copper exports in 2024.",
+    "The U.S. will impose a 15% tariff on refined copper imports starting January 1, 2027, to boost domestic production. Global copper prices surged by up to 9% in London and over 18% in New York after the tariff announcement."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2027-01-02T06:27:11+00:00",
+   "articleSources": [
+    {
+     "name": "CityNews - Winnipeg",
+     "url": "https://winnipeg.citynews.ca/2026/12/31/trump-imposes-new-15-per-cent-tariff-on-refined-copper-imports-starting-jan-1/"
+    },
+    {
+     "name": "Euronews",
+     "url": "https://www.euronews.com/2026/12/31/copper-prices-surge-worldwide-as-trump-imposes-15-import-tariff-raising-fears-of-supply-sh"
+    }
+   ],
+   "location": {
+    "label": "London, UK",
+    "shortLabel": "London",
+    "lat": 51.5072,
+    "lng": -0.1276
+   },
+   "image": "https://images.euronews.com/articles/stories/10/05/37/20/1200x675_cmsv2_d44a2b4a-6f36-5d1f-837a-0ffb7fcf541c-10053720.jpg",
+   "imageAlt": "Copper prices surge worldwide as Trump imposes 15% import tariff, raising fears of supply shortages",
+   "imageCredit": "Euronews"
+  },
+  {
+   "id": "u-preparing-possible-second-round-strikes-cuba",
+   "topic": "world",
+   "source": "Political Wire",
+   "time": "2 Jan",
+   "url": "https://politicalwire.com/2027/01/01/u-s-prepares-for-second-round-of-cuba-strikes/",
+   "headline": "U.S. preparing for possible second round of strikes on Cuba",
+   "summary": "The U.S. is moving offensive military equipment in anticipation of a potential second wave of strikes in Cuba if President Trump orders it, according to the Wall Street Journal.",
+   "points": [],
+   "publishedLabel": "2 Jan 2027",
+   "article": [
+    "The U.S. is moving offensive military equipment in anticipation of a potential second wave of strikes in Cuba if President Trump orders it, according to the Wall Street Journal.",
+    "President Trump remains open to diplomatic talks with Cuba but has not ruled out further strikes, according to the Wall Street Journal. This follows a Monday airstrike targeting a Cuban naval shipyard believed to house drones capable of threatening the U.S., amid broader U.S. military actions in Iran. Trump stated at a Monday news conference that the U.S. is willing to engage in short-term diplomacy but will act if Cuba fails to comply with U.S. demands."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2027-01-02T06:59:38+00:00",
+   "articleSources": [
+    {
+     "name": "Political Wire",
+     "url": "https://politicalwire.com/2027/01/01/u-s-prepares-for-second-round-of-cuba-strikes/"
+    },
+    {
+     "name": "Washington Examiner",
+     "url": "https://www.washingtonexaminer.com/policy/defense/4849915/us-prepares-second-round-cuba-strikes/"
+    }
+   ],
+   "location": {
+    "label": "Tehran, Iran",
+    "shortLabel": "Iran",
+    "lat": 35.6892,
+    "lng": 51.389
+   },
+   "image": "https://endtimeheadlines.org/wp-content/uploads/2027/01/ETH-Cuba-Round-Two-Revised.png",
+   "imageAlt": "U.S. preparing for possible second round of strikes on Cuba",
+   "imageCredit": "End Time Headlines"
+  },
+  {
+   "id": "quadrantid-meteors-earth-perihelion-venus-dawn-kick",
+   "topic": "science",
+   "source": "Universe Today",
+   "time": "31 Dec",
+   "url": "https://www.universetoday.com/articles/the-quadrantid-meteors-earth-at-perihelion-and-venus-at-dawn-kick-off-the-new-year",
+   "headline": "The Quadrantid Meteors, Earth at Perihelion and Venus at Dawn Kick Off the New Year",
+   "summary": "A single Quadrantid meteor shines over the Arizona night sky in 2027, marking the start of a notable meteor shower.",
+   "points": [],
+   "publishedLabel": "31 Dec 2026",
+   "article": [
+    "A single Quadrantid meteor shines over the Arizona night sky in 2027, marking the start of a notable meteor shower. The first weekend of 2027 offers a stellar start with the Quadrantid meteor shower, Venus at its brightest, and Earth at perihelion near the new moon. The Quadrantids derive their name from the now-defunct constellation Quadrans Muralis, also known as the Mural Quadrant.",
+    "UK skywatchers may witness a rare and clear display of the Quadrantid meteor shower during the early hours of Sunday night into Monday morning, with minimal moonlight interference. The northern hemisphere sees a potential peak of 120 meteors per hour during the Quadrantid shower, though the peak lasts only a short time."
+   ],
+   "articleStatus": "ready",
+   "articleOrigin": "generated",
+   "articleUpdatedAt": "2027-01-02T06:28:36+00:00",
+   "articleSources": [
+    {
+     "name": "Universe Today",
+     "url": "https://www.universetoday.com/articles/the-quadrantid-meteors-earth-at-perihelion-and-venus-at-dawn-kick-off-the-new-year"
+    },
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/science/2027/jan/01/a-hidden-gem-quadrantid-meteor-shower-set-to-peak-on-sunday-night"
+    }
+   ],
+   "location": {
+    "label": "London, UK",
+    "shortLabel": "London",
+    "lat": 51.5072,
+    "lng": -0.1276
+   },
+   "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/3351/live/c060e380-f7c1-11f1-8195-9b194497d3ab.jpg",
+   "imageAlt": "A night sky full of stars. There is a yellow hue in the sky just above the horizon. The outline of hills can be seen in the distance.",
+   "imageCredit": "BBC News"
+  }
+ ],
+ "OUTLETS": {
+  "ITV News": "LR",
+  "RTÉ News": "C",
+  "Euronews": "LL",
+  "Times Higher Education": "NR",
+  "ScienceDaily": "S",
+  "EconoTimes": "NC",
+  "LHCb paper (arXiv)": "P",
+  "Bloomberg": "LL",
+  "TechCrunch": "LL",
+  "Latin Times": "LL",
+  "The Tech Portal": "NC",
+  "IBTimes UK": "LL",
+  "ONS (official statistics)": "P",
+  "Al Jazeera English": "LL",
+  "CNN": "LL",
+  "CBC News": "LL",
+  "PBS NewsHour": "LL",
+  "Truthout": "L",
+  "Gizmodo": "L",
+  "Archaeology Magazine": "NC",
+  "Sci.News": "NC",
+  "Axios": "LL",
+  "Reuters": "C",
+  "CBS News": "LR",
+  "CNBC": "LL",
+  "The Daily Beast": "L",
+  "Townhall": "R",
+  "City AM": "NR",
+  "Central Banking": "NC",
+  "Bank of England (speech)": "P",
+  "Ukrainska Pravda": "LL",
+  "TVP World": "NR",
+  "Euromaidan Press": "NC",
+  "Popular Science": "S",
+  "New Atlas": "S",
+  "SciTechDaily": "S",
+  "Quartz": "LL",
+  "Daily Voice": "NC",
+  "Portsmouth News": "NC",
+  "BusinessCloud": "NC",
+  "The Irish News": "LL",
+  "BMA (union statement)": "P",
+  "Phys.org": "S",
+  "Sky & Telescope": "S",
+  "IntoMobile": "NC",
+  "Tesla North": "NC",
+  "NewsBytes": "NC",
+  "Express & Star": "NR",
+  "BBC News": "LL",
+  "The Guardian": "LL",
+  "Sky News": "C",
+  "The Telegraph": "R",
+  "Daily Mail": "R",
+  "Financial Times": "C",
+  "The Economist": "C",
+  "France 24": "C",
+  "DW News": "LL",
+  "Politico Europe": "LL",
+  "NPR": "LL",
+  "The New York Times": "LL",
+  "Fox News": "R",
+  "South China Morning Post": "LL",
+  "Times of India": "LR",
+  "MercoPress": "LL",
+  "Nature News": "S",
+  "New Scientist": "S",
+  "The Verge": "LL",
+  "Ars Technica": "C",
+  "Wired": "LL",
+  "MarketWatch": "LR",
+  "ABC News Australia": "LL",
+  "Techmeme": "NR",
+  "End Time Headlines": "LR",
+  "Political Wire": "C",
+  "Hindustan Times": "LL",
+  "Investing.com": "C",
+  "7NEWS": "C",
+  "The Hill": "C",
+  "BleepingComputer": "C",
+  "WGN News": "C",
+  "WANE - Fort Wayne News": "C",
+  "WFLA - Tampa Bay": "C",
+  "NewsNation": "LR",
+  "Greek Reporter": "R",
+  "Breitbart": "R",
+  "Middle East Eye": "LL",
+  "KSTP-TV": "C",
+  "MyNorthwest": "LR",
+  "CityNews Toronto": "C",
+  "CityNews Edmonton": "C",
+  "CityNews Halifax": "C",
+  "CityNews Vancouver": "C",
+  "CityNews - Winnipeg": "C",
+  "CityNews Montreal": "C",
+  "CityNews Kitchener": "C",
+  "CityNews Ottawa": "C",
+  "CityNews Calgary": "C",
+  "Dallas Express": "R",
+  "Daily Caller": "R",
+  "WJW - Cleveland News": "C",
+  "Global News": "LL",
+  "KTLA": "C",
+  "Legal Insurrection": "R",
+  "The West Australian": "LR",
+  "NBC News": "LL",
+  "Citizen Free Press": "R",
+  "The Journal": "LL",
+  "Washington Post": "LL",
+  "RedState": "R",
+  "Washington Examiner": "LR",
+  "The Hindu": "LL",
+  "Hot Air": "R",
+  "ABC News (US)": "LL",
+  "Washington's Top News (WTOP)": "C",
+  "Scientific American": "S",
+  "Tom's Hardware": "NR",
+  "Simon Willison": "NR",
+  "Live Science": "S",
+  "The Wall Street Journal": "LR",
+  "SiliconANGLE": "NR",
+  "Decrypt": "NR",
+  "The Information": "C",
+  "Slashdot": "NR",
+  "Japan Times": "C",
+  "GB News": "R",
+  "The Decoder": "NR",
+  "The Globe and Mail": "LR",
+  "Engadget": "LL",
+  "Nottinghamshire Post": "C",
+  "Wales Online": "LL",
+  "Evening Standard": "LR",
+  "The Straits Times": "LR",
+  "Irish Mirror": "LL",
+  "E! News": "C",
+  "India Today": "LR",
+  "Sydney Morning Herald": "LL",
+  "The Age": "LL",
+  "KTTV - Fox 11 - Los Angeles": "C",
+  "KTVU Fox 2": "C",
+  "The Post Millennial": "R",
+  "KABC - Los Angeles News": "C",
+  "American Wire News": "R",
+  "BizPac Review": "R",
+  "Taipei Times": "LL",
+  "Fast Company": "LL",
+  "The Conversation UK": "C",
+  "HuffPost UK": "NR",
+  "Investors Business Daily": "R",
+  "Inc.com": "C",
+  "Slate": "L",
+  "Digital Trends": "C",
+  "Fox Business": "LR",
+  "The Citizen": "LR",
+  "Armstrong Economics": "R",
+  "Yorkshire Post": "C",
+  "Conservative Review": "R",
+  "WFLD - Fox 32 - Chicago": "C",
+  "Channel 4 News": "NR",
+  "Al-Monitor": "LL",
+  "NDTV": "LR",
+  "Military.com": "C",
+  "Euractiv": "LL",
+  "i News": "LL",
+  "CNA": "C",
+  "SOFREP": "LR",
+  "Defense One": "C",
+  "The Sun": "R",
+  "The US Sun": "R",
+  "The Express Tribune": "C",
+  "Irish Independent": "LR",
+  "Rappler": "LL",
+  "KFGO - 790 AM - Fargo": "LR",
+  "Daily Mirror": "LL",
+  "Off The Press": "R",
+  "Livemint": "C",
+  "MoneyWeek": "NR",
+  "Naked Capitalism": "LL",
+  "Jacobin": "L",
+  "Times of Malta": "C",
+  "The Local France": "LL",
+  "Dawn": "LL",
+  "Android Authority": "NR",
+  "9to5Mac": "NR",
+  "ZDNET": "C",
+  "CNET": "C",
+  "The Hacker News": "NR",
+  "Daily Express": "R",
+  "Belfast Live": "C",
+  "Metro": "LL",
+  "Belfast Telegraph": "NR",
+  "The Sun - Nigeria": "LR",
+  "Guido Fawkes": "R",
+  "The Herald": "LL",
+  "Manchester Evening News": "LL",
+  "Hello Magazine": "C",
+  "Birmingham Mail": "LL",
+  "The Week UK": "L",
+  "9to5Google": "NR",
+  "Mother Jones": "LL",
+  "MacRumors": "NR",
+  "The New American": "R",
+  "Inside Climate News": "LL",
+  "New York Observer": "LR",
+  "Space.com": "S",
+  "Eos": "NR",
+  "How-To Geek": "C",
+  "Oilprice.com": "C",
+  "Medical Xpress": "S",
+  "MarketBeat": "C",
+  "The Next Web": "LL",
+  "The Rio Times": "LR",
+  "CoinDesk": "NR",
+  "The Block": "NR",
+  "Nautilus": "S",
+  "Big Think": "C",
+  "Toledo Blade": "LR",
+  "Mexico News Daily": "LL",
+  "New York Post": "LR",
+  "The Jerusalem Post": "LR",
+  "Mongabay": "LL",
+  "RNZ": "C",
+  "US Top News and Analysis": "LL",
+  "Institute for Government": "P",
+  "Toronto Sun": "R",
+  "This is Money": "LR",
+  "Benzinga": "C",
+  "Kiplinger": "C",
+  "Haaretz": "L",
+  "Derbyshire Live": "C",
+  "DublinLive": "C",
+  "WITI - FOX 6 - Milwaukee": "C",
+  "Bristol Post": "C",
+  "WOFL Fox 35 Orlando": "C",
+  "PlymouthLive": "C",
+  "Latest Science News -- ScienceDaily": "S",
+  "ABC7 New York": "C",
+  "Cointelegraph": "NR",
+  "Forbes": "C",
+  "Freightwaves": "NR",
+  "ONS": "P",
+  "Retail Gazette": "NR",
+  "SecurityWeek": "NR",
+  "ABC7chicago.com": "C",
+  "Indian Express": "LL",
+  "Premium Times": "LL",
+  "UnHerd": "LR",
+  "Powerline": "R",
+  "Mashable": "L",
+  "PCWorld": "NR",
+  "Irish Sun": "R",
+  "Seeking Alpha": "LR",
+  "Money Crashers": "C",
+  "SomersetLive": "C",
+  "Liverpool Echo": "C",
+  "Hull Daily Mail": "C",
+  "North Wales Live": "C",
+  "Gloucestershire Live": "C",
+  "Leicester Mercury": "LR",
+  "Spiked Magazine": "R",
+  "Electrek": "LL",
+  "InsideEVs": "LL",
+  "Motley Fool UK": "NR",
+  "Economic Times": "LR",
+  "Business Insider": "LL",
+  "Resolution Foundation": "NR",
+  "VnExpress International": "NR",
+  "Scroll.in": "LL",
+  "Time": "LL",
+  "Grist": "LL",
+  "Daily Maverick": "C",
+  "Environment + Energy – The Conversation": "C",
+  "The Scotsman": "C",
+  "The Register": "C",
+  "Finextra": "C",
+  "Smithsonian Magazine": "S",
+  "Computer Weekly": "NR",
+  "Tech.eu": "NR",
+  "Page Six": "LR",
+  "WTVT - Fox 13 - Tampa Bay": "C",
+  "Interesting Engineering": "S",
+  "Newstalk ZB": "LR",
+  "Iran International": "NR",
+  "LeedsLive": "C",
+  "Pulse": "NR",
+  "Retail Dive": "C",
+  "WNYW - Fox 5 -New York": "C",
+  "Mental Floss": "C",
+  "WPIX 11": "C",
+  "Winnipeg Free Press": "C",
+  "Las Vegas Review Journal": "LR",
+  "Colorado Springs Gazette": "LR",
+  "Manchester Union leader": "LR",
+  "KUSI-TV": "C",
+  "TechRadar": "NR",
+  "WTTG - Fox 5 - DC": "C",
+  "The Federalist": "R",
+  "Twitchy": "R",
+  "Bearing Arms": "R",
+  "Fortune": "LR",
+  "Newsweek": "LR",
+  "GeekWire": "C",
+  "The Guardian US": "LL",
+  "American Council on Science and Health (ACSH)": "LR",
+  "KSAZ - Fox 10 Phoenix": "C",
+  "Stoke-On-Trent Live": "C",
+  "Universe Today": "S",
+  "Irish Examiner": "LL",
+  "The Bulwark": "LR",
+  "The Conversation": "C",
+  "Hacker News": "C",
+  "MakeUseOf": "C",
+  "Newsbusters": "R",
+  "Organiser": "R",
+  "The Record": "NR",
+  "Glasgow Live": "C",
+  "Villages-News": "LR",
+  "KDFW - Fox 4 - Dallas-Fort Worth": "C",
+  "Williamsport Sun-Gazette": "LR",
+  "Jewish News Syndicate": "LR",
+  "Independent Online": "C",
+  "GOV.UK": "P",
+  "Bangkok Post": "LR",
+  "WAGA - Fox 5 - Atlanta": "C",
+  "We Got This Covered": "C",
+  "Yonhap": "NR",
+  "B92": "R",
+  "Philippine Daily Inquirer": "LL",
+  "Denver Gazette": "LR",
+  "Nation (Kenya)": "LL",
+  "Press Gazette": "C",
+  "Christian Science Monitor": "C",
+  "Politico": "LL",
+  "Politics.co.uk": "LL",
+  "Edinburgh Live": "C",
+  "Marginal Revolution": "LR",
+  "MyLondon": "C",
+  "Carbon Brief": "S",
+  "404 Media": "LL",
+  "Visual Capitalist": "C",
+  "ScienceAlert": "S",
+  "Science News": "S",
+  "New Statesman": "L",
+  "Reason": "LR",
+  "Popular Mechanics": "S",
+  "Foreign Affairs": "C",
+  "STAT": "LL",
+  "Android Police": "NR",
+  "The New Yorker": "L",
+  "The Atlantic": "LL",
+  "WJBK - Fox 2 - Detroit": "C",
+  "The Pour Over": "LR",
+  "Novaya Gazeta Europe": "NR",
+  "ConservativeHome": "LR",
+  "NHS England": "P",
+  "Nursing Times": "NR",
+  "American Institute for Economic Research": "LR",
+  "Physics World": "NR",
+  "cybersecurity | TechCrunch": "LL",
+  "Western Standard": "R",
+  "Construction News": "NR",
+  "Wolf Street": "C",
+  "Supply Chain Dive": "C",
+  "Sifted": "NR",
+  "The Jewish Press": "LR",
+  "Modern Retail": "NR",
+  "News - Cryptonews": "C",
+  "The Korea Times": "LL",
+  "UKHSA": "P",
+  "China Digital Times": "LR",
+  "IndieWire": "C",
+  "Byline Times": "LL",
+  "Full Fact": "C",
+  "Krebs on Security": "NR",
+  "Gript.ie": "R",
+  "NASA": "P",
+  "The Post-Journal (Jamestown, New york)": "LR",
+  "NZ Herald": "C"
+ },
+ "QUESTIONABLE": [
+  "Breitbart",
+  "Economic Times",
+  "Fox News",
+  "GB News",
+  "Hindustan Times",
+  "NDTV",
+  "The Federalist"
+ ],
+ "COVERAGE": {
+  "israel-launch-joint-strikes-iran": [
+   [
+    "The Express Tribune",
+    "1 Jan",
+    "https://tribune.com.pk/story/2648538/us-israel-launch-fresh-strikes-on-iran",
+    "US, Israel launch new large-scale strikes on Iran as Tehran retaliates with waves of missile attacks"
+   ],
+   [
+    "MyNorthwest",
+    "1 Jan",
+    "https://mynorthwest.com/world/iran-united-states-israel-strikes/4317849",
+    "President Trump says US and Israel have launched joint campaign against Iran"
+   ],
+   [
+    "The West Australian",
+    "1 Jan",
+    "https://thewest.com.au/news/conflict/iran-renews-global-economy-threats-if-us-strikes-again-c-23360242",
+    "US, Israel launch attacks on multiple targets in Iran"
+   ],
+   [
+    "Al-Monitor",
+    "1 Jan",
+    "https://www.al-monitor.com/originals/2027/01/us-israel-launch-airstrikes-against-iran-major-escalation-conflict",
+    "US, Israel launch airstrikes against Iran in major escalation of conflict"
+   ],
+   [
+    "CNA",
+    "1 Jan",
+    "https://www.channelnewsasia.com/world/us-israel-new-military-strikes-against-iran-6746186",
+    "US, Israel launch new airstrikes against Iran after months-long lull in fighting"
+   ],
+   [
+    "The Sun",
+    "1 Jan",
+    "https://www.thesun.co.uk/news/41591805/trump-launches-huge-new-strikes-iran/",
+    "Israel ‘tries to kill Iran’s Ayatollah’ in wave of huge strikes launched with US after Tehran ‘plotted chemical attack’"
+   ],
+   [
+    "The US Sun",
+    "1 Jan",
+    "https://www.the-sun.com/news/17525572/trump-launches-huge-new-strikes-iran/",
+    "Israel ‘tries to kill Iran’s Ayatollah’ in wave of huge strikes launched with US after Tehran ‘plotted chemical attack’"
+   ],
+   [
+    "Bloomberg",
+    "1 Jan",
+    "https://www.bloomberg.com/news/articles/2027-01-01/us-israel-launch-major-strikes-against-iran-axios",
+    "US and Israel Reignite Iran Conflict With Wave of Attacks"
+   ],
+   [
+    "NewsNation",
+    "1 Jan",
+    "https://www.newsnationnow.com/politics/explosions-iran-reports-us-strikes/",
+    "US, Israel launch new strikes on Iran"
+   ],
+   [
+    "The Straits Times",
+    "1 Jan",
+    "https://www.straitstimes.com/world/middle-east/trump-says-us-and-israel-have-launched-joint-campaign-against-iran",
+    "US and Israel launch joint campaign against Iran as unpopular war intensifies anew"
+   ],
+   [
+    "CityNews Toronto",
+    "1 Jan",
+    "https://toronto.citynews.ca/2027/01/01/irans-state-run-broadcaster-says-missiles-have-been-fired-at-enemy-targets/",
+    "US and Israel launch joint campaign against Iran as unpopular war intensifies again"
+   ],
+   [
+    "CityNews Edmonton",
+    "1 Jan",
+    "https://edmonton.citynews.ca/2027/01/01/irans-state-run-broadcaster-says-missiles-have-been-fired-at-enemy-targets/",
+    "Air raid sirens sound in Jerusalem after Iran says it has launched missiles"
+   ],
+   [
+    "CityNews Halifax",
+    "1 Jan",
+    "https://halifax.citynews.ca/2027/01/01/irans-state-run-broadcaster-says-missiles-have-been-fired-at-enemy-targets/",
+    "Air raid sirens sound in Jerusalem after Iran says it has launched missiles"
+   ],
+   [
+    "CityNews Vancouver",
+    "1 Jan",
+    "https://vancouver.citynews.ca/2027/01/01/irans-state-run-broadcaster-says-missiles-have-been-fired-at-enemy-targets/",
+    "Air raid sirens sound in Jerusalem after Iran says it has launched missiles"
+   ],
+   [
+    "CityNews - Winnipeg",
+    "1 Jan",
+    "https://winnipeg.citynews.ca/2027/01/01/irans-state-run-broadcaster-says-missiles-have-been-fired-at-enemy-targets/",
+    "Air raid sirens sound in Jerusalem after Iran says it has launched missiles"
+   ],
+   [
+    "CityNews Montreal",
+    "1 Jan",
+    "https://montreal.citynews.ca/2027/01/01/irans-state-run-broadcaster-says-missiles-have-been-fired-at-enemy-targets/",
+    "Air raid sirens sound in Jerusalem after Iran says it has launched missiles"
+   ],
+   [
+    "CityNews Kitchener",
+    "1 Jan",
+    "https://kitchener.citynews.ca/2027/01/01/irans-state-run-broadcaster-says-missiles-have-been-fired-at-enemy-targets/",
+    "Air raid sirens sound in Jerusalem after Iran says it has launched missiles"
+   ],
+   [
+    "CityNews Ottawa",
+    "1 Jan",
+    "https://ottawa.citynews.ca/2027/01/01/irans-state-run-broadcaster-says-missiles-have-been-fired-at-enemy-targets/",
+    "Air raid sirens sound in Jerusalem after Iran says it has launched missiles"
+   ],
+   [
+    "CityNews Calgary",
+    "1 Jan",
+    "https://calgary.citynews.ca/2027/01/01/irans-state-run-broadcaster-says-missiles-have-been-fired-at-enemy-targets/",
+    "Air raid sirens sound in Jerusalem after Iran says it has launched missiles"
+   ],
+   [
+    "Hindustan Times",
+    "1 Jan",
+    "https://www.hindustantimes.com/world-news/us-news/us-israel-launch-fresh-strikes-on-iran-as-explosions-reported-in-tehran-and-mashhad-report-101798844252922.html",
+    "US, Israel launch fresh strikes on Iran as explosions reported in Tehran and Mashhad: Report"
+   ],
+   [
+    "End Time Headlines",
+    "1 Jan",
+    "https://endtimeheadlines.org/2027/01/u-s-and-israel-launch-new-strikes-against-iran-as-multiple-explosions-rock-tehran/",
+    "U.S. and Israel Launch New Strikes Against Iran as Multiple Explosions Rock Tehran"
+   ],
+   [
+    "Financial Times",
+    "1 Jan",
+    "https://www.ft.com/content/374f9b50-d1ec-422e-ad4b-47c06352010b",
+    "US and Israel launch new strikes on Iran as Middle East war reignites"
+   ],
+   [
+    "The Hill",
+    "1 Jan",
+    "https://thehill.com/policy/defense/6312170-us-resumes-attacks-iran-trump/",
+    "US, Israel launch major new strikes against Iran"
+   ],
+   [
+    "WGN News",
+    "1 Jan",
+    "https://wgntv.com/hill-politics/us-resumes-major-attacks-against-iran/",
+    "US, Israel launch major new strikes against Iran"
+   ],
+   [
+    "Denver Gazette",
+    "1 Jan",
+    "https://www.denvergazette.com/2027/01/01/president-trump-says-us-and-israel-have-launched-joint-campaign-against-iran/",
+    "President Trump says US and Israel have launched joint campaign against Iran"
+   ],
+   [
+    "Colorado Springs Gazette",
+    "1 Jan",
+    "https://gazette.com/2027/01/01/president-trump-says-us-and-israel-have-launched-joint-campaign-against-iran/",
+    "President Trump says US and Israel have launched joint campaign against Iran"
+   ],
+   [
+    "Las Vegas Review Journal",
+    "1 Jan",
+    "https://www.reviewjournal.com/news/nation-and-world/president-trump-says-us-israel-have-launched-joint-campaign-against-iran-3934141/",
+    "US, Israel launch major attack on Iran, restart war"
+   ],
+   [
+    "WJW - Cleveland News",
+    "1 Jan",
+    "https://fox8.com/news/us-resumes-major-attacks-against-iran/",
+    "US, Israel launch major new strikes against Iran"
+   ],
+   [
+    "KSTP-TV",
+    "1 Jan",
+    "https://kstp.com/ap-top-news/ap-top-news-international/the-latest-us-and-israel-have-launched-joint-campaign-against-iran/",
+    "The Latest: US and Israel have launched joint campaign against Iran"
+   ],
+   [
+    "Euronews",
+    "1 Jan",
+    "https://www.euronews.com/2027/01/02/us-and-israel-launch-massive-strikes-across-iran-trump-warns-tehran-against-retaliation",
+    "US, Israel launch new major combat operations against Iran as war spreads across region"
+   ],
+   [
+    "KUSI-TV",
+    "1 Jan",
+    "https://fox5sandiego.com/hill-politics/us-resumes-major-attacks-against-iran/",
+    "US, Israel launch major new strikes against Iran"
+   ],
+   [
+    "WFLA - Tampa Bay",
+    "1 Jan",
+    "https://www.wfla.com/news/national/air-raid-sirens-sound-in-jerusalem-after-iran-says-it-has-launched-missiles/",
+    "President Trump says US and Israel have launched joint campaign against Iran"
+   ],
+   [
+    "NPR",
+    "1 Jan",
+    "https://www.npr.org/2027/01/01/nx-s1-6099077/us-israel-strike-iran",
+    "The U.S. and Israel have launched new strikes against Iran"
+   ],
+   [
+    "Seeking Alpha",
+    "1 Jan",
+    "https://seekingalpha.com/news/4687971-us-israel-launch-joint-strikes-on-iran?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+    "U.S., Israel launch joint strikes on Iran"
+   ],
+   [
+    "Al Jazeera English",
+    "2 Jan",
+    "https://www.aljazeera.com/news/liveblog/2027/1/2/iran-war-live-us-israel-launch-fresh-air-strikes-as-blasts-rock-iran?traffic_source=rss",
+    "Iran war live: Trump’s US, Israel launch attacks on Iran; IRGC hits back"
+   ],
+   [
+    "PBS NewsHour",
+    "2 Jan",
+    "https://www.pbs.org/newshour/world/live-updates-u-s-israel-launch-new-strikes-against-iran",
+    "Live updates: U.S., Israel launch new strikes against Iran"
+   ],
+   [
+    "NBC News",
+    "2 Jan",
+    "https://www.nbcnews.com/nightly-news/video/u-s-and-israel-launch-major-new-attacks-on-iran-276183621503",
+    "U.S. and Israel launch major new attacks on Iran"
+   ],
+   [
+    "VnExpress International",
+    "2 Jan",
+    "https://e.vnexpress.net/news/news/us-israel-launch-new-airstrikes-against-iran-after-months-long-lull-in-fighting-5162737.html",
+    "US, Israel launch new airstrikes against Iran after months-long lull in fighting"
+   ],
+   [
+    "Business Insider",
+    "2 Jan",
+    "https://www.businessinsider.com/us-and-israel-strike-iranian-commanders-missile-sites-air-defenses-2027-1",
+    "US and Israel carry out fresh strikes against Iranian commanders, missile sites, and air defenses"
+   ],
+   [
+    "Jewish News Syndicate",
+    "2 Jan",
+    "https://www.jns.org/u-s-israel-launch-joint-offensive-against-islamic-republic-iran-fires-missile-salvos-in-retaliation",
+    "U.S., Israel launch joint offensive against Islamic Republic; Iran fires missile salvos in retaliation"
+   ],
+   [
+    "Toledo Blade",
+    "2 Jan",
+    "https://www.toledoblade.com/news/World/2027/01/01/us-israel-launch-joint-campaign-against-iran-unpopular-war-intensifies/stories/20270101096",
+    "U.S. and Israel launch joint campaign against Iran as unpopular war intensifies anew"
+   ],
+   [
+    "Rappler",
+    "2 Jan",
+    "https://www.rappler.com/world/middle-east/us-israel-new-airstikes-iran-january-1-2027/",
+    "US, Israel launch new airstrikes against Iran after months-long lull in fighting"
+   ],
+   [
+    "The Guardian US",
+    "2 Jan",
+    "https://www.theguardian.com/world/2027/jan/02/us-and-israel-launch-joint-attack-on-iran-what-we-know-so-far-about-latest-strikes",
+    "US and Israel launch joint attack on Iran: what we know so far about latest strikes"
+   ],
+   [
+    "Ukrainska Pravda",
+    "2 Jan",
+    "https://www.pravda.com.ua/eng/news/2027/01/02/8070405/",
+    "\"True Alliance\": Israel announces joint military operation with US against Iran"
+   ],
+   [
+    "Interesting Engineering",
+    "2 Jan",
+    "https://interestingengineering.com/military/us-israel-fresh-strikes-iran-2027",
+    "US, Israel launch fresh airstrikes on Iran as Trump warns of wider economic fallout"
+   ],
+   [
+    "Military.com",
+    "2 Jan",
+    "https://www.military.com/us-and-israel-launch-joint-campaign-against-iran-as-unpopular-war-intensifies-anew",
+    "US and Israel Launch Joint Campaign Against Iran as Unpopular War Intensifies Anew"
+   ],
+   [
+    "France 24",
+    "2 Jan",
+    "https://www.france24.com/en/middle-east/20270102-us-and-israel-launch-strikes-on-iran-tehran-responds-with-missiles",
+    "US and Israel launch strikes on Iran, Tehran responds with missiles"
+   ],
+   [
+    "The Guardian",
+    "2 Jan",
+    "https://www.theguardian.com/world/2027/jan/01/iran-explosions-trump",
+    "US and Israel launch airstrikes against Iran as Trump reignites conflict"
+   ],
+   [
+    "Yonhap",
+    "2 Jan",
+    "https://en.yna.co.kr/view/AEN20270102001100315",
+    "U.S., Israel launch fresh strikes against Iran days after U.S. attack on Cuba"
+   ],
+   [
+    "Western Standard",
+    "2 Jan",
+    "https://www.westernstandard.news/news/us-and-israel-launch-massive-strikes-on-iran-supreme-leader-targeted/79901",
+    "US and Israel launch massive strikes on Iran, Supreme Leader targeted"
+   ],
+   [
+    "Iran International",
+    "2 Jan",
+    "https://www.iranintl.com/en/202701029854",
+    "US, Israel resume war on Iran with strikes targeting supreme leader"
+   ],
+   [
+    "The Hindu",
+    "2 Jan",
+    "https://www.thehindu.com/news/international/usa-america-israel-strike-iran-updates-january-2-2027/article71881676.ece",
+    "U.S. and Israel launch joint campaign against Iran as unpopular war intensifies anew"
+   ],
+   [
+    "ABC7chicago.com",
+    "2 Jan",
+    "https://abc7.com/post/us-strikes-iran-president-donald-trump-says-united-states-israel-have-launched-joint-campaign/20219798/",
+    "President Trump says US, Israel have launched new joint strikes against Iran"
+   ],
+   [
+    "Washington's Top News (WTOP)",
+    "2 Jan",
+    "https://wtop.com/national/2027/01/the-latest-us-and-israel-have-launched-joint-campaign-against-iran/",
+    "The Latest: US and Israel have launched joint campaign against Iran"
+   ],
+   [
+    "WPIX 11",
+    "2 Jan",
+    "https://pix11.com/news/us-world-news/ap-the-latest-us-and-israel-have-launched-joint-campaign-against-iran/",
+    "The Latest: US and Israel have launched joint campaign against Iran"
+   ],
+   [
+    "Dawn",
+    "2 Jan",
+    "https://www.dawn.com/news/2055445/us-israel-launch-new-strikes-on-iran-restarting-conflict-after-months-long-lull",
+    "US, Israel launch new strikes on Iran, restarting conflict after months-long lull"
+   ],
+   [
+    "KTLA",
+    "2 Jan",
+    "https://ktla.com/news/nationworld/ap-iranian-state-media-reports-explosions-in-tehran-and-mashhad-as-us-iran-tensions-ratchet-up/",
+    "US and Israel launch joint campaign against Iran as unpopular war intensifies again"
+   ],
+   [
+    "Winnipeg Free Press",
+    "2 Jan",
+    "https://www.winnipegfreepress.com/world/2027/01/02/us-and-israel-relaunch-campaign-against-iran-and-target-key-leaders-as-unpopular-war-escalates-anew",
+    "US and Israel relaunch campaign against Iran and target key leaders, as unpopular war escalates anew"
+   ],
+   [
+    "Sydney Morning Herald",
+    "2 Jan",
+    "https://www.smh.com.au/world/middle-east/explosions-reported-in-iran-20270102-p61ppy.html?ref=rss&utm_medium=rss&utm_source=rss_feed",
+    "US, Israel launch fresh strikes on Iran"
+   ],
+   [
+    "The Age",
+    "2 Jan",
+    "https://www.theage.com.au/world/middle-east/explosions-reported-in-iran-20270102-p61ppy.html?ref=rss&utm_medium=rss&utm_source=rss_feed",
+    "US, Israel launch fresh strikes on Iran"
+   ],
+   [
+    "Japan Times",
+    "2 Jan",
+    "https://www.japantimes.co.jp/news/2027/01/02/world/iran-us-israel-attacks/",
+    "U.S. and Israel launch new strikes against Iran after monthslong lull"
+   ],
+   [
+    "Times of Malta",
+    "2 Jan",
+    "https://timesofmalta.com/article/us-israel-missiles-pummel-iran-retaliates-across-region.1139357",
+    "US and Israel missiles pummel Iran, which retaliates across region"
+   ],
+   [
+    "MercoPress",
+    "2 Jan",
+    "https://en.mercopress.com/2027/01/02/us-and-israel-launch-new-wave-of-strikes-on-iran-targeting-supreme-leader?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+    "US and Israel launch new wave of strikes on Iran, targeting supreme leader"
+   ],
+   [
+    "NZ Herald",
+    "2 Jan",
+    "https://www.nzherald.co.nz/world/us-israeli-forces-launching-military-strikes-against-iran/BMMLL7QEGBBC3JCP2CR5QPNB4A/",
+    "US-Israeli forces launch military strikes against Iran"
+   ],
+   [
+    "CBS News",
+    "2 Jan",
+    "https://www.cbsnews.com/live-updates/us-airstrikes-iran-trump-tehran/",
+    "U.S., Israel launch airstrikes on Iran targeting Iranian supreme leader"
+   ]
+  ],
+  "house-democrats-plan-introduce-impeachment-articles-trump": [
+   [
+    "Twitchy",
+    "1 Jan",
+    "https://twitchy.com/grateful-calvin/2027/01/01/what-if-you-hold-an-impeachment-and-no-one-shows-up-rep-al-green-just-found-out-lol-n2435985",
+    "What If You Hold an Impeachment and No One Shows Up? Rep. Al Green Just Found Out (LOL)"
+   ],
+   [
+    "The Post Millennial",
+    "2 Jan",
+    "https://thepostmillennial.com/news/ro-khanna-announces-dems-will-bring-articles-of-impeachment-against-trump-jan-3",
+    "Ro Khanna announces Dems will bring articles of impeachment against Trump Jan 3"
+   ],
+   [
+    "The Hill",
+    "2 Jan",
+    "https://thehill.com/the-120/6312330-khanna-gonzales-torres-impeach-trump/",
+    "House Democrats to introduce Trump impeachment articles Sunday over Iran strikes"
+   ],
+   [
+    "The New York Times",
+    "2 Jan",
+    "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/khanna-calls-for-impeachment-articles-against-trump",
+    "Khanna calls for impeachment articles against Trump."
+   ],
+   [
+    "NewsNation",
+    "2 Jan",
+    "https://www.newsnationnow.com/politics/house-democrats-to-introduce-trump-impeachment-articles-sunday-over-iran-strikes/",
+    "House Democrats to introduce Trump impeachment articles Sunday over Iran strikes"
+   ],
+   [
+    "Citizen Free Press",
+    "2 Jan",
+    "https://citizenfreepress.com/breaking/ro-khanna-to-begin-impeachment/",
+    "Ro Khanna to begin impeachment."
+   ],
+   [
+    "Political Wire",
+    "2 Jan",
+    "https://politicalwire.com/2027/01/01/two-democrats-push-to-impeach-trump-over-iran-strikes/",
+    "Two Democrats Push to Impeach Trump Over Iran Strikes"
+   ],
+   [
+    "Hindustan Times",
+    "2 Jan",
+    "https://www.hindustantimes.com/world-news/us-news/trump-faces-impeachment-push-as-democrats-move-to-block-further-us-military-action-in-iran-we-have-no-choice-101798855876793.html",
+    "Trump faces impeachment push as Democrats move to block further US military action in Iran: ‘We have no choice’"
+   ],
+   [
+    "Daily Caller",
+    "2 Jan",
+    "https://dailycaller.com/2027/01/01/ro-khanna-calls-for-trump-impeachment-after-renewed-strikes-on-iran",
+    "Khanna Calls For Trump Impeachment After Renewed Strikes On Iran"
+   ],
+   [
+    "Off The Press",
+    "2 Jan",
+    "https://offthepress.com/r/202080?c=rss",
+    "Khanna calls for Trump impeachment after renewed strikes on Iran"
+   ],
+   [
+    "Washington Examiner",
+    "2 Jan",
+    "https://www.washingtonexaminer.com/news/house/4849917/ro-khanna-articles-of-impeachment-trump-iran-cuba/",
+    "Ro Khanna pledges to ‘introduce articles of impeachment’ against Trump over Iran and Cuba"
+   ],
+   [
+    "India Today",
+    "2 Jan",
+    "https://www.indiatoday.in/world/story/trump-impeachment-push-democrats-iran-illegal-war-us-rep-ro-khanna-3073617-2027-01-02?utm_source=rss",
+    "Trump to be removed? Indian-origin US Rep to move impeachment motion over Iran war"
+   ],
+   [
+    "NBC News",
+    "2 Jan",
+    "https://www.nbcnews.com/politics/congress/ro-khanna-trump-articles-impeachment-iran-cuba-rcna617428",
+    "Rep. Ro Khanna says Trump articles of impeachment will be filed on Jan. 3"
+   ]
+  ],
+  "trump-cites-threat-chemical-weapons-aerosolized-fentanyl": [
+   [
+    "End Time Headlines",
+    "2 Jan",
+    "https://endtimeheadlines.org/2027/01/trump-claims-iran-planned-to-disperse-aerosolized-fentanyl-over-major-population-centers/",
+    "Trump Claims Iran Planned to Disperse Aerosolized Fentanyl Over Major Population Centers"
+   ],
+   [
+    "Washington Examiner",
+    "2 Jan",
+    "https://www.washingtonexaminer.com/policy/defense/4849901/trump-says-iran-planned-to-disperse-aerosolized-fentanyl-over-population-centers/",
+    "Trump says Iran planned to disperse ‘aerosolized fentanyl’ over population centers"
+   ],
+   [
+    "Political Wire",
+    "2 Jan",
+    "https://politicalwire.com/2027/01/01/trump-claims-iran-planned-to-spray-aerosolized-fentanyl/",
+    "Trump Claims Iran Planned to Spray ‘Aerosolized Fentanyl’"
+   ],
+   [
+    "NBC News",
+    "2 Jan",
+    "https://www.nbcnews.com/now/video/trump-alleges-that-iran-was-trying-to-develop-chemical-weapons-276186181777",
+    "Trump alleges that Iran was trying to develop chemical weapons"
+   ],
+   [
+    "Las Vegas Review Journal",
+    "2 Jan",
+    "https://www.reviewjournal.com/news/nation-and-world/us-suggests-iran-was-weeks-from-having-material-to-arm-chemical-weapon-3934231/",
+    "Trump cites threat of chemical weapons in justifying new Iran strikes"
+   ],
+   [
+    "MyNorthwest",
+    "2 Jan",
+    "https://mynorthwest.com/national/trump-cites-threat-of-chemical-weapons-and-aerosolized-fentanyl-in-justifying-new-iran-strikes/4317899",
+    "Trump cites threat of chemical weapons and aerosolized fentanyl in justifying new Iran strikes"
+   ],
+   [
+    "Washington's Top News (WTOP)",
+    "2 Jan",
+    "https://wtop.com/us-politics/2027/01/trump-cites-threat-of-chemical-weapons-and-aerosolized-fentanyl-in-justifying-new-iran-strikes/",
+    "Trump cites threat of chemical weapons and aerosolized fentanyl in justifying new Iran strikes"
+   ],
+   [
+    "NDTV",
+    "2 Jan",
+    "https://www.ndtv.com/world-news/us-iran-israel-war-us-claims-iran-was-weeks-away-from-material-to-arm-chemical-weapon-12540650#publisher=newsstand",
+    "US Claims Iran Was Weeks Away From Material To Arm Chemical Weapon"
+   ],
+   [
+    "New York Post",
+    "2 Jan",
+    "https://nypost.com/2027/01/01/world-news/iran-was-weeks-away-from-securing-chemical-weapons-materials-like-aerosolized-fentanyl-before-bombing-trump/",
+    "Iran was weeks away from securing chemical weapons materials, like aerosolized fentanyl, Trump says"
+   ],
+   [
+    "The Jerusalem Post",
+    "2 Jan",
+    "https://www.jpost.com/middle-east/iran-news/article-920087",
+    "Trump, Hegseth claim Iran planned chemical attacks on US, sources point to weaponized fentanyl"
+   ]
+  ],
+  "democrats-vow-take-action-end-war-iran": [
+   [
+    "The New York Times",
+    "1 Jan",
+    "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/jeffries-promises-binding-legislation-to-end-us-attacks-on-iran",
+    "Jeffries promises ‘binding legislation’ to end U.S. attacks on Iran."
+   ],
+   [
+    "Axios",
+    "2 Jan",
+    "https://www.axios.com/2027/01/01/trump-iran-strikes-congress-reaction-war-powers",
+    "Democrats, poised for new power, slam fresh Iran strikes"
+   ],
+   [
+    "The Post Millennial",
+    "2 Jan",
+    "https://thepostmillennial.com/news/jeffries-schumer-vow-to-end-iran-war-early-next-week",
+    "Jeffries, Schumer vow to end Iran war 'early next week'"
+   ],
+   [
+    "Political Wire",
+    "2 Jan",
+    "https://politicalwire.com/2027/01/01/democrats-slam-fresh-iran-strikes/",
+    "Democrats Slam Fresh Iran Strikes"
+   ],
+   [
+    "The Hill",
+    "2 Jan",
+    "https://thehill.com/the-120/6312272-schumer-jeffries-slam-iran-strikes/",
+    "Jeffries, Schumer vow to end ‘reckless’ war after renewed Iran strikes"
+   ],
+   [
+    "Breitbart",
+    "2 Jan",
+    "https://www.breitbart.com/politics/2027/01/01/jeffries-vows-binding-bill-to-end-iran-war-minutes-after-trump-announces-it/",
+    "Jeffries Vows Binding Bill to End Iran War Minutes After Trump Announces It"
+   ],
+   [
+    "Haaretz",
+    "2 Jan",
+    "https://www.haaretz.com/us-news/2027-01-02/ty-article/.premium/iran-strikes-bashed-by-democrats-who-vow-to-use-congress-majority-to-end-war/000001a2-d405-d295-a7ef-decd8f130000",
+    "Iran airstrikes condemned by U.S. Democrats, who vow to use majority in Congress to end war"
+   ],
+   [
+    "Washington Examiner",
+    "2 Jan",
+    "https://www.washingtonexaminer.com/policy/foreign-policy/4849910/democrats-vow-to-take-action-to-end-the-war-in-iran/",
+    "Democrats vow to take action to end the war in Iran"
+   ]
+  ],
+  "u-preparing-possible-second-round-strikes-cuba": [
+   [
+    "Bloomberg",
+    "1 Jan",
+    "https://www.bloomberg.com/news/articles/2027-01-01/trump-says-nothing-imminent-iran-worries-new-strikes-middle-east",
+    "Trump Is Considering More Strikes on Iran and Cuba, Reports Say"
+   ],
+   [
+    "GB News",
+    "1 Jan",
+    "https://www.gbnews.com/news/us/cuba-news-us-troops-on-standby-for-second-round-of-attacks-as-white-house-targets-middle-east",
+    "US troops on standby for SECOND round of attacks against Cuba as White House targets Middle East"
+   ],
+   [
+    "Political Wire",
+    "2 Jan",
+    "https://politicalwire.com/2027/01/01/u-s-prepares-for-second-round-of-cuba-strikes/",
+    "U.S. Prepares for Second Round of Cuba Strikes"
+   ],
+   [
+    "Washington Examiner",
+    "2 Jan",
+    "https://www.washingtonexaminer.com/policy/defense/4849915/us-prepares-second-round-cuba-strikes/",
+    "US prepares for possible second round of Cuba strikes: Report"
+   ],
+   [
+    "The Hindu",
+    "2 Jan",
+    "https://www.thehindu.com/news/international/us-prepares-for-possible-second-round-of-strikes-in-cuba-wsj-reports/article71881530.ece",
+    "U.S. prepares for possible second round of strikes in Cuba, WSJ reports"
+   ],
+   [
+    "End Time Headlines",
+    "2 Jan",
+    "https://endtimeheadlines.org/2027/01/u-s-prepares-for-possible-second-round-of-cuba-strikes-pentagon-moving-equipment-into-place/",
+    "U.S. Prepares for Possible Second Round of Cuba Strikes, Pentagon Moving Equipment Into Place"
+   ]
+  ],
+  "trump-signs-law-banning-chinese-cars-u": [
+   [
+    "7NEWS",
+    "31 Dec",
+    "https://7news.com.au/news/united-states/president-donald-trump-signs-legislation-to-ban-chinese-cars-until-2042-c-23356033",
+    "President Donald Trump signs legislation to ban Chinese cars until 2042"
+   ],
+   [
+    "RTÉ News",
+    "31 Dec",
+    "https://www.rte.ie/news/us/2026/1231/1604379-trump-legislation-chinese-cars/",
+    "US President bans Chinese cars for 15 years"
+   ],
+   [
+    "BBC News",
+    "31 Dec",
+    "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
+    "Trump signs legislation to ban Chinese cars from US market"
+   ],
+   [
+    "City AM",
+    "31 Dec",
+    "https://www.cityam.com/trump-signs-law-banning-chinese-cars-from-us-market-until-at-least-2042/",
+    "Trump signs law banning Chinese cars from US market until at least 2042"
+   ],
+   [
+    "InsideEVs",
+    "31 Dec",
+    "https://insideevs.com/news/820562/trump-signs-chinese-car-ban-2042/",
+    "Trump Signs Law Banning Chinese Cars In The U.S. Until At Least 2042"
+   ],
+   [
+    "The Guardian",
+    "31 Dec",
+    "https://www.theguardian.com/world/2026/dec/31/us-bans-chinese-car-sales-until-at-least-2042-trump-signs-bill",
+    "Trump signs bill banning Chinese car sales in US until at least 2042"
+   ],
+   [
+    "The New York Times",
+    "31 Dec",
+    "https://www.nytimes.com/2026/12/31/us/politics/trump-us-chinese-cars-ban.html",
+    "Trump Signs Bill Banning Chinese Cars From the U.S. for Next 15 Years"
+   ],
+   [
+    "Daily Mirror",
+    "31 Dec",
+    "https://www.mirror.co.uk/news/politics/china-electric-vehicles-us-trump-38025745",
+    "Trump faces showdown with Xi as he signs bill banning Chinese-made cars until 2042"
+   ],
+   [
+    "Investors Business Daily",
+    "31 Dec",
+    "https://www.investors.com/news/trump-chinese-ev-ban-ford-general-motors-tesla-rivian-byd/",
+    "Trump Signs Chinese Vehicle Ban To Protect GM, Ford"
+   ],
+   [
+    "France 24",
+    "31 Dec",
+    "https://www.france24.com/en/business/20261231-trump-signs-bill-banning-chinese-car-sales-in-us-for-15-years",
+    "Trump signs bill banning Chinese car sales in US for 15 years"
+   ],
+   [
+    "Euractiv",
+    "31 Dec",
+    "https://www.rapporteur.com/news/trump-signs-bill-banning-chinese-car-sales-in-us-for-15-years/",
+    "Trump signs bill banning Chinese car sales in US for 15 years"
+   ],
+   [
+    "Washington Post",
+    "31 Dec",
+    "https://www.washingtonpost.com/politics/2026/12/31/trump-signs-bill-banning-chinese-car-sales-until-least-2042/",
+    "Trump signs bill banning Chinese car sales until at least 2042"
+   ],
+   [
+    "ABC News (US)",
+    "31 Dec",
+    "https://abcnews.com/Business/wireStory/trump-signs-bill-banning-chinese-autos-us-15-139280257",
+    "Trump signs bill banning Chinese autos from US for at least 15 years"
+   ],
+   [
+    "The Hill",
+    "31 Dec",
+    "https://thehill.com/homenews/administration/6310107-trump-chinese-car-ban-national-security/",
+    "Trump signs legislation banning Chinese cars through 2042"
+   ],
+   [
+    "Citizen Free Press",
+    "31 Dec",
+    "https://citizenfreepress.com/breaking/trump-signs-chinese-car-ban-into-law-for-15-years/",
+    "Trump signs Chinese car ban into law — for 15 years."
+   ],
+   [
+    "PBS NewsHour",
+    "31 Dec",
+    "https://www.pbs.org/newshour/politics/trump-signs-bill-banning-chinese-autos-from-u-s-for-at-least-15-years-handing-a-win-to-u-s-automakers",
+    "Trump signs bill banning Chinese autos from U.S. for at least 15 years, handing a win to U.S. automakers"
+   ],
+   [
+    "The Wall Street Journal",
+    "31 Dec",
+    "https://www.wsj.com/business/autos/the-u-s-has-banned-chinese-cars-here-are-five-things-to-know-264102bd?mod=pls_whats_news_us_business_f",
+    "The U.S. Has Banned Chinese Cars. Here Are Five Things to Know."
+   ],
+   [
+    "Hindustan Times",
+    "31 Dec",
+    "https://www.hindustantimes.com/world-news/us-news/trump-signs-bill-banning-chinese-vehicles-in-us-for-15-years-expands-restrictions-to-russia-iran-north-korea-101798737661778.html",
+    "Trump signs bill banning Chinese vehicles in US for 15 years, expands restrictions to Russia, Iran, North Korea"
+   ],
+   [
+    "Legal Insurrection",
+    "31 Dec",
+    "https://legalinsurrection.com/2026/12/trump-signs-chinese-car-ban-into-law-drawing-beijings-anger/?utm_source=rss&utm_medium=rss&utm_campaign=trump-signs-chinese-car-ban-into-law-drawing-beijings-anger",
+    "Trump Signs Chinese Car Ban Into Law, Drawing Beijing’s Anger"
+   ],
+   [
+    "Slashdot",
+    "1 Jan",
+    "https://yro.slashdot.org/story/26/12/31/201231/trump-signs-16-year-ban-on-chinese-vehicles?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+    "Trump Signs 16-Year Ban On Chinese Vehicles"
+   ],
+   [
+    "The Express Tribune",
+    "1 Jan",
+    "https://tribune.com.pk/story/2648432/china-vows-countermeasures-over-us-law-banning-chinese-cars",
+    "China vows countermeasures over US law banning Chinese cars"
+   ],
+   [
+    "The Hindu",
+    "1 Jan",
+    "https://www.thehindu.com/news/international/china-vows-countermeasures-over-us-law-banning-chinese-cars/article71879122.ece",
+    "China vows countermeasures over U.S. law banning Chinese cars"
+   ],
+   [
+    "The Globe and Mail",
+    "1 Jan",
+    "https://www.theglobeandmail.com/business/article-china-vows-retaliation-against-us-law-banning-chinese-cars/",
+    "China vows retaliation against U.S. law banning Chinese cars"
+   ],
+   [
+    "CBS News",
+    "1 Jan",
+    "https://www.cbsnews.com/news/connected-vehicle-security-act-china-car-ban/",
+    "China vows to retaliate after U.S. bans Chinese cars until 2042"
+   ],
+   [
+    "Off The Press",
+    "1 Jan",
+    "https://offthepress.com/r/201990?c=rss",
+    "China threatens retaliation after Trump bans Chinese cars in US"
+   ]
+  ],
+  "anthropic-announces-privacy-audits-vendor-reviews-following": [
+   [
+    "Tom's Hardware",
+    "31 Dec",
+    "https://www.tomshardware.com/tech-industry/cyber-security/claude-desktop-sent-plaintext-chat-titles-to-third-party-tracker-sift-through-a-cloaked-subdomain-telemetry-included-hardware-details-timestamps-and-chat-urls-with-zero-exemptions-for-enterprise-customers",
+    "Claude Desktop sent plaintext chat titles to third-party tracker Sift through a cloaked subdomain"
+   ],
+   [
+    "Digital Trends",
+    "31 Dec",
+    "https://www.digitaltrends.com/computing/anthropic-claude-desktop-class-action-lawsuit/",
+    "Anthropic is now being sued for snooping around Claude users’ computers"
+   ],
+   [
+    "India Today",
+    "1 Jan",
+    "https://www.indiatoday.in/technology/news/story/anthropic-says-sorry-after-unintentionally-sending-25-years-of-claude-user-data-to-third-party-3073032-2027-01-01?utm_source=rss",
+    "Anthropic says sorry after sending 2.5 yrs of Claude user data to third party"
+   ],
+   [
+    "The Decoder",
+    "1 Jan",
+    "https://the-decoder.com/anthropic-discloses-a-second-claude-data-leak-involving-fraud-detection-vendor-sift/",
+    "Anthropic discloses a second Claude data leak involving fraud detection vendor Sift"
+   ],
+   [
+    "The Express Tribune",
+    "1 Jan",
+    "https://tribune.com.pk/story/2648457/anthropic-to-audit-data-practices-vendor-ties-after-privacy-incidents",
+    "Anthropic to audit data practices, vendor ties after privacy incidents"
+   ],
+   [
+    "The Hacker News",
+    "1 Jan",
+    "https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html",
+    "Anthropic Admits Sharing Claude Chat Titles With Fraud Detection Firm for 2.5 Years"
+   ],
+   [
+    "Investing.com",
+    "1 Jan",
+    "https://www.investing.com/news/stock-market-news/anthropic-to-audit-data-practices-vendor-ties-after-privacy-incidents-5109633",
+    "Anthropic to audit data practices, vendor ties after privacy incidents"
+   ],
+   [
+    "The Globe and Mail",
+    "1 Jan",
+    "https://www.theglobeandmail.com/business/article-anthropic-audit-after-privacy-incidents/",
+    "Anthropic to audit data collection practices, vendor relationships after two privacy incidents"
+   ],
+   [
+    "The Verge",
+    "1 Jan",
+    "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+    "Anthropic says it ‘unintentionally’ sent chat and location data to a third party"
+   ],
+   [
+    "Breitbart",
+    "1 Jan",
+    "https://www.breitbart.com/tech/2027/01/01/ai-snoops-anthropic-admits-sending-sensitive-user-data-to-vendors-without-consent/",
+    "AI Snoops: Anthropic Admits Sending Sensitive User Data to Vendors Without Consent"
+   ],
+   [
+    "Techmeme",
+    "1 Jan",
+    "https://www.techmeme.com/270101/p10#a270101p10",
+    "Anthropic says it mistakenly shared Claude chat, project, and artifact titles with Sift from June 2024 to December 2026, plus mobile location data in some cases (Claude Support)"
+   ],
+   [
+    "Bloomberg",
+    "1 Jan",
+    "https://www.bloomberg.com/news/articles/2027-01-01/anthropic-apologizes-for-sharing-claude-chat-and-location-data",
+    "Anthropic Apologizes for Sharing Claude Chat and Location Data"
+   ],
+   [
+    "Engadget",
+    "1 Jan",
+    "https://www.engadget.com/2361715/anthropic-claude-user-data-unintentionally-sent-to-a-fraud-detection-vendor/",
+    "Anthropic says some Claude user data was 'unintentionally' sent to a fraud detection vendor"
+   ],
+   [
+    "The Information",
+    "2 Jan",
+    "https://www.theinformation.com/briefings/anthropic-says-mistakenly-shared-user-data-vendor",
+    "Anthropic Says It Mistakenly Shared User Data with Vendor"
+   ],
+   [
+    "Interesting Engineering",
+    "2 Jan",
+    "https://interestingengineering.com/ai-robotics/anthropic-claude-chat-titles-location-data-sift",
+    "Anthropic admits sharing Claude chat titles, other details with fraud vendor, apologizes"
+   ]
+  ],
+  "much-energy-bill-rise-2027-size-home": [
+   [
+    "PlymouthLive",
+    "31 Dec",
+    "https://www.plymouthherald.co.uk/news/cost-of-living/big-new-years-eve-update-11297724",
+    "Big New Year's Eve update for any Octopus, OVO, British Gas customers"
+   ],
+   [
+    "i News",
+    "31 Dec",
+    "https://inews.co.uk/news/politics/how-much-your-energy-bills-will-jump-january-4929293",
+    "How much your energy bill will rise in 2027 – by the size of your home"
+   ],
+   [
+    "BBC News",
+    "31 Dec",
+    "https://www.bbc.co.uk/news/articles/cr1eegddg6ewo?at_medium=RSS&at_campaign=rss",
+    "Household energy bills forecast to fall in spring - but by just 1%"
+   ],
+   [
+    "Financial Times",
+    "31 Dec",
+    "https://www.ft.com/content/66437e5a-4221-4de6-90e6-cfa28ef09c80?syn-25a6b1a6=1",
+    "Energy bills forecast to drop by just 1% in spring after big rise in January"
+   ],
+   [
+    "Glasgow Live",
+    "31 Dec",
+    "https://www.glasgowlive.co.uk/news/spring-energy-bill-announcement-octopus-35123209",
+    "Spring energy bill announcement for Octopus, British Gas and OVO customers"
+   ],
+   [
+    "Daily Mail",
+    "31 Dec",
+    "https://www.dailymail.com/money/bills/article-16403627/Energy-bill-pain-continue-bills-expected-fall-1-April.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+    "Higher energy bills to last for at least six months: Price cap will rise to £2,166 on 1 January... and is now set to fall by just £18 a year in April"
+   ],
+   [
+    "This is Money",
+    "31 Dec",
+    "https://www.thisismoney.co.uk/money/bills/article-16403627/Energy-bill-pain-continue-bills-expected-fall-1-April.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+    "Higher energy bills to last for at least six months: Price cap will rise to £2,166 on 1 January... and is now set to fall by just £18 a year in April"
+   ],
+   [
+    "The Guardian",
+    "31 Dec",
+    "https://www.theguardian.com/money/2026/nov/18/energy-price-cap-rise-how-to-beat-the-january-hike",
+    "Energy bills jump: how to switch providers and is it worth it?"
+   ],
+   [
+    "GB News",
+    "1 Jan",
+    "https://www.gbnews.com/money/energy-bills-quarter-britons-using-savings-loans-pay-energy",
+    "Quarter of Britons 'using savings or loans to pay energy bills' ahead of energy price cap rise"
+   ],
+   [
+    "Sky News",
+    "1 Jan",
+    "https://news.sky.com/story/energy-price-cap-jumps-26-and-may-not-fall-for-some-time-yet-13628978",
+    "Energy price cap jumps 26% - and may not fall for some time yet"
+   ],
+   [
+    "Evening Standard",
+    "1 Jan",
+    "https://www.standard.co.uk/business/money/england-ofgem-wales-scotland-government-b1310825.html",
+    "26% hike to household energy price cap comes into effect"
+   ],
+   [
+    "Channel 4 News",
+    "1 Jan",
+    "https://www.channel4.com/news/energy-bills-rise-for-millions-of-britons",
+    "Energy bills rise for millions of Britons"
+   ]
+  ],
+  "trump-imposes-15-tariff-refined-copper-imports": [
+   [
+    "Citizen Free Press",
+    "31 Dec",
+    "https://citizenfreepress.com/breaking/copper-prices-surge-after-trump-announces-new-tariff/",
+    "Copper prices surge after Trump announces new tariff."
+   ],
+   [
+    "Japan Times",
+    "31 Dec",
+    "https://www.japantimes.co.jp/business/2026/12/31/trump-refined-copper-imports-tariff/",
+    "Trump hits refined copper imports with 15% import tariff"
+   ],
+   [
+    "Euronews",
+    "31 Dec",
+    "https://www.euronews.com/2026/12/31/copper-prices-surge-worldwide-as-trump-imposes-15-import-tariff-raising-fears-of-supply-sh",
+    "Copper prices surge worldwide as Trump imposes 15% import tariff, raising fears of supply shortages"
+   ],
+   [
+    "The Globe and Mail",
+    "31 Dec",
+    "https://www.theglobeandmail.com/business/international-business/us-business/article-trump-hits-refined-copper-imports-with-15-tariff-starting-jan-1/",
+    "U.S. hits refined copper imports with 15% tariff starting Jan. 1"
+   ],
+   [
+    "Benzinga",
+    "31 Dec",
+    "https://www.benzinga.com/markets/mid-cap/26/12/64527913/why-is-hudbay-minerals-stock-surging-on-thursday",
+    "Why Is Hudbay Minerals Stock Surging on Thursday?"
+   ],
+   [
+    "The Hill",
+    "31 Dec",
+    "https://thehill.com/homenews/administration/6309784-us-imposes-refined-copper-tariffs/",
+    "Trump levels 15 percent tariffs on refined copper imports"
+   ],
+   [
+    "CityNews - Winnipeg",
+    "31 Dec",
+    "https://winnipeg.citynews.ca/2026/12/31/trump-imposes-new-15-per-cent-tariff-on-refined-copper-imports-starting-jan-1/",
+    "Trump imposes new 15% tariff on refined copper imports starting Jan. 1"
+   ],
+   [
+    "CityNews Ottawa",
+    "31 Dec",
+    "https://ottawa.citynews.ca/2026/12/31/trump-imposes-new-15-per-cent-tariff-on-refined-copper-imports-starting-jan-1/",
+    "Trump imposes new 15% tariff on refined copper imports starting Jan. 1"
+   ],
+   [
+    "Hindustan Times",
+    "31 Dec",
+    "https://www.hindustantimes.com/world-news/us-news/trump-announces-15-tariff-on-refined-copper-imports-from-january-1-plans-to-double-it-in-2028-101798735997017.html",
+    "Trump announces 15% tariff on refined copper imports from January 1, plans to double it in 2028"
+   ],
+   [
+    "CNBC",
+    "31 Dec",
+    "https://www.cnbc.com/2026/12/31/copper-prices-trump-tariff.html",
+    "Copper prices jump the most since July 2025 after Trump’s 15% tariff"
+   ],
+   [
+    "The Wall Street Journal",
+    "31 Dec",
+    "https://www.wsj.com/finance/commodities-futures/copper-jumps-after-u-s-imposes-new-tariff-ac47ca50?mod=rss_markets_main",
+    "Copper Jumps After U.S. Imposes New Tariff"
+   ],
+   [
+    "Financial Times",
+    "31 Dec",
+    "https://www.ft.com/content/3550cf7d-9542-4ab7-ad07-83766778366b?syn-25a6b1a6=1",
+    "Copper surges after Trump imposes new tariff"
+   ],
+   [
+    "Supply Chain Dive",
+    "1 Jan",
+    "https://www.supplychaindive.com/news/us-to-install-15-tariff-on-refined-copper-starting-jan-1/886822/",
+    "US to install 15% tariff on refined copper starting Jan. 1"
+   ],
+   [
+    "ABC News (US)",
+    "1 Jan",
+    "https://abcnews.com/Business/wireStory/trump-hits-copper-15-tariff-potentially-adding-inflationary-139284211",
+    "Trump hits copper with 15% tariff, potentially adding to inflationary pressure"
+   ]
+  ],
+  "quadrantid-meteors-earth-perihelion-venus-dawn-kick": [
+   [
+    "Universe Today",
+    "31 Dec",
+    "https://www.universetoday.com/articles/the-quadrantid-meteors-earth-at-perihelion-and-venus-at-dawn-kick-off-the-new-year",
+    "The Quadrantid Meteors, Earth at Perihelion and Venus at Dawn Kick Off the New Year"
+   ],
+   [
+    "NASA",
+    "31 Dec",
+    "https://science.nasa.gov/solar-system/skywatching/skywatching-tips/whats-up-january-2027-skywatching-tips-from-nasa/",
+    "What’s Up: January 2027 Skywatching Tips from NASA"
+   ],
+   [
+    "BBC News",
+    "1 Jan",
+    "https://www.bbc.co.uk/news/videos/c64gnjx2v7n4o?at_medium=RSS&at_campaign=rss",
+    "Meteor shower to light up sky"
+   ],
+   [
+    "Nottinghamshire Post",
+    "1 Jan",
+    "https://www.nottinghampost.com/news/uk-world-news/quadrantids-meteor-shower-2027-uk-11297383",
+    "Quadrantids meteor shower 2027 UK: Best dates and time to watch the display"
+   ],
+   [
+    "The Guardian",
+    "1 Jan",
+    "https://www.theguardian.com/science/2027/jan/01/a-hidden-gem-quadrantid-meteor-shower-set-to-peak-on-sunday-night",
+    "‘A hidden gem’: Quadrantid meteor shower set to peak on Sunday night"
+   ]
+  ]
+ },
+ "META": {
+  "editionId": "2027-01-02",
+  "dateLabel": "Saturday 2 January 2027",
+  "range": "31 Dec–2 Jan",
+  "rangeLong": "31 Dec–2 January 2027",
+  "lastRun": "2 Jan 2027, 07:01",
+  "digest": [
+   "US and Israel launch joint strikes against Iran (The Guardian US)",
+   "Trump signs law banning Chinese cars from US market until at least 2042 (City AM)",
+   "Anthropic admits sharing Claude chat titles, other details with fraud vendor, apologizes (Interesting Engineering)",
+   "House Democrats plan to introduce impeachment articles against Trump over Iran strikes (The Hill)"
+  ],
+  "generated": "automatic",
+  "articlePolicy": "source-based-v1",
+  "writer": "local-qwen"
+ },
+ "LEGACY_IDS": {}
+}
